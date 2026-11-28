@@ -53,6 +53,7 @@ class MinuteTests(unittest.TestCase):
         for new, expected in [
                 (old, False),
                 (old + ((60, 3),), True),
+                (old[1:] + ((60, 3),), True),
                 (tuple(zip(range(0, 60, 10), [12, 8, 16, 6, 9, 2])), True),
                 (tuple(zip(range(0, 60, 10), [9, -3, 1, -17, 8, 6])), False)]:
             gate = MinuteGate()
@@ -60,3 +61,11 @@ class MinuteTests(unittest.TestCase):
                 gate.observe(t, 'H'*8, old)
             self.assertEqual(gate.observe(61, 'H'*8, new), expected)
             self.assertFalse(gate.observe(63, 'H'*8, new))
+
+    def test_uniform_append_with_fixed_trace_length(self):
+        old = tuple((x, 5) for x in range(0, 80, 10))
+        for early, expected in [(old, False), (old[1:] + ((80, 5),), True)]:
+            gate = MinuteGate()
+            gate.observe(55, 'HHHHHHHH', old)
+            gate.observe(57, 'HHHHHHHH', old)
+            self.assertEqual(gate.observe(60, 'HHHHHHHH', early), expected)

@@ -31,7 +31,7 @@ def geometry_shift(old, new):
         return False
     # Saat chart menggulung, grid X saja identik dengan chart diam.
     # Harus ada ciri body yang membedakan kedua penjajaran tersebut.
-    grew = abs(dx) <= tol and len(new) > len(old)
+    grew = abs(dx) <= tol and abs(new[-1][0] - old[-1][0] - pitch) <= tol
     return grew or any(abs(a[1] - b[1]) > 4
                        for a, b in zip(before, new[-n-1:-1]))
 
@@ -69,7 +69,8 @@ class MinuteGate:
             self.base_trace = trace if stable else ()
             self.base = key
             return False
-        self.reason = "Menunggu acuan akhir menit dan awal menit baru."
+        self.reason = ("Jendela entry lewat; menunggu acuan akhir menit." if sec > 10
+                       else "Belum ada acuan stabil dari menit sebelumnya.")
         if sec > 10 or minute <= self.signal or not self.base:
             return False
         old_minute, old = self.base

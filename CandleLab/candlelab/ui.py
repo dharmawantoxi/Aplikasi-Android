@@ -1249,11 +1249,6 @@ class CandleLabApp(tk.Tk):
                 error = event.error
             else:
                 latest = event
-        if ready and self.live_monitor is not None:
-            # Jendela harus hilang dari layar sebelum worker memotret, kalau tidak
-            # CandleLab membaca grafiknya sendiri.
-            self._hide_for_capture()
-            self.live_monitor.release()
         if error:
             self.stop_live_monitor(refresh=False)
             self.refresh()
@@ -1266,7 +1261,12 @@ class CandleLabApp(tk.Tk):
         if latest is not None:
             self._read_history()
             self._process_live_result(latest)
-        self._show_after_capture()
+            self._show_after_capture()
+        if ready and self.live_monitor is not None:
+            # Jendela harus hilang dari layar sebelum worker memotret, kalau tidak
+            # CandleLab membaca grafiknya sendiri.
+            self._hide_for_capture()
+            self.live_monitor.release()
         if self.live_active:
             self.after(120, self._poll_live_events)
 
@@ -1448,8 +1448,11 @@ class CandleLabApp(tk.Tk):
         if self.live_hud is None:
             return
         self.live_hud.auto_button.configure(text="⚡ ON" if self.auto_click_enabled else "⚡ OFF")
+        prediction = self._prediction()
+        if self.live_active and not self.minute_gate.has_current_signal(time.time()):
+            prediction = CloseSignal(reason=self.minute_gate.reason)
         self.live_hud.update(
-            self._prediction(), len(self._source_candles()),
+            prediction, len(self._source_candles()),
             bool(self.exclude_forming_var.get()),
         )
 
@@ -1513,6 +1516,7 @@ class CandleLabApp(tk.Tk):
                 self._log(INFO, self.minute_gate.reason)
             self.live_candles = []
             self._refresh_overlay()
+            self._refresh_live_hud()
             self.set_status("LIVE • candle belum terbaca; periksa ukuran/warna area grafik.")
             return
         sequence = result.sequence
