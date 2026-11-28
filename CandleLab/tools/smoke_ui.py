@@ -84,6 +84,9 @@ with tempfile.TemporaryDirectory() as directory:
         app.show_live_hud()
         app.update()
         assert app.live_hud is not None, "HUD tidak dibuat"
+        app._history_notice("SALAH (LOSS) • Lower 12:02:00 • History", False)
+        app._refresh_live_hud()
+        assert "SALAH" in app.live_hud.status_label.cget("text")
         hud = app.live_hud.window
         assert hud.winfo_exists()
         assert app.wm_state() == "withdrawn", "jendela utama masih terlihat"

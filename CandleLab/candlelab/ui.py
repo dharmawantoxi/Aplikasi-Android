@@ -585,6 +585,10 @@ class CandleLabApp(tk.Tk):
         if not self.state.history_region:
             return
         now = time.monotonic()
+        for t, row in self.history_pending:
+            if now-t >= 120:
+                self._history_notice(f"Belum terverifikasi • {row.stamp}", None)
+                self._log(INFO, "History: 120 detik tanpa hasil cocok. Periksa area dua baris teratas.")
         self.history_pending = [(t, p) for t, p in self.history_pending if now-t < 120]
         try:
             event = self.history_reader.observe(capture_region(self.state.history_region))
@@ -598,7 +602,9 @@ class CandleLabApp(tk.Tk):
         for item in matches:
             self.history_pending.remove(item)
         if len(matches) != 1 or score is None:
-            self._log(INFO, "History berubah • tidak dapat mencocokkan satu klik unik.")
+            self._log(INFO, f"History berubah • klik cocok: {len(matches)} • tanda hasil: {score}.")
+            if matches:
+                self._history_notice("History • hasil belum terverifikasi", None)
             return
         row = matches[0][1]
         row.broker_score = score
@@ -606,11 +612,15 @@ class CandleLabApp(tk.Tk):
         verdict = "BENAR (WIN)" if correct else "SALAH (LOSS)"
         side = "Higher" if row.direction == 1 else "Lower"
         message = f"{verdict} • {side} {row.stamp} • History"
+        self._history_notice(message, correct)
+        self._save_quietly()
+
+    def _history_notice(self, message, correct):
         self._log(INFO, message)
         self.set_status(message)
-        if self.overlay is not None:
-            self.overlay.show_result(message, correct)
-        self._save_quietly()
+        for panel in (self.overlay, self.live_hud):
+            if panel is not None:
+                panel.show_result(message, correct)
 
     def calibrate_click_region(self):
         """Pilih area panel tombol Higher/Lower."""
@@ -1132,6 +1142,7 @@ class CandleLabApp(tk.Tk):
         # tersebut tidak nyata karena badge ikut disembunyikan saat memotret.
         if overlay:
             covered = False
+        self._log(INFO, f"Trading History • area: {self.state.history_region or 'belum dikalibrasi'}")
         self.live_monitor.start()
         self.show_page("prediction")
         if overlay:

@@ -248,7 +248,7 @@ class OverlayBadge:
     def show_result(self, message, correct):
         if self._result_job is not None:
             self.window.after_cancel(self._result_job)
-        self.result.configure(text=message, fg="#76DF9B" if correct else "#FF8989")
+        self.result.configure(text=message, fg=WARN_FG if correct is None else "#76DF9B" if correct else "#FF8989")
         self.result.pack(side="bottom", before=self.headline, fill="x", padx=8)
         self._apply_geometry()
         self._result_job = self.window.after(10000, self._hide_result)
