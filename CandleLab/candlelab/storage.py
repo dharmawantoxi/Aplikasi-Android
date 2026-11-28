@@ -54,6 +54,8 @@ class AppState:
 
     positions: list[Position] = field(default_factory=list)
 
+    history_region: tuple[int, int, int, int] | None = None
+
     @property
     def pending(self) -> Optional[Experiment]:
         return next((item for item in self.experiments if item.pending), None)
@@ -136,6 +138,8 @@ class JsonStore:
             state = AppState(candles, experiments[-200:], bool(raw.get("is_demo", False)),
                              tuple(region) if region else None, live_rounds,
                              tuple(click_raw) if click_raw else None)
+            if _valid_region(raw.get("history_region")):
+                state.history_region = tuple(raw["history_region"])
             state.positions = [Position(**r) for r in raw.get("positions", [])[-LIVE_ROUNDS_KEPT:]]
             # Prediksi tertunda dari sesi lama hanya sah jika candle berikutnya belum masuk.
             pending = state.pending
@@ -161,6 +165,7 @@ class JsonStore:
         self.path.parent.mkdir(parents=True, exist_ok=True)
         payload = {
             "format_version": 1,
+            "history_region": state.history_region,
             "positions": [asdict(r) for r in state.positions[-LIVE_ROUNDS_KEPT:]],
             "is_demo": state.is_demo,
             "candles": [
