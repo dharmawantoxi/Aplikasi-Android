@@ -6,6 +6,7 @@ lagi dengan angka terbaru.
 """
 from __future__ import annotations
 
+import time
 import tkinter as tk
 from typing import Callable
 
@@ -22,6 +23,7 @@ class LiveHud:
         on_stop: Callable[[], None],
         on_expand: Callable[[], None],
     ):
+        self.result_until = 0.0
         self.root = root
         self.on_stop = on_stop
         self.on_expand = on_expand
@@ -146,6 +148,11 @@ class LiveHud:
             else:
                 self.window.deiconify()
 
+    def show_result(self, message, correct):
+        self.result_until = time.monotonic() + 10
+        self.status_label.configure(text=message.removesuffix(" • History"),
+                                    fg="#F0C36B" if correct is None else GREEN_BRIGHT if correct else RED)
+
     def close(self):
         try:
             self.window.destroy()
@@ -182,6 +189,8 @@ class LiveHud:
             reason = prediction.reason if prediction is not None else "Menunggu pembacaan."
             self.headline.configure(text="Data belum cukup" if candle_count < 4 else "Menunggu sinyal", fg="#FFFFFF")
             self.detail.configure(text=f"{reason}\n{candle_count} candle dihitung", fg="#B8C9C1")
+        if time.monotonic() < self.result_until:
+            return
         if warning:
             self.status_label.configure(text="periksa area", fg="#F0C36B")
         else:
