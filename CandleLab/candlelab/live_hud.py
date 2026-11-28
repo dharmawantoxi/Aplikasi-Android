@@ -10,7 +10,7 @@ import time
 import tkinter as tk
 from typing import Callable
 
-from .hud_layout import HEIGHT, MARGIN, WIDTH, best_corner, corner_positions, next_corner
+from .hud_layout import TASKBAR_ALLOWANCE, HEIGHT, MARGIN, WIDTH, best_corner, corner_positions, next_corner
 from .theme import DOJI, GREEN_BRIGHT, LINE, MUTED, RED, SIDEBAR, format_percent
 
 
@@ -101,7 +101,8 @@ class LiveHud:
             widget.bind("<B1-Motion>", self._drag)
             widget.bind("<Double-Button-1>", lambda _event: self._expand())
 
-        self.window.geometry(f"{WIDTH}x{HEIGHT}+{MARGIN}+{MARGIN}")
+        self.window.minsize(WIDTH, HEIGHT)
+        self.window.geometry(f"+{MARGIN}+{MARGIN}")
         self.window.update_idletasks()
         self.window.attributes("-toolwindow", True)
 
@@ -135,7 +136,9 @@ class LiveHud:
         positions = corner_positions(screen_w, screen_h)
         x, y = positions.get(corner, positions["bottom-right"])
         self._corner = corner if corner in positions else "bottom-right"
-        self.window.geometry(f"+{max(0, x)}+{max(0, y)}")
+        horizontal = f"-{MARGIN}" if corner.endswith("right") else f"+{max(0, x)}"
+        vertical = f"-{TASKBAR_ALLOWANCE}" if corner.startswith("bottom") else f"+{max(0, y)}"
+        self.window.geometry(horizontal + vertical)
 
     def cycle_corner(self):
         """Pindah ke sudut berikutnya agar candle tidak tertutup panel."""
