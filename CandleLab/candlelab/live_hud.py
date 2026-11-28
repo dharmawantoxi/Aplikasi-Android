@@ -11,7 +11,7 @@ import tkinter as tk
 from typing import Callable
 
 from .hud_layout import HEIGHT, MARGIN, WIDTH, best_corner, corner_positions, next_corner
-from .theme import DOJI, GREEN, GREEN_BRIGHT, LINE, MUTED, RED, SIDEBAR, format_percent
+from .theme import DOJI, GREEN_BRIGHT, LINE, MUTED, RED, SIDEBAR, format_percent
 
 
 class LiveHud:
@@ -22,6 +22,7 @@ class LiveHud:
         root: tk.Tk,
         on_stop: Callable[[], None],
         on_expand: Callable[[], None],
+        on_auto_click: Callable[[], None],
     ):
         self.result_until = 0.0
         self.root = root
@@ -42,6 +43,9 @@ class LiveHud:
             font=("Segoe UI", 9, "bold"),
         )
         self.title_label.pack(side="left")
+        self.auto_button = tk.Button(self.header, text="⚡ OFF", command=on_auto_click,
+                                     bg=SIDEBAR, fg="#FFFFFF", borderwidth=0)
+        self.auto_button.pack(side="right")
         self.status_label = tk.Label(
             self.header, text="menunggu…", bg=SIDEBAR, fg="#82998F",
             font=("Segoe UI", 8),
@@ -162,17 +166,17 @@ class LiveHud:
     # -- isi --------------------------------------------------------------
     def update(self, prediction, candle_count: int, forming_excluded: bool, warning: str = ""):
         if prediction is not None and prediction.available and prediction.green_probability is None:
-            up = prediction.predicted_direction == GREEN
+            up = prediction.predicted_direction == 1
             self.headline.configure(text="HIJAU" if up else "MERAH", fg=GREEN_BRIGHT if up else RED)
             self.detail.configure(text=prediction.reason)
         elif prediction is not None and prediction.available:
             green = prediction.green_probability
             red = prediction.red_probability
             direction = prediction.predicted_direction
-            label = "HIJAU" if direction == GREEN else "MERAH" if direction == RED else "SEIMBANG"
-            colour = GREEN_BRIGHT if direction == GREEN else RED if direction == RED else DOJI
+            label = "HIJAU" if direction == 1 else "MERAH" if direction == -1 else "SEIMBANG"
+            colour = GREEN_BRIGHT if direction == 1 else RED if direction == -1 else DOJI
             self.headline.configure(
-                text=f"{label}  {format_percent(green if direction == GREEN else red, 0)}",
+                text=f"{label}  {format_percent(green if direction == 1 else red, 0)}",
                 fg=colour,
             )
             thin = getattr(prediction, "thin_data", False)

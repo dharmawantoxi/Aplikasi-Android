@@ -64,6 +64,7 @@ class CandleLabApp(tk.Tk):
         self.rounds = RoundTracker()
         self.history_reader = HistoryReader()
         self.history_pending = []
+        self.live_strategy = "Pantulan rentang 4"
         self.position_session = datetime.now().isoformat(sep=" ", timespec="seconds") + " • Pantulan rentang 4"
         self.minute_gate = MinuteGate()
         self.locked_prediction = None
@@ -374,7 +375,7 @@ class CandleLabApp(tk.Tk):
         prediction = self._prediction()
         text(parent, "ESTIMASI CANDLE BERIKUTNYA", 8, GREEN_BRIGHT, "bold", SIDEBAR).pack(anchor="w")
         if self.live_active:
-            text(parent, "LIVE • Pantulan rentang 4", 14, GREEN_BRIGHT, "bold", SIDEBAR).pack(anchor="w")
+            text(parent, "LIVE • " + self.live_strategy, 14, GREEN_BRIGHT, "bold", SIDEBAR).pack(anchor="w")
             text(parent, prediction.reason, 9, "#B8C9C1", bg=SIDEBAR).pack(anchor="w")
             self._fill_round_panel(parent)
             return
@@ -517,6 +518,7 @@ class CandleLabApp(tk.Tk):
     def toggle_auto_click(self):
         """Aktifkan/matikan klik otomatis dari jendela penuh."""
         self.set_auto_click(not self.auto_click_enabled)
+        self._refresh_live_hud()
 
     def set_auto_click(self, enable: bool) -> bool:
         """Nyalakan/matikan klik otomatis. Aman dipanggil dari badge overlay.
@@ -568,6 +570,8 @@ class CandleLabApp(tk.Tk):
         """Induk dialog: badge saat overlay aktif, jika tidak jendela utama."""
         if self.overlay is not None:
             return self.overlay.window
+        if self.live_hud is not None:
+            return self.live_hud.window
         return self
 
     def calibrate_history(self):
@@ -1097,7 +1101,9 @@ class CandleLabApp(tk.Tk):
         self.clock.reset()
         self.history_reader = HistoryReader()
         self.history_pending = []
-        self.position_session = datetime.now().isoformat(sep=" ", timespec="seconds") + " • Pantulan rentang 4"
+        self.live_strategy = "Pantulan rentang 4" if overlay else "Estimasi probabilistik"
+        self._benchmark_direction = DOJI
+        self.position_session = datetime.now().isoformat(sep=" ", timespec="seconds") + " • " + self.live_strategy
         self.minute_gate = MinuteGate()
         self.locked_prediction = None
         try:
@@ -1320,7 +1326,7 @@ class CandleLabApp(tk.Tk):
         """Sembunyikan jendela utama dan tampilkan panel kecil di atas chart."""
         if self.live_hud is None:
             self.live_hud = LiveHud(self, on_stop=self.stop_live_monitor,
-                                    on_expand=self.expand_from_hud)
+                                    on_expand=self.expand_from_hud, on_auto_click=self.toggle_auto_click)
         if corner is None:
             corner = self.live_hud.best_corner(
                 self.screen_region, self.winfo_screenwidth(), self.winfo_screenheight(),
@@ -1441,6 +1447,7 @@ class CandleLabApp(tk.Tk):
     def _refresh_live_hud(self):
         if self.live_hud is None:
             return
+        self.live_hud.auto_button.configure(text="⚡ ON" if self.auto_click_enabled else "⚡ OFF")
         self.live_hud.update(
             self._prediction(), len(self._source_candles()),
             bool(self.exclude_forming_var.get()),
@@ -1463,6 +1470,8 @@ class CandleLabApp(tk.Tk):
         previous = self.locked_prediction.predicted_direction if self.locked_prediction else DOJI
         prediction = range_reversion(history, previous)
         benchmark = CandleModel.predict(history, self._order(), self._window())
+        if self.live_strategy == "Estimasi probabilistik":
+            prediction, benchmark = benchmark, prediction
         prior_benchmark = getattr(self, "_benchmark_direction", DOJI)
         self._benchmark_direction = benchmark.predicted_direction if benchmark.available else DOJI
         self.locked_prediction = prediction
@@ -1471,8 +1480,8 @@ class CandleLabApp(tk.Tk):
         if finished is not None and finished.correct is not None:
             pembanding = ("seimbang/tidak tersedia" if not prior_benchmark else
                           "benar" if prior_benchmark == finished.actual else "salah")
-            self._log(INFO, f"Pantulan rentang 4: {'benar' if finished.correct else 'salah'}"
-                      f" • model lama: {pembanding} (tanpa klik)")
+            self._log(INFO, f"{self.live_strategy}: {'benar' if finished.correct else 'salah'}"
+                      f" • pembanding: {pembanding} (tanpa klik)")
             self.state.record_live_round(finished.correct)
             self._save_quietly()
             self._round_status = (
