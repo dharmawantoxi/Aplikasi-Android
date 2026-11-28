@@ -15,6 +15,7 @@ from .applog import CLICK, REJECT, ERROR, INFO, AppLog
 from .charts import CandleChart, LogoMark, ProbabilityBar
 from .csv_io import export_csv, load_csv
 from .experiments import summarise
+from .history import HistoryReader
 from .hud_layout import best_badge_corner
 from .live_hud import LiveHud
 from .minute import MinuteGate, bar_trace
@@ -61,6 +62,8 @@ class CandleLabApp(tk.Tk):
         # Putaran tebak otomatis: tebakan dikunci per candle lalu dinilai
         # oleh candle itu sendiri saat selesai.
         self.rounds = RoundTracker()
+        self.history_reader = HistoryReader()
+        self.history_pending = []
         self.position_session = datetime.now().isoformat(sep=" ", timespec="seconds") + " • Pantulan rentang 4"
         self.minute_gate = MinuteGate()
         self.locked_prediction = None
@@ -567,6 +570,41 @@ class CandleLabApp(tk.Tk):
             return self.overlay.window
         return self
 
+    def calibrate_history(self):
+        if self.live_active:
+            messagebox.showinfo("Trading History", "Hentikan live sebelum kalibrasi.", parent=self)
+            return
+        if not messagebox.askokcancel("Trading History", "Pilih tepat dua baris posisi terbaru dari batas atas baris pertama sampai batas bawah baris kedua. Sertakan jam, panah dan hasil, tanpa judul panel. Jangan gulir saat live.", parent=self):
+            return
+        capture = select_and_capture(self)
+        if capture:
+            self.state.history_region = capture[1]
+            self._save()
+
+    def _read_history(self):
+        if not self.state.history_region:
+            return
+        now = time.monotonic()
+        self.history_pending = [(t, p) for t, p in self.history_pending if now-t < 120]
+        try:
+            event = self.history_reader.observe(capture_region(self.state.history_region))
+        except (RuntimeError, OSError, ValueError):
+            self.history_reader = HistoryReader()
+            return
+        if not event:
+            return
+        direction, score = event
+        matches = [(t, p) for t, p in self.history_pending if t <= self.history_reader.first_seen and (not direction or p.direction == direction)]
+        for item in matches:
+            self.history_pending.remove(item)
+        if len(matches) != 1 or score is None:
+            self._log(INFO, "History berubah • tidak dapat mencocokkan satu klik unik.")
+            return
+        row = matches[0][1]
+        row.broker_score = score
+        self._log(INFO, f"Trading History • klik {row.stamp} • {'WIN' if score == 1 else 'LOSS'} (hasil panel)")
+        self._save_quietly()
+
     def calibrate_click_region(self):
         """Pilih area panel tombol Higher/Lower."""
         if self.live_active:
@@ -681,6 +719,8 @@ class CandleLabApp(tk.Tk):
         self._log(CLICK, f"{arah} di {point[0]},{point[1]} "
                          f"(klik ke-{self.click_guard.count} sesi ini)")
         self.set_status(self.click_status)
+
+        return True
 
     def _entry_guard(self, point):
         region = self.state.click_region
@@ -875,6 +915,7 @@ class CandleLabApp(tk.Tk):
         titles.pack(side="left", fill="x", expand=True)
         actions = tk.Frame(heading, bg=BG)
         actions.pack(side="right", padx=(15, 0))
+        button(page, "Kalibrasi Trading History", self.calibrate_history, "secondary").pack(anchor="w")
         button(actions, "Kalibrasi tombol broker", self.calibrate_click_region, "secondary").pack(side="left")
         button(actions, "Baca layar", self.read_screen, "secondary").pack(side="left", padx=3)
         button(actions, "Impor CSV", self.import_csv, "secondary").pack(side="left", padx=3)
@@ -1037,6 +1078,8 @@ class CandleLabApp(tk.Tk):
         # dari area pembacaan yang berbeda.
         self.rounds.reset()
         self.clock.reset()
+        self.history_reader = HistoryReader()
+        self.history_pending = []
         self.position_session = datetime.now().isoformat(sep=" ", timespec="seconds") + " • Pantulan rentang 4"
         self.minute_gate = MinuteGate()
         self.locked_prediction = None
@@ -1197,6 +1240,7 @@ class CandleLabApp(tk.Tk):
             )
             return
         if latest is not None:
+            self._read_history()
             self._process_live_result(latest)
         self._show_after_capture()
         if self.live_active:
@@ -1472,7 +1516,8 @@ class CandleLabApp(tk.Tk):
                 del self.state.positions[:-LIVE_ROUNDS_KEPT]
             if self.auto_click_enabled and arah:
                 try:
-                    self._maybe_auto_click(self.locked_prediction.predicted_direction)
+                    if self._maybe_auto_click(self.locked_prediction.predicted_direction) and self.state.history_region:
+                        self.history_pending.append((time.monotonic(), self.state.positions[-1]))
                 except (OSError, RuntimeError, ValueError) as exc:
                     self._click_problem(str(exc))
             if arah:

@@ -21,13 +21,15 @@ class Position:
     entry: str = ''
     expiry: str = ''
 
+    broker_score: int | None = None
+
     def settle(self, entry, expiry):
         a, b = price(entry), price(expiry)
         self.entry, self.expiry = str(a), str(b)
 
     def score(self):
         if not self.entry or not self.expiry:
-            return None
+            return self.broker_score
         a, b = price(self.entry), price(self.expiry)
         return self.direction * ((b > a) - (b < a))
 
