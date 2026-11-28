@@ -181,10 +181,13 @@ with tempfile.TemporaryDirectory() as directory:
         assert app.rounds.current is not None, "putaran tidak dimulai"
         locked = app.rounds.current.direction
         # Batas aba-aba tidak bergantung pada kedatangan frame chart selanjutnya.
+        app.overlay.show_result("BENAR (WIN) • Higher 12:01:00 • History", True)
+        app.overlay.show_result("SALAH (LOSS) • Lower 12:02:00 • History", False)
         app.overlay.show_round(app.rounds.current, app.rounds.stats, 8, expires_at=time.time() + 0.08)
         assert app.overlay.headline.cget("text").startswith("KLIK ")
         app.after(120, app.quit)
         app.mainloop()
+        assert app.overlay.result.winfo_ismapped() and "SALAH" in app.overlay.result.cget("text")
         assert app.overlay.headline.cget("text") == "KEDALUWARSA"
         next_direction = 1 if locked != 1 else -1
         shifted = app.live_candles[1:] + [Candle(1.0, 2.0, 0.0, 2.0 if next_direction == 1 else 0.5)]

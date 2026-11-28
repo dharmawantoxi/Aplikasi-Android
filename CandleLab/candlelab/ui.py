@@ -602,7 +602,14 @@ class CandleLabApp(tk.Tk):
             return
         row = matches[0][1]
         row.broker_score = score
-        self._log(INFO, f"Trading History • klik {row.stamp} • {'WIN' if score == 1 else 'LOSS'} (hasil panel)")
+        correct = score == 1
+        verdict = "BENAR (WIN)" if correct else "SALAH (LOSS)"
+        side = "Higher" if row.direction == 1 else "Lower"
+        message = f"{verdict} • {side} {row.stamp} • History"
+        self._log(INFO, message)
+        self.set_status(message)
+        if self.overlay is not None:
+            self.overlay.show_result(message, correct)
         self._save_quietly()
 
     def calibrate_click_region(self):

@@ -58,6 +58,7 @@ class OverlayBadge:
         on_auto_click: Callable[[], None],
     ):
         self._expiry_job = None
+        self._result_job = None
         self.root = root
         self.on_expand = on_expand
         self.on_stop = on_stop
@@ -85,6 +86,7 @@ class OverlayBadge:
                               highlightbackground=BORDER)
         self.frame.pack(fill="both", expand=True)
 
+        self.result = tk.Label(self.frame, bg=BG, font=(FONT, 9, "bold"), anchor="w")
         self.headline = tk.Label(
             self.frame, text="…", bg=BG, fg="#FFFFFF",
             font=(FONT, 14, "bold"), anchor="w",
@@ -243,7 +245,23 @@ class OverlayBadge:
         self.detail.configure(text="Jangan klik.\nTunggu sinyal baru.", fg=DETAIL_FG)
         self._apply_geometry()
 
+    def show_result(self, message, correct):
+        if self._result_job is not None:
+            self.window.after_cancel(self._result_job)
+        self.result.configure(text=message, fg="#76DF9B" if correct else "#FF8989")
+        self.result.pack(side="bottom", before=self.headline, fill="x", padx=8)
+        self._apply_geometry()
+        self._result_job = self.window.after(10000, self._hide_result)
+
+    def _hide_result(self):
+        self._result_job = None
+        self.result.pack_forget()
+        self._apply_geometry()
+
     def close(self):
+        if self._result_job is not None:
+            self.window.after_cancel(self._result_job)
+            self._result_job = None
         self._cancel_expiry()
         try:
             self.window.destroy()
