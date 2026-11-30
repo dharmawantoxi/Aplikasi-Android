@@ -16,6 +16,7 @@ import threading
 import time
 from typing import Callable, Optional
 
+from .broker_timer import read_timer
 from .screen_capture import capture_region
 from .vision import VisionResult, detect_candles
 
@@ -31,6 +32,7 @@ class MonitorEvent:
     elapsed: float = 0.0
     ready: bool = False
     captured: float = 0.0
+    timer: str = ""
 
 
 class LiveScreenMonitor:
@@ -45,9 +47,12 @@ class LiveScreenMonitor:
         capture_fn: Callable = capture_region,
         detect_fn: Callable = detect_candles,
         capture_delay: float = CAPTURE_DELAY,
+        timer_region=None,
     ):
         if interval < 0.5:
             raise ValueError("Interval live minimal 0,5 detik.")
+        self.timer_region = timer_region
+        self.timer_thread = None
         self.events = events
         self.region = region
         self.generation = generation
@@ -102,6 +107,15 @@ class LiveScreenMonitor:
                 return not self.stop_event.is_set()
         return False
 
+    def _timer_sample(self):
+        stamp = time.time()
+        try:
+            value = read_timer(self.capture_fn(self.timer_region))
+        except Exception:
+            value = "tidak terbaca"
+        if not self.stop_event.is_set():
+            self._emit(MonitorEvent(self.generation, captured=stamp, timer=value))
+
     def _run(self) -> None:
         while not self.stop_event.is_set():
             started = time.monotonic()
@@ -112,6 +126,9 @@ class LiveScreenMonitor:
                 break
             try:
                 captured = time.time()
+                if self.timer_region and not (self.timer_thread and self.timer_thread.is_alive()):
+                    self.timer_thread = threading.Thread(target=self._timer_sample, daemon=True)
+                    self.timer_thread.start()
                 image = self.capture_fn(self.region)
                 result = self.detect_fn(image)
                 elapsed = time.monotonic() - started

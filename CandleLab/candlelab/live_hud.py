@@ -59,6 +59,9 @@ class LiveHud:
 
         self.body = tk.Frame(self.window, bg=SIDEBAR)
         self.body.pack(fill="both", expand=True, padx=12, pady=(2, 8))
+        self.timer = tk.Label(self.body, text="Timer broker: belum dikalibrasi", bg=SIDEBAR,
+                              fg="#B8C9C1", anchor="w", font=("Segoe UI", 8))
+        self.timer.pack(fill="x")
         self.headline = tk.Label(
             self.body, text="Data belum cukup", bg=SIDEBAR, fg="#FFFFFF",
             font=("Segoe UI", 17, "bold"), anchor="w",
