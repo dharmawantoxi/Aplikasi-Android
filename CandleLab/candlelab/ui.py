@@ -81,8 +81,8 @@ class CandleLabApp(tk.Tk):
         self.live_events = queue.Queue(maxsize=3)
         self.live_generation = 0
         self.live_active = False
-        self.live_hidden = False
-        self.live_hidden_mode = ""
+        self.capture_waiting = False
+        self.capture_blocked = False
         self.live_hud = None
         self.hud_mode = False
         self.overlay = None
@@ -91,7 +91,7 @@ class CandleLabApp(tk.Tk):
         self.live_candles = []
         self.live_sequence = ""
         self.live_pending_sequence = None
-        self.exclude_forming_var = tk.BooleanVar(value=True)
+        self.exclude_forming_var = tk.BooleanVar(value=False)
         self.prediction_chart = None
         self.forecast_panel = None
         self.backtest_panel = None
@@ -1222,7 +1222,7 @@ class CandleLabApp(tk.Tk):
         self.quiet_live = False
         self.close_overlay()
         self.close_live_hud()
-        self._show_after_capture()
+        self.capture_waiting = self.capture_blocked = False
         self.wm_state("normal")
         self.deiconify()
         self.lift()
@@ -1261,66 +1261,35 @@ class CandleLabApp(tk.Tk):
         if latest is not None:
             self._read_history()
             self._process_live_result(latest)
-            self._show_after_capture()
-        if ready and self.live_monitor is not None:
-            # Jendela harus hilang dari layar sebelum worker memotret, kalau tidak
-            # CandleLab membaca grafiknya sendiri.
-            self._hide_for_capture()
-            self.live_monitor.release()
+        self.capture_waiting |= ready
+        if self.capture_waiting and self.live_monitor is not None:
+            blocked = self._capture_obstructed()
+            if blocked and not self.capture_blocked:
+                self.minute_gate = MinuteGate()
+                self.locked_prediction = None
+                self.minute_gate.reason = "Geser panel ke luar area baca."
+                self._refresh_live_hud()
+                self._refresh_overlay()
+                self._history_notice("Geser panel ke luar area baca", None)
+            self.capture_blocked = blocked
+            if not blocked:
+                self.capture_waiting = False
+                self.live_monitor.release()
         if self.live_active:
             self.after(120, self._poll_live_events)
 
-    def _hide_for_capture(self):
-        """Buat semua jendela CandleLab tidak terlihat saat piksel diambil.
-
-        HUD ikut disembunyikan sebentar karena panel itu juga berada di atas
-        chart. Keduanya memakai transparansi agar fokus/taskbar tidak berubah.
-        """
-        if self.overlay is not None:
-            self.overlay.set_hidden(True)
-        if self.live_hud is not None:
-            self.live_hud.set_hidden(True)
-        if self.hud_mode or self.overlay_mode:
-            # Jendela utama memang sudah tidak terlihat selama HUD aktif.
-            return
-        if self.live_hidden:
-            return
-        self.live_hidden = True
-        self.live_hidden_mode = "alpha"
-        try:
-            self.attributes("-alpha", 0.0)
-            self.update_idletasks()
-            return
-        except tk.TclError:
-            self.live_hidden_mode = "withdraw"
-        self.withdraw()
-
-    def _show_after_capture(self):
-        if self.overlay is not None:
-            self.overlay.set_hidden(False)
-        if self.live_hud is not None:
-            self.live_hud.set_hidden(False)
-        if self.hud_mode or self.overlay_mode:
-            # Jangan munculkan jendela penuh; chart harus tetap terlihat.
-            return
-        if not self.live_hidden:
-            return
-        self.live_hidden = False
-        mode, self.live_hidden_mode = self.live_hidden_mode, ""
-        try:
-            if mode == "withdraw":
-                self.deiconify()
-            else:
-                self.attributes("-alpha", 1.0)
-                self.deiconify()
-            self.update_idletasks()
-        except tk.TclError:
-            # Jangan biarkan jendela tetap tak terlihat bila pemulihan gagal.
-            try:
-                self.attributes("-alpha", 1.0)
-            except tk.TclError:
-                pass
-            self.deiconify()
+    def _capture_obstructed(self):
+        regions = [self.screen_region, self.state.history_region]
+        if self.auto_click_enabled:
+            regions.append(self.state.click_region)
+        for window in (self, *(p.window for p in (self.overlay, self.live_hud) if p)):
+            if not window.winfo_viewable():
+                continue
+            x, y = window.winfo_rootx(), window.winfo_rooty()
+            right, bottom = x + window.winfo_width(), y + window.winfo_height()
+            if any(r and x < r[2] and right > r[0] and y < r[3] and bottom > r[1] for r in regions):
+                return True
+        return False
 
     def show_live_hud(self, corner=None):
         """Sembunyikan jendela utama dan tampilkan panel kecil di atas chart."""
@@ -1456,23 +1425,13 @@ class CandleLabApp(tk.Tk):
             bool(self.exclude_forming_var.get()),
         )
 
-    def _round_inputs(self):
-        """Candle historis + prediksi untuk candle yang sedang berjalan.
-
-        Candle terakhir dianggap masih terbentuk, jadi tidak dipakai sebagai
-        dasar tebakan dan tidak ikut membentuk pola.
-        """
-        candles = self.live_candles if self.live_active else self._chart_candles()
-        history = list(candles[:-1]) if candles else []
-        prediction = CandleModel.predict(history, self._order(), self._window())
-        return history, prediction
-
     def _advance_round(self, candles):
         """Kunci atau nilai satu putaran tebak otomatis."""
         history = list(candles[:-1]) if candles else []
         previous = self.locked_prediction.predicted_direction if self.locked_prediction else DOJI
-        prediction = range_reversion(history, previous)
-        benchmark = CandleModel.predict(history, self._order(), self._window())
+        inputs = history if self.exclude_forming_var.get() else candles
+        prediction = range_reversion(inputs, previous)
+        benchmark = CandleModel.predict(inputs, self._order(), self._window())
         if self.live_strategy == "Estimasi probabilistik":
             prediction, benchmark = benchmark, prediction
         prior_benchmark = getattr(self, "_benchmark_direction", DOJI)
