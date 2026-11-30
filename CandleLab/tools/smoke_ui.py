@@ -68,16 +68,9 @@ with tempfile.TemporaryDirectory() as directory:
         app._process_live_result(MonitorEvent(99, result=result, elapsed=0.01))
         app.update()
         assert len(app._chart_candles()) == 24
+        assert len(app._source_candles()) == 24
+        app.exclude_forming_var.set(True)
         assert len(app._source_candles()) == 23  # candle forming dikecualikan
-
-        # Jendela harus benar-benar tidak terlihat selama penangkapan live,
-        # kalau tidak CandleLab akan membaca grafiknya sendiri.
-        app._hide_for_capture()
-        assert app.live_hidden, "jendela belum ditandai tersembunyi"
-        assert float(app.attributes("-alpha")) < 0.01
-        app._show_after_capture()
-        assert not app.live_hidden
-        assert float(app.attributes("-alpha")) > 0.99
 
         # HUD live: jendela utama hilang, panel kecil tampil dan bisa digeser.
         app.screen_region = (100, 250, 1430, 800)
@@ -97,11 +90,10 @@ with tempfile.TemporaryDirectory() as directory:
         assert (hud.winfo_x(), hud.winfo_y()) != before, "HUD tidak berpindah sudut"
 
         # Siklus tangkapan: HUD hilang sebentar, jendela PENUH tidak boleh muncul.
-        app._hide_for_capture()
-        assert float(hud.attributes("-alpha")) < 0.01, "HUD tidak ikut disembunyikan"
-        app._show_after_capture()
-        app.update()
-        assert float(hud.attributes("-alpha")) > 0.99, "HUD tidak dipulihkan"
+        app.screen_region = (hud.winfo_rootx(), hud.winfo_rooty(),
+                             hud.winfo_rootx()+20, hud.winfo_rooty()+20)
+        assert app._capture_obstructed()
+        assert float(hud.attributes("-alpha")) > 0.5
         assert app.wm_state() == "withdrawn", "jendela penuh muncul lagi saat HUD aktif"
 
         app.expand_from_hud()
@@ -145,12 +137,10 @@ with tempfile.TemporaryDirectory() as directory:
         app.update()
         assert (badge.winfo_x(), badge.winfo_y()) != before, "badge tidak berpindah"
 
-        # Badge harus hilang saat piksel diambil, lalu kembali.
-        app._hide_for_capture()
-        assert float(badge.attributes("-alpha")) < 0.01, "badge ikut terpotret"
-        app._show_after_capture()
-        app.update()
-        assert float(badge.attributes("-alpha")) > 0.5, "badge tidak dipulihkan"
+        app.screen_region = (badge.winfo_rootx(), badge.winfo_rooty(),
+                             badge.winfo_rootx()+20, badge.winfo_rooty()+20)
+        assert app._capture_obstructed()
+        assert float(badge.attributes("-alpha")) > 0.5
         assert app.wm_state() == "withdrawn", "jendela penuh muncul saat overlay aktif"
 
         # Jendela log harus bisa dibuka tanpa galat. Tutup hanya jendela itu:

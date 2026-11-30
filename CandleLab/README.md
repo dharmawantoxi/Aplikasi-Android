@@ -105,7 +105,7 @@ Ini mode yang disarankan bila Anda ingin **IQ Option tetap menjadi layar utama**
    Badge selalu di atas jendela lain, **bisa diseret**, dan **klik kanan** untuk berpindah sudut. CandleLab memilih sudut yang tidak menutupi area chart.
 5. Klik **⚙** atau dobel-klik badge untuk membuka jendela penuh (live tetap berjalan). Klik **✕** untuk berhenti.
 
-Ukuran badge mengikuti isinya, jadi teks tidak pernah terpotong, dan posisinya selalu dijepit agar tetap utuh di dalam layar. Badge disembunyikan sesaat setiap kali piksel dibaca, sehingga tidak pernah ikut terpotret. ### Tebak otomatis per candle (mode live)
+Ukuran badge mengikuti isinya, jadi teks tidak pernah terpotong, dan posisinya selalu dijepit agar tetap utuh di dalam layar. Badge tetap terlihat saat pembacaan. ### Tebak otomatis per candle (mode live)
 
 Saat live berjalan, CandleLab menebak **candle yang sedang berjalan** lalu membiarkan candle itu sendiri yang menilai hasilnya:
 
@@ -135,11 +135,11 @@ Model mulai bekerja dari **5 candle** (5 non-doji). Bila candle non-doji kurang 
    - CandleLab otomatis memilih sudut yang tidak menutupi area chart yang Anda pilih.
    - **Buka jendela** (atau `F10`) mengembalikan tampilan penuh; live tetap berjalan.
    - **✕** atau **Stop live** menghentikan pemantauan dan memunculkan jendela penuh.
-   - Panel juga disembunyikan sesaat (± 0,1 detik) setiap kali piksel diambil, jadi tidak pernah ikut terbaca. Ini wajib: bila jendela menutupi area chart, aplikasi akan membaca grafiknya sendiri dan menghasilkan "candle" palsu berupa potongan kecil. Jika area yang dipilih tetap tertutup jendela, CandleLab menampilkan peringatan saat live dimulai — geser jendela lalu pilih area baru dengan `Ctrl+F9`.
+   - Panel tidak berkedip. Jika menutupi area baca, geser keluar area agar pembacaan berlanjut otomatis.
 4. **Ctrl+F9** memilih area baru; **F9** atau **Stop live** menghentikan monitor.
 
    Aplikasi memperingatkan bila objek yang terbaca terlalu kecil untuk sebuah candle (mis. potongan ikon atau teks). Itu tanda area tangkapan salah atau tertutup — perbaiki area, jangan melanjutkan dengan data tersebut.
-5. Opsi **Abaikan candle paling kanan** aktif secara default. Candle yang masih terbentuk tetap tampil pada grafik tetapi tidak ikut prediksi. Ketika candle baru muncul dan urutan stabil, candle yang sudah selesai otomatis dihitung.
+5. Candle berjalan ikut dihitung secara default. Centang **Abaikan candle paling kanan** jika hanya ingin memakai candle tertutup. Arah dikunci sekali saat pergantian candle terkonfirmasi; hasil warna hanya dinilai setelah tutup.
 6. Untuk eksperimen, klik **Kunci prediksi live & berhenti**. Snapshot yang sedang dihitung disimpan, monitor berhenti, dan prediksi dikunci. Jika live dihentikan tanpa dikunci, data set lama tidak berubah.
 
 Acuan akhir menit harus stabil dalam dua pembacaan. Pada awal menit baru, bacaan pertama yang menunjukkan pergeseran satu candle langsung diterima; ini lebih cepat tetapi lebih peka terhadap salah baca sesaat. Selama live, jangan menutupi chart dengan jendela lain atau mengubah zoom/warna. Indikator konsistensi dan waktu pembacaan terakhir tampil pada status bar.
@@ -262,7 +262,7 @@ Hasil hanya layak dipakai bila **dua syarat terpenuhi bersama**: nilai-p < 0,05 
 
 Satu hipotesis juga diverifikasi agar tidak menipu: efek jam sempat terlihat 60,4% pada data acak murni karena frekuensi dasarnya dihitung dari seluruh data (termasuk masa depan). Setelah dibuat walk-forward, hasilnya 51,7% dan tidak signifikan.
 
-**Strategi arah LIVE (TF 1 menit):** strategi Pantulan rentang 4 membandingkan close terakhir dengan titik tengah antara low terendah dan high tertinggi dari empat candle tertutup. Separuh bawah → Higher, separuh atas → Lower, tepat di tengah → pertahankan arah sebelumnya (tanpa arah awal: tunggu). Warna candle berjalan tidak dipakai. Ini aturan arah, bukan persentase peluang. Setelah putaran dinilai, log membandingkan hasil warna dengan model probabilitas lama tanpa membuka posisi kedua. Backtest model probabilitas di luar live tidak mengukur strategi ini.
+**Strategi arah LIVE (TF 1 menit):** strategi Pantulan rentang 4 membandingkan close terakhir dengan titik tengah antara low terendah dan high tertinggi dari empat candle masukan. Separuh bawah → Higher, separuh atas → Lower, tepat di tengah → pertahankan arah sebelumnya (tanpa arah awal: tunggu). Ini aturan arah, bukan persentase peluang. Setelah putaran dinilai, log membandingkan hasil warna dengan model probabilitas lama tanpa membuka posisi kedua. Backtest model probabilitas di luar live tidak mengukur strategi ini.
 
 Dalam mode live, CandleLab juga mencocokkan posisi horizontal dan tinggi body candle tertutup. Ini membantu mengenali satu batang baru walau urutan warna sama. Grid yang diam tanpa bukti pergeseran tidak cukup. Log aba-aba menyebut `posisi batang` atau `urutan warna`.
 
@@ -270,4 +270,4 @@ Dalam mode live, CandleLab juga mencocokkan posisi horizontal dan tinggi body ca
 
 **Hasil broker saat live (eksperimental, tema putih):** biarkan Trading History terbuka sebelum memilih area chart dan tombol. Di Data → Kalibrasi Trading History, pilih tepat dua baris terbaru, lebar penuh, tanpa judul. Gunakan hanya satu aset dan jangan membuka posisi lain atau menggulir panel. Jam baris pertama lama harus berpindah ke baris kedua, panah arah harus cocok dan nominal hasil harus berwarna merah bertanda minus atau hijau bertanda plus. Dua pembacaan stabil diperlukan. Hasil yang cocok dengan satu klik otomatis dalam 120 detik masuk COPY LOG dan skor sesi. $0, panel tertutup, jam identik atau hasil ambigu tidak dapat diandalkan untuk penilaian otomatis. Jangan menganggap hasil kosong sebagai kemenangan. Tidak ada screenshot yang disimpan. Ini pencocokan visual, bukan konfirmasi ID transaksi; strategi tidak dibalik otomatis.
 
-**Live (panel)** menggunakan Estimasi probabilistik dengan panjang pola dan jendela data pilihan pada candle tertutup yang terlihat (minimal lima non-doji, ditambah candle berjalan). Saat pergantian menit terkonfirmasi, arah dikunci: P(hijau) > 50% → Higher, < 50% → Lower; seimbang atau data kurang → tanpa klik. Aktifkan ⚡ pada panel untuk auto-click demo Windows setelah kalibrasi. **Live di atas chart** tetap memakai Pantulan rentang 4. Persentase panel mengukur estimasi warna, bukan peluang posisi broker menang.
+**Live (panel)** menggunakan Estimasi probabilistik dengan panjang pola dan jendela data pilihan pada candle yang terlihat (minimal lima non-doji). Saat pergantian menit terkonfirmasi, arah dikunci: P(hijau) > 50% → Higher, < 50% → Lower; seimbang atau data kurang → tanpa klik. Aktifkan ⚡ pada panel untuk auto-click demo Windows setelah kalibrasi. **Live di atas chart** tetap memakai Pantulan rentang 4. Persentase panel mengukur estimasi warna, bukan peluang posisi broker menang.
