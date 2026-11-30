@@ -574,6 +574,21 @@ class CandleLabApp(tk.Tk):
             return self.live_hud.window
         return self
 
+    def calibrate_timer(self):
+        if self.live_active:
+            messagebox.showinfo("Timer broker", "Hentikan live sebelum kalibrasi.", parent=self)
+            return
+        if not messagebox.askokcancel("Timer broker", "Pilih hanya angka MM:SS pada PURCHASE TIME, bukan jam Expiration.", parent=self):
+            return
+        captured = select_and_capture(self)
+        if captured:
+            image, box = captured
+            if image.width > 500 or image.height > 160:
+                messagebox.showwarning("Timer broker", "Area terlalu besar. Pilih angka saja.", parent=self)
+                return
+            self.state.timer_region = box
+            self._save()
+
     def calibrate_history(self):
         if self.live_active:
             messagebox.showinfo("Trading History", "Hentikan live sebelum kalibrasi.", parent=self)
@@ -936,6 +951,7 @@ class CandleLabApp(tk.Tk):
         titles.pack(side="left", fill="x", expand=True)
         actions = tk.Frame(heading, bg=BG)
         actions.pack(side="right", padx=(15, 0))
+        button(page, "Kalibrasi timer broker", self.calibrate_timer, "secondary").pack(anchor="w")
         button(page, "Kalibrasi Trading History", self.calibrate_history, "secondary").pack(anchor="w")
         button(actions, "Kalibrasi tombol broker", self.calibrate_click_region, "secondary").pack(side="left")
         button(actions, "Baca layar", self.read_screen, "secondary").pack(side="left", padx=3)
@@ -1142,6 +1158,7 @@ class CandleLabApp(tk.Tk):
         self.live_events = queue.Queue(maxsize=3)
         self.live_monitor = LiveScreenMonitor(
             self.live_events, self.screen_region, self.live_generation, interval=2.0,
+            timer_region=None if overlay else self.state.timer_region,
         )
         covered = self.live_window_overlaps_region()
         # Wilayah ini bisa tertutup badge sendiri saat mode overlay; masalah
@@ -1245,6 +1262,10 @@ class CandleLabApp(tk.Tk):
                 continue
             if event.ready:
                 ready = True
+            elif event.timer:
+                if self.live_hud is not None:
+                    stamp = datetime.fromtimestamp(event.captured).strftime("%H:%M:%S")
+                    self.live_hud.timer.configure(text=f"Timer broker: {event.timer} • sampel {stamp}")
             elif event.error:
                 error = event.error
             else:
@@ -1282,6 +1303,8 @@ class CandleLabApp(tk.Tk):
 
     def _capture_obstructed(self):
         regions = [("chart", self.screen_region), ("Trading History", self.state.history_region)]
+        if self.live_strategy == "Estimasi probabilistik":
+            regions.append(("timer broker", self.state.timer_region))
         if self.auto_click_enabled:
             regions.append(("tombol broker", self.state.click_region))
         for window in (self, *(p.window for p in (self.overlay, self.live_hud) if p)):
@@ -1501,6 +1524,9 @@ class CandleLabApp(tk.Tk):
             self._advance_round(result.candles)
             arah = {1: "Higher", -1: "Lower"}.get(self.locked_prediction.predicted_direction)
             detail = arah or self.locked_prediction.reason
+            if arah and self.live_strategy == "Estimasi probabilistik":
+                p = self.locked_prediction.green_probability
+                detail += f" • estimasi {format_percent(p if self.locked_prediction.predicted_direction == 1 else 1-p, 1)}"
             self._log(INFO, f"Aba-aba 1m • {datetime.fromtimestamp(captured):%H:%M:%S}"
                             f" • {detail} • {'posisi batang' if self.minute_gate.used_geometry else 'urutan warna'}")
             if arah:
