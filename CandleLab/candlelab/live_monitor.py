@@ -16,7 +16,7 @@ import threading
 import time
 from typing import Callable, Optional
 
-from .broker_timer import find_timer, read_timer, timer_engine
+from .broker_timer import candle_timer_area, read_inline, find_timer, read_timer, timer_engine
 from .screen_capture import capture_region
 from .vision import VisionResult, detect_candles
 
@@ -52,7 +52,7 @@ class LiveScreenMonitor:
         if interval < 0.5:
             raise ValueError("Interval live minimal 0,5 detik.")
         self.timer_region = timer_region
-        self.timer_search = timer_search if not timer_region else None
+        self.timer_search = timer_search
         self.next_search = 0.0
         self.located = None
         self.timer_thread = None
@@ -110,27 +110,35 @@ class LiveScreenMonitor:
                 return not self.stop_event.is_set()
         return False
 
-    def _timer_sample(self):
+    def _timer_sample(self, area=None):
         stamp = time.time()
         try:
             region = self.timer_region or self.located
             value = "PURCHASE TIME belum ditemukan"
-            if not region and self.timer_search:
+            if region:
+                value = read_timer(self.capture_fn(region))
+                if not value[:1].isdigit():
+                    region = self.located = None
+            if not region and area:
+                exe = timer_engine()
+                if exe:
+                    stamp = time.time()
+                    value, _ = read_inline(self.capture_fn(area), exe, area)
+                    value = value or "tidak terbaca di candle"
+                else:
+                    value = "Tesseract belum terpasang"
+            if not region and not value[:1].isdigit() and self.timer_search and time.monotonic() >= self.next_search:
                 self.next_search = time.monotonic() + 12
                 exe = timer_engine()
                 if exe:
-                    image = self.capture_fn(self.timer_search)
-                    box = find_timer(image, exe)
+                    box = find_timer(self.capture_fn(self.timer_search), exe)
                     if box:
-                        x, y = self.timer_search[:2]
-                        self.located = region = (box[0]+x, box[1]+y, box[2]+x, box[3]+y)
+                        x,y = self.timer_search[:2]
+                        self.located = (box[0]+x,box[1]+y,box[2]+x,box[3]+y)
+                        stamp = time.time()
+                        value = read_timer(self.capture_fn(self.located))
                 else:
                     value = "Tesseract belum terpasang"
-            if region:
-                stamp = time.time()
-                value = read_timer(self.capture_fn(region))
-                if self.timer_search and not value[:1].isdigit():
-                    self.located = None
         except Exception:
             self.located = None
             value = "tidak terbaca"
@@ -147,12 +155,15 @@ class LiveScreenMonitor:
                 break
             try:
                 captured = time.time()
-                if ((self.timer_region or self.located or (self.timer_search and time.monotonic() >= self.next_search))
-                        and not (self.timer_thread and self.timer_thread.is_alive())):
-                    self.timer_thread = threading.Thread(target=self._timer_sample, daemon=True)
-                    self.timer_thread.start()
                 image = self.capture_fn(self.region)
                 result = self.detect_fn(image)
+                if (self.timer_region or self.timer_search) and not (self.timer_thread and self.timer_thread.is_alive()):
+                    area = None
+                    if self.timer_search:
+                        scale = (image.width/result.annotated_image.width, image.height/result.annotated_image.height)
+                        area = candle_timer_area(result.detections, self.region[:2], scale, self.timer_search)
+                    self.timer_thread = threading.Thread(target=self._timer_sample, args=(area,), daemon=True)
+                    self.timer_thread.start()
                 elapsed = time.monotonic() - started
                 self._emit(MonitorEvent(self.generation, result=result, elapsed=elapsed, captured=captured))
             except Exception as exc:

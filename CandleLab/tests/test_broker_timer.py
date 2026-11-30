@@ -26,3 +26,11 @@ class TimerTests(unittest.TestCase):
         self.assertEqual(timer_engine(), str(BUNDLED / 'tesseract.exe'))
         self.assertEqual(read_timer(image), '00:48')
         self.assertIn('00:48', screen_words(image, timer_engine()))
+
+    def test_inline_timer_without_purchase_label(self):
+        from candlelab.broker_timer import inline_timer
+        area = (500, 200, 620, 242)
+        header = 'left\ttop\twidth\theight\ttext\n'
+        rows = '30\t18\t63\t27\t00:18\n0\t0\t60\t30\t14:54\n'
+        self.assertEqual(inline_timer(header+rows, area, 3), ('00:18',(506,201,536,221)))
+        self.assertEqual(inline_timer(header+rows+rows, area, 3), (None,None))

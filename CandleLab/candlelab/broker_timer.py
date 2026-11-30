@@ -90,3 +90,42 @@ def screen_words(image, exe):
 
 def find_timer(image, exe):
     return locate_timer(screen_words(image, exe), image.size)
+
+
+def candle_timer_area(bars, origin, scale, bounds):
+    """Area kecil di dekat close batang terbaru; bukan jam pada sumbu chart."""
+    if len(bars) < 2:
+        return None
+    sx, sy = scale
+    bar = bars[-1]
+    x, top, right, bottom = bar.body_box
+    center = (x+right)/2
+    prev = bars[-2].body_box
+    pitch = (center-(prev[0]+prev[2])/2)*sx
+    if not 5 <= pitch <= 300:
+        return None
+    cx = origin[0]+center*sx
+    cy = origin[1]+(bottom if bar.direction < 0 else top)*sy
+    margin = max(13, min(48, pitch*.65))
+    box = (max(bounds[0], int(cx-pitch*.5)), max(bounds[1], int(cy-margin)),
+           min(bounds[2], int(cx+pitch*3.3)), min(bounds[3], int(cy+margin+1)))
+    return box if box[2]-box[0]>=20 and box[3]-box[1]>=20 else None
+
+
+def inline_timer(tsv, area, zoom=1):
+    """Terima satu token countdown TF 1m di area candle saja."""
+    x,y,r,b = area
+    hits = []
+    for row in csv.DictReader(io.StringIO(tsv), delimiter='\t', quoting=csv.QUOTE_NONE):
+        value = (row.get('text') or '').strip()
+        if not re.fullmatch(r'00:[0-5][0-9]|01:00', value):
+            continue
+        u,v,w,h = (int(row[k])/zoom for k in ('left','top','width','height'))
+        if 0 <= u and u+w <= r-x and 0 <= v and v+h <= b-y:
+            hits.append((value,(int(x+u)-4,int(y+v)-5,int(x+u+w)+5,int(y+v+h)+6)))
+    return hits[0] if len(hits)==1 else (None,None)
+
+
+def read_inline(image, exe, area):
+    gray = ImageOps.autocontrast(image.convert('L')).resize((image.width*3,image.height*3))
+    return inline_timer(screen_words(gray, exe), area, 3)
