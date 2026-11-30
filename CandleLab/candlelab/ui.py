@@ -1159,6 +1159,7 @@ class CandleLabApp(tk.Tk):
         self.live_monitor = LiveScreenMonitor(
             self.live_events, self.screen_region, self.live_generation, interval=2.0,
             timer_region=None if overlay else self.state.timer_region,
+            timer_search=None if overlay else (0, 0, self.winfo_screenwidth(), self.winfo_screenheight()),
         )
         covered = self.live_window_overlaps_region()
         # Wilayah ini bisa tertutup badge sendiri saat mode overlay; masalah
