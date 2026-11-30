@@ -23,3 +23,13 @@ class ScanTests(unittest.TestCase):
         data = "left\ttop\twidth\theight\ttext\n20\t10\t60\t12\tTrading\n86\t10\t40\t12\tHistory\n20\t80\t40\t14\t19:43\n20\t164\t40\t14\t19:40\n230\t80\t65\t14\t$30\n"
         region = history_box(data, (1000, 600))
         self.assertEqual(region[3] - region[1], 168)
+
+    def test_irregular_edge_does_not_discard_regular_price_bars(self):
+        im = Image.new('RGB', (900, 500), 'white')
+        draw = ImageDraw.Draw(im)
+        for i, x in enumerate([200, 250, 300, 350, 400, 450, 514]):
+            draw.rectangle((x, 155+i*4, x+20, 220+i*4), fill='green' if i%2 else 'red')
+        box = scan(im)['Chart']
+        self.assertIsNotNone(box)
+        self.assertLessEqual(box[0], 200)
+        self.assertGreaterEqual(box[2], 470)

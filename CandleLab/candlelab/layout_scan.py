@@ -88,28 +88,45 @@ def scan(image, tsv=""):
     right = click[0] if click else w
     chart = None
     if right - left >= 100:
-        top = h // 12
-        view = image.crop((left, top, right, h - h // 20))
-        result = detect_candles(view)
-        bars = result.detections[-10:]
-        if len(bars) >= 5:
+        # Whole-pane OCR text, toolbars and coloured volume blocks can dominate
+        # the width histogram. Retry inside the price pane before giving up.
+        span = right - left
+        for x1, y1, x2, y2 in (
+            (left, h//12, right, h-h//20),
+            (left+span//20, h//5, right-span//20, h*4//5),
+            (left+span//12, h//4, right-span//6, h*3//4),
+            (left+span//4, h//5, right-span//12, h*4//5),
+        ):
+            view = image.crop((x1, y1, x2, y2))
+            result = detect_candles(view)
             sx = view.width / result.annotated_image.width
             sy = view.height / result.annotated_image.height
-            centers = [(d.box[0] + d.box[2]) * sx / 2 for d in bars]
-            gaps = [b - a for a, b in zip(centers, centers[1:])]
-            pitch = median(gaps)
-            if pitch >= 5 and all(abs(g - pitch) <= pitch * 0.2 for g in gaps):
-                y1, y2 = (
-                    min(d.box[1] for d in bars) * sy,
-                    max(d.box[3] for d in bars) * sy,
-                )
-                pad = max(45, (y2 - y1) * 0.55)
-                chart = (
-                    max(left, int(left + centers[0] - pitch * 0.65)),
-                    max(top, int(top + y1 - pad)),
-                    min(right, int(left + centers[-1] + pitch * 1.5)),
-                    min(h, int(top + y2 + pad)),
-                )
+            # An irregular gap at one edge need not invalidate the entire row.
+            # Only consider consecutive detections; never invent missing bars.
+            bars = result.detections
+            for length in range(min(10, len(bars)), 4, -1):
+                for end in range(len(bars), length-1, -1):
+                    run = bars[end-length:end]
+                    centers = [(d.box[0]+d.box[2])*sx/2 for d in run]
+                    gaps = [b-a for a,b in zip(centers, centers[1:])]
+                    pitch = median(gaps)
+                    if pitch < 6 or any(abs(g-pitch)>pitch*.2 for g in gaps):
+                        continue
+                    widths = [d.body_box[2]-d.body_box[0]+1 for d in run]
+                    if median(widths)*sx < 4 or max(widths)>min(widths)*1.6:
+                        continue
+                    if max(d.box[3]-d.box[1] for d in run)*sy < 12:
+                        continue
+                    low = y1 + min(d.box[1] for d in run)*sy
+                    high = y1 + max(d.box[3] for d in run)*sy
+                    pad = max(45,(high-low)*.55)
+                    chart = (max(left,int(x1+centers[0]-pitch*.65)), max(h//12,int(low-pad)),
+                             min(right,int(x1+centers[-1]+pitch*1.5)), min(h,int(high+pad)))
+                    break
+                if chart:
+                    break
+            if chart:
+                break
     return {
         "Chart": chart,
         "Higher/Lower": click,
