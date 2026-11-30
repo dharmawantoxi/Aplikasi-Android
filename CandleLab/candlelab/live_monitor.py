@@ -16,7 +16,7 @@ import threading
 import time
 from typing import Callable, Optional
 
-from .broker_timer import read_timer
+from .broker_timer import find_timer, read_timer, timer_engine
 from .screen_capture import capture_region
 from .vision import VisionResult, detect_candles
 
@@ -47,11 +47,14 @@ class LiveScreenMonitor:
         capture_fn: Callable = capture_region,
         detect_fn: Callable = detect_candles,
         capture_delay: float = CAPTURE_DELAY,
-        timer_region=None,
+        timer_region=None, timer_search=None,
     ):
         if interval < 0.5:
             raise ValueError("Interval live minimal 0,5 detik.")
         self.timer_region = timer_region
+        self.timer_search = timer_search if not timer_region else None
+        self.next_search = 0.0
+        self.located = None
         self.timer_thread = None
         self.events = events
         self.region = region
@@ -110,8 +113,26 @@ class LiveScreenMonitor:
     def _timer_sample(self):
         stamp = time.time()
         try:
-            value = read_timer(self.capture_fn(self.timer_region))
+            region = self.timer_region or self.located
+            value = "PURCHASE TIME belum ditemukan"
+            if not region and self.timer_search:
+                self.next_search = time.monotonic() + 12
+                exe = timer_engine()
+                if exe:
+                    image = self.capture_fn(self.timer_search)
+                    box = find_timer(image, exe)
+                    if box:
+                        x, y = self.timer_search[:2]
+                        self.located = region = (box[0]+x, box[1]+y, box[2]+x, box[3]+y)
+                else:
+                    value = "Tesseract belum terpasang"
+            if region:
+                stamp = time.time()
+                value = read_timer(self.capture_fn(region))
+                if self.timer_search and not value[:1].isdigit():
+                    self.located = None
         except Exception:
+            self.located = None
             value = "tidak terbaca"
         if not self.stop_event.is_set():
             self._emit(MonitorEvent(self.generation, captured=stamp, timer=value))
@@ -126,7 +147,8 @@ class LiveScreenMonitor:
                 break
             try:
                 captured = time.time()
-                if self.timer_region and not (self.timer_thread and self.timer_thread.is_alive()):
+                if ((self.timer_region or self.located or (self.timer_search and time.monotonic() >= self.next_search))
+                        and not (self.timer_thread and self.timer_thread.is_alive())):
                     self.timer_thread = threading.Thread(target=self._timer_sample, daemon=True)
                     self.timer_thread.start()
                 image = self.capture_fn(self.region)
