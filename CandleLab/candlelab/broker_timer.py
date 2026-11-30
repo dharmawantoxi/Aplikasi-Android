@@ -66,11 +66,15 @@ def locate_timer(tsv, size):
     return hits.pop() if len(hits) == 1 else None
 
 
-def find_timer(image, exe):
+def screen_words(image, exe):
     data = io.BytesIO()
     image.save(data, 'PNG')
     result = subprocess.run([exe, 'stdin', 'stdout', '--psm', '11', 'tsv'], input=data.getvalue(),
                             capture_output=True, timeout=8, creationflags=getattr(subprocess, 'CREATE_NO_WINDOW', 0))
     if result.returncode:
         raise ValueError('OCR gagal')
-    return locate_timer(result.stdout.decode(errors='replace'), image.size)
+    return result.stdout.decode(errors="replace")
+
+
+def find_timer(image, exe):
+    return locate_timer(screen_words(image, exe), image.size)

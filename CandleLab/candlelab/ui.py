@@ -574,6 +574,61 @@ class CandleLabApp(tk.Tk):
             return self.live_hud.window
         return self
 
+    def scan_layout(self):
+        if self.live_active:
+            messagebox.showinfo("Deteksi area", "Hentikan live sebelum memindai ulang.", parent=self)
+            return False
+        from PIL import ImageDraw, ImageTk
+        from subprocess import TimeoutExpired
+        from .layout_scan import scan
+        from .broker_timer import timer_engine, screen_words
+        bounds = (0, 0, self.winfo_screenwidth(), self.winfo_screenheight())
+        self.withdraw()
+        self.update()
+        try:
+            image = capture_after_overlay_closed(bounds)
+            exe = timer_engine()
+            try:
+                words = screen_words(image, exe) if exe else ""
+            except (OSError, TimeoutExpired, ValueError):
+                words = ""
+            regions = scan(image, words)
+        except (OSError, RuntimeError, ValueError) as exc:
+            self.deiconify()
+            messagebox.showerror("Deteksi area gagal", str(exc), parent=self)
+            return False
+        finally:
+            self.deiconify()
+        draw = ImageDraw.Draw(image)
+        for label, rect in regions.items():
+            if rect:
+                draw.rectangle(rect, outline="blue", width=4)
+                draw.text(rect[:2], label, fill="white", stroke_width=2, stroke_fill="blue")
+        image.thumbnail((880, 440))
+        win = tk.Toplevel(self)
+        win.title("Periksa area broker • monitor utama")
+        photo = ImageTk.PhotoImage(image)
+        tk.Label(win, image=photo).pack()
+        missing = ", ".join(k for k,v in regions.items() if not v)
+        ttk.Label(win, text="Tidak ditemukan: " + (missing or "—")).pack()
+        accepted = []
+        def accept():
+            accepted.append(True)
+            win.destroy()
+        ttk.Button(win, text="Gunakan area yang benar", command=accept,
+                   state="normal" if regions["Chart"] else "disabled").pack(side="left")
+        ttk.Button(win, text="Batal", command=win.destroy).pack(side="right")
+        win.transient(self)
+        win.grab_set()
+        self.wait_window(win)
+        if not accepted:
+            return False
+        self.state.screen_region = self.screen_region = regions["Chart"]
+        self.state.click_region = regions["Higher/Lower"]
+        self.state.history_region = regions["Trading History"]
+        self.state.timer_region = regions["PURCHASE TIME"]
+        return self._save()
+
     def calibrate_timer(self):
         if self.live_active:
             messagebox.showinfo("Timer broker", "Hentikan live sebelum kalibrasi.", parent=self)
@@ -951,6 +1006,7 @@ class CandleLabApp(tk.Tk):
         titles.pack(side="left", fill="x", expand=True)
         actions = tk.Frame(heading, bg=BG)
         actions.pack(side="right", padx=(15, 0))
+        button(page, "Deteksi semua area otomatis", self.scan_layout, "secondary").pack(anchor="w")
         button(page, "Kalibrasi timer broker", self.calibrate_timer, "secondary").pack(anchor="w")
         button(page, "Kalibrasi Trading History", self.calibrate_history, "secondary").pack(anchor="w")
         button(actions, "Kalibrasi tombol broker", self.calibrate_click_region, "secondary").pack(side="left")
@@ -1125,19 +1181,12 @@ class CandleLabApp(tk.Tk):
         try:
             self.configure(cursor="watch")
             if select_new or not self.screen_region:
-                captured = select_and_capture(self)
-                if captured is None:
+                if not self.scan_layout():
                     return
-                image, box = captured
-            else:
-                box = self.screen_region
-                self.withdraw()
-                self.update()
-                try:
-                    image = capture_after_overlay_closed(box)
-                finally:
-                    self.deiconify()
-                    self.update()
+            box = self.screen_region
+            self.withdraw()
+            self.update()
+            image = capture_after_overlay_closed(box)
             initial = detect_candles(image)
             self.screen_region = box
             self.state.screen_region = box
