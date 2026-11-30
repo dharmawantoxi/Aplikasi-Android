@@ -4,9 +4,10 @@ import csv
 import io
 import re
 from statistics import median
+from subprocess import TimeoutExpired
 
 from .auto_click import find_buttons
-from .broker_timer import locate_timer
+from .broker_timer import locate_timer, candle_timer_area, read_inline
 from .vision import detect_candles
 
 
@@ -59,7 +60,7 @@ def history_box(tsv, size):
     )
 
 
-def scan(image, tsv=""):
+def scan(image, tsv="", exe=None):
     w, h = image.size
     history = history_box(tsv, image.size) if tsv else None
     timer = locate_timer(tsv, image.size) if tsv else None
@@ -122,6 +123,13 @@ def scan(image, tsv=""):
                     pad = max(45,(high-low)*.55)
                     chart = (max(left,int(x1+centers[0]-pitch*.65)), max(h//12,int(low-pad)),
                              min(right,int(x1+centers[-1]+pitch*1.5)), min(h,int(high+pad)))
+                    if not timer and exe:
+                        area = candle_timer_area(run, (x1,y1), (sx,sy), (left,h//12,right,h-h//20))
+                        if area:
+                            try:
+                                _, timer = read_inline(image.crop(area), exe, area)
+                            except (ValueError, OSError, TimeoutExpired):
+                                pass
                     break
                 if chart:
                     break

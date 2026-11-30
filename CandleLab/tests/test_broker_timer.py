@@ -26,3 +26,21 @@ class TimerTests(unittest.TestCase):
         self.assertEqual(timer_engine(), str(BUNDLED / 'tesseract.exe'))
         self.assertEqual(read_timer(image), '00:48')
         self.assertIn('00:48', screen_words(image, timer_engine()))
+
+    def test_inline_timer_without_purchase_label(self):
+        from candlelab.broker_timer import inline_timer
+        area = (500, 200, 620, 242)
+        header = 'left\ttop\twidth\theight\ttext\n'
+        rows = '30\t18\t63\t27\t00:18\n0\t0\t60\t30\t14:54\n'
+        self.assertEqual(inline_timer(header+rows, area, 3), ('00:18',(506,201,536,221)))
+        self.assertEqual(inline_timer(header+rows+rows, area, 3), (None,None))
+
+    def test_search_area_moves_with_live_close(self):
+        from types import SimpleNamespace
+        from candlelab.broker_timer import candle_timer_area
+        def area(y):
+            bars = [SimpleNamespace(body_box=(x, y, x+8, y+15), direction=1) for x in (25,45)]
+            return candle_timer_area(bars, (100,200), (1,1), (0,0,900,700))
+        first, second = area(20), area(65)
+        self.assertEqual(second[1]-first[1], 45)
+        self.assertEqual(first[0], second[0])

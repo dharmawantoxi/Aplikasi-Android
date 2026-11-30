@@ -592,7 +592,7 @@ class CandleLabApp(tk.Tk):
                 words = screen_words(image, exe) if exe else ""
             except (OSError, TimeoutExpired, ValueError):
                 words = ""
-            regions = scan(image, words)
+            regions = scan(image, words, exe)
         except (OSError, RuntimeError, ValueError) as exc:
             self.deiconify()
             messagebox.showerror("Deteksi area gagal", str(exc), parent=self)
