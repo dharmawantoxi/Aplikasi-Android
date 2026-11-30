@@ -617,16 +617,57 @@ class CandleLabApp(tk.Tk):
             win.destroy()
         ttk.Button(win, text="Gunakan area yang benar", command=accept,
                    state="normal" if regions["Chart"] else "disabled").pack(side="left")
+        def manual():
+            accepted.append("manual")
+            win.destroy()
+        ttk.Button(win, text="Kalibrasi chart saja…", command=manual).pack(side="left")
         ttk.Button(win, text="Batal", command=win.destroy).pack(side="right")
         win.transient(self)
         win.grab_set()
         self.wait_window(win)
         if not accepted:
             return False
+        if accepted == ["manual"]:
+            return self.calibrate_chart()
         self.state.screen_region = self.screen_region = regions["Chart"]
         self.state.click_region = regions["Higher/Lower"]
         self.state.history_region = regions["Trading History"]
         self.state.timer_region = regions["PURCHASE TIME"]
+        return self._save()
+
+    def calibrate_chart(self):
+        if self.live_active:
+            messagebox.showinfo("Kalibrasi chart", "Hentikan live sebelum kalibrasi.", parent=self)
+            return False
+        try:
+            captured = select_and_capture(self)
+            if not captured:
+                return False
+            image, box = captured
+            result = detect_candles(image)
+        except (RuntimeError, OSError, ValueError) as exc:
+            messagebox.showerror("Kalibrasi chart gagal", str(exc), parent=self)
+            return False
+        from PIL import ImageTk
+        preview = result.annotated_image.copy()
+        preview.thumbnail((min(800, self.winfo_screenwidth()-40), self.winfo_screenheight()//2))
+        win = tk.Toplevel(self)
+        win.title("Kalibrasi chart manual")
+        photo = ImageTk.PhotoImage(preview)
+        ttk.Label(win, image=photo).pack()
+        ttk.Label(win, text=f"{len(result.detections)} candle terbaca. Periksa tanda pada candle berjalan paling kanan.", wraplength=450).pack()
+        confirmed = []
+        def accept():
+            confirmed.append(True)
+            win.destroy()
+        ttk.Button(win, text="Simpan area chart", command=accept).pack(side="left")
+        ttk.Button(win, text="Batal", command=win.destroy).pack(side="right")
+        win.transient(self)
+        win.grab_set()
+        self.wait_window(win)
+        if not confirmed:
+            return False
+        self.state.screen_region = self.screen_region = box
         return self._save()
 
     def calibrate_timer(self):
@@ -1007,6 +1048,7 @@ class CandleLabApp(tk.Tk):
         actions = tk.Frame(heading, bg=BG)
         actions.pack(side="right", padx=(15, 0))
         button(page, "Deteksi semua area otomatis", self.scan_layout, "secondary").pack(anchor="w")
+        button(page, "Kalibrasi chart manual", self.calibrate_chart, "secondary").pack(anchor="w")
         button(page, "Kalibrasi timer broker", self.calibrate_timer, "secondary").pack(anchor="w")
         button(page, "Kalibrasi Trading History", self.calibrate_history, "secondary").pack(anchor="w")
         button(actions, "Kalibrasi tombol broker", self.calibrate_click_region, "secondary").pack(side="left")
