@@ -52,6 +52,19 @@ class VisionTests(unittest.TestCase):
                            fill=color if i % 2 else None)
         self.assertEqual(detect_candles(image).sequence, "HMHMH")
 
+    def test_short_bodies_including_forming_bar_on_five_bar_grid(self):
+        image = Image.new("RGB", (380, 200), "white")
+        draw = ImageDraw.Draw(image)
+        for i, height in enumerate((45, 50, 5, 40, 4)):
+            x = 20 + 60*i
+            draw.rectangle((x, 85, x+32, 85+height),
+                           fill="#009B2E" if i%2 == 0 else "#D74C39")
+        # Potongan label dengan lebar sama tapi di luar grid harga.
+        draw.rectangle((312, 10, 344, 15), fill="#D74C39")
+        result = detect_candles(image)
+        self.assertEqual(result.sequence, "HMHMH")
+        self.assertEqual([d.body_box[0] for d in result.detections], [20,80,140,200,260])
+
     def test_hollow_candles_are_supported(self):
         expected = [GREEN, RED] * 12
         result = detect_candles(chart(expected, hollow=True))
