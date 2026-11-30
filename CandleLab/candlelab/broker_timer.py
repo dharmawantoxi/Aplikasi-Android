@@ -15,7 +15,12 @@ def timer_text(raw):
     return text if re.fullmatch(r'[0-9]{2}:[0-5][0-9]', text) else 'tidak terbaca'
 
 
+BUNDLED = Path(__file__).resolve().with_name("ocr_win64")
+
+
 def timer_engine():
+    if os.name == "nt" and (BUNDLED / "tesseract.exe").is_file():
+        return str(BUNDLED / "tesseract.exe")
     exe = shutil.which('tesseract')
     if not exe:
         path = Path(os.environ.get('ProgramFiles', 'C:/Program Files')) / 'Tesseract-OCR/tesseract.exe'
@@ -23,6 +28,13 @@ def timer_engine():
             return None
         exe = str(path)
     return exe
+
+
+def _command(exe):
+    command = [exe, 'stdin', 'stdout']
+    if Path(exe) == BUNDLED / 'tesseract.exe':
+        command.extend(['--tessdata-dir', str(BUNDLED / 'tessdata'), '-l', 'eng'])
+    return command
 
 
 def read_timer(image):
@@ -35,7 +47,7 @@ def read_timer(image):
     gray = gray.resize((gray.width*3, gray.height*3))
     data = io.BytesIO()
     ImageOps.expand(gray, border=10, fill='white').save(data, 'PNG')
-    result = subprocess.run([exe, 'stdin', 'stdout', '--psm', '7', '-c',
+    result = subprocess.run([*_command(exe), '--psm', '7', '-c',
                              'tessedit_char_whitelist=0123456789:'], input=data.getvalue(),
                             capture_output=True, timeout=2, creationflags=getattr(subprocess, 'CREATE_NO_WINDOW', 0))
     return timer_text(result.stdout.decode(errors='replace')) if not result.returncode else 'OCR gagal'
@@ -69,7 +81,7 @@ def locate_timer(tsv, size):
 def screen_words(image, exe):
     data = io.BytesIO()
     image.save(data, 'PNG')
-    result = subprocess.run([exe, 'stdin', 'stdout', '--psm', '11', 'tsv'], input=data.getvalue(),
+    result = subprocess.run([*_command(exe), '--psm', '11', '-c', 'tessedit_create_tsv=1'], input=data.getvalue(),
                             capture_output=True, timeout=8, creationflags=getattr(subprocess, 'CREATE_NO_WINDOW', 0))
     if result.returncode:
         raise ValueError('OCR gagal')

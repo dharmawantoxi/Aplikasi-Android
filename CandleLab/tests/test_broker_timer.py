@@ -16,3 +16,13 @@ class TimerTests(unittest.TestCase):
         self.assertEqual(locate_timer(header+rows+other, (500, 300)), (70, 30, 128, 58))
         self.assertIsNone(locate_timer(header+other, (500, 300)))
         self.assertIsNone(locate_timer(header+rows+'55\t52\t45\t15\t00:55\n', (500, 300)))
+
+    @unittest.skipUnless(__import__('sys').platform == 'win32', 'mesin bawaan Windows')
+    def test_bundled_ocr_recognises_text_and_timer(self):
+        from PIL import Image, ImageDraw, ImageFont
+        from candlelab.broker_timer import BUNDLED, read_timer, screen_words, timer_engine
+        image = Image.new('RGB', (180, 60), 'white')
+        ImageDraw.Draw(image).text((8, 2), '00:48', font=ImageFont.truetype('arial.ttf', 40), fill='black')
+        self.assertEqual(timer_engine(), str(BUNDLED / 'tesseract.exe'))
+        self.assertEqual(read_timer(image), '00:48')
+        self.assertIn('00:48', screen_words(image, timer_engine()))
