@@ -33,3 +33,10 @@ class ScanTests(unittest.TestCase):
         self.assertIsNotNone(box)
         self.assertLessEqual(box[0], 200)
         self.assertGreaterEqual(box[2], 470)
+
+    def test_volume_histogram_is_not_a_chart(self):
+        im = Image.new('RGB', (900, 500), 'white')
+        draw = ImageDraw.Draw(im)
+        for i in range(8):
+            draw.rectangle((185+i*44, 340-i*6, 204+i*44, 415), fill='green' if i%2 else 'red')
+        self.assertIsNone(scan(im)['Chart'])
