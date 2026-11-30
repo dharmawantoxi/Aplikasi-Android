@@ -1,0 +1,5 @@
+Bundled x64 Windows Tesseract CLI and Leptonica library: charlesw/tesseract
+https://github.com/charlesw/tesseract/tree/master/src/Tesseract/x64
+Git blobs: 48af3bbca3257fc6d14e56276e61758ce76f2424 (exe), 64f449cd7b5b5c9fd4b4b7c7f6261c4a24bf6583 (dll).
+English model: https://github.com/tesseract-ocr/tessdata_fast (eng.traineddata blob bbef4675053b5b468cdb477053e28b1c698ba08e).
+Tesseract / English model: Apache License 2.0. Leptonica: see LICENSE-Leptonica.txt.
