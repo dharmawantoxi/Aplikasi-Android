@@ -180,10 +180,42 @@ def _body_box(component: Component) -> Optional[tuple[int, int, int, int]]:
     return x1, min(strong), x2, max(strong)
 
 
+def _recover_short_bars(anchors, candidates):
+    """Pulihkan body pendek hanya di slot unik pada grid candle yang terbaca."""
+    if len(anchors) < 3:
+        return anchors
+    width = median(bar.width for bar in anchors)
+    xs = [bar.center_x for bar in anchors]
+    gaps = [b-a for a, b in zip(xs, xs[1:])]
+    pitch = min(gaps)  # minimal satu pasangan tetangga harus benar-benar terlihat
+    if pitch <= width:
+        return anchors
+    origin = xs[0]
+    def slot(bar):
+        return round((bar.center_x-origin)/pitch)
+    def aligned(bar):
+        return (abs(bar.center_x-origin-slot(bar)*pitch) <= max(1, pitch*0.08)
+                and abs(bar.width-width) <= max(1, width*0.12))
+    if not all(aligned(bar) for bar in anchors):
+        return anchors
+    occupied = {slot(bar): bar for bar in anchors}
+    slots = {}
+    for bar in candidates:
+        k = slot(bar)
+        if k not in occupied and aligned(bar) and bar.height < max(b.height for b in anchors):
+            slots.setdefault(k, []).append(bar)
+    # Jangan lompat dari tepi chart ke teks berwarna yang kebetulan sejajar.
+    for k, bars in sorted(slots.items(), key=lambda pair: min(abs(pair[0]-i) for i in occupied)):
+        if len(bars) == 1 and (k-1 in occupied or k+1 in occupied):
+            occupied[k] = bars[0]
+    return [occupied[k] for k in sorted(occupied)]
+
+
 def _regular_series(components: list[Component]) -> tuple[list[Component], float]:
     """Pilih deret dengan lebar dan spasi horizontal yang paling konsisten."""
     if len(components) < 3:
         return components, 0.35 if components else 0.0
+    original = components
     widths = [item.width for item in components]
     common_width = _typical_width(components)
     if common_width <= 0:
@@ -259,7 +291,7 @@ def _regular_series(components: list[Component]) -> tuple[list[Component], float
     consistency = 1.0 / (1.0 + errors[best] / max(1, len(selected) - 1))
     coverage = len(selected) / len(components)
     confidence = max(0.0, min(1.0, consistency * (0.55 + 0.45 * coverage)))
-    return selected, confidence
+    return _recover_short_bars(selected, original), confidence
 
 
 def _too_small(detections: list[DetectedCandle]) -> bool:
