@@ -88,6 +88,7 @@ def scan(image, tsv="", exe=None):
     left = history[2] if history else 0
     right = click[0] if click else w
     chart = None
+    candidates = {}
     if right - left >= 100:
         # Whole-pane OCR text, toolbars and coloured volume blocks can dominate
         # the width histogram. Retry inside the price pane before giving up.
@@ -121,20 +122,45 @@ def scan(image, tsv="", exe=None):
                     low = y1 + min(d.box[1] for d in run)*sy
                     high = y1 + max(d.box[3] for d in run)*sy
                     pad = max(45,(high-low)*.55)
-                    chart = (max(left,int(x1+centers[0]-pitch*.65)), max(h//12,int(low-pad)),
+                    # Histogram volume biasanya berdiri pada satu garis dasar.
+                    bottoms = [d.body_box[3]*sy for d in run]
+                    if max(bottoms)-min(bottoms) <= 2:
+                        continue
+                    box = (max(left,int(x1+centers[0]-pitch*.65)), max(h//12,int(low-pad)),
                              min(right,int(x1+centers[-1]+pitch*1.5)), min(h,int(high+pad)))
-                    if not timer and exe:
-                        area = candle_timer_area(run, (x1,y1), (sx,sy), (left,h//12,right,h-h//20))
-                        if area:
-                            try:
-                                _, timer = read_inline(image.crop(area), exe, area)
-                            except (ValueError, OSError, TimeoutExpired):
-                                pass
+                    points = [(x1+c, y1+(d.body_box[1]+d.body_box[3])*sy/2, d.direction)
+                              for c,d in zip(centers,run)]
+                    rank = (length, points[-1][0])
+                    if box not in candidates or rank > candidates[box][0]:
+                        candidates[box] = rank, points, pitch
                     break
-                if chart:
-                    break
-            if chart:
+                else:
+                    continue
                 break
+        # Live reads the final crop at its own scale. Reject a proposal if
+        # this second pass loses the rightmost candle or selects another row.
+        for box, (_, points, pitch) in sorted(candidates.items(), key=lambda kv: kv[1][0], reverse=True):
+            crop = image.crop(box)
+            result = detect_candles(crop)
+            sx, sy = crop.width/result.annotated_image.width, crop.height/result.annotated_image.height
+            found = [d for d in result.detections if points[0][0]-pitch*.25 <=
+                     box[0]+(d.box[0]+d.box[2])*sx/2 <= points[-1][0]+pitch*.25]
+            if len(found) != len(points):
+                continue
+            if not all(d.direction == direction and
+                       abs(box[0]+(d.box[0]+d.box[2])*sx/2-x) <= pitch*.25 and
+                       abs(box[1]+(d.body_box[1]+d.body_box[3])*sy/2-y) <= max(5,pitch*.25)
+                       for d,(x,y,direction) in zip(found,points)):
+                continue
+            chart = box
+            if not timer and exe:
+                area = candle_timer_area(result.detections, box[:2], (sx,sy), (left,h//12,right,h-h//20))
+                if area:
+                    try:
+                        _, timer = read_inline(image.crop(area), exe, area)
+                    except (ValueError, OSError, TimeoutExpired):
+                        pass
+            break
     return {
         "Chart": chart,
         "Higher/Lower": click,
