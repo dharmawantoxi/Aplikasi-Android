@@ -138,6 +138,27 @@ def _is_candle_like(component: Component) -> bool:
     return True
 
 
+def _outlined_or_long_wick(component, mask, stride):
+    """Konfirmasi body persegi dari piksel tepinya, bukan rasio tinggi wick."""
+    if component.width < 6:
+        return False
+    body = _body_box(component)
+    if body is None:
+        return False
+    left, top, right, bottom = body
+    if min(component.row_counts[y] for y in (top, bottom)) < component.width * 0.85:
+        return False
+    if any(not mask[y*stride+left] or not mask[y*stride+right]
+           for y in range(top, bottom+1)):
+        return False
+    # Harus terlihat wick tipis yang tersambung di tengah, bukan kotak teks.
+    center = round(component.center_x)
+    wick = [y for y in range(component.box[1], component.box[3]+1) if y < top or y > bottom]
+    return len(wick) >= 3 and all(component.row_counts.get(y, 0) <= component.width * 0.3
+                                  and any(mask[y*stride+x] for x in range(center-1, center+2))
+                                  for y in wick)
+
+
 def _typical_width(components: list[Component]) -> int:
     """Lebar body yang paling khas; candle berbagi lebar, teks/ikon tidak."""
     widths = [item.width for item in components]
@@ -289,7 +310,8 @@ def detect_candles(image: "Image.Image") -> VisionResult:
         # Batas ukuran relatif agar chart yang diperbesar/diskala tetap terbaca.
         if component.width > max(12, work.width * 0.16) or component.height > work.height * 0.95:
             continue
-        if not _is_candle_like(component):
+        if not _is_candle_like(component) and not _outlined_or_long_wick(
+                component, green_mask if component.direction == GREEN else red_mask, work.width):
             continue
         if _body_box(component) is None:
             continue

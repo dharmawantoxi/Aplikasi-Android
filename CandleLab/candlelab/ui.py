@@ -1267,10 +1267,12 @@ class CandleLabApp(tk.Tk):
             if blocked and not self.capture_blocked:
                 self.minute_gate = MinuteGate()
                 self.locked_prediction = None
-                self.minute_gate.reason = "Geser panel ke luar area baca."
+                self.minute_gate.reason = f"Geser panel ke luar area {blocked}."
                 self._refresh_live_hud()
                 self._refresh_overlay()
-                self._history_notice("Geser panel ke luar area baca", None)
+                self._history_notice(self.minute_gate.reason, None)
+            if self.capture_blocked and not blocked:
+                self._log(INFO, "Area bebas • pembacaan chart dilanjutkan.")
             self.capture_blocked = blocked
             if not blocked:
                 self.capture_waiting = False
@@ -1279,16 +1281,17 @@ class CandleLabApp(tk.Tk):
             self.after(120, self._poll_live_events)
 
     def _capture_obstructed(self):
-        regions = [self.screen_region, self.state.history_region]
+        regions = [("chart", self.screen_region), ("Trading History", self.state.history_region)]
         if self.auto_click_enabled:
-            regions.append(self.state.click_region)
+            regions.append(("tombol broker", self.state.click_region))
         for window in (self, *(p.window for p in (self.overlay, self.live_hud) if p)):
             if not window.winfo_viewable():
                 continue
             x, y = window.winfo_rootx(), window.winfo_rooty()
             right, bottom = x + window.winfo_width(), y + window.winfo_height()
-            if any(r and x < r[2] and right > r[0] and y < r[3] and bottom > r[1] for r in regions):
-                return True
+            for name, r in regions:
+                if r and x < r[2] and right > r[0] and y < r[3] and bottom > r[1]:
+                    return name
         return False
 
     def show_live_hud(self, corner=None):
