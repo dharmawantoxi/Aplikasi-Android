@@ -41,6 +41,17 @@ class VisionTests(unittest.TestCase):
         self.assertGreaterEqual(result.confidence, 0.9)
         self.assertEqual(result.warning, "")
 
+    def test_five_broker_bars_including_long_wicks_and_wide_hollow_body(self):
+        image = Image.new("RGB", (420, 200), "white")
+        draw = ImageDraw.Draw(image)
+        for i, height in enumerate([36, 4, 50, 6, 40]):
+            x = 15 + 72*i
+            color = "#009B2E" if i % 2 == 0 else "#D74C39"
+            draw.line((x+18, 20, x+18, 180), fill=color)
+            draw.rectangle((x, 80, x+36, 80+height), outline=color,
+                           fill=color if i % 2 else None)
+        self.assertEqual(detect_candles(image).sequence, "HMHMH")
+
     def test_hollow_candles_are_supported(self):
         expected = [GREEN, RED] * 12
         result = detect_candles(chart(expected, hollow=True))
