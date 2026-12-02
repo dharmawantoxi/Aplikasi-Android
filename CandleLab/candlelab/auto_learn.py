@@ -21,21 +21,47 @@ def prior():
 def decide(base, closed, learned):
     if not base.available or not closed:
         return base, ''
-    key = str((base.predicted_direction, closed[-1].direction))
-    up, down = learned.get(key, (0, 0))
-    # Batasi pengaruh simulasi menjadi empat pengamatan ekuivalen.
-    p = (up + 4 * prior().get(key, 0.5)) / (up + down + 4)
+    general = str((base.predicted_direction, closed[-1].direction))
+    key = f"{base.signal_type}:{general}" if base.signal_type else general
+    # Bandingkan konteks pada saat entry, bukan setelah tahu hasil broker.
+    regime = ''
+    if base.signal_type and len(closed) >= 5:
+        prices = [bar.close for bar in closed[-5:]]
+        path = sum(abs(y-x) for x, y in zip(prices, prices[1:]))
+        delta = prices[-1] - prices[0]
+        regime = ('tren naik' if delta > 0 else 'tren turun') if path and abs(delta) >= .75*path else 'rentang'
+    locked_key = f'{key}|{regime}' if regime else key
+    specific = learned.get(locked_key, (0, 0))
+    # Jangan menjumlahkan data kelompok induk dan subkelompok: tumpang tindih.
+    use_specific = bool(regime and sum(specific) >= 20)
+    up, down = specific if use_specific else learned.get(key, (0, 0))
+    n = up + down
     direction = base.predicted_direction
-    if up + down >= 20:
-        if p >= .60:
-            direction = 1
-        elif p <= .40:
-            direction = -1
-    mode = 'koreksi arah' if direction != base.predicted_direction else 'arah dasar'
-    return CloseSignal(direction, f'{base.reason} • Belajar {mode}: {up} naik/{down} turun terverifikasi.'), key
+    against = down if direction == 1 else up
+    prior_up = prior().get(general, 0.5)
+    weighted = (against + 4*(1-prior_up if direction == 1 else prior_up))/(n+4)
+    # Batas bawah Wilson (z=1,96) untuk proporsi lawan arah, hanya data broker.
+    # Ini penyaring bukti historis, bukan jaminan peluang trade berikutnya.
+    z = 1.96
+    if n < 20:
+        why = f'data {n}/20'
+    else:
+        p = against/n
+        lower = (p + z*z/(2*n) - z*((p*(1-p)+z*z/(4*n))/n)**.5)/(1+z*z/n)
+        if weighted >= .60 and lower > .5:
+            direction = -direction
+            why = 'bukti historis mendukung lawan arah'
+        else:
+            why = 'bukti untuk balik belum cukup'
+    mode = 'BALIK' if direction != base.predicted_direction else 'IKUTI'
+    scope = regime if use_specific else 'semua kondisi'
+    return CloseSignal(direction, f'{base.reason} • {mode} sebelum klik ({base.signal_type or "dasar"}; '
+                       f'pasar: {regime or "belum terukur"}; data: {scope}): {up} naik/{down} turun; {why}.',
+                       base.signal_type), locked_key
 
 
 def update(counts, key, direction, score):
     if key and direction in (-1, 1) and score in (-1, 1):
-        pair = counts.setdefault(key, [0, 0])
-        pair[int(direction * score < 0)] += 1
+        for group in dict.fromkeys((key, key.partition("|")[0])):
+            pair = counts.setdefault(group, [0, 0])
+            pair[int(direction * score < 0)] += 1

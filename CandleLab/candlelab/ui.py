@@ -1563,8 +1563,9 @@ class CandleLabApp(tk.Tk):
         history = list(candles[:-1]) if candles else []
         exclude = self.exclude_forming_var.get()
         inputs = history if exclude else candles
-        prediction, self._learning_key = auto_learn.decide(
-            range_breakout(candles, exclude), history, self.state.learned)
+        base = range_breakout(candles, exclude)
+        self._base_direction = base.predicted_direction
+        prediction, self._learning_key = auto_learn.decide(base, history, self.state.learned)
         benchmark = CandleModel.predict(inputs, self._order(), self._window())
         prior_benchmark = getattr(self, "_benchmark_direction", DOJI)
         self._benchmark_direction = benchmark.predicted_direction if benchmark.available else DOJI
@@ -1637,7 +1638,7 @@ class CandleLabApp(tk.Tk):
             if arah:
                 self.state.positions.append(Position(self.position_session,
                     datetime.fromtimestamp(captured).strftime("%H:%M:%S"), self.locked_prediction.predicted_direction,
-                    learning_key=self._learning_key))
+                    learning_key=self._learning_key, base_direction=self._base_direction))
                 del self.state.positions[:-LIVE_ROUNDS_KEPT]
             if self.auto_click_enabled and arah:
                 try:

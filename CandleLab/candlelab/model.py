@@ -55,6 +55,7 @@ class Candle:
 class CloseSignal:
     predicted_direction: int = DOJI
     reason: str = "Menunggu candle baru terkonfirmasi."
+    signal_type: str = ""
     green_probability = None  # Aturan arah, bukan estimasi peluang.
 
     @property
@@ -106,7 +107,7 @@ def pattern_close(history: Sequence[Candle]) -> CloseSignal:
     low, high = min(c.low for c in bars), max(c.high for c in bars)
     bucket = min(3, int(4 * ((bars[-1].close - low) / max(high - low, 1e-12))))
     direction = GREEN if _CLOSE_TABLE[key][bucket] == 'H' else RED
-    return CloseSignal(direction, f"{key} • posisi close {bucket+1}/4 dari bawah.")
+    return CloseSignal(direction, f"{key} • posisi close {bucket+1}/4 dari bawah.", "pola")
 
 
 def trend_breakout(candles: Sequence[Candle], exclude_forming: bool = False) -> CloseSignal:
@@ -131,9 +132,9 @@ def range_breakout(candles: Sequence[Candle], exclude_forming: bool = False) -> 
     if len(reference) == 3:
         price = candles[-1].close
         if price > max(bar.high for bar in reference):
-            return CloseSignal(GREEN, "Tembus batas atas rentang 3 candle tertutup.")
+            return CloseSignal(GREEN, "Tembus batas atas rentang 3 candle tertutup.", "tembus")
         if price < min(bar.low for bar in reference):
-            return CloseSignal(RED, "Tembus batas bawah rentang 3 candle tertutup.")
+            return CloseSignal(RED, "Tembus batas bawah rentang 3 candle tertutup.", "tembus")
     return pattern_close(candles[:-1] if exclude_forming else candles)
 
 
