@@ -17,3 +17,11 @@ class PositionTests(unittest.TestCase):
             with self.assertRaises(ValueError):
                 row.settle('1', value)
         self.assertIsNone(row.score())
+
+    def test_compare_follow_vs_reverse_on_identical_positions(self):
+        rows = [Position('a', str(i), -1, broker_score=score, base_direction=1)
+                for i, score in enumerate([1, 1, None, 0, 1, 1, 1, -1])]
+        summary = session_result(rows, 'a')
+        self.assertIn('Adaptif: 5W/1L • ≥5: 0, maks 1', summary)
+        self.assertIn('Ikuti dasar: 1W/5L • ≥5: 1, maks 5', summary)
+        self.assertIn('Balik dasar: 5W/1L • ≥5: 0, maks 1', summary)
