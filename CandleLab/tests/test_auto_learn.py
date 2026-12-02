@@ -17,3 +17,11 @@ class LearnerTests(unittest.TestCase):
         self.assertEqual(auto_learn.decide(base, bars, counts)[0].predicted_direction, 1)
         auto_learn.update(counts, key, -1, 1)
         self.assertEqual(auto_learn.decide(base, bars, counts)[0].predicted_direction, -1)
+
+    def test_pre_entry_separates_pattern_and_breakout(self):
+        closed = [Candle(1, 2, 1, 2)]
+        counts = {'(1, 1)': [0, 100], 'tembus:(1, 1)': [2, 20]}
+        for kind, expected in [('tembus', -1), ('pola', 1)]:
+            decision, key = auto_learn.decide(CloseSignal(1, '', kind), closed, counts)
+            self.assertEqual(decision.predicted_direction, expected)
+            self.assertEqual(key, kind + ':(1, 1)')

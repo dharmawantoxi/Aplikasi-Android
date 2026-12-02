@@ -21,18 +21,19 @@ def prior():
 def decide(base, closed, learned):
     if not base.available or not closed:
         return base, ''
-    key = str((base.predicted_direction, closed[-1].direction))
+    general = str((base.predicted_direction, closed[-1].direction))
+    key = f"{base.signal_type}:{general}" if base.signal_type else general
     up, down = learned.get(key, (0, 0))
     # Batasi pengaruh simulasi menjadi empat pengamatan ekuivalen.
-    p = (up + 4 * prior().get(key, 0.5)) / (up + down + 4)
+    p = (up + 4 * prior().get(general, 0.5)) / (up + down + 4)
     direction = base.predicted_direction
     if up + down >= 20:
         if p >= .60:
             direction = 1
         elif p <= .40:
             direction = -1
-    mode = 'koreksi arah' if direction != base.predicted_direction else 'arah dasar'
-    return CloseSignal(direction, f'{base.reason} • Belajar {mode}: {up} naik/{down} turun terverifikasi.'), key
+    mode = 'BALIK' if direction != base.predicted_direction else 'IKUTI'
+    return CloseSignal(direction, f'{base.reason} • {mode} sebelum klik ({base.signal_type or "dasar"}): {up} naik/{down} turun terverifikasi.', base.signal_type), key
 
 
 def update(counts, key, direction, score):

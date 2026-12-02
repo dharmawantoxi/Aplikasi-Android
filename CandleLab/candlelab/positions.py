@@ -24,6 +24,7 @@ class Position:
     broker_score: int | None = None
 
     learning_key: str = ''
+    base_direction: int = 0
 
     def settle(self, entry, expiry):
         a, b = price(entry), price(expiry)
@@ -42,6 +43,24 @@ def session_result(rows, session):
     def pct(n):
         return f'{100*n/(wins+losses):.1f}%' if wins+losses else '—'
     strategy = session.rpartition(' • ')[2] if ' • ' in session else 'Close vs rata-rata 3'
+    paired = [(r.score(), r.direction * r.base_direction) for r in rows
+              if r.session == session and r.base_direction in (-1, 1) and r.score() is not None]
+    comparison = ''
+    if paired:
+        def summary(series):
+            streak = worst = five = 0
+            for outcome in series:
+                if outcome < 0:
+                    streak += 1
+                    worst = max(worst, streak)
+                    five += streak == 5
+                elif outcome > 0:
+                    streak = 0
+            return f'{series.count(1)}W/{series.count(-1)}L • ≥5: {five}, maks {worst}'
+        actual = [v for v, _ in paired]
+        follow = [v*d for v, d in paired]
+        comparison = ('\nPosisi dinilai yang sama (seri/netral dilewati):\nAdaptif: ' + summary(actual)
+                      + '\nIkuti dasar: ' + summary(follow) + '\nBalik dasar: ' + summary([-v for v in follow]))
     return (f'{strategy}: {wins} benar, {losses} salah ({pct(wins)})  •  '
             f'Arah terbalik: {losses} benar, {wins} salah ({pct(losses)})\n'
-            f'Seri {ties} (di luar akurasi)  •  Belum diisi {scores.count(None)}')
+            f'Seri {ties} (di luar akurasi)  •  Belum diisi {scores.count(None)}' + comparison)
