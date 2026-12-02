@@ -62,7 +62,7 @@ class CloseSignal:
         return self.predicted_direction != DOJI
 
 
-COLOR_STRATEGY = "Pola warna + posisi close"
+LIVE_STRATEGY = "Tembus searah / pola warna + posisi close"
 
 
 def color_transition(history: Sequence[Candle]) -> CloseSignal:
@@ -107,6 +107,22 @@ def pattern_close(history: Sequence[Candle]) -> CloseSignal:
     bucket = min(3, int(4 * ((bars[-1].close - low) / max(high - low, 1e-12))))
     direction = GREEN if _CLOSE_TABLE[key][bucket] == 'H' else RED
     return CloseSignal(direction, f"{key} • posisi close {bucket+1}/4 dari bawah.")
+
+
+def trend_breakout(candles: Sequence[Candle], exclude_forming: bool = False) -> CloseSignal:
+    """Batang terakhir memberi harga saat sinyal, tidak membentuk rentang acuan."""
+    closed = candles[:-1]
+    if len(closed) >= 5:
+        closes = [bar.close for bar in closed[-5:]]
+        net = closes[-1] - closes[0]
+        path = sum(abs(b - a) for a, b in zip(closes, closes[1:]))
+        if path and abs(net) >= 0.75 * path:
+            price = candles[-1].close
+            if net > 0 and price > max(bar.high for bar in closed[-3:]):
+                return CloseSignal(GREEN, "Tembus batas atas 3 candle searah tren naik.")
+            if net < 0 and price < min(bar.low for bar in closed[-3:]):
+                return CloseSignal(RED, "Tembus batas bawah 3 candle searah tren turun.")
+    return pattern_close(closed if exclude_forming else candles)
 
 
 def range_reversion(history: Sequence[Candle], previous: int = DOJI) -> CloseSignal:

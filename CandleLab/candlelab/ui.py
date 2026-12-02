@@ -33,7 +33,7 @@ from .model import (
     MIN_CANDLES,
     MIN_DIRECTIONAL,
     DOJI, GREEN as GREEN_DIRECTION, PRIOR_STRENGTH, RED as RED_DIRECTION,
-    Candle, CandleModel, CloseSignal, COLOR_STRATEGY, pattern_close, make_demo_candles,
+    Candle, CandleModel, CloseSignal, LIVE_STRATEGY, trend_breakout, make_demo_candles,
 )
 from .positions import Position, session_result
 from .storage import JsonStore, LIVE_ROUNDS_KEPT
@@ -64,7 +64,7 @@ class CandleLabApp(tk.Tk):
         self.rounds = RoundTracker()
         self.history_reader = HistoryReader()
         self.history_pending = []
-        self.live_strategy = COLOR_STRATEGY
+        self.live_strategy = LIVE_STRATEGY
         self.position_session = datetime.now().isoformat(sep=" ", timespec="seconds") + " • " + self.live_strategy
         self.minute_gate = MinuteGate()
         self.locked_prediction = None
@@ -1215,7 +1215,7 @@ class CandleLabApp(tk.Tk):
         self.clock.reset()
         self.history_reader = HistoryReader()
         self.history_pending = []
-        self.live_strategy = COLOR_STRATEGY
+        self.live_strategy = LIVE_STRATEGY
         self._benchmark_direction = DOJI
         self.position_session = datetime.now().isoformat(sep=" ", timespec="seconds") + " • " + self.live_strategy
         self.minute_gate = MinuteGate()
@@ -1546,8 +1546,9 @@ class CandleLabApp(tk.Tk):
     def _advance_round(self, candles):
         """Kunci atau nilai satu putaran tebak otomatis."""
         history = list(candles[:-1]) if candles else []
-        inputs = history if self.exclude_forming_var.get() else candles
-        prediction = pattern_close(inputs)
+        exclude = self.exclude_forming_var.get()
+        inputs = history if exclude else candles
+        prediction = trend_breakout(candles, exclude)
         benchmark = CandleModel.predict(inputs, self._order(), self._window())
         prior_benchmark = getattr(self, "_benchmark_direction", DOJI)
         self._benchmark_direction = benchmark.predicted_direction if benchmark.available else DOJI
