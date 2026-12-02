@@ -34,7 +34,7 @@ from .model import (
     MIN_CANDLES,
     MIN_DIRECTIONAL,
     DOJI, GREEN as GREEN_DIRECTION, PRIOR_STRENGTH, RED as RED_DIRECTION,
-    Candle, CandleModel, CloseSignal, LIVE_STRATEGY, trend_breakout, make_demo_candles,
+    Candle, CandleModel, CloseSignal, LIVE_STRATEGY, range_breakout, make_demo_candles,
 )
 from .positions import Position, session_result
 from .storage import JsonStore, LIVE_ROUNDS_KEPT
@@ -1552,7 +1552,7 @@ class CandleLabApp(tk.Tk):
         exclude = self.exclude_forming_var.get()
         inputs = history if exclude else candles
         prediction, self._learning_key = auto_learn.decide(
-            trend_breakout(candles, exclude), history, self.state.learned)
+            range_breakout(candles, exclude), history, self.state.learned)
         benchmark = CandleModel.predict(inputs, self._order(), self._window())
         prior_benchmark = getattr(self, "_benchmark_direction", DOJI)
         self._benchmark_direction = benchmark.predicted_direction if benchmark.available else DOJI

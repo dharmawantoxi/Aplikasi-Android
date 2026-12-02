@@ -23,3 +23,12 @@ class BreakoutTests(unittest.TestCase):
             for exclude in (False, True):
                 self.assertEqual(trend_breakout(candles, exclude),
                                  pattern_close(candles[:-1] if exclude else candles))
+
+    def test_range_breakout_on_choppy_chart_and_at_boundary(self):
+        from candlelab.model import range_breakout
+        for sign in (1, -1):
+            candles = bars([sign*v for v in (8, 4, 8, 4, 8, 10)])
+            self.assertEqual(range_breakout(candles).predicted_direction, sign)
+        candles = bars((8, 4, 8, 4, 8, 8.5))
+        self.assertEqual(range_breakout(candles), pattern_close(candles))
+        self.assertEqual(range_breakout(candles, True), pattern_close(candles[:-1]))
