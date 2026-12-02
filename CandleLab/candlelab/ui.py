@@ -33,7 +33,7 @@ from .model import (
     MIN_CANDLES,
     MIN_DIRECTIONAL,
     DOJI, GREEN as GREEN_DIRECTION, PRIOR_STRENGTH, RED as RED_DIRECTION,
-    Candle, CandleModel, CloseSignal, COLOR_STRATEGY, color_transition, make_demo_candles,
+    Candle, CandleModel, CloseSignal, COLOR_STRATEGY, pattern_close, make_demo_candles,
 )
 from .positions import Position, session_result
 from .storage import JsonStore, LIVE_ROUNDS_KEPT
@@ -1547,7 +1547,7 @@ class CandleLabApp(tk.Tk):
         """Kunci atau nilai satu putaran tebak otomatis."""
         history = list(candles[:-1]) if candles else []
         inputs = history if self.exclude_forming_var.get() else candles
-        prediction = color_transition(inputs)
+        prediction = pattern_close(inputs)
         benchmark = CandleModel.predict(inputs, self._order(), self._window())
         prior_benchmark = getattr(self, "_benchmark_direction", DOJI)
         self._benchmark_direction = benchmark.predicted_direction if benchmark.available else DOJI

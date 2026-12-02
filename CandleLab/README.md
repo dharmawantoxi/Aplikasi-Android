@@ -262,7 +262,7 @@ Hasil hanya layak dipakai bila **dua syarat terpenuhi bersama**: nilai-p < 0,05 
 
 Satu hipotesis juga diverifikasi agar tidak menipu: efek jam sempat terlihat 60,4% pada data acak murni karena frekuensi dasarnya dihitung dari seluruh data (termasuk masa depan). Setelah dibuat walk-forward, hasilnya 51,7% dan tidak signifikan.
 
-**Strategi Live TF 1 menit — Pola transisi warna 4:** dari maksimal sepuluh candle masukan, ambil empat warna terakhir selain doji. Jika dua atau tiga dari tiga transisi berganti warna, tebak lawan warna terakhir; bila nol atau satu, tebak warna terakhir. Contoh H–M–H–M → Higher, H–H–M–M → Lower. Candle berjalan ikut secara default; opsi mengecualikannya tetap berlaku. Ini hipotesis, bukan probabilitas terukur.
+**Strategi Live TF 1 menit — Pola warna + posisi close:** empat warna non-doji terakhir dari maksimal sepuluh candle memilih baris tabel. Posisi close terbaru dalam rentang low–high empat batang terakhir memilih salah satu dari empat kolom (batas 25%, 50%, 75%). Tabel mayoritas arah berikutnya dilatih pada EUR/USD M1 Januari–Agustus 2025, bukan dari hasil broker. Candle berjalan ikut secara default; untuk memakai masukan candle tertutup seperti pada backtest, aktifkan opsi mengecualikan candle berjalan.
 
 Dalam mode live, CandleLab juga mencocokkan posisi horizontal dan tinggi body candle tertutup. Ini membantu mengenali satu batang baru walau urutan warna sama. Grid yang diam tanpa bukti pergeseran tidak cukup. Log aba-aba menyebut `posisi batang` atau `urutan warna`.
 
