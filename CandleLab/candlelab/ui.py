@@ -2061,6 +2061,32 @@ class CandleLabApp(tk.Tk):
         chooser.bind("<<ComboboxSelected>>", selected)
         selected()
 
+    def show_backtest_archive(self):
+        from sqlite3 import Error
+        from .backtest_archive import results
+        try:
+            rows = list(results())
+        except (Error, OSError) as exc:
+            messagebox.showerror("Arsip backtest", str(exc), parent=self)
+            return
+        win = tk.Toplevel(self)
+        win.title("Basis data backtest bawaan • EUR/USD")
+        ttk.Label(win, text="Simulasi tick EUR/USD 2023, bukan hasil broker. Entry detik 5, expiry akhir menit.\n"
+                  "Latihan 15–23 Nov • Seleksi 24–30 Nov • Uji 1–15 Des • Penuh 15 Nov–15 Des.\n"
+                  "Target ≤7 rentetan ≥5 loss per 1.000 posisi non-seri dan terpanjang ≤ Live pada periode sama.\n"
+                  "Menit kosong dan seri tidak memutus rentetan. Periode tumpang tindih; jangan jumlahkan baris.").pack(anchor="w")
+        columns = ("Tahap", "Strategi", "W", "L", "Seri", "Rentetan", "Maks.", "/1.000", "Status")
+        table = ttk.Treeview(win, columns=columns, show="headings", height=16)
+        for col, width in zip(columns, (65, 310, 55, 55, 50, 70, 55, 65, 95)):
+            table.heading(col, text=col)
+            table.column(col, width=width)
+        scroll = ttk.Scrollbar(win, command=table.yview)
+        table.configure(yscrollcommand=scroll.set)
+        scroll.pack(side="right", fill="y")
+        table.pack(fill="both", expand=True)
+        for *values, rate, status in rows:
+            table.insert("", "end", values=(*values, f"{rate:.2f}", status))
+
     def _experiments_page(self):
         scroller = ScrollFrame(self.page_host)
         scroller.pack(fill="both", expand=True)
@@ -2070,6 +2096,7 @@ class CandleLabApp(tk.Tk):
         heading.pack(fill="x")
         page_heading(heading, "Eksperimen prediksi", "Bandingkan prediksi yang benar-benar dikunci dengan candle aktual berikutnya.").pack(side="left", fill="x", expand=True)
         button(heading, "Bersihkan riwayat", self.clear_history, "ghost").pack(side="right")
+        button(page, "Basis data backtest bawaan", self.show_backtest_archive, "secondary").pack(anchor="w")
         self._position_panel(page)
         summary = summarise(self.state.experiments)
         metrics = tk.Frame(page, bg=BG)
