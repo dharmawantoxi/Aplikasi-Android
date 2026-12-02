@@ -33,7 +33,7 @@ from .model import (
     MIN_CANDLES,
     MIN_DIRECTIONAL,
     DOJI, GREEN as GREEN_DIRECTION, PRIOR_STRENGTH, RED as RED_DIRECTION,
-    Candle, CandleModel, CloseSignal, range_reversion, make_demo_candles,
+    Candle, CandleModel, CloseSignal, COLOR_STRATEGY, color_transition, make_demo_candles,
 )
 from .positions import Position, session_result
 from .storage import JsonStore, LIVE_ROUNDS_KEPT
@@ -64,8 +64,8 @@ class CandleLabApp(tk.Tk):
         self.rounds = RoundTracker()
         self.history_reader = HistoryReader()
         self.history_pending = []
-        self.live_strategy = "Pantulan rentang 4"
-        self.position_session = datetime.now().isoformat(sep=" ", timespec="seconds") + " • Pantulan rentang 4"
+        self.live_strategy = COLOR_STRATEGY
+        self.position_session = datetime.now().isoformat(sep=" ", timespec="seconds") + " • " + self.live_strategy
         self.minute_gate = MinuteGate()
         self.locked_prediction = None
         self.clock = CandleClock()
@@ -1215,7 +1215,7 @@ class CandleLabApp(tk.Tk):
         self.clock.reset()
         self.history_reader = HistoryReader()
         self.history_pending = []
-        self.live_strategy = "Pantulan rentang 4" if overlay else "Estimasi probabilistik"
+        self.live_strategy = COLOR_STRATEGY
         self._benchmark_direction = DOJI
         self.position_session = datetime.now().isoformat(sep=" ", timespec="seconds") + " • " + self.live_strategy
         self.minute_gate = MinuteGate()
@@ -1395,7 +1395,7 @@ class CandleLabApp(tk.Tk):
 
     def _capture_obstructed(self):
         regions = [("chart", self.screen_region), ("Trading History", self.state.history_region)]
-        if self.live_strategy == "Estimasi probabilistik":
+        if self.live_hud is not None:
             regions.append(("timer broker", self.state.timer_region))
         if self.auto_click_enabled:
             regions.append(("tombol broker", self.state.click_region))
@@ -1546,12 +1546,9 @@ class CandleLabApp(tk.Tk):
     def _advance_round(self, candles):
         """Kunci atau nilai satu putaran tebak otomatis."""
         history = list(candles[:-1]) if candles else []
-        previous = self.locked_prediction.predicted_direction if self.locked_prediction else DOJI
         inputs = history if self.exclude_forming_var.get() else candles
-        prediction = range_reversion(inputs, previous)
+        prediction = color_transition(inputs)
         benchmark = CandleModel.predict(inputs, self._order(), self._window())
-        if self.live_strategy == "Estimasi probabilistik":
-            prediction, benchmark = benchmark, prediction
         prior_benchmark = getattr(self, "_benchmark_direction", DOJI)
         self._benchmark_direction = benchmark.predicted_direction if benchmark.available else DOJI
         self.locked_prediction = prediction
@@ -1616,9 +1613,8 @@ class CandleLabApp(tk.Tk):
             self._advance_round(result.candles)
             arah = {1: "Higher", -1: "Lower"}.get(self.locked_prediction.predicted_direction)
             detail = arah or self.locked_prediction.reason
-            if arah and self.live_strategy == "Estimasi probabilistik":
-                p = self.locked_prediction.green_probability
-                detail += f" • estimasi {format_percent(p if self.locked_prediction.predicted_direction == 1 else 1-p, 1)}"
+            if arah:
+                detail += " • " + self.locked_prediction.reason
             self._log(INFO, f"Aba-aba 1m • {datetime.fromtimestamp(captured):%H:%M:%S}"
                             f" • {detail} • {'posisi batang' if self.minute_gate.used_geometry else 'urutan warna'}")
             if arah:
