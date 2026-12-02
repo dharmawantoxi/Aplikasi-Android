@@ -69,3 +69,13 @@ class MinuteTests(unittest.TestCase):
             gate.observe(55, 'HHHHHHHH', old)
             gate.observe(57, 'HHHHHHHH', old)
             self.assertEqual(gate.observe(60, 'HHHHHHHH', early), expected)
+
+    def test_left_noise_with_stable_right_bodies(self):
+        gate = MinuteGate()
+        old = tuple(zip(range(0, 70, 10), [8, -9, 7, 15, 6, 12, 1]))
+        gate.observe(55, 'HMHHHH', old)
+        gate.observe(57, 'MHHHH', old[1:])
+        self.assertFalse(gate.observe(60, 'MHHHH', old[1:]))
+        self.assertTrue(gate.observe(62, 'MHHHHH', old[1:] + ((70, 4),)))
+        self.assertTrue(gate.used_geometry)
+        self.assertFalse(gate.observe(64, 'MHHHHH', old[1:] + ((70, 5),)))

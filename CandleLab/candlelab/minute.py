@@ -51,23 +51,30 @@ class MinuteGate:
         # Gangguan deteksi di tepi kiri tidak mengubah empat close strategi.
         closed = closed[-8:]
         key = (int(minute), closed)
-        confirmed = key == self.previous
+        prior_key = self.previous
+        confirmed = key == prior_key
         prev_trace, self.prev_trace = self.prev_trace, trace
         self.previous = key
         if len(closed) < 4:
             self.reason = f"Terbaca {len(closed)}/4 candle tertutup; perlu 5 candle terlihat."
             return False
         if sec >= 45:
-            if not confirmed:
+            # Acuan geometri hanya bergantung pada ekor yang benar-benar
+            # terbaca dua kali; batang lama di kiri boleh hilang/muncul.
+            n = min(len(trace), len(prev_trace), 6) - 1
+            stable = n >= 3 and all(
+                abs(a[0]-b[0]) <= 2 and abs(a[1]-b[1]) <= 2
+                for a, b in zip(trace[-n-1:-1], prev_trace[-n-1:-1]))
+            same_tail = (stable and prior_key is not None and
+                         prior_key[0] == minute and
+                         prior_key[1][-n:] == closed[-n:])
+            if not (confirmed or same_tail):
                 self.base = None
                 self.reason = "Menunggu bacaan kedua untuk acuan akhir menit."
                 return False
             self.reason = "Acuan siap; tunggu awal menit baru."
-            stable = len(trace) == len(prev_trace) and all(
-                abs(a[0]-b[0]) <= 2 and abs(a[1]-b[1]) <= 2
-                for a, b in zip(trace[:-1], prev_trace[:-1]))
-            self.base_trace = trace if stable else ()
-            self.base = key
+            self.base_trace = trace[-n-1:] if stable else ()
+            self.base = key if confirmed else (int(minute), closed[-n:])
             return False
         self.reason = ("Jendela entry lewat; menunggu acuan akhir menit." if sec > 10
                        else "Belum ada acuan stabil dari menit sebelumnya.")
