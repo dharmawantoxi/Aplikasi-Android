@@ -67,7 +67,7 @@ class CandleLabApp(tk.Tk):
         self.history_pending = []
         self.live_strategy = LIVE_STRATEGY
         self.position_session = datetime.now().isoformat(sep=" ", timespec="seconds") + " • " + self.live_strategy
-        self.minute_gate = MinuteGate()
+        self.minute_gate = MinuteGate(self.state.entry_seconds)
         self.locked_prediction = None
         self.clock = CandleClock()
         self._round_status = ""
@@ -789,7 +789,7 @@ class CandleLabApp(tk.Tk):
             return
         if direction not in (1, -1):
             return
-        if not self.minute_gate.can_enter(time.time(), 11.999, self.last_entry_minute):
+        if not self.minute_gate.can_enter(time.time(), self.minute_gate.entry_seconds, self.last_entry_minute):
             self._click_problem("Sinyal kedaluwarsa atau menit ini sudah diklik.")
             return
         allowed, reason = self.click_guard.allow(time.monotonic())
@@ -809,6 +809,9 @@ class CandleLabApp(tk.Tk):
             guard = self._entry_guard(point)
             if not guard.allowed:
                 self._click_problem(guard.reason)
+                return
+            if not self.minute_gate.can_enter(time.time(), self.minute_gate.entry_seconds, self.last_entry_minute):
+                self._click_problem("Jendela entry sudah lewat sebelum NEW OPTION.")
                 return
             left_click(point)
             self.click_status = "NEW OPTION ditekan • menunggu Higher/Lower"
@@ -842,7 +845,7 @@ class CandleLabApp(tk.Tk):
             return
         # NEW OPTION dan pemeriksaan fokus bisa melewati batas waktu.
         now = time.time()
-        if not self.minute_gate.can_enter(now, 11.999, self.last_entry_minute):
+        if not self.minute_gate.can_enter(now, self.minute_gate.entry_seconds, self.last_entry_minute):
             self._click_problem("Jendela entry awal menit sudah lewat.")
             return
         self.last_entry_minute = int(now // 60)
@@ -964,6 +967,15 @@ class CandleLabApp(tk.Tk):
         live_separator = tk.Frame(parent, bg=LINE, height=1)
         live_separator.pack(fill="x", pady=(13, 11))
         text(parent, "MODE LIVE • 2 DETIK", 8, GREEN if self.live_active else MUTED, "bold").pack(anchor="w")
+        text(parent, "Jendela entry (detik dari awal menit)", 9, INK).pack(anchor="w")
+        limit = ttk.Combobox(parent, values=tuple(range(1, 31)), width=5,
+                             state="disabled" if self.live_active else "readonly")
+        limit.set(str(self.state.entry_seconds))
+        limit.pack(anchor="w")
+        def save_limit(_event):
+            self.state.entry_seconds = int(limit.get())
+            self._save()
+        limit.bind("<<ComboboxSelected>>", save_limit)
         check = ttk.Checkbutton(
             parent, text="Abaikan candle paling kanan\n(masih terbentuk)",
             variable=self.exclude_forming_var, command=self._live_setting_changed,
@@ -1221,7 +1233,7 @@ class CandleLabApp(tk.Tk):
         self.live_strategy = LIVE_STRATEGY
         self._benchmark_direction = DOJI
         self.position_session = datetime.now().isoformat(sep=" ", timespec="seconds") + " • " + self.live_strategy
-        self.minute_gate = MinuteGate()
+        self.minute_gate = MinuteGate(self.state.entry_seconds)
         self.locked_prediction = None
         try:
             self.configure(cursor="watch")
@@ -1381,7 +1393,7 @@ class CandleLabApp(tk.Tk):
         if self.capture_waiting and self.live_monitor is not None:
             blocked = self._capture_obstructed()
             if blocked and not self.capture_blocked:
-                self.minute_gate = MinuteGate()
+                self.minute_gate = MinuteGate(self.state.entry_seconds)
                 self.locked_prediction = None
                 self.minute_gate.reason = f"Geser panel ke luar area {blocked}."
                 self._refresh_live_hud()
@@ -1522,7 +1534,7 @@ class CandleLabApp(tk.Tk):
                 next_in=self.clock.seconds_to_next(time.monotonic()),
                 timeframe=self.clock.label(),
                 waiting_note=self._waiting_reason(), automatic=self.auto_click_enabled,
-                expires_at=self.minute_gate.signal * 60 + 12,
+                expires_at=self.minute_gate.signal * 60 + self.minute_gate.entry_seconds,
             )
         else:
             self.overlay.show_prediction(
@@ -1602,7 +1614,7 @@ class CandleLabApp(tk.Tk):
         captured = event.captured
         previous = self.minute_gate.signal
         changed = self.minute_gate.observe(captured, sequence[:-1], bar_trace(result.detections)) if captured else False
-        if captured and captured % 60 <= 10 and not changed and not self.minute_gate.has_current_signal(captured):
+        if captured and captured % 60 <= self.minute_gate.entry_seconds and not changed and not self.minute_gate.has_current_signal(captured):
             key = (int(captured // 60), self.minute_gate.reason)
             if getattr(self, "_last_wait_log", None) != key:
                 self._last_wait_log = key

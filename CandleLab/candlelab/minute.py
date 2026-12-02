@@ -36,8 +36,16 @@ def geometry_shift(old, new):
                        for a, b in zip(before, new[-n-1:-1]))
 
 
+DEFAULT_ENTRY_SECONDS = 30
+
+
+def entry_seconds(value):
+    return value if type(value) is int and 1 <= value <= 30 else DEFAULT_ENTRY_SECONDS
+
+
 class MinuteGate:
-    def __init__(self):
+    def __init__(self, seconds=DEFAULT_ENTRY_SECONDS):
+        self.entry_seconds = entry_seconds(seconds)
         self.base = None
         self.base_trace = ()
         self.prev_trace = ()
@@ -76,9 +84,9 @@ class MinuteGate:
             self.base_trace = trace[-n-1:] if stable else ()
             self.base = key if confirmed else (int(minute), closed[-n:])
             return False
-        self.reason = ("Jendela entry lewat; menunggu acuan akhir menit." if sec > 10
+        self.reason = ("Jendela entry lewat; menunggu acuan akhir menit." if sec > self.entry_seconds
                        else "Belum ada acuan stabil dari menit sebelumnya.")
-        if sec > 10 or minute <= self.signal or not self.base:
+        if sec > self.entry_seconds or minute <= self.signal or not self.base:
             return False
         old_minute, old = self.base
         if old_minute != minute - 1:
@@ -95,4 +103,4 @@ class MinuteGate:
 
     def can_enter(self, now, seconds, last_entry):
         minute, sec = divmod(now, 60)
-        return self.signal == minute and minute > last_entry and sec <= seconds
+        return self.signal == minute and minute > last_entry and sec <= min(seconds, self.entry_seconds)
