@@ -9,6 +9,7 @@ from tkinter import filedialog, messagebox, ttk
 import traceback
 
 from . import APP_NAME, __version__
+from . import auto_learn
 from .auto_click import click_point, find_button_pair, find_new_option, new_option_point
 from .auto_click_win import ClickLimiter, click_safety, restore_chart_focus, is_point_inside, left_click, platform_supported, wait_for_new_option
 from .applog import CLICK, REJECT, ERROR, INFO, AppLog
@@ -722,6 +723,8 @@ class CandleLabApp(tk.Tk):
                 self._history_notice("History • hasil belum terverifikasi", None)
             return
         row = matches[0][1]
+        if row.broker_score is None:
+            auto_learn.update(self.state.learned, row.learning_key, row.direction, score)
         row.broker_score = score
         correct = score == 1
         verdict = "BENAR (WIN)" if correct else "SALAH (LOSS)"
@@ -1548,7 +1551,8 @@ class CandleLabApp(tk.Tk):
         history = list(candles[:-1]) if candles else []
         exclude = self.exclude_forming_var.get()
         inputs = history if exclude else candles
-        prediction = trend_breakout(candles, exclude)
+        prediction, self._learning_key = auto_learn.decide(
+            trend_breakout(candles, exclude), history, self.state.learned)
         benchmark = CandleModel.predict(inputs, self._order(), self._window())
         prior_benchmark = getattr(self, "_benchmark_direction", DOJI)
         self._benchmark_direction = benchmark.predicted_direction if benchmark.available else DOJI
@@ -1620,7 +1624,8 @@ class CandleLabApp(tk.Tk):
                             f" • {detail} • {'posisi batang' if self.minute_gate.used_geometry else 'urutan warna'}")
             if arah:
                 self.state.positions.append(Position(self.position_session,
-                    datetime.fromtimestamp(captured).strftime("%H:%M:%S"), self.locked_prediction.predicted_direction))
+                    datetime.fromtimestamp(captured).strftime("%H:%M:%S"), self.locked_prediction.predicted_direction,
+                    learning_key=self._learning_key))
                 del self.state.positions[:-LIVE_ROUNDS_KEPT]
             if self.auto_click_enabled and arah:
                 try:

@@ -23,6 +23,8 @@ class Position:
 
     broker_score: int | None = None
 
+    learning_key: str = ''
+
     def settle(self, entry, expiry):
         a, b = price(entry), price(expiry)
         self.entry, self.expiry = str(a), str(b)

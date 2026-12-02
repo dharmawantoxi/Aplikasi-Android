@@ -57,6 +57,8 @@ class AppState:
     timer_region: tuple[int, int, int, int] | None = None
     history_region: tuple[int, int, int, int] | None = None
 
+    learned: dict = field(default_factory=dict)
+
     @property
     def pending(self) -> Optional[Experiment]:
         return next((item for item in self.experiments if item.pending), None)
@@ -143,6 +145,10 @@ class JsonStore:
                 state.timer_region = tuple(raw["timer_region"])
             if _valid_region(raw.get("history_region")):
                 state.history_region = tuple(raw["history_region"])
+            learned = raw.get("learned", {})
+            if isinstance(learned, dict):
+                state.learned = {k: v for k, v in learned.items() if isinstance(v, list) and len(v) == 2
+                                 and all(type(n) is int and n >= 0 for n in v)}
             state.positions = [Position(**r) for r in raw.get("positions", [])[-LIVE_ROUNDS_KEPT:]]
             # Prediksi tertunda dari sesi lama hanya sah jika candle berikutnya belum masuk.
             pending = state.pending
@@ -168,6 +174,7 @@ class JsonStore:
         self.path.parent.mkdir(parents=True, exist_ok=True)
         payload = {
             "format_version": 1,
+            "learned": state.learned,
             "timer_region": state.timer_region,
             "history_region": state.history_region,
             "positions": [asdict(r) for r in state.positions[-LIVE_ROUNDS_KEPT:]],
