@@ -62,6 +62,19 @@ class CloseSignal:
         return self.predicted_direction != DOJI
 
 
+COLOR_STRATEGY = "Pola transisi warna 4"
+
+
+def color_transition(history: Sequence[Candle]) -> CloseSignal:
+    bars = [c.direction for c in history[-10:] if c.direction][-4:]
+    if len(bars) != 4:
+        return CloseSignal(reason="Perlu empat candle hijau/merah di antara sepuluh terakhir.")
+    switches = sum(a != b for a, b in zip(bars, bars[1:]))
+    direction = -bars[-1] if switches >= 2 else bars[-1]
+    pattern = ''.join('H' if d == GREEN else 'M' for d in bars)
+    return CloseSignal(direction, f"{pattern} • {switches}/3 transisi berganti warna.")
+
+
 def range_reversion(history: Sequence[Candle], previous: int = DOJI) -> CloseSignal:
     if len(history) < 4:
         return CloseSignal(reason="Perlu empat candle tertutup.")
