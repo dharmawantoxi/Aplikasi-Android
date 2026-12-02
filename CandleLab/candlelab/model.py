@@ -62,7 +62,7 @@ class CloseSignal:
         return self.predicted_direction != DOJI
 
 
-COLOR_STRATEGY = "Pola transisi warna 4"
+COLOR_STRATEGY = "Pola warna + posisi close"
 
 
 def color_transition(history: Sequence[Candle]) -> CloseSignal:
@@ -73,6 +73,40 @@ def color_transition(history: Sequence[Candle]) -> CloseSignal:
     direction = -bars[-1] if switches >= 2 else bars[-1]
     pattern = ''.join('H' if d == GREEN else 'M' for d in bars)
     return CloseSignal(direction, f"{pattern} • {switches}/3 transisi berganti warna.")
+
+
+# EURUSD M1 (Gianniskas), Jan–Agu 2025: mayoritas arah candle berikutnya.
+# Kolom dari kuartil terbawah ke tertinggi; seri memakai aturan transisi lama.
+_CLOSE_TABLE = {
+    "MMMM": "HHMM",
+    "MMMH": "HHHM",
+    "MMHM": "HHMM",
+    "MMHH": "MHHM",
+    "MHMM": "HMMM",
+    "MHMH": "HHMM",
+    "MHHM": "HMMH",
+    "MHHH": "HHHM",
+    "HMMM": "HMMH",
+    "HMMH": "HMHM",
+    "HMHM": "HMHM",
+    "HMHH": "MHHM",
+    "HHMM": "HHHM",
+    "HHMH": "HHHH",
+    "HHHM": "HHHM",
+    "HHHH": "MHHM",
+}
+
+
+def pattern_close(history: Sequence[Candle]) -> CloseSignal:
+    colors = [c.direction for c in history[-10:] if c.direction][-4:]
+    if len(colors) < 4:
+        return CloseSignal(reason="Perlu empat candle berwarna di antara sepuluh terakhir.")
+    key = ''.join('H' if d == GREEN else 'M' for d in colors)
+    bars = history[-4:]
+    low, high = min(c.low for c in bars), max(c.high for c in bars)
+    bucket = min(3, int(4 * ((bars[-1].close - low) / max(high - low, 1e-12))))
+    direction = GREEN if _CLOSE_TABLE[key][bucket] == 'H' else RED
+    return CloseSignal(direction, f"{key} • posisi close {bucket+1}/4 dari bawah.")
 
 
 def range_reversion(history: Sequence[Candle], previous: int = DOJI) -> CloseSignal:
