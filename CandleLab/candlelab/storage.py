@@ -1,6 +1,7 @@
 """Penyimpanan JSON lokal dengan penulisan atomik."""
 from __future__ import annotations
 
+from .minute import DEFAULT_ENTRY_SECONDS, entry_seconds
 from dataclasses import asdict, dataclass, field
 from datetime import datetime
 import json
@@ -57,6 +58,7 @@ class AppState:
     timer_region: tuple[int, int, int, int] | None = None
     history_region: tuple[int, int, int, int] | None = None
 
+    entry_seconds: int = DEFAULT_ENTRY_SECONDS
     learned: dict = field(default_factory=dict)
 
     @property
@@ -145,6 +147,7 @@ class JsonStore:
                 state.timer_region = tuple(raw["timer_region"])
             if _valid_region(raw.get("history_region")):
                 state.history_region = tuple(raw["history_region"])
+            state.entry_seconds = entry_seconds(raw.get("entry_seconds"))
             learned = raw.get("learned", {})
             if isinstance(learned, dict):
                 state.learned = {k: v for k, v in learned.items() if isinstance(v, list) and len(v) == 2
@@ -174,6 +177,7 @@ class JsonStore:
         self.path.parent.mkdir(parents=True, exist_ok=True)
         payload = {
             "format_version": 1,
+            "entry_seconds": state.entry_seconds,
             "learned": state.learned,
             "timer_region": state.timer_region,
             "history_region": state.history_region,

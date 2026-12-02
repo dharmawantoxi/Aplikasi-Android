@@ -16,7 +16,7 @@ class MinuteTests(unittest.TestCase):
 
     def test_skip_without_fresh_unambiguous_transition(self):
         for t, history in [(61, 'HHMMH'), (61, 'MMHHH'), (121, 'HHMMHM'), (72, 'HHMMHM')]:
-            gate = MinuteGate()
+            gate = MinuteGate(10)
             for sec, seq in [(55, 'HHMMH'), (57, 'HHMMH'), (t, history), (t + 2, history)]:
                 self.assertFalse(gate.observe(sec, seq))
 
@@ -79,3 +79,13 @@ class MinuteTests(unittest.TestCase):
         self.assertTrue(gate.observe(62, 'MHHHHH', old[1:] + ((70, 4),)))
         self.assertTrue(gate.used_geometry)
         self.assertFalse(gate.observe(64, 'MHHHHH', old[1:] + ((70, 5),)))
+
+    def test_entry_limit_applies_to_confirmation_and_click(self):
+        for limit in (1, 15, 30):
+            for delay, expected in ((limit, True), (limit + 0.01, False)):
+                gate = MinuteGate(limit)
+                gate.observe(55, 'HHMM')
+                gate.observe(57, 'HHMM')
+                self.assertEqual(gate.observe(60 + delay, 'HMMH'), expected)
+                self.assertEqual(gate.can_enter(60 + delay, 99, -1), expected)
+                self.assertFalse(gate.can_enter(60 + limit + 0.1, 99, -1))
