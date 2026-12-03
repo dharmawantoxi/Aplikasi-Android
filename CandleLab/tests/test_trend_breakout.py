@@ -32,3 +32,12 @@ class BreakoutTests(unittest.TestCase):
         candles = bars((8, 4, 8, 4, 8, 8.5))
         self.assertEqual(range_breakout(candles), pattern_close(candles))
         self.assertEqual(range_breakout(candles, True), pattern_close(candles[:-1]))
+
+    def test_pattern_only_reverses_color_not_breakout_or_wait(self):
+        from candlelab.model import CloseSignal, pattern_only_reverse
+        for direction in (1, -1):
+            pattern = CloseSignal(direction, 'Pola', 'pola')
+            self.assertEqual(pattern_only_reverse(pattern).predicted_direction, -direction)
+            breakout = CloseSignal(direction, 'Tembus', 'tembus')
+            self.assertEqual(pattern_only_reverse(breakout), breakout)
+        self.assertFalse(pattern_only_reverse(CloseSignal()).available)
