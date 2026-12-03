@@ -31,10 +31,21 @@ def decide(base, closed, learned):
         delta = prices[-1] - prices[0]
         regime = ('tren naik' if delta > 0 else 'tren turun') if path and abs(delta) >= .75*path else 'rentang'
     locked_key = f'{key}|{regime}' if regime else key
-    specific = learned.get(locked_key, (0, 0))
-    # Jangan menjumlahkan data kelompok induk dan subkelompok: tumpang tindih.
-    use_specific = bool(regime and sum(specific) >= 20)
-    up, down = specific if use_specific else learned.get(key, (0, 0))
+    # Kelompok terpisah: konteks persis, sisa kelompok warna, lalu warna lain.
+    # Counter induk sudah mencakup anak; jangan hitung ulang baris regime.
+    parent = learned.get(key, (0, 0))
+    up, down = learned.get(locked_key, (0, 0)) if regime else parent
+    exact = up + down
+    def capped(pair, cap):
+        weight = min(1, cap / max(1, sum(pair)))
+        return pair[0] * weight, pair[1] * weight
+    remainder = tuple(max(0, total-local) for total, local in zip(parent, (up, down)))
+    near = capped(remainder, 6)
+    siblings = [learned.get(f'{base.signal_type}:{(base.predicted_direction, color)}', (0, 0))
+                for color in (-1, 0, 1) if color != closed[-1].direction and base.signal_type]
+    far = capped(tuple(sum(pair[i] for pair in siblings) for i in (0, 1)), 6)
+    up += near[0] + far[0]
+    down += near[1] + far[1]
     n = up + down
     direction = base.predicted_direction
     against = down if direction == 1 else up
@@ -43,8 +54,8 @@ def decide(base, closed, learned):
     # Batas bawah Wilson (z=1,96) untuk proporsi lawan arah, hanya data broker.
     # Ini penyaring bukti historis, bukan jaminan peluang trade berikutnya.
     z = 1.96
-    if n < 20:
-        why = f'data {n}/20'
+    if n < 4:
+        why = 'bukti awal belum cukup'
     else:
         p = against/n
         lower = (p + z*z/(2*n) - z*((p*(1-p)+z*z/(4*n))/n)**.5)/(1+z*z/n)
@@ -54,9 +65,9 @@ def decide(base, closed, learned):
         else:
             why = 'bukti untuk balik belum cukup'
     mode = 'BALIK' if direction != base.predicted_direction else 'IKUTI'
-    scope = regime if use_specific else 'semua kondisi'
     return CloseSignal(direction, f'{base.reason} • {mode} sebelum klik ({base.signal_type or "dasar"}; '
-                       f'pasar: {regime or "belum terukur"}; data: {scope}): {up} naik/{down} turun; {why}.',
+                       f'pasar: {regime or "belum terukur"}; persis {exact}, pinjaman berbobot '
+                       f'{sum(near)+sum(far):.1f}): {up:.1f} naik/{down:.1f} turun berbobot; {why}.',
                        base.signal_type), locked_key
 
 

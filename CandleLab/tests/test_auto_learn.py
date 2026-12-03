@@ -11,11 +11,12 @@ class LearnerTests(unittest.TestCase):
         signal, key = auto_learn.decide(base, bars, counts)
         self.assertIn(key, auto_learn.prior())
         self.assertEqual(signal.predicted_direction, 1)
-        for _ in range(19):
+        for _ in range(3):
             auto_learn.update(counts, key, 1, -1)
         auto_learn.update(counts, key, -1, None)
         self.assertEqual(auto_learn.decide(base, bars, counts)[0].predicted_direction, 1)
-        auto_learn.update(counts, key, -1, 1)
+        for _ in range(4):
+            auto_learn.update(counts, key, -1, 1)
         self.assertEqual(auto_learn.decide(base, bars, counts)[0].predicted_direction, -1)
 
     def test_pre_entry_separates_pattern_and_breakout(self):
@@ -37,7 +38,18 @@ class LearnerTests(unittest.TestCase):
         auto_learn.update(counts, key, -1, -1)
         self.assertEqual(counts[key], [17, 4])
         self.assertEqual(counts[parent], [11, 50])
+        counts[parent] = [7, 13]
         counts[key] = [7, 13]  # mayoritas saja belum cukup
         self.assertEqual(auto_learn.decide(base, bars, counts)[0].predicted_direction, 1)
         counts[key] = [3, 17]
         self.assertEqual(auto_learn.decide(base, bars, counts)[0].predicted_direction, -1)
+
+    def test_sparse_group_borrows_without_future_outcome(self):
+        bars = [Candle(i, i+1, i, i+1) for i in range(5)]
+        counts = {'pola:(1, -1)': [0, 15]}
+        signal, key = auto_learn.decide(CloseSignal(1, '', 'pola'), bars, counts)
+        self.assertEqual(signal.predicted_direction, -1)
+        self.assertNotIn(key, counts)
+        auto_learn.update(counts, key, signal.predicted_direction, -1)
+        self.assertEqual(counts[key], [1, 0])
+        self.assertEqual(signal.predicted_direction, -1)
