@@ -58,6 +58,7 @@ class AppState:
     timer_region: tuple[int, int, int, int] | None = None
     history_region: tuple[int, int, int, int] | None = None
 
+    reverse_patterns: bool = False
     entry_seconds: int = DEFAULT_ENTRY_SECONDS
     learned: dict = field(default_factory=dict)
 
@@ -147,6 +148,7 @@ class JsonStore:
                 state.timer_region = tuple(raw["timer_region"])
             if _valid_region(raw.get("history_region")):
                 state.history_region = tuple(raw["history_region"])
+            state.reverse_patterns = raw.get("reverse_patterns") is True
             state.entry_seconds = entry_seconds(raw.get("entry_seconds"))
             learned = raw.get("learned", {})
             if isinstance(learned, dict):
@@ -177,6 +179,7 @@ class JsonStore:
         self.path.parent.mkdir(parents=True, exist_ok=True)
         payload = {
             "format_version": 1,
+            "reverse_patterns": state.reverse_patterns,
             "entry_seconds": state.entry_seconds,
             "learned": state.learned,
             "timer_region": state.timer_region,

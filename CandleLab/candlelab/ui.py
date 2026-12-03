@@ -34,7 +34,7 @@ from .model import (
     MIN_CANDLES,
     MIN_DIRECTIONAL,
     DOJI, GREEN as GREEN_DIRECTION, PRIOR_STRENGTH, RED as RED_DIRECTION,
-    Candle, CandleModel, CloseSignal, LIVE_STRATEGY, range_breakout, make_demo_candles,
+    Candle, CandleModel, CloseSignal, LIVE_STRATEGY, pattern_only_reverse, range_breakout, make_demo_candles,
 )
 from .positions import Position, session_result
 from .storage import JsonStore, LIVE_ROUNDS_KEPT
@@ -976,6 +976,13 @@ class CandleLabApp(tk.Tk):
             self.state.entry_seconds = int(limit.get())
             self._save()
         limit.bind("<<ComboboxSelected>>", save_limit)
+        reverse = tk.BooleanVar(value=self.state.reverse_patterns)
+        def choose_reverse():
+            self.state.reverse_patterns = reverse.get()
+            self._save()
+        ttk.Checkbutton(parent, text="Uji demo: balik pola saja", variable=reverse,
+                        state="disabled" if self.live_active else "normal",
+                        command=choose_reverse).pack(anchor="w")
         check = ttk.Checkbutton(
             parent, text="Abaikan candle paling kanan\n(masih terbentuk)",
             variable=self.exclude_forming_var, command=self._live_setting_changed,
@@ -1230,7 +1237,7 @@ class CandleLabApp(tk.Tk):
         self.clock.reset()
         self.history_reader = HistoryReader()
         self.history_pending = []
-        self.live_strategy = LIVE_STRATEGY
+        self.live_strategy = "Balik pola saja" if self.state.reverse_patterns else LIVE_STRATEGY
         self._benchmark_direction = DOJI
         self.position_session = datetime.now().isoformat(sep=" ", timespec="seconds") + " • " + self.live_strategy
         self.minute_gate = MinuteGate(self.state.entry_seconds)
@@ -1566,6 +1573,10 @@ class CandleLabApp(tk.Tk):
         base = range_breakout(candles, exclude)
         self._base_direction = base.predicted_direction
         prediction, self._learning_key = auto_learn.decide(base, history, self.state.learned)
+        candidate = pattern_only_reverse(base)
+        self._pattern_direction = candidate.predicted_direction
+        if self.state.reverse_patterns:
+            prediction = candidate
         benchmark = CandleModel.predict(inputs, self._order(), self._window())
         prior_benchmark = getattr(self, "_benchmark_direction", DOJI)
         self._benchmark_direction = benchmark.predicted_direction if benchmark.available else DOJI
@@ -1638,7 +1649,8 @@ class CandleLabApp(tk.Tk):
             if arah:
                 self.state.positions.append(Position(self.position_session,
                     datetime.fromtimestamp(captured).strftime("%H:%M:%S"), self.locked_prediction.predicted_direction,
-                    learning_key=self._learning_key, base_direction=self._base_direction))
+                    learning_key=self._learning_key, base_direction=self._base_direction,
+                    pattern_direction=self._pattern_direction))
                 del self.state.positions[:-LIVE_ROUNDS_KEPT]
             if self.auto_click_enabled and arah:
                 try:

@@ -126,6 +126,12 @@ def trend_breakout(candles: Sequence[Candle], exclude_forming: bool = False) -> 
     return pattern_close(closed if exclude_forming else candles)
 
 
+def pattern_only_reverse(base: CloseSignal) -> CloseSignal:
+    if not base.available or base.signal_type != 'pola':
+        return base
+    return CloseSignal(-base.predicted_direction, f'BALIK pola sebelum klik • {base.reason}', 'pola')
+
+
 def range_breakout(candles: Sequence[Candle], exclude_forming: bool = False) -> CloseSignal:
     """Bandingkan harga saat sinyal dengan ekstrem tiga batang *tertutup*."""
     reference = candles[-4:-1]

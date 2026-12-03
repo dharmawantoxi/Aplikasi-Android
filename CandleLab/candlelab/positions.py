@@ -25,6 +25,7 @@ class Position:
 
     learning_key: str = ''
     base_direction: int = 0
+    pattern_direction: int = 0
 
     def settle(self, entry, expiry):
         a, b = price(entry), price(expiry)
@@ -59,8 +60,12 @@ def session_result(rows, session):
             return f'{series.count(1)}W/{series.count(-1)}L • ≥5: {five}, maks {worst}'
         actual = [v for v, _ in paired]
         follow = [v*d for v, d in paired]
-        comparison = ('\nPosisi dinilai yang sama (seri/netral dilewati):\nAdaptif: ' + summary(actual)
+        comparison = ('\nPosisi dinilai yang sama (seri/netral dilewati):\n' + ('Aktual: ' if strategy == 'Balik pola saja' else 'Adaptif: ') + summary(actual)
                       + '\nIkuti dasar: ' + summary(follow) + '\nBalik dasar: ' + summary([-v for v in follow]))
+        judged = [r for r in rows if r.session == session and r.base_direction in (-1, 1) and r.score() is not None]
+        if all(r.pattern_direction in (-1, 1) for r in judged):
+            series = [r.score()*r.direction*r.pattern_direction for r in judged]
+            comparison += '\nBalik pola saja: ' + summary(series) + f' ({pct(series.count(1))})'
     return (f'{strategy}: {wins} benar, {losses} salah ({pct(wins)})  •  '
             f'Arah terbalik: {losses} benar, {wins} salah ({pct(losses)})\n'
             f'Seri {ties} (di luar akurasi)  •  Belum diisi {scores.count(None)}' + comparison)

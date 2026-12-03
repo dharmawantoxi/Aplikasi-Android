@@ -25,3 +25,10 @@ class PositionTests(unittest.TestCase):
         self.assertIn('Adaptif: 5W/1L • ≥5: 0, maks 1', summary)
         self.assertIn('Ikuti dasar: 1W/5L • ≥5: 1, maks 5', summary)
         self.assertIn('Balik dasar: 5W/1L • ≥5: 0, maks 1', summary)
+
+    def test_pattern_candidate_score_is_relative_to_clicked_direction(self):
+        rows = [Position('baru', '01', -1, broker_score=1, base_direction=1, pattern_direction=-1),
+                Position('baru', '02', -1, broker_score=-1, base_direction=1, pattern_direction=1)]
+        self.assertIn('Balik pola saja: 2W/0L', session_result(rows, 'baru'))
+        rows[0].pattern_direction = 0
+        self.assertNotIn('Balik pola saja:', session_result(rows, 'baru'))
