@@ -26,6 +26,8 @@ class Position:
     learning_key: str = ''
     base_direction: int = 0
     pattern_direction: int = 0
+    proposed_direction: int = 0
+    adaptive_direction: int = 0
 
     def settle(self, entry, expiry):
         a, b = price(entry), price(expiry)
@@ -63,9 +65,34 @@ def session_result(rows, session):
         comparison = ('\nPosisi dinilai yang sama (seri/netral dilewati):\n' + ('Aktual: ' if strategy == 'Balik pola saja' else 'Adaptif: ') + summary(actual)
                       + '\nIkuti dasar: ' + summary(follow) + '\nBalik dasar: ' + summary([-v for v in follow]))
         judged = [r for r in rows if r.session == session and r.base_direction in (-1, 1) and r.score() is not None]
+        if all(r.adaptive_direction in (-1, 1) for r in judged):
+            adaptive = [r.score()*r.direction*r.adaptive_direction for r in judged]
+            saved = sum(a == 1 and b == -1 for a,b in zip(adaptive, follow))
+            harmed = sum(a == -1 and b == 1 for a,b in zip(adaptive, follow))
+            if strategy == 'Balik pola saja':
+                comparison += '\nAdaptif (tanpa klik kedua): ' + summary(adaptive)
+            comparison += f'\nKoreksi adaptif vs dasar: {saved} loss menjadi win; {harmed} win menjadi loss.'
         if all(r.pattern_direction in (-1, 1) for r in judged):
             series = [r.score()*r.direction*r.pattern_direction for r in judged]
             comparison += '\nBalik pola saja: ' + summary(series) + f' ({pct(series.count(1))})'
     return (f'{strategy}: {wins} benar, {losses} salah ({pct(wins)})  •  '
             f'Arah terbalik: {losses} benar, {wins} salah ({pct(losses)})\n'
             f'Seri {ties} (di luar akurasi)  •  Belum diisi {scores.count(None)}' + comparison)
+
+
+def flip_evidence(rows, key, limit=12):
+    """Bandingkan usulan balik terdahulu, termasuk usulan yang tidak dieksekusi."""
+    saved = harmed = 0
+    group = key.partition('|')[0]
+    for row in reversed(rows):
+        if (not group or row.learning_key.partition('|')[0] != group
+                or row.base_direction not in (-1, 1) or row.proposed_direction != -row.base_direction
+                or row.broker_score not in (-1, 1)):
+            continue
+        if row.direction * row.broker_score == row.proposed_direction:
+            saved += 1
+        else:
+            harmed += 1
+        if saved + harmed >= limit:
+            break
+    return saved, harmed

@@ -32,3 +32,13 @@ class PositionTests(unittest.TestCase):
         self.assertIn('Balik pola saja: 2W/0L', session_result(rows, 'baru'))
         rows[0].pattern_direction = 0
         self.assertNotIn('Balik pola saja:', session_result(rows, 'baru'))
+
+    def test_flip_evidence_includes_unexecuted_proposals_not_unknown_results(self):
+        from candlelab.positions import flip_evidence
+        rows = [Position('s', str(i), 1, broker_score=v, learning_key='pola:(1, 1)|rentang',
+                         base_direction=1, proposed_direction=-1, adaptive_direction=1)
+                for i,v in enumerate([1, 1, -1, None, 0, 1])]
+        self.assertEqual(flip_evidence(rows, 'pola:(1, 1)|tren naik'), (1,3))
+        self.assertEqual(flip_evidence(rows, 'tembus:(1, 1)'), (0,0))
+        rows[0].adaptive_direction = rows[2].adaptive_direction = -1
+        self.assertIn('1 loss menjadi win; 1 win menjadi loss', session_result(rows, 's'))

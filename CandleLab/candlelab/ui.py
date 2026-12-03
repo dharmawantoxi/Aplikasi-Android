@@ -36,7 +36,7 @@ from .model import (
     DOJI, GREEN as GREEN_DIRECTION, PRIOR_STRENGTH, RED as RED_DIRECTION,
     Candle, CandleModel, CloseSignal, LIVE_STRATEGY, pattern_only_reverse, range_breakout, make_demo_candles,
 )
-from .positions import Position, session_result
+from .positions import Position, session_result, flip_evidence
 from .storage import JsonStore, LIVE_ROUNDS_KEPT
 from .screen_capture import capture_region, capture_after_overlay_closed
 from .screen_ui import select_and_capture
@@ -1573,6 +1573,14 @@ class CandleLabApp(tk.Tk):
         base = range_breakout(candles, exclude)
         self._base_direction = base.predicted_direction
         prediction, self._learning_key = auto_learn.decide(base, history, self.state.learned)
+        self._proposed_direction = prediction.predicted_direction
+        if base.available and prediction.predicted_direction == -base.predicted_direction:
+            saved, harmed = flip_evidence(self.state.positions, self._learning_key)
+            if saved + harmed >= 4 and harmed - saved >= 3:
+                prediction = CloseSignal(base.predicted_direction,
+                    f'{base.reason} • IKUTI sebelum klik: koreksi serupa membantu {saved}, merugikan {harmed}.',
+                    base.signal_type)
+        self._adaptive_direction = prediction.predicted_direction
         candidate = pattern_only_reverse(base)
         self._pattern_direction = candidate.predicted_direction
         if self.state.reverse_patterns:
@@ -1650,7 +1658,8 @@ class CandleLabApp(tk.Tk):
                 self.state.positions.append(Position(self.position_session,
                     datetime.fromtimestamp(captured).strftime("%H:%M:%S"), self.locked_prediction.predicted_direction,
                     learning_key=self._learning_key, base_direction=self._base_direction,
-                    pattern_direction=self._pattern_direction))
+                    pattern_direction=self._pattern_direction, proposed_direction=self._proposed_direction,
+                    adaptive_direction=self._adaptive_direction))
                 del self.state.positions[:-LIVE_ROUNDS_KEPT]
             if self.auto_click_enabled and arah:
                 try:
