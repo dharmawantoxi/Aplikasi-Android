@@ -36,6 +36,7 @@ from .model import (
     DOJI, GREEN as GREEN_DIRECTION, PRIOR_STRENGTH, RED as RED_DIRECTION,
     Candle, CandleModel, CloseSignal, LIVE_STRATEGY, pattern_only_reverse, range_breakout, make_demo_candles,
 )
+from .loss_switch import SWITCH, PATTERN, MODES, LossSwitch
 from .positions import Position, session_result, flip_evidence
 from .storage import JsonStore, LIVE_ROUNDS_KEPT
 from .screen_capture import capture_region, capture_after_overlay_closed
@@ -724,6 +725,11 @@ class CandleLabApp(tk.Tk):
             return
         row = matches[0][1]
         if row.broker_score is None:
+            if self.live_strategy == SWITCH and row.session == self.position_session:
+                self.loss_switch.settled(score)
+                if score == -1:
+                    mode = "BALIK" if self.loss_switch.inverted else "IKUTI"
+                    self._log(INFO, f"LOSS {row.stamp} terverifikasi • sinyal berikutnya: {mode} dasar.")
             auto_learn.update(self.state.learned, row.learning_key, row.direction, score)
         row.broker_score = score
         correct = score == 1
@@ -976,13 +982,14 @@ class CandleLabApp(tk.Tk):
             self.state.entry_seconds = int(limit.get())
             self._save()
         limit.bind("<<ComboboxSelected>>", save_limit)
-        reverse = tk.BooleanVar(value=self.state.reverse_patterns)
-        def choose_reverse():
-            self.state.reverse_patterns = reverse.get()
+        text(parent, "Aturan arah Live", 9, INK).pack(anchor="w")
+        mode = ttk.Combobox(parent, values=MODES, state="disabled" if self.live_active else "readonly")
+        mode.set(self.state.direction_mode)
+        mode.pack(anchor="w")
+        def save_mode(_event):
+            self.state.direction_mode = mode.get()
             self._save()
-        ttk.Checkbutton(parent, text="Uji demo: balik pola saja", variable=reverse,
-                        state="disabled" if self.live_active else "normal",
-                        command=choose_reverse).pack(anchor="w")
+        mode.bind("<<ComboboxSelected>>", save_mode)
         check = ttk.Checkbutton(
             parent, text="Abaikan candle paling kanan\n(masih terbentuk)",
             variable=self.exclude_forming_var, command=self._live_setting_changed,
@@ -1237,7 +1244,8 @@ class CandleLabApp(tk.Tk):
         self.clock.reset()
         self.history_reader = HistoryReader()
         self.history_pending = []
-        self.live_strategy = "Balik pola saja" if self.state.reverse_patterns else LIVE_STRATEGY
+        self.loss_switch = LossSwitch()
+        self.live_strategy = self.state.direction_mode if self.state.direction_mode in (SWITCH, PATTERN) else LIVE_STRATEGY
         self._benchmark_direction = DOJI
         self.position_session = datetime.now().isoformat(sep=" ", timespec="seconds") + " • " + self.live_strategy
         self.minute_gate = MinuteGate(self.state.entry_seconds)
@@ -1583,7 +1591,9 @@ class CandleLabApp(tk.Tk):
         self._adaptive_direction = prediction.predicted_direction
         candidate = pattern_only_reverse(base)
         self._pattern_direction = candidate.predicted_direction
-        if self.state.reverse_patterns:
+        if self.live_strategy == SWITCH:
+            prediction = self.loss_switch.signal(base)
+        elif self.live_strategy == PATTERN:
             prediction = candidate
         benchmark = CandleModel.predict(inputs, self._order(), self._window())
         prior_benchmark = getattr(self, "_benchmark_direction", DOJI)
