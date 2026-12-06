@@ -76,3 +76,43 @@ def update(counts, key, direction, score):
         for group in dict.fromkeys((key, key.partition("|")[0])):
             pair = counts.setdefault(group, [0, 0])
             pair[int(direction * score < 0)] += 1
+
+
+def recent_policy(base, historical, key, rows):
+    """Bandingkan polaritas dasar pada dua blok posisi sejenis yang sudah selesai."""
+    _, sep, regime = key.partition('|')
+    if not base.available or not sep or not regime or not base.signal_type:
+        return historical
+    outcomes = []
+    for row in reversed(rows):
+        group, _, previous_regime = row.learning_key.partition('|')
+        if (previous_regime != regime or group.partition(':')[0] != base.signal_type
+                or row.broker_score not in (-1, 1) or row.direction not in (-1, 1)
+                or row.base_direction not in (-1, 1)):
+            continue
+        # Seandainya mengikuti arah dasar, terlepas dari mode yang benar-benar diklik.
+        outcomes.append(row.direction * row.broker_score * row.base_direction)
+        if len(outcomes) == 16:
+            break
+    if len(outcomes) < 16:
+        return historical
+    newer, older = outcomes[:8].count(1), outcomes[8:].count(1)
+    if min(older, newer) >= 6:
+        sign = 1
+    elif max(older, newer) <= 2:
+        sign = -1
+    else:
+        return historical
+    def worst(polarity):
+        longest = run = 0
+        for value in outcomes:
+            run = run + 1 if value * polarity < 0 else 0
+            longest = max(longest, run)
+        return longest
+    if worst(sign) > worst(-sign):
+        return historical
+    action = 'IKUTI' if sign == 1 else 'BALIK'
+    return CloseSignal(sign * base.predicted_direction,
+                       f'{base.reason} • {action} sebelum klik ({base.signal_type}; {regime}): '
+                       f'arah dasar benar {older}/8 lalu {newer}/8; rentetan historis '
+                       f'ikut {worst(1)}, balik {worst(-1)}.', base.signal_type)
