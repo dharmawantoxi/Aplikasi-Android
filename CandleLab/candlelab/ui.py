@@ -1584,6 +1584,7 @@ class CandleLabApp(tk.Tk):
         base = range_breakout(candles, exclude)
         self._base_direction = base.predicted_direction
         prediction, self._learning_key = auto_learn.decide(base, history, self.state.learned)
+        prediction = auto_learn.recent_policy(base, prediction, self._learning_key, self.state.positions)
         self._proposed_direction = prediction.predicted_direction
         if base.available and prediction.predicted_direction == -base.predicted_direction:
             saved, harmed = flip_evidence(self.state.positions, self._learning_key)

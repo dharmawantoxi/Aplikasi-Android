@@ -53,3 +53,29 @@ class LearnerTests(unittest.TestCase):
         auto_learn.update(counts, key, signal.predicted_direction, -1)
         self.assertEqual(counts[key], [1, 0])
         self.assertEqual(signal.predicted_direction, -1)
+
+    def test_recent_policy_two_blocks_without_lookahead(self):
+        from candlelab.positions import Position
+        base = CloseSignal(1, 'Pola', 'pola')
+        key = 'pola:(1, 1)|rentang'
+        rows = []
+        for i in range(16):
+            side = 1 if i % 2 else -1
+            # Klik aktual selalu kebalikan arah dasar historis.
+            rows.append(Position('a', str(i), -side, broker_score=1, base_direction=side,
+                                 learning_key=f'pola:({side}, 1)|rentang'))
+        locked = auto_learn.recent_policy(base, base, key, rows[:-1])
+        self.assertEqual(locked, base)
+        for attr, bad in [('learning_key','tembus:(1, 1)|rentang'), ('learning_key','pola:(1, 1)|tren naik'),
+                          ('broker_score', None), ('broker_score', 0)]:
+            old = getattr(rows[-1], attr)
+            setattr(rows[-1], attr, bad)
+            self.assertEqual(auto_learn.recent_policy(base, base, key, rows), base)
+            setattr(rows[-1], attr, old)
+        self.assertEqual(auto_learn.recent_policy(base, base, key, rows).predicted_direction, -1)
+        for row in rows[-8:]:
+            row.broker_score = -1
+        self.assertEqual(auto_learn.recent_policy(base, base, key, rows), base)
+        for row in rows:
+            row.broker_score = -1
+        self.assertEqual(auto_learn.recent_policy(base, CloseSignal(-1), key, rows).predicted_direction, 1)
