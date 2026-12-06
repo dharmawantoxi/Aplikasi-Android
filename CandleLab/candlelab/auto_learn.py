@@ -84,6 +84,7 @@ def recent_policy(base, historical, key, rows):
     if not base.available or not sep or not regime or not base.signal_type:
         return historical
     outcomes = []
+    exact = []
     for row in reversed(rows):
         group, _, previous_regime = row.learning_key.partition('|')
         if (previous_regime != regime or group.partition(':')[0] != base.signal_type
@@ -92,8 +93,19 @@ def recent_policy(base, historical, key, rows):
             continue
         # Seandainya mengikuti arah dasar, terlepas dari mode yang benar-benar diklik.
         outcomes.append(row.direction * row.broker_score * row.base_direction)
+        if row.learning_key == key and len(exact) < 3:
+            exact.append(outcomes[-1])
         if len(outcomes) == 16:
             break
+    # Respons cepat memakai konteks persis dalam jendela terbaru, bukan
+    # tiga loss sesi yang mungkin berasal dari sinyal/pasar yang berlainan.
+    if len(exact) == 3 and abs(sum(exact)) == 3:
+        sign = exact[0]
+        action = 'IKUTI' if sign == 1 else 'BALIK'
+        return CloseSignal(sign * base.predicted_direction,
+                           f'{base.reason} • Adaptif cepat: {action} sebelum klik '
+                           f'({base.signal_type}; {regime}); 3/3 bukti searah pada konteks persis.',
+                           base.signal_type)
     if len(outcomes) < 16:
         return historical
     newer, older = outcomes[:8].count(1), outcomes[8:].count(1)
