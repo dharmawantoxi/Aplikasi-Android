@@ -16,7 +16,7 @@ from .applog import CLICK, REJECT, ERROR, INFO, AppLog
 from .charts import CandleChart, LogoMark, ProbabilityBar
 from .csv_io import export_csv, load_csv
 from .experiments import summarise
-from .history import HistoryReader
+from .history import HistoryReader, PendingClick, history_candidates
 from .hud_layout import best_badge_corner
 from .live_hud import LiveHud
 from .minute import MinuteGate, bar_trace
@@ -702,11 +702,12 @@ class CandleLabApp(tk.Tk):
         if not self.state.history_region:
             return
         now = time.monotonic()
-        for t, row in self.history_pending:
-            if now-t >= 120:
+        for item in self.history_pending:
+            row = item.row
+            if now-item.clicked >= 120:
                 self._history_notice(f"Belum terverifikasi • {row.stamp}", None)
                 self._log(INFO, "History: 120 detik tanpa hasil cocok. Periksa area dua baris teratas.")
-        self.history_pending = [(t, p) for t, p in self.history_pending if now-t < 120]
+        self.history_pending = [item for item in self.history_pending if now-item.clicked < 120]
         try:
             event = self.history_reader.observe(capture_region(self.state.history_region))
         except (RuntimeError, OSError, ValueError):
@@ -715,7 +716,7 @@ class CandleLabApp(tk.Tk):
         if not event:
             return
         direction, score = event
-        matches = [(t, p) for t, p in self.history_pending if t <= self.history_reader.first_seen and (not direction or p.direction == direction)]
+        matches = history_candidates(self.history_pending, self.history_reader.first_seen, direction)
         for item in matches:
             self.history_pending.remove(item)
         if len(matches) != 1 or score is None:
@@ -723,7 +724,7 @@ class CandleLabApp(tk.Tk):
             if matches:
                 self._history_notice("History • hasil belum terverifikasi", None)
             return
-        row = matches[0][1]
+        row = matches[0].row
         if row.broker_score is None:
             if self.live_strategy == SWITCH and row.session == self.position_session:
                 self.loss_switch.settled(score)
@@ -855,7 +856,9 @@ class CandleLabApp(tk.Tk):
             self._click_problem("Jendela entry awal menit sudah lewat.")
             return
         self.last_entry_minute = int(now // 60)
+        click_clock = time.monotonic()
         left_click(point)
+        self._last_direction_click = (now, click_clock)
         self.click_guard.record(time.monotonic())
         arah = "Higher" if direction == 1 else "Lower"
         self.click_status = (f"KLIK {arah} di {point[0]},{point[1]} • "
@@ -1674,7 +1677,7 @@ class CandleLabApp(tk.Tk):
             if self.auto_click_enabled and arah:
                 try:
                     if self._maybe_auto_click(self.locked_prediction.predicted_direction) and self.state.history_region:
-                        self.history_pending.append((time.monotonic(), self.state.positions[-1]))
+                        self.history_pending.append(PendingClick.at_click(*self._last_direction_click, self.state.positions[-1]))
                 except (OSError, RuntimeError, ValueError) as exc:
                     self._click_problem(str(exc))
             if arah:
