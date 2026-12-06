@@ -36,7 +36,7 @@ from .model import (
     DOJI, GREEN as GREEN_DIRECTION, PRIOR_STRENGTH, RED as RED_DIRECTION,
     Candle, CandleModel, CloseSignal, LIVE_STRATEGY, pattern_only_reverse, range_breakout, make_demo_candles,
 )
-from .loss_switch import SWITCH, PATTERN, MODES, LossSwitch
+from .loss_switch import SWITCH, PATTERN, MODES, REVERSE, LossSwitch, reverse_base
 from .positions import Position, session_result, flip_evidence
 from .storage import JsonStore, LIVE_ROUNDS_KEPT
 from .screen_capture import capture_region, capture_after_overlay_closed
@@ -1248,7 +1248,7 @@ class CandleLabApp(tk.Tk):
         self.history_reader = HistoryReader()
         self.history_pending = []
         self.loss_switch = LossSwitch()
-        self.live_strategy = self.state.direction_mode if self.state.direction_mode in (SWITCH, PATTERN) else LIVE_STRATEGY
+        self.live_strategy = self.state.direction_mode if self.state.direction_mode in (SWITCH, PATTERN, REVERSE) else LIVE_STRATEGY
         self._benchmark_direction = DOJI
         self.position_session = datetime.now().isoformat(sep=" ", timespec="seconds") + " • " + self.live_strategy
         self.minute_gate = MinuteGate(self.state.entry_seconds)
@@ -1594,7 +1594,9 @@ class CandleLabApp(tk.Tk):
         self._adaptive_direction = prediction.predicted_direction
         candidate = pattern_only_reverse(base)
         self._pattern_direction = candidate.predicted_direction
-        if self.live_strategy == SWITCH:
+        if self.live_strategy == REVERSE:
+            prediction = reverse_base(base)
+        elif self.live_strategy == SWITCH:
             prediction = self.loss_switch.signal(base)
         elif self.live_strategy == PATTERN:
             prediction = candidate

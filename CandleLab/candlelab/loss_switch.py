@@ -4,7 +4,14 @@ from .model import CloseSignal
 SWITCH = 'Ganti setiap LOSS'
 PATTERN = 'Balik pola saja'
 ADAPTIVE = 'Adaptif'
-MODES = (SWITCH, PATTERN, ADAPTIVE)
+REVERSE = 'Selalu BALIK dasar'
+MODES = (REVERSE, SWITCH, PATTERN, ADAPTIVE)
+
+
+def reverse_base(base):
+    if not base.available:
+        return base
+    return CloseSignal(-base.predicted_direction, f'{REVERSE} • {base.reason}', base.signal_type)
 
 
 class LossSwitch:

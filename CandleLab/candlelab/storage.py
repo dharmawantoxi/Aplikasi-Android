@@ -1,7 +1,7 @@
 """Penyimpanan JSON lokal dengan penulisan atomik."""
 from __future__ import annotations
 
-from .loss_switch import SWITCH, PATTERN, MODES
+from .loss_switch import REVERSE, PATTERN, MODES
 from .minute import DEFAULT_ENTRY_SECONDS, entry_seconds
 from dataclasses import asdict, dataclass, field
 from datetime import datetime
@@ -59,7 +59,7 @@ class AppState:
     timer_region: tuple[int, int, int, int] | None = None
     history_region: tuple[int, int, int, int] | None = None
 
-    direction_mode: str = SWITCH
+    direction_mode: str = REVERSE
     entry_seconds: int = DEFAULT_ENTRY_SECONDS
     learned: dict = field(default_factory=dict)
 
@@ -149,8 +149,8 @@ class JsonStore:
                 state.timer_region = tuple(raw["timer_region"])
             if _valid_region(raw.get("history_region")):
                 state.history_region = tuple(raw["history_region"])
-            mode = raw.get("direction_mode", PATTERN if raw.get("reverse_patterns") is True else SWITCH)
-            state.direction_mode = mode if mode in MODES else SWITCH
+            mode = raw.get("direction_mode", PATTERN if raw.get("reverse_patterns") is True else REVERSE)
+            state.direction_mode = mode if mode in MODES else REVERSE
             state.entry_seconds = entry_seconds(raw.get("entry_seconds"))
             learned = raw.get("learned", {})
             if isinstance(learned, dict):
