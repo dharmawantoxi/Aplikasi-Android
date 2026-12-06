@@ -11,3 +11,11 @@ class SwitchTests(unittest.TestCase):
             rule.settled(result)
             self.assertEqual(rule.signal(CloseSignal(base)).predicted_direction, expected)
         self.assertFalse(rule.signal(CloseSignal()).available)
+
+    def test_always_reverse_each_base_once_and_preserve_wait(self):
+        from candlelab.loss_switch import reverse_base
+        for kind in ('tembus', 'pola'):
+            for direction in (1, -1):
+                signal = reverse_base(CloseSignal(direction, 'Uji', kind))
+                self.assertEqual((signal.predicted_direction, signal.signal_type), (-direction, kind))
+        self.assertFalse(reverse_base(CloseSignal()).available)
