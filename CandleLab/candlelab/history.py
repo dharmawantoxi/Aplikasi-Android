@@ -1,7 +1,27 @@
 """Baca dua baris history teratas (tema putih), hanya dalam memori."""
+from dataclasses import dataclass
 import time
 
+from .positions import Position
+
 from PIL import ImageChops
+
+
+@dataclass(frozen=True)
+class PendingClick:
+    clicked: float
+    eligible: float
+    row: Position
+
+    @classmethod
+    def at_click(cls, wall, monotonic, row):
+        # TF 1m: klik menit ini bukan kandidat hasil menit sebelumnya.
+        return cls(monotonic, monotonic + (60 - wall % 60), row)
+
+
+def history_candidates(pending, seen, direction):
+    return [item for item in pending if item.eligible <= seen < item.clicked + 120
+            and (not direction or direction == item.row.direction)]
 
 
 def _ink(row):
