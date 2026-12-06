@@ -63,7 +63,7 @@ class LearnerTests(unittest.TestCase):
             side = 1 if i % 2 else -1
             # Klik aktual selalu kebalikan arah dasar historis.
             rows.append(Position('a', str(i), -side, broker_score=1, base_direction=side,
-                                 learning_key=f'pola:({side}, 1)|rentang'))
+                                 learning_key=f'pola:({side}, -1)|rentang'))
         locked = auto_learn.recent_policy(base, base, key, rows[:-1])
         self.assertEqual(locked, base)
         for attr, bad in [('learning_key','tembus:(1, 1)|rentang'), ('learning_key','pola:(1, 1)|tren naik'),
@@ -79,3 +79,18 @@ class LearnerTests(unittest.TestCase):
         for row in rows:
             row.broker_score = -1
         self.assertEqual(auto_learn.recent_policy(base, CloseSignal(-1), key, rows).predicted_direction, 1)
+
+    def test_fast_exact_evidence_and_recovery(self):
+        from candlelab.positions import Position
+        base = CloseSignal(1, 'Pola', 'pola')
+        key = 'pola:(1, -1)|rentang'
+        rows = []
+        def decision():
+            return auto_learn.recent_policy(base, base, key, rows).predicted_direction
+        for i, (side, result, group) in enumerate([
+            (-1, 1, key), (1, -1, key), (1, -1, 'pola:(1, 1)|rentang'),
+            (1, 0, key), (1, None, key), (-1, 1, key), (1, 1, key),
+        ]):
+            rows.append(Position('s', str(i), side, broker_score=result,
+                                 learning_key=group, base_direction=1))
+            self.assertEqual(decision(), -1 if i == 5 else 1)
