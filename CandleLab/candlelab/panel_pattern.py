@@ -21,9 +21,10 @@ def choose_pattern(closed, inputs, window, fallback):
     current = [CandleModel.predict(inputs, n, window) for n in (1, 2, 3)]
     eligible = [i for i, m in enumerate(current) if m.available and m.matches and m.predicted_direction]
     if not eligible:
-        return CloseSignal(fallback.predicted_direction, f'Pola otomatis: belum ada kecocokan • {fallback.reason}', fallback.signal_type)
+        return CloseSignal(fallback.predicted_direction, f'Pola otomatis: belum ada kecocokan • {fallback.reason}', fallback.signal_type, "panel-cadangan")
     i = min(eligible, key=lambda k: (round(errors[k], 10), k)) if tested >= 3 else min(eligible)
     m = current[i]
     evidence = (f'galat Brier {errors[i]/tested:.3f} pada {tested} candle tertutup'
                 if tested >= 3 else 'riwayat pendek, pilih pola cocok terpendek')
-    return CloseSignal(m.predicted_direction, f'Pola otomatis {m.order} candle • {m.matches} cocok • {evidence}', 'pola')
+    return CloseSignal(m.predicted_direction, f'Pola otomatis {m.order} candle • {m.matches} cocok • {evidence}', 'pola',
+                       f'panel-{m.order}-' + ('teruji' if tested >= 3 else 'pendek'))

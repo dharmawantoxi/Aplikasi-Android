@@ -11,6 +11,7 @@ class PanelPatternTests(unittest.TestCase):
             signal = choose_pattern(closed, closed, 60, CloseSignal())
             self.assertIn(f'otomatis {order} candle', signal.reason)
             self.assertTrue(signal.available)
+            self.assertEqual(signal.learning_family, f"panel-{order}-teruji")
 
     def test_fallback_and_breakout(self):
         for kind in ['pola', 'tembus']:
@@ -18,3 +19,9 @@ class PanelPatternTests(unittest.TestCase):
             self.assertEqual(choose_pattern([], [], 60, fallback).predicted_direction, 1)
             if kind == 'tembus':
                 self.assertIs(choose_pattern([], [], 60, fallback), fallback)
+
+    def test_short_choice_has_separate_learning_family(self):
+        closed = [Candle(0, 1, -1, d) for d in (-1, 1, -1, -1, -1)]
+        chosen = choose_pattern(closed, closed, 60, CloseSignal())
+        self.assertTrue(chosen.available)
+        self.assertEqual(chosen.learning_family, 'panel-1-pendek')

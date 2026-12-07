@@ -22,7 +22,8 @@ def decide(base, closed, learned):
     if not base.available or not closed:
         return base, ''
     general = str((base.predicted_direction, closed[-1].direction))
-    key = f"{base.signal_type}:{general}" if base.signal_type else general
+    family = base.learning_family or base.signal_type
+    key = f"{family}:{general}" if family else general
     # Bandingkan konteks pada saat entry, bukan setelah tahu hasil broker.
     regime = ''
     if base.signal_type and len(closed) >= 5:
@@ -41,7 +42,7 @@ def decide(base, closed, learned):
         return pair[0] * weight, pair[1] * weight
     remainder = tuple(max(0, total-local) for total, local in zip(parent, (up, down)))
     near = capped(remainder, 6)
-    siblings = [learned.get(f'{base.signal_type}:{(base.predicted_direction, color)}', (0, 0))
+    siblings = [learned.get(f'{family}:{(base.predicted_direction, color)}', (0, 0))
                 for color in (-1, 0, 1) if color != closed[-1].direction and base.signal_type]
     far = capped(tuple(sum(pair[i] for pair in siblings) for i in (0, 1)), 6)
     up += near[0] + far[0]
@@ -81,13 +82,32 @@ def update(counts, key, direction, score):
 def recent_policy(base, historical, key, rows):
     """Bandingkan polaritas dasar pada dua blok posisi sejenis yang sudah selesai."""
     _, sep, regime = key.partition('|')
-    if not base.available or not sep or not regime or not base.signal_type:
+    family = base.learning_family or base.signal_type
+    if not base.available or not family:
+        return historical
+    # Dalam riwayat pendek, arah Higher/Lower bisa bergantian walau pemilih
+    # pola yang sama berulang kali salah. Bandingkan *polaritas*, bukan warna.
+    if base.learning_family.endswith('-pendek'):
+        recent = []
+        for row in reversed(rows):
+            if (row.learning_key.partition(':')[0] == family and row.broker_score in (-1, 1)
+                    and row.base_direction in (-1, 1) and row.direction in (-1, 1)):
+                recent.append(row.broker_score * row.direction * row.base_direction)
+                if len(recent) == 4:
+                    break
+        if len(recent) >= 3 and abs(sum(recent)) >= 2:
+            sign = 1 if sum(recent) > 0 else -1
+            action = 'IKUTI' if sign == 1 else 'BALIK'
+            return CloseSignal(sign * base.predicted_direction,
+                               f'{base.reason} • Adaptif {action} sebelum klik: {family}, '
+                               f'dasar benar {recent.count(1)}/{len(recent)} posisi terverifikasi.', base.signal_type)
+    if not sep or not regime:
         return historical
     outcomes = []
     exact = []
     for row in reversed(rows):
         group, _, previous_regime = row.learning_key.partition('|')
-        if (previous_regime != regime or group.partition(':')[0] != base.signal_type
+        if (previous_regime != regime or group.partition(':')[0] != family
                 or row.broker_score not in (-1, 1) or row.direction not in (-1, 1)
                 or row.base_direction not in (-1, 1)):
             continue
