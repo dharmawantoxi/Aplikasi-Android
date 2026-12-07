@@ -1,0 +1,63 @@
+# SIPEG KELAPA
+
+Prototipe sistem informasi kepegawaian dan arsip digital untuk Kelurahan Kelapa, Kecamatan Kelapa, Kabupaten Bangka Barat, Provinsi Kepulauan Bangka Belitung.
+
+> **Belum siap dipakai untuk data nyata atau dipublikasikan.** Implementasi belum memenuhi semua persyaratan dan belum diuji di Google Apps Script/Drive/Sheets atau Windows. Audit keamanan dan uji penerimaan dengan data sintetis diperlukan sebelum penggunaan internal.
+
+## Berkas
+
+- `index.html` — antarmuka HTML Service (Bootstrap, Bootstrap Icons dan Chart.js melalui CDN).
+- `Code.gs` — backend Apps Script, akses Sheets dan Drive, RPC terbatas, autentikasi dan fungsi modul.
+- `setup.gs` — instalasi spreadsheet, konfigurasi, akun awal, folder Drive, data fiktif opsional dan trigger alarm.
+- `appsscript.json` — manifest zona waktu dan cakupan izin.
+- `tests/smoke.cjs` — pengujian lokal backend menggunakan stub.
+- `tests/ui.cjs` — pengujian DOM antarmuka dengan jembatan Apps Script palsu.
+
+## Peluncur Windows
+
+Folder [`Windows/`](Windows/) berisi peluncur yang dapat dibuka dengan klik dua kali dan membuat shortcut Desktop. Ekstrak atau salin seluruh folder ke lokasi tetap, lalu buka `SIPEG-KELAPA.bat`. Pada penggunaan pertama masukkan URL deployment web app `/exec` yang sudah dibuat administrator. Setelah disimpan, klik shortcut untuk membuka aplikasi dalam jendela Microsoft Edge (atau browser bawaan jika Edge tidak tersedia). Gunakan `Pengaturan-SIPEG.bat` untuk mengganti URL. Peluncur hanya menyimpan alamat deployment di `%LOCALAPPDATA%`, bukan password.
+
+**Peluncur ini belum mengotomatisasi pembuatan dan deployment Apps Script, Sheets, atau Drive.** Langkah instalasi Google di bawah masih diperlukan sebelum peluncur dapat digunakan. Persetujuan Google tetap dibutuhkan. Ini bukan file EXE atau aplikasi offline. Peluncur dan backend belum diuji pada Windows maupun layanan Google.
+
+## Instalasi untuk pengujian
+
+1. Buat spreadsheet Google **baru** untuk pengujian. Dari spreadsheet pilih **Extensions → Apps Script**, sehingga skrip terikat ke spreadsheet tersebut.
+2. Buat berkas skrip `Code.gs` dan `setup.gs`, lalu salin isi masing-masing berkas. Buat berkas HTML bernama `index` dan salin `index.html`. Aktifkan tampilan manifest pada pengaturan proyek dan salin `appsscript.json`. Jika memperbarui instalasi pengujian yang sudah ada, jalankan kembali instalasi awal untuk menambahkan kolom baru; selalu cadangkan terlebih dahulu.
+3. Muat ulang spreadsheet dan jalankan menu **SIPEG KELAPA → Instalasi awal**. Setujui izin yang diminta. Masukkan password awal yang unik, minimal 12 karakter, ketika diminta. Username awal adalah `superadmin`; tidak ada password bawaan. Menu **Tambahkan data contoh** dapat digunakan secara eksplisit untuk membuat lima pegawai fiktif.
+4. Konfirmasi 22 sheet dan folder utama dibuat, dan periksa trigger `runAlarmCheck_` dan `runScheduledBackup_` pada halaman Triggers. Trigger berjalan menggunakan akun pemilik skrip; waktu eksekusi harian dapat bergeser dalam jendela yang ditetapkan Google.
+5. Deploy sebagai **Web app**, jalankan sebagai pemilik dan batasi akses Google sesuai kebijakan organisasi. Buka URL deployment dan masuk dengan akun awal. Akses ke spreadsheet, skrip, dan Drive juga harus dibatasi; jangan bagikan folder arsip secara publik. Uji dengan akun dan data sintetis saja.
+6. Sesudah perubahan kode, buat versi deployment baru agar perubahan tampil di web app. `index.html` yang dibuka langsung di browser hanya menunjukkan halaman masuk: RPC memerlukan lingkungan Apps Script, bukan server lokal.
+
+Menu instalasi menghindari pembuatan ulang akun, tetapi jangan jalankan pada spreadsheet berisi data penting. Gunakan akun Google khusus, batasi administrator Drive dan cadangkan terlebih dahulu.
+
+## Cakupan prototipe
+
+Tersedia antarmuka awal untuk login/logout dan permintaan reset, pegawai dan status, 16 tab profil, pengunggahan foto dan crop thumbnail 3:4, pengaktifan dan penghapusan foto, unggah/list/preview/unduh arsip, edit/ganti/hapus arsip dan dokumen e-Kinerja/SKP, tambah riwayat pangkat/KGB/jabatan/pendidikan/diklat dan penilaian, kategori arsip, verifikasi, persetujuan oleh akun berbeda, checklist serta koreksi tanggal KP/KGB, notifikasi, tiga grafik dashboard, laporan tabel, pengguna, log, backup database mingguan dan pemulihan tabel kepegawaian. Isi tiap tab profil dibatasi sesuai hak modul. Foto asli disimpan tanpa crop; foto thumbnail dipotong menggunakan posisi dan zoom yang dipilih.
+
+Laporan tabel menyediakan ekspor **CSV, XLSX, dan PDF** serta cetak. XLSX dan PDF memerlukan pustaka CDN dan belum diuji di Apps Script. Backup berupa snapshot database, **tidak mencadangkan file arsip Drive**. Pemulihan memeriksa skema dan relasi, mencadangkan database sebelum menimpa tabel, dan mempertahankan akun, pengaturan, serta log terkini; file Drive tidak dipulihkan. Unggah memerlukan akses modul PEGAWAI untuk memilih pegawai.
+
+Jika unggahan SK KGB secara eksplisit dipilih untuk sinkronisasi dan metadata SK, TMT serta gaji valid, verifikasi oleh akun yang juga memiliki hak MONITORING_KGB membuat riwayat yang terhubung ke SK. Sistem menghitung ulang perkiraan berdasarkan riwayat terbaru. SK dan riwayat yang sudah terhubung tidak dapat diubah/dihapus melalui antarmuka; koreksi resmi membutuhkan prosedur yang belum tersedia.
+
+Akun operator yang ditunjuk Super Admin dapat diberi modul PERSETUJUAN. Ia dapat mencatat keputusan terpisah untuk dokumen terverifikasi, tetapi harus berbeda dari akun pemeriksa; keputusan dikaitkan dengan versi file dan pemeriksaan. **Catatan ini bukan tanda tangan elektronik tersertifikasi, dan bukan pengganti pengesahan resmi.**
+
+## Kekurangan penting
+
+- Belum semua aksi dan data yang diminta tersedia pada 16 tab, daftar foto pada semua laporan, atau integrasi seluruh jenis dokumen dengan riwayat. Laporan biodata belum menyediakan ekspor PDF/XLSX dengan foto.
+- Perhitungan dan checklist KP/KGB harus ditinjau dengan peraturan dan kondisi terbaru. Belum ada alur koreksi atau pembatalan resmi bagi SK KGB yang sudah menjadi sumber riwayat. Persetujuan belum menyediakan tanda tangan elektronik tersertifikasi.
+- Backup belum mencakup file Drive; pemulihan belum diuji pada layanan Google. Belum tersedia kalender interaktif, sorting dan pagination di semua modul, atau semua filter pada setiap laporan. Ekspor XLSX/PDF hanya untuk laporan tabel.
+- Password menggunakan SHA-256 tersalt, **bukan** fungsi derivasi password lambat seperti Argon2/scrypt/PBKDF2; kebijakan password, rate limiting, isolasi peran, perlindungan sesi, tipe/ukuran file, transaksi lintas Drive-Sheets, izin berbagi Drive dan ketahanan terhadap penyalahgunaan membutuhkan audit dan perbaikan. Pembatasan hak akses Google dan RPC bukan pengganti audit keamanan. Jangan menyimpan NIK, NIP, dokumen atau data pribadi sebenarnya pada prototipe ini.
+- Akses frontend memakai `google.script.run` di HTML Service, bukan Fetch API; pembukaan lokal bukan simulasi backend. CDN harus dapat diakses oleh browser pengguna.
+
+## Pengujian
+
+Jalankan dari root repositori:
+
+```sh
+node SIPEG-KELAPA/tests/smoke.cjs
+node --check < SIPEG-KELAPA/Code.gs
+node --check < SIPEG-KELAPA/setup.gs
+npm install --prefix SIPEG-KELAPA/tests
+npm test --prefix SIPEG-KELAPA/tests
+```
+
+Pengujian lokal menggunakan stub dan DOM tiruan, **bukan** layanan Google. Uji integrasi 20 poin pada prompt, terutama isolasi dokumen antarpegawai, upload/preview/download, trigger dan backup, **belum dijalankan pada layanan Google**. Jangan menyatakan sistem siap produksi sebelum seluruh persyaratan dan pengujian tersebut terpenuhi.
