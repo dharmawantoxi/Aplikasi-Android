@@ -18,6 +18,19 @@ function Test-SipegUrl([string]$Value) {
         ($uri.AbsolutePath -cmatch '^/macros/s/' -or $uri.AbsolutePath -cmatch '^/a/macros/[A-Za-z0-9.-]+/s/')
 }
 
+# Source paths are fixed to the extracted application root; no user-supplied
+# paths or filenames are accepted by the clipboard helper.
+function Get-BundledSourcePath([string]$Name) {
+    $allowed = @('Code.gs', 'setup.gs', 'index.html', 'appsscript.json')
+    if ($allowed -cnotcontains $Name) { throw 'Berkas tidak dikenal.' }
+    $appRoot = Split-Path -Parent $PSScriptRoot
+    $path = Join-Path $appRoot $Name
+    if (-not (Test-Path -LiteralPath $path -PathType Leaf)) {
+        throw "Berkas $Name tidak ditemukan. Ekstrak seluruh isi ZIP, bukan hanya folder Windows."
+    }
+    return $path
+}
+
 if ($SelfTest) {
     $cases = @(
         @{ Url = 'https://script.google.com/macros/s/AKfycb-123_ABC/exec'; Valid = $true },
@@ -32,7 +45,13 @@ if ($SelfTest) {
     foreach ($case in $cases) {
         if ((Test-SipegUrl $case.Url) -ne $case.Valid) { throw "Tes URL gagal: $($case.Url)" }
     }
-    Write-Output 'Semua tes validasi URL berhasil.'
+    foreach ($name in @('Code.gs', 'setup.gs', 'index.html', 'appsscript.json')) {
+        if (-not (Test-Path -LiteralPath (Get-BundledSourcePath $name) -PathType Leaf)) { throw "Berkas tidak ditemukan: $name" }
+    }
+    $rejected = $false
+    try { [void](Get-BundledSourcePath '../Code.gs') } catch { $rejected = $true }
+    if (-not $rejected) { throw 'Tes pembatasan nama berkas gagal.' }
+    Write-Output 'Tes validasi URL dan berkas bawaan berhasil.'
     exit 0
 }
 
@@ -98,11 +117,162 @@ function Open-Sipeg([string]$Url) {
     }
 }
 
+# This wizard is a guide, not an installer: Google authentication and the
+# Apps Script editor remain in the system browser. It reads only bundled source.
+function Get-BundledSourceText([string]$Name) {
+    if ($Name -ceq 'Code.gs + setup.gs') { $names = @('Code.gs', 'setup.gs') }
+    else { $names = @($Name) }
+    [string[]]$parts = @()
+    foreach ($item in $names) {
+        $path = Get-BundledSourcePath $item
+        $text = [System.IO.File]::ReadAllText($path, [System.Text.Encoding]::UTF8)
+        if ([string]::IsNullOrWhiteSpace($text)) { throw "Berkas $item kosong." }
+        $parts += $text
+    }
+    return [string]::Join("`r`n`r`n", $parts)
+}
+function Copy-BundledSource([string]$Name) {
+    [System.Windows.Forms.Clipboard]::SetText((Get-BundledSourceText $Name))
+}
+
+function Show-InstallWizard([string]$ExistingUrl, [System.Windows.Forms.IWin32Window]$Owner) {
+    $wizard = New-Object System.Windows.Forms.Form
+    $wizard.Text = 'Panduan Pemasangan - SIPEG KELAPA'
+    $wizard.ClientSize = New-Object System.Drawing.Size(690, 535)
+    $wizard.FormBorderStyle = [System.Windows.Forms.FormBorderStyle]::FixedDialog
+    $wizard.MaximizeBox = $false
+    $wizard.MinimizeBox = $false
+    $wizard.StartPosition = 'CenterParent'
+    $wizard.Font = New-Object System.Drawing.Font('Segoe UI', 9)
+    $wizard.BackColor = [System.Drawing.Color]::White
+
+    $heading = New-Object System.Windows.Forms.Label
+    $heading.Text = 'Panduan pemasangan Google'
+    $heading.Font = New-Object System.Drawing.Font('Segoe UI', 15, [System.Drawing.FontStyle]::Bold)
+    $heading.ForeColor = [System.Drawing.Color]::FromArgb(22, 41, 77)
+    $heading.Location = New-Object System.Drawing.Point(20, 14)
+    $heading.AutoSize = $true
+    $wizard.Controls.Add($heading)
+
+    $intro = New-Object System.Windows.Forms.Label
+    $intro.Text = 'Satu tempat untuk petunjuk dan berkas. Langkah Google tetap dilakukan di browser.'
+    $intro.Location = New-Object System.Drawing.Point(22, 50)
+    $intro.Size = New-Object System.Drawing.Size(645, 35)
+    $wizard.Controls.Add($intro)
+
+    $tabs = New-Object System.Windows.Forms.TabControl
+    $tabs.Location = New-Object System.Drawing.Point(20, 88)
+    $tabs.Size = New-Object System.Drawing.Size(650, 385)
+    $wizard.Controls.Add($tabs)
+
+    $page1 = New-Object System.Windows.Forms.TabPage
+    $page1.Text = '1. Spreadsheet'
+    $tabs.TabPages.Add($page1)
+    $step1 = New-Object System.Windows.Forms.Label
+    $step1.Location = New-Object System.Drawing.Point(18, 18)
+    $step1.Size = New-Object System.Drawing.Size(595, 188)
+    $step1.Text = "1. Klik tombol di bawah untuk membuka Google Sheets di browser.`r`n`r`n2. Login ke akun Google yang akan menjadi pemilik database, lalu buat spreadsheet kosong khusus pengujian.`r`n`r`n3. Di spreadsheet itu pilih Ekstensi > Apps Script. Jendela editor akan terbuka di browser.`r`n`r`n4. Kembali ke panduan ini, lalu pilih tab 2. Berkas.`r`n`r`nGunakan data fiktif. Sistem ini belum siap untuk data pegawai nyata."
+    $page1.Controls.Add($step1)
+    $openSheet = New-Object System.Windows.Forms.Button
+    $openSheet.Text = 'Buka Google Sheets baru'
+    $openSheet.Location = New-Object System.Drawing.Point(20, 220)
+    $openSheet.Size = New-Object System.Drawing.Size(200, 35)
+    $openSheet.Add_Click({
+        try { Start-Process -FilePath 'https://sheets.google.com/create' | Out-Null }
+        catch { Show-Message "Browser tidak dapat dibuka: $($_.Exception.Message)" 'Error' }
+    })
+    $page1.Controls.Add($openSheet)
+
+    $page2 = New-Object System.Windows.Forms.TabPage
+    $page2.Text = '2. Berkas'
+    $tabs.TabPages.Add($page2)
+    $step2 = New-Object System.Windows.Forms.Label
+    $step2.Location = New-Object System.Drawing.Point(18, 14)
+    $step2.Size = New-Object System.Drawing.Size(595, 111)
+    $step2.Text = "Untuk PROYEK BARU: klik SALIN lalu tempel ke file yang sesuai di editor. Code.gs sudah berisi backend dan installer; jangan membuat setup.gs lagi.`r`n`r`nUntuk appsscript.json: Project Settings > centang Show appsscript.json. Simpan semua file setelah ditempel."
+    $page2.Controls.Add($step2)
+    $fileSpecs = @(
+        @{ Name = 'Code.gs + setup.gs'; Label = 'Code.gs  -  tempel backend + installer ke Code.gs' },
+        @{ Name = 'index.html'; Label = 'index.html  -  buat file HTML baru bernama index' },
+        @{ Name = 'appsscript.json'; Label = 'appsscript.json  -  file manifest di editor' }
+    )
+    for ($i = 0; $i -lt $fileSpecs.Count; $i++) {
+        $fileSpec = $fileSpecs[$i]
+        $copy = New-Object System.Windows.Forms.Button
+        $copy.Text = 'Salin'
+        $copy.Tag = $fileSpec.Name
+        $copy.Location = New-Object System.Drawing.Point(20, (130 + $i * 45))
+        $copy.Size = New-Object System.Drawing.Size(85, 32)
+        $copy.Add_Click({
+            param($sender, $eventArgs)
+            try {
+                Copy-BundledSource ([string]$sender.Tag)
+                $copyStatus.Text = "Isi $($sender.Tag) disalin. Tempel ke file yang sesuai di editor."
+            } catch { Show-Message "Tidak dapat menyalin berkas: $($_.Exception.Message)" 'Error' }
+        })
+        $page2.Controls.Add($copy)
+        $fileLabel = New-Object System.Windows.Forms.Label
+        $fileLabel.Text = $fileSpec.Label
+        $fileLabel.Location = New-Object System.Drawing.Point(118, (136 + $i * 45))
+        $fileLabel.Size = New-Object System.Drawing.Size(490, 30)
+        $page2.Controls.Add($fileLabel)
+    }
+    $copyStatus = New-Object System.Windows.Forms.Label
+    $copyStatus.Location = New-Object System.Drawing.Point(20, 312)
+    $copyStatus.Size = New-Object System.Drawing.Size(585, 30)
+    $copyStatus.ForeColor = [System.Drawing.Color]::FromArgb(25, 105, 64)
+    $page2.Controls.Add($copyStatus)
+
+    $page3 = New-Object System.Windows.Forms.TabPage
+    $page3.Text = '3. Instalasi dan URL'
+    $tabs.TabPages.Add($page3)
+    $step3 = New-Object System.Windows.Forms.Label
+    $step3.Location = New-Object System.Drawing.Point(18, 14)
+    $step3.Size = New-Object System.Drawing.Size(600, 221)
+    $step3.Text = "1. Kembali ke spreadsheet dan muat ulang halaman. Pilih SIPEG KELAPA > Instalasi awal.`r`n`r`n2. Tinjau dan setujui izin Google. Saat diminta, buat password awal unik minimal 12 karakter. Username adalah superadmin.`r`n`r`n3. Kembali ke editor Apps Script: Deploy > New deployment > Web app. Pilih Execute as: Me dan batasi akses sesuai kebijakan instansi.`r`n`r`n4. Deploy, salin URL web app yang berakhir dengan /exec, lalu tempel di bawah. Jangan memasukkan password di sini."
+    $page3.Controls.Add($step3)
+    $urlLabel = New-Object System.Windows.Forms.Label
+    $urlLabel.Text = 'URL deployment web app (/exec)'
+    $urlLabel.Location = New-Object System.Drawing.Point(20, 243)
+    $urlLabel.AutoSize = $true
+    $page3.Controls.Add($urlLabel)
+    $urlInput = New-Object System.Windows.Forms.TextBox
+    $urlInput.Location = New-Object System.Drawing.Point(20, 268)
+    $urlInput.Size = New-Object System.Drawing.Size(590, 26)
+    $urlInput.Text = $ExistingUrl
+    $page3.Controls.Add($urlInput)
+    $accept = New-Object System.Windows.Forms.Button
+    $accept.Text = 'Gunakan URL ini'
+    $accept.Location = New-Object System.Drawing.Point(455, 306)
+    $accept.Size = New-Object System.Drawing.Size(155, 34)
+    $accept.Add_Click({
+        $value = $urlInput.Text.Trim()
+        if (-not (Test-SipegUrl $value)) {
+            Show-Message 'Masukkan URL deployment HTTPS Google Apps Script yang berakhir dengan /exec, tanpa query atau fragment.' 'Warning'
+            return
+        }
+        $wizard.Tag = $value
+        $wizard.DialogResult = [System.Windows.Forms.DialogResult]::OK
+        $wizard.Close()
+    })
+    $page3.Controls.Add($accept)
+
+    $closeWizard = New-Object System.Windows.Forms.Button
+    $closeWizard.Text = 'Tutup panduan'
+    $closeWizard.Location = New-Object System.Drawing.Point(535, 487)
+    $closeWizard.Size = New-Object System.Drawing.Size(135, 32)
+    $closeWizard.Add_Click({ $wizard.DialogResult = [System.Windows.Forms.DialogResult]::Cancel; $wizard.Close() })
+    $wizard.Controls.Add($closeWizard)
+    $wizard.CancelButton = $closeWizard
+    if ($wizard.ShowDialog($Owner) -eq [System.Windows.Forms.DialogResult]::OK) { return [string]$wizard.Tag }
+    return ''
+}
+
 function Show-Setup([string]$CurrentUrl) {
     $form = New-Object System.Windows.Forms.Form
     $form.Text = $caption
-    $form.ClientSize = New-Object System.Drawing.Size(620, 400)
-    $form.MinimumSize = New-Object System.Drawing.Size(630, 435)
+    $form.ClientSize = New-Object System.Drawing.Size(620, 475)
+    $form.MinimumSize = New-Object System.Drawing.Size(630, 510)
     $form.StartPosition = 'CenterScreen'
     $form.Font = New-Object System.Drawing.Font('Segoe UI', 9)
     $form.BackColor = [System.Drawing.Color]::White
@@ -118,23 +288,35 @@ function Show-Setup([string]$CurrentUrl) {
     $description = New-Object System.Windows.Forms.Label
     $description.Location = New-Object System.Drawing.Point(27, 70)
     $description.Size = New-Object System.Drawing.Size(560, 91)
-    $description.Text = "Peluncur ini membuka aplikasi di jendela Windows. Masukkan URL web app Google Apps Script yang sudah dipasang dan di-deploy oleh administrator.`r`n`r`nPeluncur ini belum memasang backend Google secara otomatis. Login dan izin Google tetap diperlukan. Gunakan data contoh saja."
+    $description.Text = "Jika belum memiliki URL, buka Panduan Setup di bawah. Petunjuk dan tombol salin berkas tersedia dari satu jendela.`r`n`r`nLogin, persetujuan izin, menempel berkas dan deployment tetap dilakukan di browser. Gunakan data contoh saja."
     $form.Controls.Add($description)
 
+    $guidedButton = New-Object System.Windows.Forms.Button
+    $guidedButton.Text = 'Buka Panduan Setup Google'
+    $guidedButton.Location = New-Object System.Drawing.Point(27, 167)
+    $guidedButton.Size = New-Object System.Drawing.Size(220, 32)
+    $guidedButton.Add_Click({
+        try {
+            $chosen = Show-InstallWizard $urlBox.Text $form
+            if ($chosen) { $urlBox.Text = $chosen }
+        } catch { Show-Message "Panduan tidak dapat dibuka: $($_.Exception.Message)" 'Error' }
+    })
+    $form.Controls.Add($guidedButton)
+
     $label = New-Object System.Windows.Forms.Label
-    $label.Text = 'URL deployment web app (berakhir dengan /exec)'
-    $label.Location = New-Object System.Drawing.Point(27, 172)
+    $label.Text = 'Sudah punya URL deployment web app (/exec)?'
+    $label.Location = New-Object System.Drawing.Point(27, 216)
     $label.AutoSize = $true
     $form.Controls.Add($label)
 
-    $input = New-Object System.Windows.Forms.TextBox
-    $input.Location = New-Object System.Drawing.Point(27, 197)
-    $input.Size = New-Object System.Drawing.Size(565, 26)
-    $input.Text = $CurrentUrl
-    $form.Controls.Add($input)
+    $urlBox = New-Object System.Windows.Forms.TextBox
+    $urlBox.Location = New-Object System.Drawing.Point(27, 241)
+    $urlBox.Size = New-Object System.Drawing.Size(565, 26)
+    $urlBox.Text = $CurrentUrl
+    $form.Controls.Add($urlBox)
 
     $example = New-Object System.Windows.Forms.Label
-    $example.Location = New-Object System.Drawing.Point(27, 228)
+    $example.Location = New-Object System.Drawing.Point(27, 272)
     $example.Size = New-Object System.Drawing.Size(565, 35)
     $example.ForeColor = [System.Drawing.Color]::DimGray
     $example.Text = 'Gunakan URL deployment milik Anda. URL /dev atau URL dari situs lain tidak diterima.'
@@ -142,7 +324,7 @@ function Show-Setup([string]$CurrentUrl) {
 
     $shortcutOption = New-Object System.Windows.Forms.CheckBox
     $shortcutOption.Text = 'Buat shortcut di Desktop (jangan pindahkan folder peluncur)'
-    $shortcutOption.Location = New-Object System.Drawing.Point(27, 272)
+    $shortcutOption.Location = New-Object System.Drawing.Point(27, 315)
     $shortcutOption.Size = New-Object System.Drawing.Size(550, 30)
     $desktopDir = [Environment]::GetFolderPath('DesktopDirectory')
     $shortcutOption.Checked = [bool]($desktopDir -and -not (Test-Path -LiteralPath (Join-Path $desktopDir 'SIPEG KELAPA.lnk')))
@@ -150,20 +332,20 @@ function Show-Setup([string]$CurrentUrl) {
 
     $cancel = New-Object System.Windows.Forms.Button
     $cancel.Text = 'Batal'
-    $cancel.Location = New-Object System.Drawing.Point(387, 330)
+    $cancel.Location = New-Object System.Drawing.Point(387, 402)
     $cancel.Size = New-Object System.Drawing.Size(88, 34)
     $cancel.Add_Click({ $form.DialogResult = [System.Windows.Forms.DialogResult]::Cancel; $form.Close() })
     $form.Controls.Add($cancel)
 
     $save = New-Object System.Windows.Forms.Button
     $save.Text = 'Simpan dan buka'
-    $save.Location = New-Object System.Drawing.Point(482, 330)
+    $save.Location = New-Object System.Drawing.Point(482, 402)
     $save.Size = New-Object System.Drawing.Size(110, 34)
     $save.BackColor = [System.Drawing.Color]::FromArgb(22, 41, 77)
     $save.ForeColor = [System.Drawing.Color]::White
     $save.FlatStyle = [System.Windows.Forms.FlatStyle]::Flat
     $save.Add_Click({
-        $candidate = $input.Text.Trim()
+        $candidate = $urlBox.Text.Trim()
         if (-not (Test-SipegUrl $candidate)) {
             Show-Message 'URL tidak valid. Masukkan URL HTTPS deployment Google Apps Script yang berakhir dengan /exec.' 'Warning'
             return
