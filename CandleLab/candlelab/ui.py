@@ -584,7 +584,7 @@ class CandleLabApp(tk.Tk):
             return False
         from PIL import ImageDraw, ImageTk
         from subprocess import TimeoutExpired
-        from .layout_scan import scan
+        from .layout_scan import scan, saved_history_fallback
         from .broker_timer import timer_engine, screen_words
         bounds = (0, 0, self.winfo_screenwidth(), self.winfo_screenheight())
         self.withdraw()
@@ -603,11 +603,16 @@ class CandleLabApp(tk.Tk):
             return False
         finally:
             self.deiconify()
+        detected_history = regions["Trading History"]
+        proposed_history = saved_history_fallback(detected_history, self.state.history_region, image.size)
+        reused = not detected_history and proposed_history is not None
+        if reused:
+            regions["Trading History"] = proposed_history
         draw = ImageDraw.Draw(image)
         for label, rect in regions.items():
             if rect:
                 draw.rectangle(rect, outline="blue", width=4)
-                draw.text(rect[:2], label, fill="white", stroke_width=2, stroke_fill="blue")
+                draw.text(rect[:2], "History (tersimpan)" if reused and label == "Trading History" else label, fill="white", stroke_width=2, stroke_fill="blue")
         image.thumbnail((880, 440))
         win = tk.Toplevel(self)
         win.title("Periksa area broker • monitor utama")
@@ -615,6 +620,8 @@ class CandleLabApp(tk.Tk):
         tk.Label(win, image=photo).pack()
         missing = ", ".join(k for k,v in regions.items() if not v)
         ttk.Label(win, text="Tidak ditemukan: " + (missing or "—")).pack()
+        if reused:
+            ttk.Label(win, text="History tidak terdeteksi. Periksa kotak History tersimpan sebelum menyetujui.").pack()
         accepted = []
         def accept():
             accepted.append(True)
@@ -695,10 +702,20 @@ class CandleLabApp(tk.Tk):
             return
         if not messagebox.askokcancel("Trading History", "Pilih tepat dua baris posisi terbaru dari batas atas baris pertama sampai batas bawah baris kedua. Sertakan jam, panah dan hasil, tanpa judul panel. Jangan gulir saat live.", parent=self):
             return
-        capture = select_and_capture(self)
+        try:
+            capture = select_and_capture(self, history=True)
+        except (RuntimeError, OSError, ValueError) as exc:
+            messagebox.showerror("Kalibrasi History gagal", str(exc), parent=self)
+            return
         if capture:
+            previous = self.state.history_region
             self.state.history_region = capture[1]
-            self._save()
+            if not self._save():
+                self.state.history_region = previous
+                return
+            msg = f"Trading History tersimpan • area: {capture[1]}"
+            self._log(INFO, msg)
+            messagebox.showinfo("Kalibrasi Trading History", msg, parent=self)
 
     def _read_history(self):
         if not self.state.history_region:

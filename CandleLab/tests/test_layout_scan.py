@@ -40,3 +40,13 @@ class ScanTests(unittest.TestCase):
         for i in range(8):
             draw.rectangle((185+i*44, 340-i*6, 204+i*44, 415), fill='green' if i%2 else 'red')
         self.assertIsNone(scan(im)['Chart'])
+
+    def test_missing_history_reuses_reviewable_saved_box_only(self):
+        from candlelab.layout_scan import saved_history_fallback
+        saved = (118, 299, 479, 469)
+        size = (1920, 1080)
+        self.assertEqual(saved_history_fallback(None, saved, size), saved)
+        self.assertIsNone(saved_history_fallback(None, saved, (320, 240)))
+        self.assertIsNone(saved_history_fallback(None, None, size))
+        new = (10, 20, 100, 120)
+        self.assertEqual(saved_history_fallback(new, saved, size), new)
