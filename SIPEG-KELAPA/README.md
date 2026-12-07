@@ -11,7 +11,8 @@ Prototipe sistem informasi kepegawaian dan arsip digital untuk Kelurahan Kelapa,
 - `setup.gs` — instalasi spreadsheet, konfigurasi, akun awal, folder Drive, data fiktif opsional dan trigger alarm.
 - `appsscript.json` — manifest zona waktu dan cakupan izin.
 - `tests/smoke.cjs` — pengujian lokal backend menggunakan stub.
-- `tests/ui.cjs` — pengujian DOM antarmuka dengan jembatan Apps Script palsu.
+- `tests/ui.cjs`, `tests/navigation.cjs` — pengujian DOM dan navigasi dengan jembatan Apps Script palsu.
+- `tests/performance.cjs` — pemeriksaan regresi jumlah permintaan dan hak akses dengan stub, bukan benchmark waktu nyata.
 
 ## Peluncur Windows
 
@@ -29,6 +30,21 @@ Folder [`Windows/`](Windows/) berisi peluncur yang dapat dibuka dengan klik dua 
 6. Sesudah perubahan kode, buat versi deployment baru agar perubahan tampil di web app. `index.html` yang dibuka langsung di browser hanya menunjukkan halaman masuk: RPC memerlukan lingkungan Apps Script, bukan server lokal.
 
 Menu instalasi menghindari pembuatan ulang akun, tetapi jangan jalankan pada spreadsheet berisi data penting. Gunakan akun Google khusus, batasi administrator Drive dan cadangkan terlebih dahulu.
+
+## Memperbarui deployment pengujian yang sudah ada
+
+Simpan cadangan spreadsheet dan salinan kode proyek terlebih dahulu. Pembaruan kode tidak memerlukan pembuatan spreadsheet baru atau menjalankan **Instalasi awal** lagi.
+
+1. Buka Apps Script yang terikat ke spreadsheet pengujian. Periksa susunan file yang sudah ada.
+2. Jika proyek memiliki `Code.gs` dan `setup.gs` terpisah, ganti isi `Code.gs` dengan isi `Code.gs` dari paket baru. Biarkan `setup.gs` tetap terpisah. Jika memakai kode gabungan dari panduan Windows (tidak ada `setup.gs` terpisah), ganti isi `Code.gs` dengan gabungan `Code.gs` lalu `setup.gs` dari paket baru, atau gunakan tombol salin kode gabungan pada panduan. **Jangan** menyisakan `setup.gs` terpisah jika menggunakan kode gabungan: fungsi akan terduplikasi.
+3. Ganti isi file HTML `index` dengan `index.html` dari paket baru dan simpan. Jangan menghapus sheet, folder Drive, atau membuat ulang akun untuk pembaruan ini.
+4. Pilih **Deploy → Manage deployments**, edit deployment web app yang sedang dipakai, pilih **New version**, lalu **Deploy**. Buka ulang URL `/exec` yang sama dan muat ulang jendela aplikasi. Memperbarui ZIP Windows saja tidak memperbarui kode yang sudah terpasang di Google.
+
+## Catatan responsivitas
+
+Pemilihan pegawai menggunakan daftar yang lebih ringkas, pengecekan sesi yang sama tidak dilakukan dua kali, dashboard menghindari pembacaan pegawai berulang, dan folder yang sudah ada tidak lagi memeriksa semua 15 subfolder pada setiap operasi. Subfolder tujuan tetap dibuat jika diperlukan. Thumbnail dimuat maksimal dua sekaligus dan respons menu lama tidak menimpa menu yang lebih baru. Penyimpanan tetap menunggu konfirmasi server dan tombol menunjukkan proses berjalan; jangan mengulangi penyimpanan sebelum memeriksa hasilnya.
+
+Google Apps Script, Sheets, Drive, jaringan, ukuran data dan antrean lock tetap dapat menyebabkan jeda; pembuatan pegawai baru tetap membuat struktur folder standar. Waktu respons sesungguhnya belum diukur di layanan Google, sehingga tidak ada jaminan durasi. Jika masih lambat, catat waktu dari klik hingga hasil, nama operasi, serta durasi/status `api` di halaman Executions. Jangan kirim data pribadi atau password.
 
 ## Cakupan prototipe
 

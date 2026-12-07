@@ -118,8 +118,8 @@ function getSheet_(name) {
 }
 
 /** Baca seluruh baris sheet menjadi array objek (nilai Date dinormalkan ke string) */
-function readAll_(name) {
-  const sh = getSheet_(name);
+function readAll_(name, existingSheet) {
+  const sh = existingSheet || getSheet_(name);
   const cols = SCHEMAS[name];
   const lr = sh.getLastRow();
   if (lr < 2) return [];
@@ -152,7 +152,7 @@ function insertObj_(name, obj, idPrefix, extra) {
 function updateObj_(name, id, patch) {
   const sh = getSheet_(name);
   const cols = SCHEMAS[name];
-  const list = readAll_(name);
+  const list = readAll_(name, sh);
   let target = null;
   for (let i = 0; i < list.length; i++) { if (list[i].id === id || list[i].key === id) { target = list[i]; break; } }
   if (!target) throw new Error('Data tidak ditemukan (' + name + '): ' + id);
@@ -168,7 +168,7 @@ function updateObj_(name, id, patch) {
 
 function deleteObj_(name, id) {
   const sh = getSheet_(name);
-  const list = readAll_(name);
+  const list = readAll_(name, sh);
   for (let i = 0; i < list.length; i++) {
     if (list[i].id === id || list[i].key === id) { sh.deleteRow(list[i]._row); return true; }
   }
@@ -257,7 +257,7 @@ function requireModule_(sess, mod) {
 
 /** Pembungkus fungsi API: validasi sesi + hak akses + lock anti-tabrakan */
 function W_(mod, fn) {
-  return function (payload) {
+  const wrapped = function (payload) {
     try {
       const sess = requireSession_(payload);
       if (mod) requireModule_(sess, mod);
@@ -269,6 +269,9 @@ function W_(mod, fn) {
       } finally { lock.releaseLock(); }
     } catch (err) { return errObj_(err); }
   };
+  // This wrapper already validates the current user and permissions per request.
+  wrapped.checksSession = true;
+  return wrapped;
 }
 
 function getLoginLockKey_(username) { return 'LOGINFAIL_' + String(username).trim().toLowerCase(); }
@@ -411,19 +414,22 @@ function folderLabel_(pegawai) {
   return (pegawai.kode_folder || '000') + '_' + String(pegawai.nama_lengkap || 'PEGAWAI').replace(/[\\/:*?"<>|]/g, '-').toUpperCase();
 }
 
-/** Pastikan folder pegawai + seluruh subfolder standar tersedia. */
-function ensurePegawaiFolders_(pegawai) {
-  const root = getRootFolder_();
+/** Folder baru tetap mendapat semua subfolder; folder lama hanya diperiksa saat dibutuhkan. */
+function ensurePegawaiFolders_(pegawai, initializeStandard) {
   let pf;
   if (pegawai.folder_drive_id) {
     try { pf = DriveApp.getFolderById(pegawai.folder_drive_id); } catch (e) { pf = null; }
   }
-  if (!pf) pf = childFolder_(root, folderLabel_(pegawai));
+  // A missing employee folder still receives the full standard structure.
+  const needsStandard = !!initializeStandard || !pf;
+  if (!pf) pf = childFolder_(getRootFolder_(), folderLabel_(pegawai));
   if (pf.getName() !== folderLabel_(pegawai)) { try { pf.setName(folderLabel_(pegawai)); } catch (e) { } }
-  const sub = ['00_FOTO_PEGAWAI', '01_IDENTITAS', '02_SK_PENGANGKATAN', '03_KEPANGKATAN', '04_KENAIKAN_GAJI_BERKALA',
-    '05_JABATAN_DAN_MUTASI', '06_PENDIDIKAN', '07_DIKLAT_DAN_SERTIFIKAT', '08_E_KINERJA', '09_SKP',
-    '10_PENILAIAN_KINERJA', '11_CUTI_DAN_IZIN', '12_PENGHARGAAN', '13_DISIPLIN', '14_DOKUMEN_LAINNYA'];
-  sub.forEach(function (s) { childFolder_(pf, s); });
+  if (needsStandard) {
+    const sub = ['00_FOTO_PEGAWAI', '01_IDENTITAS', '02_SK_PENGANGKATAN', '03_KEPANGKATAN', '04_KENAIKAN_GAJI_BERKALA',
+      '05_JABATAN_DAN_MUTASI', '06_PENDIDIKAN', '07_DIKLAT_DAN_SERTIFIKAT', '08_E_KINERJA', '09_SKP',
+      '10_PENILAIAN_KINERJA', '11_CUTI_DAN_IZIN', '12_PENGHARGAAN', '13_DISIPLIN', '14_DOKUMEN_LAINNYA'];
+    sub.forEach(function (s) { childFolder_(pf, s); });
+  }
   return pf;
 }
 
@@ -526,6 +532,14 @@ const listPegawai = W_('PEGAWAI', function (payload) {
   if (status) rows = rows.filter(function (p) { return p.status_pegawai === status; });
   rows.sort(function (a, b) { return String(a.kode_folder).localeCompare(String(b.kode_folder)); });
   return OK_({ rows: rows });
+});
+
+// Selection lists do not need photos, archive counts or full biodata.
+const listPegawaiOptions = W_('PEGAWAI', function () {
+  const rows = readAll_('PEGAWAI').map(function(p) {
+    return {id: p.id, nama_lengkap: p.nama_lengkap, nip: p.nip, kode_folder: p.kode_folder};
+  }).sort(function(a, b) { return String(a.kode_folder).localeCompare(String(b.kode_folder)); });
+  return OK_({rows: rows});
 });
 
 const getPegawaiDetail = W_('PEGAWAI', function (payload, sess) {
@@ -720,9 +734,9 @@ const uploadAvatar = W_(null, function (payload, sess) {
 
 const TIPE_SHEET = { ARSIP: 'ARSIP_DOKUMEN', E_KINERJA: 'E_KINERJA', SKP: 'SKP' };
 
-function namaPegawaiMap_() {
+function namaPegawaiMap_(pegawai) {
   const m = {};
-  readAll_('PEGAWAI').forEach(function (p) { m[p.id] = { nama: [p.gelar_depan, p.nama_lengkap, p.gelar_belakang].filter(Boolean).join(' '), nip: p.nip, jabatan: p.jabatan, unit: p.unit_kerja, jenis: p.jenis_kepegawaian, status: p.status_pegawai }; });
+  (pegawai || readAll_('PEGAWAI')).forEach(function (p) { m[p.id] = { nama: [p.gelar_depan, p.nama_lengkap, p.gelar_belakang].filter(Boolean).join(' '), nip: p.nip, jabatan: p.jabatan, unit: p.unit_kerja, jenis: p.jenis_kepegawaian, status: p.status_pegawai }; });
   return m;
 }
 
@@ -1263,8 +1277,8 @@ function statusDariChecklist_(checklistJson) {
   return done === cl.length ? 'LENGKAP' : 'BELUM LENGKAP (' + done + '/' + cl.length + ')';
 }
 
-function enrichMonitoring_(rows, jenis) {
-  const pm = namaPegawaiMap_();
+function enrichMonitoring_(rows, jenis, names) {
+  const pm = names || namaPegawaiMap_();
   const today = todayStr_();
   return rows.map(function (r) {
     const o = Object.assign({}, r);
@@ -1447,7 +1461,7 @@ const getDashboard = W_('DASHBOARD', function (payload, sess) {
   const pen = readAll_('PENILAIAN_KINERJA');
   const notif = readAll_('NOTIFIKASI');
   const logs = readAll_('LOG_AKTIVITAS');
-  const pm = namaPegawaiMap_();
+  const pm = namaPegawaiMap_(pegawai);
 
   const stats = {
     total_pegawai: pegawai.length,
@@ -1474,8 +1488,8 @@ const getDashboard = W_('DASHBOARD', function (payload, sess) {
     return { kategori: k, jumlah: Object.keys(pegawaiAda).length };
   });
 
-  const mkp = enrichMonitoring_(readAll_('MONITORING_KP'), 'KP');
-  const mkg = enrichMonitoring_(readAll_('MONITORING_KGB'), 'KGB');
+  const mkp = enrichMonitoring_(readAll_('MONITORING_KP'), 'KP', pm);
+  const mkg = enrichMonitoring_(readAll_('MONITORING_KGB'), 'KGB', pm);
   stats.dekat_kp = mkp.filter(function (r) { return r.sisa_bulan !== null && r.sisa_bulan <= 6; }).length;
   stats.dekat_kgb = mkg.filter(function (r) { return r.sisa_bulan !== null && r.sisa_bulan <= 6; }).length;
 
@@ -1937,9 +1951,9 @@ const deleteMaster = W_('PENGATURAN', function (payload, sess) {
 /** Explicit RPC allowlist; private helpers cannot be invoked by browser clients. */
 function api(request) {
   request = request || {};
-  const methods = { login: login_, checkSession: checkSession_, logout: logout_, changePassword: changePassword_, requestPasswordReset: requestPasswordReset_, listKategori: listKategori_, saveKategori: saveKategori, previewFile: previewFile_, downloadFile: downloadFile_, listPegawai: listPegawai, getPegawaiDetail: getPegawaiDetail, savePegawai: savePegawai, setPegawaiStatus: setPegawaiStatus, listFoto: listFoto, uploadFoto: uploadFoto, setFotoAktif: setFotoAktif, deleteFoto: deleteFoto, listDokumen: listDokumen, uploadDokumen: uploadDokumen, updateDokumenMeta: updateDokumenMeta, replaceDokumen: replaceDokumen, deleteDokumen: deleteDokumen, listEkinerja: listEkinerja, uploadEkinerja: uploadEkinerja, listSkp: listSkp, uploadSkp: uploadSkp, editKinerjaDokumen: editKinerjaDokumen, deleteEkinerja: deleteEkinerja, deleteSkp: deleteSkp, saveRiwayat: saveRiwayat, listRiwayat: listRiwayat, deleteRiwayat: deleteRiwayat, savePenilaian: savePenilaian, deletePenilaian: deletePenilaian, listVerifikasi: listVerifikasi, verifyDokumen: verifyDokumen, approveDokumen: approveDokumen, listPersetujuan: listPersetujuan, listMonitoringKP: listMonitoringKP, listMonitoringKGB: listMonitoringKGB, saveMonitoringKP: saveMonitoringKP, saveMonitoringKGB: saveMonitoringKGB, listNotifikasi: listNotifikasi, tandaiNotifikasi: tandaiNotifikasi, tandaiSemuaNotifikasi: tandaiSemuaNotifikasi, getDashboard: getDashboard, jalankanAlarm: jalankanAlarm, getLaporan: getLaporan, listUsers: listUsers, saveUser: saveUser, toggleUserStatus: toggleUserStatus, resetUserPassword: resetUserPassword, listLog: listLog, createBackup: createBackup, listBackup: listBackup, restoreBackup: restoreBackup };
+  const methods = { login: login_, checkSession: checkSession_, logout: logout_, changePassword: changePassword_, requestPasswordReset: requestPasswordReset_, listKategori: listKategori_, saveKategori: saveKategori, previewFile: previewFile_, downloadFile: downloadFile_, listPegawai: listPegawai, listPegawaiOptions: listPegawaiOptions, getPegawaiDetail: getPegawaiDetail, savePegawai: savePegawai, setPegawaiStatus: setPegawaiStatus, listFoto: listFoto, uploadFoto: uploadFoto, setFotoAktif: setFotoAktif, deleteFoto: deleteFoto, listDokumen: listDokumen, uploadDokumen: uploadDokumen, updateDokumenMeta: updateDokumenMeta, replaceDokumen: replaceDokumen, deleteDokumen: deleteDokumen, listEkinerja: listEkinerja, uploadEkinerja: uploadEkinerja, listSkp: listSkp, uploadSkp: uploadSkp, editKinerjaDokumen: editKinerjaDokumen, deleteEkinerja: deleteEkinerja, deleteSkp: deleteSkp, saveRiwayat: saveRiwayat, listRiwayat: listRiwayat, deleteRiwayat: deleteRiwayat, savePenilaian: savePenilaian, deletePenilaian: deletePenilaian, listVerifikasi: listVerifikasi, verifyDokumen: verifyDokumen, approveDokumen: approveDokumen, listPersetujuan: listPersetujuan, listMonitoringKP: listMonitoringKP, listMonitoringKGB: listMonitoringKGB, saveMonitoringKP: saveMonitoringKP, saveMonitoringKGB: saveMonitoringKGB, listNotifikasi: listNotifikasi, tandaiNotifikasi: tandaiNotifikasi, tandaiSemuaNotifikasi: tandaiSemuaNotifikasi, getDashboard: getDashboard, jalankanAlarm: jalankanAlarm, getLaporan: getLaporan, listUsers: listUsers, saveUser: saveUser, toggleUserStatus: toggleUserStatus, resetUserPassword: resetUserPassword, listLog: listLog, createBackup: createBackup, listBackup: listBackup, restoreBackup: restoreBackup };
   if (!Object.prototype.hasOwnProperty.call(methods, request.action)) return {ok:false,error:"Operasi tidak tersedia."};
-  try { if (['login','requestPasswordReset'].indexOf(request.action) === -1) requireSession_(request.payload || {}); return methods[request.action](request.payload || {}); } catch(e) { return {ok:false,error:String(e.message || e)}; }
+  try { if (!methods[request.action].checksSession && ['login','requestPasswordReset'].indexOf(request.action) === -1) requireSession_(request.payload || {}); return methods[request.action](request.payload || {}); } catch(e) { return {ok:false,error:String(e.message || e)}; }
 }
 
 function sheetLiteral_(v) { return typeof v === 'string' && /^[=+\-@]/.test(v) ? "'" + v : v; }
