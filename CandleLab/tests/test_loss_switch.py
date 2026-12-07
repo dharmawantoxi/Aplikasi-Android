@@ -19,3 +19,13 @@ class SwitchTests(unittest.TestCase):
                 signal = reverse_base(CloseSignal(direction, 'Uji', kind))
                 self.assertEqual((signal.predicted_direction, signal.signal_type), (-direction, kind))
         self.assertFalse(reverse_base(CloseSignal()).available)
+
+    def test_conditional_window_latches_only_for_its_family(self):
+        from candlelab.loss_switch import ConditionalReverse
+        rule = ConditionalReverse()
+        base = CloseSignal(1, '', 'pola', 'panel-1-pendek')
+        for score, expected in [(None,-1), (-1,-1), (-1,-1), (0,-1), (-1,1), (1,1), (1,1), (1,-1)]:
+            rule.settled(base.learning_family, 1, -1, score)
+            self.assertEqual(rule.signal(base).predicted_direction, expected)
+            self.assertEqual(rule.signal(CloseSignal(1,'','tembus')).predicted_direction,-1)
+        self.assertFalse(rule.signal(CloseSignal()).available)
