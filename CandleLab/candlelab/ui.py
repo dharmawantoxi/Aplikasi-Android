@@ -37,7 +37,7 @@ from .model import (
     DOJI, GREEN as GREEN_DIRECTION, PRIOR_STRENGTH, RED as RED_DIRECTION,
     Candle, CandleModel, CloseSignal, LIVE_STRATEGY, pattern_only_reverse, range_breakout, make_demo_candles,
 )
-from .loss_switch import SWITCH, PATTERN, MODES, REVERSE, LossSwitch, reverse_base
+from .loss_switch import SWITCH, PATTERN, MODES, REVERSE, CONDITIONAL, ConditionalReverse, LossSwitch, reverse_base
 from .positions import Position, session_result, flip_evidence
 from .storage import JsonStore, LIVE_ROUNDS_KEPT
 from .screen_capture import capture_region, capture_after_overlay_closed
@@ -87,6 +87,7 @@ class CandleLabApp(tk.Tk):
         self.capture_waiting = False
         self.capture_blocked = False
         self.live_hud = None
+        self.conditional_reverse = ConditionalReverse()
         self.panel_auto_pattern = False
         self.hud_mode = False
         self.overlay = None
@@ -745,6 +746,8 @@ class CandleLabApp(tk.Tk):
             return
         row = matches[0].row
         if row.broker_score is None:
+            if row.session == self.position_session:
+                self.conditional_reverse.settled(row.signal_family, row.base_direction, row.direction, score)
             if self.live_strategy == SWITCH and row.session == self.position_session:
                 self.loss_switch.settled(score)
                 if score == -1:
@@ -1267,8 +1270,9 @@ class CandleLabApp(tk.Tk):
         self.history_reader = HistoryReader()
         self.history_pending = []
         self.panel_auto_pattern = not overlay
+        self.conditional_reverse = ConditionalReverse()
         self.loss_switch = LossSwitch()
-        self.live_strategy = self.state.direction_mode if self.state.direction_mode in (SWITCH, PATTERN, REVERSE) else LIVE_STRATEGY
+        self.live_strategy = self.state.direction_mode if self.state.direction_mode in (SWITCH, PATTERN, REVERSE, CONDITIONAL) else LIVE_STRATEGY
         self._benchmark_direction = DOJI
         self.position_session = datetime.now().isoformat(sep=" ", timespec="seconds") + " • " + self.live_strategy
         self.minute_gate = MinuteGate(self.state.entry_seconds)
@@ -1617,7 +1621,12 @@ class CandleLabApp(tk.Tk):
         self._adaptive_direction = prediction.predicted_direction
         candidate = pattern_only_reverse(base)
         self._pattern_direction = candidate.predicted_direction
-        if self.live_strategy == REVERSE:
+        self._signal_family = base.learning_family or base.signal_type
+        conditional = self.conditional_reverse.signal(base)
+        self._conditional_direction = conditional.predicted_direction
+        if self.live_strategy == CONDITIONAL:
+            prediction = conditional
+        elif self.live_strategy == REVERSE:
             prediction = reverse_base(base)
         elif self.live_strategy == SWITCH:
             prediction = self.loss_switch.signal(base)
@@ -1697,7 +1706,8 @@ class CandleLabApp(tk.Tk):
                     datetime.fromtimestamp(captured).strftime("%H:%M:%S"), self.locked_prediction.predicted_direction,
                     learning_key=self._learning_key, base_direction=self._base_direction,
                     pattern_direction=self._pattern_direction, proposed_direction=self._proposed_direction,
-                    adaptive_direction=self._adaptive_direction))
+                    adaptive_direction=self._adaptive_direction, signal_family=self._signal_family,
+                    conditional_direction=self._conditional_direction))
                 del self.state.positions[:-LIVE_ROUNDS_KEPT]
             if self.auto_click_enabled and arah:
                 try:

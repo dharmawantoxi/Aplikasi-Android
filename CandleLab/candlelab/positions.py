@@ -1,6 +1,6 @@
 """Jurnal prospektif posisi demo; harga berasal dari riwayat broker, bukan piksel."""
 from dataclasses import dataclass
-from .loss_switch import SWITCH, PATTERN, REVERSE
+from .loss_switch import SWITCH, PATTERN, REVERSE, CONDITIONAL
 from decimal import Decimal, InvalidOperation
 
 
@@ -29,6 +29,8 @@ class Position:
     pattern_direction: int = 0
     proposed_direction: int = 0
     adaptive_direction: int = 0
+    conditional_direction: int = 0
+    signal_family: str = ''
 
     def settle(self, entry, expiry):
         a, b = price(entry), price(expiry)
@@ -63,16 +65,19 @@ def session_result(rows, session):
             return f'{series.count(1)}W/{series.count(-1)}L • ≥5: {five}, maks {worst}'
         actual = [v for v, _ in paired]
         follow = [v*d for v, d in paired]
-        comparison = ('\nPosisi dinilai yang sama (seri/netral dilewati):\n' + ('Aktual: ' if strategy in (SWITCH, PATTERN, REVERSE) else 'Adaptif: ') + summary(actual)
+        comparison = ('\nPosisi dinilai yang sama (seri/netral dilewati):\n' + ('Aktual: ' if strategy in (SWITCH, PATTERN, REVERSE, CONDITIONAL) else 'Adaptif: ') + summary(actual)
                       + '\nIkuti dasar: ' + summary(follow) + '\nBalik dasar: ' + summary([-v for v in follow]))
         judged = [r for r in rows if r.session == session and r.base_direction in (-1, 1) and r.score() is not None]
         if all(r.adaptive_direction in (-1, 1) for r in judged):
             adaptive = [r.score()*r.direction*r.adaptive_direction for r in judged]
             saved = sum(a == 1 and b == -1 for a,b in zip(adaptive, follow))
             harmed = sum(a == -1 and b == 1 for a,b in zip(adaptive, follow))
-            if strategy in (SWITCH, PATTERN, REVERSE):
+            if strategy in (SWITCH, PATTERN, REVERSE, CONDITIONAL):
                 comparison += '\nAdaptif (tanpa klik kedua): ' + summary(adaptive)
             comparison += f'\nKoreksi adaptif vs dasar: {saved} loss menjadi win; {harmed} win menjadi loss.'
+        if all(r.conditional_direction in (-1, 1) for r in judged):
+            series = [r.score()*r.direction*r.conditional_direction for r in judged]
+            comparison += '\nBALIK bersyarat: ' + summary(series)
         if all(r.pattern_direction in (-1, 1) for r in judged):
             series = [r.score()*r.direction*r.pattern_direction for r in judged]
             comparison += '\nBalik pola saja: ' + summary(series) + f' ({pct(series.count(1))})'
