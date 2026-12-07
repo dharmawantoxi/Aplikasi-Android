@@ -87,6 +87,7 @@ class CandleLabApp(tk.Tk):
         self.capture_waiting = False
         self.capture_blocked = False
         self.live_hud = None
+        self.panel_auto_pattern = False
         self.hud_mode = False
         self.overlay = None
         self.overlay_mode = False
