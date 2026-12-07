@@ -1,0 +1,9 @@
+{
+  "private": true,
+  "scripts": {
+    "test": "cd ../.. && node SIPEG-KELAPA/tests/smoke.cjs && node SIPEG-KELAPA/tests/ui.cjs"
+  },
+  "devDependencies": {
+    "jsdom": "26.1.0"
+  }
+}

@@ -21,7 +21,7 @@ const APP_CONFIG = {
 
 /** Modul hak akses (SUPER_ADMIN = semua; OPERATOR sesuai daftar di kolom permissions) */
 const MODULES = ['DASHBOARD', 'PEGAWAI', 'FOTO', 'ARSIP', 'E_KINERJA', 'SKP', 'VERIFIKASI',
-  'MONITORING_KP', 'MONITORING_KGB', 'NOTIFIKASI', 'LAPORAN', 'PENGGUNA', 'LOG', 'BACKUP', 'PENGATURAN'];
+  'MONITORING_KP', 'MONITORING_KGB', 'NOTIFIKASI', 'LAPORAN', 'PERSETUJUAN', 'PENGGUNA', 'LOG', 'BACKUP', 'PENGATURAN'];
 
 const KATEGORI_FILL = ['01_IDENTITAS','02_SK_PENGANGKATAN','03_KEPANGKATAN','04_KENAIKAN_GAJI_BERKALA','05_JABATAN_DAN_MUTASI','06_PENDIDIKAN','07_DIKLAT_DAN_SERTIFIKAT','08_E_KINERJA','09_SKP','10_PENILAIAN_KINERJA','11_CUTI_DAN_IZIN','12_PENGHARGAAN','13_DISIPLIN','14_DOKUMEN_LAINNYA'];
 
@@ -54,13 +54,13 @@ const SCHEMAS = {
   FOTO_PEGAWAI: ['id', 'pegawai_id', 'nip', 'nama_file', 'drive_file_id', 'thumb_file_id', 'versi', 'ukuran', 'mime_type', 'tanggal_unggah', 'pengunggah', 'status_aktif', 'created_at', 'updated_at'],
   JABATAN: ['id', 'nama_jabatan', 'kelas_jabatan', 'status', 'created_at', 'updated_at'],
   UNIT_KERJA: ['id', 'nama_unit', 'status', 'created_at', 'updated_at'],
-  ARSIP_DOKUMEN: ['id', 'pegawai_id', 'nip', 'kategori', 'sub_kategori', 'nama_dokumen', 'nomor_dokumen', 'tanggal_dokumen', 'tahun', 'nama_file', 'drive_file_id', 'ukuran', 'mime_type', 'status', 'keterangan', 'pengunggah', 'created_at', 'updated_at'],
+  ARSIP_DOKUMEN: ['id', 'pegawai_id', 'nip', 'kategori', 'sub_kategori', 'nama_dokumen', 'nomor_dokumen', 'tanggal_dokumen', 'tahun', 'nama_file', 'drive_file_id', 'ukuran', 'mime_type', 'status', 'keterangan', 'pengunggah', 'created_at', 'updated_at', 'tmt_kgb', 'gaji_pokok', 'sinkron_kgb'],
   E_KINERJA: ['id', 'pegawai_id', 'nip', 'tahun', 'periode', 'kategori', 'sub_kategori', 'nama_dokumen', 'nama_file', 'drive_file_id', 'ukuran', 'mime_type', 'status', 'keterangan', 'pengunggah', 'created_at', 'updated_at'],
   SKP: ['id', 'pegawai_id', 'nip', 'tahun', 'periode', 'jenis_dokumen', 'nama_dokumen', 'nama_file', 'drive_file_id', 'ukuran', 'mime_type', 'status', 'keterangan', 'pengunggah', 'created_at', 'updated_at'],
   PENILAIAN_KINERJA: ['id', 'pegawai_id', 'nip', 'tahun', 'periode', 'nilai_capaian', 'nilai_perilaku', 'predikat', 'keterangan', 'dokumen_file_id', 'pengunggah', 'created_at', 'updated_at'],
   RIWAYAT_PANGKAT: ['id', 'pegawai_id', 'nip', 'jenis_karier', 'pangkat', 'golongan', 'nomor_sk', 'tanggal_sk', 'tmt', 'keterangan', 'pengunggah', 'created_at', 'updated_at'],
   MONITORING_KP: ['id', 'pegawai_id', 'nip', 'pangkat', 'golongan', 'nomor_sk', 'tanggal_sk', 'tmt_pangkat_terakhir', 'perkiraan_tmt', 'status_dokumen', 'status_proses', 'checklist', 'catatan', 'created_at', 'updated_at'],
-  RIWAYAT_KGB: ['id', 'pegawai_id', 'nip', 'gaji_pokok', 'nomor_sk', 'tanggal_sk', 'tmt_kgb', 'keterangan', 'pengunggah', 'created_at', 'updated_at'],
+  RIWAYAT_KGB: ['id', 'pegawai_id', 'nip', 'gaji_pokok', 'nomor_sk', 'tanggal_sk', 'tmt_kgb', 'keterangan', 'pengunggah', 'created_at', 'updated_at', 'dokumen_id'],
   MONITORING_KGB: ['id', 'pegawai_id', 'nip', 'gaji_pokok', 'nomor_sk', 'tanggal_sk', 'tmt_kgb_terakhir', 'perkiraan_tmt', 'status_dokumen', 'checklist', 'catatan', 'created_at', 'updated_at'],
   RIWAYAT_JABATAN: ['id', 'pegawai_id', 'nip', 'jenis', 'jabatan', 'unit_kerja', 'nomor_sk', 'tanggal_sk', 'tmt', 'keterangan', 'pengunggah', 'created_at', 'updated_at'],
   RIWAYAT_PENDIDIKAN: ['id', 'pegawai_id', 'nip', 'jenjang', 'institusi', 'program_studi', 'tahun_lulus', 'nomor_ijazah', 'keterangan', 'created_at', 'updated_at'],
@@ -271,7 +271,7 @@ function W_(mod, fn) {
   };
 }
 
-function getLoginLockKey_(username) { return 'LOGINFAIL_' + String(username).toUpperCase(); }
+function getLoginLockKey_(username) { return 'LOGINFAIL_' + String(username).trim().toLowerCase(); }
 
 function login_(payload) {
   payload = payload || {};
@@ -466,8 +466,10 @@ function authorizedFile_(sess, id) {
   const sources = [ ['FOTO_PEGAWAI', 'FOTO', ['drive_file_id','thumb_file_id']], ['ARSIP_DOKUMEN','ARSIP',['drive_file_id']], ['E_KINERJA','E_KINERJA',['drive_file_id']], ['SKP','SKP',['drive_file_id']] ];
   for (let i=0;i<sources.length;i++) {
     const source = sources[i];
-    if (sess.role !== 'SUPER_ADMIN' && sess.permissions.indexOf(source[1]) < 0) continue;
-    if (readAll_(source[0]).some(function(r) { return source[2].some(function(k) { return r[k] && r[k] === id; }); })) return DriveApp.getFileById(id);
+    const hasModule = sess.role === 'SUPER_ADMIN' || sess.permissions.indexOf(source[1]) >= 0;
+    const verifier = sess.permissions.indexOf('VERIFIKASI') >= 0 && source[0] !== 'FOTO_PEGAWAI';
+    const approver = sess.permissions.indexOf('PERSETUJUAN') >= 0 && source[0] !== 'FOTO_PEGAWAI';
+    if (readAll_(source[0]).some(function(r) { return (hasModule || verifier || (approver && r.status === 'TERVERIFIKASI')) && source[2].some(function(k) { return r[k] && r[k] === id; }); })) return DriveApp.getFileById(id);
   }
   throw new Error('File tidak ditemukan atau akses ditolak.');
 }
@@ -526,7 +528,7 @@ const listPegawai = W_('PEGAWAI', function (payload) {
   return OK_({ rows: rows });
 });
 
-const getPegawaiDetail = W_('!SUPER_ADMIN', function (payload) {
+const getPegawaiDetail = W_('PEGAWAI', function (payload, sess) {
   const p = findObj_('PEGAWAI', payload.pegawaiId);
   if (!p) throw new Error('Pegawai tidak ditemukan.');
   p.nama_gelar = [p.gelar_depan, p.nama_lengkap, p.gelar_belakang].filter(Boolean).join(' ');
@@ -548,6 +550,16 @@ const getPegawaiDetail = W_('!SUPER_ADMIN', function (payload) {
       return { id: v.id, aksi: 'VERIFIKASI_' + v.hasil, versi_lama: '', versi_baru: '', keterangan: v.catatan, oleh: v.operator, created_at: v.tanggal_periksa || v.created_at, dokumen_tipe: v.dokumen_tipe };
     }))
     .sort(function (a, b) { return String(b.created_at).localeCompare(String(a.created_at)); });
+  // A profile may contain several modules; a PEGAWAI permission alone must
+  // not grant access to unrelated documents, salary, photos or audit history.
+  function can(mod) { return sess.role === 'SUPER_ADMIN' || sess.permissions.indexOf(mod) !== -1; }
+  if (!can('FOTO')) { p.foto_list = []; p.foto_file_id = ''; p.foto_thumb_id = ''; }
+  if (!can('ARSIP')) p.dokumen = [];
+  if (!can('E_KINERJA')) { p.e_kinerja = []; p.penilaian = []; }
+  if (!can('SKP')) p.skp = [];
+  if (!can('MONITORING_KP')) { p.riwayat_pangkat = []; p.monitoring_kp = null; }
+  if (!can('MONITORING_KGB')) { p.riwayat_kgb = []; p.monitoring_kgb = null; }
+  if (sess.role !== 'SUPER_ADMIN') p.revisi = [];
   return OK_({ pegawai: p });
 });
 
@@ -615,22 +627,28 @@ const uploadFoto = W_('FOTO', function (payload, sess) {
   const original = payload.original || {};
   const thumb = payload.thumb || {};
   if (!original.data) throw new Error('Data foto tidak ditemukan.');
+  if (thumb.data && thumb.data.length * 0.75 > maxBytes_('FOTO')) throw new Error('Ukuran thumbnail melebihi batas.');
   if (!/^image\/(jpeg|jpg|png)$/i.test(original.mime || '')) throw new Error('Format foto harus JPG, JPEG, atau PNG.');
   if (original.data.length * 0.75 > maxBytes_('FOTO')) throw new Error('Ukuran foto melebihi batas maksimal (5 MB).');
   const imageBytes = Utilities.base64Decode(original.data).map(function(x) { return x & 255; });
   if (!((original.mime === 'image/jpeg' && imageBytes[0] === 255 && imageBytes[1] === 216 && imageBytes[2] === 255) || (original.mime === 'image/png' && imageBytes[0] === 137 && imageBytes[1] === 80 && imageBytes[2] === 78 && imageBytes[3] === 71))) throw new Error('Isi foto tidak sesuai format.');
+  if (thumb.data) {
+    const tb = Utilities.base64Decode(thumb.data);
+    if ((tb[0] & 255) !== 255 || (tb[1] & 255) !== 216 || (tb[2] & 255) !== 255) throw new Error('Thumbnail tidak valid.');
+  }
   const folders = fotoSubFolders_(p);
-  const versi = readAll_('FOTO_PEGAWAI').filter(function (f) { return f.pegawai_id === p.id; }).length + 1;
-  // Versi lama: nonaktifkan dan pindahkan file utamanya ke FOTO_LAMA
-  readAll_('FOTO_PEGAWAI').filter(function (f) { return f.pegawai_id === p.id && String(f.status_aktif) === 'AKTIF'; }).forEach(function (f) {
-    try { DriveApp.getFileById(f.drive_file_id).moveTo(folders.lama); } catch (e) { }
-    // Keep the old thumbnail with its historical photo version.
-    updateObj_('FOTO_PEGAWAI', f.id, { status_aktif: 'NONAKTIF' });
-  });
+  const versi = readAll_('FOTO_PEGAWAI').filter(function (f) { return f.pegawai_id === p.id; }).reduce(function(n, f) { return Math.max(n, parseInt(f.versi, 10) || 0); }, 0) + 1;
+  // Create the replacement before touching the old active version.
   const nipPart = p.nip || p.id.replace('PGW-', '');
   const fUtama = saveBase64ToFolder_(folders.utama, 'FOTO_' + nipPart + '_v' + versi + (original.mime === 'image/png' ? '.png' : '.jpg'), original.mime, original.data);
   let fThumb = null;
-  if (thumb.data) fThumb = saveBase64ToFolder_(folders.thumb, 'THUMB_' + nipPart + '_v' + versi + '.jpg', 'image/jpeg', thumb.data);
+  try {
+    if (thumb.data) fThumb = saveBase64ToFolder_(folders.thumb, 'THUMB_' + nipPart + '_v' + versi + '.jpg', 'image/jpeg', thumb.data);
+  } catch (e) { try { fUtama.setTrashed(true); } catch (_) {} throw e; }
+  readAll_('FOTO_PEGAWAI').filter(function (f) { return f.pegawai_id === p.id && String(f.status_aktif) === 'AKTIF'; }).forEach(function (f) {
+    DriveApp.getFileById(f.drive_file_id).moveTo(folders.lama);
+    updateObj_('FOTO_PEGAWAI', f.id, { status_aktif: 'NONAKTIF' });
+  });
   const row = insertObj_('FOTO_PEGAWAI', {
     pegawai_id: p.id, nip: p.nip, nama_file: fUtama.getName(), drive_file_id: fUtama.getId(),
     thumb_file_id: fThumb ? fThumb.getId() : fUtama.getId(), versi: versi,
@@ -651,7 +669,14 @@ const setFotoAktif = W_('FOTO', function (payload, sess) {
   const f = findObj_('FOTO_PEGAWAI', payload.id);
   if (!f) throw new Error('Foto tidak ditemukan.');
   const p = findObj_('PEGAWAI', f.pegawai_id);
-  readAll_('FOTO_PEGAWAI').filter(function (x) { return x.pegawai_id === f.pegawai_id; }).forEach(function (x) { updateObj_('FOTO_PEGAWAI', x.id, { status_aktif: x.id === f.id ? 'AKTIF' : 'NONAKTIF' }); });
+  if (!p) throw new Error('Pegawai foto tidak ditemukan.');
+  const folders = fotoSubFolders_(p);
+  const photos = readAll_('FOTO_PEGAWAI').filter(function (x) { return x.pegawai_id === f.pegawai_id; });
+  // Ensure the chosen version exists before demoting the current one.
+  const chosen = DriveApp.getFileById(f.drive_file_id);
+  photos.filter(function(x) { return x.id !== f.id && x.status_aktif === 'AKTIF'; }).forEach(function(x) { DriveApp.getFileById(x.drive_file_id).moveTo(folders.lama); });
+  chosen.moveTo(folders.utama);
+  photos.forEach(function (x) { updateObj_('FOTO_PEGAWAI', x.id, { status_aktif: x.id === f.id ? 'AKTIF' : 'NONAKTIF' }); });
   updateObj_('PEGAWAI', f.pegawai_id, { foto_file_id: f.drive_file_id, foto_thumb_id: f.thumb_file_id || f.drive_file_id });
   insertObj_('RIWAYAT_REVISI', { dokumen_id: f.id, dokumen_tipe: 'FOTO', pegawai_id: f.pegawai_id, nip: f.nip, aksi: 'AKTIFKAN_FOTO', versi_lama: '', versi_baru: 'v' + f.versi, file_lama_id: '', file_baru_id: f.drive_file_id, keterangan: 'Foto v' + f.versi + ' dijadikan foto aktif', oleh: sess.username }, 'RVS');
   logActivity_(sess, 'GANTI_FOTO_AKTIF', 'FOTO', 'Foto aktif v' + f.versi + ' untuk ' + (p ? p.nama_lengkap : f.nip));
@@ -661,13 +686,15 @@ const setFotoAktif = W_('FOTO', function (payload, sess) {
 const deleteFoto = W_('FOTO', function (payload, sess) {
   const f = findObj_('FOTO_PEGAWAI', payload.id);
   if (!f) throw new Error('Foto tidak ditemukan.');
-  [f.drive_file_id, f.thumb_file_id].forEach(function (id) { if (id) { try { DriveApp.getFileById(id).setTrashed(true); } catch (e) { } } });
+  if (payload.confirm !== 'HAPUS') throw new Error('Konfirmasi penghapusan diperlukan.');
+  [f.drive_file_id, f.thumb_file_id].filter(function(id, i, ids) { return id && ids.indexOf(id) === i; }).forEach(function(id) { DriveApp.getFileById(id).setTrashed(true); });
   deleteObj_('FOTO_PEGAWAI', f.id);
   const p = findObj_('PEGAWAI', f.pegawai_id);
   if (p && String(f.status_aktif) === 'AKTIF') {
     const sisa = readAll_('FOTO_PEGAWAI').filter(function (x) { return x.pegawai_id === p.id && String(x.status_aktif) === 'AKTIF'; })[0];
     updateObj_('PEGAWAI', p.id, { foto_file_id: sisa ? sisa.drive_file_id : '', foto_thumb_id: sisa ? (sisa.thumb_file_id || sisa.drive_file_id) : '' });
   }
+  insertObj_('RIWAYAT_REVISI', { dokumen_id: f.id, dokumen_tipe: 'FOTO', pegawai_id: f.pegawai_id, nip: f.nip, aksi: 'HAPUS_FOTO', versi_lama: 'v' + f.versi, file_lama_id: f.drive_file_id, oleh: sess.username }, 'RVS');
   logActivity_(sess, 'HAPUS_FOTO', 'FOTO', 'Hapus foto v' + f.versi + ' milik ' + f.nip);
   return OK_();
 });
@@ -705,7 +732,10 @@ function kategoriFolder_(pegawai, kategori) {
   const valid = ['01_IDENTITAS', '02_SK_PENGANGKATAN', '03_KEPANGKATAN', '04_KENAIKAN_GAJI_BERKALA', '05_JABATAN_DAN_MUTASI',
     '06_PENDIDIKAN', '07_DIKLAT_DAN_SERTIFIKAT', '08_E_KINERJA', '09_SKP', '10_PENILAIAN_KINERJA', '11_CUTI_DAN_IZIN',
     '12_PENGHARGAAN', '13_DISIPLIN', '14_DOKUMEN_LAINNYA'];
-  return childFolder_(pf, valid.indexOf(kategori) !== -1 ? kategori : '14_DOKUMEN_LAINNYA');
+  const custom = safeJson_(getSettingsObj_().KATEGORI_DOKUMEN, DEFAULT_KATEGORI).map(function(c) { return c.kode; });
+  if (valid.indexOf(kategori) === -1 && custom.indexOf(kategori) === -1) throw new Error('Kategori dokumen tidak dikenal.');
+  if (!/^[A-Z0-9_]{1,80}$/.test(kategori)) throw new Error('Kode kategori tidak valid.');
+  return childFolder_(pf, kategori);
 }
 
 function listKategori_(payload) {
@@ -713,6 +743,22 @@ function listKategori_(payload) {
   const s = getSettingsObj_();
   return OK_({ kategori: safeJson_(s.KATEGORI_DOKUMEN, DEFAULT_KATEGORI) });
 }
+
+/** Maintain category codes without allowing records to be orphaned. */
+const saveKategori = W_('!SUPER_ADMIN', function(payload, sess) {
+  const list = payload.kategori;
+  if (!Array.isArray(list) || !list.length || list.length > 100) throw new Error('Daftar kategori tidak valid.');
+  const seen = {};
+  list.forEach(function(c) {
+    if (!c || typeof c.kode !== 'string' || !/^[A-Z0-9_]{1,80}$/.test(c.kode) || seen[c.kode]) throw new Error('Kode kategori tidak valid atau ganda.');
+    if (typeof c.label !== 'string' || !c.label.trim() || c.label.length > 100 || !Array.isArray(c.sub) || c.sub.length > 100 || c.sub.some(function(x) { return typeof x !== 'string' || !x.trim() || x.length > 100; })) throw new Error('Label atau subkategori tidak valid.');
+    seen[c.kode] = true;
+  });
+  if (readAll_('ARSIP_DOKUMEN').some(function(d) { return d.kategori && !seen[d.kategori]; })) throw new Error('Kategori yang masih dipakai arsip tidak dapat dihapus.');
+  saveSetting_('KATEGORI_DOKUMEN', JSON.stringify(list));
+  logActivity_(sess, 'SIMPAN_KATEGORI', 'PENGATURAN', 'Memperbarui kategori arsip');
+  return OK_();
+});
 
 const listDokumen = W_('ARSIP', function (payload) {
   const rows = readAll_('ARSIP_DOKUMEN');
@@ -738,6 +784,11 @@ const uploadDokumen = W_('ARSIP', function (payload, sess) {
   if (!payload.kategori) throw new Error('Kategori dokumen wajib dipilih.');
   if (!payload.nama_dokumen) throw new Error('Nama dokumen wajib diisi.');
   if (file.data.length * 0.75 > maxBytes_('DOC')) throw new Error('Ukuran file melebihi batas maksimal.');
+  const autoKgb = String(payload.sinkron_kgb || '') === 'YA';
+  if (autoKgb) {
+    requireModule_(sess, 'MONITORING_KGB');
+    if (payload.kategori !== '04_KENAIKAN_GAJI_BERKALA' || !payload.nomor_dokumen || !validIsoDate_(payload.tanggal_dokumen) || !validIsoDate_(payload.tmt_kgb) || !Number.isFinite(Number(payload.gaji_pokok)) || Number(payload.gaji_pokok) <= 0) throw new Error('Untuk sinkron KGB isi kategori KGB, nomor SK, tanggal SK, TMT dan gaji pokok yang valid.');
+  }
   const folder = kategoriFolder_(p, payload.kategori);
   const f = saveBase64ToFolder_(folder, file.nama, file.mime, file.data);
   const tahun = String(payload.tanggal_dokumen || todayStr_()).substring(0, 4);
@@ -746,7 +797,8 @@ const uploadDokumen = W_('ARSIP', function (payload, sess) {
     nama_dokumen: payload.nama_dokumen, nomor_dokumen: payload.nomor_dokumen || '',
     tanggal_dokumen: payload.tanggal_dokumen || todayStr_(), tahun: tahun,
     nama_file: f.getName(), drive_file_id: f.getId(), ukuran: f.getSize(), mime_type: f.getContentType(),
-    status: 'MENUNGGU', keterangan: payload.keterangan || '', pengunggah: sess.username
+    status: 'MENUNGGU', keterangan: payload.keterangan || '', pengunggah: sess.username,
+    sinkron_kgb: autoKgb ? 'YA' : '', tmt_kgb: autoKgb ? payload.tmt_kgb : '', gaji_pokok: autoKgb ? String(payload.gaji_pokok) : ''
   }, 'ARS');
   logActivity_(sess, 'UPLOAD_DOKUMEN', 'ARSIP', 'Upload "' + payload.nama_dokumen + '" kategori ' + payload.kategori + ' untuk ' + p.nama_lengkap + ' (' + p.nip + ')');
   return OK_({ dokumen: row });
@@ -756,14 +808,18 @@ const updateDokumenMeta = W_('ARSIP', function (payload, sess) {
   const d = findObj_('ARSIP_DOKUMEN', payload.id);
   if (!d) throw new Error('Dokumen tidak ditemukan.');
   const patch = {};
-  ['kategori', 'sub_kategori', 'nama_dokumen', 'nomor_dokumen', 'tanggal_dokumen', 'tahun', 'keterangan', 'status'].forEach(function (k) { if (payload[k] !== undefined) patch[k] = payload[k]; });
+  if (readAll_('RIWAYAT_KGB').some(function(r) { return r.dokumen_id === d.id; })) throw new Error('SK KGB menjadi sumber riwayat dan tidak dapat diubah.');
+  if (d.sinkron_kgb === 'YA' && (payload.kategori && payload.kategori !== d.kategori || payload.nomor_dokumen !== undefined && payload.nomor_dokumen !== d.nomor_dokumen || payload.tanggal_dokumen !== undefined && payload.tanggal_dokumen !== d.tanggal_dokumen)) throw new Error('Metadata SK KGB yang tersinkron tidak dapat diubah; unggah SK baru dan tinjau riwayat.');
+  ['kategori', 'sub_kategori', 'nama_dokumen', 'nomor_dokumen', 'tanggal_dokumen', 'tahun', 'keterangan'].forEach(function (k) { if (payload[k] !== undefined) patch[k] = payload[k]; });
   if (patch.tanggal_dokumen && !patch.tahun) patch.tahun = String(patch.tanggal_dokumen).substring(0, 4);
   if (patch.kategori && patch.kategori !== d.kategori) {
     const p = findObj_('PEGAWAI', d.pegawai_id);
     const file = DriveApp.getFileById(d.drive_file_id);
-    try { file.moveTo(kategoriFolder_(p, patch.kategori)); } catch (e) { }
+    file.moveTo(kategoriFolder_(p, patch.kategori));
   }
+  patch.status = 'MENUNGGU';
   updateObj_('ARSIP_DOKUMEN', d.id, patch);
+  insertObj_('RIWAYAT_REVISI', { dokumen_id: d.id, dokumen_tipe: 'ARSIP', pegawai_id: d.pegawai_id, nip: d.nip, aksi: 'EDIT_METADATA', keterangan: JSON.stringify(patch), oleh: sess.username }, 'RVS');
   logActivity_(sess, 'EDIT_DOKUMEN', 'ARSIP', 'Edit metadata dokumen "' + (patch.nama_dokumen || d.nama_dokumen) + '" (' + d.nip + ')');
   return OK_();
 });
@@ -772,12 +828,14 @@ const updateDokumenMeta = W_('ARSIP', function (payload, sess) {
 const replaceDokumen = W_('ARSIP', function (payload, sess) {
   const d = findObj_('ARSIP_DOKUMEN', payload.id);
   if (!d) throw new Error('Dokumen tidak ditemukan.');
+  if (readAll_('RIWAYAT_KGB').some(function(r) { return r.dokumen_id === d.id; })) throw new Error('SK KGB sudah menjadi sumber riwayat; jangan ganti bukti.');
   const p = findObj_('PEGAWAI', d.pegawai_id);
   const file = payload.file || {};
   if (!file.data) throw new Error('File pengganti wajib dipilih.');
+  if (file.data.length * 0.75 > maxBytes_('DOC')) throw new Error('Ukuran file melebihi batas maksimal.');
   const folder = kategoriFolder_(p, d.kategori);
-  try { const old = DriveApp.getFileById(d.drive_file_id); old.setName(old.getName() + '_DIGANTI'); old.moveTo(kategoriFolder_(p, '14_DOKUMEN_LAINNYA')); } catch (e) { }
   const f = saveBase64ToFolder_(folder, file.nama, file.mime, file.data);
+  // Keep the previous file in its original employee folder for audit.
   const oldId = d.drive_file_id;
   updateObj_('ARSIP_DOKUMEN', d.id, { nama_file: f.getName(), drive_file_id: f.getId(), ukuran: f.getSize(), mime_type: f.getContentType(), status: 'MENUNGGU' });
   insertObj_('RIWAYAT_REVISI', {
@@ -793,7 +851,8 @@ const deleteDokumen = W_('ARSIP', function (payload, sess) {
   const d = findObj_('ARSIP_DOKUMEN', payload.id);
   if (!d) throw new Error('Dokumen tidak ditemukan.');
   if (String(payload.confirm) !== 'HAPUS') throw new Error('Konfirmasi penghapusan tidak valid.');
-  try { DriveApp.getFileById(d.drive_file_id).setTrashed(true); } catch (e) { }
+  if (readAll_('RIWAYAT_KGB').some(function(r) { return r.dokumen_id === d.id; })) throw new Error('SK KGB menjadi sumber riwayat dan tidak dapat dihapus.');
+  if (d.drive_file_id) DriveApp.getFileById(d.drive_file_id).setTrashed(true);
   deleteObj_('ARSIP_DOKUMEN', d.id);
   logActivity_(sess, 'HAPUS_DOKUMEN', 'ARSIP', 'Hapus dokumen "' + d.nama_dokumen + '" (' + d.nip + ')');
   return OK_();
@@ -817,18 +876,65 @@ const listVerifikasi = W_('VERIFIKASI', function (payload) {
 /** Verifikasi dokumen (ARSIP / E_KINERJA / SKP). Verifikasi operator bukan pengganti pengesahan pejabat. */
 const verifyDokumen = W_('VERIFIKASI', function (payload, sess) {
   const tipe = payload.tipe || 'ARSIP';
+  if (!Object.prototype.hasOwnProperty.call(TIPE_SHEET, tipe)) throw new Error('Tipe dokumen tidak dikenal.');
   const sheetName = TIPE_SHEET[tipe];
-  if (!sheetName) throw new Error('Tipe dokumen tidak dikenal.');
   const d = findObj_(sheetName, payload.id);
   if (!d) throw new Error('Dokumen tidak ditemukan.');
   const hasil = STATUS_DOKUMEN.indexOf(payload.hasil) !== -1 ? payload.hasil : 'MENUNGGU';
+  if (tipe === 'ARSIP' && hasil !== 'TERVERIFIKASI' && readAll_('RIWAYAT_KGB').some(function(r) { return r.dokumen_id === d.id; })) throw new Error('SK sudah menjadi sumber riwayat KGB dan tidak dapat dibatalkan melalui verifikasi.');
+  if (tipe === 'ARSIP' && hasil === 'TERVERIFIKASI' && d.sinkron_kgb === 'YA') syncVerifiedKgb_(d, sess);
   updateObj_(sheetName, d.id, { status: hasil });
   insertObj_('VERIFIKASI_DOKUMEN', {
     dokumen_id: d.id, dokumen_tipe: tipe, pegawai_id: d.pegawai_id, nip: d.nip, nama_dokumen: d.nama_dokumen,
-    operator: sess.username, tanggal_periksa: nowStr_(), hasil: hasil, catatan: payload.catatan || ''
+    operator: sess.username, tanggal_periksa: nowStr_(), hasil: hasil, catatan: JSON.stringify({catatan:String(payload.catatan || ''), user_id:sess.userId})
   }, 'VRF');
   logActivity_(sess, 'VERIFIKASI_' + hasil, 'VERIFIKASI', hasil + ': "' + d.nama_dokumen + '" milik NIP ' + d.nip + (payload.catatan ? ' — ' + payload.catatan : ''));
   return OK_();
+});
+
+/** Metadata KGB harus ditetapkan eksplisit pada unggahan; idempotent per SK. */
+function validIsoDate_(value) {
+  if (!/^\d{4}-\d{2}-\d{2}$/.test(String(value || ''))) return false;
+  const d = new Date(String(value) + 'T00:00:00Z');
+  return !isNaN(d.getTime()) && d.toISOString().slice(0,10) === value;
+}
+function syncVerifiedKgb_(d, sess) {
+  requireModule_(sess, 'MONITORING_KGB');
+  if (!d.pegawai_id || !findObj_('PEGAWAI', d.pegawai_id) || d.kategori !== '04_KENAIKAN_GAJI_BERKALA' || !d.nomor_dokumen || !validIsoDate_(d.tanggal_dokumen) || !validIsoDate_(d.tmt_kgb) || !Number.isFinite(Number(d.gaji_pokok)) || Number(d.gaji_pokok) <= 0) throw new Error('Metadata SK KGB tidak lengkap atau tidak valid.');
+  const p = findObj_('PEGAWAI', d.pegawai_id);
+  const existing = readAll_('RIWAYAT_KGB').filter(function(r) { return r.dokumen_id === d.id; })[0];
+  if (existing && existing.pegawai_id !== p.id) throw new Error('SK KGB terhubung dengan pegawai lain.');
+  if (!existing) insertObj_('RIWAYAT_KGB', {pegawai_id:p.id, nip:p.nip, gaji_pokok:d.gaji_pokok, nomor_sk:d.nomor_dokumen, tanggal_sk:d.tanggal_dokumen, tmt_kgb:d.tmt_kgb, dokumen_id:d.id, keterangan:'Otomatis dari SK terverifikasi', pengunggah:sess.username}, 'RKG');
+  syncMonitoringForPegawai_(p.id);
+}
+
+/** Persetujuan merupakan catatan aplikasi, bukan tanda tangan elektronik tersertifikasi. */
+const approveDokumen = W_('PERSETUJUAN', function(payload, sess) {
+  const type = String(payload.tipe || '');
+  if (!Object.prototype.hasOwnProperty.call(TIPE_SHEET, type)) throw new Error('Jenis dokumen tidak valid.');
+  const d = findObj_(TIPE_SHEET[type], payload.id);
+  if (!d || d.status !== 'TERVERIFIKASI') throw new Error('Dokumen harus terverifikasi terlebih dahulu.');
+  if (['DISETUJUI','DITOLAK'].indexOf(payload.hasil) === -1) throw new Error('Hasil persetujuan tidak valid.');
+  const verifications = readAll_('VERIFIKASI_DOKUMEN').filter(function(v) { return v.dokumen_id === d.id && v.dokumen_tipe === type && v.hasil === 'TERVERIFIKASI'; });
+  const latest = verifications[verifications.length - 1];
+  const verifierId = latest ? safeJson_(latest.catatan, {}).user_id : '';
+  if (!latest || !verifierId || verifierId === sess.userId) throw new Error('Persetujuan harus oleh akun pejabat yang berbeda dari pemeriksa. Pemeriksaan lama harus diverifikasi ulang.');
+  if (!String(payload.catatan || '').trim()) throw new Error('Catatan persetujuan wajib diisi.');
+  insertObj_('VERIFIKASI_DOKUMEN', { dokumen_id:d.id, dokumen_tipe:type, pegawai_id:d.pegawai_id, nip:d.nip, nama_dokumen:d.nama_dokumen, operator:sess.username, tanggal_periksa:nowStr_(), hasil:'PERSETUJUAN_' + payload.hasil, catatan:JSON.stringify({catatan:String(payload.catatan), file_id:d.drive_file_id, verifikasi_id:latest.id}) }, 'VRF');
+  logActivity_(sess, 'PERSETUJUAN_' + payload.hasil, 'PERSETUJUAN', 'Keputusan terhadap dokumen ' + d.id);
+  return OK_();
+});
+const listPersetujuan = W_('PERSETUJUAN', function() {
+  const events = readAll_('VERIFIKASI_DOKUMEN'), names = namaPegawaiMap_(), result = [];
+  ['ARSIP','E_KINERJA','SKP'].forEach(function(type) {
+    readAll_(TIPE_SHEET[type]).filter(function(d) { return d.status === 'TERVERIFIKASI'; }).forEach(function(d) {
+      const ev = events.filter(function(v) { return v.dokumen_id === d.id && v.dokumen_tipe === type; });
+      const ver = ev.filter(function(v) { return v.hasil === 'TERVERIFIKASI'; }).slice(-1)[0];
+      const approval = ev.filter(function(v) { const details = safeJson_(v.catatan, {}); return String(v.hasil).indexOf('PERSETUJUAN_') === 0 && details.file_id === d.drive_file_id && ver && details.verifikasi_id === ver.id; }).slice(-1)[0];
+      result.push({id:d.id,tipe:type,nama_dokumen:d.nama_dokumen,nip:d.nip,pegawai_nama:names[d.pegawai_id] ? names[d.pegawai_id].nama : '-',status:approval ? approval.hasil : 'MENUNGGU_PERSETUJUAN',pemeriksa:ver ? ver.operator : '',pejabat:approval ? approval.operator : '',file_id:d.drive_file_id});
+    });
+  });
+  return OK_({rows:result});
 });
 
 /* ==================== MODUL E-KINERJA, SKP & PENILAIAN KINERJA ==================== */
@@ -872,7 +978,7 @@ const deleteEkinerja = W_('E_KINERJA', function (payload, sess) {
   const d = findObj_('E_KINERJA', payload.id);
   if (!d) throw new Error('Dokumen tidak ditemukan.');
   if (String(payload.confirm) !== 'HAPUS') throw new Error('Konfirmasi penghapusan tidak valid.');
-  try { DriveApp.getFileById(d.drive_file_id).setTrashed(true); } catch (e) { }
+  if (d.drive_file_id) DriveApp.getFileById(d.drive_file_id).setTrashed(true);
   deleteObj_('E_KINERJA', d.id);
   logActivity_(sess, 'HAPUS_EKINERJA', 'E_KINERJA', 'Hapus e-Kinerja "' + d.nama_dokumen + '" (' + d.nip + ')');
   return OK_();
@@ -912,9 +1018,35 @@ const deleteSkp = W_('SKP', function (payload, sess) {
   const d = findObj_('SKP', payload.id);
   if (!d) throw new Error('Dokumen tidak ditemukan.');
   if (String(payload.confirm) !== 'HAPUS') throw new Error('Konfirmasi penghapusan tidak valid.');
-  try { DriveApp.getFileById(d.drive_file_id).setTrashed(true); } catch (e) { }
+  if (d.drive_file_id) DriveApp.getFileById(d.drive_file_id).setTrashed(true);
   deleteObj_('SKP', d.id);
   logActivity_(sess, 'HAPUS_SKP', 'SKP', 'Hapus SKP "' + d.nama_dokumen + '" (' + d.nip + ')');
+  return OK_();
+});
+
+/** Edit or replace a performance document without changing its owner or period. */
+const editKinerjaDokumen = W_(null, function(payload, sess) {
+  const types = { E_KINERJA: 'E_KINERJA', SKP: 'SKP' };
+  if (!Object.prototype.hasOwnProperty.call(types, payload.tipe)) throw new Error('Jenis dokumen tidak valid.');
+  requireModule_(sess, payload.tipe);
+  const sheet = types[payload.tipe], d = findObj_(sheet, payload.id);
+  if (!d) throw new Error('Dokumen tidak ditemukan.');
+  const name = String(payload.nama_dokumen || '').trim();
+  if (!name) throw new Error('Nama dokumen wajib diisi.');
+  const patch = { nama_dokumen: name, keterangan: String(payload.keterangan || ''), status: 'MENUNGGU' };
+  let f = null;
+  if (payload.file) {
+    if (!payload.file.data || payload.file.data.length * 0.75 > maxBytes_('DOC')) throw new Error('File kosong atau terlalu besar.');
+    const employee = findObj_('PEGAWAI', d.pegawai_id);
+    if (!employee) throw new Error('Pegawai dokumen tidak ditemukan.');
+    const folder = childFolder_(childFolder_(kategoriFolder_(employee, payload.tipe === 'SKP' ? '09_SKP' : ekinerjaFolder_(d.kategori)), String(d.tahun).replace(/[^0-9]/g,'')), String(d.periode || 'TAHUNAN').replace(/[^A-Za-z0-9_-]/g,''));
+    f = saveBase64ToFolder_(folder, payload.file.nama, payload.file.mime, payload.file.data);
+    patch.nama_file = f.getName(); patch.drive_file_id = f.getId(); patch.ukuran = f.getSize(); patch.mime_type = f.getContentType();
+  }
+  try { updateObj_(sheet, d.id, patch); }
+  catch (e) { if (f) { try { f.setTrashed(true); } catch (_) {} } throw e; }
+  insertObj_('RIWAYAT_REVISI', {dokumen_id:d.id, dokumen_tipe:payload.tipe, pegawai_id:d.pegawai_id, nip:d.nip, aksi:f ? 'GANTI_FILE' : 'EDIT_METADATA', versi_lama:d.nama_file, versi_baru:f ? f.getName() : d.nama_file, file_lama_id:d.drive_file_id, file_baru_id:f ? f.getId() : d.drive_file_id, keterangan:patch.keterangan, oleh:sess.username}, 'RVS');
+  logActivity_(sess, 'EDIT_DOKUMEN', payload.tipe, 'Edit dokumen ' + d.nama_dokumen + ' milik ' + d.pegawai_id);
   return OK_();
 });
 
@@ -922,10 +1054,16 @@ const savePenilaian = W_('E_KINERJA', function (payload, sess) {
   const data = payload.data || {};
   if (!data.pegawai_id) throw new Error('Pilih pegawai terlebih dahulu.');
   if (!data.tahun) throw new Error('Tahun wajib diisi.');
+  const p = findObj_('PEGAWAI', data.pegawai_id);
+  if (!p) throw new Error('Pegawai tidak ditemukan.');
   const cols = SCHEMAS.PENILAIAN_KINERJA;
   const clean = {};
   cols.forEach(function (c) { clean[c] = data[c] !== undefined ? data[c] : ''; });
+  delete clean.id; delete clean.created_at; delete clean.updated_at;
+  clean.pegawai_id = p.id; clean.nip = p.nip;
   if (payload.id) {
+    const original = findObj_('PENILAIAN_KINERJA', payload.id);
+    if (!original || original.pegawai_id !== p.id) throw new Error('Penilaian tidak sesuai pegawai.');
     updateObj_('PENILAIAN_KINERJA', payload.id, clean);
     logActivity_(sess, 'EDIT_PENILAIAN', 'E_KINERJA', 'Edit penilaian kinerja tahun ' + data.tahun + ' (' + data.nip + ')');
     return OK_({ id: payload.id });
@@ -943,6 +1081,15 @@ const listPenilaian = W_('E_KINERJA', function (payload) {
   rows = rows.map(function (r) { return Object.assign({}, r, { pegawai_nama: pm[r.pegawai_id] ? pm[r.pegawai_id].nama : '(pegawai dihapus)' }); });
   rows.sort(function (a, b) { return String(b.created_at).localeCompare(String(a.created_at)); });
   return OK_({ rows: rows });
+});
+
+const deletePenilaian = W_('E_KINERJA', function(payload, sess) {
+  const row = findObj_('PENILAIAN_KINERJA', payload.id);
+  if (!row) throw new Error('Penilaian tidak ditemukan.');
+  if (payload.confirm !== 'HAPUS') throw new Error('Konfirmasi penghapusan diperlukan.');
+  deleteObj_('PENILAIAN_KINERJA', row.id);
+  logActivity_(sess, 'HAPUS_PENILAIAN', 'E_KINERJA', 'Hapus penilaian ' + row.id + ' milik ' + row.pegawai_id);
+  return OK_();
 });
 
 /** Indikator kelengkapan dokumen e-Kinerja per pegawai per tahun. */
@@ -971,7 +1118,8 @@ function riwayatModule_(tipe) {
   return 'PEGAWAI';
 }
 
-const listRiwayat = W_('PEGAWAI', function (payload) {
+const listRiwayat = W_('PEGAWAI', function (payload, sess) {
+  requireModule_(sess, riwayatModule_(payload.tipe));
   const sheetName = RIWAYAT_SHEET[payload.tipe];
   if (!sheetName) throw new Error('Tipe riwayat tidak dikenal.');
   let rows = readAll_(sheetName).filter(function (r) { return r.pegawai_id === payload.pegawaiId; });
@@ -989,7 +1137,10 @@ const saveRiwayat = W_('PEGAWAI', function (payload, sess) {
   const cols = SCHEMAS[sheetName];
   const clean = {};
   cols.forEach(function (c) { clean[c] = payload.data[c] !== undefined ? payload.data[c] : ''; });
+  delete clean.id; delete clean.created_at; delete clean.updated_at;
   clean.pegawai_id = p.id; clean.nip = p.nip;
+  delete clean.dokumen_id;
+  if (payload.id) { const original = findObj_(sheetName, payload.id); if (!original || original.pegawai_id !== p.id) throw new Error('Riwayat tidak sesuai pegawai.'); if (original.dokumen_id) throw new Error('Riwayat yang bersumber dari SK terverifikasi tidak dapat diedit.'); }
   let saved;
   if (payload.id) { saved = updateObj_(sheetName, payload.id, clean); logActivity_(sess, 'EDIT_RIWAYAT_' + payload.tipe, sheetName, 'Edit riwayat ' + payload.tipe + ' (' + p.nip + ')'); }
   else { saved = insertObj_(sheetName, clean, payload.tipe === 'PANGKAT' ? 'RPK' : payload.tipe === 'KGB' ? 'RKG' : payload.tipe === 'JABATAN' ? 'RJB' : payload.tipe === 'PENDIDIKAN' ? 'RPD' : 'RDK'); logActivity_(sess, 'TAMBAH_RIWAYAT_' + payload.tipe, sheetName, 'Tambah riwayat ' + payload.tipe + ' (' + p.nip + ')'); }
@@ -1003,6 +1154,8 @@ const deleteRiwayat = W_('PEGAWAI', function (payload, sess) {
   if (!sheetName) throw new Error('Tipe riwayat tidak dikenal.');
   const row = findObj_(sheetName, payload.id);
   if (!row) throw new Error('Data tidak ditemukan.');
+  if (payload.confirm !== 'HAPUS') throw new Error('Konfirmasi penghapusan diperlukan.');
+  if (row.dokumen_id) throw new Error('Riwayat bersumber dari SK terverifikasi tidak dapat dihapus.');
   deleteObj_(sheetName, payload.id);
   sinkronSetelahRiwayat_(payload.tipe, row.pegawai_id, sess);
   logActivity_(sess, 'HAPUS_RIWAYAT_' + payload.tipe, sheetName, 'Hapus riwayat ' + payload.tipe + ' (' + row.nip + ')');
@@ -1081,7 +1234,7 @@ function syncMonitoringForPegawai_(pegawaiId) {
     nip: p.nip, pangkat: p.pangkat, golongan: p.golongan,
     nomor_sk: lastPk ? lastPk.nomor_sk : (mkp ? mkp.nomor_sk : ''),
     tanggal_sk: lastPk ? lastPk.tanggal_sk : (mkp ? mkp.tanggal_sk : ''),
-    tmt_pangkat_terakhir: tmtPk, perkiraan_tmt: perkiraanKp
+    tmt_pangkat_terakhir: tmtPk, perkiraan_tmt: mkp && mkp.tmt_pangkat_terakhir === tmtPk ? mkp.perkiraan_tmt : perkiraanKp
   };
   if (!mkp) insertObj_('MONITORING_KP', Object.assign({ pegawai_id: pegawaiId, status_dokumen: 'BELUM LENGKAP', status_proses: 'BELUM_DIAJUKAN', checklist: defaultChecklist_('KP'), catatan: '' }, dataKp), 'MKP');
   else updateObj_('MONITORING_KP', mkp.id, dataKp);
@@ -1097,7 +1250,7 @@ function syncMonitoringForPegawai_(pegawaiId) {
     nomor_sk: lastKgb ? lastKgb.nomor_sk : (mkg ? mkg.nomor_sk : ''),
     tanggal_sk: lastKgb ? lastKgb.tanggal_sk : (mkg ? mkg.tanggal_sk : ''),
     tmt_kgb_terakhir: lastKgb ? lastKgb.tmt_kgb : (mkg ? mkg.tmt_kgb_terakhir : ''),
-    perkiraan_tmt: perkiraanKgb
+    perkiraan_tmt: mkg && mkg.tmt_kgb_terakhir === (lastKgb ? lastKgb.tmt_kgb : '') ? mkg.perkiraan_tmt : perkiraanKgb
   };
   if (!mkg) insertObj_('MONITORING_KGB', Object.assign({ pegawai_id: pegawaiId, status_dokumen: 'BELUM LENGKAP', checklist: defaultChecklist_('KGB'), catatan: '' }, dataKgb), 'MKG');
   else updateObj_('MONITORING_KGB', mkg.id, dataKgb);
@@ -1147,7 +1300,11 @@ const saveMonitoringKP = W_('MONITORING_KP', function (payload, sess) {
   const m = findObj_('MONITORING_KP', payload.id);
   if (!m) throw new Error('Data monitoring tidak ditemukan.');
   const patch = {};
-  if (payload.checklist) { patch.checklist = JSON.stringify(payload.checklist); patch.status_dokumen = statusDariChecklist_(patch.checklist); }
+  if (payload.checklist) {
+    const current = safeJson_(m.checklist, []);
+    if (!Array.isArray(payload.checklist) || payload.checklist.length !== current.length || payload.checklist.some(function(c, i) { return !c || c.nama !== current[i].nama || typeof c.done !== 'boolean'; })) throw new Error('Checklist tidak valid.');
+    patch.checklist = JSON.stringify(payload.checklist); patch.status_dokumen = statusDariChecklist_(patch.checklist);
+  }
   ['status_proses', 'catatan', 'perkiraan_tmt'].forEach(function (k) { if (payload[k] !== undefined) patch[k] = payload[k]; });
   updateObj_('MONITORING_KP', m.id, patch);
   logActivity_(sess, 'UPDATE_MONITORING_KP', 'MONITORING_KP', 'Update monitoring KP (' + m.nip + ') status proses: ' + (patch.status_proses || m.status_proses));
@@ -1158,7 +1315,11 @@ const saveMonitoringKGB = W_('MONITORING_KGB', function (payload, sess) {
   const m = findObj_('MONITORING_KGB', payload.id);
   if (!m) throw new Error('Data monitoring tidak ditemukan.');
   const patch = {};
-  if (payload.checklist) { patch.checklist = JSON.stringify(payload.checklist); patch.status_dokumen = statusDariChecklist_(patch.checklist); }
+  if (payload.checklist) {
+    const current = safeJson_(m.checklist, []);
+    if (!Array.isArray(payload.checklist) || payload.checklist.length !== current.length || payload.checklist.some(function(c, i) { return !c || c.nama !== current[i].nama || typeof c.done !== 'boolean'; })) throw new Error('Checklist tidak valid.');
+    patch.checklist = JSON.stringify(payload.checklist); patch.status_dokumen = statusDariChecklist_(patch.checklist);
+  }
   ['catatan', 'perkiraan_tmt'].forEach(function (k) { if (payload[k] !== undefined) patch[k] = payload[k]; });
   updateObj_('MONITORING_KGB', m.id, patch);
   logActivity_(sess, 'UPDATE_MONITORING_KGB', 'MONITORING_KGB', 'Update monitoring KGB (' + m.nip + ')');
@@ -1205,7 +1366,7 @@ function buatAlarm_(jenis, pegawai, judul, pesan, tingkat) {
 }
 
 /** Pemeriksaan harian seluruh alarm — dijalankan trigger harian (setup.gs). */
-function runAlarmCheck_() {
+function runAlarmCheckInternal_() {
   const hasil = { kp: 0, kgb: 0, skp: 0, ekinerja: 0, dokumen: 0, tanggal: todayStr_() };
   const s = getSettingsObj_();
   const thKp = String(s.ALARM_BULAN_KP || '6,3,2,1').split(',').map(function (x) { return parseInt(x, 10); }).filter(function (x) { return !isNaN(x); });
@@ -1230,9 +1391,9 @@ function runAlarmCheck_() {
     if (mkp && mkp.perkiraan_tmt) {
       const sisa = monthsBetween_(todayStr_(), mkp.perkiraan_tmt);
       if (sisa !== null) {
-        if (sisa <= 0) {
+        if (mkp.perkiraan_tmt <= todayStr_()) {
           if (buatAlarm_('KP', { reminder_id: 'KP_' + p.id + '_' + mkp.perkiraan_tmt + '_TEMPO', pegawai_id: p.id, nip: p.nip }, 'Kenaikan Pangkat Jatuh Tempo', nama + ' (' + p.nip + ') memasuki periode kenaikan pangkat per ' + mkp.perkiraan_tmt + '. Segera proses usulan.', 'URGENT')) hasil.kp++;
-        } else if (thKp.indexOf(sisa) !== -1) {
+        } else if (sisa === 0 || thKp.indexOf(sisa) !== -1) {
           const tingkat = sisa >= 4 ? 'INFO' : (sisa >= 2 ? 'PERINGATAN' : 'URGENT');
           if (buatAlarm_('KP', { reminder_id: 'KP_' + p.id + '_' + mkp.perkiraan_tmt + '_' + sisa, pegawai_id: p.id, nip: p.nip }, 'Alarm Kenaikan Pangkat ' + sisa + ' Bulan', nama + ' (' + p.nip + ') — perkiraan kenaikan pangkat berikutnya ' + mkp.perkiraan_tmt + ' (' + sisa + ' bulan lagi). ' + (mkp.status_dokumen || ''), tingkat)) hasil.kp++;
         }
@@ -1243,9 +1404,9 @@ function runAlarmCheck_() {
     if (mkg && mkg.perkiraan_tmt) {
       const sisa = monthsBetween_(todayStr_(), mkg.perkiraan_tmt);
       if (sisa !== null) {
-        if (sisa <= 0) {
+        if (mkg.perkiraan_tmt <= todayStr_()) {
           if (buatAlarm_('KGB', { reminder_id: 'KGB_' + p.id + '_' + mkg.perkiraan_tmt + '_TEMPO', pegawai_id: p.id, nip: p.nip }, 'Kenaikan Gaji Berkala Jatuh Tempo', nama + ' (' + p.nip + ') memasuki periode KGB per ' + mkg.perkiraan_tmt + '. Segera proses usulan.', 'URGENT')) hasil.kgb++;
-        } else if (thKgb.indexOf(sisa) !== -1) {
+        } else if (sisa === 0 || thKgb.indexOf(sisa) !== -1) {
           const tingkat = sisa >= 4 ? 'INFO' : (sisa >= 2 ? 'PERINGATAN' : 'URGENT');
           if (buatAlarm_('KGB', { reminder_id: 'KGB_' + p.id + '_' + mkg.perkiraan_tmt + '_' + sisa, pegawai_id: p.id, nip: p.nip }, 'Alarm KGB ' + sisa + ' Bulan', nama + ' (' + p.nip + ') — perkiraan KGB berikutnya ' + mkg.perkiraan_tmt + ' (' + sisa + ' bulan lagi). ' + (mkg.status_dokumen || ''), tingkat)) hasil.kgb++;
         }
@@ -1278,7 +1439,7 @@ function runAlarmCheck_() {
 }
 /* ==================== DASHBOARD ==================== */
 
-const getDashboard = W_('!SUPER_ADMIN', function () {
+const getDashboard = W_('DASHBOARD', function (payload, sess) {
   const pegawai = readAll_('PEGAWAI');
   const dok = readAll_('ARSIP_DOKUMEN');
   const ek = readAll_('E_KINERJA');
@@ -1335,34 +1496,62 @@ const getDashboard = W_('!SUPER_ADMIN', function () {
     else if (r.jenis_dokumen) tahunEkin[t].SKP_TAHUNAN = (tahunEkin[t].SKP_TAHUNAN || 0) + 1;
   });
 
-  return OK_({
+  const result = {
     stats: stats,
     chart: {
       komposisi: { labels: ['PNS', 'PPPK', 'Non-ASN'], data: [stats.pns, stats.ppk, stats.non_asn] },
       kelengkapan: { labels: kelengkapanKategori.map(function (x) { return x.kategori; }), data: kelengkapanKategori.map(function (x) { return x.jumlah; }) },
       ekinerja: tahunEkin
     },
-    agenda: agenda.slice(0, 8),
-    alarm: notif.filter(function (n) { return n.status === 'BARU'; }).sort(function (a, b) { return String(b.created_at).localeCompare(String(a.created_at)); }).slice(0, 8),
+    agenda: agenda,
+    alarm: notif.filter(function (n) { return n.status === 'BARU'; }).sort(function (a, b) { return String(b.created_at).localeCompare(String(a.created_at)); }),
     belum_verifikasi: dok.filter(function (d) { return d.status === 'MENUNGGU' || d.status === 'DIPERIKSA'; })
       .sort(function (a, b) { return String(b.created_at).localeCompare(String(a.created_at)); }).slice(0, 8)
       .map(function (d) { return Object.assign({}, d, { pegawai_nama: pm[d.pegawai_id] ? pm[d.pegawai_id].nama : '-' }); }),
     aktivitas: logs.sort(function (a, b) { return String(b.created_at).localeCompare(String(a.created_at)); }).slice(0, 8),
     tanggal: todayStr_()
-  });
+  };
+  function can(mod) { return sess.role === 'SUPER_ADMIN' || sess.permissions.indexOf(mod) >= 0; }
+  if (!can('PEGAWAI')) { ['total_pegawai','pns','ppk','non_asn','aktif','nonaktif'].forEach(function(k) { delete result.stats[k]; }); result.chart.komposisi = {labels:[],data:[]}; }
+  if (!can('ARSIP')) { ['total_arsip','terverifikasi','perlu_tindakan'].forEach(function(k) { delete result.stats[k]; }); result.belum_verifikasi = []; }
+  if (!(can('ARSIP') && can('E_KINERJA') && can('SKP'))) result.chart.kelengkapan = {labels:[],data:[]};
+  if (!(can('E_KINERJA') && can('SKP'))) { delete result.stats.total_ekinerja; result.chart.ekinerja = {}; }
+  if (!can('E_KINERJA')) delete result.stats.total_penilaian;
+  if (!can('MONITORING_KP')) delete result.stats.dekat_kp;
+  if (!can('MONITORING_KGB')) delete result.stats.dekat_kgb;
+  result.agenda = result.agenda.filter(function(a) { return a.jenis === 'KP' ? can('MONITORING_KP') : can('MONITORING_KGB'); }).slice(0,8);
+  result.alarm = can('NOTIFIKASI') ? result.alarm.filter(function(n) { return sess.role === 'SUPER_ADMIN' || n.target_role !== 'SUPER_ADMIN'; }).slice(0,8) : [];
+  if (!can('LOG')) result.aktivitas = [];
+  return OK_(result);
 });
+
+/** Trigger harian memakai lock yang sama dengan operasi melalui API. */
+function runAlarmCheck_() {
+  const lock = LockService.getScriptLock();
+  if (!lock.tryLock(30000)) throw new Error('Pemeriksaan alarm tidak dapat memperoleh lock.');
+  try { return runAlarmCheckInternal_(); } finally { lock.releaseLock(); }
+}
 
 /** Trigger manual pemeriksaan alarm dari UI. */
 const jalankanAlarm = W_('NOTIFIKASI', function (payload, sess) {
-  const r = runAlarmCheck_();
+  const r = runAlarmCheckInternal_();
   logActivity_(sess, 'JALANKAN_ALARM', 'NOTIFIKASI', 'Pemeriksaan alarm manual: ' + JSON.stringify(r.data || {}));
   return r;
 });
 
 /* ==================== MODUL LAPORAN ==================== */
 
-const getLaporan = W_('LAPORAN', function (payload) {
+const getLaporan = W_('LAPORAN', function (payload, sess) {
   const tipe = payload.tipe;
+  const access = {
+    daftar_pegawai:['PEGAWAI'], biodata_pegawai:['PEGAWAI'], daftar_foto:['FOTO','PEGAWAI'],
+    arsip_pegawai:['ARSIP'], rekap_kelengkapan:['ARSIP','E_KINERJA','SKP'],
+    rekap_ekinerja:['E_KINERJA','SKP'], rekap_skp:['SKP'], rekap_penilaian:['E_KINERJA'],
+    rekap_kp:['MONITORING_KP'], rekap_kgb:['MONITORING_KGB'], rekap_terverifikasi:['ARSIP'],
+    rekap_belum:['ARSIP','E_KINERJA','SKP'], riwayat_perubahan:['!SUPER_ADMIN']
+  };
+  if (!Object.prototype.hasOwnProperty.call(access, tipe)) throw new Error('Jenis laporan tidak dikenal.');
+  access[tipe].forEach(function(m) { requireModule_(sess, m); });
   const pm = namaPegawaiMap_();
   const pegawai = readAll_('PEGAWAI');
   const filterQ = String(payload.q || '').toLowerCase();
@@ -1493,6 +1682,9 @@ const saveUser = W_('!SUPER_ADMIN', function (payload, sess) {
   if (payload.id) {
     const u = findObj_('USERS', payload.id);
     if (!u) throw new Error('Pengguna tidak ditemukan.');
+    if (users.some(function(x) { return x.id !== u.id && String(x.username).toLowerCase() === username; })) throw new Error('Username sudah digunakan.');
+    if (u.id === sess.userId && d.status === 'NONAKTIF') throw new Error('Akun sendiri tidak dapat dinonaktifkan.');
+    if (u.role === 'SUPER_ADMIN' && u.status === 'AKTIF' && d.status === 'NONAKTIF' && !users.some(function(x) { return x.id !== u.id && x.role === 'SUPER_ADMIN' && x.status === 'AKTIF'; })) throw new Error('Minimal harus ada satu SUPER ADMIN aktif.');
     if (u.role === 'SUPER_ADMIN' && d.role !== 'SUPER_ADMIN') {
       const superLain = users.filter(function (x) { return x.role === 'SUPER_ADMIN' && x.id !== u.id && String(x.status) === 'AKTIF'; });
       if (!superLain.length) throw new Error('Minimal harus ada satu SUPER ADMIN aktif.');
@@ -1571,7 +1763,7 @@ const listLog = W_('LOG', function (payload) {
 
 /* ==================== BACKUP & PEMULIHAN ==================== */
 
-const createBackup = W_('!SUPER_ADMIN', function (payload, sess) {
+function createBackupInternal_(sess) {
   const ss = getSpreadsheet_();
   const stamp = Utilities.formatDate(new Date(), APP_CONFIG.TZ, 'yyyyMMdd_HHmmss');
   const folder = getBackupFolder_();
@@ -1595,40 +1787,103 @@ const createBackup = W_('!SUPER_ADMIN', function (payload, sess) {
   }, 'BKU');
   logActivity_(sess, 'BACKUP', 'BACKUP', 'Backup database: ' + copy.getName());
   return OK_({ nama: copy.getName(), json: jsonFile.getName() });
-});
+}
+const createBackup = W_('!SUPER_ADMIN', function(payload, sess) { return createBackupInternal_(sess); });
+function runScheduledBackup_() {
+  const lock = LockService.getScriptLock();
+  if (!lock.tryLock(30000)) throw new Error('Backup terjadwal ditunda karena sistem sibuk.');
+  try { return createBackupInternal_({userId:'SYSTEM', username:'SYSTEM'}); }
+  finally { lock.releaseLock(); }
+}
 
 const listBackup = W_('!SUPER_ADMIN', function () {
   return OK_({ rows: readAll_('BACKUP_LOG').sort(function (a, b) { return String(b.created_at).localeCompare(String(a.created_at)); }) });
 });
 
-/** Pemulihan data dari snapshot JSON backup. */
-const restoreBackup = W_('!SUPER_ADMIN', function (payload, sess) {
-  const b = findObj_('BACKUP_LOG', payload.id);
-  if (!b) throw new Error('Data backup tidak ditemukan.');
-  if (String(payload.confirm) !== 'PULIHKAN') throw new Error('Konfirmasi pemulihan tidak valid.');
-  const jsonId = String(b.file_id).split('|')[0];
-  const file = DriveApp.getFileById(jsonId);
-  const dump = JSON.parse(file.getBlob().getDataAsString());
-  if (!dump.sheets) throw new Error('Format backup tidak dikenal.');
-  const ss = getSpreadsheet_();
-  let total = 0;
-  Object.keys(dump.sheets).forEach(function (name) {
-    if (!SCHEMAS[name]) return;
-    const sh = ss.getSheetByName(name);
-    if (!sh) { getSheet_(name); }
-    const target = ss.getSheetByName(name);
-    const lr = target.getLastRow();
-    if (lr > 1) target.getRange(2, 1, lr - 1, SCHEMAS[name].length).clearContent();
-    const rows = dump.sheets[name].rows || [];
-    if (rows.length) {
-      target.getRange(2, 1, rows.length, SCHEMAS[name].length).setValues(rows);
-      total += rows.length;
-    }
+/** Restore personnel tables only; users, settings and audit logs remain intact. */
+const RESTORE_EXCLUDED = ['USERS','PENGATURAN','LOG_AKTIVITAS','BACKUP_LOG'];
+function validateRestoreDump_(dump) {
+  if (!dump || !dump.sheets) throw new Error('Format backup tidak dikenal.');
+  const names = Object.keys(SCHEMAS).filter(function(name) { return RESTORE_EXCLUDED.indexOf(name) === -1; });
+  names.forEach(function(name) {
+    const part = dump.sheets[name], cols = SCHEMAS[name];
+    if (!part || !Array.isArray(part.cols) || JSON.stringify(part.cols) !== JSON.stringify(cols) || !Array.isArray(part.rows)) throw new Error('Skema backup tidak cocok: ' + name);
+    const ids = {};
+    part.rows.forEach(function(row) {
+      if (!Array.isArray(row) || row.length !== cols.length || row.some(function(v) { return v !== null && typeof v !== 'string' && typeof v !== 'number' && typeof v !== 'boolean'; })) throw new Error('Baris tidak valid: ' + name);
+      const id = String(row[cols.indexOf('id')] || '');
+      if (!id || Object.prototype.hasOwnProperty.call(ids, id)) throw new Error('ID kosong atau ganda pada ' + name);
+      ids[id] = true;
+    });
   });
-  invalidateSettingsCache_();
-  updateObj_('BACKUP_LOG', b.id, { status: 'DIPULIHKAN ' + nowStr_() });
-  logActivity_(sess, 'RESTORE_BACKUP', 'BACKUP', 'Pemulihan data dari backup ' + b.nama_file + ' (' + total + ' baris)');
-  return OK_({ total: total });
+  const people = {};
+  dump.sheets.PEGAWAI.rows.forEach(function(row) { people[String(row[SCHEMAS.PEGAWAI.indexOf('id')])] = true; });
+  names.forEach(function(name) {
+    const col = SCHEMAS[name].indexOf('pegawai_id');
+    if (col < 0) return;
+    dump.sheets[name].rows.forEach(function(row) { if (row[col] && !Object.prototype.hasOwnProperty.call(people, String(row[col]))) throw new Error('Referensi pegawai tidak ditemukan pada ' + name); });
+  });
+  // Reject cross-employee file or folder links before changing any live sheet.
+  const owners = Object.create(null), folders = Object.create(null), documents = Object.create(null);
+  dump.sheets.PEGAWAI.rows.forEach(function(row) {
+    const owner = String(row[SCHEMAS.PEGAWAI.indexOf('id')]);
+    ['kode_folder','folder_drive_id'].forEach(function(key) {
+      const value = row[SCHEMAS.PEGAWAI.indexOf(key)];
+      if (!value) return;
+      const index = key + ':' + value;
+      if (folders[index] && folders[index] !== owner) throw new Error('Folder pegawai digunakan lebih dari satu pegawai.');
+      folders[index] = owner;
+    });
+  });
+  ['FOTO_PEGAWAI','ARSIP_DOKUMEN','E_KINERJA','SKP'].forEach(function(name) {
+    const cols = SCHEMAS[name];
+    dump.sheets[name].rows.forEach(function(row) {
+      const owner = String(row[cols.indexOf('pegawai_id')]);
+      if (name === 'ARSIP_DOKUMEN') documents[String(row[cols.indexOf('id')])] = owner;
+      ['drive_file_id','thumb_file_id'].forEach(function(key) {
+        const col = cols.indexOf(key), file = col >= 0 ? String(row[col] || '') : '';
+        if (!file) return;
+        if (!owner || (owners[file] && owners[file] !== owner)) throw new Error('File berelasi ke lebih dari satu pegawai.');
+        owners[file] = owner;
+      });
+    });
+  });
+  dump.sheets.RIWAYAT_KGB.rows.forEach(function(row) {
+    const cols = SCHEMAS.RIWAYAT_KGB, id = String(row[cols.indexOf('dokumen_id')] || ''), owner = String(row[cols.indexOf('pegawai_id')] || '');
+    if (id && documents[id] !== owner) throw new Error('Sumber SK KGB tidak sesuai pegawai.');
+  });
+  return names;
+}
+const restoreBackup = W_('!SUPER_ADMIN', function(payload, sess) {
+  if (payload.confirm !== 'PULIHKAN') throw new Error('Konfirmasi pemulihan tidak valid.');
+  const backup = findObj_('BACKUP_LOG', payload.id);
+  if (!backup) throw new Error('Backup tidak ditemukan.');
+  const file = DriveApp.getFileById(String(backup.file_id).split('|')[0]);
+  const dump = JSON.parse(file.getBlob().getDataAsString());
+  const names = validateRestoreDump_(dump);
+  const ss = getSpreadsheet_(), before = {};
+  names.forEach(function(name) {
+    const sh = ss.getSheetByName(name);
+    if (!sh) throw new Error('Sheet tidak ditemukan: ' + name);
+    const n = sh.getLastRow() - 1;
+    before[name] = n > 0 ? sh.getRange(2,1,n,SCHEMAS[name].length).getValues() : [];
+  });
+  // Persist a separate recoverable snapshot before modifying any sheet.
+  createBackupInternal_(sess);
+  function writeRows(name, rows) {
+    const sh = ss.getSheetByName(name), width = SCHEMAS[name].length, oldCount = sh.getLastRow() - 1;
+    if (rows.length > sh.getMaxRows() - 1) sh.insertRowsAfter(sh.getMaxRows(), rows.length - (sh.getMaxRows() - 1));
+    if (oldCount > 0) sh.getRange(2,1,oldCount,width).clearContent();
+    if (rows.length) sh.getRange(2,1,rows.length,width).setValues(rows.map(function(row) { return row.map(sheetLiteral_); }));
+  }
+  try { names.forEach(function(name) { writeRows(name, dump.sheets[name].rows); }); }
+  catch (e) {
+    let rollbackFailed = false;
+    names.forEach(function(name) { try { writeRows(name, before[name]); } catch (_) { rollbackFailed = true; } });
+    throw new Error('Pemulihan gagal' + (rollbackFailed ? '; rollback tidak lengkap, gunakan backup pra-pemulihan.' : '; data sebelumnya dikembalikan.') + ' ' + e.message);
+  }
+  logActivity_(sess, 'RESTORE_BACKUP', 'BACKUP', 'Pemulihan tabel kepegawaian dari ' + backup.nama_file);
+  return OK_({ sheets:names.length });
 });
 
 /* ==================== PENGATURAN & MASTER DATA ==================== */
@@ -1682,7 +1937,7 @@ const deleteMaster = W_('PENGATURAN', function (payload, sess) {
 /** Explicit RPC allowlist; private helpers cannot be invoked by browser clients. */
 function api(request) {
   request = request || {};
-  const methods = { login: login_, checkSession: checkSession_, logout: logout_, changePassword: changePassword_, requestPasswordReset: requestPasswordReset_, listKategori: listKategori_, previewFile: previewFile_, downloadFile: downloadFile_, listPegawai: listPegawai, getPegawaiDetail: getPegawaiDetail, savePegawai: savePegawai, setPegawaiStatus: setPegawaiStatus, listFoto: listFoto, uploadFoto: uploadFoto, listDokumen: listDokumen, uploadDokumen: uploadDokumen, listEkinerja: listEkinerja, uploadEkinerja: uploadEkinerja, listSkp: listSkp, uploadSkp: uploadSkp, listVerifikasi: listVerifikasi, verifyDokumen: verifyDokumen, listMonitoringKP: listMonitoringKP, listMonitoringKGB: listMonitoringKGB, saveMonitoringKP: saveMonitoringKP, saveMonitoringKGB: saveMonitoringKGB, listNotifikasi: listNotifikasi, tandaiNotifikasi: tandaiNotifikasi, tandaiSemuaNotifikasi: tandaiSemuaNotifikasi, getDashboard: getDashboard, jalankanAlarm: jalankanAlarm, getLaporan: getLaporan, listUsers: listUsers, saveUser: saveUser, toggleUserStatus: toggleUserStatus, resetUserPassword: resetUserPassword, listLog: listLog, createBackup: createBackup, listBackup: listBackup };
+  const methods = { login: login_, checkSession: checkSession_, logout: logout_, changePassword: changePassword_, requestPasswordReset: requestPasswordReset_, listKategori: listKategori_, saveKategori: saveKategori, previewFile: previewFile_, downloadFile: downloadFile_, listPegawai: listPegawai, getPegawaiDetail: getPegawaiDetail, savePegawai: savePegawai, setPegawaiStatus: setPegawaiStatus, listFoto: listFoto, uploadFoto: uploadFoto, setFotoAktif: setFotoAktif, deleteFoto: deleteFoto, listDokumen: listDokumen, uploadDokumen: uploadDokumen, updateDokumenMeta: updateDokumenMeta, replaceDokumen: replaceDokumen, deleteDokumen: deleteDokumen, listEkinerja: listEkinerja, uploadEkinerja: uploadEkinerja, listSkp: listSkp, uploadSkp: uploadSkp, editKinerjaDokumen: editKinerjaDokumen, deleteEkinerja: deleteEkinerja, deleteSkp: deleteSkp, saveRiwayat: saveRiwayat, listRiwayat: listRiwayat, deleteRiwayat: deleteRiwayat, savePenilaian: savePenilaian, deletePenilaian: deletePenilaian, listVerifikasi: listVerifikasi, verifyDokumen: verifyDokumen, approveDokumen: approveDokumen, listPersetujuan: listPersetujuan, listMonitoringKP: listMonitoringKP, listMonitoringKGB: listMonitoringKGB, saveMonitoringKP: saveMonitoringKP, saveMonitoringKGB: saveMonitoringKGB, listNotifikasi: listNotifikasi, tandaiNotifikasi: tandaiNotifikasi, tandaiSemuaNotifikasi: tandaiSemuaNotifikasi, getDashboard: getDashboard, jalankanAlarm: jalankanAlarm, getLaporan: getLaporan, listUsers: listUsers, saveUser: saveUser, toggleUserStatus: toggleUserStatus, resetUserPassword: resetUserPassword, listLog: listLog, createBackup: createBackup, listBackup: listBackup, restoreBackup: restoreBackup };
   if (!Object.prototype.hasOwnProperty.call(methods, request.action)) return {ok:false,error:"Operasi tidak tersedia."};
   try { if (['login','requestPasswordReset'].indexOf(request.action) === -1) requireSession_(request.payload || {}); return methods[request.action](request.payload || {}); } catch(e) { return {ok:false,error:String(e.message || e)}; }
 }

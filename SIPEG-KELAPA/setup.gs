@@ -29,7 +29,11 @@ function runSetup_() {
     if (sh.getMaxColumns() < header.length) sh.insertColumnsAfter(sh.getMaxColumns(), header.length - sh.getMaxColumns());
     if (sh.getLastRow() > 0) {
       const old = sh.getRange(1, 1, 1, header.length).getValues()[0];
-      if (old.join('|') !== header.join('|')) throw new Error('Header tidak sesuai pada ' + name + '. Periksa sebelum melanjutkan.');
+      let blankSeen = false;
+      old.forEach(function(col, i) {
+        if (col === '') blankSeen = true;
+        else if (blankSeen || col !== header[i]) throw new Error('Header tidak sesuai pada ' + name + '. Periksa sebelum melanjutkan.');
+      });
     }
     sh.getRange(1, 1, sh.getMaxRows(), header.length).setNumberFormat('@');
     sh.getRange(1, 1, 1, header.length).setValues([header]);
@@ -94,6 +98,9 @@ function runSetup_() {
   hapusTriggerAlarm_();
   ScriptApp.newTrigger('runAlarmCheck_').timeBased().everyDays(1).atHour(6).inTimezone(APP_CONFIG.TZ).create();
   log('Trigger alarm harian aktif (setiap hari 06.00 ' + APP_CONFIG.TZ + ').');
+  ScriptApp.getProjectTriggers().forEach(function(t) { if (t.getHandlerFunction() === 'runScheduledBackup_') ScriptApp.deleteTrigger(t); });
+  ScriptApp.newTrigger('runScheduledBackup_').timeBased().everyWeeks(1).onWeekDay(ScriptApp.WeekDay.SUNDAY).atHour(2).inTimezone(APP_CONFIG.TZ).create();
+  log('Trigger backup database mingguan dibuat.');
 
   log('=== SETUP SELESAI ===');
   SpreadsheetApp.getActive().toast('Setup SIPEG KELAPA selesai. ' + out.length + ' langkah dijalankan.', 'SIPEG KELAPA', 10);
@@ -118,9 +125,32 @@ function buatFolderSemuaPegawai_() {
   return 'Selesai: ' + n + ' pegawai.';
 }
 
-/* Data dummy tidak dibuat otomatis; jangan gunakan data pegawai nyata sebelum audit. */
+/** Tambahkan hanya data fiktif, secara eksplisit dan idempotent berdasarkan NIP contoh. */
+function seedDummyData_() {
+  const ui = SpreadsheetApp.getUi();
+  const answer = ui.alert('Data contoh', 'Tambahkan lima pegawai FIKTIF untuk pengujian? Jangan gunakan spreadsheet produksi.', ui.ButtonSet.YES_NO);
+  if (answer !== ui.Button.YES) return;
+  const data = [
+    { nip: '999999990000000001', nama_lengkap: 'CONTOH Pegawai Satu', jenis_kepegawaian: 'PNS' },
+    { nip: '999999990000000002', nama_lengkap: 'CONTOH Pegawai Dua', jenis_kepegawaian: 'PNS' },
+    { nip: '999999990000000003', nama_lengkap: 'CONTOH Pegawai Tiga', jenis_kepegawaian: 'PPPK' },
+    { nip: '999999990000000004', nama_lengkap: 'CONTOH Pegawai Empat', jenis_kepegawaian: 'PPPK' },
+    { nip: '999999990000000005', nama_lengkap: 'CONTOH Pegawai Lima', jenis_kepegawaian: 'NON_ASN' }
+  ];
+  let count = 0;
+  data.forEach(function(d) {
+    if (readAll_('PEGAWAI').some(function(p) { return p.nip === d.nip; })) return;
+    const row = insertObj_('PEGAWAI', Object.assign({}, d, { status_pegawai: 'AKTIF', unit_kerja: 'Kelurahan Kelapa', kode_folder: nextKodeFolder_() }), 'PGW');
+    const folder = ensurePegawaiFolders_(row);
+    updateObj_('PEGAWAI', row.id, { folder_drive_id: folder.getId() });
+    syncMonitoringForPegawai_(row.id);
+    count++;
+  });
+  ui.alert(count + ' pegawai FIKTIF ditambahkan untuk pengujian.');
+}
+
 
 /** Jalankan menu instalasi dari spreadsheet terikat, bukan dari web app. */
 function onOpen() {
-  SpreadsheetApp.getUi().createMenu('SIPEG KELAPA').addItem('Instalasi awal', 'runSetup_').addToUi();
+  SpreadsheetApp.getUi().createMenu('SIPEG KELAPA').addItem('Instalasi awal', 'runSetup_').addItem('Tambahkan data contoh', 'seedDummyData_').addToUi();
 }
