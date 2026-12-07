@@ -94,3 +94,21 @@ class LearnerTests(unittest.TestCase):
             rows.append(Position('s', str(i), side, broker_score=result,
                                  learning_key=group, base_direction=1))
             self.assertEqual(decision(), -1 if i == 5 else 1)
+
+    def test_sparse_panel_reacts_across_directions_only_after_settlement(self):
+        from candlelab.positions import Position
+        base = CloseSignal(1, 'Pola', 'pola', 'panel-1-pendek')
+        key = 'panel-1-pendek:(1, 1)|rentang'
+        rows = [Position('s', str(i), side, base_direction=side,
+                         broker_score=score, learning_key=f'panel-1-pendek:({side}, 1)|rentang')
+                for i,(side,score) in enumerate([(1,-1),(-1,-1),(1,None)])]
+        def choose():
+            return auto_learn.recent_policy(base, base, key, rows).predicted_direction
+        rows.append(Position('s','x',1,base_direction=1,broker_score=-1,
+                             learning_key='panel-1-teruji:(1, 1)|rentang'))
+        self.assertEqual(choose(), 1)
+        rows[2].broker_score = -1
+        self.assertEqual(choose(), -1)
+        for row in rows[:3]:
+            row.broker_score = 1
+        self.assertEqual(choose(), 1)
