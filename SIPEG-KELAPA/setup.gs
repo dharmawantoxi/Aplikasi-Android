@@ -1,0 +1,126 @@
+/**
+ * =====================================================================
+ * SIPEG KELAPA — setup.gs
+ * Instalasi otomatis: database Google Sheets, folder Google Drive,
+ * akun super admin awal, konfigurasi aplikasi, dan data dummy pengujian.
+ *
+ * CARA PAKAI:
+ *   1. Buka Apps Script editor → jalankan fungsi  runSetup_()
+ *   2. Setujui izin (Drive + Spreadsheet + Trigger)
+ *   3. Lihat hasil di sheet PENGATURAN dan folder arsip di Drive
+ *   4. Tambahkan hanya data sintetis untuk pengujian
+ *   5. Deploy → New deployment → Web app → Execute as: Me
+ *      Access: hanya pengguna tertentu (disarankan domain)
+ * =====================================================================
+ */
+
+function runSetup_() {
+  const out = [];
+  function log(msg) { out.push(msg); Logger.log(msg); }
+
+  // ---------- 1. Buat semua sheet + header ----------
+  const ss = SpreadsheetApp.getActiveSpreadsheet();
+  if (!ss) throw new Error('Jalankan setup dari Apps Script yang terikat ke spreadsheet.');
+  PropertiesService.getScriptProperties().setProperty('SPREADSHEET_ID', ss.getId());
+  Object.keys(SCHEMAS).forEach(function (name) {
+    let sh = ss.getSheetByName(name);
+    if (!sh) sh = ss.insertSheet(name);
+    const header = SCHEMAS[name];
+    if (sh.getMaxColumns() < header.length) sh.insertColumnsAfter(sh.getMaxColumns(), header.length - sh.getMaxColumns());
+    if (sh.getLastRow() > 0) {
+      const old = sh.getRange(1, 1, 1, header.length).getValues()[0];
+      if (old.join('|') !== header.join('|')) throw new Error('Header tidak sesuai pada ' + name + '. Periksa sebelum melanjutkan.');
+    }
+    sh.getRange(1, 1, sh.getMaxRows(), header.length).setNumberFormat('@');
+    sh.getRange(1, 1, 1, header.length).setValues([header]);
+    sh.getRange(1, 1, 1, header.length).setFontWeight('bold').setBackground('#16294d').setFontColor('#ffffff');
+    sh.setFrozenRows(1);
+    sh.setHiddenGridlines(false);
+    log('Sheet siap: ' + name);
+  });
+
+  // ---------- 2. Folder utama Google Drive ----------
+  const root = getRootFolder_();
+  log('Folder utama Drive: ' + root.getName() + ' (' + root.getId() + ')');
+  const pf = childFolder_(root, '00_PENGATURAN');
+  childFolder_(pf, 'AVATAR');
+  childFolder_(root, '00_BACKUP_DATABASE');
+
+  // ---------- 3. Konfigurasi aplikasi ----------
+  const defaults = {
+    APP_NAME: APP_CONFIG.APP_NAME,
+    SESSION_HOURS: 6, MAX_FOTO_MB: 5, MAX_DOKUMEN_MB: 10, MAX_PREVIEW_MB: 10,
+    KP_TAHUN_PERIODE: 4, KGB_TAHUN_PERIODE: 2,
+    ALARM_BULAN_KP: '6,3,2,1', ALARM_BULAN_KGB: '6,3,2,1',
+    KATEGORI_DOKUMEN: JSON.stringify(DEFAULT_KATEGORI),
+    CHECKLIST_KP: JSON.stringify(DEFAULT_CHECKLIST_KP),
+    CHECKLIST_KGB: JSON.stringify(DEFAULT_CHECKLIST_KGB),
+    TGL_SETUP: nowStr_()
+  };
+  const existingSettings = getSettingsObj_();
+  Object.keys(defaults).forEach(function (k) { if (!existingSettings[k]) saveSetting_(k, defaults[k]); });
+  if (!getSettingsObj_().PEPPER) saveSetting_('PEPPER', Utilities.getUuid().replace(/-/g, ''));
+  invalidateSettingsCache_();
+  log('Konfigurasi tersimpan di sheet PENGATURAN.');
+
+  // ---------- 4. Master data awal ----------
+  if (readAll_('JABATAN').length === 0) {
+    ['Kepala Kelurahan', 'Sekretaris Kelurahan', 'Kasi Pemerintahan', 'Kasi Kesejahteraan', 'Kasi Pelayanan', 'Staf Administrasi', 'Operator Kepegawaian'].forEach(function (n) {
+      insertObj_('JABATAN', { nama_jabatan: n, kelas_jabatan: '', status: 'AKTIF' }, 'JBT');
+    });
+    log('Master JABATAN awal dibuat.');
+  }
+  if (readAll_('UNIT_KERJA').length === 0) {
+    ['Kelurahan Kelapa'].forEach(function (n) {
+      insertObj_('UNIT_KERJA', { nama_unit: n, status: 'AKTIF' }, 'UNI');
+    });
+    log('Master UNIT_KERJA awal dibuat.');
+  }
+
+  // ---------- 5. Akun super admin awal ----------
+  if (readAll_('USERS').length === 0) {
+    const answer = SpreadsheetApp.getUi().prompt('Password awal superadmin', 'Masukkan password unik minimal 12 karakter. Jangan gunakan data produksi sebelum audit keamanan.', SpreadsheetApp.getUi().ButtonSet.OK_CANCEL);
+    if (answer.getSelectedButton() !== SpreadsheetApp.getUi().Button.OK || answer.getResponseText().length < 12) throw new Error('Setup dihentikan: password minimal 12 karakter diperlukan.');
+    const salt = Utilities.getUuid().replace(/-/g, '');
+    insertObj_('USERS', {
+      username: 'superadmin', email: '', nama_lengkap: 'Super Admin SIPEG',
+      password_hash: hashPassword_(answer.getResponseText(), salt), salt: salt, role: 'SUPER_ADMIN',
+      permissions: JSON.stringify(MODULES), status: 'AKTIF', avatar_file_id: '', last_login: ''
+    }, 'USR');
+    log('Akun superadmin dibuat.');
+  }
+
+  // ---------- 6. Trigger alarm harian (Time-driven, pukul 06.00 WIB) ----------
+  hapusTriggerAlarm_();
+  ScriptApp.newTrigger('runAlarmCheck_').timeBased().everyDays(1).atHour(6).inTimezone(APP_CONFIG.TZ).create();
+  log('Trigger alarm harian aktif (setiap hari 06.00 ' + APP_CONFIG.TZ + ').');
+
+  log('=== SETUP SELESAI ===');
+  SpreadsheetApp.getActive().toast('Setup SIPEG KELAPA selesai. ' + out.length + ' langkah dijalankan.', 'SIPEG KELAPA', 10);
+  return out.join('\n');
+}
+
+function hapusTriggerAlarm_() {
+  ScriptApp.getProjectTriggers().forEach(function (t) {
+    if (t.getHandlerFunction() === 'runAlarmCheck_') ScriptApp.deleteTrigger(t);
+  });
+}
+
+/** Buat folder standar untuk seluruh pegawai yang belum memilikinya. */
+function buatFolderSemuaPegawai_() {
+  let n = 0;
+  readAll_('PEGAWAI').forEach(function (p) {
+    const pf = ensurePegawaiFolders_(p);
+    if (p.folder_drive_id !== pf.getId()) updateObj_('PEGAWAI', p.id, { folder_drive_id: pf.getId() });
+    n++;
+  });
+  SpreadsheetApp.getActive().toast('Folder standar dibuat/diperiksa untuk ' + n + ' pegawai.', 'SIPEG KELAPA', 10);
+  return 'Selesai: ' + n + ' pegawai.';
+}
+
+/* Data dummy tidak dibuat otomatis; jangan gunakan data pegawai nyata sebelum audit. */
+
+/** Jalankan menu instalasi dari spreadsheet terikat, bukan dari web app. */
+function onOpen() {
+  SpreadsheetApp.getUi().createMenu('SIPEG KELAPA').addItem('Instalasi awal', 'runSetup_').addToUi();
+}

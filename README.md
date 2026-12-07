@@ -1,5 +1,9 @@
 # Koleksi Aplikasi
 
+## SIPEG KELAPA — prototipe aplikasi web
+
+Prototipe administrasi kepegawaian berbasis Google Apps Script tersedia di [`SIPEG-KELAPA/`](SIPEG-KELAPA/). **Belum siap untuk data nyata atau produksi**; lihat [panduan dan keterbatasan](SIPEG-KELAPA/README.md).
+
 ## CandleLab — aplikasi desktop
 
 **CandleLab** adalah aplikasi desktop offline untuk eksperimen probabilitas warna candlestick berikutnya. Tersedia **mode live** yang membaca area layar otomatis setiap 2 detik, grafik OHLC, model Bayesian yang transparan, backtest walk-forward, impor/ekspor CSV, serta pencatatan prediksi terkunci dan hasil aktualnya. Ini adalah alat eksperimen, bukan kepastian atau rekomendasi finansial.

@@ -1,0 +1,35 @@
+SIPEG KELAPA - PELUNCUR WINDOWS (PROTOTIPE)
+===========================================
+
+PENTING: Peluncur ini BELUM memasang backend Google secara otomatis.
+URL web app Apps Script milik Anda harus sudah tersedia. Tanpa URL yang
+sudah di-deploy, tombol ini tidak dapat membuat database atau aplikasi Google.
+Jangan gunakan data pegawai asli sampai sistem lengkap dan diaudit.
+
+Cara menggunakan:
+1. Ekstrak SEMUA file ZIP ke folder tetap, misalnya Documents\SIPEG KELAPA.
+2. Klik dua kali SIPEG-KELAPA.bat.
+3. Pada penggunaan pertama, tempel URL deployment web app Apps Script
+   yang berakhir /exec, centang shortcut Desktop bila diinginkan, lalu klik
+   Simpan dan buka. URL tidak boleh mengandung query atau fragment.
+4. Masuk di aplikasi dengan akun SIPEG. Google mungkin juga meminta Anda
+   masuk sesuai pengaturan akses deployment.
+5. Berikutnya, buka melalui SIPEG-KELAPA.bat atau shortcut di Desktop.
+   Jika ada Microsoft Edge, aplikasi dibuka dalam mode jendela aplikasi;
+   jika tidak, browser bawaan digunakan. Internet tetap diperlukan.
+
+URL disimpan di %LOCALAPPDATA%\SIPEG-KELAPA\launcher.json. Peluncur tidak
+menyimpan password akun SIPEG atau Google. Untuk mengganti URL, klik dua
+kali Pengaturan-SIPEG.bat. Untuk menghapus konfigurasi, hapus folder
+%LOCALAPPDATA%\SIPEG-KELAPA dan shortcut SIPEG KELAPA di Desktop. Jangan
+pindahkan folder peluncur setelah membuat shortcut, atau buat ulang shortcut.
+
+Persyaratan: Windows dengan Windows PowerShell 5.1 dan .NET Windows Forms,
+akses internet dan deployment Google yang telah dikonfigurasi administrator.
+File BAT/PowerShell bukan installer EXE. Shortcut bukan aplikasi offline.
+
+Cara membuat backend Google dan keterbatasan prototipe ada dalam README.md
+folder SIPEG-KELAPA pada repositori. Uji URL di browser sebelum memakainya.
+
+Tes opsional (PowerShell):
+  powershell.exe -NoProfile -ExecutionPolicy Bypass -File launcher.ps1 -SelfTest
