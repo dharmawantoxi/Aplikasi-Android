@@ -20,7 +20,7 @@ def _virtual_screen(root) -> tuple[int, int, int, int]:
     return 0, 0, root.winfo_screenwidth(), root.winfo_screenheight()
 
 
-def select_and_capture(root):
+def select_and_capture(root, *, history=False):
     """Sembunyikan aplikasi, minta drag area, lalu kembalikan (image, box)."""
     root.withdraw()
     root.update()
@@ -38,14 +38,14 @@ def select_and_capture(root):
     canvas.pack(fill="both", expand=True)
     canvas.create_text(
         width / 2, 35,
-        text="Drag untuk memilih area grafik candle  •  Lepaskan untuk membaca  •  Esc untuk batal",
+        text="Seret untuk memilih dua baris Trading History • Esc untuk batal" if history else "Drag untuk memilih area grafik candle  •  Lepaskan untuk membaca  •  Esc untuk batal",
         fill="#FFFFFF", font=(FONT, 13, "bold"),
     )
     # Candle baru muncul di kanan. Bila area berhenti tepat di candle terakhir,
     # candle berikutnya berada di luar area dan putaran tidak pernah selesai.
     canvas.create_text(
         width / 2, 60,
-        text="Sertakan ruang kosong di KANAN candle terakhir, supaya candle baru ikut terbaca.",
+        text="Sertakan jam, panah dan nominal hasil, tanpa judul panel." if history else "Sertakan ruang kosong di KANAN candle terakhir, supaya candle baru ikut terbaca.",
         fill=ACCENT, font=(FONT, 11, "bold"),
     )
     start = None

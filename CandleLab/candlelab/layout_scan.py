@@ -167,3 +167,11 @@ def scan(image, tsv="", exe=None):
         "Trading History": history,
         "PURCHASE TIME": timer,
     }
+
+
+def saved_history_fallback(detected, saved, size):
+    """Usulkan ulang kotak lama hanya jika seluruhnya bisa diperiksa di pratinjau."""
+    if detected or not saved:
+        return detected
+    x, y, r, b = saved
+    return saved if 0 <= x < r <= size[0] and 0 <= y < b <= size[1] else None
