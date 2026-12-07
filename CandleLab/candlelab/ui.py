@@ -10,6 +10,7 @@ import traceback
 
 from . import APP_NAME, __version__
 from . import auto_learn
+from .panel_pattern import choose_pattern
 from .auto_click import click_point, find_button_pair, find_new_option, new_option_point
 from .auto_click_win import ClickLimiter, click_safety, restore_chart_focus, is_point_inside, left_click, platform_supported, wait_for_new_option
 from .applog import CLICK, REJECT, ERROR, INFO, AppLog
@@ -956,7 +957,7 @@ class CandleLabApp(tk.Tk):
     def _fill_settings(self, parent):
         text(parent, "Pengaturan model", 12, INK, "bold").pack(anchor="w")
         text(parent, "Ubah asumsi, lalu bandingkan hasil backtest.", 8, MUTED).pack(anchor="w", pady=(4, 16))
-        text(parent, "PANJANG POLA", 8, MUTED, "bold").pack(anchor="w")
+        text(parent, "PANJANG POLA MODEL (PANEL: OTOMATIS)", 8, MUTED, "bold").pack(anchor="w")
         order = ttk.Combobox(parent, textvariable=self.order_var, state="readonly",
                              values=("1 candle terakhir", "2 candle terakhir", "3 candle terakhir"),
                              font=(FONT, 10))
@@ -1247,6 +1248,7 @@ class CandleLabApp(tk.Tk):
         self.clock.reset()
         self.history_reader = HistoryReader()
         self.history_pending = []
+        self.panel_auto_pattern = not overlay
         self.loss_switch = LossSwitch()
         self.live_strategy = self.state.direction_mode if self.state.direction_mode in (SWITCH, PATTERN, REVERSE) else LIVE_STRATEGY
         self._benchmark_direction = DOJI
@@ -1582,6 +1584,8 @@ class CandleLabApp(tk.Tk):
         exclude = self.exclude_forming_var.get()
         inputs = history if exclude else candles
         base = range_breakout(candles, exclude)
+        if self.panel_auto_pattern:
+            base = choose_pattern(history, inputs, self._window(), base)
         self._base_direction = base.predicted_direction
         prediction, self._learning_key = auto_learn.decide(base, history, self.state.learned)
         prediction = auto_learn.recent_policy(base, prediction, self._learning_key, self.state.positions)
