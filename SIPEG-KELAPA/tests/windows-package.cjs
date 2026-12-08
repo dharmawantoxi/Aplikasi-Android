@@ -19,7 +19,7 @@ for (const name of ['Code.gs', 'setup.gs', 'index.html', 'appsscript.json']) {
 assert(launcher.includes("@('Code.gs', 'setup.gs')"), 'combined copy must use both sources');
 assert(launcher.includes('Test-SipegUrl $value'), 'wizard URL must be validated');
 assert(launcher.includes('Save-Url $candidate'), 'setup must save validated URL');
-for (const bat of ['SIPEG-KELAPA.bat', 'Pengaturan-SIPEG.bat']) {
+for (const bat of ['SANTAN-KELAPA.bat', 'Pengaturan-SANTAN.bat', 'SIPEG-KELAPA.bat', 'Pengaturan-SIPEG.bat']) {
   assert.match(source('Windows/' + bat), /-STA\b/i, `${bat} must support clipboard`);
 }
 console.log('Windows package static checks passed (GUI not exercised).');

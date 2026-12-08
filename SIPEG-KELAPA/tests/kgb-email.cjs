@@ -25,7 +25,7 @@ assert.equal(ctx.runKgbEmailCheck_().aktif,false);assert.equal(sent.length,0);
 enabled='true';
 ctx.runKgbEmailCheck_();assert.equal(sent.length,0,'not before one calendar month');
 today='2026-06-01';ctx.runKgbEmailCheck_();assert.equal(sent.length,1);assert.equal(sent[0].to,'uji@example.test');
-assert(!sent[0].body.includes('NIP'),'mail contains no NIP or salary');
+assert(!sent[0].body.includes('NIP'),'mail contains no NIP or salary');assert(sent[0].body.includes('SANTAN KELAPA'),'email uses the new name');
 ctx.runKgbEmailCheck_();assert.equal(sent.length,1,'same day cannot duplicate');
 today='2026-06-07';ctx.runKgbEmailCheck_();assert.equal(sent.length,1,'six days is too soon');
 today='2026-06-08';ctx.runKgbEmailCheck_();assert.equal(sent.length,2,'repeat on seventh day');

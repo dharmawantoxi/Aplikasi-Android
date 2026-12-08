@@ -1,6 +1,6 @@
 /**
  * =====================================================================
- * SIPEG KELAPA — setup.gs
+ * SANTAN KELAPA — setup.gs
  * Instalasi otomatis: database Google Sheets, folder Google Drive,
  * akun super admin awal, konfigurasi aplikasi, dan data dummy pengujian.
  *
@@ -97,7 +97,7 @@ function runSetup_() {
     const password = validateInitialPassword_(answer, SpreadsheetApp.getUi().Button.OK);
     const salt = Utilities.getUuid().replace(/-/g, '');
     insertObj_('USERS', {
-      username: 'superadmin', email: '', nama_lengkap: 'Super Admin SIPEG',
+      username: 'superadmin', email: '', nama_lengkap: 'Super Admin SANTAN',
       password_hash: hashPassword_(password, salt), salt: salt, role: 'SUPER_ADMIN',
       permissions: JSON.stringify(MODULES), status: 'AKTIF', avatar_file_id: '', last_login: ''
     }, 'USR');
@@ -113,7 +113,7 @@ function runSetup_() {
   log('Trigger backup database mingguan dibuat.');
 
   log('=== SETUP SELESAI ===');
-  SpreadsheetApp.getActive().toast('Setup SIPEG KELAPA selesai. ' + out.length + ' langkah dijalankan.', 'SIPEG KELAPA', 10);
+  SpreadsheetApp.getActive().toast('Setup SANTAN KELAPA selesai. ' + out.length + ' langkah dijalankan.', 'SANTAN KELAPA', 10);
   return out.join('\n');
 }
 
@@ -131,7 +131,7 @@ function buatFolderSemuaPegawai_() {
     if (p.folder_drive_id !== pf.getId()) updateObj_('PEGAWAI', p.id, { folder_drive_id: pf.getId() });
     n++;
   });
-  SpreadsheetApp.getActive().toast('Folder standar dibuat/diperiksa untuk ' + n + ' pegawai.', 'SIPEG KELAPA', 10);
+  SpreadsheetApp.getActive().toast('Folder standar dibuat/diperiksa untuk ' + n + ' pegawai.', 'SANTAN KELAPA', 10);
   return 'Selesai: ' + n + ' pegawai.';
 }
 
@@ -188,5 +188,5 @@ function nonaktifkanEmailKgb_() {
 
 /** Jalankan menu instalasi dari spreadsheet terikat, bukan dari web app. */
 function onOpen() {
-  SpreadsheetApp.getUi().createMenu('SIPEG KELAPA').addItem('Instalasi awal', 'runSetup_').addItem('Tambahkan data contoh', 'seedDummyData_').addItem('Aktifkan email KGB', 'aktifkanEmailKgb_').addItem('Nonaktifkan email KGB', 'nonaktifkanEmailKgb_').addToUi();
+  SpreadsheetApp.getUi().createMenu('SANTAN KELAPA').addItem('Instalasi awal', 'runSetup_').addItem('Tambahkan data contoh', 'seedDummyData_').addItem('Aktifkan email KGB', 'aktifkanEmailKgb_').addItem('Nonaktifkan email KGB', 'nonaktifkanEmailKgb_').addToUi();
 }
