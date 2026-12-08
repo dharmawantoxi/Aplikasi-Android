@@ -22,8 +22,11 @@ Cara menggunakan:
 5. Masuk di aplikasi dengan akun SANTAN. Google mungkin juga meminta Anda
    masuk sesuai pengaturan akses deployment.
 6. Berikutnya, buka melalui SANTAN-KELAPA.bat atau shortcut di Desktop.
-   Browser bawaan Windows digunakan (misalnya Chrome). Aplikasi dapat
-   terbuka sebagai tab pada profil browser yang dipilih. Internet diperlukan.
+   Aplikasi dibuka sebagai jendela terpisah menggunakan Chrome terpasang,
+   tanpa perlu membuka Chrome terlebih dahulu. Chrome tetap berjalan di
+   belakang layar; profil dipilih oleh Chrome. Internet diperlukan.
+   Jika Chrome tidak ditemukan atau gagal mulai, peluncur menawarkan untuk
+   membuka browser bawaan sebagai cadangan, hanya jika Anda menyetujuinya.
 
 URL disimpan di %LOCALAPPDATA%\SIPEG-KELAPA\launcher.json. Peluncur tidak
 menyimpan password akun SANTAN atau Google. Untuk mengganti URL, klik dua
@@ -32,7 +35,7 @@ kali Pengaturan-SANTAN.bat. Untuk menghapus konfigurasi, hapus folder
 pindahkan folder peluncur setelah membuat shortcut, atau buat ulang shortcut.
 
 Persyaratan: Windows dengan Windows PowerShell 5.1 dan .NET Windows Forms,
-akses internet, browser dan akun Google untuk membuat deployment.
+akses internet, Google Chrome terpasang, dan akun Google untuk deployment.
 File BAT/PowerShell bukan installer EXE. Shortcut bukan aplikasi offline.
 
 Cara membuat backend Google dan keterbatasan prototipe ada dalam README.md
