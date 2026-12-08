@@ -1,7 +1,7 @@
 {
   "private": true,
   "scripts": {
-    "test": "cd ../.. && node SIPEG-KELAPA/tests/smoke.cjs && node SIPEG-KELAPA/tests/windows-package.cjs && node SIPEG-KELAPA/tests/performance.cjs && node SIPEG-KELAPA/tests/navigation.cjs && node SIPEG-KELAPA/tests/ui.cjs"
+    "test": "cd ../.. && node SIPEG-KELAPA/tests/smoke.cjs && node SIPEG-KELAPA/tests/windows-package.cjs && node SIPEG-KELAPA/tests/performance.cjs && node SIPEG-KELAPA/tests/archive-storage.cjs && node SIPEG-KELAPA/tests/navigation.cjs && node SIPEG-KELAPA/tests/modal.cjs && node SIPEG-KELAPA/tests/ui.cjs"
   },
   "devDependencies": {
     "jsdom": "26.1.0"

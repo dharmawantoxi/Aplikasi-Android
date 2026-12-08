@@ -11,7 +11,7 @@ Prototipe sistem informasi kepegawaian dan arsip digital untuk Kelurahan Kelapa,
 - `setup.gs` — instalasi spreadsheet, konfigurasi, akun awal, folder Drive, data fiktif opsional dan trigger alarm.
 - `appsscript.json` — manifest zona waktu dan cakupan izin.
 - `tests/smoke.cjs` — pengujian lokal backend menggunakan stub.
-- `tests/ui.cjs`, `tests/navigation.cjs` — pengujian DOM dan navigasi dengan jembatan Apps Script palsu.
+- `tests/ui.cjs`, `tests/navigation.cjs`, `tests/modal.cjs` — pengujian DOM, navigasi dan perlindungan formulir dengan jembatan Apps Script palsu.
 - `tests/performance.cjs` — pemeriksaan regresi jumlah permintaan dan hak akses dengan stub, bukan benchmark waktu nyata.
 
 ## Peluncur Windows
@@ -40,6 +40,10 @@ Simpan cadangan spreadsheet dan salinan kode proyek terlebih dahulu. Pembaruan k
 3. Ganti isi file HTML `index` dengan `index.html` dari paket baru dan simpan. Jangan menghapus sheet, folder Drive, atau membuat ulang akun untuk pembaruan ini.
 4. Pilih **Deploy → Manage deployments**, edit deployment web app yang sedang dipakai, pilih **New version**, lalu **Deploy**. Buka ulang URL `/exec` yang sama dan muat ulang jendela aplikasi. Memperbarui ZIP Windows saja tidak memperbarui kode yang sudah terpasang di Google.
 
+## Perlindungan isian formulir
+
+Klik area kosong di luar formulir tidak menutup formulir. Tombol tutup dan Batal meminta konfirmasi jika ada perubahan yang belum disimpan; tombol-tombol tersebut tidak menutup formulir selama penyimpanan sedang berlangsung. Saat meninggalkan atau memuat ulang halaman, browser mungkin juga menampilkan peringatan. Ini bukan penyimpanan otomatis: data baru tersimpan setelah operasi berhasil, dan isian yang belum disimpan bisa hilang jika browser tertutup atau terjadi gangguan.
+
 ## Catatan responsivitas
 
 Pemilihan pegawai menggunakan daftar yang lebih ringkas, pengecekan sesi yang sama tidak dilakukan dua kali, dashboard menghindari pembacaan pegawai berulang, dan folder yang sudah ada tidak lagi memeriksa semua 15 subfolder pada setiap operasi. Subfolder tujuan tetap dibuat jika diperlukan. Thumbnail dimuat maksimal dua sekaligus dan respons menu lama tidak menimpa menu yang lebih baru. Penyimpanan tetap menunggu konfirmasi server dan tombol menunjukkan proses berjalan; jangan mengulangi penyimpanan sebelum memeriksa hasilnya.
@@ -48,18 +52,18 @@ Google Apps Script, Sheets, Drive, jaringan, ukuran data dan antrean lock tetap 
 
 ## Cakupan prototipe
 
-Tersedia antarmuka awal untuk login/logout dan permintaan reset, pegawai dan status, 16 tab profil, pengunggahan foto dan crop thumbnail 3:4, pengaktifan dan penghapusan foto, unggah/list/preview/unduh arsip, edit/ganti/hapus arsip dan dokumen e-Kinerja/SKP, tambah riwayat pangkat/KGB/jabatan/pendidikan/diklat dan penilaian, kategori arsip, verifikasi, persetujuan oleh akun berbeda, checklist serta koreksi tanggal KP/KGB, notifikasi, tiga grafik dashboard, laporan tabel, pengguna, log, backup database mingguan dan pemulihan tabel kepegawaian. Isi tiap tab profil dibatasi sesuai hak modul. Foto asli disimpan tanpa crop; foto thumbnail dipotong menggunakan posisi dan zoom yang dipilih.
+Tersedia antarmuka awal untuk login/logout dan permintaan reset, pegawai dan status, 16 tab profil, pengunggahan foto dan crop thumbnail 3:4, pengaktifan dan penghapusan foto, unggah/list/preview/unduh arsip, edit/ganti/hapus arsip dan dokumen e-Kinerja/SKP, tambah riwayat pangkat/KGB/jabatan/pendidikan/diklat dan penilaian, kategori arsip, checklist serta koreksi tanggal KP/KGB, notifikasi, tiga grafik dashboard, laporan tabel, pengguna, log, backup database mingguan dan pemulihan tabel kepegawaian. Isi tiap tab profil dibatasi sesuai hak modul. Foto asli disimpan tanpa crop; foto thumbnail dipotong menggunakan posisi dan zoom yang dipilih.
 
 Laporan tabel menyediakan ekspor **CSV, XLSX, dan PDF** serta cetak. XLSX dan PDF memerlukan pustaka CDN dan belum diuji di Apps Script. Backup berupa snapshot database, **tidak mencadangkan file arsip Drive**. Pemulihan memeriksa skema dan relasi, mencadangkan database sebelum menimpa tabel, dan mempertahankan akun, pengaturan, serta log terkini; file Drive tidak dipulihkan. Unggah memerlukan akses modul PEGAWAI untuk memilih pegawai.
 
-Jika unggahan SK KGB secara eksplisit dipilih untuk sinkronisasi dan metadata SK, TMT serta gaji valid, verifikasi oleh akun yang juga memiliki hak MONITORING_KGB membuat riwayat yang terhubung ke SK. Sistem menghitung ulang perkiraan berdasarkan riwayat terbaru. SK dan riwayat yang sudah terhubung tidak dapat diubah/dihapus melalui antarmuka; koreksi resmi membutuhkan prosedur yang belum tersedia.
+Menu Verifikasi dan Persetujuan beserta tombolnya telah dihilangkan dari antarmuka; laporan dan angka khusus verifikasi juga tidak ditampilkan. Catat riwayat KGB secara manual pada profil pegawai. Sinkronisasi KGB berbasis verifikasi tidak lagi ditawarkan pada formulir unggah: dokumen lama yang masih menunggu verifikasi tidak otomatis membuat riwayat KGB. Periksa riwayat yang sudah ada sebelum menambahkan catatan agar tidak duplikat.
 
-Akun operator yang ditunjuk Super Admin dapat diberi modul PERSETUJUAN. Ia dapat mencatat keputusan terpisah untuk dokumen terverifikasi, tetapi harus berbeda dari akun pemeriksa; keputusan dikaitkan dengan versi file dan pemeriksaan. **Catatan ini bukan tanda tangan elektronik tersertifikasi, dan bukan pengganti pengesahan resmi.**
+Perubahan ini **tidak menghapus data atau riwayat verifikasi/persetujuan lama**, juga tidak menonaktifkan fungsi RPC lama di backend. Akun yang telah memiliki hak VERIFIKASI atau PERSETUJUAN tetap menyimpan hak tersebut, meski tidak dapat mengelolanya melalui formulir baru. Penghapusan menu bukan pencabutan akses API; untuk menghapus hak tersebut atau menonaktifkan endpoint diperlukan perubahan backend tersendiri. Catatan KGB lama yang terhubung ke SK tetap mengikuti batasan edit/hapus sebelumnya.
 
 ## Kekurangan penting
 
 - Belum semua aksi dan data yang diminta tersedia pada 16 tab, daftar foto pada semua laporan, atau integrasi seluruh jenis dokumen dengan riwayat. Laporan biodata belum menyediakan ekspor PDF/XLSX dengan foto.
-- Perhitungan dan checklist KP/KGB harus ditinjau dengan peraturan dan kondisi terbaru. Belum ada alur koreksi atau pembatalan resmi bagi SK KGB yang sudah menjadi sumber riwayat. Persetujuan belum menyediakan tanda tangan elektronik tersertifikasi.
+- Perhitungan dan checklist KP/KGB harus ditinjau dengan peraturan dan kondisi terbaru. Belum ada alur koreksi atau pembatalan resmi bagi SK KGB yang sudah menjadi sumber riwayat. Riwayat persetujuan lama bukan tanda tangan elektronik tersertifikasi.
 - Backup belum mencakup file Drive; pemulihan belum diuji pada layanan Google. Belum tersedia kalender interaktif, sorting dan pagination di semua modul, atau semua filter pada setiap laporan. Ekspor XLSX/PDF hanya untuk laporan tabel.
 - Password menggunakan SHA-256 tersalt, **bukan** fungsi derivasi password lambat seperti Argon2/scrypt/PBKDF2; kebijakan password, rate limiting, isolasi peran, perlindungan sesi, tipe/ukuran file, transaksi lintas Drive-Sheets, izin berbagi Drive dan ketahanan terhadap penyalahgunaan membutuhkan audit dan perbaikan. Pembatasan hak akses Google dan RPC bukan pengganti audit keamanan. Jangan menyimpan NIK, NIP, dokumen atau data pribadi sebenarnya pada prototipe ini.
 - Akses frontend memakai `google.script.run` di HTML Service, bukan Fetch API; pembukaan lokal bukan simulasi backend. CDN harus dapat diakses oleh browser pengguna.
