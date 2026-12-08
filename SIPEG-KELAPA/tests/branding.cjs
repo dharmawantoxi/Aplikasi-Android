@@ -1,0 +1,25 @@
+// Branding and legacy compatibility checks with Google-service stubs.
+const assert=require('node:assert/strict'),fs=require('node:fs'),vm=require('node:vm'),crypto=require('node:crypto');
+let settings={APP_NAME:'SIPEG KELAPA'};
+const ctx=vm.createContext({Utilities:{DigestAlgorithm:{SHA_256:'SHA_256'},Charset:{UTF_8:'UTF_8'},computeDigest:(alg,s)=>[...crypto.createHash('sha256').update(s).digest()]}});
+vm.runInContext(fs.readFileSync('SIPEG-KELAPA/Code.gs','utf8'),ctx);
+ctx.getSettingsObj_=()=>({...settings});
+let info=ctx.appInfo_();assert.equal(info.APP_NAME,'SANTAN KELAPA');assert.equal(info.APP_FULL,'Sistem Administrasi dan Notifikasi Tata Kelola Kepegawaian Kelapa');
+assert.equal(settings.APP_NAME,'SIPEG KELAPA','legacy setting is not overwritten');
+settings={};assert.equal(ctx.appInfo_().APP_NAME,'SANTAN KELAPA');
+settings={APP_NAME:'Nama Khusus'};assert.equal(ctx.appInfo_().APP_NAME,'Nama Khusus','custom backend name is retained');
+// Existing password hashes using the historic fallback pepper must still match.
+settings={};const expected=crypto.createHash('sha256').update('salt::secret::sipeg-kelapa').digest('hex');
+assert.equal(ctx.hashPassword_('secret','salt'),expected);
+assert.equal(vm.runInContext('ROOT_FOLDER_NAME',ctx),'ARSIP DIGITAL KEPEGAWAIAN KELURAHAN KELAPA','existing Drive root remains unchanged');
+// Existing snapshots have the same schemas and may carry the old app name.
+const schemas=vm.runInContext('SCHEMAS',ctx), excluded=Array.from(vm.runInContext('RESTORE_EXCLUDED',ctx));
+const old={app:'SIPEG KELAPA',sheets:{}};for(const [name,cols] of Object.entries(schemas))if(!excluded.includes(name))old.sheets[name]={cols:[...cols],rows:[]};
+assert(ctx.validateRestoreDump_(old).includes('PEGAWAI'));
+const html=fs.readFileSync('SIPEG-KELAPA/index.html','utf8');
+assert(html.includes('<title>SANTAN KELAPA</title>'));assert(html.includes('Sistem Administrasi dan Notifikasi Tata Kelola Kepegawaian Kelapa'));
+assert(html.includes('laporan-santan.pdf')&&html.includes('laporan-santan.xlsx')&&html.includes('laporan-santan.csv'));
+const setup=fs.readFileSync('SIPEG-KELAPA/setup.gs','utf8');assert(setup.includes("createMenu('SANTAN KELAPA')"));
+const ps=fs.readFileSync('SIPEG-KELAPA/Windows/launcher.ps1','utf8');assert(ps.includes("Join-Path $env:LOCALAPPDATA 'SIPEG-KELAPA'"),'reuse old Windows URL configuration');
+assert(ps.includes("'SANTAN KELAPA.lnk'"));assert(ps.includes("'SIPEG-KELAPA.bat'"),'legacy launch file remains supported');
+console.log('SANTAN branding and compatibility checks passed (stubbed services).');

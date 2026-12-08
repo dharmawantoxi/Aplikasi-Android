@@ -1,6 +1,6 @@
 /**
  * =====================================================================
- * SIPEG KELAPA — Sistem Informasi Kepegawaian Kelurahan Kelapa
+ * SANTAN KELAPA — Sistem Administrasi dan Notifikasi Tata Kelola Kepegawaian Kelapa
  * Code.gs — Backend utama (Google Apps Script)
  * Instansi : Kelurahan Kelapa, Kec. Kelapa, Kab. Bangka Barat,
  *            Prov. Kepulauan Bangka Belitung
@@ -11,8 +11,8 @@
  */
 
 const APP_CONFIG = {
-  APP_NAME: 'SIPEG KELAPA',
-  APP_FULL: 'Sistem Informasi Kepegawaian Kelurahan Kelapa',
+  APP_NAME: 'SANTAN KELAPA',
+  APP_FULL: 'Sistem Administrasi dan Notifikasi Tata Kelola Kepegawaian Kelapa',
   INSTANSI: 'Kelurahan Kelapa',
   WILAYAH: 'Kecamatan Kelapa, Kabupaten Bangka Barat, Provinsi Kepulauan Bangka Belitung',
   TAGLINE: 'Administrasi Tertib, Arsip Digital Terintegrasi, Kinerja Terpantau.',
@@ -441,10 +441,16 @@ function safeJson_(str, def) {
   try { const v = JSON.parse(str); return v === null || v === undefined ? def : v; } catch (e) { return def; }
 }
 
+// Preserve custom project settings and map only the former default in output.
+// Never rewrite the stored value as part of a display-name change.
+function displayAppName_(value) {
+  const name = String(value || '').trim();
+  return !name || name.toUpperCase() === 'SIPEG KELAPA' ? APP_CONFIG.APP_NAME : name;
+}
 function appInfo_() {
   const s = getSettingsObj_();
   return {
-    APP_NAME: s.APP_NAME || APP_CONFIG.APP_NAME, APP_FULL: APP_CONFIG.APP_FULL,
+    APP_NAME: displayAppName_(s.APP_NAME), APP_FULL: APP_CONFIG.APP_FULL,
     INSTANSI: APP_CONFIG.INSTANSI, WILAYAH: APP_CONFIG.WILAYAH, TAGLINE: APP_CONFIG.TAGLINE
   };
 }
@@ -1515,7 +1521,7 @@ function runKgbEmailCheckInternal_() {
     history.push(record);
     SpreadsheetApp.flush();
     try {
-      MailApp.sendEmail(email, 'Pengingat pengajuan KGB', 'Yth. ' + String(p.nama_lengkap || 'Pegawai') + ',\n\nPerkiraan TMT KGB Anda adalah ' + tmt + '. Silakan hubungi pengelola kepegawaian untuk memeriksa dan menyiapkan pengajuan. Jadwal ini adalah perkiraan dan bukan penetapan hak.\n\nSIPEG KELAPA');
+      MailApp.sendEmail(email, 'Pengingat pengajuan KGB', 'Yth. ' + String(p.nama_lengkap || 'Pegawai') + ',\n\nPerkiraan TMT KGB Anda adalah ' + tmt + '. Silakan hubungi pengelola kepegawaian untuk memeriksa dan menyiapkan pengajuan. Jadwal ini adalah perkiraan dan bukan penetapan hak.\n\nSANTAN KELAPA');
     } catch (e) {
       // The provider may have accepted a message even when the response fails.
       updateObj_('KGB_PENGINGAT', record.id, {status:'HASIL_TIDAK_PASTI'});
@@ -1982,7 +1988,7 @@ function createBackupInternal_(sess) {
   const stamp = Utilities.formatDate(new Date(), APP_CONFIG.TZ, 'yyyyMMdd_HHmmss');
   const folder = getBackupFolder_();
   // 1) Salinan spreadsheet
-  const copy = ss.copy('BACKUP_SIPEG_' + stamp);
+  const copy = ss.copy('BACKUP_SANTAN_' + stamp);
   DriveApp.getFileById(copy.getId()).moveTo(folder);
   // 2) Snapshot JSON seluruh sheet (untuk pemulihan selektif)
   const dump = { tanggal: nowStr_(), oleh: sess.username, app: APP_CONFIG.APP_NAME, sheets: {} };
@@ -1992,7 +1998,7 @@ function createBackupInternal_(sess) {
     const lr = sh.getLastRow();
     dump.sheets[name] = { cols: SCHEMAS[name], rows: lr < 2 ? [] : sh.getRange(2, 1, lr - 1, SCHEMAS[name].length).getValues().map(function (row) { return row.map(normDate_); }) };
   });
-  const jsonBlob = Utilities.newBlob(JSON.stringify(dump), 'application/json', 'BACKUP_SIPEG_' + stamp + '.json');
+  const jsonBlob = Utilities.newBlob(JSON.stringify(dump), 'application/json', 'BACKUP_SANTAN_' + stamp + '.json');
   const jsonFile = folder.createFile(jsonBlob);
   insertObj_('BACKUP_LOG', {
     jenis: 'LENGKAP', nama_file: copy.getName() + ' + ' + jsonFile.getName(),
@@ -2115,6 +2121,7 @@ const getSettings = W_('!SUPER_ADMIN', function () {
   const s = getSettingsObj_();
   const defaults = { APP_NAME: APP_CONFIG.APP_NAME, SESSION_HOURS: 6, MAX_FOTO_MB: 5, MAX_DOKUMEN_MB: 10, MAX_PREVIEW_MB: 10, KP_TAHUN_PERIODE: 4, KGB_TAHUN_PERIODE: 2, ALARM_BULAN_KP: '6,3,2,1', ALARM_BULAN_KGB: '6,3,2,1' };
   Object.keys(defaults).forEach(function (k) { if (s[k] === undefined || s[k] === '') s[k] = defaults[k]; });
+  s.APP_NAME = displayAppName_(s.APP_NAME);
   s.KATEGORI_DOKUMEN_JSON = s.KATEGORI_DOKUMEN || JSON.stringify(DEFAULT_KATEGORI);
   s.CHECKLIST_KP_JSON = s.CHECKLIST_KP || JSON.stringify(DEFAULT_CHECKLIST_KP);
   s.CHECKLIST_KGB_JSON = s.CHECKLIST_KGB || JSON.stringify(DEFAULT_CHECKLIST_KGB);

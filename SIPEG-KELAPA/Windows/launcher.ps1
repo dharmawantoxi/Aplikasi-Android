@@ -58,7 +58,7 @@ if ($SelfTest) {
 Add-Type -AssemblyName System.Windows.Forms
 Add-Type -AssemblyName System.Drawing
 [System.Windows.Forms.Application]::EnableVisualStyles()
-$caption = 'SIPEG KELAPA - Peluncur Windows'
+$caption = 'SANTAN KELAPA - Peluncur Windows'
 $folder = Join-Path $env:LOCALAPPDATA 'SIPEG-KELAPA'
 $configFile = Join-Path $folder 'launcher.json'
 
@@ -89,15 +89,17 @@ function New-DesktopShortcut {
     if (-not $desktop -or -not (Test-Path -LiteralPath $desktop -PathType Container)) {
         throw 'Folder Desktop tidak ditemukan.'
     }
-    $batFile = Join-Path $PSScriptRoot 'SIPEG-KELAPA.bat'
-    if (-not (Test-Path -LiteralPath $batFile -PathType Leaf)) { throw 'File SIPEG-KELAPA.bat tidak ditemukan.' }
-    $shortcutPath = Join-Path $desktop 'SIPEG KELAPA.lnk'
-    if (Test-Path -LiteralPath $shortcutPath) { throw 'Shortcut SIPEG KELAPA sudah ada di Desktop. Tidak ditimpa.' }
+    $batFile = Join-Path $PSScriptRoot 'SANTAN-KELAPA.bat'
+    # Older installations can still create a shortcut when only the legacy BAT exists.
+    if (-not (Test-Path -LiteralPath $batFile -PathType Leaf)) { $batFile = Join-Path $PSScriptRoot 'SIPEG-KELAPA.bat' }
+    if (-not (Test-Path -LiteralPath $batFile -PathType Leaf)) { throw 'File peluncur SANTAN KELAPA tidak ditemukan.' }
+    $shortcutPath = Join-Path $desktop 'SANTAN KELAPA.lnk'
+    if (Test-Path -LiteralPath $shortcutPath) { throw 'Shortcut SANTAN KELAPA sudah ada di Desktop. Tidak ditimpa.' }
     $shell = New-Object -ComObject WScript.Shell
     $shortcut = $shell.CreateShortcut($shortcutPath)
     $shortcut.TargetPath = $batFile
     $shortcut.WorkingDirectory = $PSScriptRoot
-    $shortcut.Description = 'Buka SIPEG KELAPA'
+    $shortcut.Description = 'Buka SANTAN KELAPA'
     $shortcut.IconLocation = "$env:SystemRoot\System32\shell32.dll,14"
     $shortcut.Save()
 }
@@ -137,7 +139,7 @@ function Copy-BundledSource([string]$Name) {
 
 function Show-InstallWizard([string]$ExistingUrl, [System.Windows.Forms.IWin32Window]$Owner) {
     $wizard = New-Object System.Windows.Forms.Form
-    $wizard.Text = 'Panduan Pemasangan - SIPEG KELAPA'
+    $wizard.Text = 'Panduan Pemasangan - SANTAN KELAPA'
     $wizard.ClientSize = New-Object System.Drawing.Size(690, 535)
     $wizard.FormBorderStyle = [System.Windows.Forms.FormBorderStyle]::FixedDialog
     $wizard.MaximizeBox = $false
@@ -229,7 +231,7 @@ function Show-InstallWizard([string]$ExistingUrl, [System.Windows.Forms.IWin32Wi
     $step3 = New-Object System.Windows.Forms.Label
     $step3.Location = New-Object System.Drawing.Point(18, 14)
     $step3.Size = New-Object System.Drawing.Size(600, 221)
-    $step3.Text = "1. Kembali ke spreadsheet dan muat ulang halaman. Pilih SIPEG KELAPA > Instalasi awal.`r`n`r`n2. Tinjau dan setujui izin Google. Saat diminta, buat password awal unik minimal 6 karakter. Username adalah superadmin.`r`n`r`n3. Kembali ke editor Apps Script: Deploy > New deployment > Web app. Pilih Execute as: Me dan batasi akses sesuai kebijakan instansi.`r`n`r`n4. Deploy, salin URL web app yang berakhir dengan /exec, lalu tempel di bawah. Jangan memasukkan password di sini."
+    $step3.Text = "1. Kembali ke spreadsheet dan muat ulang halaman. Pilih SANTAN KELAPA > Instalasi awal.`r`n`r`n2. Tinjau dan setujui izin Google. Saat diminta, buat password awal unik minimal 6 karakter. Username adalah superadmin.`r`n`r`n3. Kembali ke editor Apps Script: Deploy > New deployment > Web app. Pilih Execute as: Me dan batasi akses sesuai kebijakan instansi.`r`n`r`n4. Deploy, salin URL web app yang berakhir dengan /exec, lalu tempel di bawah. Jangan memasukkan password di sini."
     $page3.Controls.Add($step3)
     $urlLabel = New-Object System.Windows.Forms.Label
     $urlLabel.Text = 'URL deployment web app (/exec)'
@@ -278,7 +280,7 @@ function Show-Setup([string]$CurrentUrl) {
     $form.BackColor = [System.Drawing.Color]::White
 
     $title = New-Object System.Windows.Forms.Label
-    $title.Text = 'Hubungkan SIPEG KELAPA'
+    $title.Text = 'Hubungkan SANTAN KELAPA'
     $title.Font = New-Object System.Drawing.Font('Segoe UI', 17, [System.Drawing.FontStyle]::Bold)
     $title.ForeColor = [System.Drawing.Color]::FromArgb(22, 41, 77)
     $title.Location = New-Object System.Drawing.Point(24, 18)
@@ -327,7 +329,7 @@ function Show-Setup([string]$CurrentUrl) {
     $shortcutOption.Location = New-Object System.Drawing.Point(27, 315)
     $shortcutOption.Size = New-Object System.Drawing.Size(550, 30)
     $desktopDir = [Environment]::GetFolderPath('DesktopDirectory')
-    $shortcutOption.Checked = [bool]($desktopDir -and -not (Test-Path -LiteralPath (Join-Path $desktopDir 'SIPEG KELAPA.lnk')))
+    $shortcutOption.Checked = [bool]($desktopDir -and -not (Test-Path -LiteralPath (Join-Path $desktopDir 'SANTAN KELAPA.lnk')))
     $form.Controls.Add($shortcutOption)
 
     $cancel = New-Object System.Windows.Forms.Button
@@ -372,6 +374,6 @@ try {
     if ($Configure -or -not $url) { $url = Show-Setup $url }
     if ($url) { Open-Sipeg $url }
 } catch {
-    Show-Message "Tidak dapat membuka SIPEG KELAPA: $($_.Exception.Message)" 'Error'
+    Show-Message "Tidak dapat membuka SANTAN KELAPA: $($_.Exception.Message)" 'Error'
     exit 1
 }

@@ -1,6 +1,6 @@
 # Koleksi Aplikasi
 
-## SIPEG KELAPA — prototipe aplikasi web
+## SANTAN KELAPA — Sistem Administrasi dan Notifikasi Tata Kelola Kepegawaian Kelapa
 
 Prototipe administrasi kepegawaian berbasis Google Apps Script tersedia di [`SIPEG-KELAPA/`](SIPEG-KELAPA/). **Belum siap untuk data nyata atau produksi**; lihat [panduan dan keterbatasan](SIPEG-KELAPA/README.md).
 

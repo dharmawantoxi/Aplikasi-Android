@@ -1,4 +1,5 @@
-SIPEG KELAPA - PELUNCUR WINDOWS (PROTOTIPE)
+SANTAN KELAPA - PELUNCUR WINDOWS (PROTOTIPE)
+Sistem Administrasi dan Notifikasi Tata Kelola Kepegawaian Kelapa
 ===========================================
 
 PENTING: Panduan setup membantu dari satu jendela, tetapi belum membuat
@@ -8,8 +9,8 @@ sebelum aplikasi dapat dibuka.
 Jangan gunakan data pegawai asli sampai sistem lengkap dan diaudit.
 
 Cara menggunakan:
-1. Ekstrak SEMUA file ZIP ke folder tetap, misalnya Documents\SIPEG KELAPA.
-2. Klik dua kali SIPEG-KELAPA.bat.
+1. Ekstrak SEMUA file ZIP ke folder tetap, misalnya Documents\SANTAN KELAPA.
+2. Klik dua kali SANTAN-KELAPA.bat.
 3. Pada penggunaan pertama pilih Buka Panduan Setup Google. Ikuti ketiga
    tab dan gunakan tombol Salin untuk berkas kode. Tombol Code.gs
    menggabungkan Code.gs dan setup.gs; untuk proyek baru jangan buat
@@ -17,16 +18,16 @@ Cara menggunakan:
 4. Setelah deployment, tempel URL /exec pada tab ketiga dan klik Gunakan
    URL ini. Centang shortcut Desktop bila diinginkan, lalu Simpan dan buka.
    URL tidak boleh mengandung query atau fragment.
-5. Masuk di aplikasi dengan akun SIPEG. Google mungkin juga meminta Anda
+5. Masuk di aplikasi dengan akun SANTAN. Google mungkin juga meminta Anda
    masuk sesuai pengaturan akses deployment.
-6. Berikutnya, buka melalui SIPEG-KELAPA.bat atau shortcut di Desktop.
+6. Berikutnya, buka melalui SANTAN-KELAPA.bat atau shortcut di Desktop.
    Jika ada Microsoft Edge, aplikasi dibuka dalam mode jendela aplikasi;
    jika tidak, browser bawaan digunakan. Internet tetap diperlukan.
 
 URL disimpan di %LOCALAPPDATA%\SIPEG-KELAPA\launcher.json. Peluncur tidak
-menyimpan password akun SIPEG atau Google. Untuk mengganti URL, klik dua
-kali Pengaturan-SIPEG.bat. Untuk menghapus konfigurasi, hapus folder
-%LOCALAPPDATA%\SIPEG-KELAPA dan shortcut SIPEG KELAPA di Desktop. Jangan
+menyimpan password akun SANTAN atau Google. Untuk mengganti URL, klik dua
+kali Pengaturan-SANTAN.bat. Untuk menghapus konfigurasi, hapus folder
+%LOCALAPPDATA%\SIPEG-KELAPA dan shortcut SANTAN KELAPA di Desktop. Jangan
 pindahkan folder peluncur setelah membuat shortcut, atau buat ulang shortcut.
 
 Persyaratan: Windows dengan Windows PowerShell 5.1 dan .NET Windows Forms,
@@ -38,3 +39,6 @@ folder SIPEG-KELAPA pada repositori. Uji URL di browser sebelum memakainya.
 
 Tes opsional (PowerShell):
   powershell.exe -NoProfile -ExecutionPolicy Bypass -File launcher.ps1 -SelfTest
+
+Untuk kompatibilitas, file BAT lama dan folder konfigurasi SIPEG-KELAPA
+tetap dipakai. Shortcut lama tidak otomatis diganti atau dihapus.
