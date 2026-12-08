@@ -17,12 +17,13 @@ Cara menggunakan:
    setup.gs lagi, karena akan terjadi duplikasi fungsi.
 4. Setelah deployment, tempel URL /exec pada tab ketiga dan klik Gunakan
    URL ini. Centang shortcut Desktop bila diinginkan, lalu Simpan dan buka.
-   URL tidak boleh mengandung query atau fragment.
+   Hanya parameter opsional ?authuser=0 sampai ?authuser=99 yang diterima;
+   parameter lain dan fragment ditolak.
 5. Masuk di aplikasi dengan akun SANTAN. Google mungkin juga meminta Anda
    masuk sesuai pengaturan akses deployment.
 6. Berikutnya, buka melalui SANTAN-KELAPA.bat atau shortcut di Desktop.
-   Jika ada Microsoft Edge, aplikasi dibuka dalam mode jendela aplikasi;
-   jika tidak, browser bawaan digunakan. Internet tetap diperlukan.
+   Browser bawaan Windows digunakan (misalnya Chrome). Aplikasi dapat
+   terbuka sebagai tab pada profil browser yang dipilih. Internet diperlukan.
 
 URL disimpan di %LOCALAPPDATA%\SIPEG-KELAPA\launcher.json. Peluncur tidak
 menyimpan password akun SANTAN atau Google. Untuk mengganti URL, klik dua
@@ -39,6 +40,12 @@ folder SIPEG-KELAPA pada repositori. Uji URL di browser sebelum memakainya.
 
 Tes opsional (PowerShell):
   powershell.exe -NoProfile -ExecutionPolicy Bypass -File launcher.ps1 -SelfTest
+
+Ganti akun atau spreadsheet: ekstrak paket baru, jalankan Pengaturan-SANTAN.bat
+DARI FOLDER BARU, masukkan URL /exec baru, lalu Simpan dan buka. Jika diminta,
+konfirmasi pembaruan shortcut di Desktop. Shortcut lama lain tidak dihapus.
+Gunakan URL deployment, bukan alamat redirect script.googleusercontent.com.
+Browser/Google tetap menentukan akun dan izin; profil tertentu tidak dijamin.
 
 Untuk kompatibilitas, file BAT lama dan folder konfigurasi SIPEG-KELAPA
 tetap dipakai. Shortcut lama tidak otomatis diganti atau dihapus.

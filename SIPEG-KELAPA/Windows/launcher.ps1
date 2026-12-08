@@ -6,14 +6,15 @@ param(
 Set-StrictMode -Version Latest
 $ErrorActionPreference = 'Stop'
 
-# Only a published Apps Script web app URL is accepted. In particular, no
-# query string, fragment, credentials, non-HTTPS scheme or other host is valid.
+# Only published Apps Script URLs are accepted. An optional numeric authuser
+# selector is permitted; arbitrary query parameters, fragments and userinfo are not.
 function Test-SipegUrl([string]$Value) {
     if ([string]::IsNullOrWhiteSpace($Value)) { return $false }
     $uri = $null
     if (-not [Uri]::TryCreate($Value.Trim(), [UriKind]::Absolute, [ref]$uri)) { return $false }
     if ($uri.Scheme -cne 'https' -or $uri.Host -cne 'script.google.com' -or
-        -not $uri.IsDefaultPort -or $uri.UserInfo -or $uri.Query -or $uri.Fragment) { return $false }
+        -not $uri.IsDefaultPort -or $uri.UserInfo -or $uri.Fragment) { return $false }
+    if ($uri.Query -and $uri.Query -cnotmatch '^\?authuser=(0|[1-9][0-9]?)$') { return $false }
     return $uri.AbsolutePath -cmatch '^/(?:a/macros/[A-Za-z0-9.-]+/)?(?:macros/)?s/[A-Za-z0-9_-]+/exec$' -and
         ($uri.AbsolutePath -cmatch '^/macros/s/' -or $uri.AbsolutePath -cmatch '^/a/macros/[A-Za-z0-9.-]+/s/')
 }
@@ -31,10 +32,21 @@ function Get-BundledSourcePath([string]$Name) {
     return $path
 }
 
+function Open-Sipeg([string]$Url) {
+    if (-not (Test-SipegUrl $Url)) { throw 'Alamat aplikasi tidak valid. Buka pengaturan dan masukkan URL yang benar.' }
+    # The Windows HTTPS association picks the default browser and its profile.
+    # Do not force Edge or a separate profile: it may use a different Google account.
+    Start-Process -FilePath ($Url.Trim()) | Out-Null
+}
+
 if ($SelfTest) {
     $cases = @(
         @{ Url = 'https://script.google.com/macros/s/AKfycb-123_ABC/exec'; Valid = $true },
         @{ Url = 'https://script.google.com/a/macros/example.org/s/AKfycb-123/exec'; Valid = $true },
+        @{ Url = 'https://script.google.com/macros/s/abc/exec?authuser=1'; Valid = $true },
+        @{ Url = 'https://script.google.com/a/macros/example.org/s/abc/exec?authuser=0'; Valid = $true },
+        @{ Url = 'https://script.google.com/macros/s/abc/exec?authuser=1&next=evil'; Valid = $false },
+        @{ Url = 'https://script.google.com/macros/s/abc/exec?authuser=person@example.com'; Valid = $false },
         @{ Url = 'https://script.google.com/macros/s/abc/dev'; Valid = $false },
         @{ Url = 'http://script.google.com/macros/s/abc/exec'; Valid = $false },
         @{ Url = 'https://script.google.com.evil.example/macros/s/abc/exec'; Valid = $false },
@@ -51,7 +63,16 @@ if ($SelfTest) {
     $rejected = $false
     try { [void](Get-BundledSourcePath '../Code.gs') } catch { $rejected = $true }
     if (-not $rejected) { throw 'Tes pembatasan nama berkas gagal.' }
-    Write-Output 'Tes validasi URL dan berkas bawaan berhasil.'
+    # Mock process dispatch: never open the user's actual browser in SelfTest.
+    function Start-Process { param([string]$FilePath); $script:SelfTestOpenedUrl = $FilePath }
+    $script:SelfTestOpenedUrl = ''
+    Open-Sipeg 'https://script.google.com/macros/s/abc/exec?authuser=1'
+    if ($script:SelfTestOpenedUrl -cne 'https://script.google.com/macros/s/abc/exec?authuser=1') { throw 'Tes browser bawaan gagal.' }
+    $script:SelfTestOpenedUrl = ''
+    $blocked = $false
+    try { Open-Sipeg 'https://example.com/exec' } catch { $blocked = $true }
+    if (-not $blocked -or $script:SelfTestOpenedUrl) { throw 'Tes pembatasan peluncuran gagal.' }
+    Write-Output 'Tes validasi URL, browser bawaan dan berkas bawaan berhasil.'
     exit 0
 }
 
@@ -84,7 +105,7 @@ function Save-Url([string]$Url) {
     @{ url = $Url.Trim() } | ConvertTo-Json -Compress | Set-Content -LiteralPath $configFile -Encoding UTF8
 }
 
-function New-DesktopShortcut {
+function New-DesktopShortcut([bool]$ReplaceExisting = $false) {
     $desktop = [Environment]::GetFolderPath('DesktopDirectory')
     if (-not $desktop -or -not (Test-Path -LiteralPath $desktop -PathType Container)) {
         throw 'Folder Desktop tidak ditemukan.'
@@ -94,7 +115,7 @@ function New-DesktopShortcut {
     if (-not (Test-Path -LiteralPath $batFile -PathType Leaf)) { $batFile = Join-Path $PSScriptRoot 'SIPEG-KELAPA.bat' }
     if (-not (Test-Path -LiteralPath $batFile -PathType Leaf)) { throw 'File peluncur SANTAN KELAPA tidak ditemukan.' }
     $shortcutPath = Join-Path $desktop 'SANTAN KELAPA.lnk'
-    if (Test-Path -LiteralPath $shortcutPath) { throw 'Shortcut SANTAN KELAPA sudah ada di Desktop. Tidak ditimpa.' }
+    if ((Test-Path -LiteralPath $shortcutPath) -and -not $ReplaceExisting) { throw 'Shortcut SANTAN KELAPA sudah ada di Desktop. Tidak ditimpa.' }
     $shell = New-Object -ComObject WScript.Shell
     $shortcut = $shell.CreateShortcut($shortcutPath)
     $shortcut.TargetPath = $batFile
@@ -104,20 +125,6 @@ function New-DesktopShortcut {
     $shortcut.Save()
 }
 
-function Open-Sipeg([string]$Url) {
-    if (-not (Test-SipegUrl $Url)) { throw 'Alamat aplikasi tidak valid. Buka pengaturan dan masukkan URL yang benar.' }
-    # URL syntax is deliberately restricted above before passing it to a process.
-    $edgePaths = @()
-    foreach ($base in @(${env:ProgramFiles(x86)}, $env:ProgramFiles, $env:LOCALAPPDATA)) {
-        if ($base) { $edgePaths += Join-Path $base 'Microsoft\Edge\Application\msedge.exe' }
-    }
-    $edge = $edgePaths | Where-Object { Test-Path -LiteralPath $_ -PathType Leaf } | Select-Object -First 1
-    if ($edge) {
-        Start-Process -FilePath $edge -ArgumentList "--app=$Url" | Out-Null
-    } else {
-        Start-Process -FilePath $Url | Out-Null
-    }
-}
 
 # This wizard is a guide, not an installer: Google authentication and the
 # Apps Script editor remain in the system browser. It reads only bundled source.
@@ -250,7 +257,7 @@ function Show-InstallWizard([string]$ExistingUrl, [System.Windows.Forms.IWin32Wi
     $accept.Add_Click({
         $value = $urlInput.Text.Trim()
         if (-not (Test-SipegUrl $value)) {
-            Show-Message 'Masukkan URL deployment HTTPS Google Apps Script yang berakhir dengan /exec, tanpa query atau fragment.' 'Warning'
+            Show-Message 'Masukkan URL deployment HTTPS Google Apps Script /exec. Hanya parameter authuser berupa angka yang diperbolehkan.' 'Warning'
             return
         }
         $wizard.Tag = $value
@@ -290,7 +297,7 @@ function Show-Setup([string]$CurrentUrl) {
     $description = New-Object System.Windows.Forms.Label
     $description.Location = New-Object System.Drawing.Point(27, 70)
     $description.Size = New-Object System.Drawing.Size(560, 91)
-    $description.Text = "Jika belum memiliki URL, buka Panduan Setup di bawah. Petunjuk dan tombol salin berkas tersedia dari satu jendela.`r`n`r`nLogin, persetujuan izin, menempel berkas dan deployment tetap dilakukan di browser. Gunakan data contoh saja."
+    $description.Text = "Aplikasi dibuka melalui browser bawaan Windows menggunakan profil yang aktif. Untuk mengganti akun atau spreadsheet, masukkan URL deployment barunya di bawah.`r`n`r`nJika belum memiliki URL, gunakan Panduan Setup Google. Gunakan data contoh saja."
     $form.Controls.Add($description)
 
     $guidedButton = New-Object System.Windows.Forms.Button
@@ -321,15 +328,15 @@ function Show-Setup([string]$CurrentUrl) {
     $example.Location = New-Object System.Drawing.Point(27, 272)
     $example.Size = New-Object System.Drawing.Size(565, 35)
     $example.ForeColor = [System.Drawing.Color]::DimGray
-    $example.Text = 'Gunakan URL deployment milik Anda. URL /dev atau URL dari situs lain tidak diterima.'
+    $example.Text = 'Gunakan URL web app /exec. Jika perlu, ?authuser=0 atau ?authuser=1 dapat disertakan.'
     $form.Controls.Add($example)
 
     $shortcutOption = New-Object System.Windows.Forms.CheckBox
-    $shortcutOption.Text = 'Buat shortcut di Desktop (jangan pindahkan folder peluncur)'
+    $shortcutOption.Text = 'Buat / perbarui shortcut SANTAN di Desktop'
     $shortcutOption.Location = New-Object System.Drawing.Point(27, 315)
     $shortcutOption.Size = New-Object System.Drawing.Size(550, 30)
     $desktopDir = [Environment]::GetFolderPath('DesktopDirectory')
-    $shortcutOption.Checked = [bool]($desktopDir -and -not (Test-Path -LiteralPath (Join-Path $desktopDir 'SANTAN KELAPA.lnk')))
+    $shortcutOption.Checked = [bool]$desktopDir
     $form.Controls.Add($shortcutOption)
 
     $cancel = New-Object System.Windows.Forms.Button
@@ -355,7 +362,15 @@ function Show-Setup([string]$CurrentUrl) {
         try {
             Save-Url $candidate
             if ($shortcutOption.Checked) {
-                try { New-DesktopShortcut } catch { Show-Message "URL disimpan, tetapi shortcut tidak dibuat: $($_.Exception.Message)" 'Warning' }
+                try {
+                    $shortcutPath = Join-Path ([Environment]::GetFolderPath('DesktopDirectory')) 'SANTAN KELAPA.lnk'
+                    $replace = $false
+                    if (Test-Path -LiteralPath $shortcutPath) {
+                        $answer = [System.Windows.Forms.MessageBox]::Show('Shortcut SANTAN KELAPA sudah ada. Perbarui agar menunjuk ke peluncur ini?', $caption, 'YesNo', 'Question')
+                        $replace = $answer -eq [System.Windows.Forms.DialogResult]::Yes
+                    }
+                    if ($replace -or -not (Test-Path -LiteralPath $shortcutPath)) { New-DesktopShortcut $replace }
+                } catch { Show-Message "URL disimpan, tetapi shortcut tidak diperbarui: $($_.Exception.Message)" 'Warning' }
             }
             $form.Tag = $candidate
             $form.DialogResult = [System.Windows.Forms.DialogResult]::OK
