@@ -32,3 +32,18 @@ class HistoryTests(unittest.TestCase):
             self.assertIsNone(reader.observe(update))
             self.assertEqual(reader.observe(update), (1, score))
             self.assertIsNone(reader.observe(update))
+
+    def test_nominal_muncul_setelah_jam(self):
+        from unittest.mock import patch
+        a, b, c = row('19:44', -1), row('19:43', 1), row('19:41', -1)
+        partial = a.copy()
+        partial.paste('white', (140, 40, 280, 80))
+        reader = HistoryReader()
+        reader.observe(panel(b, c))
+        with patch('candlelab.history.time.monotonic', return_value=60):
+            for _ in range(3):
+                self.assertIsNone(reader.observe(panel(partial, b)))
+        self.assertIsNone(reader.observe(panel(a, b)))
+        self.assertEqual(reader.observe(panel(a, b)), (1, -1))
+        self.assertEqual(reader.first_seen, 60)
+        self.assertIsNone(reader.observe(panel(a, b)))
