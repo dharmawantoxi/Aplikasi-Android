@@ -62,6 +62,7 @@ const SCHEMAS = {
   MONITORING_KP: ['id', 'pegawai_id', 'nip', 'pangkat', 'golongan', 'nomor_sk', 'tanggal_sk', 'tmt_pangkat_terakhir', 'perkiraan_tmt', 'status_dokumen', 'status_proses', 'checklist', 'catatan', 'created_at', 'updated_at'],
   RIWAYAT_KGB: ['id', 'pegawai_id', 'nip', 'gaji_pokok', 'nomor_sk', 'tanggal_sk', 'tmt_kgb', 'keterangan', 'pengunggah', 'created_at', 'updated_at', 'dokumen_id'],
   MONITORING_KGB: ['id', 'pegawai_id', 'nip', 'gaji_pokok', 'nomor_sk', 'tanggal_sk', 'tmt_kgb_terakhir', 'perkiraan_tmt', 'status_dokumen', 'checklist', 'catatan', 'created_at', 'updated_at'],
+  KGB_PENGINGAT: ['id', 'pegawai_id', 'tmt', 'jenis', 'tanggal', 'status', 'created_at', 'updated_at'],
   RIWAYAT_JABATAN: ['id', 'pegawai_id', 'nip', 'jenis', 'jabatan', 'unit_kerja', 'nomor_sk', 'tanggal_sk', 'tmt', 'keterangan', 'pengunggah', 'created_at', 'updated_at'],
   RIWAYAT_PENDIDIKAN: ['id', 'pegawai_id', 'nip', 'jenjang', 'institusi', 'program_studi', 'tahun_lulus', 'nomor_ijazah', 'keterangan', 'created_at', 'updated_at'],
   RIWAYAT_DIKLAT: ['id', 'pegawai_id', 'nip', 'jenis', 'nama_diklat', 'penyelenggara', 'nomor_sertifikat', 'tahun', 'jam_pelajaran', 'drive_file_id', 'keterangan', 'created_at', 'updated_at'],
@@ -310,36 +311,69 @@ function W_(mod, fn) {
   return wrapped;
 }
 
-function getLoginLockKey_(username) { return 'LOGINFAIL_' + String(username).trim().toLowerCase(); }
+// Known accounts use a persistent, bounded per-account counter shared by their
+// username and email aliases. Unknown names use best-effort cache only, so an
+// attacker cannot fill Script Properties with arbitrary identifiers.
+function loginGuardKey_(prefix, value) {
+  const bytes = Utilities.computeDigest(Utilities.DigestAlgorithm.SHA_256, String(value), Utilities.Charset.UTF_8);
+  return prefix + bytes.map(function(b) { return ('0' + (b & 255).toString(16)).slice(-2); }).join('');
+}
+function loginGuardStore_(user, username) {
+  if (user) return {store: PropertiesService.getScriptProperties(), key: loginGuardKey_('LOGIN_GUARD_', user.id)};
+  return {store: sCache_(), key: loginGuardKey_('LOGIN_UNKNOWN_', username.toLowerCase())};
+}
+function loginGuardRead_(guard, now) {
+  const raw = guard.store.getProperty ? guard.store.getProperty(guard.key) : guard.store.get(guard.key);
+  let state;
+  try { state = JSON.parse(raw || 'null'); } catch (_) { state = null; }
+  if (!state || !Number.isFinite(state.fails) || !Number.isFinite(state.until) || state.until <= now) return {fails:0,until:0};
+  return state;
+}
+function loginGuardWrite_(guard, state) {
+  const value = JSON.stringify(state);
+  if (guard.store.setProperty) guard.store.setProperty(guard.key, value);
+  else guard.store.put(guard.key, value, 900);
+}
+function loginGuardClear_(guard) {
+  if (guard.store.deleteProperty) guard.store.deleteProperty(guard.key);
+  else guard.store.remove(guard.key);
+}
+function clearAccountLoginGuard_(userId) {
+  PropertiesService.getScriptProperties().deleteProperty(loginGuardKey_('LOGIN_GUARD_', userId));
+}
 
 function login_(payload) {
   payload = payload || {};
   const username = String(payload.username || '').trim();
   const password = String(payload.password || '');
   if (!username || !password) return errObj_(new Error('Username dan password wajib diisi.'));
-  const failKey = getLoginLockKey_(username);
-  const fails = parseInt(sCache_().get(failKey) || '0', 10);
-  if (fails >= 5) return errObj_(new Error('Akun terkunci sementara karena 5 kali gagal login_. Coba lagi dalam 15 menit.'));
-
-  const users = readAll_('USERS');
-  const user = users.filter(function (u) {
-    return (String(u.username).toLowerCase() === username.toLowerCase() || String(u.email).toLowerCase() === username.toLowerCase()) && String(u.status) === 'AKTIF';
-  })[0];
-  if (!user) { logActivity_(null, 'LOGIN_GAGAL', 'AUTENTIKASI', 'Percobaan login_ akun tidak dikenal: ' + username); return errObj_(new Error('Username atau password salah.')); }
-  if (hashPassword_(password, user.salt) !== user.password_hash) {
-    sCache_().put(failKey, String(fails + 1), 900);
-    logActivity_({ userId: user.id, username: user.username }, 'LOGIN_GAGAL', 'AUTENTIKASI', 'Password salah');
-    return errObj_(new Error('Username atau password salah.'));
-  }
-  const s = getSettingsObj_();
-  const token = Utilities.getUuid();
-  const sess = { token: token, userId: user.id, username: user.username, nama: user.nama_lengkap, role: user.role, permissions: safeJson_(user.permissions, []), status: user.status, avatar_file_id: user.avatar_file_id, password_hash: user.password_hash, loginAt: nowStr_() };
-  putSession_(token, sess, s.SESSION_HOURS || 6);
-  sCache_().remove(failKey);
-  updateObj_('USERS', user.id, { last_login: nowStr_() });
-  logActivity_(sess, 'LOGIN', 'AUTENTIKASI', 'Login berhasil');
-  const publicSess = Object.assign({}, sess); delete publicSess.password_hash;
-  return OK_({ token: token, user: publicSess, app: appInfo_() });
+  const lock = LockService.getScriptLock();
+  try {
+    if (!lock.tryLock(30000)) throw new Error('Sistem sedang sibuk, coba beberapa saat lagi.');
+    try {
+      const users = readAll_('USERS');
+      const matches = users.filter(function(u) { return String(u.username).toLowerCase() === username.toLowerCase() || String(u.email || '').toLowerCase() === username.toLowerCase(); });
+      const user = matches.find(function(u) { return String(u.status) === 'AKTIF'; }) || matches[0];
+      const guard = loginGuardStore_(user, username), now = Date.now(), state = loginGuardRead_(guard, now);
+      const denied = 'Username atau password salah, atau login sementara dibatasi. Coba lagi setelah 15 menit.';
+      if (state.fails >= 5) return errObj_(new Error(denied));
+      if (!user || String(user.status) !== 'AKTIF' || hashPassword_(password, user.salt) !== user.password_hash) {
+        const count = state.fails + 1;
+        loginGuardWrite_(guard, {fails:count, until:now + 15 * 60 * 1000});
+        logActivity_(user ? {userId:user.id,username:user.username} : null, 'LOGIN_GAGAL', 'AUTENTIKASI', 'Login gagal');
+        return errObj_(new Error(denied));
+      }
+      const s = getSettingsObj_();
+      const token = Utilities.getUuid();
+      const sess = { token: token, userId: user.id, username: user.username, nama: user.nama_lengkap, role: user.role, permissions: safeJson_(user.permissions, []), status: user.status, avatar_file_id: user.avatar_file_id, password_hash: user.password_hash, loginAt: nowStr_() };
+      putSession_(token, sess, s.SESSION_HOURS || 6);
+      loginGuardClear_(guard);
+      updateObj_('USERS', user.id, { last_login: nowStr_() });
+      logActivity_(sess, 'LOGIN', 'AUTENTIKASI', 'Login berhasil');
+      const publicSess = Object.assign({}, sess); delete publicSess.password_hash;
+      return OK_({ token: token, user: publicSess, app: appInfo_() });
+    } finally { lock.releaseLock(); }
+  } catch (err) { return errObj_(err); }
 }
 
 function checkSession_(payload) {
@@ -376,21 +410,30 @@ function changePassword_(payload) {
 
 /** Lupa password → permintaan reset dikirim sebagai notifikasi ke SUPER ADMIN */
 function requestPasswordReset_(payload) {
+  const username = String((payload || {}).username || '').trim();
+  if (!username) return errObj_(new Error('Isi username Anda.'));
+  const reply = { pesan: 'Jika username terdaftar, permintaan pemulihan telah diteruskan ke Super Admin. Hubungi Super Admin untuk pengaturan password baru.' };
+  const lock = LockService.getScriptLock();
   try {
-    const username = String((payload || {}).username || '').trim();
-    if (!username) throw new Error('Isi username Anda.');
-    const users = readAll_('USERS');
-    const user = users.filter(function (u) { return String(u.username).toLowerCase() === username.toLowerCase() || String(u.email).toLowerCase() === username.toLowerCase(); })[0];
-    if (user) {
-      insertObj_('NOTIFIKASI', {
-        reminder_id: 'RESET_' + user.id + '_' + todayStr_(), jenis_alarm: 'RESET_PASSWORD',
-        pegawai_id: '', nip: '', judul: 'Permintaan Reset Password',
-        pesan: 'Akun "' + user.username + '" meminta pemulihan password. Reset password melalui menu Pengguna (Super Admin).',
-        tingkat: 'PERINGATAN', target_role: 'SUPER_ADMIN', status: 'BARU'
-      }, 'NTF');
-      logActivity_(null, 'MINTA_RESET_PASSWORD', 'AUTENTIKASI', 'Permintaan reset akun: ' + username);
-    }
-    return OK_({ pesan: 'Jika username terdaftar, permintaan pemulihan telah diteruskan ke Super Admin. Hubungi Super Admin untuk pengaturan password baru.' });
+    if (!lock.tryLock(30000)) throw new Error('Sistem sedang sibuk, coba beberapa saat lagi.');
+    try {
+      const users = readAll_('USERS');
+      const user = users.filter(function (u) { return String(u.username).toLowerCase() === username.toLowerCase() || String(u.email || '').toLowerCase() === username.toLowerCase(); })[0];
+      const guard = user ? {store:PropertiesService.getScriptProperties(),key:loginGuardKey_('RESET_GUARD_', user.id)} : {store:sCache_(),key:loginGuardKey_('RESET_UNKNOWN_', username.toLowerCase())};
+      const now = Date.now(), state = loginGuardRead_(guard, now);
+      if (state.fails) return OK_(reply);
+      if (user) {
+        insertObj_('NOTIFIKASI', {
+          reminder_id: 'RESET_' + user.id + '_' + todayStr_(), jenis_alarm: 'RESET_PASSWORD',
+          pegawai_id: '', nip: '', judul: 'Permintaan Reset Password',
+          pesan: 'Akun "' + user.username + '" meminta pemulihan password. Reset password melalui menu Pengguna (Super Admin).',
+          tingkat: 'PERINGATAN', target_role: 'SUPER_ADMIN', status: 'BARU'
+        }, 'NTF');
+        logActivity_(null, 'MINTA_RESET_PASSWORD', 'AUTENTIKASI', 'Permintaan reset akun terdaftar');
+      }
+      loginGuardWrite_(guard, {fails:1,until:now + 15 * 60 * 1000});
+      return OK_(reply);
+    } finally { lock.releaseLock(); }
   } catch (err) { return errObj_(err); }
 }
 
@@ -560,23 +603,25 @@ function validatePegawai_(data, editingId) {
   }
 }
 
-const listPegawai = W_('PEGAWAI', function (payload) {
+const listPegawai = W_('PEGAWAI', function (payload, sess) {
   const list = readAll_('PEGAWAI');
   const fotoCount = {};
   const docCount = {}, docVerified = {};
   // The employee menu does not display these counts. Keep the original API
   // behavior for other clients unless they explicitly request a lighter list.
   const ringkas = payload && payload.ringkas === true;
-  if (!ringkas) {
-    readAll_('FOTO_PEGAWAI').forEach(function (f) { fotoCount[f.pegawai_id] = (fotoCount[f.pegawai_id] || 0) + 1; });
-    readAll_('ARSIP_DOKUMEN').forEach(function (d) { docCount[d.pegawai_id] = (docCount[d.pegawai_id] || 0) + 1; if (d.status === 'TERVERIFIKASI' || d.status === 'DIARSIPKAN') docVerified[d.pegawai_id] = (docVerified[d.pegawai_id] || 0) + 1; });
-  }
+  const canFoto = sess.role === 'SUPER_ADMIN' || sess.permissions.indexOf('FOTO') !== -1;
+  const canArsip = sess.role === 'SUPER_ADMIN' || sess.permissions.indexOf('ARSIP') !== -1;
+  if (!ringkas && canFoto) readAll_('FOTO_PEGAWAI').forEach(function (f) { fotoCount[f.pegawai_id] = (fotoCount[f.pegawai_id] || 0) + 1; });
+  if (!ringkas && canArsip) readAll_('ARSIP_DOKUMEN').forEach(function (d) { docCount[d.pegawai_id] = (docCount[d.pegawai_id] || 0) + 1; if (d.status === 'TERVERIFIKASI' || d.status === 'DIARSIPKAN') docVerified[d.pegawai_id] = (docVerified[d.pegawai_id] || 0) + 1; });
   const q = String((payload && payload.q) || '').toLowerCase();
   const jenis = String((payload && payload.jenis) || '');
   const status = String((payload && payload.status) || '');
   let rows = list.map(function (p) {
     const item = Object.assign({}, p, { nama_gelar: [p.gelar_depan, p.nama_lengkap, p.gelar_belakang].filter(Boolean).join(' ') });
-    if (!ringkas) Object.assign(item, { total_foto: fotoCount[p.id] || 0, total_dokumen: docCount[p.id] || 0, dokumen_terverifikasi: docVerified[p.id] || 0 });
+    if (!canFoto) { delete item.foto_file_id; delete item.foto_thumb_id; }
+    if (!ringkas && canFoto) item.total_foto = fotoCount[p.id] || 0;
+    if (!ringkas && canArsip) Object.assign(item, { total_dokumen: docCount[p.id] || 0, dokumen_terverifikasi: docVerified[p.id] || 0 });
     return item;
   });
   if (q) rows = rows.filter(function (p) { return (p.nama_gelar + ' ' + p.nip + ' ' + p.jabatan + ' ' + p.unit_kerja).toLowerCase().indexOf(q) !== -1; });
@@ -1354,7 +1399,17 @@ const listMonitoringKP = W_('MONITORING_KP', function (payload) {
 const listMonitoringKGB = W_('MONITORING_KGB', function (payload) {
   let rows = readAll_('MONITORING_KGB');
   if (payload.pegawaiId) rows = rows.filter(function (r) { return r.pegawai_id === payload.pegawaiId; });
-  return OK_({ rows: enrichMonitoring_(rows, 'KGB') });
+  const history = readKgbReminder_();
+  rows = enrichMonitoring_(rows, 'KGB').map(function(r) {
+    const events = history.filter(function(e) { return e.pegawai_id === r.pegawai_id && e.tmt === r.perkiraan_tmt; });
+    const done = events.find(function(e) { return e.jenis === 'PENGAJUAN'; });
+    const attempts = events.filter(function(e) { return e.jenis === 'EMAIL'; }).sort(function(a,b) { return String(b.created_at).localeCompare(String(a.created_at)) || b._row - a._row; });
+    r.pengajuan_selesai = !!done && done.status === 'SELESAI';
+    r.email_status = attempts.length ? attempts[0].status : 'BELUM_ADA';
+    r.email_tanggal = attempts.length ? attempts[0].tanggal : '';
+    return r;
+  });
+  return OK_({ rows: rows, email_aktif: kgbEmailEnabled_() });
 });
 
 const saveMonitoringKP = W_('MONITORING_KP', function (payload, sess) {
@@ -1382,10 +1437,100 @@ const saveMonitoringKGB = W_('MONITORING_KGB', function (payload, sess) {
     patch.checklist = JSON.stringify(payload.checklist); patch.status_dokumen = statusDariChecklist_(patch.checklist);
   }
   ['catatan', 'perkiraan_tmt'].forEach(function (k) { if (payload[k] !== undefined) patch[k] = payload[k]; });
+  if (patch.perkiraan_tmt && !validIsoDate_(patch.perkiraan_tmt)) throw new Error('Perkiraan TMT KGB tidak valid.');
   updateObj_('MONITORING_KGB', m.id, patch);
   logActivity_(sess, 'UPDATE_MONITORING_KGB', 'MONITORING_KGB', 'Update monitoring KGB (' + m.nip + ')');
   return OK_();
 });
+
+// Email history is not restored from a personnel backup: retaining it prevents
+// an old backup from silently re-sending messages or undoing completion markers.
+function kgbReminderSheet_(create) {
+  const ss = getSpreadsheet_();
+  let sh = ss.getSheetByName('KGB_PENGINGAT');
+  if (!sh && !create) return null;
+  if (!sh) sh = getSheet_('KGB_PENGINGAT');
+  const cols = SCHEMAS.KGB_PENGINGAT;
+  if (sh.getMaxColumns() < cols.length || sh.getLastRow() < 1 ||
+      sh.getRange(1, 1, 1, cols.length).getValues()[0].some(function(v,i) { return v !== cols[i]; })) {
+    throw new Error('Header KGB_PENGINGAT tidak sesuai. Periksa spreadsheet; tidak ada data yang ditimpa.');
+  }
+  return sh;
+}
+function readKgbReminder_() { const sh = kgbReminderSheet_(false); return sh ? readAll_('KGB_PENGINGAT', sh) : []; }
+function kgbEmailEnabled_() { return PropertiesService.getScriptProperties().getProperty('KGB_EMAIL_ENABLED') === 'true'; }
+
+const setKgbCompletion = W_('MONITORING_KGB', function(payload, sess) {
+  const m = findObj_('MONITORING_KGB', payload.id);
+  if (!m || !validIsoDate_(m.perkiraan_tmt)) throw new Error('Isi dan simpan perkiraan TMT KGB yang valid terlebih dahulu.');
+  if (payload.tmt !== m.perkiraan_tmt) throw new Error('Jadwal berubah. Muat ulang monitoring sebelum melanjutkan.');
+  if (typeof payload.selesai !== 'boolean') throw new Error('Status pengajuan tidak valid.');
+  kgbReminderSheet_(true);
+  const old = readKgbReminder_().find(function(r) { return r.jenis === 'PENGAJUAN' && r.pegawai_id === m.pegawai_id && r.tmt === m.perkiraan_tmt; });
+  const status = payload.selesai ? 'SELESAI' : 'AKTIF';
+  if (old) updateObj_('KGB_PENGINGAT', old.id, {status:status, tanggal:todayStr_()});
+  else insertObj_('KGB_PENGINGAT', {pegawai_id:m.pegawai_id,tmt:m.perkiraan_tmt,jenis:'PENGAJUAN',tanggal:todayStr_(),status:status}, 'KGR');
+  logActivity_(sess, 'STATUS_PENGAJUAN_KGB', 'MONITORING_KGB', 'Status pengajuan: ' + status + ', TMT ' + m.perkiraan_tmt);
+  return OK_();
+});
+
+// Calendar month subtraction with end-of-month clamping (31 March -> 28/29 February).
+function kgbReminderStart_(tmt) {
+  if (!validIsoDate_(tmt)) return '';
+  const d = new Date(tmt + 'T00:00:00Z');
+  const first = new Date(Date.UTC(d.getUTCFullYear(), d.getUTCMonth() - 1, 1));
+  const last = new Date(Date.UTC(first.getUTCFullYear(), first.getUTCMonth() + 1, 0)).getUTCDate();
+  first.setUTCDate(Math.min(d.getUTCDate(), last));
+  return first.toISOString().slice(0,10);
+}
+function kgbDaysBetween_(a,b) { return Math.round((Date.parse(b + 'T00:00:00Z') - Date.parse(a + 'T00:00:00Z')) / 86400000); }
+function validKgbEmail_(v) { return typeof v === 'string' && v.length <= 254 && /^[^\s@,;<>]+@[^\s@,;<>]+\.[^\s@,;<>]+$/.test(v); }
+
+// Called only with the script lock. A write-ahead marker is flushed before
+// sending, so a crash cannot silently cause an immediate duplicate on retry.
+function runKgbEmailCheckInternal_() {
+  if (!kgbEmailEnabled_()) return {aktif:false, terkirim:0, bermasalah:0};
+  const today = todayStr_(), people = readAll_('PEGAWAI'), monitors = readAll_('MONITORING_KGB');
+  kgbReminderSheet_(true);
+  const history = readKgbReminder_(), peopleById = {};
+  people.forEach(function(p) { peopleById[p.id] = p; });
+  const result = {aktif:true, terkirim:0, bermasalah:0};
+  monitors.forEach(function(m) {
+    const p = peopleById[m.pegawai_id], tmt = String(m.perkiraan_tmt || ''), start = kgbReminderStart_(tmt);
+    if (!p || p.status_pegawai !== 'AKTIF' || !start || today < start || today >= tmt) return;
+    const events = history.filter(function(e) { return e.pegawai_id === p.id && e.tmt === tmt; });
+    if (events.some(function(e) { return e.jenis === 'PENGAJUAN' && e.status === 'SELESAI'; })) return;
+    const attempts = events.filter(function(e) { return e.jenis === 'EMAIL'; });
+    const sentOrAttempted = attempts.filter(function(e) { return e.status !== 'EMAIL_TIDAK_VALID'; }).sort(function(a,b) { return String(b.tanggal).localeCompare(String(a.tanggal)); });
+    const email = String(p.email || '').trim();
+    if (!validKgbEmail_(email)) {
+      if (!attempts.length || attempts[attempts.length - 1].status !== 'EMAIL_TIDAK_VALID') {
+        const invalid = insertObj_('KGB_PENGINGAT', {pegawai_id:p.id,tmt:tmt,jenis:'EMAIL',tanggal:today,status:'EMAIL_TIDAK_VALID'}, 'KGR');
+        history.push(invalid);
+      }
+      result.bermasalah++; return;
+    }
+    if (sentOrAttempted.length && kgbDaysBetween_(sentOrAttempted[0].tanggal, today) < 7) return;
+    const record = insertObj_('KGB_PENGINGAT', {pegawai_id:p.id,tmt:tmt,jenis:'EMAIL',tanggal:today,status:'MENUNGGU_HASIL'}, 'KGR');
+    history.push(record);
+    SpreadsheetApp.flush();
+    try {
+      MailApp.sendEmail(email, 'Pengingat pengajuan KGB', 'Yth. ' + String(p.nama_lengkap || 'Pegawai') + ',\n\nPerkiraan TMT KGB Anda adalah ' + tmt + '. Silakan hubungi pengelola kepegawaian untuk memeriksa dan menyiapkan pengajuan. Jadwal ini adalah perkiraan dan bukan penetapan hak.\n\nSIPEG KELAPA');
+    } catch (e) {
+      // The provider may have accepted a message even when the response fails.
+      updateObj_('KGB_PENGINGAT', record.id, {status:'HASIL_TIDAK_PASTI'});
+      SpreadsheetApp.flush(); result.bermasalah++; return;
+    }
+    updateObj_('KGB_PENGINGAT', record.id, {status:'DIKIRIM_KE_GOOGLE'});
+    SpreadsheetApp.flush(); result.terkirim++;
+  });
+  return result;
+}
+function runKgbEmailCheck_() {
+  const lock = LockService.getScriptLock();
+  if (!lock.tryLock(30000)) throw new Error('Pengingat KGB ditunda karena sistem sibuk.');
+  try { return runKgbEmailCheckInternal_(); } finally { lock.releaseLock(); }
+}
 
 /* ==================== NOTIFIKASI & ALARM OTOMATIS ==================== */
 
@@ -1632,7 +1777,11 @@ const getLaporan = W_('LAPORAN', function (payload, sess) {
   } else if (tipe === 'biodata_pegawai') {
     const p = findObj_('PEGAWAI', payload.pegawaiId);
     if (!p) throw new Error('Pilih pegawai terlebih dahulu.');
-    return OK_({ tipe: tipe, judul: 'Biodata Pegawai', pegawai: Object.assign({}, p, { nama_gelar: [p.gelar_depan, p.nama_lengkap, p.gelar_belakang].filter(Boolean).join(' ') }), dokumen: readAll_('ARSIP_DOKUMEN').filter(function (d) { return d.pegawai_id === p.id; }) });
+    const person = Object.assign({}, p, { nama_gelar: [p.gelar_depan, p.nama_lengkap, p.gelar_belakang].filter(Boolean).join(' ') });
+    if (sess.role !== 'SUPER_ADMIN' && sess.permissions.indexOf('FOTO') === -1) { delete person.foto_file_id; delete person.foto_thumb_id; }
+    const docs = sess.role === 'SUPER_ADMIN' || sess.permissions.indexOf('ARSIP') !== -1
+      ? readAll_('ARSIP_DOKUMEN').filter(function(d) { return d.pegawai_id === p.id; }) : [];
+    return OK_({ tipe: tipe, judul: 'Biodata Pegawai', pegawai: person, dokumen: docs });
   } else if (tipe === 'daftar_foto') {
     judul = 'Daftar Foto Pegawai';
     columns = ['NIP', 'Nama Lengkap', 'Pangkat/Gol', 'Jabatan', 'Foto', 'Jumlah Versi'];
@@ -1757,6 +1906,7 @@ const saveUser = W_('!SUPER_ADMIN', function (payload, sess) {
       const salt = Utilities.getUuid().replace(/-/g, '');
       patch.salt = salt; patch.password_hash = hashPassword_(String(d.password), salt);
     }
+    if (patch.password_hash) clearAccountLoginGuard_(u.id);
     updateObj_('USERS', u.id, patch);
     logActivity_(sess, 'EDIT_PENGGUNA', 'PENGGUNA', 'Edit akun ' + username + ' (role ' + d.role + ', modul: ' + (perms.join(', ') || '-') + ')');
     return OK_({ id: u.id });
@@ -1807,6 +1957,7 @@ const resetUserPassword = W_('!SUPER_ADMIN', function (payload, sess) {
   const pw = String(payload.password || '');
   if (pw.length < 6) throw new Error('Password baru minimal 6 karakter.');
   const salt = Utilities.getUuid().replace(/-/g, '');
+  clearAccountLoginGuard_(u.id);
   updateObj_('USERS', u.id, { salt: salt, password_hash: hashPassword_(pw, salt) });
   // Nonaktifkan semua sesi aktif akun tersebut
   logActivity_(sess, 'RESET_PASSWORD', 'PENGGUNA', 'Reset password akun ' + u.username);
@@ -1864,7 +2015,7 @@ const listBackup = W_('!SUPER_ADMIN', function () {
 });
 
 /** Restore personnel tables only; users, settings and audit logs remain intact. */
-const RESTORE_EXCLUDED = ['USERS','PENGATURAN','LOG_AKTIVITAS','BACKUP_LOG'];
+const RESTORE_EXCLUDED = ['USERS','PENGATURAN','LOG_AKTIVITAS','BACKUP_LOG','KGB_PENGINGAT'];
 function validateRestoreDump_(dump) {
   if (!dump || !dump.sheets) throw new Error('Format backup tidak dikenal.');
   const names = Object.keys(SCHEMAS).filter(function(name) { return RESTORE_EXCLUDED.indexOf(name) === -1; });
@@ -2013,7 +2164,7 @@ const deleteMaster = W_('PENGATURAN', function (payload, sess) {
 
 function api(request) {
   request = request || {};
-  const methods = { login: login_, checkSession: checkSession_, logout: logout_, changePassword: changePassword_, requestPasswordReset: requestPasswordReset_, listKategori: listKategori_, saveKategori: saveKategori, previewFile: previewFile_, downloadFile: downloadFile_, listPegawai: listPegawai, listPegawaiOptions: listPegawaiOptions, getPegawaiDetail: getPegawaiDetail, savePegawai: savePegawai, setPegawaiStatus: setPegawaiStatus, listFoto: listFoto, uploadFoto: uploadFoto, setFotoAktif: setFotoAktif, deleteFoto: deleteFoto, listDokumen: listDokumen, uploadDokumen: uploadDokumen, updateDokumenMeta: updateDokumenMeta, replaceDokumen: replaceDokumen, deleteDokumen: deleteDokumen, listEkinerja: listEkinerja, uploadEkinerja: uploadEkinerja, listSkp: listSkp, uploadSkp: uploadSkp, editKinerjaDokumen: editKinerjaDokumen, deleteEkinerja: deleteEkinerja, deleteSkp: deleteSkp, saveRiwayat: saveRiwayat, listRiwayat: listRiwayat, deleteRiwayat: deleteRiwayat, savePenilaian: savePenilaian, deletePenilaian: deletePenilaian, listVerifikasi: listVerifikasi, verifyDokumen: verifyDokumen, approveDokumen: approveDokumen, listPersetujuan: listPersetujuan, listMonitoringKP: listMonitoringKP, listMonitoringKGB: listMonitoringKGB, saveMonitoringKP: saveMonitoringKP, saveMonitoringKGB: saveMonitoringKGB, listNotifikasi: listNotifikasi, tandaiNotifikasi: tandaiNotifikasi, tandaiSemuaNotifikasi: tandaiSemuaNotifikasi, getDashboard: getDashboard, jalankanAlarm: jalankanAlarm, getLaporan: getLaporan, listUsers: listUsers, saveUser: saveUser, toggleUserStatus: toggleUserStatus, resetUserPassword: resetUserPassword, listLog: listLog, createBackup: createBackup, listBackup: listBackup, restoreBackup: restoreBackup };
+  const methods = { login: login_, checkSession: checkSession_, logout: logout_, changePassword: changePassword_, requestPasswordReset: requestPasswordReset_, listKategori: listKategori_, saveKategori: saveKategori, previewFile: previewFile_, downloadFile: downloadFile_, listPegawai: listPegawai, listPegawaiOptions: listPegawaiOptions, getPegawaiDetail: getPegawaiDetail, savePegawai: savePegawai, setPegawaiStatus: setPegawaiStatus, listFoto: listFoto, uploadFoto: uploadFoto, setFotoAktif: setFotoAktif, deleteFoto: deleteFoto, listDokumen: listDokumen, uploadDokumen: uploadDokumen, updateDokumenMeta: updateDokumenMeta, replaceDokumen: replaceDokumen, deleteDokumen: deleteDokumen, listEkinerja: listEkinerja, uploadEkinerja: uploadEkinerja, listSkp: listSkp, uploadSkp: uploadSkp, editKinerjaDokumen: editKinerjaDokumen, deleteEkinerja: deleteEkinerja, deleteSkp: deleteSkp, saveRiwayat: saveRiwayat, listRiwayat: listRiwayat, deleteRiwayat: deleteRiwayat, savePenilaian: savePenilaian, deletePenilaian: deletePenilaian, listVerifikasi: listVerifikasi, verifyDokumen: verifyDokumen, approveDokumen: approveDokumen, listPersetujuan: listPersetujuan, listMonitoringKP: listMonitoringKP, listMonitoringKGB: listMonitoringKGB, saveMonitoringKP: saveMonitoringKP, saveMonitoringKGB: saveMonitoringKGB, setKgbCompletion: setKgbCompletion, listNotifikasi: listNotifikasi, tandaiNotifikasi: tandaiNotifikasi, tandaiSemuaNotifikasi: tandaiSemuaNotifikasi, getDashboard: getDashboard, jalankanAlarm: jalankanAlarm, getLaporan: getLaporan, listUsers: listUsers, saveUser: saveUser, toggleUserStatus: toggleUserStatus, resetUserPassword: resetUserPassword, listLog: listLog, createBackup: createBackup, listBackup: listBackup, restoreBackup: restoreBackup };
   if (!Object.prototype.hasOwnProperty.call(methods, request.action)) return {ok:false,error:"Operasi tidak tersedia."};
   apiRequestActive_ = true; apiSpreadsheetCache_ = null; apiPegawaiSchemaChecked_ = false;
   try { if (!methods[request.action].checksSession && ['login','requestPasswordReset'].indexOf(request.action) === -1) requireSession_(request.payload || {}); return methods[request.action](request.payload || {}); }

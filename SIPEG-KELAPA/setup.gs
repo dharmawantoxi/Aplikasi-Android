@@ -160,7 +160,33 @@ function seedDummyData_() {
 }
 
 
+// Activation is opt-in and must be performed by the Google account that will
+// own the daily trigger and send messages. Does not run installation again.
+function aktifkanEmailKgb_() {
+  const ui = SpreadsheetApp.getUi();
+  if (ui.alert('Aktifkan email KGB?', 'Pengingat akan dikirim dari akun Google ini kepada pegawai AKTIF yang memiliki email dan jadwal KGB. Periksa data dan gunakan data uji terlebih dahulu. Lanjutkan?', ui.ButtonSet.YES_NO) !== ui.Button.YES) return;
+  const lock = LockService.getScriptLock();
+  if (!lock.tryLock(30000)) throw new Error('Sistem sibuk. Coba lagi.');
+  try {
+    kgbReminderSheet_(true); // Refuse any conflicting existing sheet before enabling.
+    MailApp.getRemainingDailyQuota(); // Requires explicit send-mail authorization.
+    const triggers = ScriptApp.getProjectTriggers().filter(function(t) { return t.getHandlerFunction() === 'runKgbEmailCheck_'; });
+    if (!triggers.length) ScriptApp.newTrigger('runKgbEmailCheck_').timeBased().everyDays(1).atHour(7).inTimezone(APP_CONFIG.TZ).create();
+    PropertiesService.getScriptProperties().setProperty('KGB_EMAIL_ENABLED', 'true');
+  } finally { lock.releaseLock(); }
+  ui.alert('Pengingat email KGB diaktifkan. Pemeriksaan berjalan harian; jamnya dapat bergeser.');
+}
+function nonaktifkanEmailKgb_() {
+  const ui = SpreadsheetApp.getUi();
+  if (ui.alert('Nonaktifkan email KGB?', 'Tidak ada email pengingat baru yang akan dikirim sampai diaktifkan lagi.', ui.ButtonSet.YES_NO) !== ui.Button.YES) return;
+  const lock = LockService.getScriptLock();
+  if (!lock.tryLock(30000)) throw new Error('Sistem sibuk. Coba lagi.');
+  try { PropertiesService.getScriptProperties().setProperty('KGB_EMAIL_ENABLED', 'false'); }
+  finally { lock.releaseLock(); }
+  ui.alert('Pengingat email KGB dinonaktifkan.');
+}
+
 /** Jalankan menu instalasi dari spreadsheet terikat, bukan dari web app. */
 function onOpen() {
-  SpreadsheetApp.getUi().createMenu('SIPEG KELAPA').addItem('Instalasi awal', 'runSetup_').addItem('Tambahkan data contoh', 'seedDummyData_').addToUi();
+  SpreadsheetApp.getUi().createMenu('SIPEG KELAPA').addItem('Instalasi awal', 'runSetup_').addItem('Tambahkan data contoh', 'seedDummyData_').addItem('Aktifkan email KGB', 'aktifkanEmailKgb_').addItem('Nonaktifkan email KGB', 'nonaktifkanEmailKgb_').addToUi();
 }

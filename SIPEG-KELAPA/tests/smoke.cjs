@@ -48,6 +48,16 @@ assert.equal(call('getLaporan',{token:'t',tipe:'rekap_belum'}).ok,true,'missing-
 const filtered=call('getLaporan',{token:'t',tipe:'rekap_ekinerja',q:'A'});
 assert.equal(filtered.data.rows.length,0,'performance report applies employee search');
 
+// Biodata reports do not grant photo or archive access via PEGAWAI alone.
+database.USERS[0].permissions='["LAPORAN","PEGAWAI"]';
+database.PEGAWAI[0].foto_file_id='photo-private'; database.PEGAWAI[0].foto_thumb_id='thumb-private';
+let bio=call('getLaporan',{token:'t',tipe:'biodata_pegawai',pegawaiId:'p1'});
+assert.equal(bio.ok,true,bio.error);assert.equal(bio.data.dokumen.length,0);
+assert(!('foto_file_id' in bio.data.pegawai));assert(!('foto_thumb_id' in bio.data.pegawai));
+database.USERS[0].permissions='["LAPORAN","PEGAWAI","ARSIP","FOTO"]';
+bio=call('getLaporan',{token:'t',tipe:'biodata_pegawai',pegawaiId:'p1'});
+assert.equal(bio.ok,true,bio.error);assert.equal(bio.data.dokumen.length,1);assert.equal(bio.data.pegawai.foto_file_id,'photo-private');
+
 // Fine-grained profile visibility and immutable ownership of history records.
 database.USERS[0].permissions='["PEGAWAI"]';
 database.FOTO_PEGAWAI.push({id:'f1',pegawai_id:'p1',drive_file_id:'photo1'});
@@ -131,6 +141,9 @@ const oldDump=JSON.parse(JSON.stringify(dump));
 oldDump.sheets.PEGAWAI.cols=oldDump.sheets.PEGAWAI.cols.slice(0,-2);
 oldDump.sheets.PEGAWAI.rows=oldDump.sheets.PEGAWAI.rows.map(r=>r.slice(0,-2));
 assert(ctx.validateRestoreDump_(oldDump).includes('PEGAWAI'));
+const beforeKgbEmail=JSON.parse(JSON.stringify(oldDump));delete beforeKgbEmail.sheets.KGB_PENGINGAT;
+assert(ctx.validateRestoreDump_(beforeKgbEmail).includes('PEGAWAI'),'old snapshots restore without the new email log');
+assert(!ctx.validateRestoreDump_(dump).includes('KGB_PENGINGAT'),'email history and completion are never overwritten by restore');
 assert.deepEqual(oldDump.sheets.PEGAWAI.rows[0].slice(-2),['','']);
 const malformed=JSON.parse(JSON.stringify(oldDump));malformed.sheets.PEGAWAI.cols.pop();
 assert.throws(()=>ctx.validateRestoreDump_(malformed),/Skema backup/);
