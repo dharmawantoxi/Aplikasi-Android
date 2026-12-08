@@ -36,7 +36,11 @@ assert(!('total_foto' in result.data.rows[0]),'unknown counts are not reported a
 reads.length=0;
 result=ctx.api({action:'listPegawai',payload:{token:'t'}});
 assert.equal(result.ok,true,result.error);
-assert(reads.includes('FOTO_PEGAWAI')&&reads.includes('ARSIP_DOKUMEN'),'default list retains counts for existing clients');
+assert(!reads.includes('FOTO_PEGAWAI')&&!reads.includes('ARSIP_DOKUMEN'),'restricted operator cannot read unrelated counts');
+data.USERS[0].permissions='["PEGAWAI","FOTO","ARSIP"]';reads.length=0;
+result=ctx.api({action:'listPegawai',payload:{token:'t'}});
+assert.equal(result.ok,true,result.error);
+assert(reads.includes('FOTO_PEGAWAI')&&reads.includes('ARSIP_DOKUMEN'),'authorized full list retains counts');
 let before=userReads;
 ctx.getSettingsObj_=()=>({});
 result=ctx.api({action:'listKategori',payload:{token:'t'}});
