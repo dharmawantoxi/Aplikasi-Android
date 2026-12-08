@@ -144,9 +144,52 @@ function showProfile(p,tab=0){
    else node.textContent='Foto tidak tersedia';
  }).catch(()=>{if(node.isConnected)node.textContent='Foto tidak dapat dimuat'});
 }
+// These records use the existing archive and never overwrite earlier uploads.
+const personalDocs={
+ KK:{label:'KK',name:'Kartu Keluarga',category:'01_IDENTITAS',sub:'Kartu Keluarga',aliases:['kk','kartu keluarga']},
+ KTP:{label:'KTP',name:'KTP',category:'01_IDENTITAS',sub:'KTP',aliases:['ktp','kartu tanda penduduk']},
+ NPWP:{label:'NPWP',name:'NPWP',category:'01_IDENTITAS',sub:'NPWP',aliases:['npwp']},
+ PBB:{label:'PBB',name:'PBB',category:'14_DOKUMEN_LAINNYA',sub:'PBB',aliases:['pbb']}
+};
+function personalDocMatches(d, spec){
+ const category=String(d.kategori||'');
+ if(category!==spec.category && !(spec.label==='PBB'&&category==='01_IDENTITAS'))return false;
+ const norm=v=>String(v||'').trim().toLowerCase().replace(/\s+/g,' ');
+ const subtype=norm(d.sub_kategori),name=norm(d.nama_dokumen);
+ return spec.aliases.includes(subtype)||(!subtype&&spec.aliases.includes(name));
+}
+function personalDocsPanel(p){
+ if(!allowed('ARSIP'))return '<p class="notice">Dokumen KK, KTP, NPWP, dan PBB memerlukan akses modul Arsip.</p>';
+ return '<h5 class="mt-4">Dokumen pribadi</h5><p class="notice">PDF, JPG, atau PNG; maksimal 5 MB per file. Unggahan baru tidak menghapus file sebelumnya.</p>'+Object.entries(personalDocs).map(([key,spec])=>{
+   const docs=p.dokumen.filter(d=>personalDocMatches(d,spec));
+   const entries=docs.slice().sort((a,b)=>String(b.created_at||'').localeCompare(String(a.created_at||'')));
+   const listing=entries.length?profileTable(['Dokumen','Tanggal','Keterangan','Aksi'],entries.map(d=>[esc(d.nama_dokumen),esc(d.tanggal_dokumen||'—'),esc(d.keterangan||'—'),d.drive_file_id?btn('preview',d.drive_file_id,'Preview')+btn('download',d.drive_file_id,'Unduh'):'—'])):'<div class="text-secondary small">Belum ada dokumen yang dikenali.</div>';
+   return `<div class="border rounded p-3 mb-2"><div class="d-flex justify-content-between align-items-center"><b>${esc(spec.label)}</b>${btn('personalDoc',key,'Unggah '+spec.label)}</div>${listing}</div>`;
+ }).join('');
+}
+function personalDocForm(kind){
+ const spec=Object.prototype.hasOwnProperty.call(personalDocs,kind)?personalDocs[kind]:null,p=profileData;
+ if(!spec||!p||!allowed('ARSIP'))throw Error('Dokumen tidak tersedia atau akses ditolak.');
+ modal('Unggah '+spec.label,form(`<div class="col-12 notice">Pegawai: ${esc(p.nama_gelar||p.nama_lengkap)}. Unggahan disimpan sebagai arsip baru; dokumen lama tetap ada.</div>`+field('tanggal_dokumen','Tanggal dokumen (kosong = tanggal unggah)','date')+field('keterangan','Keterangan (opsional)')+`<div class="col-12"><label class="form-label">File PDF / JPG / PNG (maks. 5 MB) *</label><input class="form-control" type="file" name="file" accept="application/pdf,image/jpeg,image/png" required></div>`,'Unggah'));
+ $('#cancel').onclick=()=>{if(confirmDiscard())showProfile(p,0)};
+ $('#form').onsubmit=async e=>{
+   e.preventDefault();if(modalSaving)return;
+   const data=new FormData(e.target),unlock=lockForm(e.target,e.submitter),nav=navigationId,version=modalVersion;
+   modalSaving=true;let saved=false;
+   try{
+     const file=await fileData(data.get('file'));
+     await rpc('uploadDokumen',{pegawaiId:p.id,kategori:spec.category,sub_kategori:spec.sub,nama_dokumen:spec.name,tanggal_dokumen:data.get('tanggal_dokumen')||'',keterangan:data.get('keterangan')||'',file});
+     saved=true;modalDirty=false;toast(spec.label+' berhasil diunggah.');
+     if(nav===navigationId&&version===modalVersion)await openProfile(p.id,0);
+   }catch(err){
+     if(saved){if(nav===navigationId&&version===modalVersion)close();toast(spec.label+' tersimpan, tetapi profil gagal dimuat. Buka kembali profil.',true)}
+     else toast(err.message,true);
+   }finally{modalSaving=false;unlock()}
+ };
+}
 function renderProfileTab(){let p=profileData,t=profileTab, body='';
  document.querySelectorAll('#modalBody [data-action=profileTab]').forEach(b=>{const active=Number(b.dataset.id)===t;b.classList.toggle('btn-main',active);b.classList.toggle('btn-light',!active);b.setAttribute('aria-selected',String(active))});const details=keys=>`<div class="table-responsive"><table class="table table-sm">${pegFields.filter(x=>keys.includes(x[0])).map(([k,l])=>`<tr><th>${esc(l)}</th><td>${esc(p[k]||'—')}</td></tr>`).join('')}</table></div>`;
-if(t===0)body=details(pegFields.slice(0,13).map(x=>x[0]));
+if(t===0)body=details(pegFields.slice(0,13).map(x=>x[0]))+personalDocsPanel(p);
 if(t===1){
  const pns=p.jenis_kepegawaian==='PNS',pppk=['PPPK Penuh Waktu','PPPK Paruh Waktu'].includes(p.jenis_kepegawaian);
  const hide=pns?['tmt_pppk_mulai','tmt_pppk_akhir']:pppk?['tmt_cpns','tmt_pns','tmt_pangkat_terakhir']:[];
@@ -185,6 +228,7 @@ case 'editPeg': employeeForm(x);break;
 case 'statusPeg': if(confirm(`Ubah status ${x.nama_lengkap}?`)){await rpc('setPegawaiStatus',{id,status:x.status_pegawai==='AKTIF'?'NONAKTIF':'AKTIF'});toast('Status diperbarui.');await navigate(page)}break;
 case 'profile': await openProfile(id);break;
 case 'profileTab': profileTab=Number(id);renderProfileTab();break;
+case 'personalDoc': personalDocForm(id);break;
 case 'newHistory': historyForm(id);break;
 case 'editHistory': {let [kind,key]=id.split('|'),map={PANGKAT:'riwayat_pangkat',KGB:'riwayat_kgb',JABATAN:'riwayat_jabatan',PENDIDIKAN:'riwayat_pendidikan',DIKLAT:'riwayat_diklat'}, entry=profileData[map[kind]].find(r=>r.id===key);if(!entry)throw Error('Riwayat tidak ditemukan.');historyForm(kind,entry);break}
 case 'deleteHistory':{let [tipe,key]=id.split('|');if(confirm('Hapus riwayat ini?')){await rpc('deleteRiwayat',{tipe,id:key,confirm:'HAPUS'});toast('Riwayat dihapus.');await openProfile(profileData.id,profileTab)}break}
