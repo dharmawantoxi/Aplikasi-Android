@@ -126,6 +126,15 @@ const schemas=vm.runInContext('SCHEMAS',ctx), excluded=['USERS','PENGATURAN','LO
 const dump={sheets:{}};for(const [name,cols] of Object.entries(schemas)){if(!excluded.includes(name))dump.sheets[name]={cols:[...cols],rows:[]}}
 const row=Array(schemas.PEGAWAI.length).fill('');row[schemas.PEGAWAI.indexOf('id')]='p1';dump.sheets.PEGAWAI.rows.push(row);
 assert(ctx.validateRestoreDump_(dump).includes('PEGAWAI'));
+// Old snapshots must restore with empty PPPK dates rather than shifting columns.
+const oldDump=JSON.parse(JSON.stringify(dump));
+oldDump.sheets.PEGAWAI.cols=oldDump.sheets.PEGAWAI.cols.slice(0,-2);
+oldDump.sheets.PEGAWAI.rows=oldDump.sheets.PEGAWAI.rows.map(r=>r.slice(0,-2));
+assert(ctx.validateRestoreDump_(oldDump).includes('PEGAWAI'));
+assert.deepEqual(oldDump.sheets.PEGAWAI.rows[0].slice(-2),['','']);
+const malformed=JSON.parse(JSON.stringify(oldDump));malformed.sheets.PEGAWAI.cols.pop();
+assert.throws(()=>ctx.validateRestoreDump_(malformed),/Skema backup/);
+
 const badRow=Array(schemas.RIWAYAT_KGB.length).fill('');badRow[schemas.RIWAYAT_KGB.indexOf('id')]='k1';badRow[schemas.RIWAYAT_KGB.indexOf('pegawai_id')]='other';dump.sheets.RIWAYAT_KGB.rows.push(badRow);
 assert.throws(()=>ctx.validateRestoreDump_(dump),/Referensi pegawai/);
 dump.sheets.RIWAYAT_KGB.rows=[];
@@ -143,4 +152,16 @@ assert.equal(Object.prototype.hasOwnProperty.call(dashboard.data.stats,'total_pe
 assert.equal(dashboard.data.belum_verifikasi.length,0);
 assert.equal(dashboard.data.aktivitas.length,0);
 assert.equal(dashboard.data.alarm.length,0);
+// New employment types are explicit; legacy records are never reclassified silently.
+for (const jenis of ['PNS','PPPK Penuh Waktu','PPPK Paruh Waktu']) {
+  assert.doesNotThrow(()=>ctx.validatePegawai_({nama_lengkap:'Contoh',jenis_kepegawaian:jenis},''));
+}
+assert.throws(()=>ctx.validatePegawai_({nama_lengkap:'Contoh',jenis_kepegawaian:'PPPK'},''),/Pilih jenis/);
+database.PEGAWAI=[{id:'a',nama_lengkap:'A',jenis_kepegawaian:'PNS'},{id:'b',nama_lengkap:'B',jenis_kepegawaian:'PPPK Penuh Waktu'},{id:'c',nama_lengkap:'C',jenis_kepegawaian:'PPPK Paruh Waktu'},{id:'d',nama_lengkap:'D',jenis_kepegawaian:'PPPK'},{id:'e',nama_lengkap:'E',jenis_kepegawaian:'NON_ASN'}];
+assert.doesNotThrow(()=>ctx.validatePegawai_({nama_lengkap:'D',jenis_kepegawaian:'PPPK'},'d'));
+assert.throws(()=>ctx.validatePegawai_({nama_lengkap:'A',jenis_kepegawaian:'PPPK'},'a'),/Pilih jenis/);
+database.USERS[0].role='SUPER_ADMIN';
+dashboard=call('getDashboard',{token:'t'});assert.equal(dashboard.ok,true,dashboard.error);
+assert.equal(dashboard.data.stats.pns,1);assert.equal(dashboard.data.stats.pppk_penuh,1);assert.equal(dashboard.data.stats.pppk_paruh,1);assert.equal(dashboard.data.stats.jenis_lama,2);
+assert.deepEqual(Array.from(dashboard.data.chart.komposisi.data),[1,1,1,2]);
 console.log('Smoke tests passed.');

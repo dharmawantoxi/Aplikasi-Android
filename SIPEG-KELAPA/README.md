@@ -24,7 +24,7 @@ Folder [`Windows/`](Windows/) berisi peluncur yang dapat dibuka dengan klik dua 
 
 1. Buat spreadsheet Google **baru** untuk pengujian. Dari spreadsheet pilih **Extensions → Apps Script**, sehingga skrip terikat ke spreadsheet tersebut.
 2. Jika tidak memakai panduan Windows, buat berkas skrip `Code.gs` dan `setup.gs`, lalu salin isi masing-masing berkas. Panduan Windows menggabungkan keduanya ke `Code.gs`; jangan memasukkan `setup.gs` lagi jika menggunakan kode gabungan. Buat berkas HTML bernama `index` dan salin `index.html`. Aktifkan tampilan manifest pada pengaturan proyek dan salin `appsscript.json`. Jika memperbarui instalasi pengujian yang sudah ada, jalankan kembali instalasi awal untuk menambahkan kolom baru; selalu cadangkan terlebih dahulu.
-3. Muat ulang spreadsheet dan jalankan menu **SIPEG KELAPA → Instalasi awal**. Setujui izin yang diminta. Masukkan password awal yang unik, minimal 12 karakter, ketika diminta. Username awal adalah `superadmin`; tidak ada password bawaan. Menu **Tambahkan data contoh** dapat digunakan secara eksplisit untuk membuat lima pegawai fiktif.
+3. Muat ulang spreadsheet dan jalankan menu **SIPEG KELAPA → Instalasi awal**. Setujui izin yang diminta. Masukkan password awal yang unik, minimal 6 karakter, ketika diminta. Username awal adalah `superadmin`; tidak ada password bawaan. Menu **Tambahkan data contoh** dapat digunakan secara eksplisit untuk membuat lima pegawai fiktif.
 4. Konfirmasi 22 sheet dan folder utama dibuat, dan periksa trigger `runAlarmCheck_` dan `runScheduledBackup_` pada halaman Triggers. Trigger berjalan menggunakan akun pemilik skrip; waktu eksekusi harian dapat bergeser dalam jendela yang ditetapkan Google.
 5. Deploy sebagai **Web app**, jalankan sebagai pemilik dan batasi akses Google sesuai kebijakan organisasi. Buka URL deployment dan masuk dengan akun awal. Akses ke spreadsheet, skrip, dan Drive juga harus dibatasi; jangan bagikan folder arsip secara publik. Uji dengan akun dan data sintetis saja.
 6. Sesudah perubahan kode, buat versi deployment baru agar perubahan tampil di web app. `index.html` yang dibuka langsung di browser hanya menunjukkan halaman masuk: RPC memerlukan lingkungan Apps Script, bukan server lokal.
@@ -36,9 +36,23 @@ Menu instalasi menghindari pembuatan ulang akun, tetapi jangan jalankan pada spr
 Simpan cadangan spreadsheet dan salinan kode proyek terlebih dahulu. Pembaruan kode tidak memerlukan pembuatan spreadsheet baru atau menjalankan **Instalasi awal** lagi.
 
 1. Buka Apps Script yang terikat ke spreadsheet pengujian. Periksa susunan file yang sudah ada.
-2. Jika proyek memiliki `Code.gs` dan `setup.gs` terpisah, ganti isi `Code.gs` dengan isi `Code.gs` dari paket baru. Biarkan `setup.gs` tetap terpisah. Jika memakai kode gabungan dari panduan Windows (tidak ada `setup.gs` terpisah), ganti isi `Code.gs` dengan gabungan `Code.gs` lalu `setup.gs` dari paket baru, atau gunakan tombol salin kode gabungan pada panduan. **Jangan** menyisakan `setup.gs` terpisah jika menggunakan kode gabungan: fungsi akan terduplikasi.
+2. Jika proyek memiliki `Code.gs` dan `setup.gs` terpisah, ganti isi masing-masing file dengan `Code.gs` dan `setup.gs` dari paket baru. Biarkan keduanya tetap terpisah. Jika memakai kode gabungan dari panduan Windows (tidak ada `setup.gs` terpisah), ganti isi `Code.gs` dengan gabungan `Code.gs` lalu `setup.gs` dari paket baru, atau gunakan tombol salin kode gabungan pada panduan. **Jangan** menyisakan `setup.gs` terpisah jika menggunakan kode gabungan: fungsi akan terduplikasi.
 3. Ganti isi file HTML `index` dengan `index.html` dari paket baru dan simpan. Jangan menghapus sheet, folder Drive, atau membuat ulang akun untuk pembaruan ini.
 4. Pilih **Deploy → Manage deployments**, edit deployment web app yang sedang dipakai, pilih **New version**, lalu **Deploy**. Buka ulang URL `/exec` yang sama dan muat ulang jendela aplikasi. Memperbarui ZIP Windows saja tidak memperbarui kode yang sudah terpasang di Google.
+
+## Jenis kepegawaian
+
+Pilihan untuk pegawai baru adalah **PNS**, **PPPK Penuh Waktu**, dan **PPPK Paruh Waktu**. Filter dan dashboard menampilkan ketiga jenis tersebut. Data lama seperti `PPPK`, `NON_ASN`, nilai kosong, atau nilai lain tidak diubah secara otomatis karena klasifikasinya tidak dapat dipastikan. Nilai lama yang terisi tetap dapat dilihat, difilter, dan dipertahankan saat mengedit; nilainya termasuk dalam angka **Data lama / lainnya** di dashboard. Tinjau dan perbarui jenis tiap pegawai berdasarkan dokumen yang sesuai; nilai kosong harus dipilih sebelum menyimpan perubahan pegawai tersebut.
+
+Pembaruan jenis kepegawaian memerlukan `Code.gs` dan HTML `index` versi ini bersama-sama. Jika `setup.gs` terpisah, perbarui juga file tersebut agar data contoh dan aturan password awal sesuai. Tidak perlu menjalankan ulang instalasi awal; langkah ini tidak mengubah password superadmin yang sudah ada.
+
+## TMT berdasarkan jenis pegawai
+
+Pada formulir pegawai, PNS menampilkan TMT CPNS, TMT PNS dan TMT Pangkat. PPPK Penuh Waktu dan PPPK Paruh Waktu menampilkan **tanggal mulai dan akhir perjanjian kerja PPPK**; TMT Jabatan tetap tersedia untuk semua jenis. Tanggal akhir tidak boleh lebih awal dari tanggal mulai. Kedua tanggal dapat dikosongkan jika belum tersedia. Perubahan jenis tidak menghapus tanggal yang disembunyikan; tanggal dari jenis sebelumnya yang terisi tetap terlihat di profil. Jenis lama yang belum diklasifikasikan menampilkan seluruh isian.
+
+Aplikasi menambahkan kolom `tmt_pppk_mulai` dan `tmt_pppk_akhir` di akhir sheet `PEGAWAI` saat pertama diakses. Jika header lama tidak sesuai atau kolom tujuan sudah memiliki data lain, proses berhenti untuk mencegah penimpaan; cadangkan dan periksa spreadsheet sebelum melanjutkan. Pastikan ruang tambahan tersebut tidak digunakan untuk data di luar aplikasi. Update **Code.gs, setup.gs, dan index** bersama, buat versi deployment baru, lalu buka ulang aplikasi. Jangan menjalankan instalasi awal hanya untuk pembaruan ini.
+
+Backup database versi sebelum kolom ini ditambahkan tetap dapat dibaca bila skema lamanya tepat; pemulihannya mengosongkan kedua tanggal PPPK karena backup lama tidak memilikinya. Pemulihan menimpa data kepegawaian saat ini. Uji pada salinan dan buat cadangan terbaru sebelum pemulihan. Tanggal PPPK belum otomatis menghitung atau mengubah aturan KP/KGB; seluruh perkiraan tetap perlu ditinjau.
 
 ## Perlindungan isian formulir
 
@@ -46,7 +60,9 @@ Klik area kosong di luar formulir tidak menutup formulir. Tombol tutup dan Batal
 
 ## Catatan responsivitas
 
-Pemilihan pegawai menggunakan daftar yang lebih ringkas, pengecekan sesi yang sama tidak dilakukan dua kali, dashboard menghindari pembacaan pegawai berulang, dan folder yang sudah ada tidak lagi memeriksa semua 15 subfolder pada setiap operasi. Subfolder tujuan tetap dibuat jika diperlukan. Thumbnail dimuat maksimal dua sekaligus dan respons menu lama tidak menimpa menu yang lebih baru. Penyimpanan tetap menunggu konfirmasi server dan tombol menunjukkan proses berjalan; jangan mengulangi penyimpanan sebelum memeriksa hasilnya.
+Pemilihan pegawai menggunakan daftar yang lebih ringkas, menu Data Pegawai tidak lagi mengambil hitungan foto dan arsip yang tidak ditampilkan, pengecekan sesi yang sama tidak dilakukan dua kali pada permintaan yang bersangkutan, dashboard menghindari pembacaan pegawai berulang, dan folder yang sudah ada tidak lagi memeriksa semua 15 subfolder pada setiap operasi. Subfolder tujuan tetap dibuat jika diperlukan. Thumbnail dimuat maksimal dua sekaligus dan respons menu lama tidak menimpa menu yang lebih baru. Penyimpanan tetap menunggu konfirmasi server dan tombol menunjukkan proses berjalan; jangan mengulangi penyimpanan sebelum memeriksa hasilnya.
+
+Tab profil yang dipilih diberi penanda warna; perpindahan antar-tab memakai data profil yang sudah dimuat tanpa permintaan tambahan. Profil ditampilkan tanpa menunggu foto, yang dimuat di latar belakang. Profil operator tidak lagi membaca sheet modul yang tidak diizinkan; akses spreadsheet dan pemeriksaan migrasi kolom pegawai digunakan kembali hanya selama satu permintaan API, bukan sebagai cache data antarpermintaan. Menu tetap mengambil data terbaru dari server.
 
 Google Apps Script, Sheets, Drive, jaringan, ukuran data dan antrean lock tetap dapat menyebabkan jeda; pembuatan pegawai baru tetap membuat struktur folder standar. Waktu respons sesungguhnya belum diukur di layanan Google, sehingga tidak ada jaminan durasi. Jika masih lambat, catat waktu dari klik hingga hasil, nama operasi, serta durasi/status `api` di halaman Executions. Jangan kirim data pribadi atau password.
 
