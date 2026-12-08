@@ -54,6 +54,14 @@ Aplikasi menambahkan kolom `tmt_pppk_mulai` dan `tmt_pppk_akhir` di akhir sheet 
 
 Backup database versi sebelum kolom ini ditambahkan tetap dapat dibaca bila skema lamanya tepat; pemulihannya mengosongkan kedua tanggal PPPK karena backup lama tidak memilikinya. Pemulihan menimpa data kepegawaian saat ini. Uji pada salinan dan buat cadangan terbaru sebelum pemulihan. Tanggal PPPK belum otomatis menghitung atau mengubah aturan KP/KGB; seluruh perkiraan tetap perlu ditinjau.
 
+## Unggah KK, KTP, NPWP, dan PBB
+
+Buka **Data Pegawai → Profil → Data Pribadi**, lalu gunakan tombol **Unggah KK**, **Unggah KTP**, **Unggah NPWP**, atau **Unggah PBB**. Pemakai memerlukan akses modul **PEGAWAI** untuk membuka profil dan **ARSIP** untuk mengunggah atau melihat dokumen. Pilih PDF, JPG, atau PNG hingga 5 MB per berkas; keterangan dapat digunakan untuk membedakan tahun PBB. Jika tanggal dokumen dikosongkan, sistem mencatat tanggal unggah. Daftar menyediakan preview dan unduhan sesuai hak akses.
+
+Unggahan disimpan sebagai arsip baru, bukan mengganti atau menghapus berkas sebelumnya. KK, KTP, dan NPWP masuk kategori `01_IDENTITAS`; PBB masuk `14_DOKUMEN_LAINNYA`. Daftar profil juga mengenali dokumen lama dengan subkategori yang sesuai (KK/Kartu Keluarga, KTP, NPWP atau PBB), dan PBB lama pada kategori identitas. Jika subkategori kosong, nama dokumen yang sama persis digunakan untuk mengenali dokumen. Data lama tidak dipindahkan atau diubah otomatis; dokumen yang belum dikenali tetap dapat dicari atau diperbaiki metadatanya melalui **Arsip Digital**.
+
+File disimpan di Drive dan metadatanya di Sheets. Backup aplikasi yang tersedia **belum mencadangkan file Drive**. Unggahan, akses dan pemulihan belum diuji langsung di layanan Google; gunakan dokumen fiktif dan batasi akses sampai audit keamanan selesai.
+
 ## Pengingat email KGB
 
 **Pengiriman dimulai dalam keadaan nonaktif.** Uji terlebih dahulu dengan pegawai dan alamat email uji yang Anda kendalikan; fitur ini belum diuji langsung di layanan Google. Tinjau alamat dan jadwal sebelum mengaktifkan. Perkiraan TMT bukan penetapan hak; periksa juga ketentuan KGB untuk masing-masing jenis kepegawaian. Fitur ini mengikuti permintaan untuk semua jenis, termasuk nilai lama, tetapi hanya bagi pegawai berstatus **AKTIF** dengan perkiraan TMT KGB yang valid.
