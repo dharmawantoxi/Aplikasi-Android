@@ -9,7 +9,8 @@ const replies = {
  login:()=>({token:'t',user:{nama:'Admin',role:'SUPER_ADMIN',permissions:[]}}),
  getDashboard:()=>({tanggal:'2026-01-01',stats:{},chart:{komposisi:{labels:[],data:[]}},agenda:[],alarm:[],belum_verifikasi:[]}),
  listPegawai:()=>({rows:[p,...Array.from({length:11},(_,i)=>({...p,id:'q'+i,nama_lengkap:'Pegawai '+i}))]}), getPegawaiDetail:()=>({pegawai:p}),
- listPersetujuan:()=>({rows:[{id:'doc1',tipe:'ARSIP',pegawai_nama:'Contoh',nama_dokumen:'SK',pemeriksa:'operator',status:'MENUNGGU_PERSETUJUAN',file_id:'file1'}]}), approveDokumen:()=>({}),
+ listDokumen:()=>({rows:[{id:'d1',pegawai_nama:'Pegawai Contoh',nama_dokumen:'SK',kategori:'01_IDENTITAS',status:'MENUNGGU',drive_file_id:'f1'}]}), listPegawaiOptions:()=>({rows:[p]}),listKategori:()=>({kategori:[{kode:'01_IDENTITAS',label:'Identitas',sub:[]}]}),
+ listUsers:()=>({rows:[{id:'u1',username:'operator',nama_lengkap:'Operator',role:'OPERATOR',status:'AKTIF',permissions_parsed:['PEGAWAI','VERIFIKASI','PERSETUJUAN']}]}),saveUser:()=>({}),
  saveRiwayat:()=>({}), savePenilaian:()=>({}), logout:()=>({}), getLaporan:()=>({judul:'Daftar',columns:['Nama','NIP'],rows:[['=1+1','111111111111111111']]})
 };
 const html=fs.readFileSync('SIPEG-KELAPA/index.html','utf8').replace(/<script src="[^"]+"><\/script>/g,'');
@@ -29,6 +30,7 @@ const click=el=>{assert(el,'expected UI element');el.dispatchEvent(new MouseEven
  document.querySelector('[name=username]').value='admin';document.querySelector('[name=password]').value='password';
  document.querySelector('#loginForm').dispatchEvent(new Event('submit',{bubbles:true,cancelable:true}));await delay();
  assert(!document.querySelector('#app').classList.contains('hidden'),'login shows app');
+ assert(!document.querySelector('#main').textContent.includes('Dokumen Belum Diverifikasi'),'dashboard hides verification workflow');
  click(document.querySelector('[data-page=pegawai]'));await delay();
  assert(document.querySelector('#main').textContent.includes('Pegawai Contoh'));
  assert(document.querySelector('#pager').textContent.includes('12 pegawai'),'pagination count');
@@ -51,13 +53,23 @@ const click=el=>{assert(el,'expected UI element');el.dispatchEvent(new MouseEven
  click(document.querySelector('[data-action=newPenilaian]'));
  assert(document.querySelector('[name=tahun]'));
  click(document.querySelector('#closeModal'));
- click(document.querySelector('[data-page=persetujuan]'));await delay();
- click(document.querySelector('[data-action=approve]'));
- document.querySelector('[name=hasil]').value='DISETUJUI';document.querySelector('[name=catatan]').value='Contoh';
- const approvalForm=document.querySelector('#form');
- approvalForm.dispatchEvent(new SubmitEvent('submit',{bubbles:true,cancelable:true,submitter:approvalForm.querySelector('button:not([type])')}));await delay();
- assert.equal(calls.find(c=>c.action==='approveDokumen').payload.tipe,'ARSIP');
+ assert(!document.querySelector('[data-page=verifikasi]'),'verification menu removed');
+ assert(!document.querySelector('[data-page=persetujuan]'),'approval menu removed');
+ click(document.querySelector('[data-page=arsip]'));await delay();
+ assert(document.querySelector('[data-action=preview]'),'archives remain accessible');
+ assert(!document.querySelector('#main').textContent.includes('MENUNGGU'),'legacy verification status not shown');
+ click(document.querySelector('[data-action=upload]'));await delay();
+ assert(!document.querySelector('[name=sinkron_kgb]'),'unusable verification-dependent KGB option removed');
+ click(document.querySelector('#closeModal'));
+ click(document.querySelector('[data-page=pengguna]'));await delay();click(document.querySelector('[data-action=editUser]'));
+ assert(!document.querySelector('[name=permission][value=VERIFIKASI]'),'legacy permissions hidden');
+ const userForm=document.querySelector('#form');
+ userForm.dispatchEvent(new SubmitEvent('submit',{bubbles:true,cancelable:true,submitter:userForm.querySelector('button:not([type])')}));await delay();
+ const changedUser=calls.find(c=>c.action==='saveUser');
+ assert(changedUser.payload.data.permissions.includes('VERIFIKASI'),'preserve existing hidden permissions');
+ assert(changedUser.payload.data.permissions.includes('PERSETUJUAN'),'preserve existing hidden permissions');
  click(document.querySelector('[data-page=laporan]'));await delay();
+ assert(!document.querySelector('#reportType option[value=rekap_terverifikasi]'),'verification report option removed');
  click(document.querySelector('[data-action=report]'));await delay();
  click(document.querySelector('[data-action=xlsx]'));await delay();
  assert.equal(exportedRows[1][0],'=1+1','Excel value is plain text, not a formula object');
