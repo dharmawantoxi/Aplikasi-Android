@@ -229,7 +229,7 @@ function Show-InstallWizard([string]$ExistingUrl, [System.Windows.Forms.IWin32Wi
     $step3 = New-Object System.Windows.Forms.Label
     $step3.Location = New-Object System.Drawing.Point(18, 14)
     $step3.Size = New-Object System.Drawing.Size(600, 221)
-    $step3.Text = "1. Kembali ke spreadsheet dan muat ulang halaman. Pilih SIPEG KELAPA > Instalasi awal.`r`n`r`n2. Tinjau dan setujui izin Google. Saat diminta, buat password awal unik minimal 12 karakter. Username adalah superadmin.`r`n`r`n3. Kembali ke editor Apps Script: Deploy > New deployment > Web app. Pilih Execute as: Me dan batasi akses sesuai kebijakan instansi.`r`n`r`n4. Deploy, salin URL web app yang berakhir dengan /exec, lalu tempel di bawah. Jangan memasukkan password di sini."
+    $step3.Text = "1. Kembali ke spreadsheet dan muat ulang halaman. Pilih SIPEG KELAPA > Instalasi awal.`r`n`r`n2. Tinjau dan setujui izin Google. Saat diminta, buat password awal unik minimal 6 karakter. Username adalah superadmin.`r`n`r`n3. Kembali ke editor Apps Script: Deploy > New deployment > Web app. Pilih Execute as: Me dan batasi akses sesuai kebijakan instansi.`r`n`r`n4. Deploy, salin URL web app yang berakhir dengan /exec, lalu tempel di bawah. Jangan memasukkan password di sini."
     $page3.Controls.Add($step3)
     $urlLabel = New-Object System.Windows.Forms.Label
     $urlLabel.Text = 'URL deployment web app (/exec)'

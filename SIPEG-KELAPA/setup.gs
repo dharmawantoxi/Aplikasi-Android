@@ -14,6 +14,14 @@
  * =====================================================================
  */
 
+// Keep the initial account policy aligned with password changes and resets.
+function validateInitialPassword_(answer, okButton) {
+  if (answer.getSelectedButton() !== okButton || answer.getResponseText().length < 6) {
+    throw new Error('Setup dihentikan: password minimal 6 karakter diperlukan.');
+  }
+  return answer.getResponseText();
+}
+
 function runSetup_() {
   const out = [];
   function log(msg) { out.push(msg); Logger.log(msg); }
@@ -22,6 +30,8 @@ function runSetup_() {
   const ss = SpreadsheetApp.getActiveSpreadsheet();
   if (!ss) throw new Error('Jalankan setup dari Apps Script yang terikat ke spreadsheet.');
   PropertiesService.getScriptProperties().setProperty('SPREADSHEET_ID', ss.getId());
+  // Refuse conflicting custom data before adding the new PPPK columns.
+  getSheet_('PEGAWAI');
   Object.keys(SCHEMAS).forEach(function (name) {
     let sh = ss.getSheetByName(name);
     if (!sh) sh = ss.insertSheet(name);
@@ -83,12 +93,12 @@ function runSetup_() {
 
   // ---------- 5. Akun super admin awal ----------
   if (readAll_('USERS').length === 0) {
-    const answer = SpreadsheetApp.getUi().prompt('Password awal superadmin', 'Masukkan password unik minimal 12 karakter. Jangan gunakan data produksi sebelum audit keamanan.', SpreadsheetApp.getUi().ButtonSet.OK_CANCEL);
-    if (answer.getSelectedButton() !== SpreadsheetApp.getUi().Button.OK || answer.getResponseText().length < 12) throw new Error('Setup dihentikan: password minimal 12 karakter diperlukan.');
+    const answer = SpreadsheetApp.getUi().prompt('Password awal superadmin', 'Masukkan password unik minimal 6 karakter. Jangan gunakan data produksi sebelum audit keamanan.', SpreadsheetApp.getUi().ButtonSet.OK_CANCEL);
+    const password = validateInitialPassword_(answer, SpreadsheetApp.getUi().Button.OK);
     const salt = Utilities.getUuid().replace(/-/g, '');
     insertObj_('USERS', {
       username: 'superadmin', email: '', nama_lengkap: 'Super Admin SIPEG',
-      password_hash: hashPassword_(answer.getResponseText(), salt), salt: salt, role: 'SUPER_ADMIN',
+      password_hash: hashPassword_(password, salt), salt: salt, role: 'SUPER_ADMIN',
       permissions: JSON.stringify(MODULES), status: 'AKTIF', avatar_file_id: '', last_login: ''
     }, 'USR');
     log('Akun superadmin dibuat.');
@@ -133,9 +143,9 @@ function seedDummyData_() {
   const data = [
     { nip: '999999990000000001', nama_lengkap: 'CONTOH Pegawai Satu', jenis_kepegawaian: 'PNS' },
     { nip: '999999990000000002', nama_lengkap: 'CONTOH Pegawai Dua', jenis_kepegawaian: 'PNS' },
-    { nip: '999999990000000003', nama_lengkap: 'CONTOH Pegawai Tiga', jenis_kepegawaian: 'PPPK' },
-    { nip: '999999990000000004', nama_lengkap: 'CONTOH Pegawai Empat', jenis_kepegawaian: 'PPPK' },
-    { nip: '999999990000000005', nama_lengkap: 'CONTOH Pegawai Lima', jenis_kepegawaian: 'NON_ASN' }
+    { nip: '999999990000000003', nama_lengkap: 'CONTOH Pegawai Tiga', jenis_kepegawaian: 'PPPK Penuh Waktu' },
+    { nip: '999999990000000004', nama_lengkap: 'CONTOH Pegawai Empat', jenis_kepegawaian: 'PPPK Paruh Waktu' },
+    { nip: '999999990000000005', nama_lengkap: 'CONTOH Pegawai Lima', jenis_kepegawaian: 'PPPK Paruh Waktu' }
   ];
   let count = 0;
   data.forEach(function(d) {

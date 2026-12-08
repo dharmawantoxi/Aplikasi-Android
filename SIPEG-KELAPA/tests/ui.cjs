@@ -8,7 +8,7 @@ const p = {id:'p1',nama_lengkap:'Pegawai Contoh',nama_gelar:'Pegawai Contoh',nip
 const replies = {
  login:()=>({token:'t',user:{nama:'Admin',role:'SUPER_ADMIN',permissions:[]}}),
  getDashboard:()=>({tanggal:'2026-01-01',stats:{},chart:{komposisi:{labels:[],data:[]}},agenda:[],alarm:[],belum_verifikasi:[]}),
- listPegawai:()=>({rows:[p,...Array.from({length:11},(_,i)=>({...p,id:'q'+i,nama_lengkap:'Pegawai '+i}))]}), getPegawaiDetail:()=>({pegawai:p}),
+ listPegawai:()=>({rows:[p,...Array.from({length:11},(_,i)=>({...p,id:'q'+i,nama_lengkap:'Pegawai '+i,jenis_kepegawaian:i===0?'PPPK':i===1?'PPPK Penuh Waktu':i===2?'PPPK Paruh Waktu':'PNS'}))]}), getPegawaiDetail:()=>({pegawai:p}),
  listDokumen:()=>({rows:[{id:'d1',pegawai_nama:'Pegawai Contoh',nama_dokumen:'SK',kategori:'01_IDENTITAS',status:'MENUNGGU',drive_file_id:'f1'}]}), listPegawaiOptions:()=>({rows:[p]}),listKategori:()=>({kategori:[{kode:'01_IDENTITAS',label:'Identitas',sub:[]}]}),
  listUsers:()=>({rows:[{id:'u1',username:'operator',nama_lengkap:'Operator',role:'OPERATOR',status:'AKTIF',permissions_parsed:['PEGAWAI','VERIFIKASI','PERSETUJUAN']}]}),saveUser:()=>({}),
  saveRiwayat:()=>({}), savePenilaian:()=>({}), logout:()=>({}), getLaporan:()=>({judul:'Daftar',columns:['Nama','NIP'],rows:[['=1+1','111111111111111111']]})
@@ -34,6 +34,33 @@ const click=el=>{assert(el,'expected UI element');el.dispatchEvent(new MouseEven
  click(document.querySelector('[data-page=pegawai]'));await delay();
  assert(document.querySelector('#main').textContent.includes('Pegawai Contoh'));
  assert(document.querySelector('#pager').textContent.includes('12 pegawai'),'pagination count');
+ const filter=document.querySelector('#jenisFilter');
+ assert.deepEqual([...filter.options].map(o=>o.value),['','PNS','PPPK Penuh Waktu','PPPK Paruh Waktu','PPPK']);
+ filter.value='PPPK Paruh Waktu';filter.dispatchEvent(new Event('input',{bubbles:true}));
+ assert(document.querySelector('#pager').textContent.includes('1 pegawai'));
+ filter.value='';filter.dispatchEvent(new Event('input',{bubbles:true}));
+ click(document.querySelector('[data-action=addPeg]'));
+ assert.deepEqual([...document.querySelector('#form [name=jenis_kepegawaian]').options].map(o=>o.value),['','PNS','PPPK Penuh Waktu','PPPK Paruh Waktu']);
+ const jenis=document.querySelector('#form [name=jenis_kepegawaian]');
+ const visible=n=>!document.querySelector('#form [name='+n+']').closest('div').classList.contains('hidden');
+ assert(visible('tmt_pns'));assert(!visible('tmt_pppk_mulai'));assert(visible('tmt_jabatan'));
+ document.querySelector('#form [name=tmt_pns]').value='2020-01-01';
+ for(const type of ['PPPK Penuh Waktu','PPPK Paruh Waktu']){
+   jenis.value=type;jenis.dispatchEvent(new Event('change',{bubbles:true}));
+   assert(!visible('tmt_cpns'));assert(!visible('tmt_pns'));assert(!visible('tmt_pangkat_terakhir'));
+   assert(visible('tmt_pppk_mulai'));assert(visible('tmt_pppk_akhir'));assert(visible('tmt_jabatan'));
+ }
+ document.querySelector('#form [name=tmt_pppk_mulai]').value='2026-01-01';
+ jenis.value='PNS';jenis.dispatchEvent(new Event('change',{bubbles:true}));
+ const data=new dom.window.FormData(document.querySelector('#form'));
+ assert.equal(data.get('tmt_pns'),'2020-01-01');assert.equal(data.get('tmt_pppk_mulai'),'2026-01-01','hidden field retained');
+
+ click(document.querySelector('#closeModal'));
+ click(document.querySelector('[data-action=editPeg][data-id=q0]'));
+ assert.equal(document.querySelector('#form [name=jenis_kepegawaian]').value,'PPPK','legacy value kept on edit');
+ assert(document.querySelector('#form [name=jenis_kepegawaian]').selectedOptions[0].textContent.includes('Data lama'));
+ click(document.querySelector('#closeModal'));
+
  click(document.querySelector('#next'));assert(document.querySelector('#pager').textContent.includes('2 / 2'));
  click(document.querySelector('#prev'));
  click(document.querySelector('[data-action=profile]'));await delay();
