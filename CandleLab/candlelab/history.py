@@ -76,7 +76,7 @@ def read_row(row):
 
 class HistoryReader:
     def __init__(self):
-        self.top = self.candidate = None
+        self.top = self.candidate = self.shift_key = None
 
     def observe(self, image):
         image = image.convert('RGB')
@@ -86,12 +86,21 @@ class HistoryReader:
         old = _ink(image.crop((0, h//2, w, 2*(h//2))))
         candidate = read_row(first)
         if self.top is not None and not _same(self.top, current) and _same(self.top, old):
-            key = current.tobytes(), candidate
-            if self.candidate != key:
+            key = current.tobytes()
+            if self.shift_key != key:
+                self.shift_key = key
                 self.first_seen = time.monotonic()
+                self.candidate = None
+            # Jam dapat tampil sebelum nominal selesai digambar oleh broker.
+            # Jangan konsumsi pergeseran atau majukan waktu pencocokan klik.
+            if candidate is None:
+                self.candidate = None
+                return None
+            key = key, candidate
+            if self.candidate != key:
                 self.candidate = key
                 return None
-            self.top, self.candidate = current, None
-            return candidate or (0, None)
-        self.top, self.candidate = current, None
+            self.top, self.candidate, self.shift_key = current, None, None
+            return candidate
+        self.top, self.candidate, self.shift_key = current, None, None
         return None
