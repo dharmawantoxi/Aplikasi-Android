@@ -1,0 +1,22 @@
+name: SANTAN Windows launcher self-test
+on:
+  push:
+    paths:
+      - 'SIPEG-KELAPA/**'
+      - '.github/workflows/santan-windows.yml'
+  pull_request:
+    paths:
+      - 'SIPEG-KELAPA/**'
+      - '.github/workflows/santan-windows.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  launcher:
+    runs-on: windows-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v5
+      - name: Run Windows PowerShell 5.1 mocked launcher self-test
+        shell: powershell
+        run: ./SIPEG-KELAPA/Windows/launcher.ps1 -SelfTest

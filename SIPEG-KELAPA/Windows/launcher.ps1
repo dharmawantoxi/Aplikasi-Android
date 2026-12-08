@@ -32,11 +32,42 @@ function Get-BundledSourcePath([string]$Name) {
     return $path
 }
 
+# Use the installed Chrome executable with its existing user data; do not
+# force Edge or create a separate profile. --app opens a standalone window.
+function Get-ChromePath {
+    $candidates = @()
+    foreach ($key in @(
+        'HKCU:\Software\Microsoft\Windows\CurrentVersion\App Paths\chrome.exe',
+        'HKLM:\Software\Microsoft\Windows\CurrentVersion\App Paths\chrome.exe',
+        'HKLM:\Software\WOW6432Node\Microsoft\Windows\CurrentVersion\App Paths\chrome.exe'
+    )) {
+        try {
+            $item = Get-Item -LiteralPath $key -ErrorAction Stop
+            $path = [string]$item.GetValue('')
+            if ($path) { $candidates += $path.Trim('"') }
+        } catch { }
+    }
+    foreach ($base in @($env:LOCALAPPDATA, $env:ProgramFiles, ${env:ProgramFiles(x86)})) {
+        if ($base) { $candidates += (Join-Path $base 'Google\Chrome\Application\chrome.exe') }
+    }
+    foreach ($path in $candidates) {
+        if ([System.IO.Path]::GetFileName($path) -ieq 'chrome.exe' -and (Test-Path -LiteralPath $path -PathType Leaf)) { return $path }
+    }
+    return ''
+}
+
 function Open-Sipeg([string]$Url) {
     if (-not (Test-SipegUrl $Url)) { throw 'Alamat aplikasi tidak valid. Buka pengaturan dan masukkan URL yang benar.' }
-    # The Windows HTTPS association picks the default browser and its profile.
-    # Do not force Edge or a separate profile: it may use a different Google account.
-    Start-Process -FilePath ($Url.Trim()) | Out-Null
+    $chrome = Get-ChromePath
+    if (-not $chrome) { throw 'Google Chrome tidak ditemukan. Instal Chrome untuk membuka jendela aplikasi.' }
+    # The validated URL contains no whitespace or arbitrary flags. Do not add
+    # a user-data-dir or profile-directory: Chrome controls the signed-in profile.
+    Start-Process -FilePath $chrome -ArgumentList @("--app=$($Url.Trim())") -ErrorAction Stop | Out-Null
+}
+
+function Open-SipegInBrowser([string]$Url) {
+    if (-not (Test-SipegUrl $Url)) { throw 'Alamat aplikasi tidak valid. Buka pengaturan dan masukkan URL yang benar.' }
+    Start-Process -FilePath ($Url.Trim()) -ErrorAction Stop | Out-Null
 }
 
 if ($SelfTest) {
@@ -63,16 +94,23 @@ if ($SelfTest) {
     $rejected = $false
     try { [void](Get-BundledSourcePath '../Code.gs') } catch { $rejected = $true }
     if (-not $rejected) { throw 'Tes pembatasan nama berkas gagal.' }
-    # Mock process dispatch: never open the user's actual browser in SelfTest.
-    function Start-Process { param([string]$FilePath); $script:SelfTestOpenedUrl = $FilePath }
-    $script:SelfTestOpenedUrl = ''
+    # Mock process dispatch and discovery: never open a real browser in SelfTest.
+    function Get-ChromePath { return $script:SelfTestChrome }
+    function Start-Process { [CmdletBinding()] param([string]$FilePath, [string[]]$ArgumentList); $script:SelfTestFile = $FilePath; $script:SelfTestArgs = $ArgumentList }
+    $script:SelfTestChrome = 'C:\Program Files\Google\Chrome\Application\chrome.exe'
+    $script:SelfTestFile = ''; $script:SelfTestArgs = @()
     Open-Sipeg 'https://script.google.com/macros/s/abc/exec?authuser=1'
-    if ($script:SelfTestOpenedUrl -cne 'https://script.google.com/macros/s/abc/exec?authuser=1') { throw 'Tes browser bawaan gagal.' }
-    $script:SelfTestOpenedUrl = ''
+    if ($script:SelfTestFile -cne $script:SelfTestChrome -or $script:SelfTestArgs.Count -ne 1 -or $script:SelfTestArgs[0] -cne '--app=https://script.google.com/macros/s/abc/exec?authuser=1') { throw 'Tes jendela aplikasi gagal.' }
+    $script:SelfTestFile = ''
     $blocked = $false
     try { Open-Sipeg 'https://example.com/exec' } catch { $blocked = $true }
-    if (-not $blocked -or $script:SelfTestOpenedUrl) { throw 'Tes pembatasan peluncuran gagal.' }
-    Write-Output 'Tes validasi URL, browser bawaan dan berkas bawaan berhasil.'
+    if (-not $blocked -or $script:SelfTestFile) { throw 'Tes pembatasan peluncuran gagal.' }
+    $script:SelfTestChrome = ''; $blocked = $false
+    try { Open-Sipeg 'https://script.google.com/macros/s/abc/exec' } catch { $blocked = $true }
+    if (-not $blocked -or $script:SelfTestFile) { throw 'Tes Chrome tidak ditemukan gagal.' }
+    Open-SipegInBrowser 'https://script.google.com/macros/s/abc/exec'
+    if ($script:SelfTestFile -cne 'https://script.google.com/macros/s/abc/exec') { throw 'Tes browser cadangan gagal.' }
+    Write-Output 'Tes validasi URL, peluncuran jendela aplikasi dan berkas bawaan berhasil.'
     exit 0
 }
 
@@ -297,7 +335,7 @@ function Show-Setup([string]$CurrentUrl) {
     $description = New-Object System.Windows.Forms.Label
     $description.Location = New-Object System.Drawing.Point(27, 70)
     $description.Size = New-Object System.Drawing.Size(560, 91)
-    $description.Text = "Aplikasi dibuka melalui browser bawaan Windows menggunakan profil yang aktif. Untuk mengganti akun atau spreadsheet, masukkan URL deployment barunya di bawah.`r`n`r`nJika belum memiliki URL, gunakan Panduan Setup Google. Gunakan data contoh saja."
+    $description.Text = "Aplikasi dibuka dalam jendela terpisah menggunakan Google Chrome dan profil Chrome yang dipilih. Untuk mengganti akun atau spreadsheet, masukkan URL deployment barunya di bawah.`r`n`r`nJika belum memiliki URL, gunakan Panduan Setup Google. Gunakan data contoh saja."
     $form.Controls.Add($description)
 
     $guidedButton = New-Object System.Windows.Forms.Button
@@ -387,7 +425,15 @@ function Show-Setup([string]$CurrentUrl) {
 try {
     $url = Get-SavedUrl
     if ($Configure -or -not $url) { $url = Show-Setup $url }
-    if ($url) { Open-Sipeg $url }
+    if ($url) {
+        try { Open-Sipeg $url }
+        catch {
+            $reason = $_.Exception.Message
+            $answer = [System.Windows.Forms.MessageBox]::Show("Jendela aplikasi tidak dapat dimulai: $reason`r`n`r`nBuka sementara di browser bawaan?", $caption, 'YesNo', 'Warning')
+            if ($answer -eq [System.Windows.Forms.DialogResult]::Yes) { Open-SipegInBrowser $url }
+            else { exit 1 }
+        }
+    }
 } catch {
     Show-Message "Tidak dapat membuka SANTAN KELAPA: $($_.Exception.Message)" 'Error'
     exit 1
