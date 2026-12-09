@@ -34,6 +34,9 @@ class Position:
     ai_features: tuple = ()
     ai_direction: int = 0
     signal_family: str = ''
+    online_ohlc: tuple = ()
+    online_forming: bool = False
+    click_delay_seconds: float | None = None
 
     def settle(self, entry, expiry):
         a, b = price(entry), price(expiry)
