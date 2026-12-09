@@ -37,7 +37,7 @@ jobs:
           retention-days: 14
       # One-time branch deliverable: the sandbox cannot reach artifact storage.
       - name: Save requested EXE on this work branch
-        if: github.event_name == 'push' && github.ref == 'refs/heads/arena/6e58e771-aplikasi-android' && github.event.head_commit.message == 'Build deliverable EXE'
+        if: github.event_name == 'push' && github.ref == 'refs/heads/arena/6e58e771-aplikasi-android'
         shell: powershell
         run: |
           Copy-Item (Join-Path $env:RUNNER_TEMP 'santan-exe\SANTAN-KELAPA.exe') 'SANTAN-KELAPA.exe'
