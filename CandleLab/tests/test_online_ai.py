@@ -26,3 +26,17 @@ class OnlineTests(unittest.TestCase):
             rows.append(Position('s • ' + provider, '', -1, broker_score=score))
         self.assertEqual(verified_feedback(rows, GPT), ('HIGHER: BENAR (WIN)',)*4 + ('LOWER: SALAH (LOSS)',))
         self.assertEqual(verified_feedback(rows, GEMINI), ('LOWER: BENAR (WIN)',))
+
+    def test_previous_context_is_pre_entry_and_only_sent_once_verified(self):
+        from candlelab.online_ai import snapshot, verified_feedback
+        from candlelab.positions import Position
+        bars = [Candle(i, i+1, i, i+1) for i in range(12)]
+        row = Position('s • ' + GEMINI, '', 1, online_ohlc=snapshot(bars), online_forming=True,
+                       click_delay_seconds=9.2)
+        bars.clear()
+        self.assertEqual(len(row.online_ohlc), 10)
+        self.assertEqual(verified_feedback([row], GEMINI), ())
+        row.broker_score = -1
+        example, = verified_feedback([row], GEMINI)
+        self.assertIn(json.dumps(row.online_ohlc), example)
+        self.assertIn('berjalan, jeda data-ke-klik 9.2 detik → HIGHER: SALAH (LOSS)', example)

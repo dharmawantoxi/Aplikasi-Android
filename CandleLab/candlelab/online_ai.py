@@ -15,6 +15,10 @@ class NoRedirect(HTTPRedirectHandler):
         return None
 
 
+def snapshot(bars):
+    return tuple((b.open, b.high, b.low, b.close) for b in bars[-10:])
+
+
 def verified_feedback(rows, provider):
     """Bekukan hasil milik penyedia ini saja; tanpa jam, nominal atau ID sesi."""
     items = []
@@ -24,7 +28,13 @@ def verified_feedback(rows, provider):
             continue
         side = 'HIGHER' if row.direction == 1 else 'LOWER'
         outcome = 'BENAR (WIN)' if row.broker_score == 1 else 'SALAH (LOSS)'
-        items.append(f'{side}: {outcome}')
+        label = f'{side}: {outcome}'
+        if row.online_ohlc:
+            state = 'berjalan' if row.online_forming else 'tertutup'
+            delay = (f', jeda data-ke-klik {row.click_delay_seconds:.1f} detik'
+                     if row.click_delay_seconds is not None else '')
+            label = f'OHLC sebelum tebakan {json.dumps(row.online_ohlc)}, terakhir {state}{delay} → {label}'
+        items.append(label)
         if len(items) == 5:
             break
     return tuple(reversed(items))
@@ -40,10 +50,10 @@ def predict(provider, bars, forming, timeout, feedback=()):
     prompt = ('Pilih arah harga sampai akhir menit entry. Jawab tepat HIGHER atau LOWER. '
               'Data OHLC visual berurutan dari lama ke baru. Candle terakhir '
               + ('masih berjalan: ' if forming else 'sudah tertutup: ')
-              + json.dumps([[b.open, b.high, b.low, b.close] for b in bars[-10:]]))
+              + json.dumps(snapshot(bars)))
     if feedback:
         prompt += ('\nHasil terverifikasi tebakanmu sebelumnya (lama ke baru): ' + '; '.join(feedback)
-                   + '. Pertimbangkan bersama candle sekarang; jangan otomatis membalik setelah LOSS.')
+                   + '. Bandingkan kondisi sebelum WIN/LOSS dengan candle sekarang; jangan otomatis membalik setelah LOSS.')
     headers = {'Content-Type': 'application/json'}
     if provider == GPT:
         url = 'https://api.openai.com/v1/chat/completions'

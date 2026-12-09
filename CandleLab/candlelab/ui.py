@@ -1736,10 +1736,12 @@ class CandleLabApp(tk.Tk):
         remaining = deadline - time.time()
         self.locked_prediction = CloseSignal(reason=f'Menunggu {provider}.')
 
+        inputs = bars if forming else bars[:-1]
+        context = online_ai.snapshot(inputs)
         feedback = online_ai.verified_feedback(self.state.positions, provider)
 
         def work():
-            result.put(online_ai.predict(provider, bars if forming else bars[:-1], forming, remaining, feedback))
+            result.put(online_ai.predict(provider, inputs, forming, remaining, feedback))
 
         def poll():
             if not self.live_active or self.minute_gate is not gate or not gate.has_current_signal(captured):
@@ -1751,7 +1753,7 @@ class CandleLabApp(tk.Tk):
                 return
             else:
                 answer = result.get_nowait()
-            self._finish_signal(bars, captured, answer)
+            self._finish_signal(bars, captured, answer, context, forming)
             self._refresh_live_panels(redraw_chart=False)
             self._refresh_live_hud()
             self._refresh_overlay()
@@ -1760,7 +1762,7 @@ class CandleLabApp(tk.Tk):
             threading.Thread(target=work, daemon=True).start()
         poll()
 
-    def _finish_signal(self, candles, captured, online_prediction=None):
+    def _finish_signal(self, candles, captured, online_prediction=None, context=(), forming=False):
         self._advance_round(candles, online_prediction)
         arah = {1: "Higher", -1: "Lower"}.get(self.locked_prediction.predicted_direction)
         detail = arah or self.locked_prediction.reason
@@ -1775,12 +1777,17 @@ class CandleLabApp(tk.Tk):
                 pattern_direction=self._pattern_direction, proposed_direction=self._proposed_direction,
                 adaptive_direction=self._adaptive_direction, signal_family=self._signal_family,
                 conditional_direction=self._conditional_direction, ai_features=self._ai_features,
-                ai_direction=self._ai_direction))
+                ai_direction=self._ai_direction, online_ohlc=context, online_forming=forming))
             del self.state.positions[:-LIVE_ROUNDS_KEPT]
         if self.auto_click_enabled and arah:
             try:
-                if self._maybe_auto_click(self.locked_prediction.predicted_direction) and self.state.history_region:
-                    self.history_pending.append(PendingClick.at_click(*self._last_direction_click, self.state.positions[-1]))
+                if self._maybe_auto_click(self.locked_prediction.predicted_direction):
+                    row = self.state.positions[-1]
+                    if context:
+                        row.click_delay_seconds = round(self._last_direction_click[0] - captured, 2)
+                        self._log(INFO, f'{self.live_strategy} • jeda data-ke-klik {row.click_delay_seconds:.2f} detik.')
+                    if self.state.history_region:
+                        self.history_pending.append(PendingClick.at_click(*self._last_direction_click, row))
             except (OSError, RuntimeError, ValueError) as exc:
                 self._click_problem(str(exc))
         if arah:
