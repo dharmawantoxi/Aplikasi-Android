@@ -18,14 +18,11 @@ from .auto_click_win import ClickLimiter, click_safety, restore_chart_focus, is_
 from .applog import CLICK, REJECT, ERROR, INFO, AppLog
 from .charts import CandleChart, LogoMark, ProbabilityBar
 from .csv_io import export_csv, load_csv
-from .experiments import summarise
 from .history import HistoryReader, PendingClick, history_candidates
 from .hud_layout import best_badge_corner
 from .live_hud import LiveHud
 from .minute import MinuteGate, bar_trace
 from .overlay import BADGE_HEIGHT, BADGE_WIDTH, OverlayBadge
-from .hypotheses import HYPOTHESES, run_hypothesis
-from .hypothesis_stats import evaluate, evaluate_many
 from .rounds import (
     MIN_ROUNDS_FOR_SIGNAL,
     CandleClock,
@@ -76,7 +73,6 @@ class CandleLabApp(tk.Tk):
         self.locked_prediction = None
         self.clock = CandleClock()
         self._round_status = ""
-        self.lab_results = []
         self.lab_payout_var = tk.StringVar(value="82")
         self.auto_click_enabled = False
         self.last_entry_minute = -1
@@ -187,8 +183,7 @@ class CandleLabApp(tk.Tk):
         for key, label in (
             ("prediction", "◈   Prediksi"),
             ("data", "▤   Data candle"),
-            ("experiments", "✓   Eksperimen"),
-            ("lab", "⚗   Lab hipotesis"),
+            ("journal", "✓   Jurnal Live"),
             ("guide", "?   Panduan"),
         ):
             nav = tk.Button(
@@ -270,10 +265,8 @@ class CandleLabApp(tk.Tk):
             self._prediction_page()
         elif name == "data":
             self._data_page()
-        elif name == "experiments":
-            self._experiments_page()
-        elif name == "lab":
-            self._lab_page()
+        elif name == "journal":
+            self._live_journal_page()
         else:
             self._guide_page()
 
@@ -2050,148 +2043,6 @@ class CandleLabApp(tk.Tk):
             self.set_status("Candle terakhir dihapus.")
             self.refresh()
 
-    def _lab_page(self):
-        """Lab hipotesis: satu hipotesis, diuji sekali, dengan nilai-p jujur."""
-        scroller = ScrollFrame(self.page_host)
-        scroller.pack(fill="both", expand=True)
-        page = tk.Frame(scroller.interior, bg=BG, padx=28, pady=25)
-        page.pack(fill="both", expand=True)
-        page_heading(page, "Lab hipotesis",
-                     "Bedakan pola nyata dari kebetulan. Pilih satu hipotesis, "
-                     "jalankan sekali, lalu lihat nilai-p-nya.").pack(fill="x")
-
-        candles = self._chart_candles()
-        info = tk.Frame(page, bg=GREEN_PALE, padx=15, pady=12)
-        info.pack(fill="x", pady=(18, 12))
-        text(info, f"Data: {len(candles)} candle"
-                   + (" (simulasi)" if self.state.is_demo else " (data Anda)"),
-             9, GREEN, "bold", GREEN_PALE).pack(anchor="w")
-        text(info, "Uji pada data historis TIDAK sama dengan hasil live. Pola yang "
-                   "lolos di sini tetap harus dibuktikan dengan putaran baru.",
-             8, "#2F6B4F", bg=GREEN_PALE, wraplength=880, justify="left").pack(anchor="w", pady=(3, 0))
-
-        controls = card(page, padding=16)
-        controls.pack(fill="x", pady=(0, 12))
-        row = tk.Frame(controls, bg=SURFACE)
-        row.pack(fill="x")
-        text(row, "Hipotesis", 9, INK, "bold").pack(side="left")
-        self.lab_choice = tk.StringVar(value=HYPOTHESES[1].key)
-        combo = ttk.Combobox(row, textvariable=self.lab_choice, state="readonly",
-                             values=[f"{item.label} — {item.question}" for item in HYPOTHESES],
-                             font=(FONT, 10), width=60)
-        combo.pack(side="left", padx=(10, 10))
-        text(row, "Payout %", 9, INK, "bold").pack(side="left", padx=(6, 4))
-        ttk.Entry(row, textvariable=self.lab_payout_var, width=6,
-                  font=(FONT, 10)).pack(side="left")
-        button(row, "Uji hipotesis ini", self.run_lab_hypothesis, "primary").pack(
-            side="left", padx=(12, 0))
-        button(row, "Uji semua (dikoreksi)", self.run_lab_all, "secondary").pack(
-            side="left", padx=(6, 0))
-
-        self.lab_output = tk.Frame(page, bg=BG)
-        self.lab_output.pack(fill="both", expand=True)
-        self._render_lab_results()
-
-    def _lab_payout(self) -> float:
-        try:
-            value = float(self.lab_payout_var.get().replace(",", "."))
-        except (TypeError, ValueError):
-            value = 82.0
-        value = max(1.0, min(value, 500.0))
-        return value / 100.0
-
-    def run_lab_hypothesis(self):
-        index = [f"{item.label} — {item.question}" for item in HYPOTHESES].index(
-            self.lab_choice.get()) if self.lab_choice.get() in [
-            f"{item.label} — {item.question}" for item in HYPOTHESES] else 1
-        hypothesis = HYPOTHESES[index]
-        candles = self._chart_candles()
-        try:
-            scores = run_hypothesis(hypothesis.key, candles)
-        except Exception as exc:  # pragma: no cover - pertahanan GUI
-            messagebox.showerror("Uji gagal", str(exc), parent=self)
-            return
-        if not scores:
-            messagebox.showinfo(
-                "Tidak ada sampel",
-                "Hipotesis ini tidak menemukan satu pun kejadian yang cocok pada "
-                "data saat ini. Impor CSV yang lebih panjang atau pilih hipotesis lain.",
-                parent=self)
-            return
-        verdict = evaluate(hypothesis.label, sum(scores), len(scores), self._lab_payout())
-        self.lab_results = [(hypothesis, verdict)]
-        self._render_lab_results()
-
-    def run_lab_all(self):
-        candles = self._chart_candles()
-        raw = []
-        for hypothesis in HYPOTHESES:
-            try:
-                scores = run_hypothesis(hypothesis.key, candles)
-            except Exception:  # pragma: no cover - pertahanan GUI
-                scores = []
-            raw.append((hypothesis, sum(scores), len(scores)))
-        played = [(hypothesis, wins, total) for hypothesis, wins, total in raw if total]
-        if not played:
-            messagebox.showinfo("Tidak ada sampel", "Belum ada data untuk diuji.", parent=self)
-            return
-        verdicts = evaluate_many([(h.label, w, t) for h, w, t in played],
-                                 self._lab_payout())
-        by_label = {verdict.label: verdict for verdict in verdicts}
-        self.lab_results = [(hypothesis, by_label[hypothesis.label])
-                            for hypothesis, _, _ in played]
-        self._render_lab_results()
-
-    def _render_lab_results(self):
-        for child in self.lab_output.winfo_children():
-            child.destroy()
-        if not self.lab_results:
-            hint = card(self.lab_output, padding=18)
-            hint.pack(fill="x")
-            text(hint, "Belum ada yang diuji", 11, INK, "bold").pack(anchor="w")
-            text(hint, "Mulai dari satu hipotesis. Menguji sepuluh sekaligus lalu "
-                       "memilih yang terbaik adalah cara paling umum menghasilkan "
-                       "penemuan palsu.",
-                 8, MUTED, wraplength=820, justify="left").pack(anchor="w", pady=(4, 0))
-            return
-
-        panel = card(self.lab_output, padding=16)
-        panel.pack(fill="x", pady=(0, 12))
-        text(panel, "HASIL", 8, MUTED, "bold").pack(anchor="w", pady=(0, 10))
-        for hypothesis, verdict in self.lab_results:
-            self._render_lab_row(panel, hypothesis, verdict)
-
-        footnote = card(self.lab_output, padding=16, bg=WARNING_PALE)
-        footnote.pack(fill="x")
-        text(footnote, "Cara membaca hasil ini", 10, WARNING, "bold", WARNING_PALE).pack(anchor="w")
-        for line in (
-            "Nilai-p = peluang melihat hasil seekstrem ini bila model sebenarnya "
-            "tidak lebih baik dari koin. Di bawah 0,05 baru layak dicurigai.",
-            "Bila banyak hipotesis diuji sekaligus, nilai-p dikoreksi "
-            "(Benjamini-Hochberg) agar penemuan palsu tidak muncul dari jumlah percobaan.",
-            "Akurasi di atas ambang impas belum berarti bila nilai-p masih besar. "
-            "Dua syarat itu harus terpenuhi bersamaan.",
-        ):
-            text(footnote, "• " + line, 8, "#5A4A1F", bg=WARNING_PALE,
-                 wraplength=820, justify="left").pack(anchor="w", pady=(3, 0))
-
-    def _render_lab_row(self, parent, hypothesis, verdict):
-        row = tk.Frame(parent, bg=SURFACE, pady=8)
-        row.pack(fill="x")
-        left = tk.Frame(row, bg=SURFACE)
-        left.pack(side="left", fill="x", expand=True)
-        text(left, hypothesis.label, 10, INK, "bold", SURFACE).pack(anchor="w")
-        text(left, hypothesis.question, 8, MUTED, SURFACE, wraplength=560,
-             justify="left").pack(anchor="w")
-        text(left, verdict.summary(), 8,
-             GREEN if verdict.profitable else (WARNING if verdict.significant else MUTED),
-             bg=SURFACE, wraplength=560, justify="left").pack(anchor="w", pady=(3, 0))
-        right = tk.Frame(row, bg=SURFACE)
-        right.pack(side="right")
-        acc = "—" if verdict.accuracy is None else format_percent(verdict.accuracy, 1)
-        text(right, acc, 13, INK, "bold", SURFACE).pack(anchor="e")
-        text(right, f"n={verdict.total}  p={verdict.adjusted_p:.3f}", 8, MUTED, SURFACE).pack(anchor="e")
-
     def _position_panel(self, page):
         panel = card(page, padding=12)
         panel.pack(fill="x", pady=8)
@@ -2236,115 +2087,13 @@ class CandleLabApp(tk.Tk):
         chooser.bind("<<ComboboxSelected>>", selected)
         selected()
 
-    def show_backtest_archive(self):
-        from sqlite3 import Error
-        from .backtest_archive import results
-        try:
-            rows = list(results())
-        except (Error, OSError) as exc:
-            messagebox.showerror("Arsip backtest", str(exc), parent=self)
-            return
-        win = tk.Toplevel(self)
-        win.title("Basis data backtest bawaan • EUR/USD")
-        ttk.Label(win, text="Simulasi tick EUR/USD 2023, bukan hasil broker. Entry detik 5, expiry akhir menit.\n"
-                  "Latihan 15–23 Nov • Seleksi 24–30 Nov • Uji 1–15 Des • Penuh 15 Nov–15 Des.\n"
-                  "Target ≤7 rentetan ≥5 loss per 1.000 posisi non-seri dan terpanjang ≤ Live pada periode sama.\n"
-                  "Menit kosong dan seri tidak memutus rentetan. Periode tumpang tindih; jangan jumlahkan baris.").pack(anchor="w")
-        columns = ("Tahap", "Strategi", "W", "L", "Seri", "Rentetan", "Maks.", "/1.000", "Status")
-        table = ttk.Treeview(win, columns=columns, show="headings", height=16)
-        for col, width in zip(columns, (65, 310, 55, 55, 50, 70, 55, 65, 95)):
-            table.heading(col, text=col)
-            table.column(col, width=width)
-        scroll = ttk.Scrollbar(win, command=table.yview)
-        table.configure(yscrollcommand=scroll.set)
-        scroll.pack(side="right", fill="y")
-        table.pack(fill="both", expand=True)
-        for *values, rate, status in rows:
-            table.insert("", "end", values=(*values, f"{rate:.2f}", status))
-
-    def _experiments_page(self):
+    def _live_journal_page(self):
         scroller = ScrollFrame(self.page_host)
         scroller.pack(fill="both", expand=True)
         page = tk.Frame(scroller.interior, bg=BG, padx=28, pady=25)
         page.pack(fill="both", expand=True)
-        heading = tk.Frame(page, bg=BG)
-        heading.pack(fill="x")
-        page_heading(heading, "Eksperimen prediksi", "Bandingkan prediksi yang benar-benar dikunci dengan candle aktual berikutnya.").pack(side="left", fill="x", expand=True)
-        button(heading, "Bersihkan riwayat", self.clear_history, "ghost").pack(side="right")
-        button(page, "Basis data backtest bawaan", self.show_backtest_archive, "secondary").pack(anchor="w")
+        page_heading(page, "Jurnal Live", "Nilai arah AI dari hasil posisi broker, bukan warna candle.").pack(anchor="w")
         self._position_panel(page)
-        summary = summarise(self.state.experiments)
-        metrics = tk.Frame(page, bg=BG)
-        metrics.pack(fill="x", pady=(20, 14))
-        for column in range(4):
-            metrics.grid_columnconfigure(column, weight=1, uniform="experiment_metrics")
-        metric(metrics, "Dinilai", str(summary.resolved), "Doji & batal dikecualikan").grid(row=0, column=0, sticky="nsew", padx=(0, 5))
-        metric(metrics, "Akurasi tercatat", format_percent(summary.accuracy), "Tie 50% dihitung 0,5", GREEN_PALE, GREEN).grid(row=0, column=1, sticky="nsew", padx=5)
-        metric(metrics, "Brier rata-rata", "—" if summary.brier_score is None else f"{summary.brier_score:.3f}".replace(".", ","),
-               "Lebih rendah lebih baik").grid(row=0, column=2, sticky="nsew", padx=5)
-        metric(metrics, "Menunggu", str(summary.pending), "Prediksi terkunci").grid(row=0, column=3, sticky="nsew", padx=(5, 0))
-
-        pending = self.state.pending
-        if pending:
-            panel = card(page, bg=SIDEBAR, padding=18)
-            panel.pack(fill="x", pady=(0, 14))
-            text(panel, "PREDIKSI MENUNGGU HASIL", 8, GREEN_BRIGHT, "bold", SIDEBAR).pack(anchor="w")
-            direction = direction_name(pending.predicted_direction) if pending.predicted_direction != DOJI else "Seimbang"
-            text(panel, f"{direction}  •  P(Hijau) {format_percent(pending.green_probability)}",
-                 18, "#FFFFFF", "bold", SIDEBAR).pack(anchor="w", pady=(8, 3))
-            text(panel, f"Dikunci setelah {pending.candle_count} candle  •  Pola {self._pattern_text(pending.pattern)}",
-                 9, "#B5C8BE", bg=SIDEBAR).pack(anchor="w")
-            button(panel, "Tambah candle aktual", self.add_candle_dialog, "accent").pack(anchor="w", pady=(13, 0))
-
-        panel = card(page, padding=16)
-        panel.pack(fill="x")
-        text(panel, "Riwayat prediksi terkunci", 12, INK, "bold").pack(anchor="w", pady=(0, 12))
-        columns = ("created", "pattern", "probability", "prediction", "actual", "score", "brier")
-        tree = ttk.Treeview(panel, columns=columns, show="headings", height=12, style="Candle.Treeview")
-        labels = ("WAKTU KUNCI", "POLA", "P(HIJAU)", "PREDIKSI", "AKTUAL", "SKOR", "BRIER")
-        widths = (135, 85, 90, 100, 100, 65, 75)
-        for name, label, width in zip(columns, labels, widths):
-            tree.heading(name, text=label)
-            tree.column(name, width=width, minwidth=60, anchor="center")
-        scrollbar = ttk.Scrollbar(panel, orient="vertical", command=tree.yview)
-        tree.configure(yscrollcommand=scrollbar.set)
-        tree.pack(side="left", fill="both", expand=True)
-        scrollbar.pack(side="right", fill="y")
-        for item in reversed(self.state.experiments):
-            if item.pending:
-                actual, score, brier = "Menunggu", "—", "—"
-            elif item.status == "cancelled":
-                actual, score, brier = "Dibatalkan", "—", "—"
-            else:
-                actual = direction_name(item.actual_direction)
-                score = "—" if item.score is None else f"{item.score:g}".replace(".", ",")
-                brier = "—" if item.brier_score is None else f"{item.brier_score:.3f}".replace(".", ",")
-            prediction = direction_name(item.predicted_direction) if item.predicted_direction != DOJI else "Seimbang"
-            tree.insert("", "end", values=(
-                self._format_iso(item.created_at), self._pattern_text(item.pattern),
-                format_percent(item.green_probability), prediction, actual, score, brier,
-            ))
-        if not self.state.experiments:
-            tree.insert("", "end", values=("Belum ada eksperimen", "", "", "", "", "", ""))
-        text(page, "Akurasi hanya menghitung arah. Brier score menilai kualitas probabilitas: 0 sempurna, 1 paling buruk. "
-                   "Sampel kecil sangat mudah menyesatkan.", 8, MUTED, bg=BG, wraplength=800).pack(anchor="w", pady=(12, 0))
-
-    @staticmethod
-    def _format_iso(value):
-        try:
-            return datetime.fromisoformat(value).astimezone().strftime("%d/%m/%Y %H:%M")
-        except (ValueError, TypeError):
-            return value
-
-    def clear_history(self):
-        if not self.state.experiments:
-            return
-        if not messagebox.askyesno("Bersihkan riwayat?", "Riwayat selesai dan dibatalkan akan dihapus. Prediksi tertunda tetap disimpan.", parent=self):
-            return
-        self.state.clear_history()
-        if self._save():
-            self.set_status("Riwayat eksperimen dibersihkan.")
-            self.refresh()
 
     def _guide_page(self):
         scroller = ScrollFrame(self.page_host)
