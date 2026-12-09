@@ -14,6 +14,14 @@
 - `tests/ui.cjs`, `tests/navigation.cjs`, `tests/modal.cjs` — pengujian DOM, navigasi dan perlindungan formulir dengan jembatan Apps Script palsu.
 - `tests/performance.cjs` — pemeriksaan regresi jumlah permintaan dan hak akses dengan stub, bukan benchmark waktu nyata.
 
+## Aplikasi Windows satu EXE
+
+`SANTAN-KELAPA.exe` adalah peluncur satu berkas dengan tombol **Buka Aplikasi** dan **Pengaturan dan Panduan** pada jendela yang sama. Buka EXE dari folder tetap. Gunakan **Buka Aplikasi** untuk membuka jendela web terpisah; jika belum ada URL, pengaturan akan muncul. Gunakan **Pengaturan dan Panduan** untuk mengganti URL, membuka panduan atau membuat shortcut Desktop yang menunjuk ke EXE. Shortcut lama tidak diganti tanpa persetujuan. URL lama di `%LOCALAPPDATA%\SIPEG-KELAPA\launcher.json` tetap dipakai, tanpa menyimpan password.
+
+EXE membungkus berkas panduan dan peluncur PowerShell; saat berjalan berkas tersebut diekstrak ke direktori sementara di `%LOCALAPPDATA%\SIPEG-KELAPA\runtime` dan dibersihkan setelah proses selesai. Ini bukan aplikasi offline: Windows PowerShell 5.1, .NET Framework 4.x, Google Chrome terpasang, internet, deployment Apps Script, dan akses Google tetap diperlukan. Jika Chrome tidak ada atau gagal dimulai, browser bawaan ditawarkan hanya dengan persetujuan. Akun/profil tetap ditentukan Chrome dan Google. Pindahkan EXE hanya sebelum membuat shortcut, atau perbarui shortcut setelah memindahkannya. EXE belum ditandatangani dan Windows mungkin memberi peringatan; periksa sumber sebelum menjalankan. EXE tidak otomatis memperbarui kode web yang sudah di-deploy.
+
+Pengembang dapat membuat EXE di Windows dengan `powershell.exe -NoProfile -ExecutionPolicy Bypass -File Windows\build-exe.ps1`. CI Windows membangun EXE dan menjalankan self-test dengan layanan tiruan; itu bukan uji GUI, Chrome, atau deployment Google sesungguhnya. Lihat juga bagian pembaruan deployment sebelum menggunakan fitur URL web di dalam aplikasi.
+
 ## Peluncur Windows
 
 Folder [`Windows/`](Windows/) berisi peluncur yang dapat dibuka dengan klik dua kali dan membuat shortcut Desktop. Ekstrak atau salin seluruh folder ke lokasi tetap, lalu buka `SANTAN-KELAPA.bat`. Pada penggunaan pertama pilih **Buka Panduan Setup Google** untuk melihat tahapan, membuka Google Sheets dan menyalin kode dari satu jendela. Panduan untuk proyek baru menggabungkan `Code.gs` dan `setup.gs` saat disalin ke `Code.gs`, sehingga jangan tambahkan `setup.gs` lagi di proyek tersebut. Setelah deploy, masukkan URL web app `/exec`. Jika sudah memiliki deployment, URL dapat langsung dimasukkan. Setelah disimpan, shortcut membuka URL dalam **jendela aplikasi terpisah** menggunakan Google Chrome terpasang, tanpa memaksa Edge atau membuat profil browser baru. Chrome tetap dipakai di belakang layar dan menentukan profil yang digunakan; internet tetap diperlukan. Bila Chrome tidak ditemukan atau gagal dimulai, peluncur menawarkan browser bawaan hanya dengan persetujuan pengguna. Gunakan `Pengaturan-SANTAN.bat` untuk mengganti URL. Peluncur hanya menyimpan alamat deployment di `%LOCALAPPDATA%`, bukan password.
@@ -26,7 +34,7 @@ Ekstrak paket baru lalu jalankan **Windows → Pengaturan-SANTAN.bat dari folder
 
 URL harus memakai HTTPS `script.google.com` dan berakhir `/exec`; parameter opsional `?authuser=0` atau `?authuser=1` (angka 0–99) diterima, tetapi parameter lain dan fragment ditolak. Gunakan URL **Web app** dari deployment, bukan URL hasil redirect `script.googleusercontent.com`. Jika ada beberapa profil/akun Google, Chrome atau Google tetap menentukan profil dan akun yang digunakan; `authuser` adalah indeks yang dapat berubah, bukan jaminan identitas. Peluncur tidak dapat memastikan bahwa URL aktif atau akun memiliki izin. Periksa akun dan izin deployment jika tetap gagal; jangan membagikan URL atau password untuk diagnosis. Perubahan mode jendela ini hanya menyentuh peluncur Windows, bukan data atau deployment Google. Peluncur tidak dapat memastikan bahwa halaman berhasil dibuka atau mendeteksi kesalahan Google di dalam jendela.
 
-**Panduan ini belum mengotomatisasi pembuatan dan deployment Apps Script, Sheets, atau Drive.** Login, izin, penempelan kode, instalasi dan deployment tetap dilakukan di browser. Panduan hanya membuka Google Sheets, menyediakan petunjuk dan menyalin kode ke clipboard atas permintaan pengguna. Langkah instalasi Google di bawah masih diperlukan sebelum peluncur dapat digunakan. Ini bukan file EXE atau aplikasi offline. Peluncur dan backend belum diuji pada Windows maupun layanan Google.
+**Panduan ini belum mengotomatisasi pembuatan dan deployment Apps Script, Sheets, atau Drive.** Login, izin, penempelan kode, instalasi dan deployment tetap dilakukan di browser. Panduan hanya membuka Google Sheets, menyediakan petunjuk dan menyalin kode ke clipboard atas permintaan pengguna. Langkah instalasi Google di bawah masih diperlukan sebelum peluncur dapat digunakan. Panduan ini juga ada pada EXE, tetapi tidak membuat aplikasi offline. GUI peluncur dan backend belum diuji langsung pada Windows pengguna maupun layanan Google.
 
 ## Instalasi untuk pengujian
 
@@ -47,6 +55,14 @@ Simpan cadangan spreadsheet dan salinan kode proyek terlebih dahulu. Perubahan n
 2. Jika proyek memiliki `Code.gs` dan `setup.gs` terpisah, ganti isi masing-masing file dengan `Code.gs` dan `setup.gs` dari paket baru. Biarkan keduanya tetap terpisah. Jika memakai kode gabungan dari panduan Windows (tidak ada `setup.gs` terpisah), ganti isi `Code.gs` dengan gabungan `Code.gs` lalu `setup.gs` dari paket baru, atau gunakan tombol salin kode gabungan pada panduan. **Jangan** menyisakan `setup.gs` terpisah jika menggunakan kode gabungan: fungsi akan terduplikasi.
 3. Ganti isi file HTML `index` dengan `index.html` dari paket baru. Di pengaturan proyek, aktifkan tampilan manifest `appsscript.json`, ganti isinya dengan manifest paket baru dan simpan. Manifest ini menambahkan izin pengiriman email; akun pemilik perlu menyetujui ulang izin Google. Jangan menghapus sheet, folder Drive, atau membuat ulang akun untuk pembaruan ini.
 4. Pilih **Deploy → Manage deployments**, edit deployment web app yang sedang dipakai, pilih **New version**, lalu **Deploy**. Buka ulang URL `/exec` yang sama dan muat ulang jendela aplikasi. Memperbarui ZIP Windows saja tidak memperbarui kode yang sudah terpasang di Google.
+
+## Menyalin URL untuk HP
+
+Di aplikasi setelah masuk, pilih **URL Web app / HP**, kemudian **Salin URL**. Jika browser memblokir clipboard, pilih dan salin teks secara manual. URL yang ditampilkan diberikan oleh Google Apps Script; apabila proyek memiliki lebih dari satu deployment, pastikan URL tersebut cocok dengan deployment yang digunakan. URL tidak menyertakan parameter pemilihan akun Google `authuser`.
+
+Bagikan URL hanya kepada pengguna berwenang; mereka tetap memerlukan akses Google dan akun SANTAN yang sesuai. Jika URL tidak tersedia atau tidak cocok dengan deployment yang digunakan, periksa **Deploy → Manage deployments** di Apps Script.
+
+Fitur menu di web memerlukan pembaruan `Code.gs` dan `index.html` lalu versi deployment baru seperti panduan di atas; tidak perlu menjalankan instalasi awal. Jika backend proyek digabung dengan `setup.gs`, pertahankan susunan gabungan saat mengganti kode. Memperbarui paket Windows saja tidak memperbarui web app.
 
 ## Pilihan pada formulir
 

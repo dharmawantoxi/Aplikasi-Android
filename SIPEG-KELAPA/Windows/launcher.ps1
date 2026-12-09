@@ -148,16 +148,19 @@ function New-DesktopShortcut([bool]$ReplaceExisting = $false) {
     if (-not $desktop -or -not (Test-Path -LiteralPath $desktop -PathType Container)) {
         throw 'Folder Desktop tidak ditemukan.'
     }
-    $batFile = Join-Path $PSScriptRoot 'SANTAN-KELAPA.bat'
-    # Older installations can still create a shortcut when only the legacy BAT exists.
-    if (-not (Test-Path -LiteralPath $batFile -PathType Leaf)) { $batFile = Join-Path $PSScriptRoot 'SIPEG-KELAPA.bat' }
-    if (-not (Test-Path -LiteralPath $batFile -PathType Leaf)) { throw 'File peluncur SANTAN KELAPA tidak ditemukan.' }
+    # EXE sets this only in the child process; old BAT packages still work.
+    $target = $env:SANTAN_EXE_PATH
+    if (-not $target -or [IO.Path]::GetExtension($target) -ine '.exe' -or -not (Test-Path -LiteralPath $target -PathType Leaf)) {
+        $target = Join-Path $PSScriptRoot 'SANTAN-KELAPA.bat'
+        if (-not (Test-Path -LiteralPath $target -PathType Leaf)) { $target = Join-Path $PSScriptRoot 'SIPEG-KELAPA.bat' }
+    }
+    if (-not (Test-Path -LiteralPath $target -PathType Leaf)) { throw 'File peluncur SANTAN KELAPA tidak ditemukan.' }
     $shortcutPath = Join-Path $desktop 'SANTAN KELAPA.lnk'
     if ((Test-Path -LiteralPath $shortcutPath) -and -not $ReplaceExisting) { throw 'Shortcut SANTAN KELAPA sudah ada di Desktop. Tidak ditimpa.' }
     $shell = New-Object -ComObject WScript.Shell
     $shortcut = $shell.CreateShortcut($shortcutPath)
-    $shortcut.TargetPath = $batFile
-    $shortcut.WorkingDirectory = $PSScriptRoot
+    $shortcut.TargetPath = $target
+    $shortcut.WorkingDirectory = Split-Path -Parent $target
     $shortcut.Description = 'Buka SANTAN KELAPA'
     $shortcut.IconLocation = "$env:SystemRoot\System32\shell32.dll,14"
     $shortcut.Save()

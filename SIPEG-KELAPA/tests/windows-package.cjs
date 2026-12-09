@@ -32,6 +32,11 @@ assert(launcher.includes('exec?authuser=1&next=evil') && launcher.includes('Vali
 assert(launcher.includes('function Start-Process { [CmdletBinding()] param([string]$FilePath, [string[]]$ArgumentList)'),'PowerShell self-test mocks browser dispatch');
 assert(launcher.includes('Shortcut SANTAN KELAPA sudah ada. Perbarui'),'replacement shortcut requires user consent');
 assert(launcher.includes('New-DesktopShortcut $replace'),'confirmed shortcut can target the updated launcher');
+assert(launcher.includes('$env:SANTAN_EXE_PATH') && launcher.includes('$shortcut.TargetPath = $target'), 'shortcut targets EXE when launched from EXE');
+const exeSource=source('Windows/SANTAN.cs');
+assert(exeSource.includes('Buka Aplikasi') && exeSource.includes('Pengaturan dan Panduan'), 'single executable exposes both actions');
+assert(exeSource.includes('Guid.NewGuid()') && exeSource.includes('Directory.Delete(root, true)'), 'embedded files use temporary run-specific storage');
+assert(exeSource.includes('SANTAN_EXE_PATH') && exeSource.includes('--selftest'), 'EXE passes its own path and supports a self-test');
 
 for (const bat of ['SANTAN-KELAPA.bat', 'Pengaturan-SANTAN.bat', 'SIPEG-KELAPA.bat', 'Pengaturan-SIPEG.bat']) {
   assert.match(source('Windows/' + bat), /-STA\b/i, `${bat} must support clipboard`);

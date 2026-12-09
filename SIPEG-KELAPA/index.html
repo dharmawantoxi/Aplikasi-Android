@@ -6,7 +6,7 @@
 </style></head><body>
 <div class="loading hidden" id="loading"></div><div id="status" role="status"></div>
 <section id="login" class="login"><div class="intro"><span class="logo"><i class="bi bi-bank2"></i></span><h1 class="mt-4 fw-bold">SANTAN KELAPA</h1><p class="fs-5">Sistem Administrasi dan Notifikasi Tata Kelola Kepegawaian Kelapa</p><p>Kecamatan Kelapa · Kabupaten Bangka Barat<br>Provinsi Kepulauan Bangka Belitung</p><p class="mt-3 fst-italic">“Administrasi Tertib, Arsip Digital Terintegrasi, Kinerja Terpantau.”</p><p class="mt-4 small">Aplikasi internal untuk admin dan operator berwenang.</p></div><div class="loginbox"><form id="loginForm"><h3 class="fw-bold" style="color:#16294d">Selamat datang</h3><p class="text-secondary">Masuk menggunakan akun resmi Anda.</p><label class="form-label">Username atau email</label><input class="form-control mb-3" name="username" required autocomplete="username"><label class="form-label">Password</label><div class="input-group mb-3"><input class="form-control" name="password" type="password" required autocomplete="current-password"><button class="btn btn-outline-secondary" type="button" id="togglePassword" aria-label="Tampilkan password"><i class="bi bi-eye"></i></button></div><button class="btn btn-main w-100">Masuk <i class="bi bi-arrow-right"></i></button><button type="button" id="forgot" class="btn btn-link w-100 mt-2">Lupa password?</button><p id="env" class="small text-danger mt-3"></p></form></div></section>
-<div id="app" class="hidden"><aside><h4><i class="bi bi-bank2 me-2"></i>SANTAN KELAPA<br><small class="text-white-50 fw-normal">Kelurahan Kelapa</small></h4><nav id="nav"></nav><hr><div class="small px-2" id="who"></div><button data-action="password"><i class="bi bi-key me-2"></i>Ganti password</button><button id="logout"><i class="bi bi-box-arrow-right me-2"></i>Keluar</button></aside><div class="workspace"><header><button id="menu" class="btn btn-light d-md-none"><i class="bi bi-list"></i></button><h1 id="title">Dashboard</h1><span class="ms-auto small text-secondary">Asia/Jakarta</span><button id="refresh" class="btn btn-sm btn-outline-secondary no-print"><i class="bi bi-arrow-clockwise"></i></button></header><main id="main" class="main"></main><footer class="text-center small text-secondary py-4">SANTAN KELAPA · Administrasi Tertib, Arsip Digital Terintegrasi, Kinerja Terpantau</footer></div></div>
+<div id="app" class="hidden"><aside><h4><i class="bi bi-bank2 me-2"></i>SANTAN KELAPA<br><small class="text-white-50 fw-normal">Kelurahan Kelapa</small></h4><nav id="nav"></nav><hr><div class="small px-2" id="who"></div><button id="webAppLink"><i class="bi bi-link-45deg me-2"></i>URL Web app / HP</button><button data-action="password"><i class="bi bi-key me-2"></i>Ganti password</button><button id="logout"><i class="bi bi-box-arrow-right me-2"></i>Keluar</button></aside><div class="workspace"><header><button id="menu" class="btn btn-light d-md-none"><i class="bi bi-list"></i></button><h1 id="title">Dashboard</h1><span class="ms-auto small text-secondary">Asia/Jakarta</span><button id="refresh" class="btn btn-sm btn-outline-secondary no-print"><i class="bi bi-arrow-clockwise"></i></button></header><main id="main" class="main"></main><footer class="text-center small text-secondary py-4">SANTAN KELAPA · Administrasi Tertib, Arsip Digital Terintegrasi, Kinerja Terpantau</footer></div></div>
 <div id="modal" class="modalbox hidden" role="dialog" aria-modal="true"><div class="dialog"><div class="dialog-head"><strong id="modalTitle"></strong><button id="closeModal" class="btn btn-sm btn-light" aria-label="Tutup">×</button></div><div id="modalBody" class="dialog-body"></div></div></div>
 <script>
 'use strict';
@@ -34,6 +34,26 @@ window.addEventListener('beforeunload',e=>{if(modalDirty||modalSaving){e.prevent
 $('#closeModal').onclick=requestClose;
 // Clicking the backdrop must never discard a form, even when it is pristine.
 $('#modal').onclick=e=>{if(e.target===$('#modal')&&!$('#modalBody form'))requestClose()};
+// The iframe URL is not the deployment URL. Ask Apps Script instead and
+// always leave the value selectable if clipboard access is denied.
+$('#webAppLink').onclick=async()=>{
+ if(!$('#modal').classList.contains('hidden')&&!confirmDiscard())return;
+ document.body.classList.remove('open');
+ modal('URL Web app untuk HP','<p>Memuat URL dari Google Apps Script…</p>');
+ const version=modalVersion,session=token;
+ try{
+  const result=await rpc('getWebAppUrl');
+  if(version!==modalVersion||session!==token||!user)return;
+  const url=typeof result.url==='string'?result.url:'';
+  if(!url){$('#modalBody').innerHTML='<p>URL deployment tidak tersedia. Salin URL /exec dari Manage deployments di Apps Script.</p>';return}
+  $('#modalBody').innerHTML=`<p>URL dari Google Apps Script. Jika ada lebih dari satu deployment, pastikan ini URL yang benar untuk aplikasi Anda.</p><label class="form-label" for="deploymentUrl">URL Web app</label><textarea id="deploymentUrl" class="form-control" rows="3" readonly>${esc(url)}</textarea><button type="button" id="copyDeploymentUrl" class="btn btn-main mt-3">Salin URL</button><p class="notice mt-3">Jika tombol salin tidak berfungsi, pilih teks di atas dan salin manual. Bagikan hanya kepada pengguna yang berwenang; akses tetap mengikuti pengaturan Google.</p>`;
+  $('#copyDeploymentUrl').onclick=async()=>{
+   const input=$('#deploymentUrl');input.focus();input.select();
+   try{if(!navigator.clipboard?.writeText)throw Error('Clipboard tidak tersedia');await navigator.clipboard.writeText(input.value);toast('URL berhasil disalin.')}
+   catch(e){input.focus();input.select();toast('Salin otomatis tidak tersedia. Teks dipilih; salin secara manual.',true)}
+  };
+ }catch(err){if(version===modalVersion&&session===token)$('#modalBody').innerHTML=`<p>URL tidak dapat dimuat: ${esc(err.message)}. Periksa Manage deployments di Apps Script.</p>`}
+};
 $('#menu').onclick=()=>document.body.classList.toggle('open');
 $('#loginForm').onsubmit=async e=>{e.preventDefault();const f=new FormData(e.target);try{const r=await rpc('login',{username:f.get('username'),password:f.get('password')});token=r.token;user=r.user; e.target.reset();start()}catch(e){toast(e.message,true)}};
 $('#togglePassword').onclick=()=>{const input=$('#loginForm [name=password]');const showing=input.type==='password';input.type=showing?'text':'password';$('#togglePassword').setAttribute('aria-label',showing?'Sembunyikan password':'Tampilkan password')};
