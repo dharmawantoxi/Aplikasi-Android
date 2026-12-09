@@ -20,7 +20,7 @@ def snapshot(bars):
 
 
 def verified_feedback(rows, provider):
-    """Bekukan hasil milik penyedia ini saja; tanpa jam, nominal atau ID sesi."""
+    """Bekukan hasil milik penyedia ini saja; tanpa nominal atau ID sesi."""
     items = []
     for row in reversed(rows):
         if (row.session.rpartition(' • ')[2] != provider or row.direction not in (-1, 1)
@@ -34,13 +34,15 @@ def verified_feedback(rows, provider):
             delay = (f', jeda data-ke-klik {row.click_delay_seconds:.1f} detik'
                      if row.click_delay_seconds is not None else '')
             label = f'OHLC sebelum tebakan {json.dumps(row.online_ohlc)}, terakhir {state}{delay} → {label}'
+        if provider == GEMINI and row.online_click_time:
+            label = f'Chart dibaca {row.stamp}, klik {row.online_click_time}; {label}'
         items.append(label)
         if len(items) == 5:
             break
     return tuple(reversed(items))
 
 
-def predict(provider, bars, forming, timeout, feedback=()):
+def predict(provider, bars, forming, timeout, feedback=(), capture_time=None):
     if provider not in ONLINE:
         raise ValueError('Penyedia tidak dikenal')
     var = 'OPENAI_API_KEY' if provider == GPT else 'GEMINI_API_KEY'
@@ -51,9 +53,14 @@ def predict(provider, bars, forming, timeout, feedback=()):
               'Data OHLC visual berurutan dari lama ke baru. Candle terakhir '
               + ('masih berjalan: ' if forming else 'sudah tertutup: ')
               + json.dumps(snapshot(bars)))
+    if provider == GEMINI:
+        prompt += '\nTentukan sendiri metode untuk memilih arah.'
+        if capture_time:
+            prompt += f' Jam baca chart saat ini: {capture_time}.'
     if feedback:
         prompt += ('\nHasil terverifikasi tebakanmu sebelumnya (lama ke baru): ' + '; '.join(feedback)
-                   + '. Bandingkan kondisi sebelum WIN/LOSS dengan candle sekarang; jangan otomatis membalik setelah LOSS.')
+                   + ('. Bandingkan kondisi sebelum WIN/LOSS dengan candle sekarang; jangan otomatis membalik setelah LOSS.'
+                      if provider == GPT else '.'))
     headers = {'Content-Type': 'application/json'}
     if provider == GPT:
         url = 'https://api.openai.com/v1/chat/completions'
