@@ -20,7 +20,13 @@
 
 EXE membungkus berkas panduan dan peluncur PowerShell; saat berjalan berkas tersebut diekstrak ke direktori sementara di `%LOCALAPPDATA%\SIPEG-KELAPA\runtime` dan dibersihkan setelah proses selesai. Ini bukan aplikasi offline: Windows PowerShell 5.1, .NET Framework 4.x, Google Chrome terpasang, internet, deployment Apps Script, dan akses Google tetap diperlukan. Jika Chrome tidak ada atau gagal dimulai, browser bawaan ditawarkan hanya dengan persetujuan. Akun/profil tetap ditentukan Chrome dan Google. Pindahkan EXE hanya sebelum membuat shortcut, atau perbarui shortcut setelah memindahkannya. EXE belum ditandatangani dan Windows mungkin memberi peringatan; periksa sumber sebelum menjalankan. EXE tidak otomatis memperbarui kode web yang sudah di-deploy.
 
-Pengembang dapat membuat EXE di Windows dengan `powershell.exe -NoProfile -ExecutionPolicy Bypass -File Windows\build-exe.ps1`. CI Windows membangun EXE dan menjalankan self-test dengan layanan tiruan; itu bukan uji GUI, Chrome, atau deployment Google sesungguhnya. Lihat juga bagian pembaruan deployment sebelum menggunakan fitur URL web di dalam aplikasi.
+### Membuat EXE dengan klik dua kali
+
+1. Ekstrak **seluruh** isi `SANTAN-KELAPA-Windows.zip` ke folder tetap di Windows; jangan jalankan langsung dari dalam ZIP atau memindahkan `build.bat` sendirian.
+2. Buka folder `SIPEG-KELAPA\Windows`, lalu klik dua kali **build.bat**. Tunggu sampai tertulis **BERHASIL**. Windows PowerShell 5.1 dan compiler C# .NET Framework 4.x (`csc.exe`) diperlukan; jika tidak tersedia atau build gagal, baca pesan pada jendela. Tidak memerlukan Google Cloud atau akses internet untuk kompilasi.
+3. Hasilnya berada di **`SIPEG-KELAPA\Windows\out\SANTAN-KELAPA.exe`**. Salin EXE ke folder tetap sebelum membuat atau memperbarui shortcut. Build tidak menimpa shortcut, konfigurasi URL, data Google, atau EXE di lokasi lain. Jika build gagal, EXE hasil lama di folder `out` bukan hasil build terbaru.
+
+EXE yang dibuat belum ditandatangani dan Windows dapat menampilkan peringatan. Build hanya membuat peluncur dari berkas sumber yang diekstrak; tidak memperbarui deployment Apps Script. Jika ada perubahan web, ikuti panduan pembaruan deployment di bawah. Untuk pengembang, `build-exe.ps1` juga menerima `-OutputDirectory`. CI Windows menguji batch dan self-test dengan layanan tiruan; itu bukan uji GUI, Chrome, atau deployment Google sesungguhnya.
 
 ## Peluncur Windows
 

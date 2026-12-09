@@ -39,6 +39,9 @@ assert(exeSource.includes('Guid.NewGuid()') && exeSource.includes('Directory.Del
 assert(exeSource.includes('SANTAN_EXE_PATH') && exeSource.includes('--selftest'), 'EXE passes its own path and supports a self-test');
 assert(exeSource.includes('Icon.ExtractAssociatedIcon(Application.ExecutablePath)'), 'launcher window uses the application icon');
 assert(source('Windows/build-exe.ps1').includes('/win32icon:$icon'), 'EXE embeds the icon');
+const buildBat=source('Windows/build.bat'),buildPs=source('Windows/build-exe.ps1');
+assert(buildBat.includes('%~dp0build-exe.ps1') && buildBat.includes('exit /b %RESULT%') && buildBat.includes('--no-pause'), 'BAT uses bundled script, propagates failure and supports CI');
+assert(buildPs.includes('$stagedExe') && buildPs.includes('Move-Item -LiteralPath $stagedExe'), 'EXE is compiled separately before replacing old output');
 assert(launcher.includes('$shortcut.IconLocation = "$target,0"'), 'EXE shortcut displays embedded application icon');
 assert(launcher.includes('$shortcut.IconLocation = "$iconFile,0"'), 'legacy shortcut uses packaged icon');
 assert(fs.statSync(root+'Windows/santan.ico').size>1000,'multi-size icon is present');

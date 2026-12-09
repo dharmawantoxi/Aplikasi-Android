@@ -15,6 +15,14 @@ Windows PowerShell 5.1, .NET Framework dan internet tetap diperlukan. EXE
 belum ditandatangani; Windows dapat menampilkan peringatan. EXE tidak
 memperbarui kode web Apps Script yang sudah di-deploy secara otomatis.
 
+Cara membuat EXE sendiri:
+1. Ekstrak SELURUH ZIP ke folder tetap di Windows.
+2. Buka SIPEG-KELAPA\Windows lalu klik dua kali build.bat.
+3. Jika tertulis BERHASIL, ambil hasil dari Windows\out\SANTAN-KELAPA.exe.
+   Jika gagal, baca pesan pada jendela; EXE lama di out bukan hasil terbaru.
+Perlu Windows PowerShell 5.1 dan compiler C# .NET Framework 4.x. EXE yang
+baru dibuat tidak ditandatangani dan tidak memperbarui web app Google.
+
 Cara menggunakan paket BAT lama:
 1. Ekstrak SEMUA file ZIP ke folder tetap, misalnya Documents\SANTAN KELAPA.
 2. Klik dua kali SANTAN-KELAPA.bat.
