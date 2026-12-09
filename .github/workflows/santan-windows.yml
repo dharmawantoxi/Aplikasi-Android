@@ -37,16 +37,26 @@ jobs:
           $copy = Join-Path $parent 'SIPEG-KELAPA'
           Copy-Item -Path 'SIPEG-KELAPA' -Destination $copy -Recurse
           $batch = Join-Path $copy 'Windows\build.bat'
-          & $batch --no-pause
-          if ($LASTEXITCODE -ne 0) { throw 'build.bat failed in a path containing spaces' }
+          $ErrorActionPreference = 'Continue'
+          $buildOutput = & $batch --no-pause 2>&1
+          $buildResult = $LASTEXITCODE
+          $ErrorActionPreference = 'Stop'
+          if ($buildResult -ne 0) {
+            $detail = ($buildOutput | Out-String).Replace('%','%25').Replace("`r",'%0D').Replace("`n",'%0A')
+            Write-Host "::error::build.bat failed: $detail"
+            throw 'build.bat failed in a path containing spaces'
+          }
           $exe = Join-Path $copy 'Windows\out\SANTAN-KELAPA.exe'
           if (-not (Test-Path -LiteralPath $exe)) { throw 'build.bat did not produce the EXE' }
           $result = Start-Process -FilePath $exe -ArgumentList '--selftest' -Wait -PassThru
           if ($result.ExitCode -ne 0) { throw 'build.bat output failed self-test' }
           $before = (Get-FileHash -LiteralPath $exe -Algorithm SHA256).Hash
           Remove-Item -LiteralPath (Join-Path $copy 'setup.gs')
-          & $batch --no-pause
-          if ($LASTEXITCODE -eq 0) { throw 'build.bat should fail if a source file is missing' }
+          $ErrorActionPreference = 'Continue'
+          $failedOutput = & $batch --no-pause 2>&1
+          $failedResult = $LASTEXITCODE
+          $ErrorActionPreference = 'Stop'
+          if ($failedResult -eq 0) { throw 'build.bat should fail if a source file is missing' }
           $after = (Get-FileHash -LiteralPath $exe -Algorithm SHA256).Hash
           if ($before -ne $after) { throw 'failed build altered the previous EXE' }
       - uses: actions/upload-artifact@v4
