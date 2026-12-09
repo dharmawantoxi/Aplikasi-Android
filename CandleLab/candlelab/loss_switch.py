@@ -8,7 +8,8 @@ PATTERN = 'Balik pola saja'
 ADAPTIVE = 'Adaptif'
 REVERSE = 'Selalu BALIK dasar'
 CONDITIONAL = 'BALIK bersyarat'
-MODES = (REVERSE, CONDITIONAL, SWITCH, PATTERN, ADAPTIVE)
+AI = 'AI lokal'
+MODES = (REVERSE, AI, CONDITIONAL, SWITCH, PATTERN, ADAPTIVE)
 
 
 def reverse_base(base):
