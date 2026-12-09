@@ -23,8 +23,8 @@ def wait_for_result(rows, session, auto_click, history_region):
     """Jangan pakai antrean pencocokan: kedaluwarsa bukan hasil broker."""
     for row in reversed(rows):
         if row.session == session and row.online_click_time:
-            if row.broker_score not in (-1, 1):
-                return f'Gemini menunggu WIN/LOSS History untuk klik {row.online_click_time}.'
+            if row.broker_score not in (-1, 0, 1):
+                return f'Gemini menunggu WIN/LOSS/DRAW History untuk klik {row.online_click_time}.'
             break
     if auto_click and not history_region:
         return 'Gemini: kalibrasi Trading History sebelum klik otomatis.'
@@ -36,10 +36,10 @@ def verified_feedback(rows, provider):
     items = []
     for row in reversed(rows):
         if (row.session.rpartition(' • ')[2] != provider or row.direction not in (-1, 1)
-                or row.broker_score not in (-1, 1)):
+                or row.broker_score not in (-1, 0, 1)):
             continue
         side = 'HIGHER' if row.direction == 1 else 'LOWER'
-        outcome = 'BENAR (WIN)' if row.broker_score == 1 else 'SALAH (LOSS)'
+        outcome = {1: 'BENAR (WIN)', -1: 'SALAH (LOSS)', 0: 'SERI (DRAW)'}[row.broker_score]
         label = f'{side}: {outcome}'
         if row.online_ohlc:
             state = 'berjalan' if row.online_forming else 'tertutup'

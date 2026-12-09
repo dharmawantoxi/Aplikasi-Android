@@ -758,8 +758,8 @@ class CandleLabApp(tk.Tk):
                     self._log(INFO, f"LOSS {row.stamp} terverifikasi • sinyal berikutnya: {mode} dasar.")
             auto_learn.update(self.state.learned, row.learning_key, row.direction, score)
         row.broker_score = score
-        correct = score == 1
-        verdict = "BENAR (WIN)" if correct else "SALAH (LOSS)"
+        correct = None if score == 0 else score == 1
+        verdict = {1: "BENAR (WIN)", -1: "SALAH (LOSS)", 0: "SERI (DRAW)"}[score]
         side = "Higher" if row.direction == 1 else "Lower"
         message = f"{verdict} • {side} {row.stamp} • History"
         self._history_notice(message, correct)

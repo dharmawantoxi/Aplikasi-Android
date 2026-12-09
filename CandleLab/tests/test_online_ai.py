@@ -28,7 +28,7 @@ class OnlineTests(unittest.TestCase):
         rows = [Position('s • ' + GPT, '', 1, broker_score=1) for _ in range(5)]
         for provider, score in [(GPT, -1), (GPT, None), (GPT, 0), (GEMINI, 1)]:
             rows.append(Position('s • ' + provider, '', -1, broker_score=score))
-        self.assertEqual(verified_feedback(rows, GPT), ('HIGHER: BENAR (WIN)',)*4 + ('LOWER: SALAH (LOSS)',))
+        self.assertEqual(verified_feedback(rows, GPT), ('HIGHER: BENAR (WIN)',)*3 + ('LOWER: SALAH (LOSS)', 'LOWER: SERI (DRAW)'))
         self.assertEqual(verified_feedback(rows, GEMINI), ('LOWER: BENAR (WIN)',))
 
     def test_previous_context_is_pre_entry_and_only_sent_once_verified(self):
@@ -55,6 +55,6 @@ class OnlineTests(unittest.TestCase):
         row.online_click_time = '10:00:03'
         self.assertTrue(wait_for_result([row], 's', False, True))
         self.assertFalse(wait_for_result([row], 'new', True, True))
-        for result in (1, -1):
+        for result in (1, -1, 0):
             row.broker_score = result
             self.assertFalse(wait_for_result([row], 's', True, True))
