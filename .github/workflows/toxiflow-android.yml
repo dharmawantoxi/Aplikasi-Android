@@ -1,9 +1,7 @@
 name: ToxiFlow Android CI
 
-# Run automatically for branch pushes and pull requests; manual dispatch remains available.
+# Jalankan manual agar perubahan CandleLab tidak memicu build Android.
 on:
-  push:
-  pull_request:
   workflow_dispatch:
 
 permissions:
