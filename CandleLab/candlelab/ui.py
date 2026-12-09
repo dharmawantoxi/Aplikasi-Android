@@ -1,6 +1,7 @@
 """Antarmuka desktop CandleLab (Python/Tkinter)."""
 from __future__ import annotations
 
+from pathlib import Path
 from datetime import datetime
 import queue
 import threading
@@ -155,10 +156,7 @@ class CandleLabApp(tk.Tk):
 
     def _set_icon(self):
         try:
-            icon = tk.PhotoImage(width=32, height=32)
-            icon.put(SIDEBAR, to=(0, 0, 32, 32))
-            icon.put(GREEN_BRIGHT, to=(7, 6, 13, 25))
-            icon.put(RED, to=(19, 12, 25, 28))
+            icon = tk.PhotoImage(file=str(Path(__file__).with_name("assets") / "CandleLab.png"))
             self.iconphoto(True, icon)
             self._icon = icon
         except tk.TclError:
@@ -173,7 +171,10 @@ class CandleLabApp(tk.Tk):
 
         brand = tk.Frame(sidebar, bg=SIDEBAR)
         brand.pack(fill="x", padx=22, pady=(25, 32))
-        LogoMark(brand, 38, SIDEBAR).pack(side="left")
+        if getattr(self, "_icon", None):
+            tk.Label(brand, image=self._icon, bg=SIDEBAR, bd=0).pack(side="left")
+        else:
+            LogoMark(brand, 38, SIDEBAR).pack(side="left")
         names = tk.Frame(brand, bg=SIDEBAR)
         names.pack(side="left", padx=(10, 0))
         text(names, "CandleLab", 16, "#FFFFFF", "bold", SIDEBAR).pack(anchor="w")
