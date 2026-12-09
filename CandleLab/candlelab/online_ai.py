@@ -1,0 +1,49 @@
+"""API resmi; hanya angka OHLC visual, tanpa gambar atau identitas posisi."""
+import json
+import os
+from urllib.error import HTTPError, URLError
+from urllib.request import HTTPRedirectHandler, Request, build_opener
+from .model import CloseSignal
+
+GPT = 'GPT (OpenAI)'
+GEMINI = 'Gemini (Google)'
+ONLINE = (GPT, GEMINI)
+
+
+class NoRedirect(HTTPRedirectHandler):
+    def redirect_request(self, *args):
+        return None
+
+
+def predict(provider, bars, forming, timeout):
+    if provider not in ONLINE:
+        raise ValueError('Penyedia tidak dikenal')
+    var = 'OPENAI_API_KEY' if provider == GPT else 'GEMINI_API_KEY'
+    key = os.environ.get(var, '').strip()
+    if not key or not bars:
+        return CloseSignal(reason=f'{provider}: {var} belum diatur atau candle kosong.')
+    prompt = ('Pilih arah harga sampai akhir menit entry. Jawab tepat HIGHER atau LOWER. '
+              'Data OHLC visual berurutan dari lama ke baru. Candle terakhir '
+              + ('masih berjalan: ' if forming else 'sudah tertutup: ')
+              + json.dumps([[b.open, b.high, b.low, b.close] for b in bars[-10:]]))
+    headers = {'Content-Type': 'application/json'}
+    if provider == GPT:
+        url = 'https://api.openai.com/v1/chat/completions'
+        headers['Authorization'] = 'Bearer ' + key
+        body = {'model': 'gpt-4o-mini', 'messages': [{'role': 'user', 'content': prompt}]}
+    else:
+        url = 'https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent'
+        headers['x-goog-api-key'] = key
+        body = {'contents': [{'parts': [{'text': prompt}]}]}
+    try:
+        req = Request(url, json.dumps(body).encode(), headers)
+        with build_opener(NoRedirect()).open(req, timeout=timeout) as response:
+            data = json.load(response)
+        text = (data['choices'][0]['message']['content'] if provider == GPT else
+                ''.join(p['text'] for p in data['candidates'][0]['content']['parts'] if not p.get('thought')))
+        direction = {'HIGHER': 1, 'LOWER': -1}[text.strip().upper()]
+        return CloseSignal(direction, f'Tebakan {provider}')
+    except HTTPError as exc:
+        return CloseSignal(reason=f'{provider}: HTTP {exc.code}; periksa kunci, model dan kuota.')
+    except (URLError, OSError, ValueError, KeyError, IndexError, TypeError, AttributeError):
+        return CloseSignal(reason=f'{provider}: jaringan atau jawaban tidak valid; tanpa klik.')

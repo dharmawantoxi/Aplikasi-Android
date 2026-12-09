@@ -3,6 +3,8 @@ from __future__ import annotations
 
 from datetime import datetime
 import queue
+import threading
+from . import online_ai
 import time
 import tkinter as tk
 from tkinter import filedialog, messagebox, ttk
@@ -1273,7 +1275,7 @@ class CandleLabApp(tk.Tk):
         self.panel_auto_pattern = not overlay
         self.conditional_reverse = ConditionalReverse()
         self.loss_switch = LossSwitch()
-        self.live_strategy = self.state.direction_mode if self.state.direction_mode in (SWITCH, PATTERN, REVERSE, CONDITIONAL, AI) else LIVE_STRATEGY
+        self.live_strategy = self.state.direction_mode if self.state.direction_mode in (SWITCH, PATTERN, REVERSE, CONDITIONAL, AI, *online_ai.ONLINE) else LIVE_STRATEGY
         self._benchmark_direction = DOJI
         self.position_session = datetime.now().isoformat(sep=" ", timespec="seconds") + " • " + self.live_strategy
         self.minute_gate = MinuteGate(self.state.entry_seconds)
@@ -1601,7 +1603,7 @@ class CandleLabApp(tk.Tk):
             bool(self.exclude_forming_var.get()),
         )
 
-    def _advance_round(self, candles):
+    def _advance_round(self, candles, online_prediction=None):
         """Kunci atau nilai satu putaran tebak otomatis."""
         history = list(candles[:-1]) if candles else []
         exclude = self.exclude_forming_var.get()
@@ -1628,7 +1630,9 @@ class CandleLabApp(tk.Tk):
         self._ai_features = local_ai.features(inputs, base)
         ai = local_ai.predict(self._ai_features, self.state.positions, base)
         self._ai_direction = ai.predicted_direction
-        if self.live_strategy == AI:
+        if self.live_strategy in online_ai.ONLINE:
+            prediction = online_prediction or CloseSignal(reason="Menunggu jawaban AI online.")
+        elif self.live_strategy == AI:
             prediction = ai
         elif self.live_strategy == CONDITIONAL:
             prediction = conditional
@@ -1700,30 +1704,10 @@ class CandleLabApp(tk.Tk):
                 self.rounds.reset()
             self.live_sequence = sequence[:-1]
             self.clock.mark_new_candle(time.monotonic())
-            self._advance_round(result.candles)
-            arah = {1: "Higher", -1: "Lower"}.get(self.locked_prediction.predicted_direction)
-            detail = arah or self.locked_prediction.reason
-            if arah:
-                detail += " • " + self.locked_prediction.reason
-            self._log(INFO, f"Aba-aba 1m • {datetime.fromtimestamp(captured):%H:%M:%S}"
-                            f" • {detail} • {'posisi batang' if self.minute_gate.used_geometry else 'urutan warna'}")
-            if arah:
-                self.state.positions.append(Position(self.position_session,
-                    datetime.fromtimestamp(captured).strftime("%H:%M:%S"), self.locked_prediction.predicted_direction,
-                    learning_key=self._learning_key, base_direction=self._base_direction,
-                    pattern_direction=self._pattern_direction, proposed_direction=self._proposed_direction,
-                    adaptive_direction=self._adaptive_direction, signal_family=self._signal_family,
-                    conditional_direction=self._conditional_direction, ai_features=self._ai_features,
-                    ai_direction=self._ai_direction))
-                del self.state.positions[:-LIVE_ROUNDS_KEPT]
-            if self.auto_click_enabled and arah:
-                try:
-                    if self._maybe_auto_click(self.locked_prediction.predicted_direction) and self.state.history_region:
-                        self.history_pending.append(PendingClick.at_click(*self._last_direction_click, self.state.positions[-1]))
-                except (OSError, RuntimeError, ValueError) as exc:
-                    self._click_problem(str(exc))
-            if arah:
-                self._save_quietly()
+            if self.live_strategy in online_ai.ONLINE:
+                self._request_online(result.candles, captured)
+            else:
+                self._finish_signal(result.candles, captured)
         if self._round_status and self._round_status != previous_status:
             # Hasil putaran lebih penting daripada statistik deteksi, tetapi
             # hanya ditampilkan sekali agar status tidak berkedip.
@@ -1741,6 +1725,64 @@ class CandleLabApp(tk.Tk):
         self._refresh_live_panels(redraw_chart=True, redraw_model=changed)
         self._refresh_live_hud()
         self._refresh_overlay()
+
+    def _request_online(self, candles, captured):
+        gate = self.minute_gate
+        deadline = (int(captured // 60) * 60) + gate.entry_seconds
+        provider = self.live_strategy
+        bars = tuple(candles)
+        forming = not self.exclude_forming_var.get()
+        result = queue.Queue(maxsize=1)
+        remaining = deadline - time.time()
+        self.locked_prediction = CloseSignal(reason=f'Menunggu {provider}.')
+
+        def work():
+            result.put(online_ai.predict(provider, bars if forming else bars[:-1], forming, remaining))
+
+        def poll():
+            if not self.live_active or self.minute_gate is not gate or not gate.has_current_signal(captured):
+                return
+            if time.time() > deadline:
+                answer = CloseSignal(reason=f'{provider}: jendela entry lewat; tanpa klik.')
+            elif result.empty():
+                self.after(50, poll)
+                return
+            else:
+                answer = result.get_nowait()
+            self._finish_signal(bars, captured, answer)
+            self._refresh_live_panels(redraw_chart=False)
+            self._refresh_live_hud()
+            self._refresh_overlay()
+
+        if remaining > 0:
+            threading.Thread(target=work, daemon=True).start()
+        poll()
+
+    def _finish_signal(self, candles, captured, online_prediction=None):
+        self._advance_round(candles, online_prediction)
+        arah = {1: "Higher", -1: "Lower"}.get(self.locked_prediction.predicted_direction)
+        detail = arah or self.locked_prediction.reason
+        if arah:
+            detail += " • " + self.locked_prediction.reason
+        self._log(INFO, f"Aba-aba 1m • {datetime.fromtimestamp(captured):%H:%M:%S}"
+                        f" • {detail} • {'posisi batang' if self.minute_gate.used_geometry else 'urutan warna'}")
+        if arah:
+            self.state.positions.append(Position(self.position_session,
+                datetime.fromtimestamp(captured).strftime("%H:%M:%S"), self.locked_prediction.predicted_direction,
+                learning_key=self._learning_key, base_direction=self._base_direction,
+                pattern_direction=self._pattern_direction, proposed_direction=self._proposed_direction,
+                adaptive_direction=self._adaptive_direction, signal_family=self._signal_family,
+                conditional_direction=self._conditional_direction, ai_features=self._ai_features,
+                ai_direction=self._ai_direction))
+            del self.state.positions[:-LIVE_ROUNDS_KEPT]
+        if self.auto_click_enabled and arah:
+            try:
+                if self._maybe_auto_click(self.locked_prediction.predicted_direction) and self.state.history_region:
+                    self.history_pending.append(PendingClick.at_click(*self._last_direction_click, self.state.positions[-1]))
+            except (OSError, RuntimeError, ValueError) as exc:
+                self._click_problem(str(exc))
+        if arah:
+            self._save_quietly()
 
     def _refresh_live_panels(self, redraw_chart=True, redraw_model=True):
         if self.current_page != "prediction":

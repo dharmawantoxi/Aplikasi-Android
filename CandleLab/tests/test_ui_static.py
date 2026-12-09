@@ -65,5 +65,6 @@ class OverlayModeSafetyTests(unittest.TestCase):
 
     def test_click_dispatched_only_from_new_signal(self):
         self.assertNotIn("_maybe_auto_click", self._method_source("_refresh_overlay"))
-        self.assertIn("self._maybe_auto_click", self._method_source("_process_live_result"))
+        self.assertIn("self._finish_signal", self._method_source("_process_live_result"))
+        self.assertIn("self._maybe_auto_click", self._method_source("_finish_signal"))
         self.assertIn("self.auto_click_enabled = False", self._method_source("stop_live_monitor"))
