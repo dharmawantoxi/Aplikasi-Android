@@ -28,7 +28,7 @@ with tempfile.TemporaryDirectory() as directory:
     app = CandleLabApp()
     try:
         app.geometry("1180x800")
-        for page in ("prediction", "data", "experiments", "guide"):
+        for page in ("prediction", "data", "journal", "guide"):
             app.show_page(page)
             app.update_idletasks()
             app.update()
@@ -36,7 +36,7 @@ with tempfile.TemporaryDirectory() as directory:
         assert prediction.available
         app.lock_prediction()
         assert app.state.pending is not None
-        app.show_page("experiments")
+        app.show_page("journal")
         app.update()
 
         # Render preview visi sungguhan, lalu tutup otomatis agar test tidak block.
