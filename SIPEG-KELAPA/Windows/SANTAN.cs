@@ -20,14 +20,20 @@ internal static class SantanLauncher
     [STAThread]
     private static int Main(string[] args)
     {
-        bool test = args.Length == 1 && args[0] == "--selftest";
+        bool windowTest = args.Length == 1 && args[0] == "--selftest-window";
+        bool test = windowTest || (args.Length == 1 && args[0] == "--selftest");
         try
         {
-            if (test) return RunLauncher("-SelfTest", true);
+            if (test)
+            {
+                if (!ShouldCloseLauncher(10) || ShouldCloseLauncher(0) || ShouldCloseLauncher(1)) return 1;
+                if (windowTest) return TestWindowLifecycle();
+                return RunLauncher("-SelfTest", true);
+            }
             if (args.Length != 0) throw new ArgumentException("Argumen tidak dikenal.");
             Application.EnableVisualStyles();
             Application.SetCompatibleTextRenderingDefault(false);
-            Application.Run(CreateWindow());
+            Application.Run(CreateWindow(delegate(bool configure) { return RunLauncher(configure ? "-Configure" : "", false); }));
             return 0;
         }
         catch (Exception ex)
@@ -39,7 +45,7 @@ internal static class SantanLauncher
         }
     }
 
-    private static Form CreateWindow()
+    private static Form CreateWindow(Func<bool, int> launchChild)
     {
         Form form = new Form();
         form.Text = Title;
@@ -62,10 +68,12 @@ internal static class SantanLauncher
         description.Size = new Size(425, 56);
         form.Controls.Add(description);
         Button open = new Button();
+        open.Name = "open";
         open.Text = "Buka Aplikasi";
         open.Location = new Point(25, 145);
         open.Size = new Size(190, 44);
         Button settings = new Button();
+        settings.Name = "settings";
         settings.Text = "Pengaturan dan Panduan";
         settings.Location = new Point(230, 145);
         settings.Size = new Size(220, 44);
@@ -79,14 +87,47 @@ internal static class SantanLauncher
         form.AcceptButton = open;
         EventHandler launch = delegate(object sender, EventArgs e) {
             open.Enabled = false; settings.Enabled = false;
-            try { RunLauncher(sender == settings ? "-Configure" : "", false); }
+            try {
+                int result = launchChild(sender == settings);
+                if (ShouldCloseLauncher(result)) form.Close();
+            }
             catch (Exception ex) { MessageBox.Show("Tidak dapat membuka peluncur: " + ex.Message, Title, MessageBoxButtons.OK, MessageBoxIcon.Error); }
-            finally { open.Enabled = true; settings.Enabled = true; }
+            finally { if (!form.IsDisposed) { open.Enabled = true; settings.Enabled = true; } }
         };
         open.Click += launch;
         settings.Click += launch;
         return form;
     }
+
+    // Windows CI exercises the real form buttons with a stub child process;
+    // no browser, Google account or stored configuration is opened or modified.
+    private static int TestWindowLifecycle()
+    {
+        Application.EnableVisualStyles();
+        foreach (bool configure in new bool[] { false, true })
+        {
+            foreach (int response in new int[] { 0, 10 })
+            {
+                bool? called = null;
+                using (Form form = CreateWindow(delegate(bool settings) { called = settings; return response; }))
+                {
+                    form.Show();
+                    Application.DoEvents();
+                    string buttonName = configure ? "settings" : "open";
+                    Button button = (Button)form.Controls[buttonName];
+                    if (button == null) return 1;
+                    button.PerformClick();
+                    Application.DoEvents();
+                    if (called != configure || form.IsDisposed != ShouldCloseLauncher(response)) return 1;
+                }
+            }
+        }
+        return 0;
+    }
+
+    // Close only when the child reports a successful dispatch. Cancel and
+    // failures leave the dashboard available; other Chrome windows are untouched.
+    private static bool ShouldCloseLauncher(int exitCode) { return exitCode == 10; }
 
     private static int RunLauncher(string mode, bool test)
     {
@@ -117,7 +158,7 @@ internal static class SantanLauncher
             if (!File.Exists(shell)) throw new FileNotFoundException("Windows PowerShell tidak ditemukan.");
             ProcessStartInfo info = new ProcessStartInfo();
             info.FileName = shell;
-            info.Arguments = "-NoLogo -NoProfile -STA -ExecutionPolicy Bypass -File \"" + Path.Combine(root, "Windows\\launcher.ps1") + "\" " + mode;
+            info.Arguments = "-NoLogo -NoProfile -STA -ExecutionPolicy Bypass -File \"" + Path.Combine(root, "Windows\\launcher.ps1") + "\" " + mode + (test ? "" : " -ReportLaunch");
             info.UseShellExecute = false;
             info.CreateNoWindow = true;
             info.EnvironmentVariables["SANTAN_EXE_PATH"] = Application.ExecutablePath;
@@ -125,7 +166,7 @@ internal static class SantanLauncher
             {
                 if (process == null) throw new InvalidOperationException("Windows PowerShell gagal dimulai.");
                 process.WaitForExit();
-                if (process.ExitCode != 0 && !test) throw new InvalidOperationException("Peluncur berhenti dengan kode " + process.ExitCode + ".");
+                if (process.ExitCode != 0 && !test && !ShouldCloseLauncher(process.ExitCode)) throw new InvalidOperationException("Peluncur berhenti dengan kode " + process.ExitCode + ".");
                 return process.ExitCode;
             }
         }

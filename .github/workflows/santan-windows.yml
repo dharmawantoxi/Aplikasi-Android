@@ -10,7 +10,7 @@ on:
       - '.github/workflows/santan-windows.yml'
   workflow_dispatch:
 permissions:
-  contents: read
+  contents: write
 jobs:
   launcher:
     runs-on: windows-latest
@@ -29,6 +29,8 @@ jobs:
           $exe = Join-Path $env:RUNNER_TEMP 'santan-exe\SANTAN-KELAPA.exe'
           $result = Start-Process -FilePath $exe -ArgumentList '--selftest' -Wait -PassThru
           if ($result.ExitCode -ne 0) { throw "EXE self-test failed: $($result.ExitCode)" }
+          $window = Start-Process -FilePath $exe -ArgumentList '--selftest-window' -Wait -PassThru
+          if ($window.ExitCode -ne 0) { throw "Launcher window lifecycle test failed: $($window.ExitCode)" }
       - name: Test build.bat with spaces and a failed build
         shell: powershell
         run: |
@@ -67,3 +69,16 @@ jobs:
           path: ${{ runner.temp }}/santan-exe/SANTAN-KELAPA.exe
           if-no-files-found: error
           retention-days: 14
+      # One-time build deliverable on this work branch only.
+      - name: Save requested EXE on this work branch
+        if: github.event_name == 'push' && github.ref == 'refs/heads/arena/45c3f270-aplikasi-android'
+        shell: powershell
+        run: |
+          Copy-Item (Join-Path $env:RUNNER_TEMP 'santan-exe\SANTAN-KELAPA.exe') 'SANTAN-KELAPA.exe'
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add SANTAN-KELAPA.exe
+          git commit -m 'Refresh EXE with launcher lifecycle fix'
+          if ($LASTEXITCODE -ne 0) { throw 'Could not commit EXE' }
+          git push origin HEAD:refs/heads/arena/45c3f270-aplikasi-android
+          if ($LASTEXITCODE -ne 0) { throw 'Could not push EXE' }
