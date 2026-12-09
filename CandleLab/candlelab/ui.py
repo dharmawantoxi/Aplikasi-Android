@@ -1444,7 +1444,10 @@ class CandleLabApp(tk.Tk):
         if self.capture_waiting and self.live_monitor is not None:
             blocked = self._capture_obstructed()
             if blocked and not self.capture_blocked:
+                previous_signal = self.minute_gate.signal
                 self.minute_gate = MinuteGate(self.state.entry_seconds)
+                if self.live_strategy == online_ai.GEMINI:
+                    self.minute_gate.signal = previous_signal
                 self.locked_prediction = None
                 self.minute_gate.reason = f"Geser panel ke luar area {blocked}."
                 self._refresh_live_hud()
@@ -1696,7 +1699,14 @@ class CandleLabApp(tk.Tk):
         sequence = result.sequence
         captured = event.captured
         previous = self.minute_gate.signal
-        changed = self.minute_gate.observe(captured, sequence[:-1], bar_trace(result.detections)) if captured else False
+        direct = self.live_strategy == online_ai.GEMINI
+        changed = False
+        if captured:
+            if direct:
+                count = len(result.candles) - int(bool(self.exclude_forming_var.get()))
+                changed = self.minute_gate.observe_clock(captured, count)
+            else:
+                changed = self.minute_gate.observe(captured, sequence[:-1], bar_trace(result.detections))
         if captured and captured % 60 <= self.minute_gate.entry_seconds and not changed and not self.minute_gate.has_current_signal(captured):
             key = (int(captured // 60), self.minute_gate.reason)
             if getattr(self, "_last_wait_log", None) != key:
@@ -1706,7 +1716,7 @@ class CandleLabApp(tk.Tk):
         previous_status = self._round_status or ""
         if changed:
             if (self.minute_gate.signal != previous + 1
-                    or self.live_sequence[-8:] != self.minute_gate.base[1]):
+                    or (not direct and self.live_sequence[-8:] != self.minute_gate.base[1])):
                 self.rounds.reset()
             self.live_sequence = sequence[:-1]
             self.clock.mark_new_candle(time.monotonic())
@@ -1775,8 +1785,10 @@ class CandleLabApp(tk.Tk):
         detail = arah or self.locked_prediction.reason
         if arah:
             detail += " • " + self.locked_prediction.reason
+        source = ('OHLC langsung • menit lokal' if self.live_strategy == online_ai.GEMINI else
+                  'posisi batang' if self.minute_gate.used_geometry else 'urutan warna')
         self._log(INFO, f"Aba-aba 1m • {datetime.fromtimestamp(captured):%H:%M:%S}"
-                        f" • {detail} • {'posisi batang' if self.minute_gate.used_geometry else 'urutan warna'}")
+                        f" • {detail} • {source}")
         if arah:
             self.state.positions.append(Position(self.position_session,
                 datetime.fromtimestamp(captured).strftime("%H:%M:%S"), self.locked_prediction.predicted_direction,

@@ -89,3 +89,12 @@ class MinuteTests(unittest.TestCase):
                 self.assertEqual(gate.observe(60 + delay, 'HMMH'), expected)
                 self.assertEqual(gate.can_enter(60 + delay, 99, -1), expected)
                 self.assertFalse(gate.can_enter(60 + limit + 0.1, 99, -1))
+
+class DirectClockTests(unittest.TestCase):
+    def test_no_reference_but_window_and_deduplication_remain(self):
+        gate = MinuteGate(10)
+        self.assertFalse(gate.observe_clock(61, 0))
+        self.assertTrue(gate.observe_clock(62, 2))
+        self.assertFalse(gate.observe_clock(63, 5))
+        self.assertFalse(gate.observe_clock(132, 6))
+        self.assertTrue(gate.observe_clock(181, 3))
