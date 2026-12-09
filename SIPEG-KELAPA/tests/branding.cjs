@@ -23,6 +23,14 @@ assert.equal(Buffer.from(icon[1],'base64').subarray(0,8).toString('hex'),'89504e
 assert(html.includes('class="logo brand-mark"') && html.includes('class="brand-mark sidebar-mark"'),'same image shown on login and in menu');
 assert(!html.includes('bi-bank2'),'old bank icons replaced');
 assert(html.includes('laporan-santan.pdf')&&html.includes('laporan-santan.xlsx')&&html.includes('laporan-santan.csv'));
+// Apps Script ignores favicon tags in the iframe: doGet must configure the
+// host page, while a favicon failure must never prevent the app from opening.
+let favicon='',broken=false, calls=[];
+const out={setTitle(v){calls.push(['title',v]);return this},addMetaTag(k,v){calls.push(['meta',k,v]);return this},setFaviconUrl(v){favicon=v;if(broken)throw Error('rejected');return this}};
+ctx.HtmlService={createTemplateFromFile(name){assert.equal(name,'index');return {evaluate(){return out}}}};
+assert.equal(ctx.doGet({}),out);assert.equal(favicon,'https://raw.githubusercontent.com/dharmawantoxi/Aplikasi-Android/f485ec8f6f0c999ac2e9df36f221cbe7fbecc4f1/SIPEG-KELAPA/Windows/santan-icon.png');
+assert(calls.some(x=>x[0]==='title'&&x[1]==='SANTAN KELAPA'));assert(calls.some(x=>x[0]==='meta'&&x[1]==='viewport'));
+broken=true;assert.equal(ctx.doGet({}),out,'invalid favicon never blocks the web app');
 const setup=fs.readFileSync('SIPEG-KELAPA/setup.gs','utf8');assert(setup.includes("createMenu('SANTAN KELAPA')"));
 const ps=fs.readFileSync('SIPEG-KELAPA/Windows/launcher.ps1','utf8');assert(ps.includes("Join-Path $env:LOCALAPPDATA 'SIPEG-KELAPA'"),'reuse old Windows URL configuration');
 assert(ps.includes("'SANTAN KELAPA.lnk'"));assert(ps.includes("'SIPEG-KELAPA.bat'"),'legacy launch file remains supported');
