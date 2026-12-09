@@ -18,6 +18,10 @@ const old={app:'SIPEG KELAPA',sheets:{}};for(const [name,cols] of Object.entries
 assert(ctx.validateRestoreDump_(old).includes('PEGAWAI'));
 const html=fs.readFileSync('SIPEG-KELAPA/index.html','utf8');
 assert(html.includes('<title>SANTAN KELAPA</title>'));assert(html.includes('Sistem Administrasi dan Notifikasi Tata Kelola Kepegawaian Kelapa'));
+const icon=html.match(/\.brand-mark\{[^}]*background-image:url\(data:image\/png;base64,([A-Za-z0-9+/=]+)\)/);assert(icon,'brand icon embedded locally in HTML');
+assert.equal(Buffer.from(icon[1],'base64').subarray(0,8).toString('hex'),'89504e470d0a1a0a');
+assert(html.includes('class="logo brand-mark"') && html.includes('class="brand-mark sidebar-mark"'),'same image shown on login and in menu');
+assert(!html.includes('bi-bank2'),'old bank icons replaced');
 assert(html.includes('laporan-santan.pdf')&&html.includes('laporan-santan.xlsx')&&html.includes('laporan-santan.csv'));
 const setup=fs.readFileSync('SIPEG-KELAPA/setup.gs','utf8');assert(setup.includes("createMenu('SANTAN KELAPA')"));
 const ps=fs.readFileSync('SIPEG-KELAPA/Windows/launcher.ps1','utf8');assert(ps.includes("Join-Path $env:LOCALAPPDATA 'SIPEG-KELAPA'"),'reuse old Windows URL configuration');

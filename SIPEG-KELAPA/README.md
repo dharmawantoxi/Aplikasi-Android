@@ -56,6 +56,8 @@ Simpan cadangan spreadsheet dan salinan kode proyek terlebih dahulu. Perubahan n
 3. Ganti isi file HTML `index` dengan `index.html` dari paket baru. Di pengaturan proyek, aktifkan tampilan manifest `appsscript.json`, ganti isinya dengan manifest paket baru dan simpan. Manifest ini menambahkan izin pengiriman email; akun pemilik perlu menyetujui ulang izin Google. Jangan menghapus sheet, folder Drive, atau membuat ulang akun untuk pembaruan ini.
 4. Pilih **Deploy → Manage deployments**, edit deployment web app yang sedang dipakai, pilih **New version**, lalu **Deploy**. Buka ulang URL `/exec` yang sama dan muat ulang jendela aplikasi. Memperbarui ZIP Windows saja tidak memperbarui kode yang sudah terpasang di Google.
 
+Ikon SANTAN juga ditampilkan pada halaman masuk dan menu web. Ikon disertakan langsung dalam `index.html`, tanpa URL gambar eksternal. Setelah mengganti `index`, buat versi deployment baru agar terlihat; ikon tab atau taskbar jendela web tetap bergantung pada Google Apps Script dan browser.
+
 ## Menyalin URL untuk HP
 
 Di aplikasi setelah masuk, pilih **URL Web app / HP**, kemudian **Salin URL**. Jika browser memblokir clipboard, pilih dan salin teks secara manual. URL yang ditampilkan diberikan oleh Google Apps Script; apabila proyek memiliki lebih dari satu deployment, pastikan URL tersebut cocok dengan deployment yang digunakan. URL tidak menyertakan parameter pemilihan akun Google `authuser`.
