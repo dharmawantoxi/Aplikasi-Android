@@ -15,6 +15,12 @@ Windows PowerShell 5.1, .NET Framework dan internet tetap diperlukan. EXE
 belum ditandatangani; Windows dapat menampilkan peringatan. EXE tidak
 memperbarui kode web Apps Script yang sudah di-deploy secara otomatis.
 
+Setelah perintah membuka aplikasi berhasil dikirim, jendela peluncur menutup
+sendiri agar tidak ada dua jendela SANTAN yang menetap di taskbar. Jika ingin
+mengubah pengaturan, buka EXE lagi dan pilih Pengaturan dan Panduan. Jendela
+Chrome dan tab lain tidak ditutup. Membuka EXE lagi dapat membuka jendela baru;
+Chrome tetap diperlukan dan pengiriman perintah belum menjamin halaman terbuka.
+
 Cara membuat EXE sendiri:
 1. Ekstrak SELURUH ZIP ke folder tetap di Windows.
 2. Buka SIPEG-KELAPA\Windows lalu klik dua kali build.bat.

@@ -26,7 +26,7 @@ assert(!openFunction.includes('msedge.exe') && !openFunction.includes('--user-da
 assert(launcher.includes('App Paths\\chrome.exe') && launcher.includes('Google\\Chrome\\Application\\chrome.exe'), 'detect standard and registered Chrome locations');
 const fallback=launcher.split('function Open-SipegInBrowser([string]$Url) {')[1].split('\n}')[0];
 assert(fallback.includes('Test-SipegUrl $Url') && fallback.includes('Start-Process -FilePath ($Url.Trim())'), 'fallback still validates URL and uses default browser');
-assert(launcher.includes('Buka sementara di browser bawaan?') && launcher.includes("[System.Windows.Forms.DialogResult]::Yes) { Open-SipegInBrowser $url }"), 'fallback requires explicit consent');
+assert(launcher.includes('Buka sementara di browser bawaan?') && launcher.includes("[System.Windows.Forms.DialogResult]::Yes) { Open-SipegInBrowser $url; $launched = $true }"), 'fallback requires explicit consent');
 assert(launcher.includes("'^\\?authuser=(0|[1-9][0-9]?)$'"),'only a numeric authuser selector is accepted');
 assert(launcher.includes('exec?authuser=1&next=evil') && launcher.includes('Valid = $false'),'self-test rejects additional query parameters');
 assert(launcher.includes('function Start-Process { [CmdletBinding()] param([string]$FilePath, [string[]]$ArgumentList)'),'PowerShell self-test mocks browser dispatch');
@@ -37,6 +37,9 @@ const exeSource=source('Windows/SANTAN.cs');
 assert(exeSource.includes('Buka Aplikasi') && exeSource.includes('Pengaturan dan Panduan'), 'single executable exposes both actions');
 assert(exeSource.includes('Guid.NewGuid()') && exeSource.includes('Directory.Delete(root, true)'), 'embedded files use temporary run-specific storage');
 assert(exeSource.includes('SANTAN_EXE_PATH') && exeSource.includes('--selftest'), 'EXE passes its own path and supports a self-test');
+assert(exeSource.includes('if (ShouldCloseLauncher(result)) form.Close()') && exeSource.includes('return exitCode == 10'), 'launcher closes only after a confirmed dispatch');
+assert(exeSource.includes('!form.IsDisposed') && exeSource.includes(' -ReportLaunch'), 'cancel or failure keeps the launcher available');
+assert(launcher.includes('Get-LaunchResult $launched ([bool]$ReportLaunch)') && launcher.includes('Open-Sipeg $url; $launched = $true'), 'report only successful dispatch while preserving old BAT behavior');
 assert(exeSource.includes('Icon.ExtractAssociatedIcon(Application.ExecutablePath)'), 'launcher window uses the application icon');
 assert(source('Windows/build-exe.ps1').includes('/win32icon:$icon'), 'EXE embeds the icon');
 const buildBat=source('Windows/build.bat'),buildPs=source('Windows/build-exe.ps1');

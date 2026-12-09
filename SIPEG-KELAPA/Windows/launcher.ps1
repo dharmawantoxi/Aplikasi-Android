@@ -1,6 +1,7 @@
 param(
     [switch]$Configure,
-    [switch]$SelfTest
+    [switch]$SelfTest,
+    [switch]$ReportLaunch
 )
 
 Set-StrictMode -Version Latest
@@ -70,6 +71,13 @@ function Open-SipegInBrowser([string]$Url) {
     Start-Process -FilePath ($Url.Trim()) -ErrorAction Stop | Out-Null
 }
 
+# Code 10 is only returned to the EXE when an opening request was dispatched.
+# Old BAT callers continue to receive the conventional successful exit code 0.
+function Get-LaunchResult([bool]$Launched, [bool]$Report) {
+    if ($Launched -and $Report) { return 10 }
+    return 0
+}
+
 if ($SelfTest) {
     $cases = @(
         @{ Url = 'https://script.google.com/macros/s/AKfycb-123_ABC/exec'; Valid = $true },
@@ -110,7 +118,15 @@ if ($SelfTest) {
     if (-not $blocked -or $script:SelfTestFile) { throw 'Tes Chrome tidak ditemukan gagal.' }
     Open-SipegInBrowser 'https://script.google.com/macros/s/abc/exec'
     if ($script:SelfTestFile -cne 'https://script.google.com/macros/s/abc/exec') { throw 'Tes browser cadangan gagal.' }
-    Write-Output 'Tes validasi URL, peluncuran jendela aplikasi dan berkas bawaan berhasil.'
+    foreach ($case in @(
+        @{ Launched = $true; Report = $true; Code = 10 },
+        @{ Launched = $false; Report = $true; Code = 0 },
+        @{ Launched = $true; Report = $false; Code = 0 },
+        @{ Launched = $false; Report = $false; Code = 0 }
+    )) {
+        if ((Get-LaunchResult $case.Launched $case.Report) -ne $case.Code) { throw 'Tes status peluncuran gagal.' }
+    }
+    Write-Output 'Tes validasi URL, status peluncuran dan berkas bawaan berhasil.'
     exit 0
 }
 
@@ -431,19 +447,21 @@ function Show-Setup([string]$CurrentUrl) {
     return ''
 }
 
+$launched = $false
 try {
     $url = Get-SavedUrl
     if ($Configure -or -not $url) { $url = Show-Setup $url }
     if ($url) {
-        try { Open-Sipeg $url }
+        try { Open-Sipeg $url; $launched = $true }
         catch {
             $reason = $_.Exception.Message
             $answer = [System.Windows.Forms.MessageBox]::Show("Jendela aplikasi tidak dapat dimulai: $reason`r`n`r`nBuka sementara di browser bawaan?", $caption, 'YesNo', 'Warning')
-            if ($answer -eq [System.Windows.Forms.DialogResult]::Yes) { Open-SipegInBrowser $url }
-            else { exit 1 }
+            if ($answer -eq [System.Windows.Forms.DialogResult]::Yes) { Open-SipegInBrowser $url; $launched = $true }
+            elseif (-not $ReportLaunch) { exit 1 }
         }
     }
 } catch {
     Show-Message "Tidak dapat membuka SANTAN KELAPA: $($_.Exception.Message)" 'Error'
     exit 1
 }
+exit (Get-LaunchResult $launched ([bool]$ReportLaunch))

@@ -29,6 +29,8 @@ jobs:
           $exe = Join-Path $env:RUNNER_TEMP 'santan-exe\SANTAN-KELAPA.exe'
           $result = Start-Process -FilePath $exe -ArgumentList '--selftest' -Wait -PassThru
           if ($result.ExitCode -ne 0) { throw "EXE self-test failed: $($result.ExitCode)" }
+          $window = Start-Process -FilePath $exe -ArgumentList '--selftest-window' -Wait -PassThru
+          if ($window.ExitCode -ne 0) { throw "Launcher window lifecycle test failed: $($window.ExitCode)" }
       - name: Test build.bat with spaces and a failed build
         shell: powershell
         run: |
