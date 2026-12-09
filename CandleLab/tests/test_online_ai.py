@@ -45,3 +45,16 @@ class OnlineTests(unittest.TestCase):
         self.assertIn("Chart dibaca 12:01:03, klik 12:01:12", example)
         self.assertIn(json.dumps(row.online_ohlc), example)
         self.assertIn('berjalan, jeda data-ke-klik 9.2 detik → HIGHER: SALAH (LOSS)', example)
+
+    def test_wait_for_actual_verified_click_in_current_session(self):
+        from candlelab.online_ai import wait_for_result
+        from candlelab.positions import Position
+        row = Position('s', '', -1)
+        self.assertFalse(wait_for_result([row], 's', False, None))
+        self.assertTrue(wait_for_result([row], 's', True, None))
+        row.online_click_time = '10:00:03'
+        self.assertTrue(wait_for_result([row], 's', False, True))
+        self.assertFalse(wait_for_result([row], 'new', True, True))
+        for result in (1, -1):
+            row.broker_score = result
+            self.assertFalse(wait_for_result([row], 's', True, True))

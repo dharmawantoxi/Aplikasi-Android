@@ -19,6 +19,18 @@ def snapshot(bars):
     return tuple((b.open, b.high, b.low, b.close) for b in bars[-10:])
 
 
+def wait_for_result(rows, session, auto_click, history_region):
+    """Jangan pakai antrean pencocokan: kedaluwarsa bukan hasil broker."""
+    for row in reversed(rows):
+        if row.session == session and row.online_click_time:
+            if row.broker_score not in (-1, 1):
+                return f'Gemini menunggu WIN/LOSS History untuk klik {row.online_click_time}.'
+            break
+    if auto_click and not history_region:
+        return 'Gemini: kalibrasi Trading History sebelum klik otomatis.'
+    return ''
+
+
 def verified_feedback(rows, provider):
     """Bekukan hasil milik penyedia ini saja; tanpa nominal atau ID sesi."""
     items = []

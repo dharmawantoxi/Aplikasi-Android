@@ -1704,7 +1704,12 @@ class CandleLabApp(tk.Tk):
         if captured:
             if direct:
                 count = len(result.candles) - int(bool(self.exclude_forming_var.get()))
-                changed = self.minute_gate.observe_clock(captured, count)
+                wait = online_ai.wait_for_result(self.state.positions, self.position_session,
+                                                 self.auto_click_enabled, self.state.history_region)
+                if wait:
+                    self.minute_gate.reason = wait
+                else:
+                    changed = self.minute_gate.observe_clock(captured, count)
             else:
                 changed = self.minute_gate.observe(captured, sequence[:-1], bar_trace(result.detections))
         if captured and captured % 60 <= self.minute_gate.entry_seconds and not changed and not self.minute_gate.has_current_signal(captured):
@@ -1799,6 +1804,10 @@ class CandleLabApp(tk.Tk):
                 ai_direction=self._ai_direction, online_ohlc=context, online_forming=forming))
             del self.state.positions[:-LIVE_ROUNDS_KEPT]
         if self.auto_click_enabled and arah:
+            if self.live_strategy == online_ai.GEMINI and not self.state.history_region:
+                self._click_problem('Gemini: kalibrasi Trading History sebelum klik otomatis.')
+                self._save_quietly()
+                return
             try:
                 if self._maybe_auto_click(self.locked_prediction.predicted_direction):
                     row = self.state.positions[-1]
