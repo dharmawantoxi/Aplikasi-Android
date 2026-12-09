@@ -1741,7 +1741,8 @@ class CandleLabApp(tk.Tk):
         feedback = online_ai.verified_feedback(self.state.positions, provider)
 
         def work():
-            result.put(online_ai.predict(provider, inputs, forming, remaining, feedback))
+            result.put(online_ai.predict(provider, inputs, forming, remaining, feedback,
+                                         datetime.fromtimestamp(captured).strftime("%H:%M:%S")))
 
         def poll():
             if not self.live_active or self.minute_gate is not gate or not gate.has_current_signal(captured):
@@ -1784,6 +1785,8 @@ class CandleLabApp(tk.Tk):
                 if self._maybe_auto_click(self.locked_prediction.predicted_direction):
                     row = self.state.positions[-1]
                     if context:
+                        if self.live_strategy == online_ai.GEMINI:
+                            row.online_click_time = datetime.fromtimestamp(self._last_direction_click[0]).strftime("%H:%M:%S")
                         row.click_delay_seconds = round(self._last_direction_click[0] - captured, 2)
                         self._log(INFO, f'{self.live_strategy} • jeda data-ke-klik {row.click_delay_seconds:.2f} detik.')
                     if self.state.history_region:

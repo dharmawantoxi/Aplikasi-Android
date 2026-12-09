@@ -13,9 +13,13 @@ class OnlineTests(unittest.TestCase):
         for provider, payload, expected in [(GPT, {'choices':[{'message':{'content':'HIGHER'}}]}, 1),
                 (GEMINI, {'candidates':[{'content':{'parts':[{'text':'LOWER'}]}}]}, -1), (GPT, {}, 0)]:
             opener.return_value.open.return_value = io.BytesIO(json.dumps(payload).encode())
-            self.assertEqual(predict(provider, [Candle(1,2,1,2)], True, 2).predicted_direction, expected)
+            self.assertEqual(predict(provider, [Candle(1,2,1,2)], True, 2, ("LOWER: SALAH (LOSS)",), "12:01:03").predicted_direction, expected)
             if provider == GEMINI:
                 request = opener.return_value.open.call_args.args[0]
+                text = json.loads(request.data)['contents'][0]['parts'][0]['text']
+                self.assertIn('12:01:03', text)
+                self.assertIn('Tentukan sendiri metode', text)
+                self.assertNotIn('jangan otomatis membalik', text)
                 self.assertTrue(request.full_url.endswith("/models/gemini-3.5-flash-lite:generateContent"))
 
     def test_verified_feedback_filters_provider_pending_and_ties(self):
@@ -31,12 +35,13 @@ class OnlineTests(unittest.TestCase):
         from candlelab.online_ai import snapshot, verified_feedback
         from candlelab.positions import Position
         bars = [Candle(i, i+1, i, i+1) for i in range(12)]
-        row = Position('s • ' + GEMINI, '', 1, online_ohlc=snapshot(bars), online_forming=True,
+        row = Position('s • ' + GEMINI, '12:01:03', 1, online_click_time='12:01:12', online_ohlc=snapshot(bars), online_forming=True,
                        click_delay_seconds=9.2)
         bars.clear()
         self.assertEqual(len(row.online_ohlc), 10)
         self.assertEqual(verified_feedback([row], GEMINI), ())
         row.broker_score = -1
         example, = verified_feedback([row], GEMINI)
+        self.assertIn("Chart dibaca 12:01:03, klik 12:01:12", example)
         self.assertIn(json.dumps(row.online_ohlc), example)
         self.assertIn('berjalan, jeda data-ke-klik 9.2 detik → HIGHER: SALAH (LOSS)', example)

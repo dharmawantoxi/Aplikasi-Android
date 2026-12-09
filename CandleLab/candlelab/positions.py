@@ -38,6 +38,8 @@ class Position:
     online_forming: bool = False
     click_delay_seconds: float | None = None
 
+    online_click_time: str = ''
+
     def settle(self, entry, expiry):
         a, b = price(entry), price(expiry)
         self.entry, self.expiry = str(a), str(b)
