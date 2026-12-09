@@ -59,6 +59,8 @@ jobs:
           if ($failedResult -eq 0) { throw 'build.bat should fail if a source file is missing' }
           $after = (Get-FileHash -LiteralPath $exe -Algorithm SHA256).Hash
           if ($before -ne $after) { throw 'failed build altered the previous EXE' }
+          # The final native command is expected to fail; report a passing test to Actions.
+          $global:LASTEXITCODE = 0
       - uses: actions/upload-artifact@v4
         with:
           name: SANTAN-KELAPA-Windows-EXE
