@@ -54,6 +54,16 @@ class MinuteGate:
         self.signal = -1
         self.reason = "Menunggu pembacaan chart."
 
+    def observe_clock(self, captured, count):
+        """Gemini: satu snapshot OHLC tersedia per menit, tanpa acuan visual."""
+        minute, sec = divmod(captured, 60)
+        if not count or sec > self.entry_seconds or minute <= self.signal:
+            self.reason = 'Menunggu OHLC dalam jendela entry menit baru.'
+            return False
+        self.signal = int(minute)
+        self.reason = 'OHLC langsung menurut menit lokal.'
+        return True
+
     def observe(self, captured, closed, trace=()):
         minute, sec = divmod(captured, 60)
         # Gangguan deteksi di tepi kiri tidak mengubah empat close strategi.
