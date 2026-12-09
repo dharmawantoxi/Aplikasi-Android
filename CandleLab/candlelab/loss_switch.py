@@ -1,6 +1,7 @@
 """Polaritas sesi; hanya hasil broker final mengubah keputusan berikutnya."""
 from collections import deque
 
+from .online_ai import ONLINE
 from .model import CloseSignal
 
 SWITCH = 'Ganti setiap LOSS'
@@ -9,7 +10,7 @@ ADAPTIVE = 'Adaptif'
 REVERSE = 'Selalu BALIK dasar'
 CONDITIONAL = 'BALIK bersyarat'
 AI = 'AI lokal'
-MODES = (REVERSE, AI, CONDITIONAL, SWITCH, PATTERN, ADAPTIVE)
+MODES = (REVERSE, AI, CONDITIONAL, SWITCH, PATTERN, ADAPTIVE, *ONLINE)
 
 
 def reverse_base(base):
