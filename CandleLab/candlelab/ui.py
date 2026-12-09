@@ -56,7 +56,7 @@ class CandleLabApp(tk.Tk):
     def __init__(self):
         self._enable_dpi_awareness()
         super().__init__()
-        self.title(f"{APP_NAME} — Eksperimen Probabilitas Candlestick")
+        self.title(f"{APP_NAME} — Analisis candle & Live")
         self.geometry("1180x800")
         self.minsize(1000, 700)
         self.configure(bg=BG)
@@ -177,7 +177,7 @@ class CandleLabApp(tk.Tk):
         names = tk.Frame(brand, bg=SIDEBAR)
         names.pack(side="left", padx=(10, 0))
         text(names, "CandleLab", 16, "#FFFFFF", "bold", SIDEBAR).pack(anchor="w")
-        text(names, "PROBABILITY LAB", 7, GREEN_BRIGHT, "bold", SIDEBAR).pack(anchor="w", pady=(2, 0))
+        text(names, "ANALISIS CANDLE", 7, GREEN_BRIGHT, "bold", SIDEBAR).pack(anchor="w", pady=(2, 0))
 
         text(sidebar, "RUANG KERJA", 8, "#789188", "bold", SIDEBAR).pack(anchor="w", padx=24, pady=(0, 8))
         for key, label in (
@@ -196,12 +196,12 @@ class CandleLabApp(tk.Tk):
 
         footer = tk.Frame(sidebar, bg=SIDEBAR_SOFT, padx=15, pady=15)
         footer.pack(side="bottom", fill="x", padx=14, pady=18)
-        text(footer, "EKSPERIMEN, BUKAN SINYAL", 8, ACCENT, "bold", SIDEBAR_SOFT,
+        text(footer, "CATATAN RISIKO", 8, ACCENT, "bold", SIDEBAR_SOFT,
              wraplength=160).pack(anchor="w")
-        text(footer, "Tidak ada prediksi yang pasti.\nJangan gunakan sebagai satu-satunya\ndasar keputusan finansial.",
+        text(footer, "Prediksi AI bukan jaminan hasil.",
              8, "#B5C5BE", bg=SIDEBAR_SOFT, justify="left").pack(anchor="w", pady=(7, 0))
         button(sidebar, "Buka log (bisa disalin)", self.open_log_window, "secondary").pack(side="bottom")
-        text(sidebar, f"v{__version__}  •  Offline", 8, "#789188", bg=SIDEBAR).pack(side="bottom", pady=(0, 2))
+        text(sidebar, f"CandleLab Desktop  •  v{__version__}", 8, "#789188", bg=SIDEBAR).pack(side="bottom", pady=(0, 2))
 
         shell = tk.Frame(self, bg=BG)
         shell.grid(row=0, column=1, sticky="nsew")
@@ -317,8 +317,8 @@ class CandleLabApp(tk.Tk):
         page = tk.Frame(scroller.interior, bg=BG, padx=28, pady=25)
         page.pack(fill="both", expand=True)
         page_heading(
-            page, "Candle berikutnya, tanpa janji pasti.",
-            "Estimasi probabilistik dari pola warna historis. Uji dahulu, nilai hasilnya, dan tetap skeptis.",
+            page, "Prediksi & Live",
+            "Pantau candle, pilih model, dan jalankan sesi dari panel Live.",
         ).pack(fill="x")
 
         chart_card = card(page, padding=18)
@@ -337,16 +337,15 @@ class CandleLabApp(tk.Tk):
         self.data_badge_frame = badge
         self.data_badge_label = text(badge, badge_text, 8, badge_fg, "bold", badge_bg)
         self.data_badge_label.pack()
-        button(chart_header, "▣  Baca layar", self.read_screen, "secondary").pack(side="right", padx=(0, 8))
+        tools = tk.Frame(chart_card, bg=SURFACE)
+        tools.pack(fill="x", pady=(4, 12))
         if self.live_active:
-            live_button = button(chart_header, "■ Stop live", self.toggle_live, "danger")
+            button(tools, "Hentikan Live  ·  F9", self.toggle_live, "danger").pack(side="left")
         else:
-            overlay_button = button(chart_header, "◱ Live di atas chart",
-                                    lambda: self.start_overlay_live(select_new=True),
-                                    "primary")
-            overlay_button.pack(side="right", padx=(0, 8))
-            live_button = button(chart_header, "● Live (panel)", self.toggle_live, "secondary")
-        live_button.pack(side="right", padx=(0, 8))
+            button(tools, "Live (panel)  ·  F9", self.toggle_live, "primary").pack(side="left")
+            button(tools, "Live di atas chart", lambda: self.start_overlay_live(select_new=True),
+                   "ghost").pack(side="left", padx=(8, 0))
+        button(tools, "Baca layar  ·  F8", self.read_screen, "secondary").pack(side="right")
         chart = CandleChart(chart_card)
         self.prediction_chart = chart
         chart.pack(fill="x", expand=True)
@@ -2044,34 +2043,41 @@ class CandleLabApp(tk.Tk):
             self.refresh()
 
     def _position_panel(self, page):
-        panel = card(page, padding=12)
-        panel.pack(fill="x", pady=8)
-        text(panel, "Akurasi arah posisi demo (bukan warna candle)", 12, INK, "bold").pack(anchor="w")
+        panel = card(page, padding=20)
+        panel.pack(fill="x", pady=(18, 8))
+        text(panel, "Riwayat posisi", 14, INK, "bold").pack(anchor="w")
         rows = list(reversed(self.state.positions))
         if not rows:
             text(panel, "Belum ada aba-aba live tercatat. Mulai live untuk mengunci arah.", 9, MUTED).pack(anchor="w")
             return
-        text(panel, "Pilih aba-aba yang cocok dengan riwayat broker. Isi harga aktual hanya untuk posisi yang dibuka.", 9, MUTED).pack(anchor="w")
+        text(panel, "Pilih posisi untuk melihat hasil History dan ringkasan sesi.", 9, MUTED).pack(anchor="w")
         choices = [f"{r.session}  •  sinyal {r.stamp}  •  {'Higher' if r.direction == 1 else 'Lower'}" for r in rows]
         chooser = ttk.Combobox(panel, values=choices, state="readonly", width=58)
-        chooser.pack(anchor="w")
+        chooser.pack(fill="x", pady=(8, 12))
         chooser.current(0)
-        form = tk.Frame(panel)
+        verdict = text(panel, "", 10, INK, "bold", BG, padx=12, pady=6)
+        verdict.pack(anchor="w")
+        status = text(panel, "", 10, INK, bg=SURFACE, justify="left")
+        status.pack(anchor="w", pady=(10, 14))
+        ttk.Separator(panel).pack(fill="x")
+        text(panel, "Harga aktual (opsional)", 9, MUTED, "bold").pack(anchor="w", pady=(12, 4))
+        form = tk.Frame(panel, bg=SURFACE)
         form.pack(anchor="w")
         fields = []
         for name in ("Harga entry", "Harga expiry"):
-            ttk.Label(form, text=name).pack(side="left")
+            text(form, name, 9, MUTED).pack(side="left", padx=(0, 5))
             e = ttk.Entry(form, width=15)
-            e.pack(side="left")
+            e.pack(side="left", padx=(0, 10))
             fields.append(e)
-        status = ttk.Label(panel)
-        status.pack(anchor="w")
 
         def selected(event=None):
             row = rows[chooser.current()]
             for widget, value in zip(fields, (row.entry, row.expiry)):
                 widget.delete(0, "end")
                 widget.insert(0, value)
+            label, fg, bg = {1: ("WIN", GREEN, GREEN_PALE), -1: ("LOSS", RED, RED_PALE),
+                             0: ("DRAW", INK, BG)}.get(row.broker_score, ("Belum terverifikasi", MUTED, BG))
+            verdict.configure(text=f"History  ·  {label}", fg=fg, bg=bg)
             status.configure(text="Skor sesi terpilih: " + session_result(self.state.positions, row.session))
 
         def save():
