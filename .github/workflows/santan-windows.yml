@@ -10,7 +10,7 @@ on:
       - '.github/workflows/santan-windows.yml'
   workflow_dispatch:
 permissions:
-  contents: write
+  contents: read
 jobs:
   launcher:
     runs-on: windows-latest
@@ -35,16 +35,3 @@ jobs:
           path: ${{ runner.temp }}/santan-exe/SANTAN-KELAPA.exe
           if-no-files-found: error
           retention-days: 14
-      # One-time build deliverable on this work branch only.
-      - name: Save requested EXE on this work branch
-        if: github.event_name == 'push' && github.ref == 'refs/heads/arena/6e58e771-aplikasi-android'
-        shell: powershell
-        run: |
-          Copy-Item (Join-Path $env:RUNNER_TEMP 'santan-exe\SANTAN-KELAPA.exe') 'SANTAN-KELAPA.exe'
-          git config user.name 'github-actions[bot]'
-          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git add SANTAN-KELAPA.exe
-          git commit -m 'Refresh executable bundled web UI'
-          if ($LASTEXITCODE -ne 0) { throw 'Could not commit EXE' }
-          git push origin HEAD:refs/heads/arena/6e58e771-aplikasi-android
-          if ($LASTEXITCODE -ne 0) { throw 'Could not push EXE' }
