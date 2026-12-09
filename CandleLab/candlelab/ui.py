@@ -729,7 +729,7 @@ class CandleLabApp(tk.Tk):
             row = item.row
             if now-item.clicked >= 120:
                 self._history_notice(f"Belum terverifikasi • {row.stamp}", None)
-                self._log(INFO, "History: 120 detik tanpa hasil cocok. Periksa area dua baris teratas.")
+                self._log(INFO, f"History: 120 detik tanpa hasil cocok • {self.history_reader.reason}.")
         self.history_pending = [item for item in self.history_pending if now-item.clicked < 120]
         try:
             event = self.history_reader.observe(capture_region(self.state.history_region))
@@ -1431,8 +1431,14 @@ class CandleLabApp(tk.Tk):
                 parent=self,
             )
             return
-        if latest is not None:
+        # Periksa History tanpa menunggu analisis chart selesai; tetap ambil
+        # acuan ketika belum ada klik. Jangan membaca panel yang tertutup.
+        now = time.monotonic()
+        if (self.state.history_region and now >= getattr(self, '_next_history_read', 0)
+                and not self._capture_obstructed()):
+            self._next_history_read = now + (0.3 if self.history_pending else 1.0)
             self._read_history()
+        if latest is not None:
             self._process_live_result(latest)
         self.capture_waiting |= ready
         if self.capture_waiting and self.live_monitor is not None:

@@ -33,10 +33,12 @@ def _ink(row):
 def _same(a, b):
     if a.size != b.size or a.histogram()[255] < 12:
         return False
-    for dy in (0, -1, 1, -2, 2, -3, 3):
-        if ImageChops.difference(a, ImageChops.offset(b, 0, dy)).histogram()[255] <= 2:
-            return True
-    return False
+    # Pembagian dua baris manual dapat menggeser jam pada baris kedua.
+    # Selaraskan tinta utuh, bukan memperlonggar beda bentuk angka.
+    aa, bb = a.getbbox(), b.getbbox()
+    if not bb or abs(aa[1] - bb[1]) > min(12, a.height // 3):
+        return False
+    return ImageChops.difference(a, ImageChops.offset(b, 0, aa[1]-bb[1])).histogram()[255] <= 2
 
 
 def _color(rgb):
@@ -76,6 +78,8 @@ def read_row(row):
 
 class HistoryReader:
     def __init__(self):
+        self.reason = 'belum ada acuan jam'
+        self.unmatched = None
         self.top = self.candidate = self.shift_key = None
 
     def observe(self, image):
@@ -84,23 +88,46 @@ class HistoryReader:
         first = image.crop((0, 0, w, h//2))
         current = _ink(first)
         old = _ink(image.crop((0, h//2, w, 2*(h//2))))
-        candidate = read_row(first)
+        if current.histogram()[255] < 12:
+            self.reason = 'jam baris atas belum terbaca'
+            self.candidate = None
+            return None
         if self.top is not None and not _same(self.top, current) and _same(self.top, old):
+            earlier = self.unmatched
+            self.unmatched = None
+            candidate = read_row(first)
             key = current.tobytes()
             if self.shift_key != key:
                 self.shift_key = key
-                self.first_seen = time.monotonic()
+                self.first_seen = earlier[1] if earlier and earlier[0][0] == key else time.monotonic()
                 self.candidate = None
             # Jam dapat tampil sebelum nominal selesai digambar oleh broker.
             # Jangan konsumsi pergeseran atau majukan waktu pencocokan klik.
             if candidate is None:
+                self.reason = 'baris bergeser, panah atau tanda nominal belum terbaca'
                 self.candidate = None
                 return None
             key = key, candidate
             if self.candidate != key:
+                self.reason = 'menunggu konfirmasi arah dan nominal'
                 self.candidate = key
                 return None
             self.top, self.candidate, self.shift_key = current, None, None
             return candidate
-        self.top, self.candidate, self.shift_key = current, None, None
+        self.candidate = self.shift_key = None
+        if self.top is not None and not _same(self.top, current):
+            # Saat animasi, baris atas bisa berubah sebelum baris kedua siap.
+            # Jangan langsung menimpa acuan; sinkronkan ulang tanpa event
+            # bila pasangan baru menetap tanpa bukti perpindahan.
+            pair = current.tobytes(), old.tobytes()
+            now = time.monotonic()
+            if self.unmatched is None or self.unmatched[0] != pair:
+                self.unmatched = pair, now
+            self.reason = 'jam lama belum cocok di baris kedua'
+            if now - self.unmatched[1] < 2:
+                return None
+        else:
+            self.reason = 'belum terlihat pergeseran dua baris'
+        self.unmatched = None
+        self.top = current
         return None
