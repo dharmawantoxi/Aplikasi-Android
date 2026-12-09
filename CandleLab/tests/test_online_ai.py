@@ -14,6 +14,9 @@ class OnlineTests(unittest.TestCase):
                 (GEMINI, {'candidates':[{'content':{'parts':[{'text':'LOWER'}]}}]}, -1), (GPT, {}, 0)]:
             opener.return_value.open.return_value = io.BytesIO(json.dumps(payload).encode())
             self.assertEqual(predict(provider, [Candle(1,2,1,2)], True, 2).predicted_direction, expected)
+            if provider == GEMINI:
+                request = opener.return_value.open.call_args.args[0]
+                self.assertTrue(request.full_url.endswith("/models/gemini-3.5-flash-lite:generateContent"))
 
     def test_verified_feedback_filters_provider_pending_and_ties(self):
         from candlelab.online_ai import verified_feedback
