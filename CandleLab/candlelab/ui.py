@@ -1736,8 +1736,10 @@ class CandleLabApp(tk.Tk):
         remaining = deadline - time.time()
         self.locked_prediction = CloseSignal(reason=f'Menunggu {provider}.')
 
+        feedback = online_ai.verified_feedback(self.state.positions, provider)
+
         def work():
-            result.put(online_ai.predict(provider, bars if forming else bars[:-1], forming, remaining))
+            result.put(online_ai.predict(provider, bars if forming else bars[:-1], forming, remaining, feedback))
 
         def poll():
             if not self.live_active or self.minute_gate is not gate or not gate.has_current_signal(captured):
