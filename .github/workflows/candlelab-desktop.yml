@@ -55,11 +55,10 @@ jobs:
             tail -n 15 smoke.log | sed 's/^/::error::/'
             exit 1
           fi
-      - name: Install PyInstaller
-        run: python -m pip install pyinstaller==6.16.0
-      - name: Build one-file desktop app
+      - name: Build one-file desktop app without console
         working-directory: CandleLab
-        run: python -m PyInstaller --noconfirm --clean --onefile --windowed --name CandleLab --paths . --add-data "candlelab/backtest_seed.sqlite3:candlelab" --add-data "candlelab/ocr_win64:candlelab/ocr_win64" candlelab.py
+        shell: cmd
+        run: call build.bat
       - name: Verify executable exists
         working-directory: CandleLab
         run: |
