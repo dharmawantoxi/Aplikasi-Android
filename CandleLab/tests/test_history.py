@@ -47,3 +47,14 @@ class HistoryTests(unittest.TestCase):
         self.assertEqual(reader.observe(panel(a, b)), (1, -1))
         self.assertEqual(reader.first_seen, 60)
         self.assertIsNone(reader.observe(panel(a, b)))
+
+    def test_transisi_baris_bawah_terlambat_dan_bergeser_vertikal(self):
+        a, b, c = row('19:44', -1), row('19:43', 1), row('19:41', -1)
+        shifted = Image.new('RGB', b.size, 'white')
+        shifted.paste(b, (0, 6))
+        reader = HistoryReader()
+        reader.observe(panel(b, c))
+        self.assertIsNone(reader.observe(panel(a, c)))
+        self.assertIsNone(reader.observe(panel(a, shifted)))
+        self.assertEqual(reader.observe(panel(a, shifted)), (1, -1))
+        self.assertIsNone(reader.observe(panel(a, shifted)))
