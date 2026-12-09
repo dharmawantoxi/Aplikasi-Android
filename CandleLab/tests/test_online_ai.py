@@ -14,3 +14,12 @@ class OnlineTests(unittest.TestCase):
                 (GEMINI, {'candidates':[{'content':{'parts':[{'text':'LOWER'}]}}]}, -1), (GPT, {}, 0)]:
             opener.return_value.open.return_value = io.BytesIO(json.dumps(payload).encode())
             self.assertEqual(predict(provider, [Candle(1,2,1,2)], True, 2).predicted_direction, expected)
+
+    def test_verified_feedback_filters_provider_pending_and_ties(self):
+        from candlelab.online_ai import verified_feedback
+        from candlelab.positions import Position
+        rows = [Position('s • ' + GPT, '', 1, broker_score=1) for _ in range(5)]
+        for provider, score in [(GPT, -1), (GPT, None), (GPT, 0), (GEMINI, 1)]:
+            rows.append(Position('s • ' + provider, '', -1, broker_score=score))
+        self.assertEqual(verified_feedback(rows, GPT), ('HIGHER: BENAR (WIN)',)*4 + ('LOWER: SALAH (LOSS)',))
+        self.assertEqual(verified_feedback(rows, GEMINI), ('LOWER: BENAR (WIN)',))

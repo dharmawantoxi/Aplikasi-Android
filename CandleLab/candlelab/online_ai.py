@@ -1,4 +1,4 @@
-"""API resmi; hanya angka OHLC visual, tanpa gambar atau identitas posisi."""
+"""API resmi; angka OHLC visual dan hasil arah terverifikasi, tanpa gambar atau identitas posisi."""
 import json
 import os
 from urllib.error import HTTPError, URLError
@@ -15,7 +15,22 @@ class NoRedirect(HTTPRedirectHandler):
         return None
 
 
-def predict(provider, bars, forming, timeout):
+def verified_feedback(rows, provider):
+    """Bekukan hasil milik penyedia ini saja; tanpa jam, nominal atau ID sesi."""
+    items = []
+    for row in reversed(rows):
+        if (row.session.rpartition(' • ')[2] != provider or row.direction not in (-1, 1)
+                or row.broker_score not in (-1, 1)):
+            continue
+        side = 'HIGHER' if row.direction == 1 else 'LOWER'
+        outcome = 'BENAR (WIN)' if row.broker_score == 1 else 'SALAH (LOSS)'
+        items.append(f'{side}: {outcome}')
+        if len(items) == 5:
+            break
+    return tuple(reversed(items))
+
+
+def predict(provider, bars, forming, timeout, feedback=()):
     if provider not in ONLINE:
         raise ValueError('Penyedia tidak dikenal')
     var = 'OPENAI_API_KEY' if provider == GPT else 'GEMINI_API_KEY'
@@ -26,6 +41,9 @@ def predict(provider, bars, forming, timeout):
               'Data OHLC visual berurutan dari lama ke baru. Candle terakhir '
               + ('masih berjalan: ' if forming else 'sudah tertutup: ')
               + json.dumps([[b.open, b.high, b.low, b.close] for b in bars[-10:]]))
+    if feedback:
+        prompt += ('\nHasil terverifikasi tebakanmu sebelumnya (lama ke baru): ' + '; '.join(feedback)
+                   + '. Pertimbangkan bersama candle sekarang; jangan otomatis membalik setelah LOSS.')
     headers = {'Content-Type': 'application/json'}
     if provider == GPT:
         url = 'https://api.openai.com/v1/chat/completions'
