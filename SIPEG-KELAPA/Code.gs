@@ -457,6 +457,11 @@ function appInfo_() {
 
 /* ==================== WEB APP (doGet) ==================== */
 
+// Public non-personal logo from this repository, pinned to a committed version.
+// Google HTML Service ignores favicon links in the iframe's index.html; this
+// must be configured on HtmlOutput instead. If unavailable, keep login usable.
+const WEB_APP_FAVICON = 'https://raw.githubusercontent.com/dharmawantoxi/Aplikasi-Android/f485ec8f6f0c999ac2e9df36f221cbe7fbecc4f1/SIPEG-KELAPA/Windows/santan-icon.png';
+
 function doGet(e) {
   e = e || {};
   const action = String((e.parameter && e.parameter.action) || '').toLowerCase();
@@ -464,9 +469,11 @@ function doGet(e) {
     return ContentService.createTextOutput(JSON.stringify({ ok: true, app: APP_CONFIG.APP_NAME, time: nowStr_() }))
       .setMimeType(ContentService.MimeType.JSON);
   }
-  return HtmlService.createTemplateFromFile('index').evaluate()
+  const output = HtmlService.createTemplateFromFile('index').evaluate()
     .setTitle(APP_CONFIG.APP_NAME)
     .addMetaTag('viewport', 'width=device-width, initial-scale=1');
+  try { output.setFaviconUrl(WEB_APP_FAVICON); } catch (err) { /* Never block the application over an icon. */ }
+  return output;
 }
 
 function include_(name) { return HtmlService.createHtmlOutputFromFile(name).getContent(); }
