@@ -58,3 +58,14 @@ class HistoryTests(unittest.TestCase):
         self.assertIsNone(reader.observe(panel(a, shifted)))
         self.assertEqual(reader.observe(panel(a, shifted)), (1, -1))
         self.assertIsNone(reader.observe(panel(a, shifted)))
+
+    def test_neutral_requires_explicit_zero_or_matching_stake(self):
+        from unittest.mock import patch
+        from candlelab.history import read_row
+        pic = row('19:44', 1)
+        pic.paste('white', (140, 40, 280, 80))
+        for texts, expected in [(['$0.00'], (1, 0)), (['Rp0'], (1, 0)),
+                                (['Rp10.000', 'Rp10.000'], (1, 0)),
+                                (['Rp10.000', 'Rp20.000'], None), ([''], None), (['-$0.00'], None)]:
+            with patch('candlelab.history.amount_text', side_effect=texts):
+                self.assertEqual(read_row(pic), expected)

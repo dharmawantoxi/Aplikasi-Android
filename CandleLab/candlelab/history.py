@@ -1,6 +1,11 @@
 """Baca dua baris history teratas (tema putih), hanya dalam memori."""
 from dataclasses import dataclass
 import time
+import re
+import io
+import subprocess
+
+from .broker_timer import timer_engine, _command
 
 from .positions import Position
 
@@ -50,6 +55,34 @@ def _color(rgb):
     return 0
 
 
+def amount_text(crop):
+    """OCR satu bidang nominal utuh, tanpa membuang tanda +/- atau teks lain."""
+    exe = timer_engine()
+    if not exe or crop.convert('L').getextrema()[0] > 210:
+        return ''
+    buf = io.BytesIO()
+    crop.resize((crop.width*3, crop.height*3)).save(buf, 'PNG')
+    try:
+        proc = subprocess.run([*_command(exe), '--psm', '7'], input=buf.getvalue(),
+                              capture_output=True, timeout=1,
+                              creationflags=getattr(subprocess, 'CREATE_NO_WINDOW', 0))
+    except (OSError, subprocess.TimeoutExpired):
+        return ''
+    return proc.stdout.decode(errors='replace').strip() if not proc.returncode else ''
+
+
+def neutral_draw(row):
+    w, h = row.size
+    result = amount_text(row.crop((w//2, h//2, w, h*9//10))).replace(' ', '')
+    if not re.fullmatch(r'(?:\$|Rp)[0-9]+(?:[.,][0-9]+)*', result, re.I):
+        return False
+    if re.fullmatch(r'(?:\$|Rp)0(?:[.,]0+)?', result, re.I):
+        return True
+    # Nominal positif netral hanya seri jika sama dengan modal pada baris itu.
+    stake = amount_text(row.crop((w//2, h//5, w, h//2))).replace(' ', '')
+    return result.casefold() == stake.casefold()
+
+
 def read_row(row):
     w, h = row.size
     def marks(top, bottom):
@@ -57,6 +90,8 @@ def read_row(row):
                 if (c := _color(row.getpixel((x, y))))]
     arrow = marks(h//5, h//2)
     pnl = marks(h//2, h*9//10)
+    if len(arrow) >= 5 and not pnl and len({c for _, _, c in arrow}) == 1:
+        return (arrow[0][2], 0) if neutral_draw(row) else None
     if len(arrow) < 5 or len(pnl) < 12:
         return None
     directions, colors = {c for _, _, c in arrow}, {c for _, _, c in pnl}
