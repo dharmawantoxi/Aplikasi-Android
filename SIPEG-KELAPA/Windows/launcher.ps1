@@ -162,7 +162,10 @@ function New-DesktopShortcut([bool]$ReplaceExisting = $false) {
     $shortcut.TargetPath = $target
     $shortcut.WorkingDirectory = Split-Path -Parent $target
     $shortcut.Description = 'Buka SANTAN KELAPA'
-    $shortcut.IconLocation = "$env:SystemRoot\System32\shell32.dll,14"
+    $iconFile = Join-Path $PSScriptRoot 'santan.ico'
+    if ([IO.Path]::GetExtension($target) -ieq '.exe') { $shortcut.IconLocation = "$target,0" }
+    elseif (Test-Path -LiteralPath $iconFile -PathType Leaf) { $shortcut.IconLocation = "$iconFile,0" }
+    else { $shortcut.IconLocation = "$env:SystemRoot\System32\shell32.dll,14" }
     $shortcut.Save()
 }
 
@@ -321,6 +324,9 @@ function Show-InstallWizard([string]$ExistingUrl, [System.Windows.Forms.IWin32Wi
 function Show-Setup([string]$CurrentUrl) {
     $form = New-Object System.Windows.Forms.Form
     $form.Text = $caption
+    if ($env:SANTAN_EXE_PATH -and (Test-Path -LiteralPath $env:SANTAN_EXE_PATH -PathType Leaf)) {
+        try { $form.Icon = [System.Drawing.Icon]::ExtractAssociatedIcon($env:SANTAN_EXE_PATH) } catch { }
+    }
     $form.ClientSize = New-Object System.Drawing.Size(620, 475)
     $form.MinimumSize = New-Object System.Drawing.Size(630, 510)
     $form.StartPosition = 'CenterScreen'

@@ -37,6 +37,11 @@ const exeSource=source('Windows/SANTAN.cs');
 assert(exeSource.includes('Buka Aplikasi') && exeSource.includes('Pengaturan dan Panduan'), 'single executable exposes both actions');
 assert(exeSource.includes('Guid.NewGuid()') && exeSource.includes('Directory.Delete(root, true)'), 'embedded files use temporary run-specific storage');
 assert(exeSource.includes('SANTAN_EXE_PATH') && exeSource.includes('--selftest'), 'EXE passes its own path and supports a self-test');
+assert(exeSource.includes('Icon.ExtractAssociatedIcon(Application.ExecutablePath)'), 'launcher window uses the application icon');
+assert(source('Windows/build-exe.ps1').includes('/win32icon:$icon'), 'EXE embeds the icon');
+assert(launcher.includes('$shortcut.IconLocation = "$target,0"'), 'EXE shortcut displays embedded application icon');
+assert(launcher.includes('$shortcut.IconLocation = "$iconFile,0"'), 'legacy shortcut uses packaged icon');
+assert(fs.statSync(root+'Windows/santan.ico').size>1000,'multi-size icon is present');
 
 for (const bat of ['SANTAN-KELAPA.bat', 'Pengaturan-SANTAN.bat', 'SIPEG-KELAPA.bat', 'Pengaturan-SIPEG.bat']) {
   assert.match(source('Windows/' + bat), /-STA\b/i, `${bat} must support clipboard`);

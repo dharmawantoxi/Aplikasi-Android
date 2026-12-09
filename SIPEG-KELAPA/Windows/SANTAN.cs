@@ -43,6 +43,7 @@ internal static class SantanLauncher
     {
         Form form = new Form();
         form.Text = Title;
+        form.Icon = Icon.ExtractAssociatedIcon(Application.ExecutablePath);
         form.StartPosition = FormStartPosition.CenterScreen;
         form.ClientSize = new Size(480, 265);
         form.FormBorderStyle = FormBorderStyle.FixedDialog;

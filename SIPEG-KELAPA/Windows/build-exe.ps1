@@ -14,7 +14,9 @@ $inputs = @(
     @{File=(Join-Path $appRoot 'index.html'); Name='index.html'},
     @{File=(Join-Path $appRoot 'appsscript.json'); Name='appsscript.json'}
 )
-$argsList = @('/nologo', '/target:winexe', '/optimize+', "/out:$output", '/reference:System.Windows.Forms.dll', '/reference:System.Drawing.dll')
+$icon = Join-Path $PSScriptRoot 'santan.ico'
+if (-not (Test-Path -LiteralPath $icon -PathType Leaf)) { throw 'Ikon aplikasi tidak ditemukan.' }
+$argsList = @('/nologo', "/win32icon:$icon", '/target:winexe', '/optimize+', "/out:$output", '/reference:System.Windows.Forms.dll', '/reference:System.Drawing.dll')
 foreach ($entry in $inputs) {
     if (-not (Test-Path -LiteralPath $entry.File -PathType Leaf)) { throw "Berkas tidak ditemukan: $($entry.File)" }
     $argsList += "/resource:$($entry.File),$($entry.Name)"
