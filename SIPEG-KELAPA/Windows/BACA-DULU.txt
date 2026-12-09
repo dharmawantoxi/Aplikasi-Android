@@ -8,7 +8,14 @@ deployment tetap dilakukan di browser. URL web app Apps Script harus tersedia
 sebelum aplikasi dapat dibuka.
 Jangan gunakan data pegawai asli sampai sistem lengkap dan diaudit.
 
-Cara menggunakan:
+EXE satu berkas: jalankan SANTAN-KELAPA.exe dari folder tetap, lalu pilih
+Buka Aplikasi atau Pengaturan dan Panduan dari jendela yang sama. EXE
+menggunakan konfigurasi URL lama dan dapat membuat shortcut ke EXE. Chrome,
+Windows PowerShell 5.1, .NET Framework dan internet tetap diperlukan. EXE
+belum ditandatangani; Windows dapat menampilkan peringatan. EXE tidak
+memperbarui kode web Apps Script yang sudah di-deploy secara otomatis.
+
+Cara menggunakan paket BAT lama:
 1. Ekstrak SEMUA file ZIP ke folder tetap, misalnya Documents\SANTAN KELAPA.
 2. Klik dua kali SANTAN-KELAPA.bat.
 3. Pada penggunaan pertama pilih Buka Panduan Setup Google. Ikuti ketiga
@@ -30,13 +37,15 @@ Cara menggunakan:
 
 URL disimpan di %LOCALAPPDATA%\SIPEG-KELAPA\launcher.json. Peluncur tidak
 menyimpan password akun SANTAN atau Google. Untuk mengganti URL, klik dua
-kali Pengaturan-SANTAN.bat. Untuk menghapus konfigurasi, hapus folder
+kali Pengaturan-SANTAN.bat. Setelah web app diperbarui, menu URL Web app / HP
+di dalam aplikasi menampilkan URL untuk disalin. Bagikan hanya kepada pengguna
+berwenang. Untuk menghapus konfigurasi, hapus folder
 %LOCALAPPDATA%\SIPEG-KELAPA dan shortcut SANTAN KELAPA di Desktop. Jangan
 pindahkan folder peluncur setelah membuat shortcut, atau buat ulang shortcut.
 
 Persyaratan: Windows dengan Windows PowerShell 5.1 dan .NET Windows Forms,
 akses internet, Google Chrome terpasang, dan akun Google untuk deployment.
-File BAT/PowerShell bukan installer EXE. Shortcut bukan aplikasi offline.
+Paket BAT bukan installer. EXE dan shortcut bukan aplikasi offline.
 
 Cara membuat backend Google dan keterbatasan prototipe ada dalam README.md
 folder SIPEG-KELAPA pada repositori. Uji URL di browser sebelum memakainya.

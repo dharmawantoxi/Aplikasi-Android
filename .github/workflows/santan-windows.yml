@@ -17,6 +17,21 @@ jobs:
     timeout-minutes: 10
     steps:
       - uses: actions/checkout@v5
-      - name: Run Windows PowerShell 5.1 mocked launcher self-test
+      - name: Test Windows PowerShell launcher
         shell: powershell
         run: ./SIPEG-KELAPA/Windows/launcher.ps1 -SelfTest
+      - name: Build single-file launcher
+        shell: powershell
+        run: ./SIPEG-KELAPA/Windows/build-exe.ps1 -OutputDirectory "$env:RUNNER_TEMP\santan-exe"
+      - name: Test embedded launcher and bundled files
+        shell: powershell
+        run: |
+          $exe = Join-Path $env:RUNNER_TEMP 'santan-exe\SANTAN-KELAPA.exe'
+          $result = Start-Process -FilePath $exe -ArgumentList '--selftest' -Wait -PassThru
+          if ($result.ExitCode -ne 0) { throw "EXE self-test failed: $($result.ExitCode)" }
+      - uses: actions/upload-artifact@v4
+        with:
+          name: SANTAN-KELAPA-Windows-EXE
+          path: ${{ runner.temp }}/santan-exe/SANTAN-KELAPA.exe
+          if-no-files-found: error
+          retention-days: 14
