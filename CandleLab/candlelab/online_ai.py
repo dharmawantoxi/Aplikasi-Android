@@ -112,7 +112,6 @@ def predict(provider, bars, forming, timeout, feedback=(), capture_time=None, wa
               + json.dumps(snapshot(bars)))
     if review or resume:
         prompt += ('\nGanti strategi analisis setelah LOSS. Bandingkan contoh yang salah dengan OHLC sekarang. '
-                   'Ganti metode, bukan sekadar membalik arah; arah akhir tetap mengikuti bukti terbaru. '
                    'Jangan sertakan penjelasan dalam jawaban.')
     if resume:
         prompt += ('\nSatu kesempatan menunggu sudah digunakan. Tinjau LOSS terakhir dan OHLC terbaru, '
@@ -132,12 +131,13 @@ def predict(provider, bars, forming, timeout, feedback=(), capture_time=None, wa
                    + ('. Bandingkan kondisi sebelum WIN/LOSS dengan candle sekarang; jangan otomatis membalik setelah LOSS.'
                       if provider == GPT else '.'))
     if provider == GEMINI:
+        prompt += '\nKeputusan arah sepenuhnya milikmu berdasarkan data yang tersedia.'
         last = feedback[-1] if feedback else ''
         previous = method_label(last[7:].partition(';')[0]) if last.startswith('Metode ') else ''
         if previous and (review or resume):
             prompt += f' Prediksimu dengan metode {previous} SALAH. Gunakan metode lain.'
         elif previous:
-            prompt += f' Pertahankan metode {previous} pada chart baru, bukan arah lamanya.'
+            prompt += f' Pertahankan metode {previous} pada chart baru.'
         prompt += (' Untuk setiap jawaban arah, tambahkan pemisah | dan nama metode yang digunakan. '
                    'Format: KEPUTUSAN|METODE. Pilih dan namai sendiri strategi dengan label singkat yang konsisten.')
         if review:
