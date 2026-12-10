@@ -100,6 +100,11 @@ def predict(provider, bars, forming, timeout, feedback=(), capture_time=None, wa
               'Data OHLC visual berurutan dari lama ke baru. Candle terakhir '
               + ('masih berjalan: ' if forming else 'sudah tertutup: ')
               + json.dumps(snapshot(bars)))
+    if review or resume:
+        prompt += ('\nGanti strategi analisis setelah LOSS. Bandingkan contoh yang salah dengan OHLC sekarang. '
+                   'Pilih dasar analisis alternatif, misalnya struktur high/low alih-alih urutan warna. '
+                   'Ganti metode, bukan sekadar membalik arah; arah akhir tetap mengikuti bukti terbaru. '
+                   'Jangan sertakan penjelasan dalam jawaban.')
     if resume:
         prompt += ('\nSatu kesempatan menunggu sudah digunakan. Tinjau LOSS terakhir dan OHLC terbaru, '
                    'pilih arah relatif lebih kuat. Jawab tepat HIGHER atau LOWER, bukan klaim yakin.')

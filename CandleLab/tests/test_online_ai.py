@@ -88,6 +88,7 @@ class OnlineTests(unittest.TestCase):
                 self.assertIn(expected, signal.reason)
             prompt = json.loads(opener.return_value.open.call_args.args[0].data)['contents'][0]['parts'][0]['text']
             self.assertEqual('TUNGGU' in prompt, feedback == loss)
+            self.assertEqual('Ganti strategi analisis' in prompt, feedback == loss)
 
     def test_duration_tracks_real_waits_not_errors(self):
         from candlelab.online_ai import GeminiWait
@@ -111,6 +112,7 @@ class OnlineTests(unittest.TestCase):
             prompt = json.loads(opener.return_value.open.call_args.args[0].data)['contents'][0]['parts'][0]['text']
             self.assertIn('HIGHER: SALAH (LOSS)', prompt)
             self.assertNotIn('tetap pilih TUNGGU', prompt)
+            self.assertIn('Ganti strategi analisis', prompt)
 
     def test_restart_gemini_does_not_replay_previous_loss(self):
         from candlelab.online_ai import verified_feedback
