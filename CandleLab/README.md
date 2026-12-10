@@ -1,10 +1,12 @@
 # CandleLab
 
+> **Mulai dengan GPT atau AI lain:** [Panduan setup semua AI di Windows](SETUP-AI.md)
+
 > Penjelasan teknis lengkap: [CARA-KERJA.md](CARA-KERJA.md) — Desktop Probability Lab
 
-**CandleLab** adalah aplikasi desktop offline untuk bereksperimen dengan probabilitas warna candlestick berikutnya: **hijau** (`close > open`) atau **merah** (`close < open`). Aplikasi ini bukan mesin jawaban pasti dan bukan penyedia sinyal trading. Model, data historis, dan hasil prediksi dapat diperiksa langsung oleh pengguna.
+**CandleLab** adalah aplikasi desktop untuk bereksperimen dengan probabilitas warna candlestick berikutnya: **hijau** (`close > open`) atau **merah** (`close < open`). Aplikasi ini bukan mesin jawaban pasti dan bukan penyedia sinyal trading. Model, data historis, dan hasil prediksi dapat diperiksa langsung oleh pengguna.
 
-Dibangun dengan **Python dan Tkinter**. Grafik digambar dengan Canvas, sedangkan **Pillow** dipakai untuk menangkap dan membaca piksel layar. Data disimpan lokal dan aplikasi tidak meminta akun atau koneksi internet.
+Dibangun dengan **Python dan Tkinter**. Grafik digambar dengan Canvas, sedangkan **Pillow** dipakai untuk menangkap dan membaca piksel layar. Data disimpan lokal. Mode lokal tidak memerlukan akun; AI online membutuhkan internet dan kunci API penyedia pilihan.
 
 ## Fitur
 
