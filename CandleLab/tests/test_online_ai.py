@@ -130,9 +130,9 @@ class OnlineTests(unittest.TestCase):
         from candlelab.positions import Position
         from candlelab.online_ai import verified_feedback
         session = 's • ' + GEMINI
-        row = Position(session, '', 1, online_method='MOMENTUM')
-        for score, method, valid in [(1,'MOMENTUM',True), (1,'TEMBUS RENTANG',False),
-                                     (-1,'MOMENTUM',False), (-1,'TEMBUS RENTANG',True)]:
+        row = Position(session, '', 1, online_method='KONTRAKSI VOLATILITAS')
+        for score, method, valid in [(1,'KONTRAKSI VOLATILITAS',True), (1,'PERCEPATAN CLOSE',False),
+                                     (-1,'KONTRAKSI VOLATILITAS',False), (-1,'PERCEPATAN CLOSE',True)]:
             row.broker_score = score
             reply = ('YAKIN ' if score < 0 else '') + 'LOWER|' + method
             payload = {'candidates':[{'content':{'parts':[{'text':reply}]}}]}
