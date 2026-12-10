@@ -45,7 +45,9 @@ Cara menggunakan paket BAT lama:
 6. Berikutnya, buka melalui SANTAN-KELAPA.bat atau shortcut di Desktop.
    Aplikasi dibuka sebagai jendela terpisah menggunakan Chrome terpasang,
    tanpa perlu membuka Chrome terlebih dahulu. Chrome tetap berjalan di
-   belakang layar; profil dipilih oleh Chrome. Internet diperlukan.
+   belakang layar. Secara otomatis peluncur mencoba profil terakhir Chrome.
+   Jika ada beberapa profil, pilih profil yang sesuai di Pengaturan dan
+   Panduan satu kali. Internet dan sesi Google yang memiliki akses diperlukan.
    Jika Chrome tidak ditemukan atau gagal mulai, peluncur menawarkan untuk
    membuka browser bawaan sebagai cadangan, hanya jika Anda menyetujuinya.
 

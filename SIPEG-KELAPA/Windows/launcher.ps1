@@ -57,13 +57,97 @@ function Get-ChromePath {
     return ''
 }
 
-function Open-Sipeg([string]$Url) {
+# Only standard Chrome profile directory names are accepted. The user's
+# existing Chrome data stays in its original location; no profile is created.
+function Test-ChromeProfileName([string]$Name) {
+    return $Name -cmatch '^(?:Default|Profile [1-9][0-9]{0,5})$'
+}
+function Get-ChromeUserDataRoot {
+    if (-not $env:LOCALAPPDATA) { return '' }
+    return (Join-Path $env:LOCALAPPDATA 'Google\Chrome\User Data')
+}
+function Get-ChromeProfileSnapshot([string]$Root) {
+    $list = @(); $last = ''; $cache = $null
+    if (-not $Root -or -not (Test-Path -LiteralPath $Root -PathType Container)) { return @{ Profiles = @(); Last = '' } }
+    $statePath = Join-Path $Root 'Local State'
+    try {
+        if ((Test-Path -LiteralPath $statePath -PathType Leaf) -and (Get-Item -LiteralPath $statePath).Length -le 4194304) {
+            $state = Get-Content -LiteralPath $statePath -Raw -Encoding UTF8 | ConvertFrom-Json
+            if ($state -and $state.PSObject.Properties['profile'] -and $state.profile) {
+                if ($state.profile.PSObject.Properties['last_used']) { $last = [string]$state.profile.last_used }
+                if ($state.profile.PSObject.Properties['info_cache']) { $cache = $state.profile.info_cache }
+            }
+        }
+    } catch { $last = ''; $cache = $null }
+    foreach ($dir in @(Get-ChildItem -LiteralPath $Root -Directory -ErrorAction SilentlyContinue | Sort-Object Name)) {
+        if (-not (Test-ChromeProfileName $dir.Name)) { continue }
+        $label = $dir.Name
+        if ($cache -and $cache.PSObject.Properties[$dir.Name]) {
+            $details = $cache.PSObject.Properties[$dir.Name].Value
+            if ($details -and $details.PSObject.Properties['name'] -and $details.name) {
+                $label = ([string]$details.name).Replace("`r",' ').Replace("`n",' ')
+                if ($label.Length -gt 100) { $label = $label.Substring(0,100) }
+                $label = "$label ($($dir.Name))"
+            }
+            # Email is only displayed locally for recognition, never persisted or sent.
+            if ($details -and $details.PSObject.Properties['user_name'] -and $details.user_name) {
+                $account = ([string]$details.user_name).Replace("`r",' ').Replace("`n",' ')
+                if ($account.Length -gt 120) { $account = $account.Substring(0,120) }
+                $label += " - $account"
+            }
+        }
+        $list += [pscustomobject]@{ Directory = $dir.Name; Display = $label }
+    }
+    if (-not (Test-ChromeProfileName $last) -or -not @($list | Where-Object { $_.Directory -ceq $last }).Count) { $last = '' }
+    return @{ Profiles = @($list); Last = $last }
+}
+function Get-AutomaticChromeProfile($Snapshot) {
+    if ($Snapshot.Last) { return [string]$Snapshot.Last }
+    if (@($Snapshot.Profiles).Count -eq 1) { return [string]$Snapshot.Profiles[0].Directory }
+    return ''
+}
+function Read-LauncherConfig {
+    if (-not (Test-Path -LiteralPath $configFile -PathType Leaf)) { return $null }
+    try { return (Get-Content -LiteralPath $configFile -Raw -Encoding UTF8 | ConvertFrom-Json) } catch { return $null }
+}
+function Get-SavedUrl {
+    $config = Read-LauncherConfig
+    if ($config -and $config.PSObject.Properties['url'] -and (Test-SipegUrl ([string]$config.url))) { return ([string]$config.url).Trim() }
+    return ''
+}
+function Get-SavedChromeProfile {
+    $config = Read-LauncherConfig
+    if ($config -and $config.PSObject.Properties['chrome_profile']) { return [string]$config.chrome_profile }
+    return ''
+}
+function Save-Url([string]$Url, [string]$Profile = '') {
+    if (-not (Test-SipegUrl $Url)) { throw 'Alamat bukan URL deployment Apps Script yang valid.' }
+    if ($Profile -and -not (Test-ChromeProfileName $Profile)) { throw 'Profil Chrome tidak valid.' }
+    $root = Get-ChromeUserDataRoot
+    if ($Profile -and (-not $root -or -not (Test-Path -LiteralPath (Join-Path $root $Profile) -PathType Container))) { throw 'Profil Chrome tidak ditemukan. Pilih kembali profil di pengaturan.' }
+    [void](New-Item -ItemType Directory -Path (Split-Path -Parent $configFile) -Force)
+    $existing = Read-LauncherConfig; $data = @{}
+    if ($existing) { foreach ($prop in $existing.PSObject.Properties) { $data[$prop.Name] = $prop.Value } }
+    $data.url = $Url.Trim(); $data.chrome_profile = $Profile
+    # Save only the profile directory identifier, not names, email or passwords.
+    $data | ConvertTo-Json -Depth 20 -Compress | Set-Content -LiteralPath $configFile -Encoding UTF8
+}
+
+function Open-Sipeg([string]$Url, [string]$Profile = '') {
     if (-not (Test-SipegUrl $Url)) { throw 'Alamat aplikasi tidak valid. Buka pengaturan dan masukkan URL yang benar.' }
     $chrome = Get-ChromePath
     if (-not $chrome) { throw 'Google Chrome tidak ditemukan. Instal Chrome untuk membuka jendela aplikasi.' }
-    # The validated URL contains no whitespace or arbitrary flags. Do not add
-    # a user-data-dir or profile-directory: Chrome controls the signed-in profile.
-    Start-Process -FilePath $chrome -ArgumentList @("--app=$($Url.Trim())") -ErrorAction Stop | Out-Null
+    # Prefer the saved profile, otherwise Chrome's last used profile. Profile
+    # names are validated and paths must already exist; never create a new one.
+    $root = Get-ChromeUserDataRoot
+    if (-not $Profile) { $Profile = Get-AutomaticChromeProfile (Get-ChromeProfileSnapshot $root) }
+    $arguments = @()
+    if ($Profile) {
+        if (-not (Test-ChromeProfileName $Profile) -or -not $root -or -not (Test-Path -LiteralPath (Join-Path $root $Profile) -PathType Container)) { throw 'Profil Chrome tersimpan tidak tersedia. Pilih kembali profil pada Pengaturan.' }
+        $arguments += "--profile-directory=`"$Profile`""
+    }
+    $arguments += "--app=$($Url.Trim())"
+    Start-Process -FilePath $chrome -ArgumentList $arguments -ErrorAction Stop | Out-Null
 }
 
 function Open-SipegInBrowser([string]$Url) {
@@ -102,9 +186,13 @@ if ($SelfTest) {
     $rejected = $false
     try { [void](Get-BundledSourcePath '../Code.gs') } catch { $rejected = $true }
     if (-not $rejected) { throw 'Tes pembatasan nama berkas gagal.' }
-    # Mock process dispatch and discovery: never open a real browser in SelfTest.
+    # Mock browser and Chrome profile data: do not touch real user profiles.
     function Get-ChromePath { return $script:SelfTestChrome }
+    function Get-ChromeUserDataRoot { return $script:SelfTestRoot }
     function Start-Process { [CmdletBinding()] param([string]$FilePath, [string[]]$ArgumentList); $script:SelfTestFile = $FilePath; $script:SelfTestArgs = $ArgumentList }
+    $script:SelfTestRoot = Join-Path ([System.IO.Path]::GetTempPath()) ('santan-profile-test-' + [Guid]::NewGuid().ToString('N'))
+    [void](New-Item -ItemType Directory -Path $script:SelfTestRoot)
+    try {
     $script:SelfTestChrome = 'C:\Program Files\Google\Chrome\Application\chrome.exe'
     $script:SelfTestFile = ''; $script:SelfTestArgs = @()
     Open-Sipeg 'https://script.google.com/macros/s/abc/exec?authuser=1'
@@ -118,6 +206,42 @@ if ($SelfTest) {
     if (-not $blocked -or $script:SelfTestFile) { throw 'Tes Chrome tidak ditemukan gagal.' }
     Open-SipegInBrowser 'https://script.google.com/macros/s/abc/exec'
     if ($script:SelfTestFile -cne 'https://script.google.com/macros/s/abc/exec') { throw 'Tes browser cadangan gagal.' }
+    # Cold start: use Chrome's existing last-used profile without starting a
+    # separate browser, and preserve old configuration and unrelated fields.
+    [void](New-Item -ItemType Directory -Path (Join-Path $script:SelfTestRoot 'Default'))
+    [void](New-Item -ItemType Directory -Path (Join-Path $script:SelfTestRoot 'Profile 2'))
+    [void](New-Item -ItemType Directory -Path (Join-Path $script:SelfTestRoot 'Guest Profile'))
+    $state = '{"profile":{"last_used":"Profile 2","info_cache":{"Default":{"name":"Personal"},"Profile 2":{"name":"Work","user_name":"work@example.test"}}}}'
+    [IO.File]::WriteAllText((Join-Path $script:SelfTestRoot 'Local State'), $state, [Text.Encoding]::UTF8)
+    $snapshot = Get-ChromeProfileSnapshot $script:SelfTestRoot
+    if (@($snapshot.Profiles).Count -ne 2 -or $snapshot.Last -cne 'Profile 2') { throw 'Tes daftar profil gagal.' }
+    if ((Get-AutomaticChromeProfile $snapshot) -cne 'Profile 2') { throw 'Tes profil terakhir gagal.' }
+    $script:SelfTestChrome = 'C:\Program Files\Google\Chrome\Application\chrome.exe'
+    $script:SelfTestFile = ''; $script:SelfTestArgs = @()
+    Open-Sipeg 'https://script.google.com/macros/s/abc/exec?authuser=1'
+    if ($script:SelfTestArgs.Count -ne 2 -or $script:SelfTestArgs[0] -cne '--profile-directory="Profile 2"' -or $script:SelfTestArgs[1] -cne '--app=https://script.google.com/macros/s/abc/exec?authuser=1') { throw 'Tes pembukaan profil terakhir gagal.' }
+    Open-Sipeg 'https://script.google.com/macros/s/abc/exec' 'Default'
+    if ($script:SelfTestArgs[0] -cne '--profile-directory="Default"') { throw 'Tes profil pilihan gagal.' }
+    foreach ($bad in @('Profile 0','Profile 1" --guest','../Default','Profile 99')) {
+        $script:SelfTestFile = ''; $blocked = $false
+        try { Open-Sipeg 'https://script.google.com/macros/s/abc/exec' $bad } catch { $blocked = $true }
+        if (-not $blocked -or $script:SelfTestFile) { throw 'Tes penolakan profil gagal.' }
+    }
+    $script:configFile = Join-Path $script:SelfTestRoot 'config\launcher.json'
+    [void](New-Item -ItemType Directory -Path (Split-Path -Parent $script:configFile))
+    '{"url":"https://script.google.com/macros/s/old/exec","extra":"keep"}' | Set-Content -LiteralPath $script:configFile -Encoding UTF8
+    if ((Get-SavedUrl) -cne 'https://script.google.com/macros/s/old/exec' -or (Get-SavedChromeProfile) -cne '') { throw 'Tes kompatibilitas konfigurasi lama gagal.' }
+    Save-Url 'https://script.google.com/macros/s/new/exec' 'Profile 2'
+    $saved = Get-Content -LiteralPath $script:configFile -Raw -Encoding UTF8 | ConvertFrom-Json
+    if ($saved.url -cne 'https://script.google.com/macros/s/new/exec' -or $saved.chrome_profile -cne 'Profile 2' -or $saved.extra -cne 'keep') { throw 'Tes penyimpanan profil gagal.' }
+    if ((Get-Content -LiteralPath $script:configFile -Raw -Encoding UTF8) -match 'work@example.test') { throw 'Akun tidak boleh disimpan pada konfigurasi.' }
+    $badState = '{"profile":{"last_used":"../../outside"}}'
+    [IO.File]::WriteAllText((Join-Path $script:SelfTestRoot 'Local State'), $badState, [Text.Encoding]::UTF8)
+    $snapshot = Get-ChromeProfileSnapshot $script:SelfTestRoot
+    if ($snapshot.Last -or (Get-AutomaticChromeProfile $snapshot)) { throw 'Tes profil otomatis ambigu gagal.' }
+    Remove-Item -LiteralPath (Join-Path $script:SelfTestRoot 'Profile 2') -Force
+    $snapshot = Get-ChromeProfileSnapshot $script:SelfTestRoot
+    if ((Get-AutomaticChromeProfile $snapshot) -cne 'Default') { throw 'Tes satu profil gagal.' }
     foreach ($case in @(
         @{ Launched = $true; Report = $true; Code = 10 },
         @{ Launched = $false; Report = $true; Code = 0 },
@@ -126,7 +250,8 @@ if ($SelfTest) {
     )) {
         if ((Get-LaunchResult $case.Launched $case.Report) -ne $case.Code) { throw 'Tes status peluncuran gagal.' }
     }
-    Write-Output 'Tes validasi URL, status peluncuran dan berkas bawaan berhasil.'
+    Write-Output 'Tes validasi URL, profil Chrome, status peluncuran dan berkas bawaan berhasil.'
+    } finally { if (Test-Path -LiteralPath $script:SelfTestRoot) { Remove-Item -LiteralPath $script:SelfTestRoot -Recurse -Force } }
     exit 0
 }
 
@@ -139,24 +264,6 @@ $configFile = Join-Path $folder 'launcher.json'
 
 function Show-Message([string]$Text, [string]$Kind = 'Information') {
     [void][System.Windows.Forms.MessageBox]::Show($Text, $caption, 'OK', $Kind)
-}
-
-function Get-SavedUrl {
-    if (-not (Test-Path -LiteralPath $configFile -PathType Leaf)) { return '' }
-    try {
-        $config = Get-Content -LiteralPath $configFile -Raw -Encoding UTF8 | ConvertFrom-Json
-        if ($config -and $config.PSObject.Properties.Name -contains 'url' -and (Test-SipegUrl ([string]$config.url))) {
-            return ([string]$config.url).Trim()
-        }
-    } catch { }
-    return ''
-}
-
-function Save-Url([string]$Url) {
-    if (-not (Test-SipegUrl $Url)) { throw 'Alamat bukan URL deployment Apps Script yang valid.' }
-    [void](New-Item -ItemType Directory -Path $folder -Force)
-    # Only the public deployment address is stored. Never save login credentials.
-    @{ url = $Url.Trim() } | ConvertTo-Json -Compress | Set-Content -LiteralPath $configFile -Encoding UTF8
 }
 
 function New-DesktopShortcut([bool]$ReplaceExisting = $false) {
@@ -337,14 +444,14 @@ function Show-InstallWizard([string]$ExistingUrl, [System.Windows.Forms.IWin32Wi
     return ''
 }
 
-function Show-Setup([string]$CurrentUrl) {
+function Show-Setup([string]$CurrentUrl, [string]$SavedProfile) {
     $form = New-Object System.Windows.Forms.Form
     $form.Text = $caption
     if ($env:SANTAN_EXE_PATH -and (Test-Path -LiteralPath $env:SANTAN_EXE_PATH -PathType Leaf)) {
         try { $form.Icon = [System.Drawing.Icon]::ExtractAssociatedIcon($env:SANTAN_EXE_PATH) } catch { }
     }
-    $form.ClientSize = New-Object System.Drawing.Size(620, 475)
-    $form.MinimumSize = New-Object System.Drawing.Size(630, 510)
+    $form.ClientSize = New-Object System.Drawing.Size(620, 540)
+    $form.MinimumSize = New-Object System.Drawing.Size(630, 575)
     $form.StartPosition = 'CenterScreen'
     $form.Font = New-Object System.Drawing.Font('Segoe UI', 9)
     $form.BackColor = [System.Drawing.Color]::White
@@ -394,9 +501,33 @@ function Show-Setup([string]$CurrentUrl) {
     $example.Text = 'Gunakan URL web app /exec. Jika perlu, ?authuser=0 atau ?authuser=1 dapat disertakan.'
     $form.Controls.Add($example)
 
+    $profileLabel = New-Object System.Windows.Forms.Label
+    $profileLabel.Text = 'Profil Chrome yang digunakan untuk aplikasi'
+    $profileLabel.Location = New-Object System.Drawing.Point(27, 310)
+    $profileLabel.AutoSize = $true
+    $form.Controls.Add($profileLabel)
+    $profiles = Get-ChromeProfileSnapshot (Get-ChromeUserDataRoot)
+    $profileBox = New-Object System.Windows.Forms.ComboBox
+    $profileBox.Location = New-Object System.Drawing.Point(27, 335)
+    $profileBox.Size = New-Object System.Drawing.Size(565, 28)
+    $profileBox.DropDownStyle = [System.Windows.Forms.ComboBoxStyle]::DropDownList
+    $profileBox.DisplayMember = 'Display'
+    [void]$profileBox.Items.Add([pscustomobject]@{Directory=''; Display='Otomatis (profil terakhir Chrome)'})
+    $selected = 0
+    foreach ($item in $profiles.Profiles) {
+        [void]$profileBox.Items.Add($item)
+        if ($SavedProfile -ceq $item.Directory) { $selected = $profileBox.Items.Count - 1 }
+    }
+    if ($SavedProfile -and $selected -eq 0) {
+        [void]$profileBox.Items.Add([pscustomobject]@{Directory=$SavedProfile; Display='Profil tersimpan tidak ditemukan - pilih profil lain'})
+        $selected = $profileBox.Items.Count - 1
+    }
+    $profileBox.SelectedIndex = $selected
+    $form.Controls.Add($profileBox)
+
     $shortcutOption = New-Object System.Windows.Forms.CheckBox
     $shortcutOption.Text = 'Buat / perbarui shortcut SANTAN di Desktop'
-    $shortcutOption.Location = New-Object System.Drawing.Point(27, 315)
+    $shortcutOption.Location = New-Object System.Drawing.Point(27, 380)
     $shortcutOption.Size = New-Object System.Drawing.Size(550, 30)
     $desktopDir = [Environment]::GetFolderPath('DesktopDirectory')
     $shortcutOption.Checked = [bool]$desktopDir
@@ -404,14 +535,14 @@ function Show-Setup([string]$CurrentUrl) {
 
     $cancel = New-Object System.Windows.Forms.Button
     $cancel.Text = 'Batal'
-    $cancel.Location = New-Object System.Drawing.Point(387, 402)
+    $cancel.Location = New-Object System.Drawing.Point(387, 462)
     $cancel.Size = New-Object System.Drawing.Size(88, 34)
     $cancel.Add_Click({ $form.DialogResult = [System.Windows.Forms.DialogResult]::Cancel; $form.Close() })
     $form.Controls.Add($cancel)
 
     $save = New-Object System.Windows.Forms.Button
     $save.Text = 'Simpan dan buka'
-    $save.Location = New-Object System.Drawing.Point(482, 402)
+    $save.Location = New-Object System.Drawing.Point(482, 462)
     $save.Size = New-Object System.Drawing.Size(110, 34)
     $save.BackColor = [System.Drawing.Color]::FromArgb(22, 41, 77)
     $save.ForeColor = [System.Drawing.Color]::White
@@ -423,7 +554,7 @@ function Show-Setup([string]$CurrentUrl) {
             return
         }
         try {
-            Save-Url $candidate
+            Save-Url $candidate ([string]$profileBox.SelectedItem.Directory)
             if ($shortcutOption.Checked) {
                 try {
                     $shortcutPath = Join-Path ([Environment]::GetFolderPath('DesktopDirectory')) 'SANTAN KELAPA.lnk'
@@ -450,12 +581,12 @@ function Show-Setup([string]$CurrentUrl) {
 $launched = $false
 try {
     $url = Get-SavedUrl
-    if ($Configure -or -not $url) { $url = Show-Setup $url }
+    if ($Configure -or -not $url) { $url = Show-Setup $url (Get-SavedChromeProfile) }
     if ($url) {
-        try { Open-Sipeg $url; $launched = $true }
+        try { Open-Sipeg $url (Get-SavedChromeProfile); $launched = $true }
         catch {
             $reason = $_.Exception.Message
-            $answer = [System.Windows.Forms.MessageBox]::Show("Jendela aplikasi tidak dapat dimulai: $reason`r`n`r`nBuka sementara di browser bawaan?", $caption, 'YesNo', 'Warning')
+            $answer = [System.Windows.Forms.MessageBox]::Show("Jendela aplikasi tidak dapat dimulai: $reason`r`n`r`nBuka sementara di browser bawaan? Akun atau profil dapat berbeda.", $caption, 'YesNo', 'Warning')
             if ($answer -eq [System.Windows.Forms.DialogResult]::Yes) { Open-SipegInBrowser $url; $launched = $true }
             elseif (-not $ReportLaunch) { exit 1 }
         }
