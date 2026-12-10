@@ -46,7 +46,7 @@ for(const [sub,category] of [['Kartu Keluarga','01_IDENTITAS'],['KTP','01_IDENTI
 }
 assert.equal(saved.filter(x=>x.data.sub_kategori==='PBB').length,2,'a new PBB does not overwrite the previous upload');
 const count=saved.length;
-assert.equal(ctx.api({action:'uploadDokumen',payload:{token:'t',pegawaiId:'p1',kategori:'01_IDENTITAS',nama_dokumen:'KTP',file:{data:'A'.repeat(2*1024*1024)}}}).ok,false,'oversized file rejected before saving');
+assert.equal(ctx.api({action:'uploadDokumen',payload:{token:'t',pegawaiId:'p1',kategori:'01_IDENTITAS',nama_dokumen:'KTP',file:{data:'AAAA',nama:'x.pdf',mime:'application/pdf'}}}).ok,false,'invalid file content is rejected');
 assert.equal(saved.length,count);
 // Replacement and the other document modules use the same Drive File API.
 const archive=saved[0].data, archiveOldId=archive.drive_file_id;
@@ -70,6 +70,22 @@ for(const [action,sheet,extra] of [['uploadEkinerja','E_KINERJA',{kategori:'PELA
  const failed=ctx.api({action:'editKinerjaDokumen',payload:{token:'t',tipe:sheet,id:row.id,nama_dokumen:'Gagal',file:jpg}});updateFailure=false;
  assert.equal(failed.ok,false);assert.equal(row.drive_file_id,current);assert.equal(driveFiles.at(-1).trashed,true);
 }
+// Above the former 10 MB server limit, every document route accepts the
+// payload. The Drive helper is stubbed here to avoid allocating huge byte arrays;
+// its real MIME and magic-byte checks are exercised above with small files.
+const originalSave=ctx.saveBase64ToFolder_, bigBytes=Buffer.alloc(10*1024*1024+1);bigBytes.write('%PDF');
+const bigFile={nama:'besar.pdf',mime:'application/pdf',data:bigBytes.toString('base64')};let bigSequence=0;
+ctx.saveBase64ToFolder_=(folder,name,mime,bytes)=>{assert.equal(bytes,bigFile.data);return {getName:()=>name,getId:()=>`big${++bigSequence}`,getSize:()=>bigBytes.length,getMimeType:()=>mime,setTrashed:()=>{}}};
+const base={token:'t',pegawaiId:'p1',nama_dokumen:'Besar',file:bigFile};
+for(const [action,extra] of [['uploadDokumen',{kategori:'01_IDENTITAS'}],['uploadEkinerja',{tahun:'2026',periode:'TAHUNAN'}],['uploadSkp',{tahun:'2026'}]]){
+ const r=ctx.api({action,payload:{...base,...extra}});assert.equal(r.ok,true,action+': '+r.error);assert.equal(r.data.dokumen.ukuran,bigBytes.length);
+}
+const bigArchive=saved.filter(r=>r.name==='ARSIP_DOKUMEN').at(-1).data;
+let bigResult=ctx.api({action:'replaceDokumen',payload:{token:'t',id:bigArchive.id,file:bigFile}});assert.equal(bigResult.ok,true,bigResult.error);
+for(const type of ['E_KINERJA','SKP']){const row=saved.filter(r=>r.name===type).at(-1).data;bigResult=ctx.api({action:'editKinerjaDokumen',payload:{token:'t',tipe:type,id:row.id,nama_dokumen:'Besar',file:bigFile}});assert.equal(bigResult.ok,true,bigResult.error)}
+ctx.saveBase64ToFolder_=originalSave;
+const photoResult=ctx.api({action:'uploadFoto',payload:{token:'t',pegawaiId:'p1',original:{mime:'image/jpeg',data:bigFile.data}}});
+assert.equal(photoResult.ok,false,'separate photo size limit remains in force');assert.match(photoResult.error,/Ukuran foto melebihi batas/);
 user.status='NONAKTIF';
 assert.equal(ctx.api({action:'uploadDokumen',payload:{token:'t'}}).ok,false,'inactive session cannot upload');
 console.log('Archive storage checks passed (stubbed services).');

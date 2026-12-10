@@ -553,10 +553,11 @@ function fileInfoPayload_(file) {
   return { name: blob.getName(), mime: blob.getContentType(), size: blob.getBytes().length, data: Utilities.base64Encode(blob.getBytes()) };
 }
 
+// Photo limits remain separate. Legacy MAX_DOKUMEN_MB is retained in saved
+// settings for compatibility, but no longer rejects document uploads.
 function maxBytes_(kind) {
   const s = getSettingsObj_();
-  const mb = (kind === 'FOTO') ? (parseFloat(s.MAX_FOTO_MB) || 5) : (parseFloat(s.MAX_DOKUMEN_MB) || 10);
-  return mb * 1024 * 1024;
+  return (parseFloat(s.MAX_FOTO_MB) || 5) * 1024 * 1024;
 }
 
 /** Access only files referenced by application records and permitted modules. */
@@ -903,7 +904,6 @@ const uploadDokumen = W_('ARSIP', function (payload, sess) {
   if (!file.data) throw new Error('File dokumen wajib dipilih.');
   if (!payload.kategori) throw new Error('Kategori dokumen wajib dipilih.');
   if (!payload.nama_dokumen) throw new Error('Nama dokumen wajib diisi.');
-  if (file.data.length * 0.75 > maxBytes_('DOC')) throw new Error('Ukuran file melebihi batas maksimal.');
   const autoKgb = String(payload.sinkron_kgb || '') === 'YA';
   if (autoKgb) {
     requireModule_(sess, 'MONITORING_KGB');
@@ -952,7 +952,6 @@ const replaceDokumen = W_('ARSIP', function (payload, sess) {
   const p = findObj_('PEGAWAI', d.pegawai_id);
   const file = payload.file || {};
   if (!file.data) throw new Error('File pengganti wajib dipilih.');
-  if (file.data.length * 0.75 > maxBytes_('DOC')) throw new Error('Ukuran file melebihi batas maksimal.');
   const folder = kategoriFolder_(p, d.kategori);
   const f = saveBase64ToFolder_(folder, file.nama, file.mime, file.data);
   // Keep the previous file in its original employee folder for audit.
@@ -1080,7 +1079,6 @@ const uploadEkinerja = W_('E_KINERJA', function (payload, sess) {
   if (!file.data) throw new Error('File wajib dipilih (PDF atau gambar).');
   if (!payload.tahun || !payload.periode) throw new Error('Tahun dan periode wajib diisi.');
   if (!payload.nama_dokumen) throw new Error('Nama dokumen wajib diisi.');
-  if (file.data.length * 0.75 > maxBytes_('DOC')) throw new Error('Ukuran file melebihi batas maksimal.');
   const folder = childFolder_(childFolder_(kategoriFolder_(p, ekinerjaFolder_(payload.kategori)), String(payload.tahun).replace(/[^0-9]/g,'')), String(payload.periode).replace(/[^A-Za-z0-9_-]/g,''));
   const f = saveBase64ToFolder_(folder, file.nama, file.mime, file.data);
   const row = insertObj_('E_KINERJA', {
@@ -1121,7 +1119,6 @@ const uploadSkp = W_('SKP', function (payload, sess) {
   if (!file.data) throw new Error('File wajib dipilih.');
   if (!payload.tahun) throw new Error('Tahun SKP wajib diisi.');
   if (!payload.nama_dokumen) throw new Error('Nama dokumen wajib diisi.');
-  if (file.data.length * 0.75 > maxBytes_('DOC')) throw new Error('Ukuran file melebihi batas maksimal.');
   const folder = childFolder_(childFolder_(kategoriFolder_(p, '09_SKP'), String(payload.tahun).replace(/[^0-9]/g,'')), String(payload.periode || 'TAHUNAN').replace(/[^A-Za-z0-9_-]/g,''));
   const f = saveBase64ToFolder_(folder, file.nama, file.mime, file.data);
   const row = insertObj_('SKP', {
@@ -1156,7 +1153,7 @@ const editKinerjaDokumen = W_(null, function(payload, sess) {
   const patch = { nama_dokumen: name, keterangan: String(payload.keterangan || ''), status: 'MENUNGGU' };
   let f = null;
   if (payload.file) {
-    if (!payload.file.data || payload.file.data.length * 0.75 > maxBytes_('DOC')) throw new Error('File kosong atau terlalu besar.');
+    if (!payload.file.data) throw new Error('File kosong.');
     const employee = findObj_('PEGAWAI', d.pegawai_id);
     if (!employee) throw new Error('Pegawai dokumen tidak ditemukan.');
     const folder = childFolder_(childFolder_(kategoriFolder_(employee, payload.tipe === 'SKP' ? '09_SKP' : ekinerjaFolder_(d.kategori)), String(d.tahun).replace(/[^0-9]/g,'')), String(d.periode || 'TAHUNAN').replace(/[^A-Za-z0-9_-]/g,''));
