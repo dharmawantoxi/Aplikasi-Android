@@ -256,13 +256,17 @@ let profileData=null, profileTab=0;
 const pendingDeletes=new Set();
 const profileTabs=['Data Pribadi','Kepegawaian','Foto Pegawai','SK Pengangkatan','Riwayat Pangkat','Riwayat KGB','Jabatan dan Mutasi','Pendidikan','Diklat dan Sertifikat','Arsip e-Kinerja','SKP','Penilaian Kinerja','Cuti dan Izin','Penghargaan','Dokumen Lainnya','Riwayat Perubahan'];
 function profileTable(headers, data){return table(headers,data)}
-function docRows(docs,kind='arsip'){return profileTable(['Dokumen','Kategori','Aksi'],docs.map(d=>[esc(d.nama_dokumen),esc(d.kategori||d.jenis_dokumen||d.periode),(d.drive_file_id?btn('preview',d.drive_file_id,'Preview')+btn('download',d.drive_file_id,'Unduh'):'')+btn('profileDeleteDoc',kind+'|'+d.id,'Hapus')]))}
+function profileDocumentActions(d,kind){return (d.drive_file_id?btn('preview',d.drive_file_id,'Preview')+btn('download',d.drive_file_id,'Unduh'):'')+(kind==='arsip'?btn('profileEditDoc',d.id,'Edit informasi'):'')+btn('profileDeleteDoc',kind+'|'+d.id,'Hapus')}
+function docRows(docs,kind='arsip'){
+ if(kind!=='arsip')return profileTable(['Dokumen','Kategori','Aksi'],docs.map(d=>[esc(d.nama_dokumen),esc(d.kategori||d.jenis_dokumen||d.periode),profileDocumentActions(d,kind)]));
+ return profileTable(['Dokumen','Kategori','Subkategori','Nomor dokumen','Tanggal tercatat','Keterangan','Aksi'],docs.map(d=>[esc(d.nama_dokumen||'—'),esc(d.kategori||'—'),esc(d.sub_kategori||'—'),esc(d.nomor_dokumen||'—'),esc(d.tanggal_dokumen||'—'),esc(d.keterangan||'—'),profileDocumentActions(d,kind)]));
+}
 // Archive rows and manually entered history are independent records. Showing a
 // document here never creates or changes a person's education/career history.
 function profileArchiveSection(p,category,label){
  if(!allowed('ARSIP'))return '';
  const docs=p.dokumen.filter(d=>d.kategori===category);
- return `<section class="mt-4"><h5>${esc(label)}</h5><p class="notice">Dokumen dalam kategori ${esc(category)}. Riwayat di atas diisi terpisah.</p>${docRows(docs)}</section>`;
+ return `<section class="mt-4"><h5>${esc(label)}</h5><p class="notice">Dokumen dalam kategori ${esc(category)}. Riwayat diisi terpisah. Tanggal tercatat dapat berupa tanggal unggah jika tanggal dokumen tidak diisi.</p>${docRows(docs)}</section>`;
 }
 function profileAllDocuments(p){
  const items=[];
@@ -271,12 +275,12 @@ function profileAllDocuments(p){
  if(allowed('SKP'))p.skp.forEach(d=>items.push({d,kind:'skp',category:'SKP'}));
  items.sort((a,b)=>String(b.d.created_at||'').localeCompare(String(a.d.created_at||'')));
  const list=items.map(({d,kind,category})=>[
-  esc(d.nama_dokumen||d.nama_file||'Dokumen'),esc(category),esc(d.sub_kategori||d.jenis_dokumen||'—'),
-  (d.drive_file_id?btn('preview',d.drive_file_id,'Preview')+btn('download',d.drive_file_id,'Unduh'):'')+btn('profileDeleteDoc',kind+'|'+d.id,'Hapus')
+  esc(d.nama_dokumen||d.nama_file||'Dokumen'),esc(category),esc(d.sub_kategori||d.jenis_dokumen||'—'),esc(d.nomor_dokumen||'—'),esc(d.tanggal_dokumen||'—'),esc(d.keterangan||'—'),
+  profileDocumentActions(d,kind)
  ]);
- return `<section class="mt-4" id="profileAllDocuments"><h5>Semua dokumen pegawai</h5><p class="notice">Arsip, e-Kinerja dan SKP yang tersimpan untuk pegawai ini. Dokumen tidak otomatis mengisi riwayat pendidikan atau kepegawaian.</p>${table(['Dokumen','Kategori','Subkategori / Jenis','Aksi'],list)}</section>`;
+ return `<section class="mt-4" id="profileAllDocuments"><h5>Semua dokumen pegawai</h5><p class="notice">Arsip, e-Kinerja dan SKP yang tersimpan untuk pegawai ini. Dokumen tidak otomatis mengisi riwayat pendidikan atau kepegawaian.</p>${table(['Dokumen','Kategori','Subkategori / Jenis','Nomor dokumen','Tanggal tercatat','Keterangan','Aksi'],list)}</section>`;
 }
-function profileHist(kind, entries, cols){let can=allowed(kind==='PANGKAT'?'MONITORING_KP':kind==='KGB'?'MONITORING_KGB':'PEGAWAI'),add=can?btn('newHistory',kind,'Tambah'):'', keys=cols.map(c=>c[0]);return add+profileTable([...cols.map(c=>c[1]),'Aksi'],entries.map(r=>[...keys.map(k=>esc(r[k]||'—')),can?(r.dokumen_id?'Bersumber dari SK':btn('editHistory',kind+'|'+r.id,'Edit')+btn('deleteHistory',kind+'|'+r.id,'Hapus')):'—']))}
+function profileHist(kind, entries, cols, emptyText=''){let can=allowed(kind==='PANGKAT'?'MONITORING_KP':kind==='KGB'?'MONITORING_KGB':'PEGAWAI'),add=can?btn('newHistory',kind,kind==='PENDIDIKAN'?'Tambah riwayat':'Tambah'):'', keys=cols.map(c=>c[0]);return add+(!entries.length&&emptyText?`<p class="notice mt-2">${esc(emptyText)}</p>`:profileTable([...cols.map(c=>c[1]),'Aksi'],entries.map(r=>[...keys.map(k=>esc(r[k]||'—')),can?(r.dokumen_id?'Bersumber dari SK':btn('editHistory',kind+'|'+r.id,'Edit')+btn('deleteHistory',kind+'|'+r.id,'Hapus')):'—'])))}
 async function openProfile(id, tab=0){
  const nav=navigationId, version=modalVersion, request=++profileRequest;
  let p;
@@ -341,6 +345,27 @@ function personalDocForm(kind){
    }finally{modalSaving=false;unlock()}
  };
 }
+// Edit only metadata, never the file, owner, category or unmodified legacy values.
+function profileEditDocument(id){
+ const p=profileData,tab=profileTab,doc=p&&p.dokumen.find(d=>d.id===id);
+ if(!doc||!allowed('ARSIP'))throw Error('Dokumen tidak ditemukan pada profil ini.');
+ modal('Edit informasi dokumen',form(`<div class="col-12 notice">Kategori dan file tidak berubah. Tanggal tercatat dapat berupa tanggal unggah jika tanggal dokumen tidak diisi saat unggah. SK sumber riwayat KGB tidak dapat diubah.</div>`+field('nama_dokumen','Nama dokumen','text',doc.nama_dokumen||'',true)+field('nomor_dokumen','Nomor dokumen / ijazah','text',doc.nomor_dokumen||'')+field('tanggal_dokumen','Tanggal tercatat','date',doc.tanggal_dokumen||'')+field('keterangan','Keterangan','text',doc.keterangan||'')));
+ const names=['nama_dokumen','nomor_dokumen','tanggal_dokumen','keterangan'];
+ const initial=Object.fromEntries(names.map(name=>[name,$('#form [name='+name+']').value]));
+ if(doc.tanggal_dokumen&&!initial.tanggal_dokumen){const warning=document.createElement('div');warning.className='col-12 notice';warning.textContent='Tanggal lama tidak dapat ditampilkan di pemilih tanggal: '+doc.tanggal_dokumen+'. Tanggal lama tetap disimpan jika kolom tanggal tidak diubah.';$('#form .row').appendChild(warning)}
+ $('#cancel').onclick=()=>{if(confirmDiscard())showProfile(p,tab)};
+ $('#form').onsubmit=async e=>{
+  e.preventDefault();if(modalSaving)return;
+  const data=new FormData(e.target),payload={id};
+  for(const name of names)if(data.get(name)!==initial[name])payload[name]=data.get(name);
+  if(Object.keys(payload).length===1){modalDirty=false;showProfile(p,tab);return}
+  if(Object.prototype.hasOwnProperty.call(payload,'tanggal_dokumen')&&!payload.tanggal_dokumen)payload.tahun='';
+  const unlock=lockForm(e.target,e.submitter),nav=navigationId,version=modalVersion;modalSaving=true;let saved=false;
+  try{await rpc('updateDokumenMeta',payload);saved=true;modalDirty=false;toast('Informasi dokumen disimpan.');if(nav===navigationId&&version===modalVersion)await openProfile(p.id,tab)}
+  catch(err){if(saved){if(nav===navigationId&&version===modalVersion)close();toast('Informasi tersimpan, tetapi profil gagal dimuat. Buka kembali profil.',true)}else toast(err.message,true)}
+  finally{modalSaving=false;unlock()}
+ };
+}
 function renderProfileTab(){let p=profileData,t=profileTab, body='';
  document.querySelectorAll('#modalBody [data-action=profileTab]').forEach(b=>{const active=Number(b.dataset.id)===t;b.classList.toggle('btn-main',active);b.classList.toggle('btn-light',!active);b.setAttribute('aria-selected',String(active))});const details=keys=>`<div class="table-responsive"><table class="table table-sm">${pegFields.filter(x=>keys.includes(x[0])).map(([k,l])=>`<tr><th>${esc(l)}</th><td>${esc(p[k]||'—')}</td></tr>`).join('')}</table></div>`;
 if(t===0)body=details(pegFields.slice(0,13).map(x=>x[0]))+profileAllDocuments(p)+personalDocsPanel(p);
@@ -356,7 +381,7 @@ if(t===3)body=allowed('ARSIP')?docRows(p.dokumen.filter(d=>d.kategori==='02_SK_P
 if(t===4)body=(allowed('MONITORING_KP')?profileHist('PANGKAT',p.riwayat_pangkat,[['pangkat','Pangkat'],['golongan','Golongan'],['nomor_sk','Nomor SK'],['tmt','TMT']]):'<p>Modul pangkat tidak diizinkan.</p>')+profileArchiveSection(p,'03_KEPANGKATAN','Dokumen kepangkatan');
 if(t===5)body=(allowed('MONITORING_KGB')?profileHist('KGB',p.riwayat_kgb,[['gaji_pokok','Gaji pokok'],['nomor_sk','Nomor SK'],['tmt_kgb','TMT']]):'<p>Modul KGB tidak diizinkan.</p>')+profileArchiveSection(p,'04_KENAIKAN_GAJI_BERKALA','Dokumen KGB');
 if(t===6)body=profileHist('JABATAN',p.riwayat_jabatan,[['jenis','Jenis'],['jabatan','Jabatan'],['unit_kerja','Unit'],['tmt','TMT']])+profileArchiveSection(p,'05_JABATAN_DAN_MUTASI','Dokumen jabatan dan mutasi');
-if(t===7)body=profileHist('PENDIDIKAN',p.riwayat_pendidikan,[['jenjang','Jenjang'],['institusi','Institusi'],['program_studi','Prodi'],['tahun_lulus','Tahun']])+profileArchiveSection(p,'06_PENDIDIKAN','Dokumen pendidikan dan ijazah');
+if(t===7)body=profileArchiveSection(p,'06_PENDIDIKAN','Dokumen pendidikan dan ijazah')+'<section class="mt-4"><h5>Riwayat pendidikan</h5><p class="notice">Riwayat diisi terpisah dari dokumen. Data tidak dibaca otomatis dari file ijazah.</p>'+profileHist('PENDIDIKAN',p.riwayat_pendidikan,[['jenjang','Jenjang'],['institusi','Institusi'],['program_studi','Prodi'],['tahun_lulus','Tahun'],['nomor_ijazah','Nomor ijazah']], 'Riwayat pendidikan belum diisi. Klik Tambah riwayat untuk mencatat jenjang, institusi, prodi, tahun lulus dan nomor ijazah.')+'</section>';
 if(t===8)body=profileHist('DIKLAT',p.riwayat_diklat,[['nama_diklat','Diklat'],['penyelenggara','Penyelenggara'],['tahun','Tahun'],['nomor_sertifikat','Sertifikat']])+profileArchiveSection(p,'07_DIKLAT_DAN_SERTIFIKAT','Dokumen diklat dan sertifikat');
 if(t===9)body=allowed('E_KINERJA')?btn('profileUpload','ekinerja','Unggah e-Kinerja')+docRows(p.e_kinerja,'ekinerja'):'<p>Modul e-Kinerja tidak diizinkan.</p>';
 if(t===10)body=allowed('SKP')?btn('profileUpload','skp','Unggah SKP')+docRows(p.skp,'skp'):'<p>Modul SKP tidak diizinkan.</p>';
@@ -447,6 +472,7 @@ case 'profileDeleteDoc': {
 case 'profile': await openProfile(id);break;
 case 'profileTab': closePreview(false);profileTab=Number(id);renderProfileTab();break;
 case 'personalDoc': personalDocForm(id);break;
+case 'profileEditDoc': profileEditDocument(id);break;
 case 'profileUpload': await uploadForm(id);break;
 case 'newHistory': historyForm(id);break;
 case 'editHistory': {let [kind,key]=id.split('|'),map={PANGKAT:'riwayat_pangkat',KGB:'riwayat_kgb',JABATAN:'riwayat_jabatan',PENDIDIKAN:'riwayat_pendidikan',DIKLAT:'riwayat_diklat'}, entry=profileData[map[kind]].find(r=>r.id===key);if(!entry)throw Error('Riwayat tidak ditemukan.');historyForm(kind,entry);break}
