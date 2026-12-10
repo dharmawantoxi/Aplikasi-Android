@@ -11,7 +11,7 @@ class OnlineTests(unittest.TestCase):
     @patch('candlelab.online_ai.build_opener')
     def test_formats_and_rejection(self, opener):
         for provider, payload, expected in [(GPT, {'choices':[{'message':{'content':'HIGHER'}}]}, 1),
-                (GEMINI, {'candidates':[{'content':{'parts':[{'text':'YAKIN LOWER'}]}}]}, -1), (GPT, {}, 0)]:
+                (GEMINI, {'candidates':[{'content':{'parts':[{'text':'YAKIN LOWER|MOMENTUM'}]}}]}, -1), (GPT, {}, 0)]:
             opener.return_value.open.return_value = io.BytesIO(json.dumps(payload).encode())
             self.assertEqual(predict(provider, [Candle(1,2,1,2)], True, 2, ("LOWER: SALAH (LOSS)",), "12:01:03").predicted_direction, expected)
             if provider == GEMINI:
@@ -79,7 +79,7 @@ class OnlineTests(unittest.TestCase):
         loss = ('HIGHER: SALAH (LOSS)',)
         for feedback, reply, direction in [(loss, 'TUNGGU', 0), (loss, 'HIGHER', 0),
                 (loss, 'YAKIN HIGHER', 1), (loss + ('LOWER: BENAR (WIN)',), 'LOWER', -1)]:
-            payload = {'candidates':[{'content':{'parts':[{'text':reply}]}}]}
+            payload = {'candidates':[{'content':{'parts':[{'text':reply if reply == 'TUNGGU' else reply+'|MOMENTUM'}]}}]}
             opener.return_value.open.return_value = io.BytesIO(json.dumps(payload).encode())
             signal = predict(GEMINI, [Candle(1,2,1,2)], True, 2, feedback)
             self.assertEqual(signal.predicted_direction, direction)
@@ -105,7 +105,7 @@ class OnlineTests(unittest.TestCase):
     @patch('candlelab.online_ai.build_opener')
     def test_normal_after_one_wait_keeps_loss(self, opener):
         for reply, direction in [('LOWER', -1), ('HIGHER', 1), ('TUNGGU', 0), ('YAKIN HIGHER', 0)]:
-            payload = {'candidates':[{'content':{'parts':[{'text':reply}]}}]}
+            payload = {'candidates':[{'content':{'parts':[{'text':reply if reply == 'TUNGGU' else reply+'|MOMENTUM'}]}}]}
             opener.return_value.open.return_value = io.BytesIO(json.dumps(payload).encode())
             signal = predict(GEMINI, [Candle(1,2,1,2)], True, 2, ('HIGHER: SALAH (LOSS)',), waited=True)
             self.assertEqual(signal.predicted_direction, direction)
@@ -123,3 +123,20 @@ class OnlineTests(unittest.TestCase):
         rows.append(Position(new, '', 1, broker_score=1))
         self.assertEqual(verified_feedback(rows, GEMINI, new), ('HIGHER: BENAR (WIN)',))
         self.assertEqual(rows[0].broker_score, -1)
+
+    @patch.dict('os.environ', {'GEMINI_API_KEY':'test'})
+    @patch('candlelab.online_ai.build_opener')
+    def test_keep_winner_replace_loser_and_reject_noncompliance(self, opener):
+        from candlelab.positions import Position
+        from candlelab.online_ai import verified_feedback
+        session = 's • ' + GEMINI
+        row = Position(session, '', 1, online_method='MOMENTUM')
+        for score, method, valid in [(1,'MOMENTUM',True), (1,'TEMBUS RENTANG',False),
+                                     (-1,'MOMENTUM',False), (-1,'TEMBUS RENTANG',True)]:
+            row.broker_score = score
+            reply = ('YAKIN ' if score < 0 else '') + 'LOWER|' + method
+            payload = {'candidates':[{'content':{'parts':[{'text':reply}]}}]}
+            opener.return_value.open.return_value = io.BytesIO(json.dumps(payload).encode())
+            signal = predict(GEMINI, [Candle(1,2,1,2)], True, 2, verified_feedback([row], GEMINI, session))
+            self.assertEqual(signal.available, valid)
+            self.assertEqual(signal.online_method, method if valid else '')

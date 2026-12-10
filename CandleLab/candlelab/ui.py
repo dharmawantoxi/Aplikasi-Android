@@ -1806,7 +1806,7 @@ class CandleLabApp(tk.Tk):
                 pattern_direction=self._pattern_direction, proposed_direction=self._proposed_direction,
                 adaptive_direction=self._adaptive_direction, signal_family=self._signal_family,
                 conditional_direction=self._conditional_direction, ai_features=self._ai_features,
-                ai_direction=self._ai_direction, online_ohlc=context, online_forming=forming))
+                ai_direction=self._ai_direction, online_method=self.locked_prediction.online_method, online_ohlc=context, online_forming=forming))
             del self.state.positions[:-LIVE_ROUNDS_KEPT]
         if self.auto_click_enabled and arah:
             if self.live_strategy in online_ai.DIRECT and not self.state.history_region:
