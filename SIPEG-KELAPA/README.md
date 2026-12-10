@@ -24,6 +24,12 @@ Untuk memperbarui instalasi, salin **Code.gs** dan **index.html** yang baru ke p
 
 > **EXE yang tersimpan di root repository belum dibangun ulang untuk perubahan akses operator ini.** Jangan menyalin kode dari panduan dalam EXE lama untuk pembaruan ini. Gunakan sumber terbaru dalam ZIP, atau buat EXE baru dengan `Windows/build.bat` seperti di bawah. EXE lama tetap dapat membuka deployment, tetapi tidak memperbarui kode web.
 
+## Splash screen
+
+Setelah profil Chrome dipilih dan web app SANTAN KELAPA mulai dimuat, tampilan pembuka hitam-biru dengan logo DharmawanToxi seperti ToxiFlow dan DocScanToxi muncul sekitar tiga detik, lalu halaman masuk ditampilkan. Splash juga muncul saat web app dibuka lewat HP atau dimuat ulang. Tombol **Lewati** langsung menutupnya; batang biru hanya animasi, bukan status koneksi Google. Preferensi pengurangan gerakan browser menghentikan animasi batang. Splash tidak mengubah ikon SANTAN, pemilih profil Chrome, atau membuat jendela peluncur tambahan.
+
+Logo disalin dan dikecilkan dari `splash_logo.png` di root repositori, lalu ditanam di `index.html` agar tidak bergantung pada hosting gambar. `splash-logo.jpg` adalah salinan sumber untuk pemeliharaan. Perubahan splash harus diterapkan dengan memperbarui `index` di Apps Script dan membuat versi deployment baru; tidak cukup hanya menjalankan atau membangun EXE. Pengujian tampilan di browser/layanan Google dan Windows sungguhan masih diperlukan.
+
 ## Aplikasi Windows satu EXE
 
 `SANTAN-KELAPA.exe` memakai ikon pohon kelapa dan arsip. Buka EXE dari folder tetap: jendela **Pilih Profil Chrome** langsung muncul. Pilih profil lalu klik **Buka** untuk membuka jendela web terpisah; jika belum ada URL, pengaturan akan muncul. Gunakan **Pengaturan dan Panduan** pada jendela pemilihan untuk mengganti URL, membuka panduan atau membuat shortcut Desktop yang menunjuk ke EXE. Shortcut lama tidak diganti tanpa persetujuan. URL lama di `%LOCALAPPDATA%\SIPEG-KELAPA\launcher.json` tetap dipakai, tanpa menyimpan password.
