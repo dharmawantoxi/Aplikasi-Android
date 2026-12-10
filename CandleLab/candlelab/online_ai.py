@@ -111,7 +111,7 @@ def predict(provider, bars, forming, timeout, feedback=(), capture_time=None, wa
               + ('masih berjalan: ' if forming else 'sudah tertutup: ')
               + json.dumps(snapshot(bars)))
     if review or resume:
-        prompt += ('\nGanti strategi analisis setelah LOSS. Bandingkan contoh yang salah dengan OHLC sekarang. '
+        prompt += ('\nSetelah LOSS, putuskan sendiri apakah metode tetap sesuai atau perlu diganti. Bandingkan contoh yang salah dengan OHLC sekarang. '
                    'Jangan sertakan penjelasan dalam jawaban.')
     if resume:
         prompt += ('\nSatu kesempatan menunggu sudah digunakan. Tinjau LOSS terakhir dan OHLC terbaru, '
@@ -135,7 +135,7 @@ def predict(provider, bars, forming, timeout, feedback=(), capture_time=None, wa
         last = feedback[-1] if feedback else ''
         previous = method_label(last[7:].partition(';')[0]) if last.startswith('Metode ') else ''
         if previous and (review or resume):
-            prompt += f' Prediksimu dengan metode {previous} SALAH. Gunakan metode lain.'
+            prompt += f' Prediksimu dengan metode {previous} SALAH.'
         elif previous:
             prompt += f' Pertahankan metode {previous} pada chart baru.'
         prompt += (' Untuk setiap jawaban arah, tambahkan pemisah | dan nama metode yang digunakan. '
@@ -172,7 +172,7 @@ def predict(provider, bars, forming, timeout, feedback=(), capture_time=None, wa
         if provider == GEMINI and not (review and token == 'TUNGGU'):
             token, _, method = (part.strip() for part in token.partition('|'))
             method = method_label(method)
-            if not method or (previous and (method == previous) == (review or resume)):
+            if not method or (previous and not (review or resume) and method != previous):
                 return CloseSignal(reason='Jawaban Gemini tidak sesuai format atau aturan metode; tanpa klik.')
             suffix = f' • metode {method}'
         if review:
