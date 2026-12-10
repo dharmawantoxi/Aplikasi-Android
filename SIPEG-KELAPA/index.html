@@ -370,9 +370,18 @@ const historyCategories={PANGKAT:'03_KEPANGKATAN',KGB:'04_KENAIKAN_GAJI_BERKALA'
 function profileLinkedSection(p,kind,category,title,entries,cols){
  const can=allowed(kind==='PANGKAT'?'MONITORING_KP':kind==='KGB'?'MONITORING_KGB':'PEGAWAI'),canDoc=allowed('ARSIP'),docs=canDoc?(p.dokumen||[]):[],used=new Set();
  const displayDoc=d=>d?`${esc(d.nama_dokumen||'Dokumen')}<br><small>Nomor dokumen: ${esc(d.nomor_dokumen||'—')} · Tanggal tercatat: ${esc(d.tanggal_dokumen||'—')} · ${esc(d.keterangan||'—')}</small><br>${profileDocumentActions(d,'arsip')}`:'—';
- const lines=(entries||[]).map(r=>{const docId=r.dokumen_id||r.arsip_id||'',d=docs.find(x=>x.id===docId);if(docId)used.add(docId);const info=cols.map(([key,label])=>`<b>${esc(label)}:</b> ${esc(r[key]||'—')}`).join('<br>');return [info,docId&&!d?(canDoc?'Dokumen terhubung tidak ditemukan':'Dokumen tidak tersedia'):displayDoc(d),can?(r.dokumen_id?'Bersumber dari SK terverifikasi':btn('editHistory',kind+'|'+r.id,'Edit')+btn('deleteHistory',kind+'|'+r.id,'Hapus')):'—']});
+ // Urutkan hanya tampilan riwayat diklat; tahun kosong/tidak valid di akhir.
+ // Jangan memakai tanggal unggah dokumen sebagai tahun kegiatan.
+ let ordered=(entries||[]).slice();
+ if(kind==='DIKLAT'){
+  const year=r=>{const v=String(r.tahun??'').trim();return /^\d{4}$/.test(v)&&Number(v)>0?Number(v):null};
+  const indexed=ordered.map((entry,index)=>({entry,index,year:year(entry)}));
+  indexed.sort((a,b)=>a.year===null?(b.year===null?a.index-b.index:1):b.year===null?-1:b.year-a.year||a.index-b.index);
+  ordered=indexed.map(x=>x.entry);
+ }
+ const lines=ordered.map(r=>{const docId=r.dokumen_id||r.arsip_id||'',d=docs.find(x=>x.id===docId);if(docId)used.add(docId);const info=cols.map(([key,label])=>`<b>${esc(label)}:</b> ${esc(r[key]||'—')}`).join('<br>');return [info,docId&&!d?(canDoc?'Dokumen terhubung tidak ditemukan':'Dokumen tidak tersedia'):displayDoc(d),can?(r.dokumen_id?'Bersumber dari SK terverifikasi':btn('editHistory',kind+'|'+r.id,'Edit')+btn('deleteHistory',kind+'|'+r.id,'Hapus')):'—']});
  docs.filter(d=>d.kategori===category&&!used.has(d.id)).forEach(d=>lines.push(['<span class="notice">Belum terhubung ke riwayat</span>',displayDoc(d),'—']));
- const body=`<p class="notice">Riwayat dan dokumen ditampilkan bersama. Dokumen lama yang belum terhubung tetap ditampilkan; pilih dokumen pada Edit riwayat untuk menghubungkannya. Menghapus riwayat tidak menghapus dokumen.</p>${can?btn('newHistory',kind,'Tambah riwayat dan dokumen'):''}${profileTable(['Riwayat','Dokumen','Aksi riwayat'],lines)}`;
+ const body=`<p class="notice">Riwayat dan dokumen ditampilkan bersama. ${kind==='DIKLAT'?'Riwayat diurutkan berdasarkan tahun terbaru; tahun kosong atau tidak valid dan dokumen yang belum terhubung ditampilkan di akhir. ':''}Dokumen lama yang belum terhubung tetap ditampilkan; pilih dokumen pada Edit riwayat untuk menghubungkannya. Menghapus riwayat tidak menghapus dokumen.</p>${can?btn('newHistory',kind,'Tambah riwayat dan dokumen'):''}${profileTable(['Riwayat','Dokumen','Aksi riwayat'],lines)}`;
  return profileFold('linked|'+kind,title,body);
 }
 async function openProfile(id, tab=0){
