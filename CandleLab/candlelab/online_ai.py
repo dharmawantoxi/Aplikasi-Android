@@ -124,7 +124,11 @@ def predict(provider, bars, forming, timeout, feedback=(), capture_time=None, wa
                    + ('. Bandingkan kondisi sebelum WIN/LOSS dengan candle sekarang; jangan otomatis membalik setelah LOSS.'
                       if provider == GPT else '.'))
     if provider == GEMINI:
-        prompt += '\nKeputusan arah sepenuhnya milikmu berdasarkan data yang tersedia.'
+        prompt += ('\nPada opsi biner satu menit, arah harga dapat tampak acak. Pola singkat pada '
+                   'OHLC bisa muncul secara kebetulan. Dalam memilih strategi, prioritaskan risiko '
+                   'salah tebak beruntun: nilai kekuatan bukti pada chart sekarang. Rentetan LOSS '
+                   'tidak berarti WIN berikutnya lebih mungkin. Keputusan arah sepenuhnya milikmu '
+                   'berdasarkan data yang tersedia.')
         last = feedback[-1] if feedback else ''
         previous = method_label(last[7:].partition(';')[0]) if last.startswith('Metode ') else ''
         if previous and review:
