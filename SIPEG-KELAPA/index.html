@@ -31,6 +31,7 @@
 <section id="login" class="login"><div class="intro"><span class="logo brand-mark" role="img" aria-label="Ikon SANTAN KELAPA: pohon kelapa dan arsip pegawai"></span><h1 class="mt-4 fw-bold">SANTAN KELAPA</h1><p class="fs-5">Sistem Administrasi dan Notifikasi Tata Kelola Kepegawaian Kelapa</p><p>Kecamatan Kelapa · Kabupaten Bangka Barat<br>Provinsi Kepulauan Bangka Belitung</p><p class="mt-3 fst-italic">“Administrasi Tertib, Arsip Digital Terintegrasi, Kinerja Terpantau.”</p><p class="mt-4 small">Aplikasi internal untuk admin dan operator berwenang.</p></div><div class="loginbox"><form id="loginForm"><h3 class="fw-bold" style="color:#16294d">Selamat datang</h3><p class="text-secondary">Masuk menggunakan akun resmi Anda.</p><label class="form-label">Username atau email</label><input class="form-control mb-3" name="username" required autocomplete="username"><label class="form-label">Password</label><div class="input-group mb-3"><input class="form-control" name="password" type="password" required autocomplete="current-password"><button class="btn btn-outline-secondary" type="button" id="togglePassword" aria-label="Tampilkan password"><i class="bi bi-eye"></i></button></div><button class="btn btn-main w-100">Masuk <i class="bi bi-arrow-right"></i></button><button type="button" id="forgot" class="btn btn-link w-100 mt-2">Lupa password?</button><p id="env" class="small text-danger mt-3"></p></form></div></section>
 <div id="app" class="hidden"><aside><h4 class="sidebar-brand"><span class="brand-mark sidebar-mark" aria-hidden="true"></span><span>SANTAN KELAPA<br><small class="text-white-50 fw-normal">Kelurahan Kelapa</small></span></h4><nav id="nav"></nav><hr><div class="small px-2" id="who"></div><button id="webAppLink"><i class="bi bi-link-45deg me-2"></i>URL Web app / HP</button><button data-action="password"><i class="bi bi-key me-2"></i>Ganti password</button><button id="logout"><i class="bi bi-box-arrow-right me-2"></i>Keluar</button></aside><div class="workspace"><header><button id="menu" class="btn btn-light d-md-none"><i class="bi bi-list"></i></button><h1 id="title">Dashboard</h1><span class="ms-auto small text-secondary">Asia/Jakarta</span><button id="refresh" class="btn btn-sm btn-outline-secondary no-print"><i class="bi bi-arrow-clockwise"></i></button></header><main id="main" class="main"></main><footer class="text-center small text-secondary py-4">SANTAN KELAPA · Administrasi Tertib, Arsip Digital Terintegrasi, Kinerja Terpantau</footer></div></div>
 <div id="modal" class="modalbox hidden" role="dialog" aria-modal="true"><div class="dialog"><div class="dialog-head"><strong id="modalTitle"></strong><button id="closeModal" class="btn btn-sm btn-light" aria-label="Tutup">×</button></div><div id="modalBody" class="dialog-body"></div></div></div>
+<div id="previewModal" class="modalbox hidden" role="dialog" aria-modal="true" aria-labelledby="previewTitle" style="z-index:30"><div class="dialog"><div class="dialog-head"><strong id="previewTitle">Preview</strong><button id="closePreview" type="button" class="btn btn-sm btn-light" aria-label="Tutup preview">×</button></div><div id="previewBody" class="dialog-body"></div></div></div>
 <script>
 // Start independently of RPC and external libraries; never wait for Google.
 (function(){
@@ -54,9 +55,9 @@ function allowed(m){return !!user&&(user.role==='SUPER_ADMIN'||(user.role==='OPE
 function toast(msg,error=false){$('#status').innerHTML=`<div class="alert ${error?'alert-danger':'alert-success'} shadow">${esc(msg)}</div>`;setTimeout(()=>$('#status').innerHTML='',5000)}
 function rpc(action,payload={},options={}){if(!window.google?.script?.run)return Promise.reject(Error('Aplikasi harus dibuka melalui URL deployment Google Apps Script.'));if(!options.silent){busy++;$('#loading').classList.remove('hidden')}return new Promise((resolve,reject)=>google.script.run.withSuccessHandler(r=>{if(r?.ok)resolve(r.data||{});else reject(Error(r?.error||'Operasi gagal'));}).withFailureHandler(e=>reject(Error(e.message||e))).api({action,payload:{...payload,token}})).finally(()=>{if(!options.silent&&!--busy)$('#loading').classList.add('hidden')})}
 let modalDirty=false, modalSaving=false, modalVersion=0, profileRequest=0;
-function modal(title,html){modalVersion++;modalDirty=false;$('#modalTitle').textContent=title;$('#modalBody').innerHTML=html;$('#modal').classList.remove('hidden')}
+function modal(title,html){closePreview(false);modalVersion++;modalDirty=false;$('#modalTitle').textContent=title;$('#modalBody').innerHTML=html;$('#modal').classList.remove('hidden')}
 // close() is for completed operations. User-initiated dismissal uses requestClose().
-function close(){modalVersion++;modalDirty=false;$('#modal').classList.add('hidden');$('#modalBody').innerHTML=''}
+function close(){closePreview(false);modalVersion++;modalDirty=false;$('#modal').classList.add('hidden');$('#modalBody').innerHTML=''}
 function confirmDiscard(){
   if(modalSaving){toast('Penyimpanan masih berlangsung. Tunggu sampai selesai.',true);return false}
   return !modalDirty||confirm('Ada isian yang belum disimpan. Buang perubahan dan tutup?');
@@ -66,6 +67,39 @@ for(const eventName of ['input','change'])$('#modalBody').addEventListener(event
   if(e.target.matches('input,select,textarea')&&e.target.closest('form'))modalDirty=true;
 });
 window.addEventListener('beforeunload',e=>{if(modalDirty||modalSaving){e.preventDefault();e.returnValue=''}});
+// The preview is a separate layer: keep the underlying profile or list,
+// including its selected tab, scroll position and form state, untouched.
+let previewRequest=0, previewOrigin=null, previewInert=[];
+function closePreview(restoreFocus=true){
+ previewRequest++;
+ const layer=$('#previewModal'),wasOpen=!layer.classList.contains('hidden');
+ layer.classList.add('hidden');$('#previewBody').replaceChildren();
+ if(wasOpen){for(const state of previewInert){if(!state.wasInert)state.el.removeAttribute('inert')}previewInert=[];
+  const origin=previewOrigin;previewOrigin=null;if(restoreFocus&&origin?.isConnected&&!origin.closest('[inert]'))origin.focus();
+ }
+}
+$('#closePreview').onclick=()=>closePreview();
+$('#previewModal').onclick=e=>{if(e.target===$('#previewModal'))closePreview()};
+document.addEventListener('keydown',e=>{if(e.key==='Escape'&&!$('#previewModal').classList.contains('hidden')){e.preventDefault();e.stopPropagation();closePreview()}});
+async function showPreview(id,origin){
+ closePreview(false);
+ const request=++previewRequest,nav=navigationId,version=modalVersion,session=token;
+ previewOrigin=origin||document.activeElement;
+ previewInert=[$('#app'),$('#modal')].map(el=>({el,wasInert:el.hasAttribute('inert')}));
+ previewInert.forEach(state=>state.el.setAttribute('inert',''));
+ $('#previewTitle').textContent='Preview';$('#previewBody').textContent='Memuat preview…';
+ $('#previewModal').classList.remove('hidden');$('#closePreview').focus();
+ const isCurrent=()=>request===previewRequest&&nav===navigationId&&version===modalVersion&&session===token;
+ try{
+  const f=await rpc('previewFile',{fileId:id});if(!isCurrent())return;
+  if(!['application/pdf','image/jpeg','image/png'].includes(f.mime))throw Error('Format tidak dapat dipratinjau.');
+  $('#previewTitle').textContent=f.name||'Preview';
+  const node=document.createElement(f.mime==='application/pdf'?'iframe':'img');
+  if(f.mime==='application/pdf'){node.title='Preview PDF';node.style.width='100%';node.style.height='65vh'}
+  else{node.alt='Preview';node.style.maxWidth='100%'}
+  node.src=`data:${f.mime};base64,${f.data}`;$('#previewBody').replaceChildren(node);
+ }catch(err){if(isCurrent())$('#previewBody').textContent='Preview gagal: '+err.message}
+}
 $('#closeModal').onclick=requestClose;
 // Clicking the backdrop must never discard a form, even when it is pristine.
 $('#modal').onclick=e=>{if(e.target===$('#modal')&&!$('#modalBody form'))requestClose()};
@@ -93,11 +127,11 @@ $('#menu').onclick=()=>document.body.classList.toggle('open');
 $('#loginForm').onsubmit=async e=>{e.preventDefault();const f=new FormData(e.target);try{const r=await rpc('login',{username:f.get('username'),password:f.get('password')});token=r.token;user=r.user; e.target.reset();start()}catch(e){toast(e.message,true)}};
 $('#togglePassword').onclick=()=>{const input=$('#loginForm [name=password]');const showing=input.type==='password';input.type=showing?'text':'password';$('#togglePassword').setAttribute('aria-label',showing?'Sembunyikan password':'Tampilkan password')};
 $('#forgot').onclick=async()=>{const username=prompt('Masukkan username atau email:');if(!username)return;try{const r=await rpc('requestPasswordReset',{username});toast(r.pesan)}catch(e){toast(e.message,true)}};
-$('#logout').onclick=async()=>{navigationId++;thumbQueue=[];try{await rpc('logout')}catch(e){}token='';user=null;$('#app').classList.add('hidden');$('#login').classList.remove('hidden')};
+$('#logout').onclick=async()=>{closePreview(false);navigationId++;thumbQueue=[];try{await rpc('logout')}catch(e){}token='';user=null;$('#app').classList.add('hidden');$('#login').classList.remove('hidden')};
 if(!window.google?.script?.run)$('#env').textContent='Tampilan lokal saja. Sambungkan aplikasi melalui deployment Google Apps Script untuk masuk.';
 function start(){ $('#login').classList.add('hidden');$('#app').classList.remove('hidden');$('#who').textContent=`${user.nama} · ${user.role}`;$('#nav').innerHTML=modules.filter(x=>allowed(x[3])).map(x=>`<button data-page="${x[0]}"><i class="bi ${x[2]} me-2"></i>${x[1]}</button>`).join('');const first=user.role==='SUPER_ADMIN'?'dashboard':modules.find(x=>allowed(x[3])&&x[3]!=='SUPER_ADMIN')?.[0];if(first)navigate(first);else $('#main').textContent='Tidak ada modul yang diizinkan. Hubungi Super Admin.' }
 $('#nav').onclick=e=>{let b=e.target.closest('[data-page]');if(b)navigate(b.dataset.page)};$('#refresh').onclick=()=>navigate(page);
-async function navigate(p){const id=++navigationId;thumbQueue=[];page=p;document.body.classList.remove('open');document.querySelectorAll('#nav button').forEach(b=>b.classList.toggle('active',b.dataset.page===p));$('#title').textContent=modules.find(x=>x[0]===p)?.[1]||p;$('#main').innerHTML='<div class="text-secondary">Memuat data…</div>';try{await render(id)}catch(e){if(id===navigationId)$('#main').innerHTML=`<div class="alert alert-danger">${esc(e.message)}</div>`}}
+async function navigate(p){closePreview(false);const id=++navigationId;thumbQueue=[];page=p;document.body.classList.remove('open');document.querySelectorAll('#nav button').forEach(b=>b.classList.toggle('active',b.dataset.page===p));$('#title').textContent=modules.find(x=>x[0]===p)?.[1]||p;$('#main').innerHTML='<div class="text-secondary">Memuat data…</div>';try{await render(id)}catch(e){if(id===navigationId)$('#main').innerHTML=`<div class="alert alert-danger">${esc(e.message)}</div>`}}
 function table(cols,data){if(!data.length)return '<div class="text-center text-secondary py-5"><i class="bi bi-inbox fs-2 d-block"></i>Belum ada data.</div>';return `<div class="table-responsive"><table class="table table-hover align-middle"><thead><tr>${cols.map(x=>`<th>${esc(x)}</th>`).join('')}</tr></thead><tbody>${data.map(r=>`<tr>${r.map(v=>`<td>${v}</td>`).join('')}</tr>`).join('')}</tbody></table></div>`}
 const btn=(action,id,text,icon='')=>`<button class="btn btn-sm btn-outline-primary me-1 mb-1" data-action="${action}" data-id="${esc(id)}">${icon?`<i class="bi ${icon}"></i> `:''}${esc(text)}</button>`;
 function field(name,label,type='text',value='',required=false){return `<div class="col-md-6"><label class="form-label">${esc(label)}${required?' *':''}</label><input class="form-control" name="${esc(name)}" type="${type}" value="${esc(value)}" ${required?'required':''}></div>`}
@@ -223,6 +257,25 @@ const pendingDeletes=new Set();
 const profileTabs=['Data Pribadi','Kepegawaian','Foto Pegawai','SK Pengangkatan','Riwayat Pangkat','Riwayat KGB','Jabatan dan Mutasi','Pendidikan','Diklat dan Sertifikat','Arsip e-Kinerja','SKP','Penilaian Kinerja','Cuti dan Izin','Penghargaan','Dokumen Lainnya','Riwayat Perubahan'];
 function profileTable(headers, data){return table(headers,data)}
 function docRows(docs,kind='arsip'){return profileTable(['Dokumen','Kategori','Aksi'],docs.map(d=>[esc(d.nama_dokumen),esc(d.kategori||d.jenis_dokumen||d.periode),(d.drive_file_id?btn('preview',d.drive_file_id,'Preview')+btn('download',d.drive_file_id,'Unduh'):'')+btn('profileDeleteDoc',kind+'|'+d.id,'Hapus')]))}
+// Archive rows and manually entered history are independent records. Showing a
+// document here never creates or changes a person's education/career history.
+function profileArchiveSection(p,category,label){
+ if(!allowed('ARSIP'))return '';
+ const docs=p.dokumen.filter(d=>d.kategori===category);
+ return `<section class="mt-4"><h5>${esc(label)}</h5><p class="notice">Dokumen dalam kategori ${esc(category)}. Riwayat di atas diisi terpisah.</p>${docRows(docs)}</section>`;
+}
+function profileAllDocuments(p){
+ const items=[];
+ if(allowed('ARSIP'))p.dokumen.forEach(d=>items.push({d,kind:'arsip',category:d.kategori||'Arsip'}));
+ if(allowed('E_KINERJA'))p.e_kinerja.forEach(d=>items.push({d,kind:'ekinerja',category:'e-Kinerja'}));
+ if(allowed('SKP'))p.skp.forEach(d=>items.push({d,kind:'skp',category:'SKP'}));
+ items.sort((a,b)=>String(b.d.created_at||'').localeCompare(String(a.d.created_at||'')));
+ const list=items.map(({d,kind,category})=>[
+  esc(d.nama_dokumen||d.nama_file||'Dokumen'),esc(category),esc(d.sub_kategori||d.jenis_dokumen||'—'),
+  (d.drive_file_id?btn('preview',d.drive_file_id,'Preview')+btn('download',d.drive_file_id,'Unduh'):'')+btn('profileDeleteDoc',kind+'|'+d.id,'Hapus')
+ ]);
+ return `<section class="mt-4" id="profileAllDocuments"><h5>Semua dokumen pegawai</h5><p class="notice">Arsip, e-Kinerja dan SKP yang tersimpan untuk pegawai ini. Dokumen tidak otomatis mengisi riwayat pendidikan atau kepegawaian.</p>${table(['Dokumen','Kategori','Subkategori / Jenis','Aksi'],list)}</section>`;
+}
 function profileHist(kind, entries, cols){let can=allowed(kind==='PANGKAT'?'MONITORING_KP':kind==='KGB'?'MONITORING_KGB':'PEGAWAI'),add=can?btn('newHistory',kind,'Tambah'):'', keys=cols.map(c=>c[0]);return add+profileTable([...cols.map(c=>c[1]),'Aksi'],entries.map(r=>[...keys.map(k=>esc(r[k]||'—')),can?(r.dokumen_id?'Bersumber dari SK':btn('editHistory',kind+'|'+r.id,'Edit')+btn('deleteHistory',kind+'|'+r.id,'Hapus')):'—']))}
 async function openProfile(id, tab=0){
  const nav=navigationId, version=modalVersion, request=++profileRequest;
@@ -290,7 +343,7 @@ function personalDocForm(kind){
 }
 function renderProfileTab(){let p=profileData,t=profileTab, body='';
  document.querySelectorAll('#modalBody [data-action=profileTab]').forEach(b=>{const active=Number(b.dataset.id)===t;b.classList.toggle('btn-main',active);b.classList.toggle('btn-light',!active);b.setAttribute('aria-selected',String(active))});const details=keys=>`<div class="table-responsive"><table class="table table-sm">${pegFields.filter(x=>keys.includes(x[0])).map(([k,l])=>`<tr><th>${esc(l)}</th><td>${esc(p[k]||'—')}</td></tr>`).join('')}</table></div>`;
-if(t===0)body=details(pegFields.slice(0,13).map(x=>x[0]))+personalDocsPanel(p);
+if(t===0)body=details(pegFields.slice(0,13).map(x=>x[0]))+profileAllDocuments(p)+personalDocsPanel(p);
 if(t===1){
  const pns=p.jenis_kepegawaian==='PNS',pppk=['PPPK Penuh Waktu','PPPK Paruh Waktu'].includes(p.jenis_kepegawaian);
  const hide=pns?['tmt_pppk_mulai','tmt_pppk_akhir']:pppk?['tmt_cpns','tmt_pns','tmt_pangkat_terakhir']:[];
@@ -300,11 +353,11 @@ if(t===1){
 }
 if(t===2)body=allowed('FOTO')?profileTable(['Versi','Tanggal','Status','Aksi'],p.foto_list.map(f=>[esc(f.versi),esc(f.tanggal_unggah),esc(f.status_aktif),btn('preview',f.drive_file_id,'Preview')+btn('download',f.drive_file_id,'Unduh')+(f.status_aktif!=='AKTIF'?btn('activatePhoto',f.id,'Aktifkan'):'')+btn('deletePhoto',f.id,'Hapus')])):'<p>Modul foto tidak diizinkan. Hubungi Super Admin untuk meminta hak akses Foto Pegawai.</p>';
 if(t===3)body=allowed('ARSIP')?docRows(p.dokumen.filter(d=>d.kategori==='02_SK_PENGANGKATAN')):'<p>Modul arsip tidak diizinkan.</p>';
-if(t===4)body=allowed('MONITORING_KP')?profileHist('PANGKAT',p.riwayat_pangkat,[['pangkat','Pangkat'],['golongan','Golongan'],['nomor_sk','Nomor SK'],['tmt','TMT']]):'<p>Modul pangkat tidak diizinkan.</p>';
-if(t===5)body=allowed('MONITORING_KGB')?profileHist('KGB',p.riwayat_kgb,[['gaji_pokok','Gaji pokok'],['nomor_sk','Nomor SK'],['tmt_kgb','TMT']]):'<p>Modul KGB tidak diizinkan.</p>';
-if(t===6)body=profileHist('JABATAN',p.riwayat_jabatan,[['jenis','Jenis'],['jabatan','Jabatan'],['unit_kerja','Unit'],['tmt','TMT']]);
-if(t===7)body=profileHist('PENDIDIKAN',p.riwayat_pendidikan,[['jenjang','Jenjang'],['institusi','Institusi'],['program_studi','Prodi'],['tahun_lulus','Tahun']]);
-if(t===8)body=profileHist('DIKLAT',p.riwayat_diklat,[['nama_diklat','Diklat'],['penyelenggara','Penyelenggara'],['tahun','Tahun'],['nomor_sertifikat','Sertifikat']]);
+if(t===4)body=(allowed('MONITORING_KP')?profileHist('PANGKAT',p.riwayat_pangkat,[['pangkat','Pangkat'],['golongan','Golongan'],['nomor_sk','Nomor SK'],['tmt','TMT']]):'<p>Modul pangkat tidak diizinkan.</p>')+profileArchiveSection(p,'03_KEPANGKATAN','Dokumen kepangkatan');
+if(t===5)body=(allowed('MONITORING_KGB')?profileHist('KGB',p.riwayat_kgb,[['gaji_pokok','Gaji pokok'],['nomor_sk','Nomor SK'],['tmt_kgb','TMT']]):'<p>Modul KGB tidak diizinkan.</p>')+profileArchiveSection(p,'04_KENAIKAN_GAJI_BERKALA','Dokumen KGB');
+if(t===6)body=profileHist('JABATAN',p.riwayat_jabatan,[['jenis','Jenis'],['jabatan','Jabatan'],['unit_kerja','Unit'],['tmt','TMT']])+profileArchiveSection(p,'05_JABATAN_DAN_MUTASI','Dokumen jabatan dan mutasi');
+if(t===7)body=profileHist('PENDIDIKAN',p.riwayat_pendidikan,[['jenjang','Jenjang'],['institusi','Institusi'],['program_studi','Prodi'],['tahun_lulus','Tahun']])+profileArchiveSection(p,'06_PENDIDIKAN','Dokumen pendidikan dan ijazah');
+if(t===8)body=profileHist('DIKLAT',p.riwayat_diklat,[['nama_diklat','Diklat'],['penyelenggara','Penyelenggara'],['tahun','Tahun'],['nomor_sertifikat','Sertifikat']])+profileArchiveSection(p,'07_DIKLAT_DAN_SERTIFIKAT','Dokumen diklat dan sertifikat');
 if(t===9)body=allowed('E_KINERJA')?btn('profileUpload','ekinerja','Unggah e-Kinerja')+docRows(p.e_kinerja,'ekinerja'):'<p>Modul e-Kinerja tidak diizinkan.</p>';
 if(t===10)body=allowed('SKP')?btn('profileUpload','skp','Unggah SKP')+docRows(p.skp,'skp'):'<p>Modul SKP tidak diizinkan.</p>';
 if(t===11)body=allowed('E_KINERJA')?btn('newPenilaian',p.id,'Tambah penilaian')+profileTable(['Tahun','Periode','Capaian','Perilaku','Predikat','Aksi'],p.penilaian.map(d=>[esc(d.tahun),esc(d.periode),esc(d.nilai_capaian),esc(d.nilai_perilaku),esc(d.predikat),btn('editPenilaian',d.id,'Edit')+btn('deletePenilaian',d.id,'Hapus')])):'<p>Modul e-Kinerja tidak diizinkan.</p>';
@@ -372,7 +425,7 @@ function userForm(u={}){
  modal(u.id?'Edit Pengguna':'Tambah Pengguna',form(field('username','Username','text',u.username||'',true)+field('nama_lengkap','Nama','text',u.nama_lengkap||'',true)+field('email','Email','email',u.email||'')+select('role','Role',roles,u.role||'OPERATOR',true)+select('status','Status',['AKTIF','NONAKTIF'],u.status||'AKTIF',true)+field('password','Password '+(u.id?'(kosongkan jika tetap)':'(min. 6 karakter)'),'password','',!u.id)+`<div class="col-12 notice">Operator dapat menggunakan semua modul kerja. Backup hanya tersedia untuk pengelola yang berwenang.</div>`));
  bindForm(async fd=>{let data=clean(fd);data.permissions=selected;await rpc('saveUser',{id:u.id||'',data})})
 }
-async function doAction(action,id){let x=rows.find(r=>r.id===id);switch(action){
+async function doAction(action,id,origin){let x=rows.find(r=>r.id===id);switch(action){
 case 'password': modal('Ganti Password',form(field('old_password','Password lama','password','',true)+field('new_password','Password baru (min. 6 karakter)','password','',true))); bindForm(async fd=>rpc('changePassword',clean(fd)));break;
 case 'addPeg': employeeForm();break;
 case 'editPeg': employeeForm(x);break;
@@ -392,7 +445,7 @@ case 'profileDeleteDoc': {
  pendingDeletes.add(key);try{await rpc(entry[1],{id:keyId,confirm:'HAPUS'});toast('Dokumen dihapus.');if(nav===navigationId&&version===modalVersion){try{await openProfile(p.id,tab)}catch(err){toast('Dokumen sudah dihapus, tetapi profil gagal dimuat ulang. Buka kembali profil.',true)}}}finally{pendingDeletes.delete(key)}break;
 }
 case 'profile': await openProfile(id);break;
-case 'profileTab': profileTab=Number(id);renderProfileTab();break;
+case 'profileTab': closePreview(false);profileTab=Number(id);renderProfileTab();break;
 case 'personalDoc': personalDocForm(id);break;
 case 'profileUpload': await uploadForm(id);break;
 case 'newHistory': historyForm(id);break;
@@ -412,7 +465,7 @@ case 'deletePerformance':if(confirm('Hapus dokumen kinerja? File dipindahkan ke 
 case 'editDoc': {await getCats();modal('Edit Metadata Arsip',form(select('kategori','Kategori',categories.map(c=>[c.kode,c.label]),x.kategori,true)+combo('sub_kategori','Subkategori',subcategoryChoices(categories,x.kategori),x.sub_kategori)+field('nama_dokumen','Nama dokumen','text',x.nama_dokumen,true)+field('nomor_dokumen','Nomor dokumen','text',x.nomor_dokumen)+field('tanggal_dokumen','Tanggal dokumen','date',x.tanggal_dokumen)+field('keterangan','Keterangan','text',x.keterangan)));bindSubcategory(categories);bindForm(async fd=>rpc('updateDokumenMeta',{id,...clean(fd)}));break}
 case 'replaceDoc':modal('Ganti File Arsip',form(`<div class="col-12"><p class="notice">File sebelumnya tetap di folder pegawai.</p><input class="form-control" type="file" name="file" accept="application/pdf,image/jpeg,image/png" required></div>`));bindForm(async fd=>rpc('replaceDokumen',{id,file:await fileData(fd.get('file'))}));break;
 case 'deleteDoc':if(confirm('Hapus arsip ini? File akan dipindahkan ke sampah Drive.')){await rpc('deleteDokumen',{id,confirm:'HAPUS'});toast('Arsip dihapus.');await navigate(page)}break;
-case 'preview': {let f=await rpc('previewFile',{fileId:id});let safe=['application/pdf','image/jpeg','image/png'].includes(f.mime);if(!safe)throw Error('Format tidak dapat dipratinjau.');modal(f.name,f.mime==='application/pdf'?`<iframe title="Preview PDF" style="width:100%;height:65vh" src="data:application/pdf;base64,${f.data}"></iframe>`:`<img alt="Preview" style="max-width:100%" src="data:${f.mime};base64,${f.data}">`);break}
+case 'preview': await showPreview(id,origin);break;
 case 'download':downloadBlob(await rpc('downloadFile',{fileId:id}));break;
 case 'kgbCompletion':if(confirm(x.pengajuan_selesai?'Buka kembali pengajuan KGB untuk jadwal ini?':'Tandai pengajuan KGB untuk jadwal ini selesai dan hentikan pengingat?')){await rpc('setKgbCompletion',{id,tmt:x.perkiraan_tmt,selesai:!x.pengajuan_selesai});toast('Status pengajuan KGB diperbarui.');await navigate(page)}break;
 case 'monitor':{let items=[];try{items=JSON.parse(x.checklist||'[]')}catch(e){};modal('Checklist & Koreksi Monitoring',form(`<div class="col-12"><p class="notice">Checklist awal harus ditinjau menurut ketentuan terbaru.</p>${items.map((c,i)=>`<label class="d-block py-1"><input type="checkbox" name="check_${i}" ${c.done?'checked':''}> ${esc(c.nama)}</label>`).join('')}</div>`+field('perkiraan_tmt','Perkiraan TMT','date',x.perkiraan_tmt)+field('catatan','Catatan','text',x.catatan)+(page==='kp'?select('status_proses','Status proses',['BELUM_DIAJUKAN','DIAJUKAN','PROSES','SELESAI'],x.status_proses):'')));bindForm(async fd=>{let checklist=items.map((c,i)=>({nama:c.nama,done:fd.has('check_'+i)}));let data=clean(fd);Object.keys(data).filter(k=>k.startsWith('check_')).forEach(k=>delete data[k]);return rpc(page==='kp'?'saveMonitoringKP':'saveMonitoringKGB',{id,...data,checklist})});break;}
@@ -435,5 +488,5 @@ case 'restore':if(prompt('PERINGATAN: tabel kepegawaian akan ditimpa. File Drive
 case 'backup':if(confirm('Buat backup database sekarang?')){await rpc('createBackup');toast('Backup database berhasil dibuat.');await navigate(page)}break;
 }}
 function showReport(){let r=report;if(!r)return;let body=r.columns?table(r.columns,r.rows.map(a=>a.map(esc))):`<pre>${esc(JSON.stringify(r.pegawai||r,null,2))}</pre>`;$('#reportResult').innerHTML=`<div class="card p-3"><div class="d-flex flex-wrap gap-2 align-items-center mb-3 no-print"><h5 class="me-auto">${esc(r.judul)}</h5>${btn('printReport','','Cetak')}${r.columns?btn('pdf','','PDF')+btn('xlsx','','Excel')+btn('csv','','CSV'):''}</div>${body}</div>`}
-document.addEventListener('click',e=>{const b=e.target.closest('[data-action]');if(!b)return;e.preventDefault();doAction(b.dataset.action,b.dataset.id||'').catch(err=>toast(err.message,true))});
+document.addEventListener('click',e=>{const b=e.target.closest('[data-action]');if(!b)return;e.preventDefault();doAction(b.dataset.action,b.dataset.id||'',b).catch(err=>toast(err.message,true))});
 </script></body></html>

@@ -48,6 +48,14 @@ assert.equal(saved.filter(x=>x.data.sub_kategori==='PBB').length,2,'a new PBB do
 const count=saved.length;
 assert.equal(ctx.api({action:'uploadDokumen',payload:{token:'t',pegawaiId:'p1',kategori:'01_IDENTITAS',nama_dokumen:'KTP',file:{data:'AAAA',nama:'x.pdf',mime:'application/pdf'}}}).ok,false,'invalid file content is rejected');
 assert.equal(saved.length,count);
+// Actual upload -> profile detail reads existing records by employee ID, without
+// generating a separate education history or exposing another employee's rows.
+const diploma=ctx.api({action:'uploadDokumen',payload:{token:'t',pegawaiId:'p1',kategori:'06_PENDIDIKAN',sub_kategori:'Ijazah',nama_dokumen:'Ijazah lama',file:{data:'JVBERg==',nama:'ijazah.pdf',mime:'application/pdf'}}});
+assert.equal(diploma.ok,true,diploma.error);
+saved.push({name:'ARSIP_DOKUMEN',data:{id:'other',pegawai_id:'p2',kategori:'06_PENDIDIKAN',nama_dokumen:'Ijazah orang lain'}});
+const detail=ctx.api({action:'getPegawaiDetail',payload:{token:'t',pegawaiId:'p1'}});
+assert.equal(detail.ok,true,detail.error);assert(detail.data.pegawai.dokumen.some(d=>d.id===diploma.data.dokumen.id));
+assert(!detail.data.pegawai.dokumen.some(d=>d.pegawai_id==='p2'));assert.equal(detail.data.pegawai.riwayat_pendidikan.length,0);
 // Replacement and the other document modules use the same Drive File API.
 const archive=saved[0].data, archiveOldId=archive.drive_file_id;
 const png={nama:'baru.png',mime:'image/png',data:Buffer.from([137,80,78,71]).toString('base64')};
