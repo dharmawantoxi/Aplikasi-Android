@@ -25,13 +25,13 @@ const call=(action,payload={})=>ctx.api({action,payload});
 assert.equal(call('readAll',{token:'t'}).ok,false,'internal helper must not be exposed');
 assert.equal(call('listDokumen').ok,false,'authentication required');
 assert.equal(call('listDokumen',{token:'t'}).data.rows.length,1,'permitted module');
-assert.equal(call('listPegawai',{token:'t'}).ok,false,'unpermitted module');
-assert.equal(call('getPegawaiDetail',{token:'t',pegawaiId:'p1'}).ok,false,'full profile restricted');
+assert.equal(call('listPegawai',{token:'t'}).ok,true,'operator can access employees');
+assert.equal(call('getPegawaiDetail',{token:'t',pegawaiId:'p1'}).ok,true,'operator can access employee profile');
 assert.equal(call('previewFile',{token:'t',fileId:'file1'}).ok,true,'permitted archive file');
 assert.equal(call('previewFile',{token:'t',fileId:'unknown'}).ok,false,'arbitrary Drive file denied');
 database.USERS[0].permissions='[]';
-assert.equal(call('listDokumen',{token:'t'}).ok,false,'permission change applies to existing session');
-assert.equal(call('previewFile',{token:'t',fileId:'file1'}).ok,false,'file permission change applies');
+assert.equal(call('listDokumen',{token:'t'}).ok,true,'operator has modules even when old permission list is empty');
+assert.equal(call('previewFile',{token:'t',fileId:'file1'}).ok,true,'operator can view linked document');
 database.USERS[0].status='NONAKTIF';
 assert.equal(call('listDokumen',{token:'t'}).ok,false,'disabled account session rejected');
 // Reports must never count another employee's performance documents.
@@ -52,8 +52,8 @@ assert.equal(filtered.data.rows.length,0,'performance report applies employee se
 database.USERS[0].permissions='["LAPORAN","PEGAWAI"]';
 database.PEGAWAI[0].foto_file_id='photo-private'; database.PEGAWAI[0].foto_thumb_id='thumb-private';
 let bio=call('getLaporan',{token:'t',tipe:'biodata_pegawai',pegawaiId:'p1'});
-assert.equal(bio.ok,true,bio.error);assert.equal(bio.data.dokumen.length,0);
-assert(!('foto_file_id' in bio.data.pegawai));assert(!('foto_thumb_id' in bio.data.pegawai));
+assert.equal(bio.ok,true,bio.error);assert.equal(bio.data.dokumen.length,1);
+assert.equal(bio.data.pegawai.foto_file_id,'photo-private');
 database.USERS[0].permissions='["LAPORAN","PEGAWAI","ARSIP","FOTO"]';
 bio=call('getLaporan',{token:'t',tipe:'biodata_pegawai',pegawaiId:'p1'});
 assert.equal(bio.ok,true,bio.error);assert.equal(bio.data.dokumen.length,1);assert.equal(bio.data.pegawai.foto_file_id,'photo-private');
@@ -66,10 +66,10 @@ database.PENILAIAN_KINERJA=[]; database.RIWAYAT_REVISI=[]; database.VERIFIKASI_D
 database.MONITORING_KP=[]; database.MONITORING_KGB=[];
 let profile=call('getPegawaiDetail',{token:'t',pegawaiId:'p1'});
 assert.equal(profile.ok,true,profile.error);
-assert.equal(profile.data.pegawai.riwayat_kgb.length,0,'salary history must be hidden without KGB permission');
-assert.equal(profile.data.pegawai.foto_list.length,0,'photos must be hidden without FOTO permission');
-assert.equal(profile.data.pegawai.dokumen.length,0,'archives must be hidden without ARSIP permission');
-assert.equal(call('listRiwayat',{token:'t',pegawaiId:'p1',tipe:'KGB'}).ok,false,'KGB history requires monitoring permission');
+assert.equal(profile.data.pegawai.riwayat_kgb.length,1,'operator can see KGB history');
+assert.equal(profile.data.pegawai.foto_list.length,1,'operator can see photos');
+assert.equal(profile.data.pegawai.dokumen.length,1,'operator can see archives');
+assert.equal(call('listRiwayat',{token:'t',pegawaiId:'p1',tipe:'KGB'}).ok,true,'operator can list KGB history');
 ctx.updateObj_=(name,id,patch)=>Object.assign(database[name].find(r=>r.id===id),patch);
 ctx.insertObj_=(name,obj,prefix)=>{database[name] ||= [];const row={...obj,id:prefix+'-new'};database[name].push(row);return row};
 ctx.syncMonitoringForPegawai_=()=>{};ctx.sinkronSetelahRiwayat_=()=>{};ctx.logActivity_=()=>{};
@@ -157,13 +157,13 @@ const doc2=doc1.slice();doc2[schemas.ARSIP_DOKUMEN.indexOf('id')]='d2';doc2[sche
 assert.throws(()=>ctx.validateRestoreDump_(dump),/lebih dari satu pegawai/);
 assert.equal(ctx.validIsoDate_('2024-02-29'),true);assert.equal(ctx.validIsoDate_('2023-02-29'),false);
 
-// Dashboard does not grant access to data modules just because it is visible.
+// Operators see dashboard modules but audit identities are anonymised.
 database.USERS[0].permissions='["DASHBOARD"]';
 let dashboard=call('getDashboard',{token:'t'});
 assert.equal(dashboard.ok,true,dashboard.error);
-assert.equal(Object.prototype.hasOwnProperty.call(dashboard.data.stats,'total_pegawai'),false);
-assert.equal(dashboard.data.belum_verifikasi.length,0);
-assert.equal(dashboard.data.aktivitas.length,0);
+assert.equal(Object.prototype.hasOwnProperty.call(dashboard.data.stats,'total_pegawai'),true);
+assert(Array.isArray(dashboard.data.belum_verifikasi));
+assert(dashboard.data.aktivitas.every(r=>r.username==='Petugas' && r.detail===''));
 assert.equal(dashboard.data.alarm.length,0);
 // New employment types are explicit; legacy records are never reclassified silently.
 for (const jenis of ['PNS','PPPK Penuh Waktu','PPPK Paruh Waktu']) {

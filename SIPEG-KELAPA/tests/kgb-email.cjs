@@ -49,7 +49,7 @@ db.MONITORING_KGB[0].perkiraan_tmt='2026-09-01';today='2026-08-01';db.PEGAWAI[0]
 db.KGB_PENGINGAT.push({id:'crash',pegawai_id:'p1',tmt:'2026-09-01',jenis:'EMAIL',tanggal:today,status:'MENUNGGU_HASIL'});
 ctx.runKgbEmailCheck_();assert.equal(sent.length,5);
 ctx.requireSession_=()=>({role:'OPERATOR',permissions:[]});
-assert.equal(ctx.api({action:'setKgbCompletion',payload:{id:'m1',tmt:'2026-09-01',selesai:true}}).ok,false,'completion requires KGB permission');
+assert.equal(ctx.api({action:'setKgbCompletion',payload:{id:'m1',tmt:'2026-09-01',selesai:true}}).ok,true,'operator can manage KGB without module flags');
 // Existing but unrelated sheet must not be overwritten.
 const original=vm.createContext({});vm.runInContext(fs.readFileSync('SIPEG-KELAPA/Code.gs','utf8'),original);
 original.getSpreadsheet_=()=>({getSheetByName:()=>({getMaxColumns:()=>8,getLastRow:()=>1,getRange:()=>({getValues:()=>[['CUSTOM','','','','','','','']]})})});

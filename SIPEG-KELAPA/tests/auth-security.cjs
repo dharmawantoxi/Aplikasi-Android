@@ -38,28 +38,36 @@ const countProperties=props.size;
 rr=ctx.api({action:'requestPasswordReset',payload:{username:'unknown@example.test'}});
 assert.equal(rr.ok,true);assert.equal(props.size,countProperties,'unknown reset names do not fill persistent storage');
 clock+=15*60*1000;rr=ctx.api({action:'requestPasswordReset',payload:{username:'operator'}});assert.equal(rr.ok,true);assert.equal(notifications,2,'reset request allowed after cooldown');
-// Employee listing must not leak photo references or counts across module permissions.
-users[0].permissions='["PEGAWAI"]';
-const data={PEGAWAI:[{id:'p1',nama_lengkap:'Contoh',foto_file_id:'private-photo',foto_thumb_id:'private-thumb'}],FOTO_PEGAWAI:[{pegawai_id:'p1'}],ARSIP_DOKUMEN:[{pegawai_id:'p1'}]};
-ctx.readAll_=name=>name==='USERS'?users:(data[name]||[]);
-ctx.requireSession_=()=>({userId:'u1',role:'OPERATOR',permissions:['PEGAWAI']});
+// Operators can use all modules without editing legacy permission lists.
+const data={PEGAWAI:[{id:'p1',nama_lengkap:'Contoh',foto_file_id:'private-photo',foto_thumb_id:'private-thumb'}],FOTO_PEGAWAI:[{pegawai_id:'p1'}],ARSIP_DOKUMEN:[{pegawai_id:'p1'}],LOG_AKTIVITAS:[{username:'secret-admin',aksi:'EDIT_PENGGUNA',modul:'PENGGUNA',detail:'secret-admin admin-secret-id',created_at:'2026-01-01'}]};
+users.push({id:'admin-secret-id',username:'secret-admin',email:'admin@example.test',nama_lengkap:'Pengelola',status:'AKTIF',password_hash:'hash:secret',salt:'s',role:'SUPER_ADMIN',permissions:'[]'});
+users.push({id:'u2',username:'otheroperator',nama_lengkap:'Operator lain',status:'AKTIF',password_hash:'hash:oldpass',salt:'s',role:'OPERATOR',permissions:'[]'});
+ctx.readAll_=name=>name==='USERS'?users.map(x=>({...x})):(data[name]||[]);
+ctx.requireSession_=()=>({userId:'u1',username:'operator',role:'OPERATOR',permissions:[]});
 let list=ctx.api({action:'listPegawai',payload:{}});assert.equal(list.ok,true,list.error);
-for(const key of ['foto_file_id','foto_thumb_id','total_foto','total_dokumen','dokumen_terverifikasi'])assert(!(key in list.data.rows[0]),`no ${key} without module permission`);
-ctx.requireSession_=()=>({role:'OPERATOR',permissions:['PEGAWAI','FOTO','ARSIP']});list=ctx.api({action:'listPegawai',payload:{}});
 assert.equal(list.data.rows[0].foto_thumb_id,'private-thumb');assert.equal(list.data.rows[0].total_foto,1);assert.equal(list.data.rows[0].total_dokumen,1);
-// Only a super admin may grant or revoke FOTO; API remains the authority.
-const edit={id:'u1',data:{username:'operator',nama_lengkap:'Operator',role:'OPERATOR',status:'AKTIF',permissions:['PEGAWAI','FOTO','VERIFIKASI','PENGATURAN']}};
-ctx.requireSession_=()=>({userId:'u1',username:'operator',role:'OPERATOR',permissions:['PEGAWAI']});
-let result=ctx.api({action:'saveUser',payload:edit});assert.equal(result.ok,false,'operator cannot grant own photo permission');
-result=ctx.api({action:'listFoto',payload:{pegawaiId:'p1'}});assert.equal(result.ok,false,'operator without FOTO cannot list photos');
-ctx.requireSession_=()=>({userId:'admin',username:'admin',role:'SUPER_ADMIN',permissions:[]});
-result=ctx.api({action:'saveUser',payload:edit});assert.equal(result.ok,true,result.error);
-assert.deepEqual(JSON.parse(users[0].permissions),edit.data.permissions,'admin grant preserves other permissions');
-ctx.requireSession_=()=>({userId:'u1',role:'OPERATOR',permissions:JSON.parse(users[0].permissions)});
-result=ctx.api({action:'listFoto',payload:{pegawaiId:'p1'}});assert.equal(result.ok,true,result.error);assert.equal(result.data.rows.length,1);
-ctx.requireSession_=()=>({userId:'admin',username:'admin',role:'SUPER_ADMIN',permissions:[]});
-edit.data.permissions=['PEGAWAI','VERIFIKASI','PENGATURAN'];
-result=ctx.api({action:'saveUser',payload:edit});assert.equal(result.ok,true,result.error);
-ctx.requireSession_=()=>({userId:'u1',role:'OPERATOR',permissions:JSON.parse(users[0].permissions)});
-result=ctx.api({action:'listFoto',payload:{pegawaiId:'p1'}});assert.equal(result.ok,false,'revoked photo access is blocked by backend');
-console.log('Login, account permission and photo access checks passed (stubbed services).');
+assert.equal(ctx.api({action:'listFoto',payload:{pegawaiId:'p1'}}).ok,true,'operator can list photos with no module flags');
+let visible=ctx.api({action:'listUsers',payload:{}});assert.equal(visible.ok,true,visible.error);
+assert.deepEqual(Array.from(visible.data.rows,u=>u.id),['u1','u2']);assert(!JSON.stringify(visible).includes('secret-admin'));
+const protectedBefore=JSON.stringify(users.find(u=>u.id==='admin-secret-id'));
+const edit=(id,role='OPERATOR')=>({id,data:{username:'changed',nama_lengkap:'Contoh',role,status:'AKTIF',password:'changedpass',permissions:[]}});
+for(const [action,payload] of [['saveUser',edit('admin-secret-id')],['toggleUserStatus',{id:'admin-secret-id'}],['resetUserPassword',{id:'admin-secret-id',password:'changedpass'}]]){
+ const result=ctx.api({action,payload});assert.equal(result.ok,false,action+' must reject privileged target');assert.equal(JSON.stringify(users.find(u=>u.id==='admin-secret-id')),protectedBefore);
+}
+assert.equal(ctx.api({action:'saveUser',payload:edit('u1','SUPER_ADMIN')}).ok,false,'operator cannot elevate own role');
+assert.equal(ctx.api({action:'saveUser',payload:edit('', 'SUPER_ADMIN')}).ok,false,'operator cannot create privileged account');
+let result=ctx.api({action:'resetUserPassword',payload:{id:'u2',password:'newpass'}});assert.equal(result.ok,true,result.error);
+assert.equal(users.find(u=>u.id==='u2').password_hash,'hash:newpass','operator can manage another operator');
+for(const action of ['createBackup','listBackup','restoreBackup'])assert.equal(ctx.api({action,payload:{}}).ok,false,'backup operations remain privileged');
+let log=ctx.api({action:'listLog',payload:{}});assert.equal(log.ok,true,log.error);assert(!JSON.stringify(log).includes('secret-admin'));assert(!JSON.stringify(log).includes('admin-secret-id'));
+// Audit records are anonymised for operator views and left intact for admins.
+data.RIWAYAT_REVISI=[{id:'r1',pegawai_id:'p1',dokumen_tipe:'ARSIP',aksi:'EDIT',oleh:'secret-admin',keterangan:'admin-secret-id',created_at:'2026-01-01'}];
+ctx.findObj_=(name,id)=>name==='USERS'?users.find(u=>u.id===id):(data[name]||[]).find(r=>r.id===id);
+let profile=ctx.api({action:'getPegawaiDetail',payload:{pegawaiId:'p1'}});assert.equal(profile.ok,true,profile.error);
+assert(!JSON.stringify(profile.data.pegawai.revisi).includes('secret-admin'));assert(!JSON.stringify(profile.data.pegawai.revisi).includes('admin-secret-id'));
+let report=ctx.api({action:'getLaporan',payload:{tipe:'riwayat_perubahan'}});assert.equal(report.ok,true,report.error);
+assert(!JSON.stringify(report).includes('secret-admin'));assert(!JSON.stringify(report).includes('admin-secret-id'));
+ctx.requireSession_=()=>({userId:'admin-secret-id',username:'secret-admin',role:'SUPER_ADMIN',permissions:[]});
+visible=ctx.api({action:'listUsers',payload:{}});assert.equal(visible.data.rows.length,3,'super admin can manage own account');
+log=ctx.api({action:'listLog',payload:{}});assert(JSON.stringify(log).includes('secret-admin'),'super admin sees original audit data');
+console.log('Login and operator account protection checks passed (stubbed services).');
