@@ -70,7 +70,13 @@ def predict(provider, bars, forming, timeout, feedback=(), capture_time=None):
     key = os.environ.get(var, '').strip()
     if not key or not bars:
         return CloseSignal(reason=f'{provider}: {var} belum diatur atau candle kosong.')
-    prompt = ('Pilih arah harga sampai akhir menit entry. Jawab tepat HIGHER atau LOWER. '
+    review = provider == GEMINI and bool(feedback) and feedback[-1].endswith('SALAH (LOSS)')
+    instruction = ('Tinjau tebakan terakhir yang salah: nilai kembali asumsi arah sebelumnya '
+                   'dan apakah OHLC saat ini cukup mendukung keputusan baru. Tidak wajib masuk tiap menit. '
+                   'Jika bukti lemah, bertentangan, atau belum yakin, jawab tepat TUNGGU. '
+                   'Hanya jika setelah evaluasi yakin, jawab tepat YAKIN HIGHER atau YAKIN LOWER. '
+                   if review else 'Jawab tepat HIGHER atau LOWER. ')
+    prompt = ('Pilih arah harga sampai akhir menit entry. ' + instruction +
               'Data OHLC visual berurutan dari lama ke baru. Candle terakhir '
               + ('masih berjalan: ' if forming else 'sudah tertutup: ')
               + json.dumps(snapshot(bars)))
@@ -106,7 +112,13 @@ def predict(provider, bars, forming, timeout, feedback=(), capture_time=None):
             text = ''.join(p['text'] for p in data['content'] if p['type'] == 'text')
         else:
             text = ''.join(p['text'] for p in data['candidates'][0]['content']['parts'] if not p.get('thought'))
-        direction = {'HIGHER': 1, 'LOWER': -1}[text.strip().upper()]
+        token = text.strip().upper()
+        if review:
+            if token not in ('YAKIN HIGHER', 'YAKIN LOWER'):
+                return CloseSignal(reason='Gemini: evaluasi setelah LOSS • belum ada konfirmasi yakin; tanpa klik.')
+            return CloseSignal(1 if token == 'YAKIN HIGHER' else -1,
+                               f'Tebakan {provider} • arah dikonfirmasi setelah evaluasi LOSS.')
+        direction = {'HIGHER': 1, 'LOWER': -1}[token]
         return CloseSignal(direction, f'Tebakan {provider}')
     except HTTPError as exc:
         return CloseSignal(reason=f'{provider}: HTTP {exc.code}; periksa kunci, model dan kuota.')
