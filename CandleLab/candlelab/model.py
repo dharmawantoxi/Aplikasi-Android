@@ -57,6 +57,7 @@ class CloseSignal:
     reason: str = "Menunggu candle baru terkonfirmasi."
     signal_type: str = ""
     learning_family: str = ""
+    online_method: str = ""
     green_probability = None  # Aturan arah, bukan estimasi peluang.
 
     @property

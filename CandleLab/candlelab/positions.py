@@ -39,6 +39,7 @@ class Position:
     click_delay_seconds: float | None = None
 
     online_click_time: str = ''
+    online_method: str = ""
 
     def settle(self, entry, expiry):
         a, b = price(entry), price(expiry)

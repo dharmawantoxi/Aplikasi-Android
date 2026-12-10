@@ -12,6 +12,7 @@ CLAUDE = 'Claude Haiku (Anthropic)'
 MISTRAL = 'Mistral Small'
 DIRECT = (GEMINI, DEEPSEEK, CLAUDE, MISTRAL)
 ONLINE = (GPT, *DIRECT)
+METHODS = ('MOMENTUM', 'PANTULAN RENTANG', 'TEMBUS RENTANG', 'PENOLAKAN SUMBU')
 KEYS = {GPT: 'OPENAI_API_KEY', GEMINI: 'GEMINI_API_KEY', DEEPSEEK: 'DEEPSEEK_API_KEY',
         CLAUDE: 'ANTHROPIC_API_KEY', MISTRAL: 'MISTRAL_API_KEY'}
 CHAT = {GPT: ('https://api.openai.com/v1/chat/completions', 'gpt-4o-mini'),
@@ -59,6 +60,8 @@ def verified_feedback(rows, provider, session):
             label = f'OHLC sebelum tebakan {json.dumps(row.online_ohlc)}, terakhir {state}{delay} → {label}'
         if provider in DIRECT and row.online_click_time:
             label = f'Chart dibaca {row.stamp}, klik {row.online_click_time}; {label}'
+        if provider == GEMINI and row.online_method in METHODS:
+            label = f'Metode {row.online_method}; {label}'
         items.append(label)
         if len(items) == 5:
             break
@@ -122,6 +125,20 @@ def predict(provider, bars, forming, timeout, feedback=(), capture_time=None, wa
         prompt += ('\nHasil terverifikasi tebakanmu sebelumnya (lama ke baru): ' + '; '.join(feedback)
                    + ('. Bandingkan kondisi sebelum WIN/LOSS dengan candle sekarang; jangan otomatis membalik setelah LOSS.'
                       if provider == GPT else '.'))
+    if provider == GEMINI:
+        last = feedback[-1] if feedback else ''
+        previous = next((m for m in METHODS if last.startswith(f'Metode {m};')), None)
+        allowed = METHODS
+        if previous and (review or resume):
+            allowed = tuple(m for m in METHODS if m != previous)
+            prompt += f' Prediksimu dengan metode {previous} SALAH. Gunakan metode lain.'
+        elif previous:
+            allowed = (previous,)
+            prompt += f' Pertahankan metode {previous} pada chart baru, bukan arah lamanya.'
+        prompt += (' Untuk setiap jawaban arah, tambahkan pemisah | dan nama metode yang digunakan. '
+                   'Format: KEPUTUSAN|METODE. Pilihan metode: ' + ', '.join(allowed) + '.')
+        if review:
+            prompt += ' Jika menunggu, jawab TUNGGU saja.'
     headers = {'Content-Type': 'application/json'}
     if provider in CHAT:
         url, model = CHAT[provider]
@@ -147,19 +164,26 @@ def predict(provider, bars, forming, timeout, feedback=(), capture_time=None, wa
         else:
             text = ''.join(p['text'] for p in data['candidates'][0]['content']['parts'] if not p.get('thought'))
         token = text.strip().upper()
+        method = ''
+        suffix = ''
+        if provider == GEMINI and not (review and token == 'TUNGGU'):
+            token, _, method = (part.strip() for part in token.partition('|'))
+            if method not in allowed:
+                return CloseSignal(reason='Jawaban Gemini tidak sesuai format atau aturan metode; tanpa klik.')
+            suffix = f' • metode {method}'
         if review:
             if token == 'TUNGGU':
                 return CloseSignal(reason='Gemini memilih TUNGGU setelah LOSS; tanpa klik.', signal_type='gemini_tunggu')
             if token not in ('YAKIN HIGHER', 'YAKIN LOWER'):
                 return CloseSignal(reason='Jawaban Gemini tidak sesuai format setelah LOSS; tanpa klik.')
             return CloseSignal(1 if token == 'YAKIN HIGHER' else -1,
-                               f'Tebakan {provider} • arah dikonfirmasi setelah evaluasi LOSS.')
+                               f'Tebakan {provider} • arah dikonfirmasi setelah evaluasi LOSS.{suffix}', online_method=method)
         if resume and token not in ('HIGHER', 'LOWER'):
             return CloseSignal(reason='Gemini: arah normal setelah satu TUNGGU tidak valid; tanpa klik.')
         direction = {'HIGHER': 1, 'LOWER': -1}[token]
         if resume:
-            return CloseSignal(direction, f'Tebakan {provider} • arah normal setelah satu TUNGGU; LOSS disertakan.')
-        return CloseSignal(direction, f'Tebakan {provider}')
+            return CloseSignal(direction, f'Tebakan {provider} • arah normal setelah satu TUNGGU; LOSS disertakan.{suffix}', online_method=method)
+        return CloseSignal(direction, f'Tebakan {provider}{suffix}', online_method=method)
     except HTTPError as exc:
         return CloseSignal(reason=f'{provider}: HTTP {exc.code}; periksa kunci, model dan kuota.')
     except (URLError, OSError, ValueError, KeyError, IndexError, TypeError, AttributeError):
