@@ -19,7 +19,8 @@ memperbarui kode web Apps Script yang sudah di-deploy secara otomatis.
 Setelah perintah membuka aplikasi berhasil dikirim, jendela peluncur menutup
 sendiri agar tidak ada dua jendela SANTAN yang menetap di taskbar. Jika ingin
 mengubah pengaturan, buka EXE lagi dan pilih Pengaturan dan Panduan pada
-pemilih profil. Jika dibatalkan atau gagal, jendela peluncur tetap tersedia. Jendela
+pemilih profil. Jika pengaturan dibatalkan atau pembukaan gagal, pemilih
+profil muncul kembali; Batal pada pemilih menutup peluncur. Jendela
 Chrome dan tab lain tidak ditutup. Membuka EXE lagi dapat membuka jendela baru;
 Chrome tetap diperlukan dan pengiriman perintah belum menjamin halaman terbuka.
 
