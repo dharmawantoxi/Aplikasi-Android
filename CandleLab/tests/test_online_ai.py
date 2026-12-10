@@ -19,7 +19,8 @@ class OnlineTests(unittest.TestCase):
                 text = json.loads(request.data)['contents'][0]['parts'][0]['text']
                 self.assertIn('12:01:03', text)
                 self.assertIn('Tentukan sendiri metode', text)
-                self.assertNotIn('jangan otomatis membalik', text)
+                self.assertNotIn('balik', text.lower())
+                self.assertIn('Keputusan arah sepenuhnya milikmu', text)
                 self.assertTrue(request.full_url.endswith("/models/gemini-3.5-flash-lite:generateContent"))
 
     def test_verified_feedback_filters_provider_pending_and_ties(self):
