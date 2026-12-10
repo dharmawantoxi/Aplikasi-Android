@@ -24,6 +24,12 @@ Untuk memperbarui instalasi, salin **Code.gs** dan **index.html** yang baru ke p
 
 > **EXE yang tersimpan di root repository belum dibangun ulang untuk perubahan akses operator ini.** Jangan menyalin kode dari panduan dalam EXE lama untuk pembaruan ini. Gunakan sumber terbaru dalam ZIP, atau buat EXE baru dengan `Windows/build.bat` seperti di bawah. EXE lama tetap dapat membuka deployment, tetapi tidak memperbarui kode web.
 
+## Splash screen
+
+Setelah profil Chrome dipilih dan web app SANTAN KELAPA mulai dimuat, tampilan pembuka hitam-biru dengan logo DharmawanToxi seperti ToxiFlow dan DocScanToxi muncul sekitar tiga detik, lalu halaman masuk ditampilkan. Splash juga muncul saat web app dibuka lewat HP atau dimuat ulang. Tombol **Lewati** langsung menutupnya; batang biru hanya animasi, bukan status koneksi Google. Preferensi pengurangan gerakan browser menghentikan animasi batang. Splash tidak mengubah ikon SANTAN, pemilih profil Chrome, atau membuat jendela peluncur tambahan.
+
+Logo disalin dan dikecilkan dari `splash_logo.png` di root repositori, lalu ditanam di `index.html` agar tidak bergantung pada hosting gambar. `splash-logo.jpg` adalah salinan sumber untuk pemeliharaan. Perubahan splash harus diterapkan dengan memperbarui `index` di Apps Script dan membuat versi deployment baru; tidak cukup hanya menjalankan atau membangun EXE. Pengujian tampilan di browser/layanan Google dan Windows sungguhan masih diperlukan.
+
 ## Aplikasi Windows satu EXE
 
 `SANTAN-KELAPA.exe` memakai ikon pohon kelapa dan arsip. Buka EXE dari folder tetap: jendela **Pilih Profil Chrome** langsung muncul. Pilih profil lalu klik **Buka** untuk membuka jendela web terpisah; jika belum ada URL, pengaturan akan muncul. Gunakan **Pengaturan dan Panduan** pada jendela pemilihan untuk mengganti URL, membuka panduan atau membuat shortcut Desktop yang menunjuk ke EXE. Shortcut lama tidak diganti tanpa persetujuan. URL lama di `%LOCALAPPDATA%\SIPEG-KELAPA\launcher.json` tetap dipakai, tanpa menyimpan password.
@@ -112,7 +118,11 @@ Backup database versi sebelum kolom ini ditambahkan tetap dapat dibaca bila skem
 
 ## Unggah KK, KTP, NPWP, dan PBB
 
-Buka **Data Pegawai → Profil → Data Pribadi**, lalu gunakan tombol **Unggah KK**, **Unggah KTP**, **Unggah NPWP**, atau **Unggah PBB**. Operator dan Super Admin dapat membuka profil serta mengunggah atau melihat dokumen. Pilih PDF, JPG, atau PNG hingga 5 MB per berkas; keterangan dapat digunakan untuk membedakan tahun PBB. Jika tanggal dokumen dikosongkan, sistem mencatat tanggal unggah. Daftar menyediakan preview dan unduhan sesuai hak akses.
+Buka **Data Pegawai → Profil → Data Pribadi**, lalu gunakan tombol **Unggah KK**, **Unggah KTP**, **Unggah NPWP**, atau **Unggah PBB**. Operator dan Super Admin dapat membuka profil serta mengunggah atau melihat dokumen. Pilih PDF, JPG, atau PNG; keterangan dapat digunakan untuk membedakan tahun PBB. Jika tanggal dokumen dikosongkan, sistem mencatat tanggal unggah. Daftar menyediakan preview dan unduhan sesuai hak akses.
+
+Pada profil pegawai, tombol **Unggah Dokumen** juga tersedia untuk memilih kategori dan subkategori arsip sendiri, termasuk nomor, tanggal, dan keterangan. Tab **Arsip e-Kinerja** dan **SKP** memiliki tombol unggah khusus. Pegawai otomatis diambil dari profil yang sedang dibuka; setelah berhasil, profil dimuat ulang pada tab yang sama.
+
+Aplikasi tidak lagi menetapkan batas MB untuk unggahan maupun penggantian dokumen; pengaturan lama `MAX_DOKUMEN_MB` disimpan untuk kompatibilitas tetapi tidak diterapkan. Ini bukan jaminan berkas tanpa batas: browser, jaringan, kuota Drive serta batas payload dan memori Apps Script tetap dapat menyebabkan unggahan besar gagal. Data base64 juga lebih besar daripada berkas asli. Preview melalui aplikasi memiliki batas terpisah `MAX_PREVIEW_MB` (default 10 MB), sehingga dokumen yang berhasil diunggah mungkin tidak dapat dipratinjau. Unduhan juga dapat terkendala batas teknis Google, browser, memori, atau jaringan. Batas foto tetap berlaku (antarmuka 5 MB dan pengaturan backend `MAX_FOTO_MB`). Jika unggahan gagal, periksa dulu arsip dan folder Drive sebelum mencoba lagi; kegagalan setelah file dibuat tetapi sebelum catatan Sheets tersimpan dapat meninggalkan file tanpa catatan.
 
 Unggahan disimpan sebagai arsip baru, bukan mengganti atau menghapus berkas sebelumnya. KK, KTP, dan NPWP masuk kategori `01_IDENTITAS`; PBB masuk `14_DOKUMEN_LAINNYA`. Daftar profil juga mengenali dokumen lama dengan subkategori yang sesuai (KK/Kartu Keluarga, KTP, NPWP atau PBB), dan PBB lama pada kategori identitas. Jika subkategori kosong, nama dokumen yang sama persis digunakan untuk mengenali dokumen. Data lama tidak dipindahkan atau diubah otomatis; dokumen yang belum dikenali tetap dapat dicari atau diperbaiki metadatanya melalui **Arsip Digital**.
 
@@ -132,6 +142,12 @@ Pemeriksaan dilakukan harian sekitar pukul 07.00 WIB (waktu tepat ditentukan Goo
 Status **Email kosong / tidak valid** berarti alamat harus diperbaiki. **Dikirim ke Google** hanya berarti layanan menerima permintaan, bukan bukti pesan masuk kotak penerima. **Hasil belum pasti** atau **Gagal / hasil tidak pasti** perlu diperiksa di akun pengirim sebelum tindakan lanjut. Pencatatan sebelum pengiriman menghindari percobaan ganda langsung jika proses terputus; karena email dan Sheets bukan transaksi tunggal, pengiriman tetap bisa gagal atau berpotensi ganda. Setelah hasil tidak pasti, percobaan berikutnya dapat terjadi setelah 7 hari jika masih dalam jangka waktu; nonaktifkan fitur bila perlu menghentikannya. Batas kuota, izin, spam, kondisi Google dan jaringan dapat memengaruhi pengiriman. Lihat **Executions** dan **Triggers** di Apps Script jika pemeriksaan tidak berjalan; jangan kirim alamat email atau data pribadi ke pihak lain saat meminta bantuan.
 
 Sheet `KGB_PENGINGAT` dibuat saat dibutuhkan. Jika sudah ada sheet bernama sama dengan header berbeda, proses berhenti tanpa menimpa data. Backup baru menyertakan tabel ini, tetapi **pemulihan melalui aplikasi mempertahankan riwayat pengiriman dan status selesai yang sedang ada**, termasuk ketika memulihkan backup lama, agar pemulihan tidak otomatis mengulang email. Tinjau status setelah memulihkan data; cadangkan sheet tersebut secara terpisah jika perlu pemulihan riwayat manual. Notifikasi di dalam aplikasi yang sudah tercatat tidak otomatis dihapus atau diubah.
+
+## Jika unggah arsip gagal dengan `f.getContentType is not a function`
+
+Metode metadata Drive telah diperbaiki pada unggah dan penggantian arsip, e-Kinerja, dan SKP. Untuk memasang perbaikan, perbarui **Code.gs** pada proyek Apps Script yang benar dan deploy **versi baru**. Bila instalasi lama menggabungkan `Code.gs` dan `setup.gs` dalam satu file, pertahankan gabungan keduanya; jangan jalankan setup ulang. EXE saja tidak memperbarui web app.
+
+Percobaan yang gagal sebelumnya mungkin sudah membuat file di folder Drive pegawai tetapi belum mencatatnya di daftar aplikasi. Periksa daftar arsip dan folder Drive yang sesuai sebelum mengunggah ulang. Jangan menghapus file yang mungkin diperlukan tanpa memeriksa isinya dan pemiliknya; perbaikan ini tidak secara otomatis mencari atau menghapus file lama.
 
 ## Penguatan akses tahap awal
 
@@ -170,6 +186,14 @@ Perubahan ini **tidak menghapus data atau riwayat verifikasi/persetujuan lama**,
 - Backup belum mencakup file Drive; pemulihan belum diuji pada layanan Google. Belum tersedia kalender interaktif, sorting dan pagination di semua modul, atau semua filter pada setiap laporan. Ekspor XLSX/PDF hanya untuk laporan tabel.
 - Password menggunakan SHA-256 tersalt, **bukan** fungsi derivasi password lambat seperti Argon2/scrypt/PBKDF2; kebijakan password, rate limiting, isolasi peran, perlindungan sesi, tipe/ukuran file, transaksi lintas Drive-Sheets, izin berbagi Drive dan ketahanan terhadap penyalahgunaan membutuhkan audit dan perbaikan. Pembatasan hak akses Google dan RPC bukan pengganti audit keamanan. Jangan menyimpan NIK, NIP, dokumen atau data pribadi sebenarnya pada prototipe ini.
 - Akses frontend memakai `google.script.run` di HTML Service, bukan Fetch API; pembukaan lokal bukan simulasi backend. CDN harus dapat diakses oleh browser pengguna.
+
+## Menghapus dokumen dan mengarsipkan pegawai
+
+Di **Data Pegawai → Profil**, tombol **Hapus** tersedia pada dokumen pribadi, tab arsip, e-Kinerja dan SKP. Konfirmasi akan menghapus catatan dokumen dari aplikasi dan memindahkan file terkait ke sampah Drive. Dokumen arsip yang menjadi sumber riwayat KGB tetap dilindungi dan tidak dapat dihapus. Dokumen dengan kategori buatan sendiri muncul di tab **Dokumen Lainnya**. Pemulihan file dari sampah Drive saja tidak mengembalikan catatan aplikasi; pastikan sebelum menghapus. Operasi Drive dan Sheets bukan transaksi, sehingga jika muncul kegagalan, periksa keduanya sebelum mencoba lagi.
+
+Tombol **Hapus** pada daftar Data Pegawai mengarsipkan pegawai secara reversibel, bukan menghapus permanen. Data pegawai, foto, dokumen dan riwayat tetap berada di Sheets dan Drive. Pegawai diarsipkan tidak muncul dalam daftar utama, pemilihan pegawai, hitungan pegawai dashboard atau laporan daftar pegawai; arsip dokumen dan catatan monitoring yang sudah ada tetap dapat terlihat pada modul masing-masing. Pengingat KGB aktif tidak dikirim selama diarsipkan. Untuk mengembalikan, pilih filter status **Pegawai diarsipkan** lalu **Pulihkan**; status sebelumnya dikembalikan. NIP tetap terpakai oleh data yang diarsipkan dan tidak dapat dipakai ulang untuk pegawai baru.
+
+Pengarsipan dan penghapusan dokumen tersedia untuk Operator dan Super Admin. Pembaruan memerlukan penggantian `Code.gs` dan `index` pada Apps Script dan deployment versi baru; tidak perlu menjalankan setup ulang. Jika proyek menggunakan `Code.gs` gabungan dengan `setup.gs`, pertahankan bagian setup ketika memperbarui. Uji fitur dengan data fiktif terlebih dahulu.
 
 ## Pengujian
 
