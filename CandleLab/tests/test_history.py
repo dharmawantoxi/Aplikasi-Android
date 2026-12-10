@@ -69,3 +69,13 @@ class HistoryTests(unittest.TestCase):
                                 (['Rp10.000', 'Rp20.000'], None), ([''], None), (['-$0.00'], None)]:
             with patch('candlelab.history.amount_text', side_effect=texts):
                 self.assertEqual(read_row(pic), expected)
+
+    def test_light_gray_zero_is_forwarded_to_ocr_with_contrast(self):
+        from candlelab.history import _amount_image
+        pic = Image.new('RGB', (170, 40), 'white')
+        self.assertIsNone(_amount_image(pic))
+        ImageDraw.Draw(pic).text((90, 8), '$0.00', fill=(222, 222, 222))
+        self.assertGreater(pic.convert('L').getextrema()[0], 210)
+        processed = _amount_image(pic)
+        self.assertEqual(processed.getextrema(), (0, 255))
+        self.assertEqual(processed.getpixel((0, 0)), 255)
