@@ -2,7 +2,6 @@
 // The bundled guide and PowerShell launcher are extracted only for each run.
 using System;
 using System.Diagnostics;
-using System.Drawing;
 using System.IO;
 using System.Reflection;
 using System.Text;
@@ -27,18 +26,14 @@ internal static class SantanLauncher
             if (test)
             {
                 if (!ShouldCloseLauncher(10) || ShouldCloseLauncher(0) || ShouldCloseLauncher(1)) return 1;
-                if (windowTest) return TestWindowLifecycle() == 0 ? RunLauncher("-SelfTestProfileWindow", true) : 1;
+                if (windowTest) return RunLauncher("-SelfTestProfileWindow", true);
                 return RunLauncher("-SelfTest", true);
             }
             if (args.Length != 0) throw new ArgumentException("Argumen tidak dikenal.");
-            Application.EnableVisualStyles();
-            Application.SetCompatibleTextRenderingDefault(false);
-            // Show the profile picker immediately, without a dashboard behind it.
-            // On cancellation or failure retain the dashboard for retry/settings.
-            try { if (ShouldCloseLauncher(RunLauncher("-ChooseProfile", false))) return 0; }
-            catch (Exception ex) { MessageBox.Show("Tidak dapat membuka pemilih profil: " + ex.Message, Title, MessageBoxButtons.OK, MessageBoxIcon.Error); }
-            Application.Run(CreateWindow(delegate(bool configure) { return RunLauncher(configure ? "-Configure" : "-ChooseProfile", false); }));
-            return 0;
+            // The PowerShell profile picker is the only launcher window.
+            // Cancellation exits; retry and settings stay within the picker flow.
+            int result = RunLauncher("-ChooseProfile", false);
+            return ShouldCloseLauncher(result) ? 0 : result;
         }
         catch (Exception ex)
         {
@@ -49,88 +44,7 @@ internal static class SantanLauncher
         }
     }
 
-    private static Form CreateWindow(Func<bool, int> launchChild)
-    {
-        Form form = new Form();
-        form.Text = Title;
-        form.Icon = Icon.ExtractAssociatedIcon(Application.ExecutablePath);
-        form.StartPosition = FormStartPosition.CenterScreen;
-        form.ClientSize = new Size(480, 265);
-        form.FormBorderStyle = FormBorderStyle.FixedDialog;
-        form.MaximizeBox = false;
-        form.Font = new Font("Segoe UI", 10);
-        form.BackColor = Color.White;
-        Label heading = new Label();
-        heading.Text = "SANTAN KELAPA";
-        heading.Font = new Font("Segoe UI", 17, FontStyle.Bold);
-        heading.Location = new Point(22, 18);
-        heading.AutoSize = true;
-        form.Controls.Add(heading);
-        Label description = new Label();
-        description.Text = "Buka aplikasi atau ubah URL deployment dari satu tempat. Internet dan Google Chrome diperlukan.";
-        description.Location = new Point(25, 68);
-        description.Size = new Size(425, 56);
-        form.Controls.Add(description);
-        Button open = new Button();
-        open.Name = "open";
-        open.Text = "Buka Aplikasi";
-        open.Location = new Point(25, 145);
-        open.Size = new Size(190, 44);
-        Button settings = new Button();
-        settings.Name = "settings";
-        settings.Text = "Pengaturan dan Panduan";
-        settings.Location = new Point(230, 145);
-        settings.Size = new Size(220, 44);
-        Label note = new Label();
-        note.Text = "URL untuk HP dapat disalin dari menu di dalam aplikasi setelah login.";
-        note.Location = new Point(25, 205);
-        note.Size = new Size(425, 40);
-        form.Controls.Add(note);
-        form.Controls.Add(open);
-        form.Controls.Add(settings);
-        form.AcceptButton = open;
-        EventHandler launch = delegate(object sender, EventArgs e) {
-            open.Enabled = false; settings.Enabled = false;
-            try {
-                int result = launchChild(sender == settings);
-                if (ShouldCloseLauncher(result)) form.Close();
-            }
-            catch (Exception ex) { MessageBox.Show("Tidak dapat membuka peluncur: " + ex.Message, Title, MessageBoxButtons.OK, MessageBoxIcon.Error); }
-            finally { if (!form.IsDisposed) { open.Enabled = true; settings.Enabled = true; } }
-        };
-        open.Click += launch;
-        settings.Click += launch;
-        return form;
-    }
-
-    // Windows CI exercises the real form buttons with a stub child process;
-    // no browser, Google account or stored configuration is opened or modified.
-    private static int TestWindowLifecycle()
-    {
-        Application.EnableVisualStyles();
-        foreach (bool configure in new bool[] { false, true })
-        {
-            foreach (int response in new int[] { 0, 10 })
-            {
-                bool? called = null;
-                using (Form form = CreateWindow(delegate(bool settings) { called = settings; return response; }))
-                {
-                    form.Show();
-                    Application.DoEvents();
-                    string buttonName = configure ? "settings" : "open";
-                    Button button = (Button)form.Controls[buttonName];
-                    if (button == null) return 1;
-                    button.PerformClick();
-                    Application.DoEvents();
-                    if (called != configure || form.IsDisposed != ShouldCloseLauncher(response)) return 1;
-                }
-            }
-        }
-        return 0;
-    }
-
-    // Close only when the child reports a successful dispatch. Cancel and
-    // failures leave the dashboard available; other Chrome windows are untouched.
+    // A successful Chrome dispatch is reported specially to EXE callers.
     private static bool ShouldCloseLauncher(int exitCode) { return exitCode == 10; }
 
     private static int RunLauncher(string mode, bool test)

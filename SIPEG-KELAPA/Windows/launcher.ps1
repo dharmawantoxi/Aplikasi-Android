@@ -663,6 +663,37 @@ function Show-ProfilePicker {
     } finally { $form.Dispose() }
 }
 
+function Ask-OpenFallback([string]$Reason) {
+    $answer = [System.Windows.Forms.MessageBox]::Show("Jendela aplikasi tidak dapat dimulai: $Reason`r`n`r`nBuka sementara di browser bawaan? Akun atau profil dapat berbeda.", $caption, 'YesNo', 'Warning')
+    return $answer -eq [System.Windows.Forms.DialogResult]::Yes
+}
+
+# One launcher window only: return to the picker after a cancelled setup or a
+# failed dispatch. The picker itself may be cancelled to exit without launching.
+function Invoke-ProfileLaunchFlow {
+    while ($true) {
+        try { $choice = Show-ProfilePicker }
+        catch { Show-Message "Tidak dapat menampilkan pemilih profil: $($_.Exception.Message)" 'Error'; return $false }
+        try {
+            if ($choice.Result -eq [System.Windows.Forms.DialogResult]::Cancel) { return $false }
+            if ($choice.Result -ne [System.Windows.Forms.DialogResult]::OK -and $choice.Result -ne [System.Windows.Forms.DialogResult]::Retry) { return $false }
+            $url = Get-SavedUrl
+            $profile = if ($choice.Result -eq [System.Windows.Forms.DialogResult]::OK) { $choice.Profile } else { Get-SavedChromeProfile }
+            if ($choice.Result -eq [System.Windows.Forms.DialogResult]::Retry -or -not $url) {
+                $url = Show-Setup $url $profile
+                if (-not $url) { continue }
+                $profile = Get-SavedChromeProfile
+            } else {
+                Save-Url $url $profile
+            }
+            try { Open-Sipeg $url $profile; return $true }
+            catch {
+                if (Ask-OpenFallback $_.Exception.Message) { Open-SipegInBrowser $url; return $true }
+            }
+        } catch { Show-Message "Tidak dapat membuka SANTAN KELAPA: $($_.Exception.Message)" 'Error' }
+    }
+}
+
 # Exercise real Windows Forms buttons using synthetic profile data only.
 if ($SelfTestProfileWindow) {
     $sample = @{Profiles=@([pscustomobject]@{Directory='Default'; Display='Personal'}, [pscustomobject]@{Directory='Profile 2'; Display='Work'})}
@@ -682,32 +713,71 @@ if ($SelfTestProfileWindow) {
     }
     $testForm = New-ProfilePicker $sample 'Profile 9'
     try { if ($testForm.Controls['profiles'].SelectedItem.Directory -cne 'Profile 9') { throw 'Tes profil hilang gagal.' } } finally { $testForm.Dispose() }
+    # Mock the complete chooser flow; no real config or browser is touched.
+    & {
+        function Show-ProfilePicker {
+            if ($script:flowIndex -ge $script:flowChoices.Count) { throw 'Pilihan tes habis.' }
+            $item = $script:flowChoices[$script:flowIndex]; $script:flowIndex++
+            return $item
+        }
+        function Get-SavedUrl { return $script:flowUrl }
+        function Get-SavedChromeProfile { return 'Default' }
+        function Show-Setup([string]$Url, [string]$Profile) { $script:flowSetup++; return $script:flowSetupUrl }
+        function Save-Url([string]$Url, [string]$Profile) {
+            $script:flowSaves++
+            if ($script:flowInvalid) { throw 'Profil hilang.' }
+        }
+        function Open-Sipeg([string]$Url, [string]$Profile) {
+            $script:flowOpens++; $script:flowProfile = $Profile
+            if ($script:flowFail) { throw 'Chrome gagal.' }
+        }
+        function Ask-OpenFallback([string]$Reason) { return $script:flowFallback }
+        function Open-SipegInBrowser([string]$Url) { $script:flowBrowser++ }
+        function Show-Message([string]$Text, [string]$Kind) { $script:flowErrors++ }
+        function Reset-Flow {
+            $script:flowIndex = 0; $script:flowUrl = 'https://script.google.com/macros/s/abc/exec'
+            $script:flowSetupUrl = ''; $script:flowSetup = 0; $script:flowSaves = 0; $script:flowOpens = 0
+            $script:flowProfile = ''; $script:flowFail = $false; $script:flowInvalid = $false
+            $script:flowFallback = $false; $script:flowBrowser = 0; $script:flowErrors = 0
+        }
+        $openChoice = @{ Result=[System.Windows.Forms.DialogResult]::OK; Profile='Profile 2' }
+        $settingsChoice = @{ Result=[System.Windows.Forms.DialogResult]::Retry; Profile='' }
+        $cancelChoice = @{ Result=[System.Windows.Forms.DialogResult]::Cancel; Profile='' }
+        Reset-Flow; $script:flowChoices = @($cancelChoice)
+        if ((Invoke-ProfileLaunchFlow) -or $script:flowIndex -ne 1 -or $script:flowOpens -ne 0) { throw 'Tes batal pemilih gagal.' }
+        Reset-Flow; $script:flowChoices = @($openChoice)
+        if (-not (Invoke-ProfileLaunchFlow) -or $script:flowIndex -ne 1 -or $script:flowSaves -ne 1 -or $script:flowOpens -ne 1 -or $script:flowProfile -cne 'Profile 2') { throw 'Tes pembukaan dari pemilih gagal.' }
+        Reset-Flow; $script:flowChoices = @($settingsChoice, $cancelChoice)
+        if ((Invoke-ProfileLaunchFlow) -or $script:flowIndex -ne 2 -or $script:flowSetup -ne 1 -or $script:flowOpens -ne 0) { throw 'Tes batal pengaturan gagal.' }
+        Reset-Flow; $script:flowChoices = @($settingsChoice); $script:flowSetupUrl = $script:flowUrl
+        if (-not (Invoke-ProfileLaunchFlow) -or $script:flowOpens -ne 1 -or $script:flowProfile -cne 'Default') { throw 'Tes simpan pengaturan gagal.' }
+        Reset-Flow; $script:flowChoices = @($openChoice); $script:flowUrl = ''; $script:flowSetupUrl = 'https://script.google.com/macros/s/new/exec'
+        if (-not (Invoke-ProfileLaunchFlow) -or $script:flowSetup -ne 1 -or $script:flowOpens -ne 1) { throw 'Tes setup pertama gagal.' }
+        Reset-Flow; $script:flowChoices = @($openChoice, $cancelChoice); $script:flowFail = $true
+        if ((Invoke-ProfileLaunchFlow) -or $script:flowIndex -ne 2 -or $script:flowOpens -ne 1 -or $script:flowBrowser -ne 0) { throw 'Tes ulang setelah gagal gagal.' }
+        Reset-Flow; $script:flowChoices = @($openChoice); $script:flowFail = $true; $script:flowFallback = $true
+        if (-not (Invoke-ProfileLaunchFlow) -or $script:flowBrowser -ne 1) { throw 'Tes persetujuan browser cadangan gagal.' }
+        Reset-Flow; $script:flowChoices = @($openChoice, $cancelChoice); $script:flowInvalid = $true
+        if ((Invoke-ProfileLaunchFlow) -or $script:flowIndex -ne 2 -or $script:flowOpens -ne 0 -or $script:flowErrors -ne 1) { throw 'Tes profil tidak tersedia gagal.' }
+    }
     Write-Output 'Tes jendela pemilih profil berhasil.'
     exit 0
 }
 
+if ($ChooseProfile) {
+    $launched = Invoke-ProfileLaunchFlow
+    exit (Get-LaunchResult $launched ([bool]$ReportLaunch))
+}
+
+# Legacy BAT behavior remains unchanged.
 $launched = $false
 try {
     $url = Get-SavedUrl
-    $profile = Get-SavedChromeProfile
-    if ($ChooseProfile) {
-        $choice = Show-ProfilePicker
-        if ($choice.Result -eq [System.Windows.Forms.DialogResult]::Cancel) { exit (Get-LaunchResult $false ([bool]$ReportLaunch)) }
-        if ($choice.Result -eq [System.Windows.Forms.DialogResult]::Retry) { $Configure = $true }
-        elseif ($choice.Result -eq [System.Windows.Forms.DialogResult]::OK) { $profile = $choice.Profile }
-        else { exit (Get-LaunchResult $false ([bool]$ReportLaunch)) }
-    }
-    if ($Configure -or -not $url) {
-        $url = Show-Setup $url $profile
-        if ($url) { $profile = Get-SavedChromeProfile }
-    }
+    if ($Configure -or -not $url) { $url = Show-Setup $url (Get-SavedChromeProfile) }
     if ($url) {
-        if ($ChooseProfile -and -not $Configure) { Save-Url $url $profile }
-        try { Open-Sipeg $url $profile; $launched = $true }
+        try { Open-Sipeg $url (Get-SavedChromeProfile); $launched = $true }
         catch {
-            $reason = $_.Exception.Message
-            $answer = [System.Windows.Forms.MessageBox]::Show("Jendela aplikasi tidak dapat dimulai: $reason`r`n`r`nBuka sementara di browser bawaan? Akun atau profil dapat berbeda.", $caption, 'YesNo', 'Warning')
-            if ($answer -eq [System.Windows.Forms.DialogResult]::Yes) { Open-SipegInBrowser $url; $launched = $true }
+            if (Ask-OpenFallback $_.Exception.Message) { Open-SipegInBrowser $url; $launched = $true }
             elseif (-not $ReportLaunch) { exit 1 }
         }
     }
