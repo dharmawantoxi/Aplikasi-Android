@@ -88,3 +88,14 @@ class OnlineTests(unittest.TestCase):
                 self.assertIn(expected, signal.reason)
             prompt = json.loads(opener.return_value.open.call_args.args[0].data)['contents'][0]['parts'][0]['text']
             self.assertEqual('TUNGGU' in prompt, feedback == loss)
+
+    def test_duration_tracks_real_waits_not_errors(self):
+        from candlelab.online_ai import GeminiWait
+        from candlelab.model import CloseSignal
+        state = GeminiWait()
+        state.record(CloseSignal(signal_type='gemini_tunggu'), 100)
+        state.record(CloseSignal(reason='timeout'), 165)
+        state.record(CloseSignal(signal_type='gemini_tunggu'), 230)
+        self.assertIn('2 keputusan TUNGGU; 3 menit 1 detik', state.summary(281))
+        state.record(CloseSignal(1), 285)
+        self.assertIn('0 keputusan TUNGGU; 0 menit 0 detik', state.summary(300))

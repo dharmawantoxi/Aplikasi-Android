@@ -69,6 +69,7 @@ class CandleLabApp(tk.Tk):
         self.history_reader = HistoryReader()
         self.history_pending = []
         self.live_strategy = LIVE_STRATEGY
+        self.gemini_wait = online_ai.GeminiWait()
         self.position_session = datetime.now().isoformat(sep=" ", timespec="seconds") + " • " + self.live_strategy
         self.minute_gate = MinuteGate(self.state.entry_seconds)
         self.locked_prediction = None
@@ -1270,6 +1271,7 @@ class CandleLabApp(tk.Tk):
         self.loss_switch = LossSwitch()
         self.live_strategy = self.state.direction_mode if self.state.direction_mode in (SWITCH, PATTERN, REVERSE, CONDITIONAL, AI, *online_ai.ONLINE) else LIVE_STRATEGY
         self._benchmark_direction = DOJI
+        self.gemini_wait = online_ai.GeminiWait()
         self.position_session = datetime.now().isoformat(sep=" ", timespec="seconds") + " • " + self.live_strategy
         self.minute_gate = MinuteGate(self.state.entry_seconds)
         self.locked_prediction = None
@@ -1754,9 +1756,11 @@ class CandleLabApp(tk.Tk):
         context = online_ai.snapshot(inputs)
         feedback = online_ai.verified_feedback(self.state.positions, provider)
 
+        wait_summary = self.gemini_wait.summary(time.monotonic()) if provider == online_ai.GEMINI else None
+
         def work():
             result.put(online_ai.predict(provider, inputs, forming, remaining, feedback,
-                                         datetime.fromtimestamp(captured).strftime("%H:%M:%S")))
+                                         datetime.fromtimestamp(captured).strftime("%H:%M:%S"), wait_summary))
 
         def poll():
             if not self.live_active or self.minute_gate is not gate or not gate.has_current_signal(captured):
@@ -1768,6 +1772,10 @@ class CandleLabApp(tk.Tk):
                 return
             else:
                 answer = result.get_nowait()
+            if provider == online_ai.GEMINI:
+                self.gemini_wait.record(answer, time.monotonic())
+                if answer.signal_type == 'gemini_tunggu':
+                    self._log(INFO, 'Gemini • ' + self.gemini_wait.summary(time.monotonic()))
             self._finish_signal(bars, captured, answer, context, forming)
             self._refresh_live_panels(redraw_chart=False)
             self._refresh_live_hud()
