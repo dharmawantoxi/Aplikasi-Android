@@ -47,4 +47,19 @@ let list=ctx.api({action:'listPegawai',payload:{}});assert.equal(list.ok,true,li
 for(const key of ['foto_file_id','foto_thumb_id','total_foto','total_dokumen','dokumen_terverifikasi'])assert(!(key in list.data.rows[0]),`no ${key} without module permission`);
 ctx.requireSession_=()=>({role:'OPERATOR',permissions:['PEGAWAI','FOTO','ARSIP']});list=ctx.api({action:'listPegawai',payload:{}});
 assert.equal(list.data.rows[0].foto_thumb_id,'private-thumb');assert.equal(list.data.rows[0].total_foto,1);assert.equal(list.data.rows[0].total_dokumen,1);
-console.log('Login rate limit and employee-list permission checks passed (stubbed services).');
+// Only a super admin may grant or revoke FOTO; API remains the authority.
+const edit={id:'u1',data:{username:'operator',nama_lengkap:'Operator',role:'OPERATOR',status:'AKTIF',permissions:['PEGAWAI','FOTO','VERIFIKASI','PENGATURAN']}};
+ctx.requireSession_=()=>({userId:'u1',username:'operator',role:'OPERATOR',permissions:['PEGAWAI']});
+let result=ctx.api({action:'saveUser',payload:edit});assert.equal(result.ok,false,'operator cannot grant own photo permission');
+result=ctx.api({action:'listFoto',payload:{pegawaiId:'p1'}});assert.equal(result.ok,false,'operator without FOTO cannot list photos');
+ctx.requireSession_=()=>({userId:'admin',username:'admin',role:'SUPER_ADMIN',permissions:[]});
+result=ctx.api({action:'saveUser',payload:edit});assert.equal(result.ok,true,result.error);
+assert.deepEqual(JSON.parse(users[0].permissions),edit.data.permissions,'admin grant preserves other permissions');
+ctx.requireSession_=()=>({userId:'u1',role:'OPERATOR',permissions:JSON.parse(users[0].permissions)});
+result=ctx.api({action:'listFoto',payload:{pegawaiId:'p1'}});assert.equal(result.ok,true,result.error);assert.equal(result.data.rows.length,1);
+ctx.requireSession_=()=>({userId:'admin',username:'admin',role:'SUPER_ADMIN',permissions:[]});
+edit.data.permissions=['PEGAWAI','VERIFIKASI','PENGATURAN'];
+result=ctx.api({action:'saveUser',payload:edit});assert.equal(result.ok,true,result.error);
+ctx.requireSession_=()=>({userId:'u1',role:'OPERATOR',permissions:JSON.parse(users[0].permissions)});
+result=ctx.api({action:'listFoto',payload:{pegawaiId:'p1'}});assert.equal(result.ok,false,'revoked photo access is blocked by backend');
+console.log('Login, account permission and photo access checks passed (stubbed services).');

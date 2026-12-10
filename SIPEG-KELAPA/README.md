@@ -14,6 +14,12 @@
 - `tests/ui.cjs`, `tests/navigation.cjs`, `tests/modal.cjs` — pengujian DOM, navigasi dan perlindungan formulir dengan jembatan Apps Script palsu.
 - `tests/performance.cjs` — pemeriksaan regresi jumlah permintaan dan hak akses dengan stub, bukan benchmark waktu nyata.
 
+## Akses foto untuk operator
+
+Super Admin dapat memberi hak **Foto Pegawai** kepada operator melalui **Pengguna → Edit → Hak akses operator**, lalu simpan. Hak **Data Pegawai** juga diperlukan untuk membuka profil pegawai. Hak foto mencakup melihat, mengunggah, mengaktifkan, dan menghapus foto pegawai, bukan hanya foto akun sendiri; berikan hanya kepada operator yang berwenang. Akses tidak diberikan otomatis. Hak lama yang tidak ditampilkan tetap dipertahankan saat pengguna diedit; Super Admin tetap dapat mencabut hak Foto Pegawai dengan mengosongkan centang.
+
+Operator perlu keluar dan masuk kembali agar antarmuka memuat hak terbaru. Backend tetap memeriksa izin pada setiap permintaan. Perubahan ini perlu memperbarui **index.html** pada proyek Apps Script yang digunakan, lalu **Deploy → Manage deployments → Edit → New version → Deploy**. Jangan jalankan ulang setup, buat spreadsheet baru, atau mengganti akun/password untuk pembaruan ini. Membangun ulang EXE saja tidak memperbarui web app yang telah di-deploy.
+
 ## Aplikasi Windows satu EXE
 
 `SANTAN-KELAPA.exe` memakai ikon pohon kelapa dan arsip. Buka EXE dari folder tetap: jendela **Pilih Profil Chrome** langsung muncul. Pilih profil lalu klik **Buka** untuk membuka jendela web terpisah; jika belum ada URL, pengaturan akan muncul. Gunakan **Pengaturan dan Panduan** pada jendela pemilihan untuk mengganti URL, membuka panduan atau membuat shortcut Desktop yang menunjuk ke EXE. Shortcut lama tidak diganti tanpa persetujuan. URL lama di `%LOCALAPPDATA%\SIPEG-KELAPA\launcher.json` tetap dipakai, tanpa menyimpan password.

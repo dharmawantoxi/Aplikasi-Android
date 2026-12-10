@@ -5,12 +5,14 @@ const fs = require('fs');
 const { JSDOM } = require('jsdom');
 const calls = [], exportedRows = [], pdfLines = [];
 const p = {id:'p1',nama_lengkap:'Pegawai Contoh',nama_gelar:'Pegawai Contoh',nip:'111111111111111111',pangkat:'Penata',golongan:'III/a',jabatan:'Staf',unit_kerja:'Kelurahan',status_pegawai:'AKTIF',jenis_kepegawaian:'PNS',foto_list:[],dokumen:[],e_kinerja:[],skp:[],penilaian:[],riwayat_pangkat:[],riwayat_kgb:[],riwayat_jabatan:[],riwayat_pendidikan:[],riwayat_diklat:[],revisi:[]};
+let signedIn={nama:'Admin',role:'SUPER_ADMIN',permissions:[]};
+const operator={id:'u1',username:'operator',nama_lengkap:'Operator',role:'OPERATOR',status:'AKTIF',permissions_parsed:['PEGAWAI','FOTO','VERIFIKASI','PERSETUJUAN','PENGATURAN']};
 const replies = {
- login:()=>({token:'t',user:{nama:'Admin',role:'SUPER_ADMIN',permissions:[]}}),
+ login:()=>({token:'t',user:signedIn}),
  getDashboard:()=>({tanggal:'2026-01-01',stats:{},chart:{komposisi:{labels:[],data:[]}},agenda:[],alarm:[],belum_verifikasi:[]}),
  listPegawai:()=>({rows:[p,...Array.from({length:11},(_,i)=>({...p,id:'q'+i,nama_lengkap:'Pegawai '+i,jenis_kepegawaian:i===0?'PPPK':i===1?'PPPK Penuh Waktu':i===2?'PPPK Paruh Waktu':'PNS'}))]}), getPegawaiDetail:()=>({pegawai:p}),
  listDokumen:()=>({rows:[{id:'d1',pegawai_nama:'Pegawai Contoh',nama_dokumen:'SK',kategori:'01_IDENTITAS',status:'MENUNGGU',drive_file_id:'f1'}]}), listPegawaiOptions:()=>({rows:[p]}),listKategori:()=>({kategori:[{kode:'01_IDENTITAS',label:'Identitas',sub:[]}]}),
- listUsers:()=>({rows:[{id:'u1',username:'operator',nama_lengkap:'Operator',role:'OPERATOR',status:'AKTIF',permissions_parsed:['PEGAWAI','VERIFIKASI','PERSETUJUAN']}]}),saveUser:()=>({}),
+ listUsers:()=>({rows:[operator]}),saveUser:(payload)=>{operator.permissions_parsed=[...payload.data.permissions];return {}},
  saveRiwayat:()=>({}), savePenilaian:()=>({}), logout:()=>({}), getLaporan:()=>({judul:'Daftar',columns:['Nama','NIP'],rows:[['=1+1','111111111111111111']]})
 };
 const html=fs.readFileSync('SIPEG-KELAPA/index.html','utf8').replace(/<script src="[^"]+"><\/script>/g,'');
@@ -90,11 +92,26 @@ const click=el=>{assert(el,'expected UI element');el.dispatchEvent(new MouseEven
  click(document.querySelector('#closeModal'));
  click(document.querySelector('[data-page=pengguna]'));await delay();click(document.querySelector('[data-action=editUser]'));
  assert(!document.querySelector('[name=permission][value=VERIFIKASI]'),'legacy permissions hidden');
- const userForm=document.querySelector('#form');
- userForm.dispatchEvent(new SubmitEvent('submit',{bubbles:true,cancelable:true,submitter:userForm.querySelector('button:not([type])')}));await delay();
- const changedUser=calls.find(c=>c.action==='saveUser');
+ assert(document.querySelector('[name=permission][value=FOTO]').checked,'existing photo permission shown checked');
+ const submitUser=async()=>{const form=document.querySelector('#form');form.dispatchEvent(new SubmitEvent('submit',{bubbles:true,cancelable:true,submitter:form.querySelector('button:not([type])')}));await delay()};
+ await submitUser();
+ let changedUser=calls.filter(c=>c.action==='saveUser').at(-1);
+ assert(changedUser.payload.data.permissions.includes('FOTO'),'existing photo permission retained on edit');
  assert(changedUser.payload.data.permissions.includes('VERIFIKASI'),'preserve existing hidden permissions');
  assert(changedUser.payload.data.permissions.includes('PERSETUJUAN'),'preserve existing hidden permissions');
+ assert(changedUser.payload.data.permissions.includes('PENGATURAN'),'preserve other existing hidden permissions');
+ click(document.querySelector('[data-action=editUser]'));
+ document.querySelector('[name=permission][value=FOTO]').checked=false;await submitUser();
+ changedUser=calls.filter(c=>c.action==='saveUser').at(-1);
+ assert(!changedUser.payload.data.permissions.includes('FOTO'),'admin can revoke photo permission');
+ click(document.querySelector('[data-action=editUser]'));
+ assert(!document.querySelector('[name=permission][value=FOTO]').checked,'revoked photo permission remains unchecked');
+ document.querySelector('[name=permission][value=FOTO]').checked=true;await submitUser();
+ changedUser=calls.filter(c=>c.action==='saveUser').at(-1);
+ assert(changedUser.payload.data.permissions.includes('FOTO'),'admin can grant photo permission');
+ click(document.querySelector('[data-action=addUser]'));
+ assert(!document.querySelector('[name=permission][value=FOTO]').checked,'new operator is not automatically granted photo');
+ click(document.querySelector('#closeModal'));
  click(document.querySelector('[data-page=laporan]'));await delay();
  assert(!document.querySelector('#reportType option[value=rekap_terverifikasi]'),'verification report option removed');
  click(document.querySelector('[data-action=report]'));await delay();
@@ -103,5 +120,15 @@ const click=el=>{assert(el,'expected UI element');el.dispatchEvent(new MouseEven
  assert.equal(exportedRows[1][1],'111111111111111111','Excel NIP remains a string');
  click(document.querySelector('[data-action=pdf]'));await delay();
  assert(pdfLines.includes('saved'),'PDF export invokes save');
+ // The account that logs in, not the employee whose profile is open, determines access.
+ click(document.querySelector('#logout'));await delay();
+ async function loginOperator(perms){signedIn={nama:'Operator',role:'OPERATOR',permissions:perms};document.querySelector('[name=username]').value='operator';document.querySelector('[name=password]').value='password';document.querySelector('#loginForm').dispatchEvent(new Event('submit',{bubbles:true,cancelable:true}));await delay();click(document.querySelector('[data-action=profile]'));await delay();click(document.querySelector('[data-action=profileTab][data-id="2"]'))}
+ await loginOperator(['PEGAWAI']);
+ assert(document.querySelector('#profilePane').textContent.includes('Modul foto tidak diizinkan'));
+ assert(!document.querySelector('[data-action=photo]'),'upload hidden without photo permission');
+ click(document.querySelector('#closeModal'));click(document.querySelector('#logout'));await delay();
+ await loginOperator(['PEGAWAI','FOTO']);
+ assert(!document.querySelector('#profilePane').textContent.includes('Modul foto tidak diizinkan'));
+ assert(document.querySelector('[data-action=photo]'),'upload visible with photo permission');
  dom.window.close();console.log('UI DOM smoke tests passed.');
 })().catch(e=>{console.error(e);dom.window.close();process.exitCode=1});
