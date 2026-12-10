@@ -21,6 +21,8 @@ class OnlineTests(unittest.TestCase):
                 self.assertIn('Tentukan sendiri metode', text)
                 self.assertNotIn('balik', text.lower())
                 self.assertIn('Keputusan arah sepenuhnya milikmu', text)
+                self.assertIn('arah harga dapat tampak acak', text)
+                self.assertIn('salah tebak beruntun', text)
                 self.assertTrue(request.full_url.endswith("/models/gemini-3.5-flash-lite:generateContent"))
 
     def test_verified_feedback_filters_provider_pending_and_ties(self):
