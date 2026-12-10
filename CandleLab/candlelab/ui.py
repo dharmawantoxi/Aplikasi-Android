@@ -751,6 +751,8 @@ class CandleLabApp(tk.Tk):
                     mode = "BALIK" if self.loss_switch.inverted else "IKUTI"
                     self._log(INFO, f"LOSS {row.stamp} terverifikasi • sinyal berikutnya: {mode} dasar.")
             auto_learn.update(self.state.learned, row.learning_key, row.direction, score)
+        if row.broker_score is None and self.live_strategy == online_ai.GEMINI and row.session == self.position_session:
+            self.gemini_wait = online_ai.GeminiWait()
         row.broker_score = score
         correct = None if score == 0 else score == 1
         verdict = {1: "BENAR (WIN)", -1: "SALAH (LOSS)", 0: "SERI (DRAW)"}[score]
@@ -1758,9 +1760,11 @@ class CandleLabApp(tk.Tk):
 
         wait_summary = self.gemini_wait.summary(time.monotonic()) if provider == online_ai.GEMINI else None
 
+        waited = self.gemini_wait.count > 0
+
         def work():
             result.put(online_ai.predict(provider, inputs, forming, remaining, feedback,
-                                         datetime.fromtimestamp(captured).strftime("%H:%M:%S"), wait_summary))
+                                         datetime.fromtimestamp(captured).strftime("%H:%M:%S"), wait_summary, waited))
 
         def poll():
             if not self.live_active or self.minute_gate is not gate or not gate.has_current_signal(captured):
