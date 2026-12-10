@@ -14,6 +14,16 @@
 - `tests/ui.cjs`, `tests/navigation.cjs`, `tests/modal.cjs` — pengujian DOM, navigasi dan perlindungan formulir dengan jembatan Apps Script palsu.
 - `tests/performance.cjs` — pemeriksaan regresi jumlah permintaan dan hak akses dengan stub, bukan benchmark waktu nyata.
 
+## Hak operator dan perlindungan akun
+
+Operator yang aktif dapat menggunakan semua modul kerja, termasuk foto, arsip, laporan, kategori, dan mengelola akun operator lain, tanpa pengaturan izin modul satu per satu. Ini termasuk melihat, mengubah, mengunggah dan menghapus data pegawai serta mereset password operator lain. Berikan akun operator hanya kepada orang yang dipercaya. Daftar izin lama tetap disimpan untuk kompatibilitas, tetapi tidak lagi membatasi modul operator.
+
+Akun Super Admin tidak muncul pada daftar pengguna operator. Operator tidak dapat membuat atau menaikkan peran menjadi Super Admin, maupun mengubah username, password, status, atau akun Super Admin lewat API. Identitas dan rincian log aplikasi dianonimkan untuk operator; aslinya tetap disimpan untuk Super Admin. **Backup dan pemulihan tetap khusus Super Admin**, karena backup memuat data akun. Nama orang masih dapat muncul dalam data pegawai dan isi dokumen; pembatasan aplikasi tidak menggantikan kontrol akses Google Sheets, Drive, Apps Script, atau backup. Jangan memberikan akses langsung ke sumber data kepada pihak yang tidak boleh mengelola akun.
+
+Untuk memperbarui instalasi, salin **Code.gs** dan **index.html** yang baru ke proyek Apps Script yang digunakan, lalu **Deploy → Manage deployments → Edit → New version → Deploy**. Jika proyek lama menggabungkan `Code.gs` dan `setup.gs` dalam satu berkas, pertahankan gabungan dengan menyalin kedua sumber sesuai panduan. Jangan jalankan ulang setup, buat spreadsheet baru, atau mengganti akun/password untuk pembaruan ini. Membangun ulang EXE saja tidak memperbarui web app yang telah di-deploy. Keluar dan masuk kembali setelah pembaruan.
+
+> **EXE yang tersimpan di root repository belum dibangun ulang untuk perubahan akses operator ini.** Jangan menyalin kode dari panduan dalam EXE lama untuk pembaruan ini. Gunakan sumber terbaru dalam ZIP, atau buat EXE baru dengan `Windows/build.bat` seperti di bawah. EXE lama tetap dapat membuka deployment, tetapi tidak memperbarui kode web.
+
 ## Aplikasi Windows satu EXE
 
 `SANTAN-KELAPA.exe` memakai ikon pohon kelapa dan arsip. Buka EXE dari folder tetap: jendela **Pilih Profil Chrome** langsung muncul. Pilih profil lalu klik **Buka** untuk membuka jendela web terpisah; jika belum ada URL, pengaturan akan muncul. Gunakan **Pengaturan dan Panduan** pada jendela pemilihan untuk mengganti URL, membuka panduan atau membuat shortcut Desktop yang menunjuk ke EXE. Shortcut lama tidak diganti tanpa persetujuan. URL lama di `%LOCALAPPDATA%\SIPEG-KELAPA\launcher.json` tetap dipakai, tanpa menyimpan password.
@@ -34,7 +44,7 @@ Peluncur membaca profil standar pada `%LOCALAPPDATA%\Google\Chrome\User Data`, t
 2. Buka folder `SIPEG-KELAPA\Windows`, lalu klik dua kali **build.bat**. Tunggu sampai tertulis **BERHASIL**. Windows PowerShell 5.1 dan compiler C# .NET Framework 4.x (`csc.exe`) diperlukan; jika tidak tersedia atau build gagal, baca pesan pada jendela. Tidak memerlukan Google Cloud atau akses internet untuk kompilasi.
 3. Hasilnya berada di **`SIPEG-KELAPA\Windows\out\SANTAN-KELAPA.exe`**. Salin EXE ke folder tetap sebelum membuat atau memperbarui shortcut. Build tidak menimpa shortcut, konfigurasi URL, data Google, atau EXE di lokasi lain. Jika build gagal, EXE hasil lama di folder `out` bukan hasil build terbaru.
 
-EXE yang dibuat belum ditandatangani dan Windows dapat menampilkan peringatan. Build hanya membuat peluncur dari berkas sumber yang diekstrak; tidak memperbarui deployment Apps Script. Jika ada perubahan web, ikuti panduan pembaruan deployment di bawah. Untuk pengembang, `build-exe.ps1` juga menerima `-OutputDirectory`. CI Windows menguji batch dan self-test dengan layanan tiruan; itu bukan uji GUI, Chrome, atau deployment Google sesungguhnya.
+EXE yang dibuat belum ditandatangani dan Windows dapat menampilkan peringatan. Build hanya membuat peluncur dari berkas sumber yang diekstrak; tidak memperbarui deployment Apps Script. Jika ada perubahan web, ikuti panduan pembaruan deployment di bawah. Untuk pengembang, `build-exe.ps1` juga menerima `-OutputDirectory`. Workflow **SANTAN Windows launcher self-test** hanya dijalankan manual melalui tab GitHub Actions (pilih workflow, **Run workflow**, lalu pilih branch). Workflow ini menguji batch dan self-test dengan layanan tiruan; itu bukan uji Chrome atau deployment Google sesungguhnya.
 
 ## Peluncur Windows
 
@@ -102,7 +112,7 @@ Backup database versi sebelum kolom ini ditambahkan tetap dapat dibaca bila skem
 
 ## Unggah KK, KTP, NPWP, dan PBB
 
-Buka **Data Pegawai → Profil → Data Pribadi**, lalu gunakan tombol **Unggah KK**, **Unggah KTP**, **Unggah NPWP**, atau **Unggah PBB**. Pemakai memerlukan akses modul **PEGAWAI** untuk membuka profil dan **ARSIP** untuk mengunggah atau melihat dokumen. Pilih PDF, JPG, atau PNG hingga 5 MB per berkas; keterangan dapat digunakan untuk membedakan tahun PBB. Jika tanggal dokumen dikosongkan, sistem mencatat tanggal unggah. Daftar menyediakan preview dan unduhan sesuai hak akses.
+Buka **Data Pegawai → Profil → Data Pribadi**, lalu gunakan tombol **Unggah KK**, **Unggah KTP**, **Unggah NPWP**, atau **Unggah PBB**. Operator dan Super Admin dapat membuka profil serta mengunggah atau melihat dokumen. Pilih PDF, JPG, atau PNG hingga 5 MB per berkas; keterangan dapat digunakan untuk membedakan tahun PBB. Jika tanggal dokumen dikosongkan, sistem mencatat tanggal unggah. Daftar menyediakan preview dan unduhan sesuai hak akses.
 
 Unggahan disimpan sebagai arsip baru, bukan mengganti atau menghapus berkas sebelumnya. KK, KTP, dan NPWP masuk kategori `01_IDENTITAS`; PBB masuk `14_DOKUMEN_LAINNYA`. Daftar profil juga mengenali dokumen lama dengan subkategori yang sesuai (KK/Kartu Keluarga, KTP, NPWP atau PBB), dan PBB lama pada kategori identitas. Jika subkategori kosong, nama dokumen yang sama persis digunakan untuk mengenali dokumen. Data lama tidak dipindahkan atau diubah otomatis; dokumen yang belum dikenali tetap dapat dicari atau diperbaiki metadatanya melalui **Arsip Digital**.
 
@@ -127,7 +137,7 @@ Sheet `KGB_PENGINGAT` dibuat saat dibutuhkan. Jika sudah ada sheet bernama sama 
 
 - Percobaan login yang gagal dibatasi untuk akun terdaftar: setelah lima kegagalan, login akun ditunda 15 menit. Username dan email akun yang sama berbagi penghitung. Administrator dapat membuka kembali akun dengan reset password; password baru tetap minimal 6 karakter sesuai kebijakan saat ini. Usaha menggunakan nama yang tidak dikenal juga dibatasi melalui cache sementara.
 - Permintaan reset password untuk akun yang sama dibatasi satu kali per 15 menit, termasuk saat menggunakan email sebagai pengganti username. Respons dibuat sama untuk akun yang ditemukan atau tidak.
-- Daftar pegawai dan laporan biodata tidak memberikan referensi foto tanpa hak FOTO; daftar pegawai tidak memberikan hitungan arsip tanpa hak ARSIP, dan laporan biodata tidak menyertakan dokumen tanpa hak ARSIP.
+- Operator dapat mengakses seluruh data modul kerja; akun Super Admin dan backup tetap dibatasi sebagaimana dijelaskan di atas.
 
 Ini **belum merupakan audit keamanan atau perlindungan menyeluruh**. Pembatasan akun dapat disalahgunakan untuk membuat akun terkunci sementara, cache untuk nama tidak dikenal dapat terhapus, dan belum ada pembatasan berdasarkan IP atau deteksi serangan terdistribusi. Password masih menggunakan SHA-256 tersalt, bukan fungsi derivasi password lambat. Hak akses endpoint lain, alur reset, isolasi sesi, keamanan Drive serta backup file masih perlu pengembangan dan uji langsung. Gunakan password unik yang lebih panjang bila memungkinkan dan aktifkan verifikasi dua langkah pada akun Google pengelola.
 
@@ -139,7 +149,7 @@ Klik area kosong di luar formulir tidak menutup formulir. Tombol tutup dan Batal
 
 Pemilihan pegawai menggunakan daftar yang lebih ringkas, menu Data Pegawai tidak lagi mengambil hitungan foto dan arsip yang tidak ditampilkan, pengecekan sesi yang sama tidak dilakukan dua kali pada permintaan yang bersangkutan, dashboard menghindari pembacaan pegawai berulang, dan folder yang sudah ada tidak lagi memeriksa semua 15 subfolder pada setiap operasi. Subfolder tujuan tetap dibuat jika diperlukan. Thumbnail dimuat maksimal dua sekaligus dan respons menu lama tidak menimpa menu yang lebih baru. Penyimpanan tetap menunggu konfirmasi server dan tombol menunjukkan proses berjalan; jangan mengulangi penyimpanan sebelum memeriksa hasilnya.
 
-Tab profil yang dipilih diberi penanda warna; perpindahan antar-tab memakai data profil yang sudah dimuat tanpa permintaan tambahan. Profil ditampilkan tanpa menunggu foto, yang dimuat di latar belakang. Profil operator tidak lagi membaca sheet modul yang tidak diizinkan; akses spreadsheet dan pemeriksaan migrasi kolom pegawai digunakan kembali hanya selama satu permintaan API, bukan sebagai cache data antarpermintaan. Menu tetap mengambil data terbaru dari server.
+Tab profil yang dipilih diberi penanda warna; perpindahan antar-tab memakai data profil yang sudah dimuat tanpa permintaan tambahan. Profil ditampilkan tanpa menunggu foto, yang dimuat di latar belakang. Akses spreadsheet dan pemeriksaan migrasi kolom pegawai digunakan kembali hanya selama satu permintaan API, bukan sebagai cache data antarpermintaan. Menu tetap mengambil data terbaru dari server.
 
 Google Apps Script, Sheets, Drive, jaringan, ukuran data dan antrean lock tetap dapat menyebabkan jeda; pembuatan pegawai baru tetap membuat struktur folder standar. Waktu respons sesungguhnya belum diukur di layanan Google, sehingga tidak ada jaminan durasi. Jika masih lambat, catat waktu dari klik hingga hasil, nama operasi, serta durasi/status `api` di halaman Executions. Jangan kirim data pribadi atau password.
 

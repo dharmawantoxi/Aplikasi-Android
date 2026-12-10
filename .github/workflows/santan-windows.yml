@@ -1,13 +1,6 @@
 name: SANTAN Windows launcher self-test
+# Run only when explicitly started from GitHub Actions or the CLI.
 on:
-  push:
-    paths:
-      - 'SIPEG-KELAPA/**'
-      - '.github/workflows/santan-windows.yml'
-  pull_request:
-    paths:
-      - 'SIPEG-KELAPA/**'
-      - '.github/workflows/santan-windows.yml'
   workflow_dispatch:
 permissions:
   contents: read

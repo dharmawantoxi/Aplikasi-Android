@@ -19,7 +19,7 @@ function makeApp(perms,role='OPERATOR'){
  const readFile=w.fileData;
  w.fileData=async()=>({nama:'contoh.pdf',mime:'application/pdf',data:'JVBERg=='});
  function click(sel){let el=d.querySelector(sel);assert(el,sel);el.click()}
- async function login(){d.querySelector('[name=username]').value='u';d.querySelector('[name=password]').value='x';d.querySelector('#loginForm').dispatchEvent(new w.Event('submit',{bubbles:true,cancelable:true}));await wait();if(role==='SUPER_ADMIN')click('[data-page=pegawai]');await wait();click('[data-action=profile]');await wait();}
+ async function login(){d.querySelector('[name=username]').value='u';d.querySelector('[name=password]').value='x';d.querySelector('#loginForm').dispatchEvent(new w.Event('submit',{bubbles:true,cancelable:true}));await wait();click('[data-page=pegawai]');await wait();click('[data-action=profile]');await wait();}
  function submit(){const f=d.querySelector('#form');f.dispatchEvent(new w.SubmitEvent('submit',{bubbles:true,cancelable:true,submitter:f.querySelector('button:not([type])')}));}
  return {dom,d,w,calls,pending,click,login,submit,person,readFile,setConfirm:v=>{confirmValue=v}};
 }
@@ -46,7 +46,7 @@ function makeApp(perms,role='OPERATOR'){
  assert(app.d.querySelector('[data-action=preview][data-id=oldfile]'),'old uploads remain visible');
  app.dom.window.close();
  const restricted=makeApp(['PEGAWAI']);await restricted.login();
- assert(!restricted.d.querySelector('[data-action=personalDoc]'),'no upload control without ARSIP');
- assert(!restricted.d.querySelector('#profilePane').textContent.includes('KK lama'),'no archive data rendered without ARSIP');
+ assert(restricted.d.querySelector('[data-action=personalDoc]'),'operator can upload without legacy module flags');
+ assert(restricted.d.querySelector('#profilePane').textContent.includes('KK lama'),'operator can see archive data');
  restricted.dom.window.close();console.log('Personal document upload UI checks passed (stubbed bridge).');
 })().catch(e=>{console.error(e);process.exitCode=1});
