@@ -1,7 +1,9 @@
 param(
     [switch]$Configure,
     [switch]$SelfTest,
-    [switch]$ReportLaunch
+    [switch]$ReportLaunch,
+    [switch]$ChooseProfile,
+    [switch]$SelfTestProfileWindow
 )
 
 Set-StrictMode -Version Latest
@@ -578,12 +580,130 @@ function Show-Setup([string]$CurrentUrl, [string]$SavedProfile) {
     return ''
 }
 
+# This is the first window shown by the EXE. The selected profile is an
+# existing Chrome directory; account authentication remains Chrome's job.
+function New-ProfilePicker($Snapshot, [string]$SavedProfile) {
+    $form = New-Object System.Windows.Forms.Form
+    $form.Text = 'SANTAN KELAPA - Pilih Profil Chrome'
+    $form.StartPosition = 'CenterScreen'
+    $form.ClientSize = New-Object System.Drawing.Size(560, 250)
+    $form.FormBorderStyle = [System.Windows.Forms.FormBorderStyle]::FixedDialog
+    $form.MaximizeBox = $false
+    $form.Font = New-Object System.Drawing.Font('Segoe UI', 10)
+    $form.BackColor = [System.Drawing.Color]::White
+    if ($env:SANTAN_EXE_PATH -and (Test-Path -LiteralPath $env:SANTAN_EXE_PATH -PathType Leaf)) {
+        try { $form.Icon = [System.Drawing.Icon]::ExtractAssociatedIcon($env:SANTAN_EXE_PATH) } catch { }
+    }
+    $label = New-Object System.Windows.Forms.Label
+    $label.Text = 'Pilih profil Chrome untuk membuka SANTAN'
+    $label.Location = New-Object System.Drawing.Point(20, 20)
+    $label.Size = New-Object System.Drawing.Size(520, 26)
+    $form.Controls.Add($label)
+    $box = New-Object System.Windows.Forms.ComboBox
+    $box.Name = 'profiles'
+    $box.Location = New-Object System.Drawing.Point(20, 55)
+    $box.Size = New-Object System.Drawing.Size(520, 28)
+    $box.DropDownStyle = [System.Windows.Forms.ComboBoxStyle]::DropDownList
+    $box.DisplayMember = 'Display'
+    [void]$box.Items.Add([pscustomobject]@{Directory=''; Display='Otomatis (profil terakhir Chrome)'})
+    $selected = 0
+    foreach ($item in $Snapshot.Profiles) {
+        [void]$box.Items.Add($item)
+        if ($SavedProfile -ceq $item.Directory) { $selected = $box.Items.Count - 1 }
+    }
+    if ($SavedProfile -and $selected -eq 0) {
+        [void]$box.Items.Add([pscustomobject]@{Directory=$SavedProfile; Display='Profil tersimpan tidak ditemukan - pilih profil lain'})
+        $selected = $box.Items.Count - 1
+    }
+    $box.SelectedIndex = $selected
+    $form.Controls.Add($box)
+    $info = New-Object System.Windows.Forms.Label
+    $info.Location = New-Object System.Drawing.Point(20, 96)
+    $info.Size = New-Object System.Drawing.Size(520, 45)
+    $info.Text = 'Pilih profil yang memiliki akses ke spreadsheet. Google mungkin meminta login jika sesi berakhir.'
+    $form.Controls.Add($info)
+    $settings = New-Object System.Windows.Forms.Button
+    $settings.Name = 'settings'
+    $settings.Text = 'Pengaturan dan Panduan'
+    $settings.Location = New-Object System.Drawing.Point(20, 167)
+    $settings.Size = New-Object System.Drawing.Size(210, 38)
+    $settings.Add_Click({ $owner = $this.FindForm(); $owner.DialogResult = [System.Windows.Forms.DialogResult]::Retry; $owner.Close() })
+    $form.Controls.Add($settings)
+    $cancel = New-Object System.Windows.Forms.Button
+    $cancel.Name = 'cancel'
+    $cancel.Text = 'Batal'
+    $cancel.Location = New-Object System.Drawing.Point(330, 167)
+    $cancel.Size = New-Object System.Drawing.Size(90, 38)
+    $cancel.Add_Click({ $owner = $this.FindForm(); $owner.DialogResult = [System.Windows.Forms.DialogResult]::Cancel; $owner.Close() })
+    $form.Controls.Add($cancel)
+    $open = New-Object System.Windows.Forms.Button
+    $open.Name = 'open'
+    $open.Text = 'Buka'
+    $open.Location = New-Object System.Drawing.Point(430, 167)
+    $open.Size = New-Object System.Drawing.Size(110, 38)
+    $open.BackColor = [System.Drawing.Color]::FromArgb(22, 41, 77)
+    $open.ForeColor = [System.Drawing.Color]::White
+    $open.FlatStyle = [System.Windows.Forms.FlatStyle]::Flat
+    $open.Add_Click({
+        $owner = $this.FindForm()
+        $owner.Tag = [string]$owner.Controls['profiles'].SelectedItem.Directory
+        $owner.DialogResult = [System.Windows.Forms.DialogResult]::OK
+        $owner.Close()
+    })
+    $form.Controls.Add($open)
+    $form.AcceptButton = $open
+    $form.CancelButton = $cancel
+    return $form
+}
+function Show-ProfilePicker {
+    $form = New-ProfilePicker (Get-ChromeProfileSnapshot (Get-ChromeUserDataRoot)) (Get-SavedChromeProfile)
+    try {
+        $result = $form.ShowDialog()
+        return @{ Result = $result; Profile = [string]$form.Tag }
+    } finally { $form.Dispose() }
+}
+
+# Exercise real Windows Forms buttons using synthetic profile data only.
+if ($SelfTestProfileWindow) {
+    $sample = @{Profiles=@([pscustomobject]@{Directory='Default'; Display='Personal'}, [pscustomobject]@{Directory='Profile 2'; Display='Work'})}
+    foreach ($case in @(
+        @{Button='open'; Expected=[System.Windows.Forms.DialogResult]::OK},
+        @{Button='settings'; Expected=[System.Windows.Forms.DialogResult]::Retry},
+        @{Button='cancel'; Expected=[System.Windows.Forms.DialogResult]::Cancel}
+    )) {
+        $testForm = New-ProfilePicker $sample 'Profile 2'
+        try {
+            $testForm.Show(); [System.Windows.Forms.Application]::DoEvents()
+            if ($testForm.Controls['profiles'].SelectedItem.Directory -cne 'Profile 2') { throw 'Tes profil terpilih gagal.' }
+            $testForm.Controls[$case.Button].PerformClick(); [System.Windows.Forms.Application]::DoEvents()
+            if ($testForm.DialogResult -ne $case.Expected) { throw 'Tes tombol pemilih profil gagal.' }
+            if ($case.Button -eq 'open' -and $testForm.Tag -cne 'Profile 2') { throw 'Tes hasil pemilihan profil gagal.' }
+        } finally { $testForm.Dispose() }
+    }
+    $testForm = New-ProfilePicker $sample 'Profile 9'
+    try { if ($testForm.Controls['profiles'].SelectedItem.Directory -cne 'Profile 9') { throw 'Tes profil hilang gagal.' } } finally { $testForm.Dispose() }
+    Write-Output 'Tes jendela pemilih profil berhasil.'
+    exit 0
+}
+
 $launched = $false
 try {
     $url = Get-SavedUrl
-    if ($Configure -or -not $url) { $url = Show-Setup $url (Get-SavedChromeProfile) }
+    $profile = Get-SavedChromeProfile
+    if ($ChooseProfile) {
+        $choice = Show-ProfilePicker
+        if ($choice.Result -eq [System.Windows.Forms.DialogResult]::Cancel) { exit (Get-LaunchResult $false ([bool]$ReportLaunch)) }
+        if ($choice.Result -eq [System.Windows.Forms.DialogResult]::Retry) { $Configure = $true }
+        elseif ($choice.Result -eq [System.Windows.Forms.DialogResult]::OK) { $profile = $choice.Profile }
+        else { exit (Get-LaunchResult $false ([bool]$ReportLaunch)) }
+    }
+    if ($Configure -or -not $url) {
+        $url = Show-Setup $url $profile
+        if ($url) { $profile = Get-SavedChromeProfile }
+    }
     if ($url) {
-        try { Open-Sipeg $url (Get-SavedChromeProfile); $launched = $true }
+        if ($ChooseProfile -and -not $Configure) { Save-Url $url $profile }
+        try { Open-Sipeg $url $profile; $launched = $true }
         catch {
             $reason = $_.Exception.Message
             $answer = [System.Windows.Forms.MessageBox]::Show("Jendela aplikasi tidak dapat dimulai: $reason`r`n`r`nBuka sementara di browser bawaan? Akun atau profil dapat berbeda.", $caption, 'YesNo', 'Warning')

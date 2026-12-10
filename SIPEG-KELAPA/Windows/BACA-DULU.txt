@@ -8,8 +8,9 @@ deployment tetap dilakukan di browser. URL web app Apps Script harus tersedia
 sebelum aplikasi dapat dibuka.
 Jangan gunakan data pegawai asli sampai sistem lengkap dan diaudit.
 
-EXE satu berkas: jalankan SANTAN-KELAPA.exe dari folder tetap, lalu pilih
-Buka Aplikasi atau Pengaturan dan Panduan dari jendela yang sama. EXE
+EXE satu berkas: jalankan SANTAN-KELAPA.exe dari folder tetap. Jendela
+pemilihan profil Chrome langsung muncul; pilih profil lalu klik Buka. Tombol
+Pengaturan dan Panduan juga tersedia pada jendela itu. EXE
 menggunakan konfigurasi URL lama dan dapat membuat shortcut ke EXE. Chrome,
 Windows PowerShell 5.1, .NET Framework dan internet tetap diperlukan. EXE
 belum ditandatangani; Windows dapat menampilkan peringatan. EXE tidak
@@ -17,7 +18,8 @@ memperbarui kode web Apps Script yang sudah di-deploy secara otomatis.
 
 Setelah perintah membuka aplikasi berhasil dikirim, jendela peluncur menutup
 sendiri agar tidak ada dua jendela SANTAN yang menetap di taskbar. Jika ingin
-mengubah pengaturan, buka EXE lagi dan pilih Pengaturan dan Panduan. Jendela
+mengubah pengaturan, buka EXE lagi dan pilih Pengaturan dan Panduan pada
+pemilih profil. Jika dibatalkan atau gagal, jendela peluncur tetap tersedia. Jendela
 Chrome dan tab lain tidak ditutup. Membuka EXE lagi dapat membuka jendela baru;
 Chrome tetap diperlukan dan pengiriman perintah belum menjamin halaman terbuka.
 
@@ -45,9 +47,9 @@ Cara menggunakan paket BAT lama:
 6. Berikutnya, buka melalui SANTAN-KELAPA.bat atau shortcut di Desktop.
    Aplikasi dibuka sebagai jendela terpisah menggunakan Chrome terpasang,
    tanpa perlu membuka Chrome terlebih dahulu. Chrome tetap berjalan di
-   belakang layar. Secara otomatis peluncur mencoba profil terakhir Chrome.
-   Jika ada beberapa profil, pilih profil yang sesuai di Pengaturan dan
-   Panduan satu kali. Internet dan sesi Google yang memiliki akses diperlukan.
+   belakang layar. BAT mencoba profil terakhir Chrome secara otomatis.
+   EXE menampilkan pilihan profil saat dibuka. Internet dan sesi Google
+   yang memiliki akses diperlukan.
    Jika Chrome tidak ditemukan atau gagal mulai, peluncur menawarkan untuk
    membuka browser bawaan sebagai cadangan, hanya jika Anda menyetujuinya.
 
