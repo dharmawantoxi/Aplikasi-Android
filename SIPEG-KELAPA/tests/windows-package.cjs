@@ -58,4 +58,8 @@ assert(fs.statSync(root+'Windows/santan.ico').size>1000,'multi-size icon is pres
 for (const bat of ['SANTAN-KELAPA.bat', 'Pengaturan-SANTAN.bat', 'SIPEG-KELAPA.bat', 'Pengaturan-SIPEG.bat']) {
   assert.match(source('Windows/' + bat), /-STA\b/i, `${bat} must support clipboard`);
 }
+const windowsWorkflow=fs.readFileSync('.github/workflows/santan-windows.yml','utf8');
+const triggers=windowsWorkflow.match(/^on:\s*\n([\s\S]*?)^permissions:/m);
+assert(triggers && /^  workflow_dispatch:\s*$/m.test(triggers[1]), 'Windows CI can be started manually');
+assert.deepEqual(triggers[1].match(/^  [A-Za-z_]+:/gm), ['  workflow_dispatch:'], 'Windows CI must not start automatically');
 console.log('Windows package static checks passed (GUI not exercised).');

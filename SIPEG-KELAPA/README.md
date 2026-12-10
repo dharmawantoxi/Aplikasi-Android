@@ -40,7 +40,7 @@ Peluncur membaca profil standar pada `%LOCALAPPDATA%\Google\Chrome\User Data`, t
 2. Buka folder `SIPEG-KELAPA\Windows`, lalu klik dua kali **build.bat**. Tunggu sampai tertulis **BERHASIL**. Windows PowerShell 5.1 dan compiler C# .NET Framework 4.x (`csc.exe`) diperlukan; jika tidak tersedia atau build gagal, baca pesan pada jendela. Tidak memerlukan Google Cloud atau akses internet untuk kompilasi.
 3. Hasilnya berada di **`SIPEG-KELAPA\Windows\out\SANTAN-KELAPA.exe`**. Salin EXE ke folder tetap sebelum membuat atau memperbarui shortcut. Build tidak menimpa shortcut, konfigurasi URL, data Google, atau EXE di lokasi lain. Jika build gagal, EXE hasil lama di folder `out` bukan hasil build terbaru.
 
-EXE yang dibuat belum ditandatangani dan Windows dapat menampilkan peringatan. Build hanya membuat peluncur dari berkas sumber yang diekstrak; tidak memperbarui deployment Apps Script. Jika ada perubahan web, ikuti panduan pembaruan deployment di bawah. Untuk pengembang, `build-exe.ps1` juga menerima `-OutputDirectory`. CI Windows menguji batch dan self-test dengan layanan tiruan; itu bukan uji GUI, Chrome, atau deployment Google sesungguhnya.
+EXE yang dibuat belum ditandatangani dan Windows dapat menampilkan peringatan. Build hanya membuat peluncur dari berkas sumber yang diekstrak; tidak memperbarui deployment Apps Script. Jika ada perubahan web, ikuti panduan pembaruan deployment di bawah. Untuk pengembang, `build-exe.ps1` juga menerima `-OutputDirectory`. Workflow **SANTAN Windows launcher self-test** hanya dijalankan manual melalui tab GitHub Actions (pilih workflow, **Run workflow**, lalu pilih branch). Workflow ini menguji batch dan self-test dengan layanan tiruan; itu bukan uji Chrome atau deployment Google sesungguhnya.
 
 ## Peluncur Windows
 
