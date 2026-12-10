@@ -28,8 +28,8 @@ class OnlineTests(unittest.TestCase):
         rows = [Position('s • ' + GPT, '', 1, broker_score=1) for _ in range(5)]
         for provider, score in [(GPT, -1), (GPT, None), (GPT, 0), (GEMINI, 1)]:
             rows.append(Position('s • ' + provider, '', -1, broker_score=score))
-        self.assertEqual(verified_feedback(rows, GPT), ('HIGHER: BENAR (WIN)',)*3 + ('LOWER: SALAH (LOSS)', 'LOWER: SERI (DRAW)'))
-        self.assertEqual(verified_feedback(rows, GEMINI), ('LOWER: BENAR (WIN)',))
+        self.assertEqual(verified_feedback(rows, GPT, "s • " + GPT), ('HIGHER: BENAR (WIN)',)*3 + ('LOWER: SALAH (LOSS)', 'LOWER: SERI (DRAW)'))
+        self.assertEqual(verified_feedback(rows, GEMINI, "s • " + GEMINI), ('LOWER: BENAR (WIN)',))
 
     def test_previous_context_is_pre_entry_and_only_sent_once_verified(self):
         from candlelab.online_ai import snapshot, verified_feedback
@@ -39,9 +39,9 @@ class OnlineTests(unittest.TestCase):
                        click_delay_seconds=9.2)
         bars.clear()
         self.assertEqual(len(row.online_ohlc), 10)
-        self.assertEqual(verified_feedback([row], GEMINI), ())
+        self.assertEqual(verified_feedback([row], GEMINI, row.session), ())
         row.broker_score = -1
-        example, = verified_feedback([row], GEMINI)
+        example, = verified_feedback([row], GEMINI, row.session)
         self.assertIn("Chart dibaca 12:01:03, klik 12:01:12", example)
         self.assertIn(json.dumps(row.online_ohlc), example)
         self.assertIn('berjalan, jeda data-ke-klik 9.2 detik → HIGHER: SALAH (LOSS)', example)
@@ -111,3 +111,13 @@ class OnlineTests(unittest.TestCase):
             prompt = json.loads(opener.return_value.open.call_args.args[0].data)['contents'][0]['parts'][0]['text']
             self.assertIn('HIGHER: SALAH (LOSS)', prompt)
             self.assertNotIn('tetap pilih TUNGGU', prompt)
+
+    def test_restart_gemini_does_not_replay_previous_loss(self):
+        from candlelab.online_ai import verified_feedback
+        from candlelab.positions import Position
+        old, new = ('lama • ' + GEMINI, 'baru • ' + GEMINI)
+        rows = [Position(old, '', -1, broker_score=-1)]
+        self.assertEqual(verified_feedback(rows, GEMINI, new), ())
+        rows.append(Position(new, '', 1, broker_score=1))
+        self.assertEqual(verified_feedback(rows, GEMINI, new), ('HIGHER: BENAR (WIN)',))
+        self.assertEqual(rows[0].broker_score, -1)

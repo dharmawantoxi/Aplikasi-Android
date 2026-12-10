@@ -70,7 +70,7 @@ class CandleLabApp(tk.Tk):
         self.history_pending = []
         self.live_strategy = LIVE_STRATEGY
         self.gemini_wait = online_ai.GeminiWait()
-        self.position_session = datetime.now().isoformat(sep=" ", timespec="seconds") + " • " + self.live_strategy
+        self.position_session = datetime.now().isoformat(sep=" ", timespec="microseconds") + " • " + self.live_strategy
         self.minute_gate = MinuteGate(self.state.entry_seconds)
         self.locked_prediction = None
         self.clock = CandleClock()
@@ -1274,7 +1274,7 @@ class CandleLabApp(tk.Tk):
         self.live_strategy = self.state.direction_mode if self.state.direction_mode in (SWITCH, PATTERN, REVERSE, CONDITIONAL, AI, *online_ai.ONLINE) else LIVE_STRATEGY
         self._benchmark_direction = DOJI
         self.gemini_wait = online_ai.GeminiWait()
-        self.position_session = datetime.now().isoformat(sep=" ", timespec="seconds") + " • " + self.live_strategy
+        self.position_session = datetime.now().isoformat(sep=" ", timespec="microseconds") + " • " + self.live_strategy
         self.minute_gate = MinuteGate(self.state.entry_seconds)
         self.locked_prediction = None
         try:
@@ -1756,7 +1756,7 @@ class CandleLabApp(tk.Tk):
 
         inputs = bars if forming else bars[:-1]
         context = online_ai.snapshot(inputs)
-        feedback = online_ai.verified_feedback(self.state.positions, provider)
+        feedback = online_ai.verified_feedback(self.state.positions, provider, self.position_session)
 
         wait_summary = self.gemini_wait.summary(time.monotonic()) if provider == online_ai.GEMINI else None
 
