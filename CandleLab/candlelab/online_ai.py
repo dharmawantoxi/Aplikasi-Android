@@ -40,10 +40,12 @@ def wait_for_result(rows, session, auto_click, history_region):
     return ''
 
 
-def verified_feedback(rows, provider):
+def verified_feedback(rows, provider, session):
     """Bekukan hasil milik penyedia ini saja; tanpa nominal atau ID sesi."""
     items = []
     for row in reversed(rows):
+        if provider == GEMINI and row.session != session:
+            continue
         if (row.session.rpartition(' • ')[2] != provider or row.direction not in (-1, 1)
                 or row.broker_score not in (-1, 0, 1)):
             continue
