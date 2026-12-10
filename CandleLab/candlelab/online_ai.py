@@ -12,7 +12,14 @@ CLAUDE = 'Claude Haiku (Anthropic)'
 MISTRAL = 'Mistral Small'
 DIRECT = (GEMINI, DEEPSEEK, CLAUDE, MISTRAL)
 ONLINE = (GPT, *DIRECT)
-METHODS = ('MOMENTUM', 'PANTULAN RENTANG', 'TEMBUS RENTANG', 'PENOLAKAN SUMBU')
+def method_label(value):
+    # Validasi bentuk label untuk jurnal/prompt, bukan daftar strategi.
+    if not isinstance(value, str) or not value.isprintable():
+        return ''
+    label = ' '.join(value.upper().split())
+    return label if (0 < len(label) <= 80 and any(c.isalpha() for c in label)
+                     and all(c.isalnum() or c in ' -/().' for c in label)) else ''
+
 KEYS = {GPT: 'OPENAI_API_KEY', GEMINI: 'GEMINI_API_KEY', DEEPSEEK: 'DEEPSEEK_API_KEY',
         CLAUDE: 'ANTHROPIC_API_KEY', MISTRAL: 'MISTRAL_API_KEY'}
 CHAT = {GPT: ('https://api.openai.com/v1/chat/completions', 'gpt-4o-mini'),
@@ -60,7 +67,7 @@ def verified_feedback(rows, provider, session):
             label = f'OHLC sebelum tebakan {json.dumps(row.online_ohlc)}, terakhir {state}{delay} → {label}'
         if provider in DIRECT and row.online_click_time:
             label = f'Chart dibaca {row.stamp}, klik {row.online_click_time}; {label}'
-        if provider == GEMINI and row.online_method in METHODS:
+        if provider == GEMINI and method_label(row.online_method):
             label = f'Metode {row.online_method}; {label}'
         items.append(label)
         if len(items) == 5:
@@ -105,7 +112,6 @@ def predict(provider, bars, forming, timeout, feedback=(), capture_time=None, wa
               + json.dumps(snapshot(bars)))
     if review or resume:
         prompt += ('\nGanti strategi analisis setelah LOSS. Bandingkan contoh yang salah dengan OHLC sekarang. '
-                   'Pilih dasar analisis alternatif, misalnya struktur high/low alih-alih urutan warna. '
                    'Ganti metode, bukan sekadar membalik arah; arah akhir tetap mengikuti bukti terbaru. '
                    'Jangan sertakan penjelasan dalam jawaban.')
     if resume:
@@ -127,16 +133,13 @@ def predict(provider, bars, forming, timeout, feedback=(), capture_time=None, wa
                       if provider == GPT else '.'))
     if provider == GEMINI:
         last = feedback[-1] if feedback else ''
-        previous = next((m for m in METHODS if last.startswith(f'Metode {m};')), None)
-        allowed = METHODS
+        previous = method_label(last[7:].partition(';')[0]) if last.startswith('Metode ') else ''
         if previous and (review or resume):
-            allowed = tuple(m for m in METHODS if m != previous)
             prompt += f' Prediksimu dengan metode {previous} SALAH. Gunakan metode lain.'
         elif previous:
-            allowed = (previous,)
             prompt += f' Pertahankan metode {previous} pada chart baru, bukan arah lamanya.'
         prompt += (' Untuk setiap jawaban arah, tambahkan pemisah | dan nama metode yang digunakan. '
-                   'Format: KEPUTUSAN|METODE. Pilihan metode: ' + ', '.join(allowed) + '.')
+                   'Format: KEPUTUSAN|METODE. Pilih dan namai sendiri strategi dengan label singkat yang konsisten.')
         if review:
             prompt += ' Jika menunggu, jawab TUNGGU saja.'
     headers = {'Content-Type': 'application/json'}
@@ -168,7 +171,8 @@ def predict(provider, bars, forming, timeout, feedback=(), capture_time=None, wa
         suffix = ''
         if provider == GEMINI and not (review and token == 'TUNGGU'):
             token, _, method = (part.strip() for part in token.partition('|'))
-            if method not in allowed:
+            method = method_label(method)
+            if not method or (previous and (method == previous) == (review or resume)):
                 return CloseSignal(reason='Jawaban Gemini tidak sesuai format atau aturan metode; tanpa klik.')
             suffix = f' • metode {method}'
         if review:
