@@ -7,7 +7,16 @@ from .model import CloseSignal
 
 GPT = 'GPT (OpenAI)'
 GEMINI = 'Gemini (Google)'
-ONLINE = (GPT, GEMINI)
+DEEPSEEK = 'DeepSeek Flash'
+CLAUDE = 'Claude Haiku (Anthropic)'
+MISTRAL = 'Mistral Small'
+DIRECT = (GEMINI, DEEPSEEK, CLAUDE, MISTRAL)
+ONLINE = (GPT, *DIRECT)
+KEYS = {GPT: 'OPENAI_API_KEY', GEMINI: 'GEMINI_API_KEY', DEEPSEEK: 'DEEPSEEK_API_KEY',
+        CLAUDE: 'ANTHROPIC_API_KEY', MISTRAL: 'MISTRAL_API_KEY'}
+CHAT = {GPT: ('https://api.openai.com/v1/chat/completions', 'gpt-4o-mini'),
+        DEEPSEEK: ('https://api.deepseek.com/chat/completions', 'deepseek-v4-flash'),
+        MISTRAL: ('https://api.mistral.ai/v1/chat/completions', 'mistral-small-latest')}
 
 
 class NoRedirect(HTTPRedirectHandler):
@@ -24,10 +33,10 @@ def wait_for_result(rows, session, auto_click, history_region):
     for row in reversed(rows):
         if row.session == session and row.online_click_time:
             if row.broker_score not in (-1, 0, 1):
-                return f'Gemini menunggu WIN/LOSS/DRAW History untuk klik {row.online_click_time}.'
+                return f'AI menunggu WIN/LOSS/DRAW History untuk klik {row.online_click_time}.'
             break
     if auto_click and not history_region:
-        return 'Gemini: kalibrasi Trading History sebelum klik otomatis.'
+        return 'AI: kalibrasi Trading History sebelum klik otomatis.'
     return ''
 
 
@@ -46,7 +55,7 @@ def verified_feedback(rows, provider):
             delay = (f', jeda data-ke-klik {row.click_delay_seconds:.1f} detik'
                      if row.click_delay_seconds is not None else '')
             label = f'OHLC sebelum tebakan {json.dumps(row.online_ohlc)}, terakhir {state}{delay} → {label}'
-        if provider == GEMINI and row.online_click_time:
+        if provider in DIRECT and row.online_click_time:
             label = f'Chart dibaca {row.stamp}, klik {row.online_click_time}; {label}'
         items.append(label)
         if len(items) == 5:
@@ -57,7 +66,7 @@ def verified_feedback(rows, provider):
 def predict(provider, bars, forming, timeout, feedback=(), capture_time=None):
     if provider not in ONLINE:
         raise ValueError('Penyedia tidak dikenal')
-    var = 'OPENAI_API_KEY' if provider == GPT else 'GEMINI_API_KEY'
+    var = KEYS[provider]
     key = os.environ.get(var, '').strip()
     if not key or not bars:
         return CloseSignal(reason=f'{provider}: {var} belum diatur atau candle kosong.')
@@ -65,7 +74,7 @@ def predict(provider, bars, forming, timeout, feedback=(), capture_time=None):
               'Data OHLC visual berurutan dari lama ke baru. Candle terakhir '
               + ('masih berjalan: ' if forming else 'sudah tertutup: ')
               + json.dumps(snapshot(bars)))
-    if provider == GEMINI:
+    if provider in DIRECT:
         prompt += '\nTentukan sendiri metode untuk memilih arah.'
         if capture_time:
             prompt += f' Jam baca chart saat ini: {capture_time}.'
@@ -74,10 +83,15 @@ def predict(provider, bars, forming, timeout, feedback=(), capture_time=None):
                    + ('. Bandingkan kondisi sebelum WIN/LOSS dengan candle sekarang; jangan otomatis membalik setelah LOSS.'
                       if provider == GPT else '.'))
     headers = {'Content-Type': 'application/json'}
-    if provider == GPT:
-        url = 'https://api.openai.com/v1/chat/completions'
+    if provider in CHAT:
+        url, model = CHAT[provider]
         headers['Authorization'] = 'Bearer ' + key
-        body = {'model': 'gpt-4o-mini', 'messages': [{'role': 'user', 'content': prompt}]}
+        body = {'model': model, 'messages': [{'role': 'user', 'content': prompt}]}
+    elif provider == CLAUDE:
+        url = 'https://api.anthropic.com/v1/messages'
+        headers.update({'x-api-key': key, 'anthropic-version': '2023-06-01'})
+        body = {'model': 'claude-haiku-4-5', 'max_tokens': 32,
+                'messages': [{'role': 'user', 'content': prompt}]}
     else:
         url = 'https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent'
         headers['x-goog-api-key'] = key
@@ -86,8 +100,12 @@ def predict(provider, bars, forming, timeout, feedback=(), capture_time=None):
         req = Request(url, json.dumps(body).encode(), headers)
         with build_opener(NoRedirect()).open(req, timeout=timeout) as response:
             data = json.load(response)
-        text = (data['choices'][0]['message']['content'] if provider == GPT else
-                ''.join(p['text'] for p in data['candidates'][0]['content']['parts'] if not p.get('thought')))
+        if provider in CHAT:
+            text = data['choices'][0]['message']['content']
+        elif provider == CLAUDE:
+            text = ''.join(p['text'] for p in data['content'] if p['type'] == 'text')
+        else:
+            text = ''.join(p['text'] for p in data['candidates'][0]['content']['parts'] if not p.get('thought'))
         direction = {'HIGHER': 1, 'LOWER': -1}[text.strip().upper()]
         return CloseSignal(direction, f'Tebakan {provider}')
     except HTTPError as exc:
