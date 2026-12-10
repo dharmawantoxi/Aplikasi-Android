@@ -187,6 +187,12 @@ Perubahan ini **tidak menghapus data atau riwayat verifikasi/persetujuan lama**,
 - Password menggunakan SHA-256 tersalt, **bukan** fungsi derivasi password lambat seperti Argon2/scrypt/PBKDF2; kebijakan password, rate limiting, isolasi peran, perlindungan sesi, tipe/ukuran file, transaksi lintas Drive-Sheets, izin berbagi Drive dan ketahanan terhadap penyalahgunaan membutuhkan audit dan perbaikan. Pembatasan hak akses Google dan RPC bukan pengganti audit keamanan. Jangan menyimpan NIK, NIP, dokumen atau data pribadi sebenarnya pada prototipe ini.
 - Akses frontend memakai `google.script.run` di HTML Service, bukan Fetch API; pembukaan lokal bukan simulasi backend. CDN harus dapat diakses oleh browser pengguna.
 
+## Profil layar penuh dan bagian lipat
+
+**Profil Digital Pegawai** menggunakan seluruh area jendela aplikasi, termasuk di HP. Ini tidak mengubah browser ke mode layar penuh sistem (F11). Header profil tetap tersedia; tab dapat digeser mendatar, dan isi dapat digulir secara vertikal.
+
+Klik judul bagian dengan tanda panah untuk membuka atau melipatnya. Tombol **Buka semua** dan **Lipat semua** berlaku pada tab yang sedang dipilih. Pada **Data Pribadi → Semua dokumen pegawai**, dokumen dikelompokkan berdasarkan kategori dengan jumlah dokumen; buka kelompok untuk melihat isi dan aksinya. Bagian dokumen pribadi KK/KTP/NPWP/PBB juga dapat dibuka satu per satu. Keadaan lipatan dipertahankan saat berpindah tab atau kembali dari formulir selama profil pegawai yang sama digunakan, tetapi bukan pengaturan permanen. Melipat tidak menghapus atau mengubah data. Cetak profil membuka bagian yang terlipat pada salinan cetak tanpa mengubah tampilan saat ini.
+
 ## Dokumen yang sudah diunggah pada profil pegawai
 
 Buka **Data Pegawai → Profil → Data Pribadi** dan lihat bagian **Semua dokumen pegawai**. Bagian ini menampilkan seluruh arsip, e-Kinerja dan SKP yang tercatat untuk pegawai tersebut, termasuk kategori buatan sendiri. Dokumen dalam kategori **Pendidikan (`06_PENDIDIKAN`)**, termasuk ijazah, juga tampil pada tab **Pendidikan → Dokumen pendidikan dan ijazah**. Tab pangkat, KGB, jabatan dan diklat menampilkan dokumen kategori yang bersesuaian. Dokumen lama yang sudah tercatat tidak perlu diunggah ulang.
