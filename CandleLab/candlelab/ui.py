@@ -1760,11 +1760,9 @@ class CandleLabApp(tk.Tk):
 
         wait_summary = self.gemini_wait.summary(time.monotonic()) if provider == online_ai.GEMINI else None
 
-        waited = self.gemini_wait.count > 0
-
         def work():
             result.put(online_ai.predict(provider, inputs, forming, remaining, feedback,
-                                         datetime.fromtimestamp(captured).strftime("%H:%M:%S"), wait_summary, waited))
+                                         datetime.fromtimestamp(captured).strftime("%H:%M:%S"), wait_summary))
 
         def poll():
             if not self.live_active or self.minute_gate is not gate or not gate.has_current_signal(captured):
