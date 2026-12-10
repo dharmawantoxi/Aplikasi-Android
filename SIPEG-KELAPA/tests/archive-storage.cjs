@@ -56,6 +56,10 @@ saved.push({name:'ARSIP_DOKUMEN',data:{id:'other',pegawai_id:'p2',kategori:'06_P
 const detail=ctx.api({action:'getPegawaiDetail',payload:{token:'t',pegawaiId:'p1'}});
 assert.equal(detail.ok,true,detail.error);assert(detail.data.pegawai.dokumen.some(d=>d.id===diploma.data.dokumen.id));
 assert(!detail.data.pegawai.dokumen.some(d=>d.pegawai_id==='p2'));assert.equal(detail.data.pegawai.riwayat_pendidikan.length,0);
+// Appointment decrees use the same archive API and appear in the profile.
+const sk=ctx.api({action:'uploadDokumen',payload:{token:'t',pegawaiId:'p1',kategori:'02_SK_PENGANGKATAN',sub_kategori:'SK PPPK',nama_dokumen:'SK Pengangkatan',nomor_dokumen:'123/SK',tanggal_dokumen:'2026-01-02',file:{data:'JVBERg==',nama:'sk.pdf',mime:'application/pdf'}}});
+assert.equal(sk.ok,true,sk.error);assert.equal(sk.data.dokumen.pegawai_id,'p1');assert.equal(sk.data.dokumen.nomor_dokumen,'123/SK');
+assert(ctx.api({action:'getPegawaiDetail',payload:{token:'t',pegawaiId:'p1'}}).data.pegawai.dokumen.some(d=>d.id===sk.data.dokumen.id&&d.kategori==='02_SK_PENGANGKATAN'));
 // Profile metadata edits persist through the real API and preserve the file,
 // employee, category, and untouched date. Protected KGB sources stay protected.
 const diplomaRow=saved.find(r=>r.name==='ARSIP_DOKUMEN'&&r.data.id===diploma.data.dokumen.id).data;

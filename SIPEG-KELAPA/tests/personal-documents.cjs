@@ -2,7 +2,7 @@
 const assert=require('node:assert/strict'),fs=require('node:fs'),{JSDOM}=require('jsdom');
 const html=fs.readFileSync('SIPEG-KELAPA/index.html','utf8').replace(/<script src="[^"]+"><\/script>/g,'');
 const wait=()=>new Promise(r=>setTimeout(r,35));
-function makeApp(perms,role='OPERATOR'){
+function makeApp(perms,role='OPERATOR',extraCategories=[]){
  let person={id:'p1',nama_lengkap:'Contoh',nama_gelar:'Contoh',nip:'123',foto_list:[],dokumen:[{id:'old',kategori:'01_IDENTITAS',sub_kategori:'KK',nama_dokumen:'KK lama',drive_file_id:'oldfile'}],e_kinerja:[],skp:[],penilaian:[],riwayat_pangkat:[],riwayat_kgb:[],riwayat_jabatan:[],riwayat_pendidikan:[],riwayat_diklat:[],revisi:[]};
  const calls=[],pending=[];let confirmValue=false;
  const dom=new JSDOM(html,{runScripts:'dangerously',url:'https://example.invalid/',beforeParse(w){
@@ -10,7 +10,7 @@ function makeApp(perms,role='OPERATOR'){
    calls.push(req);
    if(['uploadDokumen','uploadEkinerja','uploadSkp'].includes(req.action)){pending.push({req,ok,fail});return}
    let data={};if(req.action==='login')data={token:'t',user:{nama:'Operator',role,permissions:perms}};
-   if(req.action==='listKategori')data={kategori:[{kode:'01_IDENTITAS',label:'Identitas',sub:['KTP','Kartu Keluarga']},{kode:'14_DOKUMEN_LAINNYA',label:'Lainnya',sub:['PBB']}]};
+   if(req.action==='listKategori')data={kategori:[{kode:'01_IDENTITAS',label:'Identitas',sub:['KTP','Kartu Keluarga']},{kode:'14_DOKUMEN_LAINNYA',label:'Lainnya',sub:['PBB']},...extraCategories]};
    if(req.action==='listPegawai')data={rows:[person]};if(req.action==='getPegawaiDetail')data={pegawai:person};
    if(req.action==='getDashboard')data={tanggal:'',stats:{},chart:{komposisi:{labels:[],data:[]}},agenda:[],alarm:[],belum_verifikasi:[]};
    setTimeout(()=>ok({ok:true,data}),0);
@@ -45,6 +45,21 @@ function makeApp(perms,role='OPERATOR'){
   assert(app.d.querySelector('[data-action=profileTab]'),'returns to profile');assert(app.d.querySelector(`[data-action=preview][data-id=file${key}]`),'saved document visible');
  }
 
+ // Add an appointment decree directly from its profile tab. Even if the
+ // category is absent in custom settings the known legacy category works.
+ {
+  app.click('[data-action=profileTab][data-id="3"]');assert(app.d.querySelector('#profilePane').textContent.includes('Belum ada data.'));
+  app.click('[data-action=profileUploadSk]');await wait();assert(!app.d.querySelector('#form [name=pegawaiId]'));assert(!app.d.querySelector('#form [name=kategori]'));
+  assert(app.d.querySelector('#modalTitle').textContent.includes('SK Pengangkatan'));const sub=app.d.querySelector('[name=sub_kategori]');assert([...sub.options].some(o=>o.value==='SK PPPK'));sub.value='SK PPPK';
+  const fill=(key,v)=>{const el=app.d.querySelector('#form [name='+key+']');el.value=v;el.dispatchEvent(new app.w.Event('input',{bubbles:true}))};
+  fill('nama_dokumen','SK PPPK Contoh');fill('nomor_dokumen','123/SK');fill('tanggal_dokumen','2026-01-02');fill('keterangan','Contoh catatan');
+  app.click('#cancel');assert(app.d.querySelector('#form'),'declining discard keeps SK form');
+  app.submit();await wait();let job=app.pending.at(-1);assert.equal(job.req.action,'uploadDokumen');assert.equal(job.req.payload.pegawaiId,'p1');assert.equal(job.req.payload.kategori,'02_SK_PENGANGKATAN');assert.equal(job.req.payload.sub_kategori,'SK PPPK');assert.equal(job.req.payload.nomor_dokumen,'123/SK');assert.equal(job.req.payload.tanggal_dokumen,'2026-01-02');assert.equal(job.req.payload.keterangan,'Contoh catatan');
+  const n=app.pending.length;app.submit();app.click('#closeModal');assert.equal(app.pending.length,n,'in-flight SK upload cannot be repeated or dismissed');
+  job.ok({ok:false,error:'Gangguan'});await wait();assert.equal(app.d.querySelector('[name=nomor_dokumen]').value,'123/SK','failure retains input');
+  app.submit();await wait();job=app.pending.at(-1);app.person.dokumen.push({id:'sk1',kategori:'02_SK_PENGANGKATAN',sub_kategori:'SK PPPK',nama_dokumen:'SK PPPK Contoh',nomor_dokumen:'123/SK',drive_file_id:'skfile'});job.ok({ok:true,data:{}});await wait();
+  assert.equal(app.d.querySelector('[role=tab][aria-selected=true]').dataset.id,'3');assert(app.d.querySelector('#profilePane').textContent.includes('SK PPPK Contoh'));assert(app.d.querySelector('#profilePane').textContent.includes('123/SK'));assert(app.d.querySelector('[data-action=preview][data-id=skfile]'));
+ }
  // A general archive upload always binds to the current profile, not a selector.
  app.click('[data-action=profileTab][data-id="14"]');
  app.click('[data-action=profileUpload][data-id=arsip]');await wait();
@@ -69,5 +84,7 @@ function makeApp(perms,role='OPERATOR'){
  const restricted=makeApp(['PEGAWAI']);await restricted.login();
  assert(restricted.d.querySelector('[data-action=personalDoc]'),'operator can upload without legacy module flags');
  assert(restricted.d.querySelector('#profilePane').textContent.includes('KK lama'),'operator can see archive data');
- restricted.dom.window.close();console.log('Personal document upload UI checks passed (stubbed bridge).');
+ restricted.dom.window.close();
+ const customized=makeApp([],'OPERATOR',[{kode:'02_SK_PENGANGKATAN',label:'Khusus',sub:['SK Khusus']}]);await customized.login();customized.click('[data-action=profileTab][data-id="3"]');customized.click('[data-action=profileUploadSk]');await wait();assert([...customized.d.querySelector('[name=sub_kategori]').options].some(o=>o.value==='SK Khusus'),'configured subcategories are respected');customized.click('#cancel');assert.equal(customized.d.querySelector('[aria-selected=true]').dataset.id,'3','cancel returns to SK tab');customized.dom.window.close();
+ console.log('Personal document upload UI checks passed (stubbed bridge).');
 })().catch(e=>{console.error(e);process.exitCode=1});

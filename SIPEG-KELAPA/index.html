@@ -377,7 +377,7 @@ if(t===1){
  body=details(visible)+(historical.length?'<p class="notice">TMT dari jenis sebelumnya tetap tersimpan:</p>'+details(historical):'');
 }
 if(t===2)body=allowed('FOTO')?profileTable(['Versi','Tanggal','Status','Aksi'],p.foto_list.map(f=>[esc(f.versi),esc(f.tanggal_unggah),esc(f.status_aktif),btn('preview',f.drive_file_id,'Preview')+btn('download',f.drive_file_id,'Unduh')+(f.status_aktif!=='AKTIF'?btn('activatePhoto',f.id,'Aktifkan'):'')+btn('deletePhoto',f.id,'Hapus')])):'<p>Modul foto tidak diizinkan. Hubungi Super Admin untuk meminta hak akses Foto Pegawai.</p>';
-if(t===3)body=allowed('ARSIP')?docRows(p.dokumen.filter(d=>d.kategori==='02_SK_PENGANGKATAN')):'<p>Modul arsip tidak diizinkan.</p>';
+if(t===3)body=allowed('ARSIP')?btn('profileUploadSk','','Tambah SK Pengangkatan')+docRows(p.dokumen.filter(d=>d.kategori==='02_SK_PENGANGKATAN')):'<p>Modul arsip tidak diizinkan.</p>';
 if(t===4)body=(allowed('MONITORING_KP')?profileHist('PANGKAT',p.riwayat_pangkat,[['pangkat','Pangkat'],['golongan','Golongan'],['nomor_sk','Nomor SK'],['tmt','TMT']]):'<p>Modul pangkat tidak diizinkan.</p>')+profileArchiveSection(p,'03_KEPANGKATAN','Dokumen kepangkatan');
 if(t===5)body=(allowed('MONITORING_KGB')?profileHist('KGB',p.riwayat_kgb,[['gaji_pokok','Gaji pokok'],['nomor_sk','Nomor SK'],['tmt_kgb','TMT']]):'<p>Modul KGB tidak diizinkan.</p>')+profileArchiveSection(p,'04_KENAIKAN_GAJI_BERKALA','Dokumen KGB');
 if(t===6)body=profileHist('JABATAN',p.riwayat_jabatan,[['jenis','Jenis'],['jabatan','Jabatan'],['unit_kerja','Unit'],['tmt','TMT']])+profileArchiveSection(p,'05_JABATAN_DAN_MUTASI','Dokumen jabatan dan mutasi');
@@ -410,17 +410,20 @@ function bindSubcategory(cat){
   old.parentElement.replaceWith(next);
  });
 }
-async function uploadForm(profileKind=''){
+async function uploadForm(profileKind='',fixedCategory=''){
  const person=profileKind?profileData:null,tab=profileTab,nav=navigationId,version=modalVersion,currentPage=page;
  const kind=profileKind||currentPage;
  if(!['arsip','ekinerja','skp'].includes(kind)||!allowed({arsip:'ARSIP',ekinerja:'E_KINERJA',skp:'SKP'}[kind]))throw Error('Dokumen tidak tersedia atau akses ditolak.');
  if(profileKind&&!person)throw Error('Profil pegawai tidak tersedia.');
  let [,cat]=await Promise.all([person?Promise.resolve([]):loadPeopleOptions(),kind==='arsip'?getCats():Promise.resolve([])]);
  if(page!==currentPage||nav!==navigationId||version!==modalVersion||(person&&(profileData!==person||profileTab!==tab)))return;
- const more=kind==='arsip'?select('kategori','Kategori',cat.map(x=>[x.kode,x.label]),'',true)+combo('sub_kategori','Subkategori',[])+field('nomor_dokumen','Nomor dokumen')+field('tanggal_dokumen','Tanggal dokumen','date')+'<div class="col-12 notice">Catat riwayat KGB melalui profil pegawai jika diperlukan.</div>':field('tahun','Tahun','number',new Date().getFullYear(),true)+combo('periode','Periode',periodChoices,'TAHUNAN',true)+(kind==='ekinerja'?select('kategori','Kategori',['SKP','PELAKSANAAN','EVALUASI'],'PELAKSANAAN',true)+field('sub_kategori','Sub kategori'):combo('jenis_dokumen','Jenis dokumen',['SKP Tahunan','SKP Semester','Dokumen SKP'],'SKP Tahunan'));
+ const fixedSk=person&&kind==='arsip'&&fixedCategory==='02_SK_PENGANGKATAN';
+ const skSubcategories=cat.find(c=>c.kode==='02_SK_PENGANGKATAN')?.sub||['SK CPNS','SK PNS','SK PPPK','SK Pengangkatan Pertama'];
+ const archiveCategory=fixedSk?'<div class="col-12 notice">Kategori: SK Pengangkatan</div>'+combo('sub_kategori','Jenis SK',skSubcategories):select('kategori','Kategori',cat.map(x=>[x.kode,x.label]),'',true)+combo('sub_kategori','Subkategori',[]);
+ const more=kind==='arsip'?archiveCategory+field('nomor_dokumen','Nomor dokumen')+field('tanggal_dokumen','Tanggal dokumen','date')+(fixedSk?'':'<div class="col-12 notice">Catat riwayat KGB melalui profil pegawai jika diperlukan.</div>'):field('tahun','Tahun','number',new Date().getFullYear(),true)+combo('periode','Periode',periodChoices,'TAHUNAN',true)+(kind==='ekinerja'?select('kategori','Kategori',['SKP','PELAKSANAAN','EVALUASI'],'PELAKSANAAN',true)+field('sub_kategori','Sub kategori'):combo('jenis_dokumen','Jenis dokumen',['SKP Tahunan','SKP Semester','Dokumen SKP'],'SKP Tahunan'));
  const employee=person?`<div class="col-12 notice">Pegawai: ${esc(person.nama_gelar||person.nama_lengkap)}. Unggahan disimpan sebagai dokumen baru.</div>`:select('pegawaiId','Pegawai',peopleOptions(),'',true);
- modal('Upload '+({arsip:'Dokumen',ekinerja:'e-Kinerja',skp:'SKP'}[kind]),form(employee+field('nama_dokumen','Nama dokumen','text','',true)+more+field('keterangan','Keterangan')+`<div class="col-12"><label class="form-label">File PDF / JPG / PNG</label><input class="form-control" name="file" type="file" accept="application/pdf,image/jpeg,image/png" required><div class="notice">File besar dapat terkendala batas Google, browser, atau jaringan. Pratinjau dapat memiliki batas tersendiri.</div></div>`,'Upload'));
- if(kind==='arsip')bindSubcategory(cat);
+ modal('Upload '+(fixedSk?'SK Pengangkatan':{arsip:'Dokumen',ekinerja:'e-Kinerja',skp:'SKP'}[kind]),form(employee+field('nama_dokumen','Nama dokumen','text','',true)+more+field('keterangan','Keterangan')+`<div class="col-12"><label class="form-label">File PDF / JPG / PNG</label><input class="form-control" name="file" type="file" accept="application/pdf,image/jpeg,image/png" required><div class="notice">File besar dapat terkendala batas Google, browser, atau jaringan. Pratinjau dapat memiliki batas tersendiri.</div></div>`,'Upload'));
+ if(kind==='arsip'&&!fixedSk)bindSubcategory(cat);
  const action={arsip:'uploadDokumen',ekinerja:'uploadEkinerja',skp:'uploadSkp'}[kind];
  if(!person){bindForm(async fd=>{let payload=clean(fd);payload.file=await fileData(fd.get('file'));await rpc(action,payload)});return}
  $('#cancel').onclick=()=>{if(confirmDiscard())showProfile(person,tab)};
@@ -429,7 +432,7 @@ async function uploadForm(profileKind=''){
   const data=new FormData(e.target),unlock=lockForm(e.target,e.submitter),saveVersion=modalVersion;
   modalSaving=true;let saved=false;
   try{
-   const payload=clean(data);payload.pegawaiId=person.id;payload.file=await fileData(data.get('file'));
+   const payload=clean(data);payload.pegawaiId=person.id;if(fixedSk)payload.kategori='02_SK_PENGANGKATAN';payload.file=await fileData(data.get('file'));
    await rpc(action,payload);saved=true;modalDirty=false;toast('Dokumen berhasil diunggah.');
    if(nav===navigationId&&saveVersion===modalVersion)await openProfile(person.id,tab);
   }catch(err){
@@ -474,6 +477,7 @@ case 'profileTab': closePreview(false);profileTab=Number(id);renderProfileTab();
 case 'personalDoc': personalDocForm(id);break;
 case 'profileEditDoc': profileEditDocument(id);break;
 case 'profileUpload': await uploadForm(id);break;
+case 'profileUploadSk': await uploadForm('arsip','02_SK_PENGANGKATAN');break;
 case 'newHistory': historyForm(id);break;
 case 'editHistory': {let [kind,key]=id.split('|'),map={PANGKAT:'riwayat_pangkat',KGB:'riwayat_kgb',JABATAN:'riwayat_jabatan',PENDIDIKAN:'riwayat_pendidikan',DIKLAT:'riwayat_diklat'}, entry=profileData[map[kind]].find(r=>r.id===key);if(!entry)throw Error('Riwayat tidak ditemukan.');historyForm(kind,entry);break}
 case 'deleteHistory':{let [tipe,key]=id.split('|');if(confirm('Hapus riwayat ini?')){await rpc('deleteRiwayat',{tipe,id:key,confirm:'HAPUS'});toast('Riwayat dihapus.');await openProfile(profileData.id,profileTab)}break}
