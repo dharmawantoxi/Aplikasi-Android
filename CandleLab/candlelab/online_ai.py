@@ -72,16 +72,14 @@ class GeminiWait:
         if answer.signal_type == 'gemini_tunggu':
             if self.start is None:
                 self.start = now
-            self.count += 1
-        elif answer.available:
-            self.__init__()
+            self.count = 1
 
     def summary(self, now):
         seconds = int(max(0, now - self.start)) if self.start is not None else 0
         return f'{self.count} keputusan TUNGGU; {seconds//60} menit {seconds%60} detik sejak TUNGGU pertama'
 
 
-def predict(provider, bars, forming, timeout, feedback=(), capture_time=None, wait_summary=None):
+def predict(provider, bars, forming, timeout, feedback=(), capture_time=None, wait_summary=None, waited=False):
     if provider not in ONLINE:
         raise ValueError('Penyedia tidak dikenal')
     var = KEYS[provider]
@@ -89,6 +87,8 @@ def predict(provider, bars, forming, timeout, feedback=(), capture_time=None, wa
     if not key or not bars:
         return CloseSignal(reason=f'{provider}: {var} belum diatur atau candle kosong.')
     review = provider == GEMINI and bool(feedback) and feedback[-1].endswith('SALAH (LOSS)')
+    resume = review and waited
+    review = review and not waited
     instruction = ('Tinjau tebakan terakhir yang salah: nilai kembali asumsi arah sebelumnya '
                    'dan apakah OHLC saat ini cukup mendukung keputusan baru. Tidak wajib masuk tiap menit. '
                    'Jika bukti lemah, bertentangan, atau belum yakin, jawab tepat TUNGGU. '
@@ -98,6 +98,11 @@ def predict(provider, bars, forming, timeout, feedback=(), capture_time=None, wa
               'Data OHLC visual berurutan dari lama ke baru. Candle terakhir '
               + ('masih berjalan: ' if forming else 'sudah tertutup: ')
               + json.dumps(snapshot(bars)))
+    if resume:
+        prompt += ('\nSatu kesempatan menunggu sudah digunakan. Tinjau LOSS terakhir dan OHLC terbaru, '
+                   'pilih arah relatif lebih kuat. Jawab tepat HIGHER atau LOWER, bukan klaim yakin.')
+        if wait_summary:
+            prompt += f' Status: {wait_summary}.'
     if review and wait_summary:
         prompt += (f'\nStatus menunggu sesi ini: {wait_summary}. Evaluasi chart terbaru sekarang. '
                    'Jawab segera jika bukti sudah cukup; jangan menunda hanya karena keputusan sebelumnya. '
@@ -142,7 +147,11 @@ def predict(provider, bars, forming, timeout, feedback=(), capture_time=None, wa
                 return CloseSignal(reason='Jawaban Gemini tidak sesuai format setelah LOSS; tanpa klik.')
             return CloseSignal(1 if token == 'YAKIN HIGHER' else -1,
                                f'Tebakan {provider} • arah dikonfirmasi setelah evaluasi LOSS.')
+        if resume and token not in ('HIGHER', 'LOWER'):
+            return CloseSignal(reason='Gemini: arah normal setelah satu TUNGGU tidak valid; tanpa klik.')
         direction = {'HIGHER': 1, 'LOWER': -1}[token]
+        if resume:
+            return CloseSignal(direction, f'Tebakan {provider} • arah normal setelah satu TUNGGU; LOSS disertakan.')
         return CloseSignal(direction, f'Tebakan {provider}')
     except HTTPError as exc:
         return CloseSignal(reason=f'{provider}: HTTP {exc.code}; periksa kunci, model dan kuota.')

@@ -96,6 +96,18 @@ class OnlineTests(unittest.TestCase):
         state.record(CloseSignal(signal_type='gemini_tunggu'), 100)
         state.record(CloseSignal(reason='timeout'), 165)
         state.record(CloseSignal(signal_type='gemini_tunggu'), 230)
-        self.assertIn('2 keputusan TUNGGU; 3 menit 1 detik', state.summary(281))
+        self.assertIn('1 keputusan TUNGGU; 3 menit 1 detik', state.summary(281))
         state.record(CloseSignal(1), 285)
-        self.assertIn('0 keputusan TUNGGU; 0 menit 0 detik', state.summary(300))
+        self.assertEqual(state.count, 1)  # arah tanpa hasil baru tidak menghapus batas
+
+    @patch.dict('os.environ', {'GEMINI_API_KEY':'test'})
+    @patch('candlelab.online_ai.build_opener')
+    def test_normal_after_one_wait_keeps_loss(self, opener):
+        for reply, direction in [('LOWER', -1), ('HIGHER', 1), ('TUNGGU', 0), ('YAKIN HIGHER', 0)]:
+            payload = {'candidates':[{'content':{'parts':[{'text':reply}]}}]}
+            opener.return_value.open.return_value = io.BytesIO(json.dumps(payload).encode())
+            signal = predict(GEMINI, [Candle(1,2,1,2)], True, 2, ('HIGHER: SALAH (LOSS)',), waited=True)
+            self.assertEqual(signal.predicted_direction, direction)
+            prompt = json.loads(opener.return_value.open.call_args.args[0].data)['contents'][0]['parts'][0]['text']
+            self.assertIn('HIGHER: SALAH (LOSS)', prompt)
+            self.assertNotIn('tetap pilih TUNGGU', prompt)
