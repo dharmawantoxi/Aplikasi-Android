@@ -223,6 +223,25 @@ const pendingDeletes=new Set();
 const profileTabs=['Data Pribadi','Kepegawaian','Foto Pegawai','SK Pengangkatan','Riwayat Pangkat','Riwayat KGB','Jabatan dan Mutasi','Pendidikan','Diklat dan Sertifikat','Arsip e-Kinerja','SKP','Penilaian Kinerja','Cuti dan Izin','Penghargaan','Dokumen Lainnya','Riwayat Perubahan'];
 function profileTable(headers, data){return table(headers,data)}
 function docRows(docs,kind='arsip'){return profileTable(['Dokumen','Kategori','Aksi'],docs.map(d=>[esc(d.nama_dokumen),esc(d.kategori||d.jenis_dokumen||d.periode),(d.drive_file_id?btn('preview',d.drive_file_id,'Preview')+btn('download',d.drive_file_id,'Unduh'):'')+btn('profileDeleteDoc',kind+'|'+d.id,'Hapus')]))}
+// Archive rows and manually entered history are independent records. Showing a
+// document here never creates or changes a person's education/career history.
+function profileArchiveSection(p,category,label){
+ if(!allowed('ARSIP'))return '';
+ const docs=p.dokumen.filter(d=>d.kategori===category);
+ return `<section class="mt-4"><h5>${esc(label)}</h5><p class="notice">Dokumen dalam kategori ${esc(category)}. Riwayat di atas diisi terpisah.</p>${docRows(docs)}</section>`;
+}
+function profileAllDocuments(p){
+ const items=[];
+ if(allowed('ARSIP'))p.dokumen.forEach(d=>items.push({d,kind:'arsip',category:d.kategori||'Arsip'}));
+ if(allowed('E_KINERJA'))p.e_kinerja.forEach(d=>items.push({d,kind:'ekinerja',category:'e-Kinerja'}));
+ if(allowed('SKP'))p.skp.forEach(d=>items.push({d,kind:'skp',category:'SKP'}));
+ items.sort((a,b)=>String(b.d.created_at||'').localeCompare(String(a.d.created_at||'')));
+ const list=items.map(({d,kind,category})=>[
+  esc(d.nama_dokumen||d.nama_file||'Dokumen'),esc(category),esc(d.sub_kategori||d.jenis_dokumen||'—'),
+  (d.drive_file_id?btn('preview',d.drive_file_id,'Preview')+btn('download',d.drive_file_id,'Unduh'):'')+btn('profileDeleteDoc',kind+'|'+d.id,'Hapus')
+ ]);
+ return `<section class="mt-4" id="profileAllDocuments"><h5>Semua dokumen pegawai</h5><p class="notice">Arsip, e-Kinerja dan SKP yang tersimpan untuk pegawai ini. Dokumen tidak otomatis mengisi riwayat pendidikan atau kepegawaian.</p>${table(['Dokumen','Kategori','Subkategori / Jenis','Aksi'],list)}</section>`;
+}
 function profileHist(kind, entries, cols){let can=allowed(kind==='PANGKAT'?'MONITORING_KP':kind==='KGB'?'MONITORING_KGB':'PEGAWAI'),add=can?btn('newHistory',kind,'Tambah'):'', keys=cols.map(c=>c[0]);return add+profileTable([...cols.map(c=>c[1]),'Aksi'],entries.map(r=>[...keys.map(k=>esc(r[k]||'—')),can?(r.dokumen_id?'Bersumber dari SK':btn('editHistory',kind+'|'+r.id,'Edit')+btn('deleteHistory',kind+'|'+r.id,'Hapus')):'—']))}
 async function openProfile(id, tab=0){
  const nav=navigationId, version=modalVersion, request=++profileRequest;
@@ -290,7 +309,7 @@ function personalDocForm(kind){
 }
 function renderProfileTab(){let p=profileData,t=profileTab, body='';
  document.querySelectorAll('#modalBody [data-action=profileTab]').forEach(b=>{const active=Number(b.dataset.id)===t;b.classList.toggle('btn-main',active);b.classList.toggle('btn-light',!active);b.setAttribute('aria-selected',String(active))});const details=keys=>`<div class="table-responsive"><table class="table table-sm">${pegFields.filter(x=>keys.includes(x[0])).map(([k,l])=>`<tr><th>${esc(l)}</th><td>${esc(p[k]||'—')}</td></tr>`).join('')}</table></div>`;
-if(t===0)body=details(pegFields.slice(0,13).map(x=>x[0]))+personalDocsPanel(p);
+if(t===0)body=details(pegFields.slice(0,13).map(x=>x[0]))+profileAllDocuments(p)+personalDocsPanel(p);
 if(t===1){
  const pns=p.jenis_kepegawaian==='PNS',pppk=['PPPK Penuh Waktu','PPPK Paruh Waktu'].includes(p.jenis_kepegawaian);
  const hide=pns?['tmt_pppk_mulai','tmt_pppk_akhir']:pppk?['tmt_cpns','tmt_pns','tmt_pangkat_terakhir']:[];
@@ -300,11 +319,11 @@ if(t===1){
 }
 if(t===2)body=allowed('FOTO')?profileTable(['Versi','Tanggal','Status','Aksi'],p.foto_list.map(f=>[esc(f.versi),esc(f.tanggal_unggah),esc(f.status_aktif),btn('preview',f.drive_file_id,'Preview')+btn('download',f.drive_file_id,'Unduh')+(f.status_aktif!=='AKTIF'?btn('activatePhoto',f.id,'Aktifkan'):'')+btn('deletePhoto',f.id,'Hapus')])):'<p>Modul foto tidak diizinkan. Hubungi Super Admin untuk meminta hak akses Foto Pegawai.</p>';
 if(t===3)body=allowed('ARSIP')?docRows(p.dokumen.filter(d=>d.kategori==='02_SK_PENGANGKATAN')):'<p>Modul arsip tidak diizinkan.</p>';
-if(t===4)body=allowed('MONITORING_KP')?profileHist('PANGKAT',p.riwayat_pangkat,[['pangkat','Pangkat'],['golongan','Golongan'],['nomor_sk','Nomor SK'],['tmt','TMT']]):'<p>Modul pangkat tidak diizinkan.</p>';
-if(t===5)body=allowed('MONITORING_KGB')?profileHist('KGB',p.riwayat_kgb,[['gaji_pokok','Gaji pokok'],['nomor_sk','Nomor SK'],['tmt_kgb','TMT']]):'<p>Modul KGB tidak diizinkan.</p>';
-if(t===6)body=profileHist('JABATAN',p.riwayat_jabatan,[['jenis','Jenis'],['jabatan','Jabatan'],['unit_kerja','Unit'],['tmt','TMT']]);
-if(t===7)body=profileHist('PENDIDIKAN',p.riwayat_pendidikan,[['jenjang','Jenjang'],['institusi','Institusi'],['program_studi','Prodi'],['tahun_lulus','Tahun']]);
-if(t===8)body=profileHist('DIKLAT',p.riwayat_diklat,[['nama_diklat','Diklat'],['penyelenggara','Penyelenggara'],['tahun','Tahun'],['nomor_sertifikat','Sertifikat']]);
+if(t===4)body=(allowed('MONITORING_KP')?profileHist('PANGKAT',p.riwayat_pangkat,[['pangkat','Pangkat'],['golongan','Golongan'],['nomor_sk','Nomor SK'],['tmt','TMT']]):'<p>Modul pangkat tidak diizinkan.</p>')+profileArchiveSection(p,'03_KEPANGKATAN','Dokumen kepangkatan');
+if(t===5)body=(allowed('MONITORING_KGB')?profileHist('KGB',p.riwayat_kgb,[['gaji_pokok','Gaji pokok'],['nomor_sk','Nomor SK'],['tmt_kgb','TMT']]):'<p>Modul KGB tidak diizinkan.</p>')+profileArchiveSection(p,'04_KENAIKAN_GAJI_BERKALA','Dokumen KGB');
+if(t===6)body=profileHist('JABATAN',p.riwayat_jabatan,[['jenis','Jenis'],['jabatan','Jabatan'],['unit_kerja','Unit'],['tmt','TMT']])+profileArchiveSection(p,'05_JABATAN_DAN_MUTASI','Dokumen jabatan dan mutasi');
+if(t===7)body=profileHist('PENDIDIKAN',p.riwayat_pendidikan,[['jenjang','Jenjang'],['institusi','Institusi'],['program_studi','Prodi'],['tahun_lulus','Tahun']])+profileArchiveSection(p,'06_PENDIDIKAN','Dokumen pendidikan dan ijazah');
+if(t===8)body=profileHist('DIKLAT',p.riwayat_diklat,[['nama_diklat','Diklat'],['penyelenggara','Penyelenggara'],['tahun','Tahun'],['nomor_sertifikat','Sertifikat']])+profileArchiveSection(p,'07_DIKLAT_DAN_SERTIFIKAT','Dokumen diklat dan sertifikat');
 if(t===9)body=allowed('E_KINERJA')?btn('profileUpload','ekinerja','Unggah e-Kinerja')+docRows(p.e_kinerja,'ekinerja'):'<p>Modul e-Kinerja tidak diizinkan.</p>';
 if(t===10)body=allowed('SKP')?btn('profileUpload','skp','Unggah SKP')+docRows(p.skp,'skp'):'<p>Modul SKP tidak diizinkan.</p>';
 if(t===11)body=allowed('E_KINERJA')?btn('newPenilaian',p.id,'Tambah penilaian')+profileTable(['Tahun','Periode','Capaian','Perilaku','Predikat','Aksi'],p.penilaian.map(d=>[esc(d.tahun),esc(d.periode),esc(d.nilai_capaian),esc(d.nilai_perilaku),esc(d.predikat),btn('editPenilaian',d.id,'Edit')+btn('deletePenilaian',d.id,'Hapus')])):'<p>Modul e-Kinerja tidak diizinkan.</p>';
