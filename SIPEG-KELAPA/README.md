@@ -181,6 +181,14 @@ Perubahan ini **tidak menghapus data atau riwayat verifikasi/persetujuan lama**,
 - Password menggunakan SHA-256 tersalt, **bukan** fungsi derivasi password lambat seperti Argon2/scrypt/PBKDF2; kebijakan password, rate limiting, isolasi peran, perlindungan sesi, tipe/ukuran file, transaksi lintas Drive-Sheets, izin berbagi Drive dan ketahanan terhadap penyalahgunaan membutuhkan audit dan perbaikan. Pembatasan hak akses Google dan RPC bukan pengganti audit keamanan. Jangan menyimpan NIK, NIP, dokumen atau data pribadi sebenarnya pada prototipe ini.
 - Akses frontend memakai `google.script.run` di HTML Service, bukan Fetch API; pembukaan lokal bukan simulasi backend. CDN harus dapat diakses oleh browser pengguna.
 
+## Menghapus dokumen dan mengarsipkan pegawai
+
+Di **Data Pegawai → Profil**, tombol **Hapus** tersedia pada dokumen pribadi, tab arsip, e-Kinerja dan SKP. Konfirmasi akan menghapus catatan dokumen dari aplikasi dan memindahkan file terkait ke sampah Drive. Dokumen arsip yang menjadi sumber riwayat KGB tetap dilindungi dan tidak dapat dihapus. Dokumen dengan kategori buatan sendiri muncul di tab **Dokumen Lainnya**. Pemulihan file dari sampah Drive saja tidak mengembalikan catatan aplikasi; pastikan sebelum menghapus. Operasi Drive dan Sheets bukan transaksi, sehingga jika muncul kegagalan, periksa keduanya sebelum mencoba lagi.
+
+Tombol **Hapus** pada daftar Data Pegawai mengarsipkan pegawai secara reversibel, bukan menghapus permanen. Data pegawai, foto, dokumen dan riwayat tetap berada di Sheets dan Drive. Pegawai diarsipkan tidak muncul dalam daftar utama, pemilihan pegawai, hitungan pegawai dashboard atau laporan daftar pegawai; arsip dokumen dan catatan monitoring yang sudah ada tetap dapat terlihat pada modul masing-masing. Pengingat KGB aktif tidak dikirim selama diarsipkan. Untuk mengembalikan, pilih filter status **Pegawai diarsipkan** lalu **Pulihkan**; status sebelumnya dikembalikan. NIP tetap terpakai oleh data yang diarsipkan dan tidak dapat dipakai ulang untuk pegawai baru.
+
+Pengarsipan dan penghapusan dokumen tersedia untuk Operator dan Super Admin. Pembaruan memerlukan penggantian `Code.gs` dan `index` pada Apps Script dan deployment versi baru; tidak perlu menjalankan setup ulang. Jika proyek menggunakan `Code.gs` gabungan dengan `setup.gs`, pertahankan bagian setup ketika memperbarui. Uji fitur dengan data fiktif terlebih dahulu.
+
 ## Pengujian
 
 Jalankan dari root repositori:

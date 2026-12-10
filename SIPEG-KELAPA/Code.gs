@@ -617,8 +617,10 @@ function validatePegawai_(data, editingId) {
   }
 }
 
+function isPegawaiArchived_(p) { return String(p.status_pegawai || '').indexOf('DIARSIPKAN|') === 0; }
+
 const listPegawai = W_('PEGAWAI', function (payload, sess) {
-  const list = readAll_('PEGAWAI');
+  const list = readAll_('PEGAWAI').filter(function(p) { return (payload && payload.termasuk_arsip === true) || !isPegawaiArchived_(p); });
   const fotoCount = {};
   const docCount = {}, docVerified = {};
   // The employee menu does not display these counts. Keep the original API
@@ -647,7 +649,7 @@ const listPegawai = W_('PEGAWAI', function (payload, sess) {
 
 // Selection lists do not need photos, archive counts or full biodata.
 const listPegawaiOptions = W_('PEGAWAI', function () {
-  const rows = readAll_('PEGAWAI').map(function(p) {
+  const rows = readAll_('PEGAWAI').filter(function(p) { return !isPegawaiArchived_(p); }).map(function(p) {
     return {id: p.id, nama_lengkap: p.nama_lengkap, nip: p.nip, kode_folder: p.kode_folder};
   }).sort(function(a, b) { return String(a.kode_folder).localeCompare(String(b.kode_folder)); });
   return OK_({rows: rows});
@@ -685,6 +687,7 @@ const savePegawai = W_('PEGAWAI', function (payload, sess) {
   const data = Object.assign({}, payload.data || {});
   const old = payload.id ? findObj_('PEGAWAI', payload.id) : null;
   if (payload.id && !old) throw new Error('Pegawai tidak ditemukan.');
+  if (old && isPegawaiArchived_(old)) throw new Error('Pulihkan pegawai sebelum mengedit.');
   // Older clients do not send the new fields. Preserve them and validate the
   // complete resulting date pair rather than accidentally clearing either.
   if (old) ['tmt_pppk_mulai', 'tmt_pppk_akhir'].forEach(function(k) { if (data[k] === undefined) data[k] = old[k] || ''; });
@@ -715,9 +718,31 @@ const savePegawai = W_('PEGAWAI', function (payload, sess) {
 const setPegawaiStatus = W_('PEGAWAI', function (payload, sess) {
   const p = findObj_('PEGAWAI', payload.id);
   if (!p) throw new Error('Pegawai tidak ditemukan.');
+  if (isPegawaiArchived_(p)) throw new Error('Pulihkan pegawai sebelum mengubah status.');
   const st = payload.status === 'NONAKTIF' ? 'NONAKTIF' : 'AKTIF';
   updateObj_('PEGAWAI', payload.id, { status_pegawai: st });
   logActivity_(sess, st === 'AKTIF' ? 'AKTIFKAN_PEGAWAI' : 'NONAKTIFKAN_PEGAWAI', 'PEGAWAI', p.nama_lengkap + ' (' + p.nip + ')');
+  return OK_();
+});
+
+// Archiving only changes the status marker. No Sheets rows or Drive files are
+// removed; the original status is restored verbatim when brought back.
+const archivePegawai = W_('PEGAWAI', function (payload, sess) {
+  const p = findObj_('PEGAWAI', payload.id);
+  if (!p) throw new Error('Pegawai tidak ditemukan.');
+  if (payload.confirm !== 'ARSIPKAN') throw new Error('Konfirmasi pengarsipan tidak valid.');
+  if (isPegawaiArchived_(p)) throw new Error('Pegawai sudah diarsipkan.');
+  updateObj_('PEGAWAI', p.id, {status_pegawai:'DIARSIPKAN|' + String(p.status_pegawai || '')});
+  logActivity_(sess, 'ARSIPKAN_PEGAWAI', 'PEGAWAI', 'Arsipkan pegawai: ' + p.nama_lengkap + ' (' + p.nip + ')');
+  return OK_();
+});
+const restorePegawai = W_('PEGAWAI', function (payload, sess) {
+  const p = findObj_('PEGAWAI', payload.id);
+  if (!p) throw new Error('Pegawai tidak ditemukan.');
+  if (payload.confirm !== 'PULIHKAN') throw new Error('Konfirmasi pemulihan tidak valid.');
+  if (!isPegawaiArchived_(p)) throw new Error('Pegawai tidak sedang diarsipkan.');
+  updateObj_('PEGAWAI', p.id, {status_pegawai:String(p.status_pegawai).slice('DIARSIPKAN|'.length)});
+  logActivity_(sess, 'PULIHKAN_PEGAWAI', 'PEGAWAI', 'Pulihkan pegawai: ' + p.nama_lengkap + ' (' + p.nip + ')');
   return OK_();
 });
 
@@ -1644,7 +1669,7 @@ function runAlarmCheckInternal_() {
   // Dokumen terbengkalai (MENUNGGU > 7 hari)
   const batas = fmtDateObj_(new Date(Date.now() - 7 * 86400000));
   readAll_('ARSIP_DOKUMEN').forEach(function (d) {
-    if (d.status === 'MENUNGGU' && String(d.created_at).substring(0, 10) < batas) {
+    if (d.status === 'MENUNGGU' && !(pm[d.pegawai_id] && String(pm[d.pegawai_id].status || '').indexOf('DIARSIPKAN|') === 0) && String(d.created_at).substring(0, 10) < batas) {
       const nama = pm[d.pegawai_id] ? pm[d.pegawai_id].nama : d.nip;
       if (buatAlarm_('DOKUMEN', { reminder_id: 'VERIF_' + d.id, pegawai_id: d.pegawai_id, nip: d.nip }, 'Dokumen Belum Diverifikasi', 'Dokumen "' + d.nama_dokumen + '" milik ' + nama + ' menunggu verifikasi sejak ' + String(d.created_at).substring(0, 10) + '.', 'PERINGATAN')) hasil.dokumen++;
     }
@@ -1657,14 +1682,17 @@ function runAlarmCheckInternal_() {
 /* ==================== DASHBOARD ==================== */
 
 const getDashboard = W_('DASHBOARD', function (payload, sess) {
-  const pegawai = readAll_('PEGAWAI');
+  const allPegawai = readAll_('PEGAWAI');
+  const pegawai = allPegawai.filter(function(p) { return !isPegawaiArchived_(p); });
+  const archivedIds = {};
+  allPegawai.filter(isPegawaiArchived_).forEach(function(p) { archivedIds[p.id] = true; });
   const dok = readAll_('ARSIP_DOKUMEN');
   const ek = readAll_('E_KINERJA');
   const skp = readAll_('SKP');
   const pen = readAll_('PENILAIAN_KINERJA');
   const notif = readAll_('NOTIFIKASI');
   const logs = readAll_('LOG_AKTIVITAS');
-  const pm = namaPegawaiMap_(pegawai);
+  const pm = namaPegawaiMap_(allPegawai);
 
   const stats = {
     total_pegawai: pegawai.length,
@@ -1692,8 +1720,8 @@ const getDashboard = W_('DASHBOARD', function (payload, sess) {
     return { kategori: k, jumlah: Object.keys(pegawaiAda).length };
   });
 
-  const mkp = enrichMonitoring_(readAll_('MONITORING_KP'), 'KP', pm);
-  const mkg = enrichMonitoring_(readAll_('MONITORING_KGB'), 'KGB', pm);
+  const mkp = enrichMonitoring_(readAll_('MONITORING_KP').filter(function(r) { return !archivedIds[r.pegawai_id]; }), 'KP', pm);
+  const mkg = enrichMonitoring_(readAll_('MONITORING_KGB').filter(function(r) { return !archivedIds[r.pegawai_id]; }), 'KGB', pm);
   stats.dekat_kp = mkp.filter(function (r) { return r.sisa_bulan !== null && r.sisa_bulan <= 6; }).length;
   stats.dekat_kgb = mkg.filter(function (r) { return r.sisa_bulan !== null && r.sisa_bulan <= 6; }).length;
 
@@ -1772,7 +1800,7 @@ const getLaporan = W_('LAPORAN', function (payload, sess) {
   if (!Object.prototype.hasOwnProperty.call(access, tipe)) throw new Error('Jenis laporan tidak dikenal.');
   access[tipe].forEach(function(m) { requireModule_(sess, m); });
   const pm = namaPegawaiMap_();
-  const pegawai = readAll_('PEGAWAI');
+  const pegawai = readAll_('PEGAWAI').filter(function(p) { return !isPegawaiArchived_(p); });
   const filterQ = String(payload.q || '').toLowerCase();
   const filterTahun = String(payload.tahun || '');
   const filterJabatan = String(payload.jabatan || '').toLowerCase();
@@ -2187,7 +2215,7 @@ function getWebAppUrl_(payload) {
 
 function api(request) {
   request = request || {};
-  const methods = { login: login_, checkSession: checkSession_, getWebAppUrl: getWebAppUrl_, logout: logout_, changePassword: changePassword_, requestPasswordReset: requestPasswordReset_, listKategori: listKategori_, saveKategori: saveKategori, previewFile: previewFile_, downloadFile: downloadFile_, listPegawai: listPegawai, listPegawaiOptions: listPegawaiOptions, getPegawaiDetail: getPegawaiDetail, savePegawai: savePegawai, setPegawaiStatus: setPegawaiStatus, listFoto: listFoto, uploadFoto: uploadFoto, setFotoAktif: setFotoAktif, deleteFoto: deleteFoto, listDokumen: listDokumen, uploadDokumen: uploadDokumen, updateDokumenMeta: updateDokumenMeta, replaceDokumen: replaceDokumen, deleteDokumen: deleteDokumen, listEkinerja: listEkinerja, uploadEkinerja: uploadEkinerja, listSkp: listSkp, uploadSkp: uploadSkp, editKinerjaDokumen: editKinerjaDokumen, deleteEkinerja: deleteEkinerja, deleteSkp: deleteSkp, saveRiwayat: saveRiwayat, listRiwayat: listRiwayat, deleteRiwayat: deleteRiwayat, savePenilaian: savePenilaian, deletePenilaian: deletePenilaian, listVerifikasi: listVerifikasi, verifyDokumen: verifyDokumen, approveDokumen: approveDokumen, listPersetujuan: listPersetujuan, listMonitoringKP: listMonitoringKP, listMonitoringKGB: listMonitoringKGB, saveMonitoringKP: saveMonitoringKP, saveMonitoringKGB: saveMonitoringKGB, setKgbCompletion: setKgbCompletion, listNotifikasi: listNotifikasi, tandaiNotifikasi: tandaiNotifikasi, tandaiSemuaNotifikasi: tandaiSemuaNotifikasi, getDashboard: getDashboard, jalankanAlarm: jalankanAlarm, getLaporan: getLaporan, listUsers: listUsers, saveUser: saveUser, toggleUserStatus: toggleUserStatus, resetUserPassword: resetUserPassword, listLog: listLog, createBackup: createBackup, listBackup: listBackup, restoreBackup: restoreBackup };
+  const methods = { login: login_, checkSession: checkSession_, getWebAppUrl: getWebAppUrl_, logout: logout_, changePassword: changePassword_, requestPasswordReset: requestPasswordReset_, listKategori: listKategori_, saveKategori: saveKategori, previewFile: previewFile_, downloadFile: downloadFile_, listPegawai: listPegawai, listPegawaiOptions: listPegawaiOptions, getPegawaiDetail: getPegawaiDetail, savePegawai: savePegawai, setPegawaiStatus: setPegawaiStatus, archivePegawai: archivePegawai, restorePegawai: restorePegawai, listFoto: listFoto, uploadFoto: uploadFoto, setFotoAktif: setFotoAktif, deleteFoto: deleteFoto, listDokumen: listDokumen, uploadDokumen: uploadDokumen, updateDokumenMeta: updateDokumenMeta, replaceDokumen: replaceDokumen, deleteDokumen: deleteDokumen, listEkinerja: listEkinerja, uploadEkinerja: uploadEkinerja, listSkp: listSkp, uploadSkp: uploadSkp, editKinerjaDokumen: editKinerjaDokumen, deleteEkinerja: deleteEkinerja, deleteSkp: deleteSkp, saveRiwayat: saveRiwayat, listRiwayat: listRiwayat, deleteRiwayat: deleteRiwayat, savePenilaian: savePenilaian, deletePenilaian: deletePenilaian, listVerifikasi: listVerifikasi, verifyDokumen: verifyDokumen, approveDokumen: approveDokumen, listPersetujuan: listPersetujuan, listMonitoringKP: listMonitoringKP, listMonitoringKGB: listMonitoringKGB, saveMonitoringKP: saveMonitoringKP, saveMonitoringKGB: saveMonitoringKGB, setKgbCompletion: setKgbCompletion, listNotifikasi: listNotifikasi, tandaiNotifikasi: tandaiNotifikasi, tandaiSemuaNotifikasi: tandaiSemuaNotifikasi, getDashboard: getDashboard, jalankanAlarm: jalankanAlarm, getLaporan: getLaporan, listUsers: listUsers, saveUser: saveUser, toggleUserStatus: toggleUserStatus, resetUserPassword: resetUserPassword, listLog: listLog, createBackup: createBackup, listBackup: listBackup, restoreBackup: restoreBackup };
   if (!Object.prototype.hasOwnProperty.call(methods, request.action)) return {ok:false,error:"Operasi tidak tersedia."};
   apiRequestActive_ = true; apiSpreadsheetCache_ = null; apiPegawaiSchemaChecked_ = false;
   try { if (!methods[request.action].checksSession && ['login','requestPasswordReset'].indexOf(request.action) === -1) requireSession_(request.payload || {}); return methods[request.action](request.payload || {}); }
