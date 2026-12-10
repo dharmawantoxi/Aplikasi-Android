@@ -24,6 +24,12 @@ profil muncul kembali; Batal pada pemilih menutup peluncur. Jendela
 Chrome dan tab lain tidak ditutup. Membuka EXE lagi dapat membuka jendela baru;
 Chrome tetap diperlukan dan pengiriman perintah belum menjamin halaman terbuka.
 
+PENTING UNTUK PEMBARUAN AKSES OPERATOR: EXE di root repository belum
+dibangun ulang untuk versi ini. Jangan gunakan kode dari panduan EXE lama.
+Gunakan Code.gs dan index.html terbaru dari ZIP ini untuk memperbarui Apps
+Script; atau buat EXE baru dengan build.bat sebelum memakai panduannya.
+EXE lama tetap dapat membuka deployment tetapi tidak memperbarui web app.
+
 Cara membuat EXE sendiri:
 1. Ekstrak SELURUH ZIP ke folder tetap di Windows.
 2. Buka SIPEG-KELAPA\Windows lalu klik dua kali build.bat.

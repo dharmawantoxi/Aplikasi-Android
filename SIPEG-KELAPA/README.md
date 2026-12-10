@@ -22,6 +22,8 @@ Akun Super Admin tidak muncul pada daftar pengguna operator. Operator tidak dapa
 
 Untuk memperbarui instalasi, salin **Code.gs** dan **index.html** yang baru ke proyek Apps Script yang digunakan, lalu **Deploy → Manage deployments → Edit → New version → Deploy**. Jika proyek lama menggabungkan `Code.gs` dan `setup.gs` dalam satu berkas, pertahankan gabungan dengan menyalin kedua sumber sesuai panduan. Jangan jalankan ulang setup, buat spreadsheet baru, atau mengganti akun/password untuk pembaruan ini. Membangun ulang EXE saja tidak memperbarui web app yang telah di-deploy. Keluar dan masuk kembali setelah pembaruan.
 
+> **EXE yang tersimpan di root repository belum dibangun ulang untuk perubahan akses operator ini.** Jangan menyalin kode dari panduan dalam EXE lama untuk pembaruan ini. Gunakan sumber terbaru dalam ZIP, atau buat EXE baru dengan `Windows/build.bat` seperti di bawah. EXE lama tetap dapat membuka deployment, tetapi tidak memperbarui kode web.
+
 ## Aplikasi Windows satu EXE
 
 `SANTAN-KELAPA.exe` memakai ikon pohon kelapa dan arsip. Buka EXE dari folder tetap: jendela **Pilih Profil Chrome** langsung muncul. Pilih profil lalu klik **Buka** untuk membuka jendela web terpisah; jika belum ada URL, pengaturan akan muncul. Gunakan **Pengaturan dan Panduan** pada jendela pemilihan untuk mengganti URL, membuka panduan atau membuat shortcut Desktop yang menunjuk ke EXE. Shortcut lama tidak diganti tanpa persetujuan. URL lama di `%LOCALAPPDATA%\SIPEG-KELAPA\launcher.json` tetap dipakai, tanpa menyimpan password.
