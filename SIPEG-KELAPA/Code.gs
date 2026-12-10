@@ -916,7 +916,7 @@ const uploadDokumen = W_('ARSIP', function (payload, sess) {
     pegawai_id: p.id, nip: p.nip, kategori: payload.kategori, sub_kategori: payload.sub_kategori || '',
     nama_dokumen: payload.nama_dokumen, nomor_dokumen: payload.nomor_dokumen || '',
     tanggal_dokumen: payload.tanggal_dokumen || todayStr_(), tahun: tahun,
-    nama_file: f.getName(), drive_file_id: f.getId(), ukuran: f.getSize(), mime_type: f.getContentType(),
+    nama_file: f.getName(), drive_file_id: f.getId(), ukuran: f.getSize(), mime_type: f.getMimeType(),
     status: 'MENUNGGU', keterangan: payload.keterangan || '', pengunggah: sess.username,
     sinkron_kgb: autoKgb ? 'YA' : '', tmt_kgb: autoKgb ? payload.tmt_kgb : '', gaji_pokok: autoKgb ? String(payload.gaji_pokok) : ''
   }, 'ARS');
@@ -957,7 +957,7 @@ const replaceDokumen = W_('ARSIP', function (payload, sess) {
   const f = saveBase64ToFolder_(folder, file.nama, file.mime, file.data);
   // Keep the previous file in its original employee folder for audit.
   const oldId = d.drive_file_id;
-  updateObj_('ARSIP_DOKUMEN', d.id, { nama_file: f.getName(), drive_file_id: f.getId(), ukuran: f.getSize(), mime_type: f.getContentType(), status: 'MENUNGGU' });
+  updateObj_('ARSIP_DOKUMEN', d.id, { nama_file: f.getName(), drive_file_id: f.getId(), ukuran: f.getSize(), mime_type: f.getMimeType(), status: 'MENUNGGU' });
   insertObj_('RIWAYAT_REVISI', {
     dokumen_id: d.id, dokumen_tipe: 'ARSIP', pegawai_id: d.pegawai_id, nip: d.nip, aksi: 'GANTI_FILE',
     versi_lama: d.nama_file, versi_baru: f.getName(), file_lama_id: oldId, file_baru_id: f.getId(),
@@ -1087,7 +1087,7 @@ const uploadEkinerja = W_('E_KINERJA', function (payload, sess) {
     pegawai_id: p.id, nip: p.nip, tahun: payload.tahun, periode: payload.periode,
     kategori: payload.kategori || 'PELAKSANAAN', sub_kategori: payload.sub_kategori || '',
     nama_dokumen: payload.nama_dokumen, nama_file: f.getName(), drive_file_id: f.getId(),
-    ukuran: f.getSize(), mime_type: f.getContentType(), status: 'MENUNGGU',
+    ukuran: f.getSize(), mime_type: f.getMimeType(), status: 'MENUNGGU',
     keterangan: payload.keterangan || '', pengunggah: sess.username
   }, 'EKN');
   logActivity_(sess, 'UPLOAD_EKINERJA', 'E_KINERJA', 'Upload e-Kinerja ' + payload.kategori + ' ' + payload.tahun + '-' + payload.periode + ' untuk ' + p.nama_lengkap + ' (' + p.nip + ')');
@@ -1127,7 +1127,7 @@ const uploadSkp = W_('SKP', function (payload, sess) {
   const row = insertObj_('SKP', {
     pegawai_id: p.id, nip: p.nip, tahun: payload.tahun, periode: payload.periode || 'TAHUNAN',
     jenis_dokumen: payload.jenis_dokumen || 'SKP Tahunan', nama_dokumen: payload.nama_dokumen,
-    nama_file: f.getName(), drive_file_id: f.getId(), ukuran: f.getSize(), mime_type: f.getContentType(),
+    nama_file: f.getName(), drive_file_id: f.getId(), ukuran: f.getSize(), mime_type: f.getMimeType(),
     status: 'MENUNGGU', keterangan: payload.keterangan || '', pengunggah: sess.username
   }, 'SKP');
   logActivity_(sess, 'UPLOAD_SKP', 'SKP', 'Upload SKP ' + payload.tahun + ' untuk ' + p.nama_lengkap + ' (' + p.nip + ')');
@@ -1161,7 +1161,7 @@ const editKinerjaDokumen = W_(null, function(payload, sess) {
     if (!employee) throw new Error('Pegawai dokumen tidak ditemukan.');
     const folder = childFolder_(childFolder_(kategoriFolder_(employee, payload.tipe === 'SKP' ? '09_SKP' : ekinerjaFolder_(d.kategori)), String(d.tahun).replace(/[^0-9]/g,'')), String(d.periode || 'TAHUNAN').replace(/[^A-Za-z0-9_-]/g,''));
     f = saveBase64ToFolder_(folder, payload.file.nama, payload.file.mime, payload.file.data);
-    patch.nama_file = f.getName(); patch.drive_file_id = f.getId(); patch.ukuran = f.getSize(); patch.mime_type = f.getContentType();
+    patch.nama_file = f.getName(); patch.drive_file_id = f.getId(); patch.ukuran = f.getSize(); patch.mime_type = f.getMimeType();
   }
   try { updateObj_(sheet, d.id, patch); }
   catch (e) { if (f) { try { f.setTrashed(true); } catch (_) {} } throw e; }

@@ -133,6 +133,12 @@ Status **Email kosong / tidak valid** berarti alamat harus diperbaiki. **Dikirim
 
 Sheet `KGB_PENGINGAT` dibuat saat dibutuhkan. Jika sudah ada sheet bernama sama dengan header berbeda, proses berhenti tanpa menimpa data. Backup baru menyertakan tabel ini, tetapi **pemulihan melalui aplikasi mempertahankan riwayat pengiriman dan status selesai yang sedang ada**, termasuk ketika memulihkan backup lama, agar pemulihan tidak otomatis mengulang email. Tinjau status setelah memulihkan data; cadangkan sheet tersebut secara terpisah jika perlu pemulihan riwayat manual. Notifikasi di dalam aplikasi yang sudah tercatat tidak otomatis dihapus atau diubah.
 
+## Jika unggah arsip gagal dengan `f.getContentType is not a function`
+
+Metode metadata Drive telah diperbaiki pada unggah dan penggantian arsip, e-Kinerja, dan SKP. Untuk memasang perbaikan, perbarui **Code.gs** pada proyek Apps Script yang benar dan deploy **versi baru**. Bila instalasi lama menggabungkan `Code.gs` dan `setup.gs` dalam satu file, pertahankan gabungan keduanya; jangan jalankan setup ulang. EXE saja tidak memperbarui web app.
+
+Percobaan yang gagal sebelumnya mungkin sudah membuat file di folder Drive pegawai tetapi belum mencatatnya di daftar aplikasi. Periksa daftar arsip dan folder Drive yang sesuai sebelum mengunggah ulang. Jangan menghapus file yang mungkin diperlukan tanpa memeriksa isinya dan pemiliknya; perbaikan ini tidak secara otomatis mencari atau menghapus file lama.
+
 ## Penguatan akses tahap awal
 
 - Percobaan login yang gagal dibatasi untuk akun terdaftar: setelah lima kegagalan, login akun ditunda 15 menit. Username dan email akun yang sama berbagi penghitung. Administrator dapat membuka kembali akun dengan reset password; password baru tetap minimal 6 karakter sesuai kebijakan saat ini. Usaha menggunakan nama yang tidak dikenal juga dibatasi melalui cache sementara.
