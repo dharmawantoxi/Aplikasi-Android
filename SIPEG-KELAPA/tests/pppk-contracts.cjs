@@ -1,0 +1,30 @@
+// Contract history and dashboard reminder against mocked Sheets/Drive.
+const assert=require('node:assert/strict'),fs=require('node:fs'),vm=require('node:vm');
+const data={USERS:[{id:'u1',status:'AKTIF',password_hash:'h',role:'OPERATOR'}],PEGAWAI:[{id:'p1',nip:'111',nama_lengkap:'Satu',status_pegawai:'AKTIF',jenis_kepegawaian:'PPPK Penuh Waktu',tmt_pppk_mulai:'2024-01-01',tmt_pppk_akhir:'2024-12-31'},{id:'p2',nip:'222',nama_lengkap:'Dua',status_pegawai:'AKTIF',jenis_kepegawaian:'PPPK Paruh Waktu'},{id:'p3',nip:'333',status_pegawai:'AKTIF',jenis_kepegawaian:'PNS'}],ARSIP_DOKUMEN:[{id:'d1',pegawai_id:'p1',drive_file_id:'f1'},{id:'d2',pegawai_id:'p2',drive_file_id:'f2'}],RIWAYAT_PERJANJIAN_PPPK:[],RIWAYAT_KGB:[]};
+let serial=0,trashed=0;
+const session=JSON.stringify({userId:'u1',password_hash:'h',role:'OPERATOR'});
+const ctx=vm.createContext({CacheService:{getScriptCache:()=>({get:()=>session})},LockService:{getScriptLock:()=>({tryLock:()=>true,releaseLock:()=>{}})},DriveApp:{getFileById:()=>({setTrashed:()=>trashed++})}});
+vm.runInContext(fs.readFileSync('SIPEG-KELAPA/Code.gs','utf8'),ctx);
+ctx.readAll_=name=>(data[name]||[]).map(x=>({...x}));ctx.findObj_=(name,id)=>ctx.readAll_(name).find(x=>x.id===id)||null;
+ctx.insertObj_=(name,obj)=>{const row={...obj,id:'r'+(++serial)};(data[name]??=[]).push(row);return row};ctx.updateObj_=(name,id,obj)=>Object.assign(data[name].find(x=>x.id===id),obj);ctx.deleteObj_=(name,id)=>{data[name]=data[name].filter(x=>x.id!==id)};ctx.logActivity_=()=>{};
+const api=(action,payload={})=>ctx.api({action,payload:{token:'t',...payload}});
+const save=(p,more={})=>api('savePerjanjianPppk',{data:{pegawai_id:p,nomor:'PK/01',tanggal_mulai:'2025-01-01',tanggal_akhir:'2025-12-31',...more}});
+assert.equal(save('p1',{dokumen_id:'d2'}).ok,false,'cross-employee attachment denied');assert.equal(save('p3').ok,false);assert.equal(save('p1',{tanggal_akhir:'2024-12-31'}).ok,false);assert.equal(save('p1',{tanggal_mulai:'2025-02-30'}).ok,false);assert.equal(save('p1',{nomor:''}).ok,false);
+assert.equal(save('p1',{dokumen_id:'d1'}).ok,true);const first=data.RIWAYAT_PERJANJIAN_PPPK[0].id;assert.equal(save('p1',{nomor:'PK/02',tanggal_mulai:'2026-01-01',tanggal_akhir:'2027-12-31'}).ok,true);assert.equal(save('p2').ok,true);assert.equal(data.RIWAYAT_PERJANJIAN_PPPK.length,3);assert.equal(data.PEGAWAI[0].tmt_pppk_akhir,'2024-12-31','existing employee dates are not overwritten');
+assert.equal(api('savePerjanjianPppk',{id:first,data:{pegawai_id:'p2',nomor:'x',tanggal_mulai:'2025-01-01',tanggal_akhir:'2025-12-31'}}).ok,false);assert.equal(api('deleteDokumen',{id:'d1',confirm:'HAPUS'}).ok,false);assert.equal(trashed,0,'linked archive cannot be trashed');assert.equal(api('replaceDokumen',{id:'d1',file:{data:'AA=='}}).ok,false,'linked evidence cannot be replaced');
+assert.equal(api('savePerjanjianPppk',{id:first,data:{pegawai_id:'p1',nomor:'koreksi',tanggal_mulai:'2025-01-01',tanggal_akhir:'2025-12-31',dokumen_id:'d1'}}).ok,true);assert.equal(data.RIWAYAT_PERJANJIAN_PPPK[1].nomor,'PK/02');
+const reminder=ctx.peringatanPerjanjianPppk_;
+let list=reminder(data.PEGAWAI,data.RIWAYAT_PERJANJIAN_PPPK,'2025-12-01');assert.equal(list.length,1);assert.equal(list[0].pegawai_id,'p2');assert.equal(list[0].sisa_hari,30,'latest future renewal suppresses earlier end date');
+list=reminder(data.PEGAWAI,data.RIWAYAT_PERJANJIAN_PPPK,'2026-01-01');assert.equal(list[0].sisa_hari,-1);data.PEGAWAI[1].status_pegawai='DIARSIPKAN|AKTIF';assert.equal(reminder(data.PEGAWAI,data.RIWAYAT_PERJANJIAN_PPPK,'2026-01-01').length,0);data.PEGAWAI[0].tmt_pppk_akhir='2028-01-01';assert.equal(reminder(data.PEGAWAI,data.RIWAYAT_PERJANJIAN_PPPK,'2027-12-05')[0].tanggal_akhir,'2028-01-01','existing later dates are considered');
+ctx.getSettingsObj_=()=>({KATEGORI_DOKUMEN:JSON.stringify([{kode:'07_DIKLAT_DAN_SERTIFIKAT',label:'Diklat',sub:['Lokal']}])});const cats=api('listKategori').data.kategori;assert.deepEqual(Array.from(cats[0].sub),['Lokal','Sertifikat Webinar']);
+// Old backups must be rejected instead of silently erasing newly recorded history.
+const schemas=vm.runInContext('SCHEMAS',ctx),dump={sheets:{}};for(const [name,cols] of Object.entries(schemas))dump.sheets[name]={cols:Array.from(cols),rows:[]};delete dump.sheets.RIWAYAT_PERJANJIAN_PPPK;assert.throws(()=>ctx.validateRestoreDump_(dump),/RIWAYAT_PERJANJIAN_PPPK/);
+dump.sheets.RIWAYAT_PERJANJIAN_PPPK={cols:Array.from(schemas.RIWAYAT_PERJANJIAN_PPPK),rows:[]};
+const makeRow=(name,obj)=>Array.from(schemas[name],col=>obj[col]||'');
+dump.sheets.PEGAWAI.rows=[makeRow('PEGAWAI',{id:'p1'}),makeRow('PEGAWAI',{id:'p2'})];
+dump.sheets.ARSIP_DOKUMEN.rows=[makeRow('ARSIP_DOKUMEN',{id:'d2',pegawai_id:'p2'})];
+dump.sheets.RIWAYAT_PERJANJIAN_PPPK.rows=[makeRow('RIWAYAT_PERJANJIAN_PPPK',{id:'r1',pegawai_id:'p1',dokumen_id:'d2'})];
+assert.throws(()=>ctx.validateRestoreDump_(dump),/Dokumen perjanjian PPPK/,'restore rejects cross-employee links');
+dump.sheets.RIWAYAT_PERJANJIAN_PPPK.rows[0][schemas.RIWAYAT_PERJANJIAN_PPPK.indexOf('dokumen_id')]='';assert(ctx.validateRestoreDump_(dump).includes('RIWAYAT_PERJANJIAN_PPPK'));
+const savedGetSpreadsheet=ctx.getSpreadsheet_;ctx.getSpreadsheet_=()=>({getSheetByName:()=>({getMaxColumns:()=>schemas.RIWAYAT_PERJANJIAN_PPPK.length,getRange:()=>({getValues:()=>[Array(schemas.RIWAYAT_PERJANJIAN_PPPK.length).fill('kolom lain')]})})});assert.throws(()=>ctx.getSheet_('RIWAYAT_PERJANJIAN_PPPK'),/Header RIWAYAT_PERJANJIAN_PPPK/);ctx.getSpreadsheet_=savedGetSpreadsheet;
+console.log('PPPK contract history, reminder and backup checks passed (mock services).');
