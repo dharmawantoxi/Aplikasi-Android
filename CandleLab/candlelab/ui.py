@@ -1439,7 +1439,7 @@ class CandleLabApp(tk.Tk):
             if blocked and not self.capture_blocked:
                 previous_signal = self.minute_gate.signal
                 self.minute_gate = MinuteGate(self.state.entry_seconds)
-                if self.live_strategy == online_ai.GEMINI:
+                if self.live_strategy in online_ai.DIRECT:
                     self.minute_gate.signal = previous_signal
                 self.locked_prediction = None
                 self.minute_gate.reason = f"Geser panel ke luar area {blocked}."
@@ -1692,7 +1692,7 @@ class CandleLabApp(tk.Tk):
         sequence = result.sequence
         captured = event.captured
         previous = self.minute_gate.signal
-        direct = self.live_strategy == online_ai.GEMINI
+        direct = self.live_strategy in online_ai.DIRECT
         changed = False
         if captured:
             if direct:
@@ -1783,7 +1783,7 @@ class CandleLabApp(tk.Tk):
         detail = arah or self.locked_prediction.reason
         if arah:
             detail += " • " + self.locked_prediction.reason
-        source = ('OHLC langsung • menit lokal' if self.live_strategy == online_ai.GEMINI else
+        source = ('OHLC langsung • menit lokal' if self.live_strategy in online_ai.DIRECT else
                   'posisi batang' if self.minute_gate.used_geometry else 'urutan warna')
         self._log(INFO, f"Aba-aba 1m • {datetime.fromtimestamp(captured):%H:%M:%S}"
                         f" • {detail} • {source}")
@@ -1797,15 +1797,15 @@ class CandleLabApp(tk.Tk):
                 ai_direction=self._ai_direction, online_ohlc=context, online_forming=forming))
             del self.state.positions[:-LIVE_ROUNDS_KEPT]
         if self.auto_click_enabled and arah:
-            if self.live_strategy == online_ai.GEMINI and not self.state.history_region:
-                self._click_problem('Gemini: kalibrasi Trading History sebelum klik otomatis.')
+            if self.live_strategy in online_ai.DIRECT and not self.state.history_region:
+                self._click_problem(f'{self.live_strategy}: kalibrasi Trading History sebelum klik otomatis.')
                 self._save_quietly()
                 return
             try:
                 if self._maybe_auto_click(self.locked_prediction.predicted_direction):
                     row = self.state.positions[-1]
                     if context:
-                        if self.live_strategy == online_ai.GEMINI:
+                        if self.live_strategy in online_ai.DIRECT:
                             row.online_click_time = datetime.fromtimestamp(self._last_direction_click[0]).strftime("%H:%M:%S")
                         row.click_delay_seconds = round(self._last_direction_click[0] - captured, 2)
                         self._log(INFO, f'{self.live_strategy} • jeda data-ke-klik {row.click_delay_seconds:.2f} detik.')

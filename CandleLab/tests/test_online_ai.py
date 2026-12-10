@@ -58,3 +58,17 @@ class OnlineTests(unittest.TestCase):
         for result in (1, -1, 0):
             row.broker_score = result
             self.assertFalse(wait_for_result([row], 's', True, True))
+
+    @patch('candlelab.online_ai.build_opener')
+    def test_other_providers(self, opener):
+        from candlelab.online_ai import DEEPSEEK, CLAUDE, MISTRAL, KEYS
+        for provider, host in [(DEEPSEEK, 'api.deepseek.com'), (CLAUDE, 'api.anthropic.com'), (MISTRAL, 'api.mistral.ai')]:
+            payload = ({'content':[{'type':'text','text':'HIGHER'}]} if provider == CLAUDE else
+                       {'choices':[{'message':{'content':'HIGHER'}}]})
+            opener.return_value.open.return_value = io.BytesIO(json.dumps(payload).encode())
+            with patch.dict('os.environ', {KEYS[provider]:'test'}, clear=True):
+                self.assertEqual(predict(provider, [Candle(1,2,1,2)], True, 3).predicted_direction, 1)
+            req = opener.return_value.open.call_args.args[0]
+            self.assertEqual(req.host, host)
+            self.assertEqual(req.get_header('X-api-key' if provider == CLAUDE else 'Authorization'),
+                             'test' if provider == CLAUDE else 'Bearer test')
