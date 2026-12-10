@@ -114,8 +114,10 @@ def predict(provider, bars, forming, timeout, feedback=(), capture_time=None):
             text = ''.join(p['text'] for p in data['candidates'][0]['content']['parts'] if not p.get('thought'))
         token = text.strip().upper()
         if review:
+            if token == 'TUNGGU':
+                return CloseSignal(reason='Gemini memilih TUNGGU setelah LOSS; tanpa klik.')
             if token not in ('YAKIN HIGHER', 'YAKIN LOWER'):
-                return CloseSignal(reason='Gemini: evaluasi setelah LOSS • belum ada konfirmasi yakin; tanpa klik.')
+                return CloseSignal(reason='Jawaban Gemini tidak sesuai format setelah LOSS; tanpa klik.')
             return CloseSignal(1 if token == 'YAKIN HIGHER' else -1,
                                f'Tebakan {provider} • arah dikonfirmasi setelah evaluasi LOSS.')
         direction = {'HIGHER': 1, 'LOWER': -1}[token]

@@ -83,5 +83,8 @@ class OnlineTests(unittest.TestCase):
             opener.return_value.open.return_value = io.BytesIO(json.dumps(payload).encode())
             signal = predict(GEMINI, [Candle(1,2,1,2)], True, 2, feedback)
             self.assertEqual(signal.predicted_direction, direction)
+            if direction == 0:
+                expected = "Gemini memilih TUNGGU" if reply == "TUNGGU" else "Jawaban Gemini tidak sesuai format"
+                self.assertIn(expected, signal.reason)
             prompt = json.loads(opener.return_value.open.call_args.args[0].data)['contents'][0]['parts'][0]['text']
             self.assertEqual('TUNGGU' in prompt, feedback == loss)
