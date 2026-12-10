@@ -63,7 +63,25 @@ def verified_feedback(rows, provider):
     return tuple(reversed(items))
 
 
-def predict(provider, bars, forming, timeout, feedback=(), capture_time=None):
+class GeminiWait:
+    def __init__(self):
+        self.start = None
+        self.count = 0
+
+    def record(self, answer, now):
+        if answer.signal_type == 'gemini_tunggu':
+            if self.start is None:
+                self.start = now
+            self.count += 1
+        elif answer.available:
+            self.__init__()
+
+    def summary(self, now):
+        seconds = int(max(0, now - self.start)) if self.start is not None else 0
+        return f'{self.count} keputusan TUNGGU; {seconds//60} menit {seconds%60} detik sejak TUNGGU pertama'
+
+
+def predict(provider, bars, forming, timeout, feedback=(), capture_time=None, wait_summary=None):
     if provider not in ONLINE:
         raise ValueError('Penyedia tidak dikenal')
     var = KEYS[provider]
@@ -80,6 +98,10 @@ def predict(provider, bars, forming, timeout, feedback=(), capture_time=None):
               'Data OHLC visual berurutan dari lama ke baru. Candle terakhir '
               + ('masih berjalan: ' if forming else 'sudah tertutup: ')
               + json.dumps(snapshot(bars)))
+    if review and wait_summary:
+        prompt += (f'\nStatus menunggu sesi ini: {wait_summary}. Evaluasi chart terbaru sekarang. '
+                   'Jawab segera jika bukti sudah cukup; jangan menunda hanya karena keputusan sebelumnya. '
+                   'Lama menunggu bukan bukti arah. Jika belum yakin, tetap pilih TUNGGU.')
     if provider in DIRECT:
         prompt += '\nTentukan sendiri metode untuk memilih arah.'
         if capture_time:
@@ -115,7 +137,7 @@ def predict(provider, bars, forming, timeout, feedback=(), capture_time=None):
         token = text.strip().upper()
         if review:
             if token == 'TUNGGU':
-                return CloseSignal(reason='Gemini memilih TUNGGU setelah LOSS; tanpa klik.')
+                return CloseSignal(reason='Gemini memilih TUNGGU setelah LOSS; tanpa klik.', signal_type='gemini_tunggu')
             if token not in ('YAKIN HIGHER', 'YAKIN LOWER'):
                 return CloseSignal(reason='Jawaban Gemini tidak sesuai format setelah LOSS; tanpa klik.')
             return CloseSignal(1 if token == 'YAKIN HIGHER' else -1,
