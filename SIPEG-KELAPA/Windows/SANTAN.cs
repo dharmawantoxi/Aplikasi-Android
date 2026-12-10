@@ -27,13 +27,17 @@ internal static class SantanLauncher
             if (test)
             {
                 if (!ShouldCloseLauncher(10) || ShouldCloseLauncher(0) || ShouldCloseLauncher(1)) return 1;
-                if (windowTest) return TestWindowLifecycle();
+                if (windowTest) return TestWindowLifecycle() == 0 ? RunLauncher("-SelfTestProfileWindow", true) : 1;
                 return RunLauncher("-SelfTest", true);
             }
             if (args.Length != 0) throw new ArgumentException("Argumen tidak dikenal.");
             Application.EnableVisualStyles();
             Application.SetCompatibleTextRenderingDefault(false);
-            Application.Run(CreateWindow(delegate(bool configure) { return RunLauncher(configure ? "-Configure" : "", false); }));
+            // Show the profile picker immediately, without a dashboard behind it.
+            // On cancellation or failure retain the dashboard for retry/settings.
+            try { if (ShouldCloseLauncher(RunLauncher("-ChooseProfile", false))) return 0; }
+            catch (Exception ex) { MessageBox.Show("Tidak dapat membuka pemilih profil: " + ex.Message, Title, MessageBoxButtons.OK, MessageBoxIcon.Error); }
+            Application.Run(CreateWindow(delegate(bool configure) { return RunLauncher(configure ? "-Configure" : "-ChooseProfile", false); }));
             return 0;
         }
         catch (Exception ex)

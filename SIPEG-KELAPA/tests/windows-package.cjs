@@ -36,13 +36,16 @@ assert(launcher.includes('New-DesktopShortcut $replace'),'confirmed shortcut can
 assert(launcher.includes('$env:SANTAN_EXE_PATH') && launcher.includes('$shortcut.TargetPath = $target'), 'shortcut targets EXE when launched from EXE');
 assert(launcher.includes('Get-SavedChromeProfile') && launcher.includes('Otomatis (profil terakhir Chrome)'), 'profile setting uses existing profile or Chrome last used');
 assert(launcher.includes('Tes kompatibilitas konfigurasi lama gagal.') && launcher.includes('Tes penolakan profil gagal.'), 'profile and legacy config self-tests');
+assert(launcher.includes('function Show-ProfilePicker') && launcher.includes('Tes tombol pemilih profil gagal.'), 'profile picker has Windows Forms tests');
 const exeSource=source('Windows/SANTAN.cs');
+assert(exeSource.includes('RunLauncher("-ChooseProfile", false)') && exeSource.indexOf('RunLauncher("-ChooseProfile", false)') < exeSource.indexOf('Application.Run(CreateWindow'), 'EXE shows profile picker before dashboard');
+assert(exeSource.includes('RunLauncher("-SelfTestProfileWindow", true)'), 'EXE tests embedded profile picker');
 assert(exeSource.includes('Buka Aplikasi') && exeSource.includes('Pengaturan dan Panduan'), 'single executable exposes both actions');
 assert(exeSource.includes('Guid.NewGuid()') && exeSource.includes('Directory.Delete(root, true)'), 'embedded files use temporary run-specific storage');
 assert(exeSource.includes('SANTAN_EXE_PATH') && exeSource.includes('--selftest'), 'EXE passes its own path and supports a self-test');
 assert(exeSource.includes('if (ShouldCloseLauncher(result)) form.Close()') && exeSource.includes('return exitCode == 10'), 'launcher closes only after a confirmed dispatch');
 assert(exeSource.includes('!form.IsDisposed') && exeSource.includes(' -ReportLaunch'), 'cancel or failure keeps the launcher available');
-assert(launcher.includes('Get-LaunchResult $launched ([bool]$ReportLaunch)') && launcher.includes('Open-Sipeg $url (Get-SavedChromeProfile); $launched = $true'), 'report only successful dispatch while preserving old BAT behavior');
+assert(launcher.includes('Get-LaunchResult $launched ([bool]$ReportLaunch)') && launcher.includes('Open-Sipeg $url $profile; $launched = $true'), 'report only successful dispatch while preserving old BAT behavior');
 assert(exeSource.includes('Icon.ExtractAssociatedIcon(Application.ExecutablePath)'), 'launcher window uses the application icon');
 assert(source('Windows/build-exe.ps1').includes('/win32icon:$icon'), 'EXE embeds the icon');
 const buildBat=source('Windows/build.bat'),buildPs=source('Windows/build-exe.ps1');
