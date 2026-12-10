@@ -58,14 +58,14 @@ const SCHEMAS = {
   E_KINERJA: ['id', 'pegawai_id', 'nip', 'tahun', 'periode', 'kategori', 'sub_kategori', 'nama_dokumen', 'nama_file', 'drive_file_id', 'ukuran', 'mime_type', 'status', 'keterangan', 'pengunggah', 'created_at', 'updated_at'],
   SKP: ['id', 'pegawai_id', 'nip', 'tahun', 'periode', 'jenis_dokumen', 'nama_dokumen', 'nama_file', 'drive_file_id', 'ukuran', 'mime_type', 'status', 'keterangan', 'pengunggah', 'created_at', 'updated_at'],
   PENILAIAN_KINERJA: ['id', 'pegawai_id', 'nip', 'tahun', 'periode', 'nilai_capaian', 'nilai_perilaku', 'predikat', 'keterangan', 'dokumen_file_id', 'pengunggah', 'created_at', 'updated_at'],
-  RIWAYAT_PANGKAT: ['id', 'pegawai_id', 'nip', 'jenis_karier', 'pangkat', 'golongan', 'nomor_sk', 'tanggal_sk', 'tmt', 'keterangan', 'pengunggah', 'created_at', 'updated_at'],
+  RIWAYAT_PANGKAT: ['id', 'pegawai_id', 'nip', 'jenis_karier', 'pangkat', 'golongan', 'nomor_sk', 'tanggal_sk', 'tmt', 'keterangan', 'pengunggah', 'created_at', 'updated_at', 'arsip_id'],
   MONITORING_KP: ['id', 'pegawai_id', 'nip', 'pangkat', 'golongan', 'nomor_sk', 'tanggal_sk', 'tmt_pangkat_terakhir', 'perkiraan_tmt', 'status_dokumen', 'status_proses', 'checklist', 'catatan', 'created_at', 'updated_at'],
-  RIWAYAT_KGB: ['id', 'pegawai_id', 'nip', 'gaji_pokok', 'nomor_sk', 'tanggal_sk', 'tmt_kgb', 'keterangan', 'pengunggah', 'created_at', 'updated_at', 'dokumen_id'],
+  RIWAYAT_KGB: ['id', 'pegawai_id', 'nip', 'gaji_pokok', 'nomor_sk', 'tanggal_sk', 'tmt_kgb', 'keterangan', 'pengunggah', 'created_at', 'updated_at', 'dokumen_id', 'arsip_id'],
   MONITORING_KGB: ['id', 'pegawai_id', 'nip', 'gaji_pokok', 'nomor_sk', 'tanggal_sk', 'tmt_kgb_terakhir', 'perkiraan_tmt', 'status_dokumen', 'checklist', 'catatan', 'created_at', 'updated_at'],
   KGB_PENGINGAT: ['id', 'pegawai_id', 'tmt', 'jenis', 'tanggal', 'status', 'created_at', 'updated_at'],
-  RIWAYAT_JABATAN: ['id', 'pegawai_id', 'nip', 'jenis', 'jabatan', 'unit_kerja', 'nomor_sk', 'tanggal_sk', 'tmt', 'keterangan', 'pengunggah', 'created_at', 'updated_at'],
-  RIWAYAT_PENDIDIKAN: ['id', 'pegawai_id', 'nip', 'jenjang', 'institusi', 'program_studi', 'tahun_lulus', 'nomor_ijazah', 'keterangan', 'created_at', 'updated_at'],
-  RIWAYAT_DIKLAT: ['id', 'pegawai_id', 'nip', 'jenis', 'nama_diklat', 'penyelenggara', 'nomor_sertifikat', 'tahun', 'jam_pelajaran', 'drive_file_id', 'keterangan', 'created_at', 'updated_at'],
+  RIWAYAT_JABATAN: ['id', 'pegawai_id', 'nip', 'jenis', 'jabatan', 'unit_kerja', 'nomor_sk', 'tanggal_sk', 'tmt', 'keterangan', 'pengunggah', 'created_at', 'updated_at', 'arsip_id'],
+  RIWAYAT_PENDIDIKAN: ['id', 'pegawai_id', 'nip', 'jenjang', 'institusi', 'program_studi', 'tahun_lulus', 'nomor_ijazah', 'keterangan', 'created_at', 'updated_at', 'arsip_id'],
+  RIWAYAT_DIKLAT: ['id', 'pegawai_id', 'nip', 'jenis', 'nama_diklat', 'penyelenggara', 'nomor_sertifikat', 'tahun', 'jam_pelajaran', 'drive_file_id', 'keterangan', 'created_at', 'updated_at', 'arsip_id'],
   RIWAYAT_PERJANJIAN_PPPK: ['id', 'pegawai_id', 'nip', 'nomor', 'tanggal_mulai', 'tanggal_akhir', 'dokumen_id', 'keterangan', 'created_at', 'updated_at'],
   VERIFIKASI_DOKUMEN: ['id', 'dokumen_id', 'dokumen_tipe', 'pegawai_id', 'nip', 'nama_dokumen', 'operator', 'tanggal_periksa', 'hasil', 'catatan', 'created_at', 'updated_at'],
   RIWAYAT_REVISI: ['id', 'dokumen_id', 'dokumen_tipe', 'pegawai_id', 'nip', 'aksi', 'versi_lama', 'versi_baru', 'file_lama_id', 'file_baru_id', 'keterangan', 'oleh', 'created_at', 'updated_at'],
@@ -121,11 +121,26 @@ function getSheet_(name) {
   }
   if (!sh) throw new Error('Sheet tidak ditemukan: ' + name);
   if (name === 'RIWAYAT_PERJANJIAN_PPPK' && (sh.getMaxColumns() < SCHEMAS[name].length || sh.getRange(1, 1, 1, SCHEMAS[name].length).getValues()[0].some(function(v, i) { return v !== SCHEMAS[name][i]; }))) throw new Error('Header RIWAYAT_PERJANJIAN_PPPK tidak sesuai. Cadangkan dan periksa sheet sebelum melanjutkan.');
+  if (['RIWAYAT_PANGKAT','RIWAYAT_KGB','RIWAYAT_JABATAN','RIWAYAT_PENDIDIKAN','RIWAYAT_DIKLAT'].indexOf(name) !== -1) ensureHistoryArchiveColumn_(sh, name);
   if (name === 'PEGAWAI' && (!apiRequestActive_ || !apiPegawaiSchemaChecked_)) {
     ensurePegawaiTmtColumns_(sh);
     if (apiRequestActive_) apiPegawaiSchemaChecked_ = true;
   }
   return sh;
+}
+
+// Add an optional archive link without touching custom columns or existing rows.
+function ensureHistoryArchiveColumn_(sh, name) {
+  const cols = SCHEMAS[name], column = cols.length, max = sh.getMaxColumns();
+  if (max < column - 1 || sh.getRange(1,1,1,column-1).getValues()[0].some(function(v,i) { return v !== cols[i]; })) throw new Error('Header ' + name + ' tidak sesuai. Cadangkan dan periksa sheet.');
+  if (max >= column && sh.getRange(1, column).getValue() === 'arsip_id') return;
+  if (max >= column) {
+    const header = sh.getRange(1,column).getValue(), n = sh.getLastRow()-1;
+    const data = n > 0 ? sh.getRange(2,column,n,1).getValues() : [];
+    if ((header !== '' && header !== null) || data.some(function(r) { return r[0] !== '' && r[0] !== null; })) throw new Error('Kolom arsip_id pada ' + name + ' berisi data lain. Cadangkan dan periksa sheet.');
+  } else sh.insertColumnsAfter(max, column-max);
+  sh.getRange(1,column).setValue('arsip_id').setFontWeight('bold').setBackground('#16294d').setFontColor('#ffffff');
+  sh.getRange(1,column,sh.getMaxRows(),1).setNumberFormat('@');
 }
 
 // Append only to empty columns; never overwrite custom sheet data. Calls from
@@ -930,6 +945,9 @@ const listDokumen = W_('ARSIP', function (payload) {
 const uploadDokumen = W_('ARSIP', function (payload, sess) {
   const p = findObj_('PEGAWAI', payload.pegawaiId);
   if (!p) throw new Error('Pegawai tidak ditemukan.');
+  const requestId = payload.requestId ? String(payload.requestId) : '';
+  if (requestId && !/^[a-f0-9]{32}$/.test(requestId)) throw new Error('ID unggahan tidak valid.');
+  if (requestId) { const existing = findObj_('ARSIP_DOKUMEN', 'ARSUI-' + requestId); if (existing) { if (existing.pegawai_id !== p.id || existing.kategori !== payload.kategori) throw new Error('ID unggahan sudah digunakan.'); return OK_({dokumen:existing}); } }
   const file = payload.file || {};
   if (!file.data) throw new Error('File dokumen wajib dipilih.');
   if (!payload.kategori) throw new Error('Kategori dokumen wajib dipilih.');
@@ -943,7 +961,7 @@ const uploadDokumen = W_('ARSIP', function (payload, sess) {
   const f = saveBase64ToFolder_(folder, file.nama, file.mime, file.data);
   const tahun = String(payload.tanggal_dokumen || todayStr_()).substring(0, 4);
   const row = insertObj_('ARSIP_DOKUMEN', {
-    pegawai_id: p.id, nip: p.nip, kategori: payload.kategori, sub_kategori: payload.sub_kategori || '',
+    id: requestId ? 'ARSUI-' + requestId : '', pegawai_id: p.id, nip: p.nip, kategori: payload.kategori, sub_kategori: payload.sub_kategori || '',
     nama_dokumen: payload.nama_dokumen, nomor_dokumen: payload.nomor_dokumen || '',
     tanggal_dokumen: payload.tanggal_dokumen || todayStr_(), tahun: tahun,
     nama_file: f.getName(), drive_file_id: f.getId(), ukuran: f.getSize(), mime_type: f.getMimeType(),
@@ -980,6 +998,7 @@ const replaceDokumen = W_('ARSIP', function (payload, sess) {
   if (!d) throw new Error('Dokumen tidak ditemukan.');
   if (readAll_('RIWAYAT_KGB').some(function(r) { return r.dokumen_id === d.id; })) throw new Error('SK KGB sudah menjadi sumber riwayat; jangan ganti bukti.');
   if (readAll_('RIWAYAT_PERJANJIAN_PPPK').some(function(r) { return r.dokumen_id === d.id; })) throw new Error('Dokumen terhubung ke riwayat perjanjian PPPK. Unggah perjanjian baru sebagai dokumen baru.');
+  if (Object.keys(RIWAYAT_SHEET).some(function(t) { return readAll_(RIWAYAT_SHEET[t]).some(function(r) { return r.arsip_id === d.id; }); })) throw new Error('Dokumen terhubung ke riwayat. Lepaskan hubungan dokumen pada riwayat terlebih dahulu.');
   const p = findObj_('PEGAWAI', d.pegawai_id);
   const file = payload.file || {};
   if (!file.data) throw new Error('File pengganti wajib dipilih.');
@@ -1003,6 +1022,7 @@ const deleteDokumen = W_('ARSIP', function (payload, sess) {
   if (String(payload.confirm) !== 'HAPUS') throw new Error('Konfirmasi penghapusan tidak valid.');
   if (readAll_('RIWAYAT_KGB').some(function(r) { return r.dokumen_id === d.id; })) throw new Error('SK KGB menjadi sumber riwayat dan tidak dapat dihapus.');
   if (readAll_('RIWAYAT_PERJANJIAN_PPPK').some(function(r) { return r.dokumen_id === d.id; })) throw new Error('Dokumen terhubung ke riwayat perjanjian PPPK. Lepaskan hubungannya terlebih dahulu.');
+  if (Object.keys(RIWAYAT_SHEET).some(function(t) { return readAll_(RIWAYAT_SHEET[t]).some(function(r) { return r.arsip_id === d.id; }); })) throw new Error('Dokumen terhubung ke riwayat. Lepaskan hubungan dokumen pada riwayat terlebih dahulu.');
   if (d.drive_file_id) DriveApp.getFileById(d.drive_file_id).setTrashed(true);
   deleteObj_('ARSIP_DOKUMEN', d.id);
   logActivity_(sess, 'HAPUS_DOKUMEN', 'ARSIP', 'Hapus dokumen "' + d.nama_dokumen + '" (' + d.nip + ')');
@@ -1310,17 +1330,23 @@ const saveRiwayat = W_('PEGAWAI', function (payload, sess) {
   const sheetName = RIWAYAT_SHEET[payload.tipe];
   if (!sheetName) throw new Error('Tipe riwayat tidak dikenal.');
   const p = findObj_('PEGAWAI', payload.data.pegawai_id);
-  if (!p) throw new Error('Pegawai tidak ditemukan.');
+  if (!p || isPegawaiArchived_(p)) throw new Error('Pegawai tidak ditemukan atau sedang diarsipkan.');
+  const requestId = payload.requestId ? String(payload.requestId) : '';
+  if (requestId && !/^[a-f0-9]{32}$/.test(requestId)) throw new Error('ID riwayat tidak valid.');
+  if (!payload.id && requestId && findObj_(sheetName, 'RHI-' + requestId)) payload.id = 'RHI-' + requestId;
+  const suppliedLink = Object.prototype.hasOwnProperty.call(payload.data, 'arsip_id');
+  if (suppliedLink && payload.data.arsip_id) { requireModule_(sess, 'ARSIP'); const doc = findObj_('ARSIP_DOKUMEN', payload.data.arsip_id); if (!doc || doc.pegawai_id !== p.id) throw new Error('Dokumen arsip tidak sesuai pegawai.'); }
   const cols = SCHEMAS[sheetName];
   const clean = {};
   cols.forEach(function (c) { clean[c] = payload.data[c] !== undefined ? payload.data[c] : ''; });
   delete clean.id; delete clean.created_at; delete clean.updated_at;
   clean.pegawai_id = p.id; clean.nip = p.nip;
   delete clean.dokumen_id;
+  if (!suppliedLink) delete clean.arsip_id;
   if (payload.id) { const original = findObj_(sheetName, payload.id); if (!original || original.pegawai_id !== p.id) throw new Error('Riwayat tidak sesuai pegawai.'); if (original.dokumen_id) throw new Error('Riwayat yang bersumber dari SK terverifikasi tidak dapat diedit.'); }
   let saved;
   if (payload.id) { saved = updateObj_(sheetName, payload.id, clean); logActivity_(sess, 'EDIT_RIWAYAT_' + payload.tipe, sheetName, 'Edit riwayat ' + payload.tipe + ' (' + p.nip + ')'); }
-  else { saved = insertObj_(sheetName, clean, payload.tipe === 'PANGKAT' ? 'RPK' : payload.tipe === 'KGB' ? 'RKG' : payload.tipe === 'JABATAN' ? 'RJB' : payload.tipe === 'PENDIDIKAN' ? 'RPD' : 'RDK'); logActivity_(sess, 'TAMBAH_RIWAYAT_' + payload.tipe, sheetName, 'Tambah riwayat ' + payload.tipe + ' (' + p.nip + ')'); }
+  else { if (requestId) clean.id = 'RHI-' + requestId; saved = insertObj_(sheetName, clean, payload.tipe === 'PANGKAT' ? 'RPK' : payload.tipe === 'KGB' ? 'RKG' : payload.tipe === 'JABATAN' ? 'RJB' : payload.tipe === 'PENDIDIKAN' ? 'RPD' : 'RDK'); logActivity_(sess, 'TAMBAH_RIWAYAT_' + payload.tipe, sheetName, 'Tambah riwayat ' + payload.tipe + ' (' + p.nip + ')'); }
   sinkronSetelahRiwayat_(payload.tipe, p.id, sess);
   return OK_({ row: saved });
 });
@@ -2057,6 +2083,7 @@ const listLog = W_('LOG', function (payload, sess) {
 function createBackupInternal_(sess) {
   getSheet_('PEGAWAI'); // Ensure the appended columns exist before snapshotting.
   getSheet_('RIWAYAT_PERJANJIAN_PPPK'); // Validate before copying or snapshotting.
+  Object.keys(RIWAYAT_SHEET).forEach(function(t) { getSheet_(RIWAYAT_SHEET[t]); });
   const ss = getSpreadsheet_();
   const stamp = Utilities.formatDate(new Date(), APP_CONFIG.TZ, 'yyyyMMdd_HHmmss');
   const folder = getBackupFolder_();
@@ -2149,6 +2176,10 @@ function validateRestoreDump_(dump) {
       });
     });
   });
+  Object.keys(RIWAYAT_SHEET).forEach(function(t) {
+    const name = RIWAYAT_SHEET[t], cols = SCHEMAS[name];
+    dump.sheets[name].rows.forEach(function(row) { const id = String(row[cols.indexOf('arsip_id')] || ''), owner = String(row[cols.indexOf('pegawai_id')] || ''); if (id && documents[id] !== owner) throw new Error('Dokumen riwayat tidak sesuai pegawai: ' + name); });
+  });
   dump.sheets.RIWAYAT_PERJANJIAN_PPPK.rows.forEach(function(row) {
     const cols = SCHEMAS.RIWAYAT_PERJANJIAN_PPPK, id = String(row[cols.indexOf('dokumen_id')] || ''), owner = String(row[cols.indexOf('pegawai_id')] || '');
     if (id && documents[id] !== owner) throw new Error('Dokumen perjanjian PPPK tidak sesuai pegawai.');
@@ -2168,6 +2199,7 @@ const restoreBackup = W_('!SUPER_ADMIN', function(payload, sess) {
   const names = validateRestoreDump_(dump);
   getSheet_('PEGAWAI');
   getSheet_('RIWAYAT_PERJANJIAN_PPPK');
+  Object.keys(RIWAYAT_SHEET).forEach(function(t) { getSheet_(RIWAYAT_SHEET[t]); });
   const ss = getSpreadsheet_(), before = {};
   names.forEach(function(name) {
     const sh = ss.getSheetByName(name);
