@@ -9,7 +9,7 @@ from .broker_timer import timer_engine, _command
 
 from .positions import Position
 
-from PIL import ImageChops
+from PIL import ImageChops, ImageOps, Image
 
 
 @dataclass(frozen=True)
@@ -55,13 +55,31 @@ def _color(rgb):
     return 0
 
 
+def _amount_image(crop):
+    # Tema putih: rentangkan kontras teks abu-abu tanpa memotong tanda mata uang/minus.
+    gray = crop.convert('L')
+    lo, hi = gray.getextrema()
+    if hi - lo < 12:
+        return None
+    gray = ImageOps.autocontrast(gray)
+    box = gray.point(lambda v: 255 if v < 245 else 0).getbbox()
+    if box is None:
+        return None
+    gray = gray.crop(box)
+    if gray.width < 3 or gray.height < 4:
+        return None
+    return ImageOps.expand(gray.resize((gray.width*3, gray.height*3), Image.Resampling.LANCZOS),
+                           border=10, fill='white')
+
+
 def amount_text(crop):
     """OCR satu bidang nominal utuh, tanpa membuang tanda +/- atau teks lain."""
     exe = timer_engine()
-    if not exe or crop.convert('L').getextrema()[0] > 210:
+    image = _amount_image(crop)
+    if not exe or image is None:
         return ''
     buf = io.BytesIO()
-    crop.resize((crop.width*3, crop.height*3)).save(buf, 'PNG')
+    image.save(buf, 'PNG')
     try:
         proc = subprocess.run([*_command(exe), '--psm', '7'], input=buf.getvalue(),
                               capture_output=True, timeout=1,
@@ -79,11 +97,14 @@ def neutral_draw(row):
     if re.fullmatch(r'(?:\$|Rp)0(?:[.,]0+)?', result, re.I):
         return True
     # Nominal positif netral hanya seri jika sama dengan modal pada baris itu.
-    stake = amount_text(row.crop((w//2, h//5, w, h//2))).replace(' ', '')
+    header = row.crop((w//2, h//5, w, h//2))
+    # Panah berwarna bukan bagian nominal modal dan dapat terbaca sebagai huruf.
+    header.putdata([(255, 255, 255) if _color(rgb) else rgb for rgb in header.getdata()])
+    stake = amount_text(header).replace(' ', '')
     return result.casefold() == stake.casefold()
 
 
-def read_row(row):
+def read_row(row, diagnostic=None):
     w, h = row.size
     def marks(top, bottom):
         return [(x, y, c) for y in range(top, bottom) for x in range(w//2, w)
@@ -91,7 +112,12 @@ def read_row(row):
     arrow = marks(h//5, h//2)
     pnl = marks(h//2, h*9//10)
     if len(arrow) >= 5 and not pnl and len({c for _, _, c in arrow}) == 1:
-        return (arrow[0][2], 0) if neutral_draw(row) else None
+        if neutral_draw(row):
+            return arrow[0][2], 0
+        if diagnostic is not None:
+            diagnostic.append('panah terbaca; OCR hasil netral belum memastikan nol atau modal kembali'
+                              if timer_engine() else 'panah terbaca; mesin OCR nominal DRAW tidak tersedia')
+        return None
     if len(arrow) < 5 or len(pnl) < 12:
         return None
     directions, colors = {c for _, _, c in arrow}, {c for _, _, c in pnl}
@@ -130,7 +156,8 @@ class HistoryReader:
         if self.top is not None and not _same(self.top, current) and _same(self.top, old):
             earlier = self.unmatched
             self.unmatched = None
-            candidate = read_row(first)
+            diagnostic = []
+            candidate = read_row(first, diagnostic)
             key = current.tobytes()
             if self.shift_key != key:
                 self.shift_key = key
@@ -139,7 +166,7 @@ class HistoryReader:
             # Jam dapat tampil sebelum nominal selesai digambar oleh broker.
             # Jangan konsumsi pergeseran atau majukan waktu pencocokan klik.
             if candidate is None:
-                self.reason = 'baris bergeser, panah atau tanda nominal belum terbaca'
+                self.reason = diagnostic[0] if diagnostic else 'baris bergeser, panah atau tanda nominal belum terbaca'
                 self.candidate = None
                 return None
             key = key, candidate
