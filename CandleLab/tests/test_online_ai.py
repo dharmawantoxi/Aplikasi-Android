@@ -11,7 +11,7 @@ class OnlineTests(unittest.TestCase):
     @patch('candlelab.online_ai.build_opener')
     def test_formats_and_rejection(self, opener):
         for provider, payload, expected in [(GPT, {'choices':[{'message':{'content':'HIGHER'}}]}, 1),
-                (GEMINI, {'candidates':[{'content':{'parts':[{'text':'LOWER'}]}}]}, -1), (GPT, {}, 0)]:
+                (GEMINI, {'candidates':[{'content':{'parts':[{'text':'YAKIN LOWER'}]}}]}, -1), (GPT, {}, 0)]:
             opener.return_value.open.return_value = io.BytesIO(json.dumps(payload).encode())
             self.assertEqual(predict(provider, [Candle(1,2,1,2)], True, 2, ("LOWER: SALAH (LOSS)",), "12:01:03").predicted_direction, expected)
             if provider == GEMINI:
@@ -72,3 +72,16 @@ class OnlineTests(unittest.TestCase):
             self.assertEqual(req.host, host)
             self.assertEqual(req.get_header('X-api-key' if provider == CLAUDE else 'Authorization'),
                              'test' if provider == CLAUDE else 'Bearer test')
+
+    @patch.dict('os.environ', {'GEMINI_API_KEY':'test'})
+    @patch('candlelab.online_ai.build_opener')
+    def test_post_loss_requires_explicit_confirmation(self, opener):
+        loss = ('HIGHER: SALAH (LOSS)',)
+        for feedback, reply, direction in [(loss, 'TUNGGU', 0), (loss, 'HIGHER', 0),
+                (loss, 'YAKIN HIGHER', 1), (loss + ('LOWER: BENAR (WIN)',), 'LOWER', -1)]:
+            payload = {'candidates':[{'content':{'parts':[{'text':reply}]}}]}
+            opener.return_value.open.return_value = io.BytesIO(json.dumps(payload).encode())
+            signal = predict(GEMINI, [Candle(1,2,1,2)], True, 2, feedback)
+            self.assertEqual(signal.predicted_direction, direction)
+            prompt = json.loads(opener.return_value.open.call_args.args[0].data)['contents'][0]['parts'][0]['text']
+            self.assertEqual('TUNGGU' in prompt, feedback == loss)
