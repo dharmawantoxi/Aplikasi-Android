@@ -25,7 +25,7 @@ const dom=new JSDOM(html,{runScripts:'dangerously',url:'https://example.invalid/
   setTimeout(()=>ok({ok:true,data}),0);
  }});w.google={script:{run:bridge()}};
 }});
-const w=dom.window,d=w.document;w.fileData=async()=>({nama:'ijazah.pdf',mime:'application/pdf',data:'JVBERg=='});
+const w=dom.window,d=w.document;w.documentFileData=async()=>({nama:'ijazah.pdf',mime:'application/pdf',data:'JVBERg=='});
 function click(sel){const el=d.querySelector(sel);assert(el,sel);el.click()}
 (async()=>{
  d.querySelector('[name=username]').value='u';d.querySelector('[name=password]').value='p';d.querySelector('#loginForm').dispatchEvent(new w.Event('submit',{bubbles:true,cancelable:true}));await wait();click('[data-page=pegawai]');await wait();click('[data-action=profile]');await wait();
