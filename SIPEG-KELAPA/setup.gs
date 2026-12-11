@@ -32,6 +32,8 @@ function runSetup_() {
   PropertiesService.getScriptProperties().setProperty('SPREADSHEET_ID', ss.getId());
   // Refuse conflicting custom data before adding the new PPPK columns.
   getSheet_('PEGAWAI');
+  const existingUsers = ss.getSheetByName('USERS');
+  if (existingUsers && existingUsers.getLastRow() > 0) getSheet_('USERS'); // Refuse a conflicting account-link column before writing headers.
   Object.keys(SCHEMAS).forEach(function (name) {
     let sh = ss.getSheetByName(name);
     if (!sh) sh = ss.insertSheet(name);

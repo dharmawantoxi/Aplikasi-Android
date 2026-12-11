@@ -47,8 +47,7 @@ ctx.requireSession_=()=>({userId:'u1',username:'operator',role:'OPERATOR',permis
 let list=ctx.api({action:'listPegawai',payload:{}});assert.equal(list.ok,true,list.error);
 assert.equal(list.data.rows[0].foto_thumb_id,'private-thumb');assert.equal(list.data.rows[0].total_foto,1);assert.equal(list.data.rows[0].total_dokumen,1);
 assert.equal(ctx.api({action:'listFoto',payload:{pegawaiId:'p1'}}).ok,true,'operator can list photos with no module flags');
-let visible=ctx.api({action:'listUsers',payload:{}});assert.equal(visible.ok,true,visible.error);
-assert.deepEqual(Array.from(visible.data.rows,u=>u.id),['u1','u2']);assert(!JSON.stringify(visible).includes('secret-admin'));
+let visible=ctx.api({action:'listUsers',payload:{}});assert.equal(visible.ok,false,'account listing restricted to super admin');
 const protectedBefore=JSON.stringify(users.find(u=>u.id==='admin-secret-id'));
 const edit=(id,role='OPERATOR')=>({id,data:{username:'changed',nama_lengkap:'Contoh',role,status:'AKTIF',password:'changedpass',permissions:[]}});
 for(const [action,payload] of [['saveUser',edit('admin-secret-id')],['toggleUserStatus',{id:'admin-secret-id'}],['resetUserPassword',{id:'admin-secret-id',password:'changedpass'}]]){
@@ -56,8 +55,8 @@ for(const [action,payload] of [['saveUser',edit('admin-secret-id')],['toggleUser
 }
 assert.equal(ctx.api({action:'saveUser',payload:edit('u1','SUPER_ADMIN')}).ok,false,'operator cannot elevate own role');
 assert.equal(ctx.api({action:'saveUser',payload:edit('', 'SUPER_ADMIN')}).ok,false,'operator cannot create privileged account');
-let result=ctx.api({action:'resetUserPassword',payload:{id:'u2',password:'newpass'}});assert.equal(result.ok,true,result.error);
-assert.equal(users.find(u=>u.id==='u2').password_hash,'hash:newpass','operator can manage another operator');
+let result=ctx.api({action:'resetUserPassword',payload:{id:'u2',password:'newpass'}});assert.equal(result.ok,false,'operator cannot manage other accounts');
+assert.equal(users.find(u=>u.id==='u2').password_hash,'hash:oldpass');
 for(const action of ['createBackup','listBackup','restoreBackup'])assert.equal(ctx.api({action,payload:{}}).ok,false,'backup operations remain privileged');
 let log=ctx.api({action:'listLog',payload:{}});assert.equal(log.ok,true,log.error);assert(!JSON.stringify(log).includes('secret-admin'));assert(!JSON.stringify(log).includes('admin-secret-id'));
 // Audit records are anonymised for operator views and left intact for admins.

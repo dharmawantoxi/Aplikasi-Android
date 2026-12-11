@@ -1,0 +1,8 @@
+// Account association migration must never overwrite custom sheet data.
+const assert=require('node:assert/strict'),fs=require('node:fs'),vm=require('node:vm');
+const ctx=vm.createContext({});vm.runInContext(fs.readFileSync('SIPEG-KELAPA/Code.gs','utf8'),ctx);
+const cols=Array.from(vm.runInContext('SCHEMAS.USERS',ctx)),old=cols.length-1;
+function sheet(max=old){let maxCol=max,writes=0;const cells=new Map();cols.slice(0,old).forEach((v,i)=>cells.set(`1,${i+1}`,v));cells.set('2,1','existing-account');return {cells,writes:()=>writes,getMaxColumns:()=>maxCol,getLastRow:()=>3,getMaxRows:()=>100,insertColumnsAfter:(from,n)=>{assert.equal(from,maxCol);maxCol+=n},getRange:(row,col,rows=1,width=1)=>({getValue:()=>cells.get(`${row},${col}`)??'',getValues:()=>Array.from({length:rows},(_,i)=>Array.from({length:width},(_,j)=>cells.get(`${row+i},${col+j}`)??'')),setValue(v){cells.set(`${row},${col}`,v);writes++;return this},setFontWeight(){return this},setBackground(){return this},setFontColor(){return this},setNumberFormat(){return this}})}}
+const s=sheet();ctx.ensureUserEmployeeColumn_(s);assert.equal(s.getMaxColumns(),cols.length);assert.equal(s.cells.get(`1,${cols.length}`),'pegawai_id');assert.equal(s.cells.get('2,1'),'existing-account');ctx.ensureUserEmployeeColumn_(s);assert.equal(s.writes(),1,'idempotent');
+for(const mode of ['value','header','prior']){const f=sheet(cols.length);if(mode==='value')f.cells.set(`3,${cols.length}`,'custom');if(mode==='header')f.cells.set(`1,${cols.length}`,'custom');if(mode==='prior')f.cells.set('1,1','wrong');assert.throws(()=>ctx.ensureUserEmployeeColumn_(f),/berisi data lain|Header/);assert.equal(f.writes(),0)}
+console.log('Account association migration checks passed (mock Sheets).');
