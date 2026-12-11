@@ -45,7 +45,7 @@ const reject=[
  ['savePenilaian',{id:'PENILAIAN_KINERJA2',data:{pegawai_id:'p1',tahun:'2026'}}],['savePerjanjianPppk',{id:'RIWAYAT_PERJANJIAN_PPPK2',data:{pegawai_id:'p1'}}],
  ['saveRiwayat',{tipe:'PENDIDIKAN',data:{pegawai_id:'p1',arsip_id:'ARSIP_DOKUMEN2'}}],
  ['savePerjanjianPppk',{data:{pegawai_id:'p1',dokumen_id:'ARSIP_DOKUMEN2'}}],
- ...['setPegawaiStatus','archivePegawai','restorePegawai','saveKategori','verifyDokumen','approveDokumen','jalankanAlarm','tandaiNotifikasi','tandaiSemuaNotifikasi','saveUser','toggleUserStatus','resetUserPassword','listUsers','createBackup','listBackup','restoreBackup'].map(a=>[a,{id:'p2',confirm:'HAPUS',data:{role:'SUPER_ADMIN'}}])
+ ...['setPegawaiStatus','archivePegawai','restorePegawai','saveKategori','verifyDokumen','approveDokumen','tandaiNotifikasi','saveUser','toggleUserStatus','resetUserPassword','listUsers','createBackup','listBackup','restoreBackup'].map(a=>[a,{id:'p2',confirm:'HAPUS',data:{role:'SUPER_ADMIN'}}])
 ];
 sideEffects=[];for(const [action,payload] of reject){const result=api(action,payload);assert.equal(result.ok,false,`${action} must reject cross-person/admin action`)}
 assert.equal(otherSnapshot(),before,'hostile actions cannot mutate colleague records');assert.deepEqual(sideEffects,[],'hostile actions have no side effects');
@@ -54,12 +54,37 @@ assert.equal(data.PENILAIAN_KINERJA[0].tahun,'2027');
 assert.equal(api('saveRiwayat',{tipe:'PENDIDIKAN',id:'RIWAYAT_PENDIDIKAN1',data:{pegawai_id:'p1',institusi:'Kampus',arsip_id:'ARSIP_DOKUMEN1'}}).ok,true,'own history may reference own archive');
 assert.equal(data.RIWAYAT_PENDIDIKAN[0].institusi,'Kampus');
 const biodata=api('savePegawai',{id:'p1',data:{nama_lengkap:'Nama Baru',status_pegawai:'NONAKTIF'}});assert.equal(biodata.ok,true,biodata.error);
-assert.equal(data.PEGAWAI[0].nama_lengkap,'Nama Baru');assert.equal(data.PEGAWAI[0].status_pegawai,'AKTIF','employee cannot change account status through biodata');
+assert.equal(data.PEGAWAI[0].nama_lengkap,'Nama Baru');assert.equal(data.PEGAWAI[0].status_pegawai,'NONAKTIF','employee may change own status');
+assert.equal(api('savePegawai',{id:'p1',data:{status_pegawai:'DIARSIPKAN|AKTIF'}}).ok,false,'archive requires explicit confirmation');
+assert.equal(api('setPegawaiStatus',{id:'p1',status:'AKTIF'}).ok,true);
 context.kategoriFolder_=()=>({});context.saveBase64ToFolder_=()=>({getName:()=> 'doc.pdf',getId:()=> 'newfile',getSize:()=>1,getMimeType:()=> 'application/pdf'});
 let uploaded=api('uploadDokumen',{pegawaiId:'p1',kategori:'01_IDENTITAS',nama_dokumen:'KTP',file:{nama:'doc.pdf',mime:'application/pdf',data:'YQ=='}});assert.equal(uploaded.ok,true,uploaded.error);assert.equal(uploaded.data.dokumen.pegawai_id,'p1');
 assert.equal(api('deleteDokumen',{id:uploaded.data.dokumen.id,confirm:'HAPUS'}).ok,true,'employee can delete own unlinked document');
 data.PEGAWAI[0].jenis_kepegawaian='PPPK Penuh Waktu';
 let contract=api('savePerjanjianPppk',{data:{pegawai_id:'p1',nomor:'N',tanggal_mulai:'2026-01-01',tanggal_akhir:'2026-12-31',dokumen_id:'ARSIP_DOKUMEN1'}});assert.equal(contract.ok,true,contract.error);data.PEGAWAI[0].jenis_kepegawaian='PNS';
+// Notifications and manual alarm operations are scoped to the employee.
+data.NOTIFIKASI=[{id:'n1',pegawai_id:'p1',status:'BARU',target_role:'OPERATOR'},{id:'n2',pegawai_id:'p2',status:'BARU',target_role:'OPERATOR'},{id:'n3',pegawai_id:'',status:'BARU',target_role:'OPERATOR'}];
+assert.equal(api('listNotifikasi').ok,true);assert.equal(api('tandaiNotifikasi',{id:'n2'}).ok,false);assert.equal(api('tandaiNotifikasi',{id:'n3'}).ok,false);
+assert.equal(api('setPegawaiStatus',{id:'p2',status:'NONAKTIF'}).ok,false);assert.equal(api('archivePegawai',{id:'p2',confirm:'ARSIPKAN'}).ok,false);
+assert.equal(api('tandaiNotifikasi',{id:'n1'}).ok,true);data.NOTIFIKASI[0].status='BARU';
+assert.equal(api('tandaiSemuaNotifikasi').ok,true);assert.equal(data.NOTIFIKASI[0].status,'DIBACA');assert.equal(data.NOTIFIKASI[1].status,'BARU');assert.equal(data.NOTIFIKASI[2].status,'BARU');
+const actualAlarm=context.runAlarmCheckInternal_,alarms=[];let settingsWrites=[];
+context.namaPegawaiMap_=()=>({p1:{nama:'Satu'},p2:{nama:'Dua'}});context.getSettingsObj_=()=>({});context.buatAlarm_=(type,p)=>{alarms.push(p.pegawai_id);return true};context.fmtDateObj_=()=> '2025-12-01';context.monthsBetween_=()=>null;context.saveSetting_=(k,v)=>settingsWrites.push(k);
+assert.equal(api('jalankanAlarm').ok,true);assert(alarms.length>0);assert(alarms.every(id=>id==='p1'),'manual alarm must never generate another employee notification');assert(!settingsWrites.includes('LAST_ALARM_RUN'),'personal check must not change global last run');
+alarms.length=0;settingsWrites=[];assert.equal(api('jalankanAlarm',{},'operator').ok,true);assert(alarms.includes('p2'),'operator still checks all employees');assert(settingsWrites.includes('LAST_ALARM_RUN'));
+context.runAlarmCheckInternal_=actualAlarm;
+// Shared category definitions cannot be modified when another employee uses them.
+const baseCats=[{kode:'A',label:'Bersama',sub:['Satu']},{kode:'B',label:'Milik sendiri',sub:[]}];
+context.getSettingsObj_=()=>({KATEGORI_DOKUMEN:JSON.stringify(baseCats)});context.saveSetting_=(k,v)=>settingsWrites.push(JSON.parse(v));
+data.ARSIP_DOKUMEN[0].kategori='B';data.ARSIP_DOKUMEN[1].kategori='A';
+assert.equal(api('saveKategori',{kategori:[{kode:'A',label:'Diubah',sub:['Satu']},baseCats[1]]}).ok,false);
+assert.equal(api('saveKategori',{kategori:[{...baseCats[0],sub:['Lain']},baseCats[1]]}).ok,false);
+assert.equal(api('saveKategori',{kategori:[baseCats[1]]}).ok,false);
+assert.equal(api('saveKategori',{kategori:[baseCats[0],baseCats[1],{kode:'C',label:'Baru',sub:[]}]}).ok,true);
+assert.equal(settingsWrites.at(-1).length,3);context.getSettingsObj_=()=>({});
+// Self-archival remains reversible, preserves all linked records, and denies the old session.
+const allBeforeArchive=JSON.stringify(data.ARSIP_DOKUMEN);assert.equal(api('archivePegawai',{id:'p1',confirm:'ARSIPKAN'}).ok,true);assert.equal(JSON.stringify(data.ARSIP_DOKUMEN),allBeforeArchive);
+assert.equal(api('listPegawai').ok,false);assert.equal(api('restorePegawai',{id:'p1',confirm:'PULIHKAN'},'admin').ok,true);assert.equal(api('listPegawai').ok,true);
 // Shared legacy Drive IDs must not allow destructive side effects across records.
 data.ARSIP_DOKUMEN[0].drive_file_id=data.ARSIP_DOKUMEN[1].drive_file_id;
 sideEffects=[];assert.equal(api('deleteDokumen',{id:'ARSIP_DOKUMEN1',confirm:'HAPUS'}).ok,false);assert.deepEqual(sideEffects,[]);
