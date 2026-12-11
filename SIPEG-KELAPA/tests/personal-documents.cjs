@@ -18,7 +18,7 @@ function makeApp(perms,role='OPERATOR',extraCategories=[]){
  }});
  const w=dom.window,d=w.document;
  const readFile=w.fileData;
- w.fileData=async()=>({nama:'contoh.pdf',mime:'application/pdf',data:'JVBERg=='});
+ w.documentFileData=async()=>({nama:'contoh.pdf',mime:'application/pdf',data:'JVBERg=='});
  function click(sel){let el=d.querySelector(sel);assert(el,sel);el.click()}
  async function login(){d.querySelector('[name=username]').value='u';d.querySelector('[name=password]').value='x';d.querySelector('#loginForm').dispatchEvent(new w.Event('submit',{bubbles:true,cancelable:true}));await wait();click('[data-page=pegawai]');await wait();click('[data-action=profile]');await wait();}
  function submit(){const f=d.querySelector('#form');f.dispatchEvent(new w.SubmitEvent('submit',{bubbles:true,cancelable:true,submitter:f.querySelector('button:not([type])')}));}
