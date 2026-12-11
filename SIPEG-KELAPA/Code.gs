@@ -331,7 +331,7 @@ function requireModule_(sess, mod) {
     return;
   }
   if (sess.role === 'SUPER_ADMIN' || sess.role === 'OPERATOR') return;
-  if (sess.role === 'PEGAWAI' && ['PEGAWAI','FOTO','ARSIP','E_KINERJA','SKP','MONITORING_KP','MONITORING_KGB','LAPORAN','LOG'].indexOf(mod) !== -1) return;
+  if (sess.role === 'PEGAWAI' && ['DASHBOARD','PEGAWAI','FOTO','ARSIP','E_KINERJA','SKP','MONITORING_KP','MONITORING_KGB','NOTIFIKASI','LAPORAN','LOG'].indexOf(mod) !== -1) return;
   throw new Error('Akses ditolak.');
 }
 
@@ -339,8 +339,17 @@ function requireModule_(sess, mod) {
 // wrapped handlers have no action and therefore cannot bypass the allowlist.
 let apiAction_ = '';
 function authorizeEmployeeAction_(action, payload, sess) {
-  if (action === 'completeEmployeeProfile') return;
-  const reads = ['listPegawai','listPegawaiOptions','getPegawaiDetail','listFoto','listDokumen','listEkinerja','listSkp','listRiwayat','listMonitoringKP','listMonitoringKGB','getLaporan','listLog'];
+  if (['completeEmployeeProfile','tandaiSemuaNotifikasi','jalankanAlarm','saveKategori'].indexOf(action) !== -1) return;
+  if (action === 'tandaiNotifikasi') {
+    const n = payload.id && findObj_('NOTIFIKASI', payload.id);
+    if (!n || n.pegawai_id !== sess.pegawai_id) throw new Error('Hanya dapat menandai notifikasi milik sendiri.');
+    return;
+  }
+  if (['setPegawaiStatus','archivePegawai'].indexOf(action) !== -1) {
+    if (payload.id !== sess.pegawai_id) throw new Error('Hanya dapat mengubah data milik sendiri.');
+    return;
+  }
+  const reads = ['listPegawai','listPegawaiOptions','getPegawaiDetail','listFoto','listDokumen','listEkinerja','listSkp','listRiwayat','listMonitoringKP','listMonitoringKGB','getLaporan','listLog','getDashboard','listNotifikasi'];
   if (reads.indexOf(action) !== -1) return;
   const own = sess.pegawai_id;
   // Only the pre-write authorization check shares these reads. Nothing is
@@ -808,7 +817,8 @@ const getPegawaiDetail = W_('PEGAWAI', function (payload, sess) {
 const savePegawai = W_('PEGAWAI', function (payload, sess) {
   let data = Object.assign({}, payload.data || {});
   const old = payload.id ? findObj_('PEGAWAI', payload.id) : null;
-  if (sess.role === 'PEGAWAI' && old) { data = Object.assign({},old,data); data.status_pegawai = old.status_pegawai; }
+  if (sess.role === 'PEGAWAI' && old) data = Object.assign({},old,data);
+  if (sess.role === 'PEGAWAI' && old && data.status_pegawai !== old.status_pegawai && ['AKTIF','NONAKTIF'].indexOf(data.status_pegawai) === -1) throw new Error('Status pegawai tidak valid.');
   if (payload.id && !old) throw new Error('Pegawai tidak ditemukan.');
   if (old && isPegawaiArchived_(old)) throw new Error('Pulihkan pegawai sebelum mengedit.');
   // Older clients do not send the new fields. Preserve them and validate the
@@ -1060,6 +1070,18 @@ const saveKategori = W_('ARSIP', function(payload, sess) {
     if (typeof c.label !== 'string' || !c.label.trim() || c.label.length > 100 || !Array.isArray(c.sub) || c.sub.length > 100 || c.sub.some(function(x) { return typeof x !== 'string' || !x.trim() || x.length > 100; })) throw new Error('Label atau subkategori tidak valid.');
     seen[c.kode] = true;
   });
+  if (sess.role === 'PEGAWAI') {
+    const existing = safeJson_(getSettingsObj_().KATEGORI_DOKUMEN, DEFAULT_KATEGORI);
+    existing.forEach(function(c) { if (c.kode === '07_DIKLAT_DAN_SERTIFIKAT' && Array.isArray(c.sub) && c.sub.indexOf('Sertifikat Webinar') === -1) c.sub.push('Sertifikat Webinar'); });
+    const otherCodes = Object.create(null);
+    readAll_('ARSIP_DOKUMEN').forEach(function(d) { if (d.pegawai_id !== sess.pegawai_id && d.kategori) otherCodes[d.kategori] = true; });
+    list.forEach(function(c) { if (otherCodes[c.kode] && !existing.some(function(old) { return old.kode === c.kode; })) throw new Error('Kode kategori digunakan pegawai lain.'); });
+    existing.forEach(function(old) {
+      if (!otherCodes[old.kode]) return;
+      const next = list.find(function(c) { return c.kode === old.kode; });
+      if (!next || next.label !== old.label || JSON.stringify(next.sub) !== JSON.stringify(old.sub)) throw new Error('Kategori yang digunakan pegawai lain tidak dapat diubah.');
+    });
+  }
   if (readAll_('ARSIP_DOKUMEN').some(function(d) { return d.kategori && !seen[d.kategori]; })) throw new Error('Kategori yang masih dipakai arsip tidak dapat dihapus.');
   saveSetting_('KATEGORI_DOKUMEN', JSON.stringify(list));
   logActivity_(sess, 'SIMPAN_KATEGORI', 'PENGATURAN', 'Memperbarui kategori arsip');
@@ -1801,7 +1823,7 @@ const tandaiNotifikasi = W_('NOTIFIKASI', function (payload, sess) {
 });
 
 const tandaiSemuaNotifikasi = W_('NOTIFIKASI', function (payload, sess) {
-  readAll_('NOTIFIKASI').filter(function (r) { return r.status === 'BARU' && (sess.role === 'SUPER_ADMIN' || r.target_role !== 'SUPER_ADMIN'); })
+  readAll_('NOTIFIKASI').filter(function (r) { return r.status === 'BARU' && (sess.role === 'SUPER_ADMIN' || r.target_role !== 'SUPER_ADMIN') && (sess.role !== 'PEGAWAI' || r.pegawai_id === sess.pegawai_id); })
     .forEach(function (r) { updateObj_('NOTIFIKASI', r.id, { status: 'DIBACA', dibaca_oleh: sess.username, dibaca_at: nowStr_() }); });
   logActivity_(sess, 'BACA_NOTIFIKASI', 'NOTIFIKASI', 'Menandai semua notifikasi dibaca');
   return OK_();
@@ -1822,13 +1844,13 @@ function buatAlarm_(jenis, pegawai, judul, pesan, tingkat) {
 }
 
 /** Pemeriksaan harian seluruh alarm — dijalankan trigger harian (setup.gs). */
-function runAlarmCheckInternal_() {
+function runAlarmCheckInternal_(onlyPegawaiId) {
   const hasil = { kp: 0, kgb: 0, skp: 0, ekinerja: 0, dokumen: 0, tanggal: todayStr_() };
   const s = getSettingsObj_();
   const thKp = String(s.ALARM_BULAN_KP || '6,3,2,1').split(',').map(function (x) { return parseInt(x, 10); }).filter(function (x) { return !isNaN(x); });
   const thKgb = String(s.ALARM_BULAN_KGB || '6,3,2,1').split(',').map(function (x) { return parseInt(x, 10); }).filter(function (x) { return !isNaN(x); });
   const pm = namaPegawaiMap_();
-  const pegawaiAktif = readAll_('PEGAWAI').filter(function (p) { return String(p.status_pegawai) === 'AKTIF'; });
+  const pegawaiAktif = readAll_('PEGAWAI').filter(function (p) { return String(p.status_pegawai) === 'AKTIF' && (!onlyPegawaiId || p.id === onlyPegawaiId); });
   const tahunIni = todayStr_().substring(0, 4);
   const bulanIni = todayStr_().substring(5, 7);
   const skpAda = {};
@@ -1883,13 +1905,13 @@ function runAlarmCheckInternal_() {
   // Dokumen terbengkalai (MENUNGGU > 7 hari)
   const batas = fmtDateObj_(new Date(Date.now() - 7 * 86400000));
   readAll_('ARSIP_DOKUMEN').forEach(function (d) {
-    if (d.status === 'MENUNGGU' && !(pm[d.pegawai_id] && String(pm[d.pegawai_id].status || '').indexOf('DIARSIPKAN|') === 0) && String(d.created_at).substring(0, 10) < batas) {
+    if ((!onlyPegawaiId || d.pegawai_id === onlyPegawaiId) && d.status === 'MENUNGGU' && !(pm[d.pegawai_id] && String(pm[d.pegawai_id].status || '').indexOf('DIARSIPKAN|') === 0) && String(d.created_at).substring(0, 10) < batas) {
       const nama = pm[d.pegawai_id] ? pm[d.pegawai_id].nama : d.nip;
       if (buatAlarm_('DOKUMEN', { reminder_id: 'VERIF_' + d.id, pegawai_id: d.pegawai_id, nip: d.nip }, 'Dokumen Belum Diverifikasi', 'Dokumen "' + d.nama_dokumen + '" milik ' + nama + ' menunggu verifikasi sejak ' + String(d.created_at).substring(0, 10) + '.', 'PERINGATAN')) hasil.dokumen++;
     }
   });
 
-  saveSetting_('LAST_ALARM_RUN', nowStr_());
+  if (!onlyPegawaiId) saveSetting_('LAST_ALARM_RUN', nowStr_());
   logActivity_({ userId: 'SYSTEM', username: 'SYSTEM' }, 'ALARM_HARIAN', 'NOTIFIKASI', 'Alarm KP:' + hasil.kp + ' KGB:' + hasil.kgb + ' SKP:' + hasil.skp + ' E-Kinerja:' + hasil.ekinerja + ' Dokumen:' + hasil.dokumen);
   return OK_(hasil);
 }
@@ -1997,7 +2019,7 @@ function runAlarmCheck_() {
 
 /** Trigger manual pemeriksaan alarm dari UI. */
 const jalankanAlarm = W_('NOTIFIKASI', function (payload, sess) {
-  const r = runAlarmCheckInternal_();
+  const r = runAlarmCheckInternal_(sess.role === 'PEGAWAI' ? sess.pegawai_id : '');
   logActivity_(sess, 'JALANKAN_ALARM', 'NOTIFIKASI', 'Pemeriksaan alarm manual: ' + JSON.stringify(r.data || {}));
   return r;
 });
