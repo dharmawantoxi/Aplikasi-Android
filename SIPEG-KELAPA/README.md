@@ -102,6 +102,22 @@ Bagikan URL hanya kepada pengguna berwenang; mereka tetap memerlukan akses Googl
 
 Fitur menu di web memerlukan pembaruan `Code.gs` dan `index.html` lalu versi deployment baru seperti panduan di atas; tidak perlu menjalankan instalasi awal. Jika backend proyek digabung dengan `setup.gs`, pertahankan susunan gabungan saat mengganti kode. Memperbarui paket Windows saja tidak memperbarui web app.
 
+## Kinerja aplikasi
+
+Pembacaan untuk pemeriksaan kepemilikan file digunakan ulang hanya selama pemeriksaan satu permintaan, kemudian dibuang; permintaan berikutnya tetap membaca data dan hak akses terbaru. Perhitungan ringkasan dashboard dan monitoring KGB menghindari pencarian berulang pada data yang sama. Tidak ada perubahan aturan kepemilikan atau penghapusan riwayat.
+
+Foto kecil di daftar pegawai dapat digunakan ulang sementara dalam memori browser selama maksimal satu menit, paling banyak 12 foto kecil. Cache dibersihkan ketika keluar atau masuk akun; foto baru dengan ID berbeda tetap dimuat ulang. Foto yang terlalu besar tidak disimpan dalam cache ini. Foto ini tidak disimpan di penyimpanan permanen browser oleh fitur tersebut.
+
+Pengujian lokal memeriksa jumlah pembacaan dan kesamaan hasil menggunakan layanan tiruan, bukan mengukur kecepatan sebenarnya. Kecepatan tetap bergantung pada jumlah data, ukuran file, jaringan dan layanan Google; pratinjau PDF tetap menggunakan komponen yang disertakan di aplikasi. Untuk memasang perubahan ini, cadangkan data, perbarui `Code.gs` dan HTML `index`, lalu deploy versi baru seperti panduan di atas. Tidak perlu menjalankan setup ulang.
+
+## Menunggu proses selesai
+
+Saat aplikasi memuat data utama, menyimpan, mengunggah, memulihkan, atau memproses preview, layar **Mohon tunggu** menutupi aplikasi dan menahan klik serta keyboard sampai proses selesai. Jika terjadi kesalahan, layar dibuka kembali dan pesan kesalahan ditampilkan; isian formulir yang gagal tetap dipertahankan. Foto kecil yang dimuat di latar belakang tidak mengunci aplikasi. Setelah 15 detik muncul pesan tambahan, tetapi proses tidak otomatis dibatalkan atau dianggap gagal.
+
+Jika browser atau jaringan terputus saat menyimpan, hasil penyimpanan mungkin belum pasti. Buka kembali aplikasi dan **periksa data atau dokumen sebelum mencoba menyimpan atau mengunggah lagi**, agar tidak membuat data ganda. Layar tunggu bukan jaminan transaksi atau perlindungan terhadap akses API langsung.
+
+Pembaruan memerlukan HTML `index` terbaru pada Apps Script dan versi deployment baru; tidak perlu menjalankan ulang instalasi awal. Fitur ini diuji dengan browser tiruan, belum pada deployment Google.
+
 ## Pilihan pada formulir
 
 Isian umum pada data pegawai, riwayat, penilaian dan dokumen menyediakan pilihan untuk mengurangi pengetikan. Pilih **Lainnya (isi sendiri)** jika nilai yang diperlukan tidak tercantum; nilai lama yang berbeda tetap ditampilkan dan tidak diubah otomatis. Pilihan jabatan dan unit kerja mengambil nilai yang tersedia dari daftar pegawai yang sedang dimuat, bukan daftar master wajib. Subkategori arsip mengikuti kategori yang dipilih; nilai yang sudah diisi tetap dipertahankan ketika kategori diganti, sehingga perlu diperiksa kembali sebelum menyimpan. Pangkat dan golongan tidak dipasangkan otomatis: pilih sesuai dokumen dan aturan yang berlaku. Untuk e-Kinerja bulanan, pilihan bulan menyimpan kode `01`–`12` yang dipakai pengingat.

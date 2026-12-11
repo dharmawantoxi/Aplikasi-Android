@@ -15,7 +15,7 @@ const dom=new JSDOM(html,{runScripts:'dangerously',url:'https://example.invalid/
  w.confirm=()=>{confirmCount++;return confirmValue};
 }});
 const {document,Event,MouseEvent,SubmitEvent}=dom.window;
-const wait=()=>new Promise(r=>setTimeout(r,30));
+const wait=()=>new Promise(r=>setTimeout(r,100));
 function click(sel){const el=document.querySelector(sel);assert(el,sel);el.dispatchEvent(new MouseEvent('click',{bubbles:true}));}
 function fill(sel,value){const el=document.querySelector(sel);assert(el,sel);el.value=value;el.dispatchEvent(new Event('input',{bubbles:true}));}
 function submit(){const form=document.querySelector('#form');form.dispatchEvent(new SubmitEvent('submit',{bubbles:true,cancelable:true,submitter:form.querySelector('button:not([type])')}));}

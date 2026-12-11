@@ -1,7 +1,7 @@
 // Education information and metadata editing, using a fake Apps Script bridge.
 const assert=require('node:assert/strict'),fs=require('node:fs'),{JSDOM}=require('jsdom');
 const html=fs.readFileSync('SIPEG-KELAPA/index.html','utf8').replace(/<script\s+(?:defer\s+)?src="[^"]+"><\/script>/g,'');
-const wait=()=>new Promise(r=>setTimeout(r,35));
+const wait=()=>new Promise(r=>setTimeout(r,100));
 const person={id:'p1',nama_lengkap:'Contoh',nama_gelar:'Contoh',nip:'123',jenis_kepegawaian:'PNS',foto_list:[],dokumen:[{id:'d1',nama_dokumen:'Ijazah S1',kategori:'06_PENDIDIKAN',sub_kategori:'Ijazah',nomor_dokumen:'',tanggal_dokumen:'31/12/2020',keterangan:'',drive_file_id:'file1'}],e_kinerja:[],skp:[],penilaian:[],riwayat_pangkat:[],riwayat_kgb:[],riwayat_jabatan:[],riwayat_pendidikan:[],riwayat_diklat:[],revisi:[]};
 const pending=[],calls=[];let confirmation=false;
 const dom=new JSDOM(html,{runScripts:'dangerously',url:'https://example.invalid/',beforeParse(w){

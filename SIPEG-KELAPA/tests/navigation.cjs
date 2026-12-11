@@ -17,12 +17,12 @@ const dom=new JSDOM(html,{runScripts:'dangerously',url:'https://example.invalid/
   w.google={script:{run:bridge()}};
 }});
 const {document,Event,MouseEvent}=dom.window;
-const wait=()=>new Promise(r=>setTimeout(r,30));
+const wait=()=>new Promise(r=>setTimeout(r,100));
 const click=selector=>{const el=document.querySelector(selector);assert(el,selector);el.dispatchEvent(new MouseEvent('click',{bubbles:true}));};
 (async()=>{
  document.querySelector('[name=username]').value='admin';document.querySelector('[name=password]').value='x';
  document.querySelector('#loginForm').dispatchEvent(new Event('submit',{bubbles:true,cancelable:true}));await wait();
- delayEmployees=true;click('[data-page=pegawai]');await wait();click('[data-page=arsip]');await wait();
+ delayEmployees=true;click('[data-page=pegawai]');await wait();click('[data-page=arsip]');assert.equal(document.querySelector('#title').textContent,'Data Pegawai','foreground navigation is blocked while loading');dom.window.navigate('arsip');await wait();
  assert(document.querySelector('#main').textContent.includes('Upload'));
  pending.shift().respond();await wait();
  assert.equal(document.querySelector('#title').textContent,'Arsip Digital');

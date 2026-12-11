@@ -7,7 +7,7 @@ const dom=new JSDOM(html,{runScripts:'dangerously',url:'https://example.invalid/
  w.confirm=()=>{confirmation++;return false};
  const bridge=(ok,fail)=>({withSuccessHandler(f){return bridge(f,fail)},withFailureHandler(f){return bridge(ok,f)},api(req){calls.push(req);let data={};switch(req.action){case 'login':data={token:'t',user:{nama:'Admin',role:'SUPER_ADMIN'}};break;case 'listDokumen':data={rows:documents};break;case 'listPegawaiOptions':data={rows:[{id:'p1',nip:'111',nama_lengkap:'Dharmawan'}]};break;case 'listKategori':data={kategori:[{kode:'01_IDENTITAS',label:'Identitas',sub:[]},{kode:'06_PENDIDIKAN',label:'Pendidikan',sub:[]}]};break;case 'previewFile':data={name:'Dokumen',mime:'image/jpeg',data:'AA=='};break;case 'getDashboard':data={tanggal:'',stats:{},chart:{komposisi:{labels:[],data:[]}},agenda:[],alarm:[],belum_verifikasi:[]};break;}setTimeout(()=>ok({ok:true,data}),0)}});w.google={script:{run:bridge()}};
 }});
-const w=dom.window,d=w.document,wait=()=>new Promise(r=>setTimeout(r,30));
+const w=dom.window,d=w.document,wait=()=>new Promise(r=>setTimeout(r,100));
 const click=s=>{const el=d.querySelector(s);assert(el,s);el.click();return el};
 const group=id=>d.querySelector(`details[data-archive-person="id:${id}"]`);
 function filter(sel,value){let el=d.querySelector(sel);el.value=value;el.dispatchEvent(new w.Event('input',{bubbles:true}))}
