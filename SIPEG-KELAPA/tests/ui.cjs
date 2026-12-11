@@ -17,8 +17,8 @@ const replies = {
 };
 const html=fs.readFileSync('SIPEG-KELAPA/index.html','utf8').replace(/<script src="[^"]+"><\/script>/g,'');
 const dom=new JSDOM(html,{runScripts:'dangerously',url:'https://example.invalid/',beforeParse(window){
-  let success, failure;
-  window.google={script:{run:{withSuccessHandler(fn){success=fn;return this},withFailureHandler(fn){failure=fn;return this},api(request){calls.push(request);setTimeout(()=>{try{const handler=replies[request.action];if(!handler)throw Error('No mock for '+request.action);success({ok:true,data:handler(request.payload)})}catch(e){failure(e)}},0)}}}};
+  const bridge=(success,failure)=>({withSuccessHandler(fn){return bridge(fn,failure)},withFailureHandler(fn){return bridge(success,fn)},api(request){calls.push(request);setTimeout(()=>{try{const handler=replies[request.action];if(!handler)throw Error('No mock for '+request.action);success({ok:true,data:handler(request.payload)})}catch(e){failure(e)}},0)}});
+  window.google={script:{run:bridge()}};
   window.confirm=()=>true;
   window.HTMLAnchorElement.prototype.click=function(){};
   window.URL.createObjectURL=()=> 'blob:mock'; window.URL.revokeObjectURL=()=>{};

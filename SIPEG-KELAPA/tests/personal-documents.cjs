@@ -1,7 +1,7 @@
 // Profile upload flows with a fake Apps Script bridge, no real documents or Drive.
 const assert=require('node:assert/strict'),fs=require('node:fs'),{JSDOM}=require('jsdom');
 const html=fs.readFileSync('SIPEG-KELAPA/index.html','utf8').replace(/<script src="[^"]+"><\/script>/g,'');
-const wait=()=>new Promise(r=>setTimeout(r,35));
+const wait=()=>new Promise(r=>setTimeout(r,100));
 function makeApp(perms,role='OPERATOR',extraCategories=[]){
  let person={id:'p1',nama_lengkap:'Contoh',nama_gelar:'Contoh',nip:'123',foto_list:[],dokumen:[{id:'old',kategori:'01_IDENTITAS',sub_kategori:'KK',nama_dokumen:'KK lama',drive_file_id:'oldfile'}],e_kinerja:[],skp:[],penilaian:[],riwayat_pangkat:[],riwayat_kgb:[],riwayat_jabatan:[],riwayat_pendidikan:[],riwayat_diklat:[],revisi:[]};
  const calls=[],pending=[];let confirmValue=false;

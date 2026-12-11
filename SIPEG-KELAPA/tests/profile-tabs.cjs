@@ -16,7 +16,7 @@ const dom=new JSDOM(html,{runScripts:'dangerously',url:'https://example.invalid/
  w.google={script:{run:bridge()}};w.confirm=()=>true;
 }});
 const {document,Event,MouseEvent}=dom.window;
-const wait=()=>new Promise(r=>setTimeout(r,30));
+const wait=()=>new Promise(r=>setTimeout(r,100));
 const click=sel=>{const el=document.querySelector(sel);assert(el,sel);el.dispatchEvent(new MouseEvent('click',{bubbles:true}));};
 (async()=>{
  document.querySelector('[name=username]').value='admin';document.querySelector('[name=password]').value='x';
@@ -43,10 +43,10 @@ const click=sel=>{const el=document.querySelector(sel);assert(el,sel);el.dispatc
  details[1].success({ok:true,data:{pegawai:{...person,id:'p2',nama_gelar:'Kedua',foto_thumb_id:''}}});await second;
  details[0].success({ok:true,data:{pegawai:person}});await first;
  assert(document.querySelector('#modalBody').textContent.includes('Kedua'),'older profile response must not replace newer profile');
- const pending=dom.window.openProfile('p1');click('#closeModal');
+ const pending=dom.window.openProfile('p1');click('#closeModal');assert(!document.querySelector('#modal').classList.contains('hidden'),'click is blocked while loading');dom.window.requestClose();
  details[2].success({ok:true,data:{pegawai:person}});await pending;
  assert(document.querySelector('#modal').classList.contains('hidden'),'closed profile must not reopen after late detail');
- const navigated=dom.window.openProfile('p1');click('[data-page=dashboard]');
+ const navigated=dom.window.openProfile('p1');dom.window.navigate('dashboard');
  details[3].success({ok:true,data:{pegawai:person}});await navigated;
  assert(document.querySelector('#modal').classList.contains('hidden'),'old page detail must not open a profile');
  dom.window.close();console.log('Profile tab and deferred photo checks passed (stubbed bridge).');

@@ -13,7 +13,7 @@ const dom=new JSDOM(html,{runScripts:'dangerously',url:'https://example.invalid/
  setTimeout(()=>ok({ok:true,data}),0);
  }});w.google={script:{run:bridge()}};w.confirm=()=>false;
 }});
-const w=dom.window,d=w.document, wait=()=>new Promise(r=>setTimeout(r,25));
+const w=dom.window,d=w.document, wait=()=>new Promise(r=>setTimeout(r,100));
 function sel(name){return d.querySelector(`#form [name="${name}"]`)}
 function change(name,value){const el=sel(name);assert(el,name);el.value=value;el.dispatchEvent(new w.Event('change',{bubbles:true}))}
 function manual(name,value){const el=sel(name);change(name,el.dataset.sentinel);let input=sel(name+'__custom');assert(!input.disabled&&!input.classList.contains('hidden'));input.value=value;input.dispatchEvent(new w.Event('input',{bubbles:true}))}

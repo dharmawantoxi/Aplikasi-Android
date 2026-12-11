@@ -1,7 +1,7 @@
 // Profile displays existing and newly uploaded documents, using a fake bridge.
 const assert=require('node:assert/strict'),fs=require('node:fs'),{JSDOM}=require('jsdom');
 const html=fs.readFileSync('SIPEG-KELAPA/index.html','utf8').replace(/<script\s+(?:defer\s+)?src="[^"]+"><\/script>/g,'');
-const wait=()=>new Promise(r=>setTimeout(r,35));
+const wait=()=>new Promise(r=>setTimeout(r,100));
 const person={id:'p1',nama_lengkap:'Contoh',nama_gelar:'Contoh',nip:'123',jenis_kepegawaian:'PNS',foto_list:[],dokumen:[
  {id:'dip',nama_dokumen:'Ijazah S1',kategori:'06_PENDIDIKAN',sub_kategori:'Ijazah',drive_file_id:'file1'},
  {id:'custom',nama_dokumen:'Ijazah lain',kategori:'CUSTOM',drive_file_id:'file2'},

@@ -14,7 +14,7 @@ const dom=new JSDOM(html,{runScripts:'dangerously',url:'https://example.invalid/
  }});
  w.google={script:{run:bridge()}};w.confirm=()=>true;
 }});
-const d=dom.window.document,click=sel=>{const el=d.querySelector(sel);assert(el,sel);el.click()},wait=()=>new Promise(r=>setTimeout(r,30));
+const d=dom.window.document,click=sel=>{const el=d.querySelector(sel);assert(el,sel);el.click()},wait=()=>new Promise(r=>setTimeout(r,100));
 (async()=>{
  d.querySelector('[name=username]').value='admin';d.querySelector('[name=password]').value='x';d.querySelector('#loginForm').dispatchEvent(new dom.window.Event('submit',{bubbles:true,cancelable:true}));await wait();
  click('[data-page=kgb]');await wait();

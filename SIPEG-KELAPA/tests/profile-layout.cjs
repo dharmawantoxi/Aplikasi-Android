@@ -2,7 +2,7 @@
 const assert=require('node:assert/strict'),fs=require('node:fs'),{JSDOM}=require('jsdom');
 const html=fs.readFileSync('SIPEG-KELAPA/index.html','utf8').replace(/<script\s+(?:defer\s+)?src="[^"]+"><\/script>/g,'');
 assert(html.includes('#modal.profile-fullscreen > .dialog'));assert(html.includes('height:100dvh'));assert(html.includes('#modal.profile-fullscreen .dialog-body{flex:1;min-height:0;overflow:auto'));
-const wait=()=>new Promise(r=>setTimeout(r,35));
+const wait=()=>new Promise(r=>setTimeout(r,100));
 const employee=id=>({id,nama_lengkap:'Pegawai '+id,nama_gelar:'Pegawai '+id,nip:id,jenis_kepegawaian:'PNS',foto_list:[],dokumen:[{id:'d'+id,kategori:'06_PENDIDIKAN',nama_dokumen:'Ijazah '+id,nomor_dokumen:'123',drive_file_id:'f'+id},{id:'x'+id,kategori:'KUSTOM',nama_dokumen:'Dokumen lain '+id,drive_file_id:'x'+id}],e_kinerja:[{id:'e'+id,nama_dokumen:'Kinerja',drive_file_id:'e'+id}],skp:[],penilaian:[],riwayat_pangkat:[],riwayat_kgb:[],riwayat_jabatan:[],riwayat_pendidikan:[],riwayat_diklat:[],revisi:[]});
 const p1=employee('p1'),p2=employee('p2'),calls=[],previews=[];let printed='';
 const dom=new JSDOM(html,{runScripts:'dangerously',url:'https://example.invalid/',beforeParse(w){

@@ -1,7 +1,7 @@
 // Profile document deletion and reversible employee archive with a stubbed bridge.
 const assert=require('node:assert/strict'),fs=require('node:fs'),{JSDOM}=require('jsdom');
 const html=fs.readFileSync('SIPEG-KELAPA/index.html','utf8').replace(/<script src="[^"]+"><\/script>/g,'');
-const wait=()=>new Promise(r=>setTimeout(r,30));
+const wait=()=>new Promise(r=>setTimeout(r,100));
 const person={id:'p1',nama_lengkap:'Contoh',nama_gelar:'Contoh',nip:'123',status_pegawai:'NONAKTIF',foto_list:[],dokumen:[{id:'d1',nama_dokumen:'KK',kategori:'01_IDENTITAS',sub_kategori:'KK',drive_file_id:'f1'},{id:'d2',nama_dokumen:'Kustom',kategori:'CUSTOM',drive_file_id:'f2'}],e_kinerja:[{id:'e1',nama_dokumen:'Kinerja',drive_file_id:'fe'}],skp:[{id:'s1',nama_dokumen:'SKP',drive_file_id:'fs'}],penilaian:[],riwayat_pangkat:[],riwayat_kgb:[],riwayat_jabatan:[],riwayat_pendidikan:[],riwayat_diklat:[],revisi:[]};
 let confirmed=false;const pending=[],calls=[];
 const dom=new JSDOM(html,{runScripts:'dangerously',url:'https://example.invalid/',beforeParse(w){

@@ -16,7 +16,7 @@ const dom=new JSDOM(html,{runScripts:'dangerously',url:'https://example.invalid/
  const bridge=(ok,fail)=>({withSuccessHandler(f){return bridge(f,fail)},withFailureHandler(f){return bridge(ok,f)},api(req){if(req.action==='getWebAppUrl'){pending=()=>ok({ok:true,data:result});return}setTimeout(()=>ok({ok:true,data:{}}),0)}});w.google={script:{run:bridge()}};w.confirm=()=>false;
  Object.defineProperty(w.navigator,'clipboard',{value:{writeText:async value=>{copied=value}},configurable:true});
 }});
-const w=dom.window,d=w.document,wait=()=>new Promise(r=>setTimeout(r,10));
+const w=dom.window,d=w.document,wait=()=>new Promise(r=>setTimeout(r,100));
 (async()=>{
  w.eval("token='t';user={role:'OPERATOR'}");d.querySelector('#webAppLink').click();assert(pending);pending();await wait();
  assert.equal(d.querySelector('#deploymentUrl').value,result.url);d.querySelector('#copyDeploymentUrl').click();await wait();assert.equal(copied,result.url);

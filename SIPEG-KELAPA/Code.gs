@@ -338,11 +338,18 @@ function authorizeEmployeeAction_(action, payload, sess) {
   const reads = ['listPegawai','listPegawaiOptions','getPegawaiDetail','listFoto','listDokumen','listEkinerja','listSkp','listRiwayat','listMonitoringKP','listMonitoringKGB','getLaporan','listLog'];
   if (reads.indexOf(action) !== -1) return;
   const own = sess.pegawai_id;
-  const person = findObj_('PEGAWAI',own);
+  // Only the pre-write authorization check shares these reads. Nothing is
+  // cached across requests or passed on to the mutation handler.
+  const guardCache = Object.create(null);
+  function guardRows(name) {
+    if (!Object.prototype.hasOwnProperty.call(guardCache,name)) guardCache[name] = readAll_(name);
+    return guardCache[name];
+  }
+  const person = guardRows('PEGAWAI').find(function(p) { return p.id === own; });
   if (!person) throw new Error('Pegawai tidak ditemukan.');
-  if (readAll_('PEGAWAI').some(function(p) { return p.id !== own && ((person.folder_drive_id && p.folder_drive_id === person.folder_drive_id) || ((!person.folder_drive_id || !p.folder_drive_id) && folderLabel_(p) === folderLabel_(person))); })) throw new Error('Folder pegawai tidak unik. Hubungi Super Admin.');
+  if (guardRows('PEGAWAI').some(function(p) { return p.id !== own && ((person.folder_drive_id && p.folder_drive_id === person.folder_drive_id) || ((!person.folder_drive_id || !p.folder_drive_id) && folderLabel_(p) === folderLabel_(person))); })) throw new Error('Folder pegawai tidak unik. Hubungi Super Admin.');
   function owned(sheet,id) {
-    const row = id && findObj_(sheet,id);
+    const row = id && guardRows(sheet).find(function(r) { return r.id === id || r.key === id; });
     if (!row || row.pegawai_id !== own) throw new Error('Hanya dapat mengubah data milik sendiri.');
     return row;
   }
@@ -351,7 +358,7 @@ function authorizeEmployeeAction_(action, payload, sess) {
   function privateFile(id) {
     if (!id) return;
     const refs = [['PEGAWAI',['foto_file_id','foto_thumb_id']],['FOTO_PEGAWAI',['drive_file_id','thumb_file_id']],['ARSIP_DOKUMEN',['drive_file_id']],['E_KINERJA',['drive_file_id']],['SKP',['drive_file_id']],['PENILAIAN_KINERJA',['dokumen_file_id']],['RIWAYAT_DIKLAT',['drive_file_id']],['RIWAYAT_REVISI',['file_lama_id','file_baru_id']]];
-    if (refs.some(function(x){return readAll_(x[0]).some(function(r){return (x[0] === 'PEGAWAI' ? r.id !== own : r.pegawai_id !== own) && x[1].some(function(k){return r[k] === id;});});})) throw new Error('File juga terhubung ke pegawai lain. Hubungi Super Admin.');
+    if (refs.some(function(x){return guardRows(x[0]).some(function(r){return (x[0] === 'PEGAWAI' ? r.id !== own : r.pegawai_id !== own) && x[1].some(function(k){return r[k] === id;});});})) throw new Error('File juga terhubung ke pegawai lain. Hubungi Super Admin.');
   }
   if (action === 'savePegawai') {
     if (!payload.id || payload.id !== own) throw new Error('Hanya dapat mengubah data milik sendiri.');
@@ -359,7 +366,7 @@ function authorizeEmployeeAction_(action, payload, sess) {
   }
   if (['uploadFoto','uploadDokumen','uploadEkinerja','uploadSkp'].indexOf(action) !== -1) {
     if (payload.pegawaiId !== own) throw new Error('Hanya dapat mengubah data milik sendiri.');
-    if (action === 'uploadFoto') readAll_('FOTO_PEGAWAI').filter(function(r){return r.pegawai_id===own && r.status_aktif==='AKTIF';}).forEach(function(r){privateFile(r.drive_file_id);});
+    if (action === 'uploadFoto') guardRows('FOTO_PEGAWAI').filter(function(r){return r.pegawai_id===own && r.status_aktif==='AKTIF';}).forEach(function(r){privateFile(r.drive_file_id);});
     return;
   }
   if (['saveRiwayat','savePerjanjianPppk','savePenilaian'].indexOf(action) !== -1) {
@@ -383,7 +390,7 @@ function authorizeEmployeeAction_(action, payload, sess) {
     const row = owned(sheets[action],payload.id);
     if (['setFotoAktif','deleteFoto','updateDokumenMeta','replaceDokumen','deleteDokumen','deleteEkinerja','deleteSkp'].indexOf(action)!==-1) {
       privateFile(row.drive_file_id); privateFile(row.thumb_file_id);
-      if (action === 'setFotoAktif') readAll_('FOTO_PEGAWAI').filter(function(r){return r.pegawai_id===own && r.status_aktif==='AKTIF';}).forEach(function(r){privateFile(r.drive_file_id);});
+      if (action === 'setFotoAktif') guardRows('FOTO_PEGAWAI').filter(function(r){return r.pegawai_id===own && r.status_aktif==='AKTIF';}).forEach(function(r){privateFile(r.drive_file_id);});
     }
     return;
   }
@@ -1589,14 +1596,27 @@ const listMonitoringKP = W_('MONITORING_KP', function (payload) {
 const listMonitoringKGB = W_('MONITORING_KGB', function (payload) {
   let rows = readAll_('MONITORING_KGB');
   if (payload.pegawaiId) rows = rows.filter(function (r) { return r.pegawai_id === payload.pegawaiId; });
-  const history = readKgbReminder_();
-  rows = enrichMonitoring_(rows, 'KGB').map(function(r) {
-    const events = history.filter(function(e) { return e.pegawai_id === r.pegawai_id && e.tmt === r.perkiraan_tmt; });
-    const done = events.find(function(e) { return e.jenis === 'PENGAJUAN'; });
-    const attempts = events.filter(function(e) { return e.jenis === 'EMAIL'; }).sort(function(a,b) { return String(b.created_at).localeCompare(String(a.created_at)) || b._row - a._row; });
+  const history = readKgbReminder_(), byPerson = new Map();
+  rows = enrichMonitoring_(rows, 'KGB');
+  // Only index current schedules; old history is scanned but not retained.
+  rows.forEach(function(r) {
+    let byDate = byPerson.get(r.pegawai_id);
+    if (!byDate) { byDate = new Map(); byPerson.set(r.pegawai_id,byDate); }
+    if (!byDate.has(r.perkiraan_tmt)) byDate.set(r.perkiraan_tmt,{done:null, latest:null});
+  });
+  history.forEach(function(e) {
+    if (e.pegawai_id !== e.pegawai_id || e.tmt !== e.tmt) return; // Match strict equality even for NaN.
+    const byDate = byPerson.get(e.pegawai_id), item = byDate && byDate.get(e.tmt);
+    if (!item) return;
+    if (e.jenis === 'PENGAJUAN' && !item.done) item.done = e;
+    if (e.jenis === 'EMAIL' && (!item.latest || (String(item.latest.created_at).localeCompare(String(e.created_at)) || item.latest._row - e._row) < 0)) item.latest = e;
+  });
+  rows = rows.map(function(r) {
+    const byDate = byPerson.get(r.pegawai_id), item = byDate && byDate.get(r.perkiraan_tmt);
+    const done = item && item.done, latest = item && item.latest;
     r.pengajuan_selesai = !!done && done.status === 'SELESAI';
-    r.email_status = attempts.length ? attempts[0].status : 'BELUM_ADA';
-    r.email_tanggal = attempts.length ? attempts[0].tanggal : '';
+    r.email_status = latest ? latest.status : 'BELUM_ADA';
+    r.email_tanggal = latest ? latest.tanggal : '';
     return r;
   });
   return OK_({ rows: rows, email_aktif: kgbEmailEnabled_() });
@@ -1865,14 +1885,15 @@ const getDashboard = W_('DASHBOARD', function (payload, sess) {
 
   const KATEGORI_FILL = ['01_IDENTITAS', '02_SK_PENGANGKATAN', '03_KEPANGKATAN', '04_KENAIKAN_GAJI_BERKALA', '05_JABATAN_DAN_MUTASI',
     '06_PENDIDIKAN', '07_DIKLAT_DAN_SERTIFIKAT', '08_E_KINERJA', '09_SKP', '10_PENILAIAN_KINERJA', '11_CUTI_DAN_IZIN', '12_PENGHARGAAN', '13_DISIPLIN', '14_DOKUMEN_LAINNYA'];
-  const kelengkapanKategori = KATEGORI_FILL.map(function (k) {
-    const pegawaiAda = {};
-    dok.forEach(function (d) { if (d.kategori === k) pegawaiAda[d.pegawai_id] = true; });
-    ek.forEach(function (d) { if (k === '08_E_KINERJA') pegawaiAda[d.pegawai_id] = true; });
-    skp.forEach(function (d) { if (k === '09_SKP') pegawaiAda[d.pegawai_id] = true; });
-    pen.forEach(function (d) { if (k === '10_PENILAIAN_KINERJA') pegawaiAda[d.pegawai_id] = true; });
-    return { kategori: k, jumlah: Object.keys(pegawaiAda).length };
-  });
+  // Collect distinct employees in one pass instead of scanning every document
+  // once for each category. Keep the existing treatment of legacy IDs/rows.
+  const kategoriPegawai = Object.create(null);
+  KATEGORI_FILL.forEach(function(k) { kategoriPegawai[k] = {}; });
+  dok.forEach(function(d) { const k=d.kategori; if (typeof k === 'string' && Object.prototype.hasOwnProperty.call(kategoriPegawai,k)) kategoriPegawai[k][d.pegawai_id] = true; });
+  ek.forEach(function(d) { kategoriPegawai['08_E_KINERJA'][d.pegawai_id] = true; });
+  skp.forEach(function(d) { kategoriPegawai['09_SKP'][d.pegawai_id] = true; });
+  pen.forEach(function(d) { kategoriPegawai['10_PENILAIAN_KINERJA'][d.pegawai_id] = true; });
+  const kelengkapanKategori = KATEGORI_FILL.map(function(k) { return {kategori:k, jumlah:Object.keys(kategoriPegawai[k]).length}; });
 
   const mkp = enrichMonitoring_(readAll_('MONITORING_KP').filter(function(r) { return !archivedIds[r.pegawai_id]; }), 'KP', pm);
   const mkg = enrichMonitoring_(readAll_('MONITORING_KGB').filter(function(r) { return !archivedIds[r.pegawai_id]; }), 'KGB', pm);
