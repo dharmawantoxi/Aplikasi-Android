@@ -8,6 +8,7 @@ const data={
 for(const sheet of ['FOTO_PEGAWAI','ARSIP_DOKUMEN','E_KINERJA','SKP','PENILAIAN_KINERJA','RIWAYAT_PANGKAT','RIWAYAT_KGB','RIWAYAT_JABATAN','RIWAYAT_PENDIDIKAN','RIWAYAT_DIKLAT','RIWAYAT_PERJANJIAN_PPPK','MONITORING_KP','MONITORING_KGB']) data[sheet]=[{id:sheet+'1',pegawai_id:'p1',nip:'1',drive_file_id:sheet+'-file1',tahun:'2026',nomor:'A',tanggal_mulai:'2026-01-01',tanggal_akhir:'2026-12-31'}, {id:sheet+'2',pegawai_id:'p2',nip:'2',drive_file_id:sheet+'-file2',tahun:'2026',nomor:'B',tanggal_mulai:'2026-01-01',tanggal_akhir:'2026-12-31'}];
 const store={getProperty:k=>props.get(k),setProperty:(k,v)=>props.set(k,v),deleteProperty:k=>props.delete(k)};
 const context=vm.createContext({
+ SpreadsheetApp:{flush:()=>{}},
  PropertiesService:{getScriptProperties:()=>store},CacheService:{getScriptCache:()=>({get:k=>cache.get(k),put:(k,v)=>cache.set(k,v),remove:k=>cache.delete(k)})},
  LockService:{getScriptLock:()=>({tryLock(){assert(!held);held=true;if(lockHook){const hook=lockHook;lockHook=null;hook()}return true},releaseLock(){assert(held);held=false}})},
  Utilities:{DigestAlgorithm:{SHA_256:1},Charset:{UTF_8:1},computeDigest:(a,v)=>[...crypto.createHash('sha256').update(v).digest()],base64Encode:()=>'',getUuid:()=>`uuid${++sequence}`},
@@ -73,4 +74,39 @@ assert.equal(vm.runInContext("deletePenilaian({token:'employee',id:'PENILAIAN_KI
 assert.equal(api('listUsers',{},'operator').ok,false,'operator cannot administer accounts');
 assert.equal(api('saveUser',{data:{username:'new',nama_lengkap:'N',role:'PEGAWAI',pegawai_id:'p1',password:'abcdef'}},'admin').ok,false,'duplicate association rejected');
 const created=api('saveUser',{data:{username:'new',nama_lengkap:'N',role:'PEGAWAI',pegawai_id:'p2',password:'abcdef'}},'admin');assert.equal(created.ok,true,created.error);assert.equal(data.USERS.find(u=>u.username==='new').pegawai_id,'p2');
-console.log('Employee account ownership and authorization checks passed (mock services).');
+// Pending accounts may onboard once, never self-claim an existing employee.
+const pending=api('saveUser',{data:{username:'pending',nama_lengkap:'Baru',role:'PEGAWAI',password:'abcdef'}},'admin');assert.equal(pending.ok,true,pending.error);
+const u=data.USERS.find(x=>x.username==='pending');assert.equal(u.pegawai_id,'');
+const signedPending=context.api({action:'login',payload:{username:'pending',password:'abcdef'}});assert.equal(signedPending.ok,true,signedPending.error);
+const pt=signedPending.data.token;
+assert.equal(api('checkSession',{},pt).ok,true);
+for(const action of ['listPegawai','getPegawaiDetail','savePegawai','previewFile','downloadFile','getWebAppUrl']) assert.equal(api(action,{pegawaiId:'p1',fileId:'ARSIP_DOKUMEN-file1',id:'p1',data:{nama_lengkap:'Malicious'}},pt).ok,false,action+' denied before onboarding');
+assert.equal(api('completeEmployeeProfile',{data:{nama_lengkap:'Baru',nip:'111111111111111111',jenis_kepegawaian:'PNS'}},pt).ok,false,'existing NIP cannot be claimed');
+assert.equal(api('completeEmployeeProfile',{data:{nama_lengkap:'Baru',nip:'',jenis_kepegawaian:'invalid'}},pt).ok,false);
+const countBefore=data.PEGAWAI.length;
+// Simulate an interrupted sheet update: a retry must link the previously inserted row.
+const update=context.updateObj_;let failLink=true;
+context.updateObj_=(name,id,patch)=>{if(failLink&&name==='USERS'&&id===u.id&&patch.pegawai_id){failLink=false;throw Error('simulated link failure')}return update(name,id,patch)};
+const first=api('completeEmployeeProfile',{id:'p1',data:{id:'p1',nama_lengkap:'Baru',jenis_kepegawaian:'PNS',status_pegawai:'NONAKTIF',folder_drive_id:'folder1'}},pt);
+assert.equal(first.ok,false);assert.equal(data.PEGAWAI.length,countBefore+1);assert.equal(u.pegawai_id,'');
+const retry=api('completeEmployeeProfile',{id:'p1',data:{nama_lengkap:'Ditolak'}},pt);assert.equal(retry.ok,true,retry.error);assert.notEqual(retry.data.id,'p1');assert.equal(data.PEGAWAI.length,countBefore+1);assert.equal(u.pegawai_id,retry.data.id);
+const own=data.PEGAWAI.find(p=>p.id===u.pegawai_id);assert.equal(own.nama_lengkap,'Baru');assert.equal(own.status_pegawai,'AKTIF');assert.notEqual(own.folder_drive_id,'folder1');
+assert.equal(api('completeEmployeeProfile',{data:{nama_lengkap:'Other'}},pt).data.id,own.id);assert.equal(data.PEGAWAI.length,countBefore+1);
+assert.equal(api('savePegawai',{id:'p1',data:{nama_lengkap:'Evil'}},pt).ok,false);
+assert.equal(api('saveUser',{id:u.id,data:{username:'pending',nama_lengkap:'Baru',role:'PEGAWAI',pegawai_id:''}},'admin').ok,false,'existing links cannot be accidentally cleared');
+assert.equal(api('completeEmployeeProfile',{data:{nama_lengkap:'No',jenis_kepegawaian:'PNS'}},'admin').ok,false,'admin cannot create profile for itself through employee endpoint');
+assert.equal(api('logout',{},pt).ok,true);assert.equal(api('checkSession',{},pt).ok,false);
+const pending2=api('saveUser',{data:{username:'pending2',nama_lengkap:'Dua',role:'PEGAWAI',password:'abcdef'}},'admin');assert.equal(pending2.ok,true,pending2.error);
+const login2=context.api({action:'login',payload:{username:'pending2',password:'abcdef'}});assert.equal(api('logout',{},login2.data.token).ok,true);assert.equal(api('checkSession',{},login2.data.token).ok,false,'pending logout removes server session');
+// Lost response after the account write must not duplicate the new row.
+assert.equal(api('saveUser',{data:{username:'pending3',nama_lengkap:'Tiga',role:'PEGAWAI',password:'abcdef'}},'admin').ok,true);
+const login3=context.api({action:'login',payload:{username:'pending3',password:'abcdef'}});const t3=login3.data.token;
+let flushCount=0;context.SpreadsheetApp.flush=()=>{if(++flushCount===2)throw Error('uncertain flush')};
+const before3=data.PEGAWAI.length;assert.equal(api('completeEmployeeProfile',{data:{nama_lengkap:'Tiga',jenis_kepegawaian:'PNS'}},t3).ok,false);
+assert.equal(data.PEGAWAI.length,before3+1);assert.equal(api('completeEmployeeProfile',{data:{nama_lengkap:'Tiga',jenis_kepegawaian:'PNS'}},t3).ok,true);assert.equal(data.PEGAWAI.length,before3+1);
+context.SpreadsheetApp.flush=()=>{};
+assert.equal(api('saveUser',{data:{username:'pending4',nama_lengkap:'Empat',role:'PEGAWAI',password:'abcdef'}},'admin').ok,true);
+const u4=data.USERS.find(x=>x.username==='pending4'),login4=context.api({action:'login',payload:{username:'pending4',password:'abcdef'}});
+lockHook=()=>{u4.status='NONAKTIF'};const before4=data.PEGAWAI.length;
+assert.equal(api('completeEmployeeProfile',{data:{nama_lengkap:'Empat',jenis_kepegawaian:'PNS'}},login4.data.token).ok,false,'disabled status is rechecked under lock');assert.equal(data.PEGAWAI.length,before4);
+console.log('Employee account ownership, pending onboarding and authorization checks passed (mock services).');

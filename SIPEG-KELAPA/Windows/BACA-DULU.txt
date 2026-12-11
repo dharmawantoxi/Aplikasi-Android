@@ -30,6 +30,17 @@ Gunakan Code.gs dan index.html terbaru dari ZIP ini untuk memperbarui Apps
 Script; atau buat EXE baru dengan build.bat sebelum memakai panduannya.
 EXE lama tetap dapat membuka deployment tetapi tidak memperbarui web app.
 
+Akses pegawai dengan akun Google sendiri:
+Pemilik mengatur deployment Web app Apps Script menjadi Execute as: Me dan
+memilih cakupan akses Google yang mencakup akun pegawai sesuai kebijakan
+instansi. Pegawai membuka URL /exec dengan akun Google masing-masing lalu
+masuk dengan username dan password SANTAN yang dibuat Super Admin. Pegawai
+tidak perlu memakai akun pemilik atau diberi akses langsung ke spreadsheet
+atau folder Drive. Pengaturan Google tidak berubah otomatis oleh paket ini.
+Pilihan akses luas membuka endpoint bagi lebih banyak orang; akun PEGAWAI
+saat ini bisa membaca data dan dokumen pegawai lain. Gunakan data fiktif,
+baca bagian akses pegawai dalam README, dan jangan publikasikan prototipe.
+
 Cara membuat EXE sendiri:
 1. Ekstrak SELURUH ZIP ke folder tetap di Windows.
 2. Buka SIPEG-KELAPA\Windows lalu klik dua kali build.bat.

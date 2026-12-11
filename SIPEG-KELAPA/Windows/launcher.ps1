@@ -407,7 +407,7 @@ function Show-InstallWizard([string]$ExistingUrl, [System.Windows.Forms.IWin32Wi
     $step3 = New-Object System.Windows.Forms.Label
     $step3.Location = New-Object System.Drawing.Point(18, 14)
     $step3.Size = New-Object System.Drawing.Size(600, 221)
-    $step3.Text = "1. Kembali ke spreadsheet dan muat ulang halaman. Pilih SANTAN KELAPA > Instalasi awal.`r`n`r`n2. Tinjau dan setujui izin Google. Saat diminta, buat password awal unik minimal 6 karakter. Username adalah superadmin.`r`n`r`n3. Kembali ke editor Apps Script: Deploy > New deployment > Web app. Pilih Execute as: Me dan batasi akses sesuai kebijakan instansi.`r`n`r`n4. Deploy, salin URL web app yang berakhir dengan /exec, lalu tempel di bawah. Jangan memasukkan password di sini."
+    $step3.Text = "1. Kembali ke spreadsheet dan muat ulang halaman. Pilih SANTAN KELAPA > Instalasi awal.`r`n`r`n2. Tinjau dan setujui izin Google. Saat diminta, buat password awal unik minimal 6 karakter. Username adalah superadmin.`r`n`r`n3. Kembali ke editor Apps Script: Deploy > New deployment > Web app. Pilih Execute as: Me. Atur siapa yang dapat membuka web app sesuai kebijakan instansi; lihat README bagian akses pegawai.`r`n`r`n4. Deploy, salin URL web app yang berakhir dengan /exec, lalu tempel di bawah. Jangan memasukkan password di sini."
     $page3.Controls.Add($step3)
     $urlLabel = New-Object System.Windows.Forms.Label
     $urlLabel.Text = 'URL deployment web app (/exec)'
@@ -620,7 +620,7 @@ function New-ProfilePicker($Snapshot, [string]$SavedProfile) {
     $info = New-Object System.Windows.Forms.Label
     $info.Location = New-Object System.Drawing.Point(20, 96)
     $info.Size = New-Object System.Drawing.Size(520, 45)
-    $info.Text = 'Pilih profil yang memiliki akses ke spreadsheet. Google mungkin meminta login jika sesi berakhir.'
+    $info.Text = 'Pilih profil dengan akun Google yang diizinkan membuka web app. Pegawai tidak perlu akses spreadsheet.'
     $form.Controls.Add($info)
     $settings = New-Object System.Windows.Forms.Button
     $settings.Name = 'settings'
