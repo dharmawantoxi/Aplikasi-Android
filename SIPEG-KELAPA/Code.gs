@@ -301,7 +301,7 @@ function putSession_(token, sess, hours) {
   sCache_().put(sessKey_(token), JSON.stringify(sess), Math.floor(h * 3600));
 }
 
-function requireSession_(payload) {
+function requireSession_(payload, allowPendingEmployee) {
   const token = payload && payload.token;
   if (!token) throw new Error('Akses ditolak: sesi tidak ditemukan. Silakan login_ kembali.');
   const raw = sCache_().get(sessKey_(token));
@@ -313,8 +313,12 @@ function requireSession_(payload) {
   sess.role = current.role; sess.permissions = safeJson_(current.permissions, []); sess.status = current.status;
   sess.pegawai_id = current.role === 'PEGAWAI' ? String(current.pegawai_id || '') : '';
   if (current.role === 'PEGAWAI') {
-    const p = sess.pegawai_id && findObj_('PEGAWAI', sess.pegawai_id);
-    if (!p || isPegawaiArchived_(p)) throw new Error('Akun tidak terhubung ke pegawai yang tersedia. Hubungi Super Admin.');
+    if (!sess.pegawai_id) {
+      if (!allowPendingEmployee) throw new Error('Lengkapi data pegawai terlebih dahulu.');
+    } else {
+      const p = findObj_('PEGAWAI', sess.pegawai_id);
+      if (!p || isPegawaiArchived_(p)) throw new Error('Akun tidak terhubung ke pegawai yang tersedia. Hubungi Super Admin.');
+    }
   }
   if (sess.status === 'NONAKTIF') throw new Error('Akun Anda dinonaktifkan. Hubungi super admin.');
   return sess;
@@ -335,6 +339,7 @@ function requireModule_(sess, mod) {
 // wrapped handlers have no action and therefore cannot bypass the allowlist.
 let apiAction_ = '';
 function authorizeEmployeeAction_(action, payload, sess) {
+  if (action === 'completeEmployeeProfile') return;
   const reads = ['listPegawai','listPegawaiOptions','getPegawaiDetail','listFoto','listDokumen','listEkinerja','listSkp','listRiwayat','listMonitoringKP','listMonitoringKGB','getLaporan','listLog'];
   if (reads.indexOf(action) !== -1) return;
   const own = sess.pegawai_id;
@@ -412,7 +417,7 @@ function W_(mod, fn) {
       const lock = LockService.getScriptLock();
       if (!lock.tryLock(30000)) throw new Error('Sistem sedang sibuk, coba beberapa saat lagi.');
       try {
-        const fresh = requireSession_(payload);
+        const fresh = requireSession_(payload, apiAction_ === 'completeEmployeeProfile');
         if (mod) requireModule_(fresh, mod);
         if (fresh.role === 'PEGAWAI') authorizeEmployeeAction_(apiAction_, payload, fresh);
         const r = fn(payload, fresh);
@@ -478,7 +483,7 @@ function login_(payload) {
         return errObj_(new Error(denied));
       }
       if (['SUPER_ADMIN','OPERATOR','PEGAWAI'].indexOf(user.role) === -1) throw new Error('Akun tidak berlaku.');
-      if (user.role === 'PEGAWAI') { const person = user.pegawai_id && findObj_('PEGAWAI',user.pegawai_id); if (!person || isPegawaiArchived_(person)) throw new Error('Akun tidak terhubung ke pegawai yang tersedia. Hubungi Super Admin.'); }
+      if (user.role === 'PEGAWAI' && user.pegawai_id) { const person = findObj_('PEGAWAI',user.pegawai_id); if (!person || isPegawaiArchived_(person)) throw new Error('Akun tidak terhubung ke pegawai yang tersedia. Hubungi Super Admin.'); }
       const s = getSettingsObj_();
       const token = Utilities.getUuid();
       const sess = { token: token, userId: user.id, username: user.username, nama: user.nama_lengkap, role: user.role, pegawai_id: user.role === 'PEGAWAI' ? String(user.pegawai_id || '') : '', permissions: safeJson_(user.permissions, []), status: user.status, avatar_file_id: user.avatar_file_id, password_hash: user.password_hash, loginAt: nowStr_() };
@@ -493,13 +498,13 @@ function login_(payload) {
 }
 
 function checkSession_(payload) {
-  try { const sess = requireSession_(payload); delete sess.password_hash; return OK_({ user: sess, app: appInfo_() }); }
+  try { const sess = requireSession_(payload, true); delete sess.password_hash; return OK_({ user: sess, app: appInfo_() }); }
   catch (err) { return errObj_(err); }
 }
 
 function logout_(payload) {
   const token = payload && payload.token;
-  if (token) { try { const sess = requireSession_(payload); logActivity_(sess, 'LOGOUT', 'AUTENTIKASI', 'Logout'); } catch (e) { } sCache_().remove(sessKey_(token)); }
+  if (token) { try { const sess = requireSession_(payload, true); logActivity_(sess, 'LOGOUT', 'AUTENTIKASI', 'Logout'); } catch (e) { } sCache_().remove(sessKey_(token)); }
   return OK_();
 }
 
@@ -831,6 +836,41 @@ const savePegawai = W_('PEGAWAI', function (payload, sess) {
   syncMonitoringForPegawai_(ins.id);
   logActivity_(sess, 'TAMBAH_PEGAWAI', 'PEGAWAI', 'Tambah pegawai: ' + ins.nama_lengkap + ' (' + ins.nip + ') dengan folder ' + folderLabel_(ins));
   return OK_({ id: ins.id });
+});
+
+// Reserve a server-generated id before writing either sheet. A retry after an
+// interrupted USERS update can finish linking the same row, never another row.
+const completeEmployeeProfile = W_('PEGAWAI', function (payload, sess) {
+  if (sess.role !== 'PEGAWAI') throw new Error('Hanya akun pegawai yang dapat mengisi data awal.');
+  if (sess.pegawai_id) return OK_({id: sess.pegawai_id}); // response lost/retry
+  const props = PropertiesService.getScriptProperties();
+  const key = 'ONBOARD_' + sess.userId;
+  let id = props.getProperty(key);
+  let row = id && findObj_('PEGAWAI', id);
+  if (row) {
+    if (isPegawaiArchived_(row) || readAll_('USERS').some(function(u) { return u.id !== sess.userId && u.pegawai_id === id; })) throw new Error('Data awal perlu diperiksa Super Admin sebelum melanjutkan.');
+  } else {
+    const d = payload.data || {};
+    const clean = {nama_lengkap: String(d.nama_lengkap || '').trim(), nip: String(d.nip || '').trim(), jenis_kepegawaian: String(d.jenis_kepegawaian || ''), status_pegawai: 'AKTIF'};
+    validatePegawai_(clean, '');
+    if (!id) {
+      id = 'PGW-' + Utilities.getUuid().replace(/-/g, '').toUpperCase();
+      if (findObj_('PEGAWAI', id)) throw new Error('ID pegawai bertabrakan. Silakan coba lagi.');
+      props.setProperty(key, id);
+    }
+    clean.id = id; clean.kode_folder = nextKodeFolder_();
+    row = insertObj_('PEGAWAI', clean, 'PGW');
+    SpreadsheetApp.flush(); // persist reservation row before linking the account
+  }
+  updateObj_('USERS', sess.userId, {pegawai_id: id});
+  SpreadsheetApp.flush();
+  // The account is linked even if cleanup, logging, or optional setup fails.
+  // Folders are also created lazily on first upload/edit.
+  try { props.deleteProperty(key); } catch (e) { /* safe to retry later */ }
+  try { const folder = ensurePegawaiFolders_(row); updateObj_('PEGAWAI', id, {folder_drive_id: folder.getId()}); } catch (e) { /* do not create another employee on retry */ }
+  try { syncMonitoringForPegawai_(id); } catch (e) { /* no TMT data required during onboarding */ }
+  try { logActivity_(sess, 'TAMBAH_PEGAWAI', 'PEGAWAI', 'Data awal pegawai dibuat: ' + id); } catch (e) { /* linking already saved */ }
+  return OK_({id: id});
 });
 
 const setPegawaiStatus = W_('PEGAWAI', function (payload, sess) {
@@ -2108,7 +2148,7 @@ const saveUser = W_('PENGGUNA', function (payload, sess) {
   const perms = Array.isArray(d.permissions) ? d.permissions.filter(function (m) { return MODULES.indexOf(m) !== -1; }) : [];
   const users = readAll_('USERS');
   const linkedId = String(d.pegawai_id || '');
-  if (d.role === 'PEGAWAI') {
+  if (d.role === 'PEGAWAI' && linkedId) {
     const person = linkedId && findObj_('PEGAWAI',linkedId);
     if (!person || isPegawaiArchived_(person)) throw new Error('Pilih pegawai yang tidak diarsipkan.');
     if (users.some(function(u){return u.id !== payload.id && u.role === 'PEGAWAI' && u.pegawai_id === linkedId;})) throw new Error('Pegawai sudah memiliki akun.');
@@ -2116,6 +2156,7 @@ const saveUser = W_('PENGGUNA', function (payload, sess) {
   if (payload.id) {
     const u = findObj_('USERS', payload.id);
     if (!u || (sess.role === 'OPERATOR' && u.role !== 'OPERATOR')) throw new Error('Pengguna tidak ditemukan.');
+    if (u.role === 'PEGAWAI' && u.pegawai_id && d.role === 'PEGAWAI' && !linkedId) throw new Error('Akun yang sudah terhubung tidak dapat dikosongkan; pilih pegawai yang sesuai.');
     if (users.some(function(x) { return x.id !== u.id && String(x.username).toLowerCase() === username; })) throw new Error('Username tidak tersedia.');
     if (u.id === sess.userId && d.status === 'NONAKTIF') throw new Error('Akun sendiri tidak dapat dinonaktifkan.');
     if (u.role === 'SUPER_ADMIN' && u.status === 'AKTIF' && d.status === 'NONAKTIF' && !users.some(function(x) { return x.id !== u.id && x.role === 'SUPER_ADMIN' && x.status === 'AKTIF'; })) throw new Error('Minimal harus ada satu SUPER ADMIN aktif.');
@@ -2406,11 +2447,11 @@ function getWebAppUrl_(payload) {
 /** Explicit RPC allowlist; private helpers cannot be invoked by browser clients. */
 // These handlers validate their own session. Avoid the dispatcher's duplicate
 // USERS sheet read, while retaining authorization inside each handler.
-[checkSession_, changePassword_, previewFile_, downloadFile_, listKategori_].forEach(function(fn) { fn.checksSession = true; });
+[checkSession_, logout_, changePassword_, previewFile_, downloadFile_, listKategori_].forEach(function(fn) { fn.checksSession = true; });
 
 function api(request) {
   request = request || {};
-  const methods = { login: login_, checkSession: checkSession_, getWebAppUrl: getWebAppUrl_, logout: logout_, changePassword: changePassword_, requestPasswordReset: requestPasswordReset_, listKategori: listKategori_, saveKategori: saveKategori, previewFile: previewFile_, downloadFile: downloadFile_, listPegawai: listPegawai, listPegawaiOptions: listPegawaiOptions, getPegawaiDetail: getPegawaiDetail, savePegawai: savePegawai, setPegawaiStatus: setPegawaiStatus, archivePegawai: archivePegawai, restorePegawai: restorePegawai, listFoto: listFoto, uploadFoto: uploadFoto, setFotoAktif: setFotoAktif, deleteFoto: deleteFoto, listDokumen: listDokumen, uploadDokumen: uploadDokumen, updateDokumenMeta: updateDokumenMeta, replaceDokumen: replaceDokumen, deleteDokumen: deleteDokumen, listEkinerja: listEkinerja, uploadEkinerja: uploadEkinerja, listSkp: listSkp, uploadSkp: uploadSkp, editKinerjaDokumen: editKinerjaDokumen, deleteEkinerja: deleteEkinerja, deleteSkp: deleteSkp, savePerjanjianPppk: savePerjanjianPppk, saveRiwayat: saveRiwayat, listRiwayat: listRiwayat, deleteRiwayat: deleteRiwayat, savePenilaian: savePenilaian, deletePenilaian: deletePenilaian, listVerifikasi: listVerifikasi, verifyDokumen: verifyDokumen, approveDokumen: approveDokumen, listPersetujuan: listPersetujuan, listMonitoringKP: listMonitoringKP, listMonitoringKGB: listMonitoringKGB, saveMonitoringKP: saveMonitoringKP, saveMonitoringKGB: saveMonitoringKGB, setKgbCompletion: setKgbCompletion, listNotifikasi: listNotifikasi, tandaiNotifikasi: tandaiNotifikasi, tandaiSemuaNotifikasi: tandaiSemuaNotifikasi, getDashboard: getDashboard, jalankanAlarm: jalankanAlarm, getLaporan: getLaporan, listUsers: listUsers, saveUser: saveUser, toggleUserStatus: toggleUserStatus, resetUserPassword: resetUserPassword, listLog: listLog, createBackup: createBackup, listBackup: listBackup, restoreBackup: restoreBackup };
+  const methods = { login: login_, checkSession: checkSession_, getWebAppUrl: getWebAppUrl_, logout: logout_, changePassword: changePassword_, requestPasswordReset: requestPasswordReset_, listKategori: listKategori_, saveKategori: saveKategori, previewFile: previewFile_, downloadFile: downloadFile_, listPegawai: listPegawai, completeEmployeeProfile: completeEmployeeProfile, listPegawaiOptions: listPegawaiOptions, getPegawaiDetail: getPegawaiDetail, savePegawai: savePegawai, setPegawaiStatus: setPegawaiStatus, archivePegawai: archivePegawai, restorePegawai: restorePegawai, listFoto: listFoto, uploadFoto: uploadFoto, setFotoAktif: setFotoAktif, deleteFoto: deleteFoto, listDokumen: listDokumen, uploadDokumen: uploadDokumen, updateDokumenMeta: updateDokumenMeta, replaceDokumen: replaceDokumen, deleteDokumen: deleteDokumen, listEkinerja: listEkinerja, uploadEkinerja: uploadEkinerja, listSkp: listSkp, uploadSkp: uploadSkp, editKinerjaDokumen: editKinerjaDokumen, deleteEkinerja: deleteEkinerja, deleteSkp: deleteSkp, savePerjanjianPppk: savePerjanjianPppk, saveRiwayat: saveRiwayat, listRiwayat: listRiwayat, deleteRiwayat: deleteRiwayat, savePenilaian: savePenilaian, deletePenilaian: deletePenilaian, listVerifikasi: listVerifikasi, verifyDokumen: verifyDokumen, approveDokumen: approveDokumen, listPersetujuan: listPersetujuan, listMonitoringKP: listMonitoringKP, listMonitoringKGB: listMonitoringKGB, saveMonitoringKP: saveMonitoringKP, saveMonitoringKGB: saveMonitoringKGB, setKgbCompletion: setKgbCompletion, listNotifikasi: listNotifikasi, tandaiNotifikasi: tandaiNotifikasi, tandaiSemuaNotifikasi: tandaiSemuaNotifikasi, getDashboard: getDashboard, jalankanAlarm: jalankanAlarm, getLaporan: getLaporan, listUsers: listUsers, saveUser: saveUser, toggleUserStatus: toggleUserStatus, resetUserPassword: resetUserPassword, listLog: listLog, createBackup: createBackup, listBackup: listBackup, restoreBackup: restoreBackup };
   if (!Object.prototype.hasOwnProperty.call(methods, request.action)) return {ok:false,error:"Operasi tidak tersedia."};
   apiRequestActive_ = true; apiSpreadsheetCache_ = null; apiPegawaiSchemaChecked_ = false; apiAction_ = request.action;
   try { if (!methods[request.action].checksSession && ['login','requestPasswordReset'].indexOf(request.action) === -1) requireSession_(request.payload || {}); return methods[request.action](request.payload || {}); }

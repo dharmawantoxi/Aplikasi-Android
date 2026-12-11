@@ -12,6 +12,9 @@ for (const entry of ['api', 'doGet', 'onOpen', 'runSetup_']) {
 }
 assert.doesNotThrow(() => JSON.parse(source('appsscript.json')));
 const launcher = source('Windows/launcher.ps1');
+assert(launcher.includes('Pegawai tidak perlu akses spreadsheet.') && !launcher.includes('Pilih profil yang memiliki akses ke spreadsheet.'), 'profile guidance must not require direct spreadsheet access');
+assert(launcher.includes('Pilih Execute as: Me') && launcher.includes('lihat README bagian akses pegawai'), 'wizard points owner to deployment guidance');
+assert(source('Windows/BACA-DULU.txt').includes('tidak perlu memakai akun pemilik atau diberi akses langsung ke spreadsheet'), 'Windows guide distinguishes application and spreadsheet access');
 for (const name of ['Code.gs', 'setup.gs', 'index.html', 'appsscript.json']) {
   assert(launcher.includes(`'${name}'`), `bundled filename missing: ${name}`);
   assert(source(name).trim(), `${name} must not be empty`);
