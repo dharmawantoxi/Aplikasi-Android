@@ -346,21 +346,35 @@ function profileFold(key,title,content,open=true){
 }
 const profileTabs=['Data Pribadi','Kepegawaian','Foto Pegawai','SK Pengangkatan','Riwayat Pangkat','Riwayat KGB','Jabatan dan Mutasi','Pendidikan','Diklat dan Sertifikat','Arsip e-Kinerja','SKP','Penilaian Kinerja','Cuti dan Izin','Penghargaan','Dokumen Lainnya','Riwayat Perubahan'];
 function profileTable(headers, data){return table(headers,data)}
+// Sort display copies only. Missing/invalid dates are kept last; equal keys
+// retain their original order. Never infer event dates from upload timestamps.
+function profileYearKey(value){const v=String(value??'').trim();return /^\d{4}$/.test(v)&&Number(v)>0?v+'-00-00':''}
+function profileDateKey(value){
+ const v=String(value??'').trim(),match=/^(\d{4})-(\d{2})-(\d{2})(?:[ T](\d{2}):(\d{2})(?::(\d{2}))?)?$/.exec(v);
+ if(!match)return '';const y=Number(match[1]),m=Number(match[2]),d=Number(match[3]),h=Number(match[4]||0),min=Number(match[5]||0),sec=Number(match[6]||0);
+ if(y<1||m<1||m>12||d<1||d>31||h>23||min>59||sec>59)return '';
+ const date=new Date(0);date.setUTCFullYear(y,m-1,d);if(date.getUTCFullYear()!==y||date.getUTCMonth()!==m-1||date.getUTCDate()!==d)return '';
+ return `${match[1]}-${match[2]}-${match[3]} ${match[4]||'00'}:${match[5]||'00'}:${match[6]||'00'}`;
+}
+function profileNewest(items,key){return (items||[]).map((item,index)=>({item,index,key:key(item)||''})).sort((a,b)=>a.key===b.key?a.index-b.index:!a.key?1:!b.key?-1:a.key>b.key?-1:1).map(x=>x.item)}
+function profileDocumentKey(d,kind){return kind==='arsip'?profileDateKey(d.tanggal_dokumen):profileYearKey(d.tahun)}
+const profileHistoryKeys={PANGKAT:r=>profileDateKey(r.tmt),KGB:r=>profileDateKey(r.tmt_kgb),JABATAN:r=>profileDateKey(r.tmt),PENDIDIKAN:r=>profileYearKey(r.tahun_lulus),DIKLAT:r=>profileYearKey(r.tahun)};
 function profileDocumentActions(d,kind){return (d.drive_file_id?btn('preview',d.drive_file_id,'Preview')+btn('download',d.drive_file_id,'Unduh'):'')+(kind==='arsip'?btn('profileEditDoc',d.id,'Edit informasi'):'')+btn('profileDeleteDoc',kind+'|'+d.id,'Hapus')}
 function docRows(docs,kind='arsip'){
- if(kind!=='arsip')return profileTable(['Dokumen','Kategori','Aksi'],docs.map(d=>[esc(d.nama_dokumen),esc(d.kategori||d.jenis_dokumen||d.periode),profileDocumentActions(d,kind)]));
- return profileTable(['Dokumen','Kategori','Subkategori','Nomor dokumen','Tanggal tercatat','Keterangan','Aksi'],docs.map(d=>[esc(d.nama_dokumen||'—'),esc(d.kategori||'—'),esc(d.sub_kategori||'—'),esc(d.nomor_dokumen||'—'),esc(d.tanggal_dokumen||'—'),esc(d.keterangan||'—'),profileDocumentActions(d,kind)]));
+ const ordered=profileNewest(docs,d=>profileDocumentKey(d,kind));
+ if(kind!=='arsip')return profileTable(['Dokumen','Tahun','Kategori','Aksi'],ordered.map(d=>[esc(d.nama_dokumen),esc(d.tahun||'—'),esc(d.kategori||d.jenis_dokumen||d.periode),profileDocumentActions(d,kind)]));
+ return profileTable(['Dokumen','Kategori','Subkategori','Nomor dokumen','Tanggal tercatat','Keterangan','Aksi'],ordered.map(d=>[esc(d.nama_dokumen||'—'),esc(d.kategori||'—'),esc(d.sub_kategori||'—'),esc(d.nomor_dokumen||'—'),esc(d.tanggal_dokumen||'—'),esc(d.keterangan||'—'),profileDocumentActions(d,kind)]));
 }
 function profileAllDocuments(p){
  const items=[];
  if(allowed('ARSIP'))p.dokumen.forEach(d=>items.push({d,kind:'arsip',category:d.kategori||'Arsip'}));
  if(allowed('E_KINERJA'))p.e_kinerja.forEach(d=>items.push({d,kind:'ekinerja',category:'e-Kinerja'}));
  if(allowed('SKP'))p.skp.forEach(d=>items.push({d,kind:'skp',category:'SKP'}));
- items.sort((a,b)=>String(b.d.created_at||'').localeCompare(String(a.d.created_at||'')));
+ const ordered=profileNewest(items,item=>profileDocumentKey(item.d,item.kind));
  const groups=new Map();
- for(const item of items){const key=JSON.stringify([item.kind,item.category]);if(!groups.has(key))groups.set(key,[]);groups.get(key).push(item)}
+ for(const item of ordered){const key=JSON.stringify([item.kind,item.category]);if(!groups.has(key))groups.set(key,[]);groups.get(key).push(item)}
  const content=groups.size?[...groups.entries()].map(([key,entries])=>{
-  const list=entries.map(({d,kind,category})=>[esc(d.nama_dokumen||d.nama_file||'Dokumen'),esc(category),esc(d.sub_kategori||d.jenis_dokumen||'—'),esc(d.nomor_dokumen||'—'),esc(d.tanggal_dokumen||'—'),esc(d.keterangan||'—'),profileDocumentActions(d,kind)]);
+  const list=entries.map(({d,kind,category})=>[esc(d.nama_dokumen||d.nama_file||'Dokumen'),esc(category),esc(d.sub_kategori||d.jenis_dokumen||'—'),esc(d.nomor_dokumen||'—'),esc(d.tanggal_dokumen||(kind!=='arsip'?d.tahun:'')||'—'),esc(d.keterangan||'—'),profileDocumentActions(d,kind)]);
   const label=entries[0].category+' ('+entries.length+')';
   return profileFold('all-group|'+key,label,table(['Dokumen','Kategori','Subkategori / Jenis','Nomor dokumen','Tanggal tercatat','Keterangan','Aksi'],list),false);
  }).join(''):'<p class="notice">Belum ada dokumen pegawai.</p>';
@@ -370,9 +384,10 @@ const historyCategories={PANGKAT:'03_KEPANGKATAN',KGB:'04_KENAIKAN_GAJI_BERKALA'
 function profileLinkedSection(p,kind,category,title,entries,cols){
  const can=allowed(kind==='PANGKAT'?'MONITORING_KP':kind==='KGB'?'MONITORING_KGB':'PEGAWAI'),canDoc=allowed('ARSIP'),docs=canDoc?(p.dokumen||[]):[],used=new Set();
  const displayDoc=d=>d?`${esc(d.nama_dokumen||'Dokumen')}<br><small>Nomor dokumen: ${esc(d.nomor_dokumen||'—')} · Tanggal tercatat: ${esc(d.tanggal_dokumen||'—')} · ${esc(d.keterangan||'—')}</small><br>${profileDocumentActions(d,'arsip')}`:'—';
- const lines=(entries||[]).map(r=>{const docId=r.dokumen_id||r.arsip_id||'',d=docs.find(x=>x.id===docId);if(docId)used.add(docId);const info=cols.map(([key,label])=>`<b>${esc(label)}:</b> ${esc(r[key]||'—')}`).join('<br>');return [info,docId&&!d?(canDoc?'Dokumen terhubung tidak ditemukan':'Dokumen tidak tersedia'):displayDoc(d),can?(r.dokumen_id?'Bersumber dari SK terverifikasi':btn('editHistory',kind+'|'+r.id,'Edit')+btn('deleteHistory',kind+'|'+r.id,'Hapus')):'—']});
- docs.filter(d=>d.kategori===category&&!used.has(d.id)).forEach(d=>lines.push(['<span class="notice">Belum terhubung ke riwayat</span>',displayDoc(d),'—']));
- const body=`<p class="notice">Riwayat dan dokumen ditampilkan bersama. Dokumen lama yang belum terhubung tetap ditampilkan; pilih dokumen pada Edit riwayat untuk menghubungkannya. Menghapus riwayat tidak menghapus dokumen.</p>${can?btn('newHistory',kind,'Tambah riwayat dan dokumen'):''}${profileTable(['Riwayat','Dokumen','Aksi riwayat'],lines)}`;
+ const ordered=profileNewest(entries,profileHistoryKeys[kind]);
+ const lines=ordered.map(r=>{const docId=r.dokumen_id||r.arsip_id||'',d=docs.find(x=>x.id===docId);if(docId)used.add(docId);const info=cols.map(([key,label])=>`<b>${esc(label)}:</b> ${esc(r[key]||'—')}`).join('<br>');return [info,docId&&!d?(canDoc?'Dokumen terhubung tidak ditemukan':'Dokumen tidak tersedia'):displayDoc(d),can?(r.dokumen_id?'Bersumber dari SK terverifikasi':btn('editHistory',kind+'|'+r.id,'Edit')+btn('deleteHistory',kind+'|'+r.id,'Hapus')):'—']});
+ profileNewest(docs.filter(d=>d.kategori===category&&!used.has(d.id)),d=>profileDocumentKey(d,'arsip')).forEach(d=>lines.push(['<span class="notice">Belum terhubung ke riwayat</span>',displayDoc(d),'—']));
+ const body=`<p class="notice">Riwayat dan dokumen ditampilkan bersama. Riwayat diurutkan dari tanggal/tahun terbaru; tanggal/tahun kosong atau tidak valid dan dokumen yang belum terhubung ditampilkan di akhir. Dokumen lama yang belum terhubung tetap ditampilkan; pilih dokumen pada Edit riwayat untuk menghubungkannya. Menghapus riwayat tidak menghapus dokumen.</p>${can?btn('newHistory',kind,'Tambah riwayat dan dokumen'):''}${profileTable(['Riwayat','Dokumen','Aksi riwayat'],lines)}`;
  return profileFold('linked|'+kind,title,body);
 }
 async function openProfile(id, tab=0){
@@ -416,7 +431,7 @@ function personalDocsPanel(p){
  if(!allowed('ARSIP'))return '<p class="notice">Dokumen KK, KTP, NPWP, dan PBB memerlukan akses modul Arsip.</p>';
  const cards=Object.entries(personalDocs).map(([key,spec])=>{
    const docs=p.dokumen.filter(d=>personalDocMatches(d,spec));
-   const entries=docs.slice().sort((a,b)=>String(b.created_at||'').localeCompare(String(a.created_at||'')));
+   const entries=profileNewest(docs,d=>profileDocumentKey(d,'arsip'));
    const listing=entries.length?profileTable(['Dokumen','Tanggal','Keterangan','Aksi'],entries.map(d=>[esc(d.nama_dokumen),esc(d.tanggal_dokumen||'—'),esc(d.keterangan||'—'),(d.drive_file_id?btn('preview',d.drive_file_id,'Preview')+btn('download',d.drive_file_id,'Unduh'):'')+btn('profileDeleteDoc','arsip|'+d.id,'Hapus')])):'<div class="text-secondary small">Belum ada dokumen yang dikenali.</div>';
    return profileFold('personal|'+key,spec.label+' ('+entries.length+')',btn('personalDoc',key,'Unggah '+spec.label)+listing,false);
  }).join('');
@@ -475,7 +490,7 @@ if(t===1){
  body=profileFold('employment','Data kepegawaian',details(visible))+(historical.length?profileFold('employment-old','TMT dari jenis sebelumnya','<p class="notice">TMT dari jenis sebelumnya tetap tersimpan.</p>'+details(historical),false):'');
  if(pppk) body+=profileFold('contract|PPPK','Riwayat Perjanjian PPPK',perjanjianPanel(p));
 }
-if(t===2)body=allowed('FOTO')?profileFold('photos','Foto pegawai ('+p.foto_list.length+')',profileTable(['Versi','Tanggal','Status','Aksi'],p.foto_list.map(f=>[esc(f.versi),esc(f.tanggal_unggah),esc(f.status_aktif),btn('preview',f.drive_file_id,'Preview')+btn('download',f.drive_file_id,'Unduh')+(f.status_aktif!=='AKTIF'?btn('activatePhoto',f.id,'Aktifkan'):'')+btn('deletePhoto',f.id,'Hapus')]))):'<p>Modul foto tidak diizinkan. Hubungi Super Admin untuk meminta hak akses Foto Pegawai.</p>';
+if(t===2)body=allowed('FOTO')?profileFold('photos','Foto pegawai ('+p.foto_list.length+')',profileTable(['Versi','Tanggal','Status','Aksi'],profileNewest(p.foto_list,f=>profileDateKey(f.tanggal_unggah)).map(f=>[esc(f.versi),esc(f.tanggal_unggah),esc(f.status_aktif),btn('preview',f.drive_file_id,'Preview')+btn('download',f.drive_file_id,'Unduh')+(f.status_aktif!=='AKTIF'?btn('activatePhoto',f.id,'Aktifkan'):'')+btn('deletePhoto',f.id,'Hapus')]))):'<p>Modul foto tidak diizinkan. Hubungi Super Admin untuk meminta hak akses Foto Pegawai.</p>';
 if(t===3)body=allowed('ARSIP')?btn('profileUploadSk','','Tambah SK Pengangkatan')+profileFold('appointment','SK Pengangkatan',docRows(p.dokumen.filter(d=>d.kategori==='02_SK_PENGANGKATAN'))):'<p>Modul arsip tidak diizinkan.</p>';
 if(t===4)body=profileLinkedSection(p,'PANGKAT','03_KEPANGKATAN','Riwayat Pangkat dan Dokumen',p.riwayat_pangkat,[['pangkat','Pangkat'],['golongan','Golongan'],['nomor_sk','Nomor SK'],['tmt','TMT']]);
 if(t===5)body=profileLinkedSection(p,'KGB','04_KENAIKAN_GAJI_BERKALA','Riwayat KGB dan Dokumen',p.riwayat_kgb,[['gaji_pokok','Gaji pokok'],['nomor_sk','Nomor SK'],['tmt_kgb','TMT']]);
@@ -484,12 +499,12 @@ if(t===7)body=profileLinkedSection(p,'PENDIDIKAN','06_PENDIDIKAN','Riwayat Pendi
 if(t===8)body=profileLinkedSection(p,'DIKLAT','07_DIKLAT_DAN_SERTIFIKAT','Riwayat Diklat dan Sertifikat',p.riwayat_diklat,[['jenis','Jenis'],['nama_diklat','Diklat'],['penyelenggara','Penyelenggara'],['tahun','Tahun'],['nomor_sertifikat','Sertifikat']]);
 if(t===9)body=allowed('E_KINERJA')?btn('profileUpload','ekinerja','Unggah e-Kinerja')+profileFold('performance-docs','Dokumen e-Kinerja',docRows(p.e_kinerja,'ekinerja')):'<p>Modul e-Kinerja tidak diizinkan.</p>';
 if(t===10)body=allowed('SKP')?btn('profileUpload','skp','Unggah SKP')+profileFold('skp-docs','Dokumen SKP',docRows(p.skp,'skp')):'<p>Modul SKP tidak diizinkan.</p>';
-if(t===11)body=allowed('E_KINERJA')?btn('newPenilaian',p.id,'Tambah penilaian')+profileFold('ratings','Penilaian kinerja',profileTable(['Tahun','Periode','Capaian','Perilaku','Predikat','Aksi'],p.penilaian.map(d=>[esc(d.tahun),esc(d.periode),esc(d.nilai_capaian),esc(d.nilai_perilaku),esc(d.predikat),btn('editPenilaian',d.id,'Edit')+btn('deletePenilaian',d.id,'Hapus')]))):'<p>Modul e-Kinerja tidak diizinkan.</p>';
+if(t===11)body=allowed('E_KINERJA')?btn('newPenilaian',p.id,'Tambah penilaian')+profileFold('ratings','Penilaian kinerja',profileTable(['Tahun','Periode','Capaian','Perilaku','Predikat','Aksi'],profileNewest(p.penilaian,d=>profileYearKey(d.tahun)).map(d=>[esc(d.tahun),esc(d.periode),esc(d.nilai_capaian),esc(d.nilai_perilaku),esc(d.predikat),btn('editPenilaian',d.id,'Edit')+btn('deletePenilaian',d.id,'Hapus')]))):'<p>Modul e-Kinerja tidak diizinkan.</p>';
 if(t>=12&&t<=14){let cats=t===12?['11_CUTI_DAN_IZIN']:t===13?['12_PENGHARGAAN']:null;body=allowed('ARSIP')?profileFold('archive-tab|'+t,profileTabs[t],docRows(p.dokumen.filter(d=>cats?cats.includes(d.kategori):!['02_SK_PENGANGKATAN','11_CUTI_DAN_IZIN','12_PENGHARGAAN'].includes(d.kategori)))):'<p>Modul arsip tidak diizinkan.</p>'}
-if(t===15)body=allowed('LOG')?profileFold('revision','Riwayat perubahan',profileTable(['Tanggal','Aksi','Oleh','Catatan'],p.revisi.map(x=>[esc(x.created_at),esc(x.aksi),esc(x.oleh),esc(x.keterangan)]))):'<p>Riwayat perubahan hanya dapat dilihat Super Admin.</p>';
+if(t===15)body=allowed('LOG')?profileFold('revision','Riwayat perubahan',profileTable(['Tanggal','Aksi','Oleh','Catatan'],profileNewest(p.revisi,x=>profileDateKey(x.created_at)).map(x=>[esc(x.created_at),esc(x.aksi),esc(x.oleh),esc(x.keterangan)]))):'<p>Riwayat perubahan hanya dapat dilihat Super Admin.</p>';
 $('#profilePane').innerHTML=body}
 function perjanjianPanel(p){
- const rows=p.riwayat_perjanjian_pppk||[],docs=p.dokumen||[];
+ const rows=profileNewest(p.riwayat_perjanjian_pppk,r=>profileDateKey(r.tanggal_mulai)),docs=p.dokumen||[];
  return '<p class="notice">Catat setiap periode berdasarkan perjanjian. Tanggal pada data pegawai tidak berubah otomatis. Dokumen dapat diunggah melalui Unggah Dokumen, lalu dihubungkan di sini.</p>'+btn('newPerjanjian','','Tambah perjanjian')+profileTable(['Nomor','Mulai','Akhir','Dokumen','Keterangan','Aksi'],rows.map(r=>{const doc=docs.find(d=>d.id===r.dokumen_id);return [esc(r.nomor),esc(r.tanggal_mulai),esc(r.tanggal_akhir),doc?esc(doc.nama_dokumen)+(doc.drive_file_id?' '+btn('preview',doc.drive_file_id,'Preview'):''):(r.dokumen_id?'Dokumen tidak ditemukan':'—'),esc(r.keterangan||'—'),btn('editPerjanjian',r.id,'Edit')]}));
 }
 function perjanjianForm(entry=null){
