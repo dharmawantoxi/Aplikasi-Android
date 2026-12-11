@@ -14,15 +14,21 @@
 - `tests/ui.cjs`, `tests/navigation.cjs`, `tests/modal.cjs` — pengujian DOM, navigasi dan perlindungan formulir dengan jembatan Apps Script palsu.
 - `tests/performance.cjs` — pemeriksaan regresi jumlah permintaan dan hak akses dengan stub, bukan benchmark waktu nyata.
 
-## Hak operator dan perlindungan akun
+## Akun pegawai dan pembatasan akses
 
-Operator yang aktif dapat menggunakan semua modul kerja, termasuk foto, arsip, laporan, kategori, dan mengelola akun operator lain, tanpa pengaturan izin modul satu per satu. Ini termasuk melihat, mengubah, mengunggah dan menghapus data pegawai serta mereset password operator lain. Berikan akun operator hanya kepada orang yang dipercaya. Daftar izin lama tetap disimpan untuk kompatibilitas, tetapi tidak lagi membatasi modul operator.
+Super Admin dapat membuat akun untuk setiap pegawai melalui **Pengguna → Tambah Pengguna**, pilih role **PEGAWAI**, pilih pegawai yang sudah ada, isi username, nama dan password, lalu simpan. Satu pegawai hanya dapat dikaitkan ke satu akun PEGAWAI, termasuk akun yang sedang nonaktif. Super Admin dapat menonaktifkan akun, mereset password, atau mengganti kaitan pegawainya. Minta pegawai mengganti password lewat menu akun. Data pegawai yang diarsipkan tidak dapat dipakai untuk login sampai dipulihkan.
 
-Akun Super Admin tidak muncul pada daftar pengguna operator. Operator tidak dapat membuat atau menaikkan peran menjadi Super Admin, maupun mengubah username, password, status, atau akun Super Admin lewat API. Identitas dan rincian log aplikasi dianonimkan untuk operator; aslinya tetap disimpan untuk Super Admin. **Backup dan pemulihan tetap khusus Super Admin**, karena backup memuat data akun. Nama orang masih dapat muncul dalam data pegawai dan isi dokumen; pembatasan aplikasi tidak menggantikan kontrol akses Google Sheets, Drive, Apps Script, atau backup. Jangan memberikan akses langsung ke sumber data kepada pihak yang tidak boleh mengelola akun.
+- Akun **PEGAWAI** dapat melihat profil, data, foto, serta preview dan unduhan dokumen pegawai lain. **Ini termasuk data dan dokumen pribadi yang sensitif**; pastikan seluruh pegawai memang berwenang melihatnya sebelum fitur diuji atau digunakan.
+- Pegawai dapat langsung menyimpan biodata, foto, dokumen, riwayat, penilaian, dan monitoring miliknya sendiri tanpa persetujuan; dokumen dan riwayat milik sendiri dapat dihapus sesuai batasan dokumen yang terhubung. Pegawai tidak dapat mengubah atau menghapus data dan dokumen pegawai lain, membuat/mengarsipkan/memulihkan pegawai, mengubah status pegawai, mengelola kategori, akun, backup, atau menjalankan operasi global. Profil pegawai lain tetap dapat dibuka untuk dibaca.
+- **OPERATOR** masih dapat melihat dan mengubah seluruh data kerja, sehingga hanya cocok untuk petugas tepercaya. Pengelolaan seluruh akun serta backup dan pemulihan kini khusus **SUPER_ADMIN**. Hak modul lama operator tetap disimpan untuk kompatibilitas. Log untuk selain Super Admin dianonimkan.
 
-Untuk memperbarui instalasi, salin **Code.gs** dan **index.html** yang baru ke proyek Apps Script yang digunakan, lalu **Deploy → Manage deployments → Edit → New version → Deploy**. Jika proyek lama menggabungkan `Code.gs` dan `setup.gs` dalam satu berkas, pertahankan gabungan dengan menyalin kedua sumber sesuai panduan. Jangan jalankan ulang setup, buat spreadsheet baru, atau mengganti akun/password untuk pembaruan ini. Membangun ulang EXE saja tidak memperbarui web app yang telah di-deploy. Keluar dan masuk kembali setelah pembaruan.
+Pembatasan kepemilikan diperiksa di server berdasarkan ID pegawai yang tersimpan pada akun saat permintaan diproses; ID dari formulir tidak cukup untuk memberi hak akses. Kaitkan akun dengan teliti. Menonaktifkan akun, mengarsipkan pegawai, mengganti password, atau mengganti role/kaitan diperiksa lagi pada permintaan berikutnya. Tampilan yang sedang terbuka mungkin masih menampilkan tombol lama setelah perubahan akun; keluar dan masuk lagi untuk memperbaruinya. Jika file atau folder terdeteksi terkait ke lebih dari satu pegawai, operasi yang berisiko ditolak dan perlu diperiksa Super Admin.
 
-> **EXE yang tersimpan di root repository belum dibangun ulang untuk perubahan akses operator ini.** Jangan menyalin kode dari panduan dalam EXE lama untuk pembaruan ini. Gunakan sumber terbaru dalam ZIP, atau buat EXE baru dengan `Windows/build.bat` seperti di bawah. EXE lama tetap dapat membuka deployment, tetapi tidak memperbarui kode web.
+Pembaruan memerlukan **Code.gs**, **setup.gs** dan **index.html** terbaru serta versi deployment baru. Cadangkan spreadsheet dan kode sebelum memperbarui; **jangan jalankan ulang setup**. Kolom `pegawai_id` akan ditambahkan di akhir sheet `USERS` bila kosong. Jika header atau kolom itu berisi data lain, aplikasi berhenti dan tidak menimpa data; periksa salinan spreadsheet terlebih dahulu. Pembaruan kode atau ZIP tidak otomatis mengubah deployment Google; ikuti petunjuk deployment di bawah. Backup database tidak mencakup file Drive dan pemulihan tidak memulihkan akun; setelah pemulihan, Super Admin harus memeriksa kembali kaitan akun ke data pegawai.
+
+Pembatasan aplikasi tidak menggantikan pembatasan akses langsung ke Sheets, Drive, Apps Script, dan backup. Pengujian lokal menggunakan layanan tiruan, bukan audit keamanan atau pengujian layanan Google. Gunakan hanya data fiktif sampai pengujian langsung dan audit selesai.
+
+> EXE lama tidak otomatis diperbarui. Gunakan sumber dalam ZIP terbaru atau buat ulang EXE dengan `Windows/build.bat`; memperbarui EXE saja tidak memperbarui deployment web.
 
 ## Splash screen
 
@@ -128,7 +134,7 @@ Pembaruan memerlukan `Code.gs` dan HTML `index` terbaru serta deployment versi b
 
 ## Unggah KK, KTP, NPWP, dan PBB
 
-Buka **Data Pegawai → Profil → Data Pribadi**, lalu gunakan tombol **Unggah KK**, **Unggah KTP**, **Unggah NPWP**, atau **Unggah PBB**. Operator dan Super Admin dapat membuka profil serta mengunggah atau melihat dokumen. Pilih PDF, JPG, atau PNG; keterangan dapat digunakan untuk membedakan tahun PBB. Jika tanggal dokumen dikosongkan, sistem mencatat tanggal unggah. Daftar menyediakan preview dan unduhan sesuai hak akses.
+Buka **Data Pegawai → Profil → Data Pribadi**, lalu gunakan tombol **Unggah KK**, **Unggah KTP**, **Unggah NPWP**, atau **Unggah PBB**. Super Admin dan Operator dapat mengunggah dokumen semua pegawai; akun PEGAWAI dapat melihat dokumen pegawai lain dan mengunggah dokumen miliknya sendiri. Pilih PDF, JPG, atau PNG; keterangan dapat digunakan untuk membedakan tahun PBB. Jika tanggal dokumen dikosongkan, sistem mencatat tanggal unggah. Daftar menyediakan preview dan unduhan sesuai hak akses.
 
 Pada profil pegawai, tombol **Unggah Dokumen** juga tersedia untuk memilih kategori dan subkategori arsip sendiri, termasuk nomor, tanggal, dan keterangan. Tab **Arsip e-Kinerja** dan **SKP** memiliki tombol unggah khusus. Pegawai otomatis diambil dari profil yang sedang dibuka; setelah berhasil, profil dimuat ulang pada tab yang sama.
 
@@ -163,7 +169,7 @@ Percobaan yang gagal sebelumnya mungkin sudah membuat file di folder Drive pegaw
 
 - Percobaan login yang gagal dibatasi untuk akun terdaftar: setelah lima kegagalan, login akun ditunda 15 menit. Username dan email akun yang sama berbagi penghitung. Administrator dapat membuka kembali akun dengan reset password; password baru tetap minimal 6 karakter sesuai kebijakan saat ini. Usaha menggunakan nama yang tidak dikenal juga dibatasi melalui cache sementara.
 - Permintaan reset password untuk akun yang sama dibatasi satu kali per 15 menit, termasuk saat menggunakan email sebagai pengganti username. Respons dibuat sama untuk akun yang ditemukan atau tidak.
-- Operator dapat mengakses seluruh data modul kerja; akun Super Admin dan backup tetap dibatasi sebagaimana dijelaskan di atas.
+- Operator dapat mengakses seluruh data modul kerja; pengelolaan semua akun dan backup dibatasi untuk Super Admin. Akun PEGAWAI hanya mengubah data miliknya.
 
 Ini **belum merupakan audit keamanan atau perlindungan menyeluruh**. Pembatasan akun dapat disalahgunakan untuk membuat akun terkunci sementara, cache untuk nama tidak dikenal dapat terhapus, dan belum ada pembatasan berdasarkan IP atau deteksi serangan terdistribusi. Password masih menggunakan SHA-256 tersalt, bukan fungsi derivasi password lambat. Hak akses endpoint lain, alur reset, isolasi sesi, keamanan Drive serta backup file masih perlu pengembangan dan uji langsung. Gunakan password unik yang lebih panjang bila memungkinkan dan aktifkan verifikasi dua langkah pada akun Google pengelola.
 
@@ -187,7 +193,7 @@ Laporan tabel menyediakan ekspor **CSV, XLSX, dan PDF** serta cetak. XLSX dan PD
 
 Menu Verifikasi dan Persetujuan beserta tombolnya telah dihilangkan dari antarmuka; laporan dan angka khusus verifikasi juga tidak ditampilkan. Catat riwayat KGB secara manual pada profil pegawai. Sinkronisasi KGB berbasis verifikasi tidak lagi ditawarkan pada formulir unggah: dokumen lama yang masih menunggu verifikasi tidak otomatis membuat riwayat KGB. Periksa riwayat yang sudah ada sebelum menambahkan catatan agar tidak duplikat.
 
-Perubahan ini **tidak menghapus data atau riwayat verifikasi/persetujuan lama**, juga tidak menonaktifkan fungsi RPC lama di backend. Akun yang telah memiliki hak VERIFIKASI atau PERSETUJUAN tetap menyimpan hak tersebut, meski tidak dapat mengelolanya melalui formulir baru. Penghapusan menu bukan pencabutan akses API; untuk menghapus hak tersebut atau menonaktifkan endpoint diperlukan perubahan backend tersendiri. Catatan KGB lama yang terhubung ke SK tetap mengikuti batasan edit/hapus sebelumnya.
+Perubahan ini **tidak menghapus data atau riwayat verifikasi/persetujuan lama**, juga tidak menonaktifkan fungsi RPC lama di backend. Operator dan Super Admin masih dapat mengakses endpoint lama; akun PEGAWAI tidak dapat menggunakannya. Daftar hak lama tetap tersimpan tetapi tidak lagi membatasi Operator. Penghapusan menu bukan pencabutan akses API bagi Operator; untuk menghapus hak tersebut atau menonaktifkan endpoint diperlukan perubahan backend tersendiri. Catatan KGB lama yang terhubung ke SK tetap mengikuti batasan edit/hapus sebelumnya.
 
 ## Kekurangan penting
 
@@ -249,7 +255,7 @@ Di **Data Pegawai → Profil**, tombol **Hapus** tersedia pada dokumen pribadi, 
 
 Tombol **Hapus** pada daftar Data Pegawai mengarsipkan pegawai secara reversibel, bukan menghapus permanen. Data pegawai, foto, dokumen dan riwayat tetap berada di Sheets dan Drive. Pegawai diarsipkan tidak muncul dalam daftar utama, pemilihan pegawai, hitungan pegawai dashboard atau laporan daftar pegawai; arsip dokumen dan catatan monitoring yang sudah ada tetap dapat terlihat pada modul masing-masing. Pengingat KGB aktif tidak dikirim selama diarsipkan. Untuk mengembalikan, pilih filter status **Pegawai diarsipkan** lalu **Pulihkan**; status sebelumnya dikembalikan. NIP tetap terpakai oleh data yang diarsipkan dan tidak dapat dipakai ulang untuk pegawai baru.
 
-Pengarsipan dan penghapusan dokumen tersedia untuk Operator dan Super Admin. Pembaruan memerlukan penggantian `Code.gs` dan `index` pada Apps Script dan deployment versi baru; tidak perlu menjalankan setup ulang. Jika proyek menggunakan `Code.gs` gabungan dengan `setup.gs`, pertahankan bagian setup ketika memperbarui. Uji fitur dengan data fiktif terlebih dahulu.
+Pengarsipan pegawai tersedia untuk Operator dan Super Admin; penghapusan dokumen juga tersedia bagi pemilik akun PEGAWAI untuk dokumennya sendiri sesuai pembatasan di atas. Pembaruan memerlukan penggantian `Code.gs` dan `index` pada Apps Script dan deployment versi baru; tidak perlu menjalankan setup ulang. Jika proyek menggunakan `Code.gs` gabungan dengan `setup.gs`, pertahankan bagian setup ketika memperbarui. Uji fitur dengan data fiktif terlebih dahulu.
 
 ## Pengujian
 
