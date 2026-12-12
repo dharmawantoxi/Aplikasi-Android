@@ -81,7 +81,7 @@ def verified_feedback(rows, provider, session):
     return tuple(reversed(items))
 
 
-def predict(provider, bars, forming, timeout, feedback=(), capture_time=None):
+def predict(provider, bars, forming, timeout, feedback=(), capture_time=None, entry_limit=30):
     if provider not in ONLINE:
         raise ValueError('Penyedia tidak dikenal')
     var = KEYS[provider]
@@ -123,7 +123,9 @@ def predict(provider, bars, forming, timeout, feedback=(), capture_time=None):
         elif previous:
             prompt += f' Pertahankan metode {previous} pada chart baru.'
         prompt += (' Untuk setiap jawaban arah, tambahkan pemisah | dan nama metode yang digunakan. '
-                   'Format: KEPUTUSAN|METODE. Pilih dan namai sendiri strategi dengan label singkat yang konsisten.')
+                   f'Format: KEPUTUSAN|METODE|DETIK. Pilih detik klik berupa bilangan bulat 1 sampai {entry_limit} '
+                   'sejak awal menit lokal, bukan jeda sejak jawaban. Gunakan snapshot candle berjalan, '
+                   'perhatikan jam baca dan sisakan waktu untuk jawaban tiba. Namai sendiri metode secara konsisten.')
     headers = {'Content-Type': 'application/json'}
     if provider in CHAT:
         url, model = CHAT[provider]
@@ -151,14 +153,18 @@ def predict(provider, bars, forming, timeout, feedback=(), capture_time=None):
         token = text.strip().upper()
         method = ''
         suffix = ''
+        second = None
         if provider == GEMINI:
-            token, _, method = (part.strip() for part in token.partition('|'))
+            token, method, timing = (part.strip() for part in token.split('|'))
+            if not timing.isascii() or not timing.isdecimal() or not 1 <= int(timing) <= min(30, entry_limit):
+                return CloseSignal(reason='Gemini: detik entry tidak valid; tanpa klik.')
+            second = int(timing)
             method = method_label(method)
             if not method or (previous and not review and method != previous):
                 return CloseSignal(reason='Jawaban Gemini tidak sesuai format atau aturan metode; tanpa klik.')
-            suffix = f' • metode {method}'
+            suffix = f' • metode {method} • target detik {second}'
         direction = {'HIGHER': 1, 'LOWER': -1}[token]
-        return CloseSignal(direction, f'Tebakan {provider}{suffix}', online_method=method)
+        return CloseSignal(direction, f'Tebakan {provider}{suffix}', online_method=method, entry_second=second)
     except HTTPError as exc:
         return CloseSignal(reason=f'{provider}: HTTP {exc.code}; periksa kunci, model dan kuota.')
     except (URLError, OSError, ValueError, KeyError, IndexError, TypeError, AttributeError):
