@@ -1018,15 +1018,6 @@ class CandleLabApp(tk.Tk):
             self.state.direction_mode = mode.get()
             self._save()
         mode.bind("<<ComboboxSelected>>", save_mode)
-        text(parent, "Pemantauan candle Gemini", 9, INK).pack(anchor="w")
-        monitor = ttk.Combobox(parent, values=("A · Satu konfirmasi", "B · Penilaian berkala"),
-                               state="disabled" if self.live_active else "readonly")
-        monitor.current(int(self.state.gemini_monitor_mode == "B"))
-        monitor.pack(anchor="w")
-        def save_monitor(_event):
-            self.state.gemini_monitor_mode = "B" if monitor.current() == 1 else "A"
-            self._save()
-        monitor.bind("<<ComboboxSelected>>", save_monitor)
         check = ttk.Checkbutton(
             parent, text="Abaikan candle paling kanan\n(masih terbentuk)",
             variable=self.exclude_forming_var, command=self._live_setting_changed,
@@ -1695,9 +1686,6 @@ class CandleLabApp(tk.Tk):
         result = event.result
         if result is None:
             return
-        tracking = getattr(self, '_gemini_tracking', None)
-        if tracking and tracking[0] is self.minute_gate and event.captured and int(event.captured//60) == tracking[1]:
-            tracking[2].append((event.captured, tuple(result.candles)))
         if not result.candles:
             self.minute_gate.previous = None
             self.minute_gate.reason = "Tidak ada candle terbaca; periksa area chart."
@@ -1776,21 +1764,11 @@ class CandleLabApp(tk.Tk):
         self._log(INFO, f"{provider} • input OHLC • {online_ai.candle_counts(context)}")
         feedback = online_ai.verified_feedback(self.state.positions, provider, self.position_session)
 
-        frames = [(captured, bars)]
-        if provider == online_ai.GEMINI:
-            self._gemini_tracking = (gate, int(captured//60), frames)
-        periodic = provider == online_ai.GEMINI and self.state.gemini_monitor_mode == "B"
-        last_request = time.monotonic()
-        confirmed = False
-        confirmed_bars = bars
-        decision_stamp = captured
-
         def work():
             result.put(online_ai.predict(provider, inputs, forming, remaining, feedback,
                                          datetime.fromtimestamp(captured).strftime("%H:%M:%S"), gate.entry_seconds))
 
         def poll(planned=None):
-            nonlocal confirmed, confirmed_bars, decision_stamp, deadline, last_request
             if not self.live_active or self.minute_gate is not gate or not gate.has_current_signal(captured):
                 return
             if time.time() > deadline:
@@ -1805,30 +1783,6 @@ class CandleLabApp(tk.Tk):
             if answer.entry_second is not None:
                 target = int(captured // 60) * 60 + answer.entry_second
                 now = time.time()
-                if not confirmed and now < target + 1:
-                    # Mulai konfirmasi dekat target, sisakan waktu jaringan.
-                    stamp, latest = frames[-1]
-                    final_check = now >= target - 5
-                    due = final_check or (periodic and time.monotonic() - last_request >= 3)
-                    if not due or stamp <= decision_stamp or not latest or now-stamp > 3:
-                        self.after(100, lambda: poll(answer))
-                        return
-                    samples = [(round(t % 60, 2), online_ai.snapshot(frame[-1:])[0])
-                               for t, frame in frames if frame]
-                    confirmed_bars = latest
-                    decision_stamp = stamp
-                    deadline = target + 1
-                    confirmed = final_check
-                    last_request = time.monotonic()
-                    stage = 'konfirmasi' if final_check else 'penilaian berkala'
-                    self._log(INFO, f'Gemini • {stage} detik {answer.entry_second} dengan {len(samples)} bacaan.')
-                    def check():
-                        result.put(online_ai.predict(provider, latest, True, max(.01, deadline-time.time()),
-                            feedback, datetime.fromtimestamp(stamp).strftime("%H:%M:%S"), gate.entry_seconds,
-                            confirmation=(answer, samples), interim=not final_check))
-                    threading.Thread(target=check, daemon=True).start()
-                    self.after(50, poll)
-                    return
                 if now < target:
                     if planned is None:
                         self._log(INFO, f'Gemini memilih detik {answer.entry_second}; menunggu waktu klik.')
@@ -1836,9 +1790,7 @@ class CandleLabApp(tk.Tk):
                     return
                 if now >= target + 1:
                     answer = CloseSignal(reason=f'Gemini: target detik {answer.entry_second} lewat; tanpa klik.')
-            if provider == online_ai.GEMINI:
-                self._gemini_tracking = None
-            self._finish_signal(confirmed_bars, decision_stamp, answer, online_ai.snapshot(confirmed_bars) if confirmed else context, forming)
+            self._finish_signal(bars, captured, answer, context, forming)
             self._refresh_live_panels(redraw_chart=False)
             self._refresh_live_hud()
             self._refresh_overlay()

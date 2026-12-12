@@ -81,7 +81,7 @@ def verified_feedback(rows, provider, session):
     return tuple(reversed(items))
 
 
-def predict(provider, bars, forming, timeout, feedback=(), capture_time=None, entry_limit=30, confirmation=None, interim=False):
+def predict(provider, bars, forming, timeout, feedback=(), capture_time=None, entry_limit=30):
     if provider not in ONLINE:
         raise ValueError('Penyedia tidak dikenal')
     var = KEYS[provider]
@@ -126,16 +126,6 @@ def predict(provider, bars, forming, timeout, feedback=(), capture_time=None, en
                    f'Format: KEPUTUSAN|METODE|DETIK. Pilih detik klik berupa bilangan bulat 1 sampai {entry_limit} '
                    'sejak awal menit lokal, bukan jeda sejak jawaban. Gunakan snapshot candle berjalan, '
                    'perhatikan jam baca dan sisakan waktu untuk jawaban tiba. Namai sendiri metode secara konsisten.')
-        if confirmation is not None:
-            plan, samples = confirmation
-            side = 'HIGHER' if plan.predicted_direction == 1 else 'LOWER'
-            stage = 'Penilaian berkala rencana' if interim else 'Konfirmasi akhir rencana'
-            prompt += (f'\n{stage} {side}|{plan.online_method}|{plan.entry_second}. '
-                       'Berikut urutan [detik lokal dalam menit, OHLC candle berjalan] terbaru: '
-                       + json.dumps(samples) + '. Putuskan arah akhir sendiri: pertahankan atau ubah arah, '
-                       f'tetap gunakan detik {plan.entry_second}. Untuk membatalkan jawab tepat BATAL.')
-        else:
-            prompt += ' Sisakan waktu untuk satu pembacaan baru dan konfirmasi API sebelum klik.'
     headers = {'Content-Type': 'application/json'}
     if provider in CHAT:
         url, model = CHAT[provider]
@@ -161,8 +151,6 @@ def predict(provider, bars, forming, timeout, feedback=(), capture_time=None, en
         else:
             text = ''.join(p['text'] for p in data['candidates'][0]['content']['parts'] if not p.get('thought'))
         token = text.strip().upper()
-        if provider == GEMINI and confirmation is not None and token == 'BATAL':
-            return CloseSignal(reason='Gemini membatalkan entry setelah melihat pergerakan candle.')
         method = ''
         suffix = ''
         second = None
@@ -171,8 +159,6 @@ def predict(provider, bars, forming, timeout, feedback=(), capture_time=None, en
             if not timing.isascii() or not timing.isdecimal() or not 1 <= int(timing) <= min(30, entry_limit):
                 return CloseSignal(reason='Gemini: detik entry tidak valid; tanpa klik.')
             second = int(timing)
-            if confirmation is not None and second != confirmation[0].entry_second:
-                return CloseSignal(reason="Gemini: detik konfirmasi berbeda; tanpa klik.")
             method = method_label(method)
             if not method or (previous and not review and method != previous):
                 return CloseSignal(reason='Jawaban Gemini tidak sesuai format atau aturan metode; tanpa klik.')
