@@ -89,15 +89,20 @@ def amount_text(crop):
     return proc.stdout.decode(errors='replace').strip() if not proc.returncode else ''
 
 
-def neutral_draw(row):
+def neutral_draw(row, arrow_left):
     w, h = row.size
-    result = amount_text(row.crop((w//2, h//2, w, h*9//10))).replace(' ', '')
+    # Kolom hasil sejajar nominal di dekat panah, bukan nama aset di tengah.
+    left = max(w//2, arrow_left - w//20)
+    result = amount_text(row.crop((left, h//2, w, h*9//10))).replace(' ', '')
+    # IQ Option: nominal nol disertai persentase nol dalam kurung.
+    if re.fullmatch(r'(?:\$|Rp)0(?:[.,]0+)?\(0(?:[.,]0+)?%\)', result, re.I):
+        return True
     if not re.fullmatch(r'(?:\$|Rp)[0-9]+(?:[.,][0-9]+)*', result, re.I):
         return False
     if re.fullmatch(r'(?:\$|Rp)0(?:[.,]0+)?', result, re.I):
         return True
     # Nominal positif netral hanya seri jika sama dengan modal pada baris itu.
-    header = row.crop((w//2, h//5, w, h//2))
+    header = row.crop((left, h//5, w, h//2))
     # Panah berwarna bukan bagian nominal modal dan dapat terbaca sebagai huruf.
     header.putdata([(255, 255, 255) if _color(rgb) else rgb for rgb in header.getdata()])
     stake = amount_text(header).replace(' ', '')
@@ -112,7 +117,7 @@ def read_row(row, diagnostic=None):
     arrow = marks(h//5, h//2)
     pnl = marks(h//2, h*9//10)
     if len(arrow) >= 5 and not pnl and len({c for _, _, c in arrow}) == 1:
-        if neutral_draw(row):
+        if neutral_draw(row, min(x for x, _, _ in arrow)):
             return arrow[0][2], 0
         if diagnostic is not None:
             diagnostic.append('panah terbaca; OCR hasil netral belum memastikan nol atau modal kembali'

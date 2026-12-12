@@ -64,7 +64,9 @@ class HistoryTests(unittest.TestCase):
         from candlelab.history import read_row
         pic = row('19:44', 1)
         pic.paste('white', (140, 40, 280, 80))
-        for texts, expected in [(['$0.00'], (1, 0)), (['Rp0'], (1, 0)),
+        for texts, expected in [(['$0 (0%)'], (1, 0)), (['Rp0 (0,00%)'], (1, 0)),
+                                (['$0 (5%)'], None), (['$230 (0%)'], None), (['(0%)'], None),
+                                (['$0.00'], (1, 0)), (['Rp0'], (1, 0)),
                                 (['Rp10.000', 'Rp10.000'], (1, 0)),
                                 (['Rp10.000', 'Rp20.000'], None), ([''], None), (['-$0.00'], None)]:
             with patch('candlelab.history.amount_text', side_effect=texts):
