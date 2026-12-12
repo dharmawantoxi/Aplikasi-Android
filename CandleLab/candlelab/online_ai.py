@@ -119,6 +119,8 @@ def predict(provider, bars, forming, timeout, feedback=(), capture_time=None, en
         if samples:
             prompt += ('\nPengamatan berurutan atas candle berjalan yang sama (bukan candle tambahan), '
                        '[detik sejak awal menit, [open, high, low, close]]: ' + json.dumps(samples) + '.')
+        prompt += (' Jika perlu data baru sebelum menentukan arah dan detik klik, jawab tepat BACA_BARU. '
+                   'Kamu boleh meminta lagi selama jendela entry masih terbuka.')
         last = feedback[-1] if feedback else ''
         previous = method_label(last[7:].partition(';')[0]) if last.startswith('Metode ') else ''
         if previous and review:
@@ -154,6 +156,8 @@ def predict(provider, bars, forming, timeout, feedback=(), capture_time=None, en
         else:
             text = ''.join(p['text'] for p in data['candidates'][0]['content']['parts'] if not p.get('thought'))
         token = text.strip().upper()
+        if provider == GEMINI and token == 'BACA_BARU':
+            return CloseSignal(reason="Gemini meminta bacaan baru.", signal_type="gemini_baca_baru")
         method = ''
         suffix = ''
         second = None
