@@ -11,7 +11,7 @@ class OnlineTests(unittest.TestCase):
     @patch('candlelab.online_ai.build_opener')
     def test_formats_and_rejection(self, opener):
         for provider, payload, expected in [(GPT, {'choices':[{'message':{'content':'HIGHER'}}]}, 1),
-                (GEMINI, {'candidates':[{'content':{'parts':[{'text':'LOWER|MOMENTUM'}]}}]}, -1), (GPT, {}, 0)]:
+                (GEMINI, {'candidates':[{'content':{'parts':[{'text':'LOWER|MOMENTUM|30'}]}}]}, -1), (GPT, {}, 0)]:
             opener.return_value.open.return_value = io.BytesIO(json.dumps(payload).encode())
             self.assertEqual(predict(provider, [Candle(1,2,1,2)], True, 2, ("LOWER: SALAH (LOSS)",), "12:01:03").predicted_direction, expected)
             if provider == GEMINI:
@@ -81,7 +81,7 @@ class OnlineTests(unittest.TestCase):
     @patch.dict('os.environ', {'GEMINI_API_KEY':'test'})
     @patch('candlelab.online_ai.build_opener')
     def test_post_loss_requests_normal_direction(self, opener):
-        for reply, direction in [('HIGHER|MOMENTUM', 1), ('LOWER|MOMENTUM', -1), ('TUNGGU', 0)]:
+        for reply, direction in [('HIGHER|MOMENTUM|1', 1), ('LOWER|MOMENTUM|30', -1), ('TUNGGU', 0), ('LOWER|MOMENTUM|31', 0), ('LOWER|MOMENTUM|0', 0)]:
             payload = {'candidates':[{'content':{'parts':[{'text':reply}]}}]}
             opener.return_value.open.return_value = io.BytesIO(json.dumps(payload).encode())
             signal = predict(GEMINI, [Candle(1,2,1,2)], True, 2, ('HIGHER: SALAH (LOSS)',))
@@ -111,7 +111,7 @@ class OnlineTests(unittest.TestCase):
         for score, method, valid in [(1,'KONTRAKSI VOLATILITAS',True), (1,'PERCEPATAN CLOSE',False),
                                      (-1,'KONTRAKSI VOLATILITAS',True), (-1,'PERCEPATAN CLOSE',True)]:
             row.broker_score = score
-            reply = 'LOWER|' + method
+            reply = 'LOWER|' + method + '|15'
             payload = {'candidates':[{'content':{'parts':[{'text':reply}]}}]}
             opener.return_value.open.return_value = io.BytesIO(json.dumps(payload).encode())
             signal = predict(GEMINI, [Candle(1,2,1,2)], True, 2, verified_feedback([row], GEMINI, session))

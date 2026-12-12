@@ -58,6 +58,7 @@ class CloseSignal:
     signal_type: str = ""
     learning_family: str = ""
     online_method: str = ""
+    entry_second: int | None = None
     green_probability = None  # Aturan arah, bukan estimasi peluang.
 
     @property

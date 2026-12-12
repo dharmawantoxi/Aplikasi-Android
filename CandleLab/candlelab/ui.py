@@ -808,13 +808,20 @@ class CandleLabApp(tk.Tk):
                 "aktifkan klik otomatis.",
                 parent=self)
 
-    def _maybe_auto_click(self, direction: int):
+    def _maybe_auto_click(self, direction: int, target_second=None):
         """Klik sekali per candle, hanya bila semua pengaman lolos."""
         if not self.auto_click_enabled or not self.state.click_region:
             return
         if direction not in (1, -1):
             return
-        if not self.minute_gate.can_enter(time.time(), self.minute_gate.entry_seconds, self.last_entry_minute):
+        def within_window(now):
+            if target_second is not None:
+                if int(now) % 60 != target_second:
+                    return False
+                now = int(now)
+            return self.minute_gate.can_enter(now, self.minute_gate.entry_seconds, self.last_entry_minute)
+
+        if not within_window(time.time()):
             self._click_problem("Sinyal kedaluwarsa atau menit ini sudah diklik.")
             return
         allowed, reason = self.click_guard.allow(time.monotonic())
@@ -835,7 +842,7 @@ class CandleLabApp(tk.Tk):
             if not guard.allowed:
                 self._click_problem(guard.reason)
                 return
-            if not self.minute_gate.can_enter(time.time(), self.minute_gate.entry_seconds, self.last_entry_minute):
+            if not within_window(time.time()):
                 self._click_problem("Jendela entry sudah lewat sebelum NEW OPTION.")
                 return
             left_click(point)
@@ -870,7 +877,7 @@ class CandleLabApp(tk.Tk):
             return
         # NEW OPTION dan pemeriksaan fokus bisa melewati batas waktu.
         now = time.time()
-        if not self.minute_gate.can_enter(now, self.minute_gate.entry_seconds, self.last_entry_minute):
+        if not within_window(now):
             self._click_problem("Jendela entry awal menit sudah lewat.")
             return
         self.last_entry_minute = int(now // 60)
@@ -1696,7 +1703,7 @@ class CandleLabApp(tk.Tk):
         changed = False
         if captured:
             if direct:
-                count = len(result.candles) - int(bool(self.exclude_forming_var.get()))
+                count = len(result.candles) - int(self.live_strategy != online_ai.GEMINI and bool(self.exclude_forming_var.get()))
                 wait = online_ai.wait_for_result(self.state.positions, self.position_session,
                                                  self.auto_click_enabled, self.state.history_region)
                 if wait:
@@ -1745,8 +1752,10 @@ class CandleLabApp(tk.Tk):
         deadline = (int(captured // 60) * 60) + gate.entry_seconds
         provider = self.live_strategy
         bars = tuple(candles)
-        forming = not self.exclude_forming_var.get()
+        forming = provider == online_ai.GEMINI or not self.exclude_forming_var.get()
         result = queue.Queue(maxsize=1)
+        if provider == online_ai.GEMINI:
+            deadline += 1  # detik target terakhir mencakup seluruh detik tersebut
         remaining = deadline - time.time()
         self.locked_prediction = CloseSignal(reason=f'Menunggu {provider}.')
 
@@ -1757,18 +1766,30 @@ class CandleLabApp(tk.Tk):
 
         def work():
             result.put(online_ai.predict(provider, inputs, forming, remaining, feedback,
-                                         datetime.fromtimestamp(captured).strftime("%H:%M:%S")))
+                                         datetime.fromtimestamp(captured).strftime("%H:%M:%S"), gate.entry_seconds))
 
-        def poll():
+        def poll(planned=None):
             if not self.live_active or self.minute_gate is not gate or not gate.has_current_signal(captured):
                 return
             if time.time() > deadline:
                 answer = CloseSignal(reason=f'{provider}: jendela entry lewat; tanpa klik.')
+            elif planned is not None:
+                answer = planned
             elif result.empty():
                 self.after(50, poll)
                 return
             else:
                 answer = result.get_nowait()
+            if answer.entry_second is not None:
+                target = int(captured // 60) * 60 + answer.entry_second
+                now = time.time()
+                if now < target:
+                    if planned is None:
+                        self._log(INFO, f'Gemini memilih detik {answer.entry_second}; menunggu waktu klik.')
+                    self.after(max(1, int((target-now)*1000)), lambda: poll(answer))
+                    return
+                if now >= target + 1:
+                    answer = CloseSignal(reason=f'Gemini: target detik {answer.entry_second} lewat; tanpa klik.')
             self._finish_signal(bars, captured, answer, context, forming)
             self._refresh_live_panels(redraw_chart=False)
             self._refresh_live_hud()
@@ -1803,7 +1824,7 @@ class CandleLabApp(tk.Tk):
                 self._save_quietly()
                 return
             try:
-                if self._maybe_auto_click(self.locked_prediction.predicted_direction):
+                if self._maybe_auto_click(self.locked_prediction.predicted_direction, self.locked_prediction.entry_second):
                     row = self.state.positions[-1]
                     if context:
                         if self.live_strategy in online_ai.DIRECT:
