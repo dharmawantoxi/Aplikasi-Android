@@ -36,6 +36,12 @@ def snapshot(bars):
     return tuple((b.open, b.high, b.low, b.close) for b in bars[-10:])
 
 
+def candle_counts(ohlc):
+    green = sum(close > opening for opening, _, _, close in ohlc)
+    red = sum(close < opening for opening, _, _, close in ohlc)
+    return f'{len(ohlc)} candle: {green} hijau, {red} merah, {len(ohlc)-green-red} doji'
+
+
 def wait_for_result(rows, session, auto_click, history_region):
     """Jangan pakai antrean pencocokan: kedaluwarsa bukan hasil broker."""
     for row in reversed(rows):
@@ -83,10 +89,11 @@ def predict(provider, bars, forming, timeout, feedback=(), capture_time=None):
     if not key or not bars:
         return CloseSignal(reason=f'{provider}: {var} belum diatur atau candle kosong.')
     review = provider == GEMINI and bool(feedback) and feedback[-1].endswith('SALAH (LOSS)')
+    ohlc = snapshot(bars)
     prompt = ('Pilih arah harga sampai akhir menit entry. Jawab tepat HIGHER atau LOWER. '
               'Data OHLC visual berurutan dari lama ke baru. Candle terakhir '
               + ('masih berjalan: ' if forming else 'sudah tertutup: ')
-              + json.dumps(snapshot(bars)))
+              + json.dumps(ohlc) + "\nJumlah pada data OHLC tersebut: " + candle_counts(ohlc))
     if review:
         prompt += ('\nSetelah LOSS, putuskan sendiri apakah metode tetap sesuai atau perlu diganti. Bandingkan contoh yang salah dengan OHLC sekarang. '
                    'Jangan sertakan penjelasan dalam jawaban.')

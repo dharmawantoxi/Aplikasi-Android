@@ -1752,6 +1752,7 @@ class CandleLabApp(tk.Tk):
 
         inputs = bars if forming else bars[:-1]
         context = online_ai.snapshot(inputs)
+        self._log(INFO, f"{provider} • input OHLC • {online_ai.candle_counts(context)}")
         feedback = online_ai.verified_feedback(self.state.positions, provider, self.position_session)
 
         def work():
