@@ -106,7 +106,10 @@ def predict(provider, bars, forming, timeout, feedback=(), capture_time=None):
                    + ('. Bandingkan kondisi sebelum WIN/LOSS dengan candle sekarang; jangan otomatis membalik setelah LOSS.'
                       if provider == GPT else '.'))
     if provider == GEMINI:
-        prompt += ('\nPada opsi biner satu menit, arah harga dapat tampak acak. Pola singkat pada '
+        prompt += ('\nIni tebakan arah binary option (opsi biner) berdasarkan candlestick 1 menit (M1). '
+                   'HIGHER berarti harga pada akhir menit entry lebih tinggi daripada harga saat entry; '
+                   'LOWER berarti lebih rendah. Target bukan sekadar warna candle. '
+                   'Pada opsi biner satu menit, arah harga dapat tampak acak. Pola singkat pada '
                    'OHLC bisa muncul secara kebetulan. Dalam memilih strategi, prioritaskan risiko '
                    'salah tebak beruntun: nilai kekuatan bukti pada chart sekarang. Rentetan LOSS '
                    'tidak berarti WIN berikutnya lebih mungkin. Keputusan arah sepenuhnya milikmu '
