@@ -23,7 +23,8 @@ class OnlineTests(unittest.TestCase):
                 self.assertIn('Keputusan arah sepenuhnya milikmu', text)
                 self.assertIn('binary option (opsi biner) berdasarkan candlestick 1 menit (M1)', text)
                 self.assertIn('arah harga dapat tampak acak', text)
-                self.assertIn('salah tebak beruntun', text)
+                self.assertIn('menghindari 4 LOSS berturut-turut', text)
+                self.assertIn('Setelah 3 LOSS berturut-turut yang terverifikasi', text)
                 self.assertTrue(request.full_url.endswith("/models/gemini-3.5-flash-lite:generateContent"))
 
     def test_verified_feedback_filters_provider_pending_and_ties(self):

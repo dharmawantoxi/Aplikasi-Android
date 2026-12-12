@@ -111,7 +111,9 @@ def predict(provider, bars, forming, timeout, feedback=(), capture_time=None):
                    'LOWER berarti lebih rendah. Target bukan sekadar warna candle. '
                    'Pada opsi biner satu menit, arah harga dapat tampak acak. Pola singkat pada '
                    'OHLC bisa muncul secara kebetulan. Dalam memilih strategi, prioritaskan risiko '
-                   'salah tebak beruntun: nilai kekuatan bukti pada chart sekarang. Rentetan LOSS '
+                   'salah tebak beruntun: targetmu adalah menghindari 4 LOSS berturut-turut. '
+                   'Setelah 3 LOSS berturut-turut yang terverifikasi, evaluasi kembali bukti OHLC '
+                   'terbaru sebelum memilih arah berikutnya. Rentetan LOSS '
                    'tidak berarti WIN berikutnya lebih mungkin. Keputusan arah sepenuhnya milikmu '
                    'berdasarkan data yang tersedia.')
         last = feedback[-1] if feedback else ''
