@@ -115,3 +115,9 @@ class OnlineTests(unittest.TestCase):
             signal = predict(GEMINI, [Candle(1,2,1,2)], True, 2, verified_feedback([row], GEMINI, session))
             self.assertEqual(signal.available, valid)
             self.assertEqual(signal.online_method, method if valid else '')
+
+    def test_count_all_snapshot_candles_including_doji(self):
+        from candlelab.online_ai import snapshot, candle_counts
+        bars = [Candle(1,2,1,2)]*3 + [Candle(2,2,1,1)]*3 + [Candle(1,2,0,1)]*6
+        self.assertEqual(candle_counts(snapshot(bars)), '10 candle: 1 hijau, 3 merah, 6 doji')
+        self.assertEqual(candle_counts(snapshot(bars[-2:])), '2 candle: 0 hijau, 0 merah, 2 doji')
