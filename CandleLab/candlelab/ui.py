@@ -1772,13 +1772,14 @@ class CandleLabApp(tk.Tk):
             self._gemini_tracking = (gate, int(captured//60), frames)
         confirmed = False
         confirmed_bars = bars
+        decision_stamp = captured
 
         def work():
             result.put(online_ai.predict(provider, inputs, forming, remaining, feedback,
                                          datetime.fromtimestamp(captured).strftime("%H:%M:%S"), gate.entry_seconds))
 
         def poll(planned=None):
-            nonlocal confirmed, confirmed_bars, deadline
+            nonlocal confirmed, confirmed_bars, decision_stamp, deadline
             if not self.live_active or self.minute_gate is not gate or not gate.has_current_signal(captured):
                 return
             if time.time() > deadline:
@@ -1802,6 +1803,7 @@ class CandleLabApp(tk.Tk):
                     samples = [(round(t % 60, 2), online_ai.snapshot(frame[-1:])[0])
                                for t, frame in frames if frame]
                     confirmed_bars = latest
+                    decision_stamp = stamp
                     deadline = target + 1
                     confirmed = True
                     self._log(INFO, f'Gemini • konfirmasi detik {answer.entry_second} dengan {len(samples)} bacaan.')
@@ -1821,7 +1823,7 @@ class CandleLabApp(tk.Tk):
                     answer = CloseSignal(reason=f'Gemini: target detik {answer.entry_second} lewat; tanpa klik.')
             if provider == online_ai.GEMINI:
                 self._gemini_tracking = None
-            self._finish_signal(confirmed_bars, captured, answer, online_ai.snapshot(confirmed_bars) if confirmed else context, forming)
+            self._finish_signal(confirmed_bars, decision_stamp, answer, online_ai.snapshot(confirmed_bars) if confirmed else context, forming)
             self._refresh_live_panels(redraw_chart=False)
             self._refresh_live_hud()
             self._refresh_overlay()
