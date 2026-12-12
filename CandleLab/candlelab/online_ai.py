@@ -81,7 +81,7 @@ def verified_feedback(rows, provider, session):
     return tuple(reversed(items))
 
 
-def predict(provider, bars, forming, timeout, feedback=(), capture_time=None, entry_limit=30, confirmation=None):
+def predict(provider, bars, forming, timeout, feedback=(), capture_time=None, entry_limit=30, confirmation=None, interim=False):
     if provider not in ONLINE:
         raise ValueError('Penyedia tidak dikenal')
     var = KEYS[provider]
@@ -129,7 +129,8 @@ def predict(provider, bars, forming, timeout, feedback=(), capture_time=None, en
         if confirmation is not None:
             plan, samples = confirmation
             side = 'HIGHER' if plan.predicted_direction == 1 else 'LOWER'
-            prompt += (f'\nKonfirmasi akhir rencana {side}|{plan.online_method}|{plan.entry_second}. '
+            stage = 'Penilaian berkala rencana' if interim else 'Konfirmasi akhir rencana'
+            prompt += (f'\n{stage} {side}|{plan.online_method}|{plan.entry_second}. '
                        'Berikut urutan [detik lokal dalam menit, OHLC candle berjalan] terbaru: '
                        + json.dumps(samples) + '. Putuskan arah akhir sendiri: pertahankan atau ubah arah, '
                        f'tetap gunakan detik {plan.entry_second}. Untuk membatalkan jawab tepat BATAL.')
