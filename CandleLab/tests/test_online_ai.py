@@ -22,6 +22,8 @@ class OnlineTests(unittest.TestCase):
                 self.assertNotIn('balik', text.lower())
                 self.assertIn('Keputusan arah sepenuhnya milikmu', text)
                 self.assertIn('binary option (opsi biner) berdasarkan candlestick 1 menit (M1)', text)
+                self.assertIn('60 - detik klik', text)
+                self.assertIn('detik 15, tersisa 45 detik hingga expiry', text)
                 self.assertIn('arah harga dapat tampak acak', text)
                 self.assertIn('menghindari 4 LOSS berturut-turut', text)
                 self.assertIn('Setelah 3 LOSS berturut-turut yang terverifikasi', text)

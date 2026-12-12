@@ -107,6 +107,9 @@ def predict(provider, bars, forming, timeout, feedback=(), capture_time=None, en
                       if provider == GPT else '.'))
     if provider == GEMINI:
         prompt += ('\nIni tebakan arah binary option (opsi biner) berdasarkan candlestick 1 menit (M1). '
+                   'Expiry adalah akhir menit entry, bukan 60 detik setelah klik. '
+                   'Gunakan horizon 60 - detik klik: jika klik pada detik 15, tersisa 45 detik hingga expiry. '
+                   'Prediksi perubahan harga hanya selama sisa waktu tersebut. '
                    'HIGHER berarti harga pada akhir menit entry lebih tinggi daripada harga saat entry; '
                    'LOWER berarti lebih rendah. Target bukan sekadar warna candle. '
                    'Pada opsi biner satu menit, arah harga dapat tampak acak. Pola singkat pada '
