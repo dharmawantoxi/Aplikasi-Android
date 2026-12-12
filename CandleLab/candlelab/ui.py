@@ -1706,9 +1706,11 @@ class CandleLabApp(tk.Tk):
                 count = len(result.candles) - int(self.live_strategy != online_ai.GEMINI and bool(self.exclude_forming_var.get()))
                 wait = online_ai.wait_for_result(self.state.positions, self.position_session,
                                                  self.auto_click_enabled, self.state.history_region)
+                ready = (self.live_strategy != online_ai.GEMINI or self.minute_gate.sample_forming(
+                    captured, online_ai.snapshot(result.candles[-1:])[0]))
                 if wait:
                     self.minute_gate.reason = wait
-                else:
+                elif ready:
                     changed = self.minute_gate.observe_clock(captured, count)
             else:
                 changed = self.minute_gate.observe(captured, sequence[:-1], bar_trace(result.detections))
@@ -1764,9 +1766,13 @@ class CandleLabApp(tk.Tk):
         self._log(INFO, f"{provider} • input OHLC • {online_ai.candle_counts(context)}")
         feedback = online_ai.verified_feedback(self.state.positions, provider, self.position_session)
 
+        samples = tuple((round(sec, 2), values) for sec, values in gate.samples) if provider == online_ai.GEMINI else ()
+        if samples:
+            self._log(INFO, f'Gemini • {len(samples)} bacaan lokal, detik {samples[0][0]:g}–{samples[-1][0]:g}; satu permintaan.')
+
         def work():
             result.put(online_ai.predict(provider, inputs, forming, remaining, feedback,
-                                         datetime.fromtimestamp(captured).strftime("%H:%M:%S"), gate.entry_seconds))
+                                         datetime.fromtimestamp(captured).strftime("%H:%M:%S"), gate.entry_seconds, samples))
 
         def poll(planned=None):
             if not self.live_active or self.minute_gate is not gate or not gate.has_current_signal(captured):
