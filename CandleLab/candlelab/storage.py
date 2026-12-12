@@ -59,7 +59,6 @@ class AppState:
     timer_region: tuple[int, int, int, int] | None = None
     history_region: tuple[int, int, int, int] | None = None
 
-    gemini_monitor_mode: str = "A"
     direction_mode: str = REVERSE
     entry_seconds: int = DEFAULT_ENTRY_SECONDS
     learned: dict = field(default_factory=dict)
@@ -151,7 +150,6 @@ class JsonStore:
             if _valid_region(raw.get("history_region")):
                 state.history_region = tuple(raw["history_region"])
             mode = raw.get("direction_mode", PATTERN if raw.get("reverse_patterns") is True else REVERSE)
-            state.gemini_monitor_mode = "B" if raw.get("gemini_monitor_mode") == "B" else "A"
             state.direction_mode = mode if mode in MODES else REVERSE
             state.entry_seconds = entry_seconds(raw.get("entry_seconds"))
             learned = raw.get("learned", {})
@@ -183,7 +181,6 @@ class JsonStore:
         self.path.parent.mkdir(parents=True, exist_ok=True)
         payload = {
             "format_version": 1,
-            "gemini_monitor_mode": state.gemini_monitor_mode,
             "direction_mode": state.direction_mode,
             "entry_seconds": state.entry_seconds,
             "learned": state.learned,

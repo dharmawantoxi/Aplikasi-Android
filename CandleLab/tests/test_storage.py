@@ -138,13 +138,3 @@ class SavedRegionTests(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
-
-class GeminiMonitorStorageTests(unittest.TestCase):
-    def test_starts_in_a_and_remembers_b(self):
-        with tempfile.TemporaryDirectory() as folder:
-            store = JsonStore(Path(folder) / 'data.json')
-            state = store.load()
-            self.assertEqual(state.gemini_monitor_mode, 'A')
-            state.gemini_monitor_mode = 'B'
-            store.save(state)
-            self.assertEqual(store.load().gemini_monitor_mode, 'B')

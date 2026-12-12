@@ -123,14 +123,3 @@ class OnlineTests(unittest.TestCase):
         bars = [Candle(1,2,1,2)]*3 + [Candle(2,2,1,1)]*3 + [Candle(1,2,0,1)]*6
         self.assertEqual(candle_counts(snapshot(bars)), '10 candle: 1 hijau, 3 merah, 6 doji')
         self.assertEqual(candle_counts(snapshot(bars[-2:])), '2 candle: 0 hijau, 0 merah, 2 doji')
-
-    @patch.dict('os.environ', {'GEMINI_API_KEY':'test'})
-    @patch('candlelab.online_ai.build_opener')
-    def test_confirm_can_reverse_or_cancel_not_retime(self, opener):
-        from candlelab.model import CloseSignal
-        plan = CloseSignal(1, online_method='MOMENTUM', entry_second=12)
-        for reply, expected in [('LOWER|MOMENTUM|12', -1), ('BATAL', 0), ('HIGHER|MOMENTUM|15', 0)]:
-            payload = {'candidates':[{'content':{'parts':[{'text':reply}]}}]}
-            opener.return_value.open.return_value = io.BytesIO(json.dumps(payload).encode())
-            signal = predict(GEMINI, [Candle(1,2,1,2)], True, 2, confirmation=(plan, [(7,[1,2,1,2])]))
-            self.assertEqual(signal.predicted_direction, expected)
