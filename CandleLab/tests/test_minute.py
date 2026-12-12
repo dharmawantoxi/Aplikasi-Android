@@ -98,3 +98,14 @@ class DirectClockTests(unittest.TestCase):
         self.assertFalse(gate.observe_clock(63, 5))
         self.assertFalse(gate.observe_clock(132, 6))
         self.assertTrue(gate.observe_clock(181, 3))
+
+class ObserveFirstTests(unittest.TestCase):
+    def test_samples_then_one_signal_and_reset(self):
+        gate = MinuteGate()
+        for t, ready in [(60, False), (60, False), (62, False), (64, True)]:
+            self.assertEqual(gate.sample_forming(t, (1,2,0,1)), ready)
+        self.assertEqual([s for s,_ in gate.samples], [0,2,4])
+        self.assertTrue(gate.observe_clock(64, 1))
+        self.assertFalse(gate.sample_forming(66, (1,2,0,2)))
+        self.assertTrue(gate.sample_forming(146, (3,4,2,3)))
+        self.assertEqual(len(gate.samples), 1)

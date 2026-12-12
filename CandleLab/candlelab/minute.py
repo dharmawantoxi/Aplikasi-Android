@@ -51,8 +51,26 @@ class MinuteGate:
         self.prev_trace = ()
         self.used_geometry = False
         self.previous = None
+        self.sample_minute = None
+        self.samples = []
         self.signal = -1
         self.reason = "Menunggu pembacaan chart."
+
+    def sample_forming(self, captured, ohlc):
+        """Simpan tiga pembacaan terakhir dari menit lokal yang sama saja."""
+        minute, sec = divmod(captured, 60)
+        if minute != self.sample_minute:
+            self.sample_minute, self.samples = minute, []
+        if sec > self.entry_seconds or minute <= self.signal:
+            return False
+        if not self.samples or sec > self.samples[-1][0]:
+            self.samples.append((sec, ohlc))
+            self.samples = self.samples[-3:]
+        # Sisakan sekitar lima detik untuk API bila jendela sempit.
+        ready = len(self.samples) == 3 or sec >= self.entry_seconds - 5
+        if not ready:
+            self.reason = f'Gemini mengamati candle berjalan: {len(self.samples)}/3 bacaan lokal.'
+        return ready
 
     def observe_clock(self, captured, count):
         """Gemini: satu snapshot OHLC tersedia per menit, tanpa acuan visual."""
