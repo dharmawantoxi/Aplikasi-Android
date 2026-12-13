@@ -56,7 +56,7 @@ def wait_for_result(rows, session, auto_click, history_region):
 
 def loss_warning(streak):
     return (f'Saat ini {streak} LOSS beruntun. Jika posisi berikutnya salah, '
-            f'itu menjadi LOSS ke-{streak + 1}. Pastikan tebakanmu benar.')
+            f'itu menjadi LOSS ke-{streak + 1}. Bedakan bukti OHLC dari dugaan; rentetan ini tidak menentukan arah berikutnya.')
 
 
 def verified_loss_streak(rows, session):
@@ -106,8 +106,9 @@ def predict(provider, bars, forming, timeout, feedback=(), capture_time=None, en
         return CloseSignal(reason=f'{provider}: {var} belum diatur atau candle kosong.')
     review = provider == GEMINI and bool(feedback) and feedback[-1].endswith('SALAH (LOSS)')
     ohlc = snapshot(bars)
-    prompt = ('Pilih arah harga sampai akhir menit entry. Jawab tepat HIGHER atau LOWER. '
-              'Data OHLC visual berurutan dari lama ke baru. Candle terakhir '
+    instruction = ('Pilih arah harga sampai akhir menit entry. ' if provider == GEMINI else
+                   'Pilih arah harga sampai akhir menit entry. Jawab tepat HIGHER atau LOWER. ')
+    prompt = (instruction + 'Data OHLC visual berurutan dari lama ke baru. Candle terakhir '
               + ('masih berjalan: ' if forming else 'sudah tertutup: ')
               + json.dumps(ohlc) + "\nJumlah pada data OHLC tersebut: " + candle_counts(ohlc))
     if provider == GEMINI and loss_streak:
@@ -140,7 +141,9 @@ def predict(provider, bars, forming, timeout, feedback=(), capture_time=None, en
         if samples:
             prompt += ('\nPengamatan berurutan atas candle berjalan yang sama (bukan candle tambahan), '
                        '[detik sejak awal menit, [open, high, low, close]]: ' + json.dumps(samples) + '.')
-        prompt += (' Jika perlu data baru sebelum menentukan arah dan detik klik, jawab tepat BACA_BARU. '
+        prompt += (' Nilai dua selang waktu: dari bacaan terakhir sampai detik klik, lalu dari klik sampai expiry. '
+                   'Harga saat klik belum diketahui; jangan gunakan harga saat chart dibaca sebagai harga entry. '
+                   'Jika keputusan bergantung pada pergerakan yang belum teramati sebelum klik, jawab tepat BACA_BARU. '
                    'Kamu boleh meminta lagi selama jendela entry masih terbuka.')
         last = feedback[-1] if feedback else ''
         previous = method_label(last[7:].partition(';')[0]) if last.startswith('Metode ') else ''
@@ -149,7 +152,7 @@ def predict(provider, bars, forming, timeout, feedback=(), capture_time=None, en
         elif previous:
             prompt += f' Pertahankan metode {previous} pada chart baru.'
         prompt += (' Untuk setiap jawaban arah, tambahkan pemisah | dan nama metode yang digunakan. '
-                   f'Format: KEPUTUSAN|METODE|DETIK. Pilih detik klik berupa bilangan bulat 1 sampai {entry_limit} '
+                   f'Jawab hanya BACA_BARU, HIGHER|METODE|DETIK atau LOWER|METODE|DETIK. Pilih detik klik berupa bilangan bulat 1 sampai {entry_limit} '
                    'sejak awal menit lokal, bukan jeda sejak jawaban. Gunakan snapshot candle berjalan, '
                    'perhatikan jam baca dan sisakan waktu untuk jawaban tiba. Namai sendiri metode secara konsisten.')
     headers = {'Content-Type': 'application/json'}
