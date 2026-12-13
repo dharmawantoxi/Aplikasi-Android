@@ -54,6 +54,17 @@ def wait_for_result(rows, session, auto_click, history_region):
     return ''
 
 
+def verified_loss_streak(rows, session):
+    count = 0
+    for row in reversed(rows):
+        if row.session != session or not row.online_click_time:
+            continue
+        if row.broker_score != -1:
+            break
+        count += 1
+    return count
+
+
 def verified_feedback(rows, provider, session):
     """Bekukan hasil milik penyedia ini saja; tanpa nominal atau ID sesi."""
     items = []
@@ -81,7 +92,7 @@ def verified_feedback(rows, provider, session):
     return tuple(reversed(items))
 
 
-def predict(provider, bars, forming, timeout, feedback=(), capture_time=None, entry_limit=30, samples=()):
+def predict(provider, bars, forming, timeout, feedback=(), capture_time=None, entry_limit=30, samples=(), loss_streak=0):
     if provider not in ONLINE:
         raise ValueError('Penyedia tidak dikenal')
     var = KEYS[provider]
@@ -94,6 +105,9 @@ def predict(provider, bars, forming, timeout, feedback=(), capture_time=None, en
               'Data OHLC visual berurutan dari lama ke baru. Candle terakhir '
               + ('masih berjalan: ' if forming else 'sudah tertutup: ')
               + json.dumps(ohlc) + "\nJumlah pada data OHLC tersebut: " + candle_counts(ohlc))
+    if provider == GEMINI and loss_streak:
+        prompt += (f"\nSaat ini {loss_streak} LOSS beruntun. Jika posisi berikutnya salah, "
+                   f"itu menjadi LOSS ke-{loss_streak + 1}. Pastikan tebakanmu benar.")
     if review:
         prompt += ('\nSetelah LOSS, putuskan sendiri apakah metode tetap sesuai atau perlu diganti. Bandingkan contoh yang salah dengan OHLC sekarang. '
                    'Jangan sertakan penjelasan dalam jawaban.')
