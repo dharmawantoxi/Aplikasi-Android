@@ -139,3 +139,16 @@ class OnlineTests(unittest.TestCase):
         bars = [Candle(1,2,1,2)]*3 + [Candle(2,2,1,1)]*3 + [Candle(1,2,0,1)]*6
         self.assertEqual(candle_counts(snapshot(bars)), '10 candle: 1 hijau, 3 merah, 6 doji')
         self.assertEqual(candle_counts(snapshot(bars[-2:])), '2 candle: 0 hijau, 0 merah, 2 doji')
+
+class ScreenObservationTests(unittest.TestCase):
+    def test_nearest_same_minute_and_anchor(self):
+        from candlelab.positions import Position
+        from candlelab.online_ai import screen_feedback
+        row = Position('s', '', 1, observed_click_epoch=75)
+        bars = [Candle(1,3,0,2), Candle(2,4,1,3)]
+        for t in (73, 76, 79, 117, 119, 120):
+            row.observe_screen(t, bars)
+        self.assertEqual((row.click_sample[0], row.expiry_sample[0]), (76,119))
+        self.assertIn('close layar teramati tetap', screen_feedback(row))
+        row.observe_screen(119.5, bars[1:])
+        self.assertIn('tidak dapat dibandingkan', screen_feedback(row))
