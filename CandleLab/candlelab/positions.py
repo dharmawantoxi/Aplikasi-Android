@@ -41,6 +41,22 @@ class Position:
     online_click_time: str = ''
     online_method: str = ""
 
+    observed_click_epoch: float = 0
+    click_sample: tuple = ()
+    expiry_sample: tuple = ()
+
+    def observe_screen(self, stamp, bars):
+        """Nearest sampled forming candle; never substitute next minute for expiry."""
+        click = self.observed_click_epoch
+        if not click or not bars or int(stamp // 60) != int(click // 60):
+            return
+        expiry = (int(click // 60) + 1) * 60
+        for field, target in (("click_sample", click), ("expiry_sample", expiry)):
+            old = getattr(self, field)
+            if abs(stamp-target) <= 3 and (not old or abs(stamp-target) < abs(old[0]-target)):
+                values = [(b.open, b.high, b.low, b.close) for b in bars[-2:]]
+                setattr(self, field, (stamp, values[-1], values[0] if len(values) == 2 else ()))
+
     def settle(self, entry, expiry):
         a, b = price(entry), price(expiry)
         self.entry, self.expiry = str(a), str(b)

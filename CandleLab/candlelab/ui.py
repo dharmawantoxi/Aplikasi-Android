@@ -1688,6 +1688,8 @@ class CandleLabApp(tk.Tk):
             return
         if self.live_strategy == online_ai.GEMINI and event.captured:
             self.minute_gate.fresh_frame = (event.captured, tuple(result.candles))
+            if self.state.positions and self.state.positions[-1].session == self.position_session:
+                self.state.positions[-1].observe_screen(*self.minute_gate.fresh_frame)
         if not result.candles:
             self.minute_gate.previous = None
             self.minute_gate.reason = "Tidak ada candle terbaca; periksa area chart."
@@ -1855,6 +1857,10 @@ class CandleLabApp(tk.Tk):
                     if context:
                         if self.live_strategy in online_ai.DIRECT:
                             row.online_click_time = datetime.fromtimestamp(self._last_direction_click[0]).strftime("%H:%M:%S")
+                        if self.live_strategy == online_ai.GEMINI:
+                            row.observed_click_epoch = self._last_direction_click[0]
+                            if self.minute_gate.fresh_frame:
+                                row.observe_screen(*self.minute_gate.fresh_frame)
                         row.click_delay_seconds = round(self._last_direction_click[0] - captured, 2)
                         self._log(INFO, f'{self.live_strategy} • jeda data-ke-klik {row.click_delay_seconds:.2f} detik.')
                     if self.state.history_region:
