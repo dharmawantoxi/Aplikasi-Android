@@ -1771,6 +1771,8 @@ class CandleLabApp(tk.Tk):
 
         def submit():
             if provider == online_ai.GEMINI:
+                if loss_streak:
+                    self._log(INFO, 'Gemini • peringatan dalam permintaan: ' + online_ai.loss_warning(loss_streak))
                 samples.append((round(captured % 60, 2), context[-1]))
             args = (provider, inputs, forming, deadline-time.time(), feedback,
                     datetime.fromtimestamp(captured).strftime("%H:%M:%S"), gate.entry_seconds, tuple(samples), loss_streak)

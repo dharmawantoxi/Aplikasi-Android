@@ -54,6 +54,11 @@ def wait_for_result(rows, session, auto_click, history_region):
     return ''
 
 
+def loss_warning(streak):
+    return (f'Saat ini {streak} LOSS beruntun. Jika posisi berikutnya salah, '
+            f'itu menjadi LOSS ke-{streak + 1}. Pastikan tebakanmu benar.')
+
+
 def verified_loss_streak(rows, session):
     count = 0
     for row in reversed(rows):
@@ -106,8 +111,7 @@ def predict(provider, bars, forming, timeout, feedback=(), capture_time=None, en
               + ('masih berjalan: ' if forming else 'sudah tertutup: ')
               + json.dumps(ohlc) + "\nJumlah pada data OHLC tersebut: " + candle_counts(ohlc))
     if provider == GEMINI and loss_streak:
-        prompt += (f"\nSaat ini {loss_streak} LOSS beruntun. Jika posisi berikutnya salah, "
-                   f"itu menjadi LOSS ke-{loss_streak + 1}. Pastikan tebakanmu benar.")
+        prompt += '\n' + loss_warning(loss_streak)
     if review:
         prompt += ('\nSetelah LOSS, putuskan sendiri apakah metode tetap sesuai atau perlu diganti. Bandingkan contoh yang salah dengan OHLC sekarang. '
                    'Jangan sertakan penjelasan dalam jawaban.')
