@@ -13,10 +13,11 @@ class OnlineTests(unittest.TestCase):
         for provider, payload, expected in [(GPT, {'choices':[{'message':{'content':'HIGHER'}}]}, 1),
                 (GEMINI, {'candidates':[{'content':{'parts':[{'text':'LOWER|MOMENTUM|30'}]}}]}, -1), (GPT, {}, 0)]:
             opener.return_value.open.return_value = io.BytesIO(json.dumps(payload).encode())
-            self.assertEqual(predict(provider, [Candle(1,2,1,2)], True, 2, ("LOWER: SALAH (LOSS)",), "12:01:03").predicted_direction, expected)
+            self.assertEqual(predict(provider, [Candle(1,2,1,2)], True, 2, ("LOWER: SALAH (LOSS)",), "12:01:03", loss_streak=2).predicted_direction, expected)
             if provider == GEMINI:
                 request = opener.return_value.open.call_args.args[0]
                 text = json.loads(request.data)['contents'][0]['parts'][0]['text']
+                self.assertIn('Saat ini 2 LOSS beruntun. Jika posisi berikutnya salah, itu menjadi LOSS ke-3. Pastikan tebakanmu benar.', text)
                 self.assertIn('12:01:03', text)
                 self.assertIn('Tentukan sendiri metode', text)
                 self.assertNotIn('balik', text.lower())
@@ -37,6 +38,16 @@ class OnlineTests(unittest.TestCase):
             rows.append(Position('s • ' + provider, '', -1, broker_score=score))
         self.assertEqual(verified_feedback(rows, GPT, "s • " + GPT), ('HIGHER: BENAR (WIN)',)*3 + ('LOWER: SALAH (LOSS)', 'LOWER: SERI (DRAW)'))
         self.assertEqual(verified_feedback(rows, GEMINI, "s • " + GEMINI), ('LOWER: BENAR (WIN)',))
+
+    def test_loss_streak_counts_clicks_beyond_five_in_current_session(self):
+        from candlelab.online_ai import verified_loss_streak
+        from candlelab.positions import Position
+        def click(session, score):
+            return Position(session, '', 1, online_click_time='10:02:03', broker_score=score)
+        rows = [click('old', -1)] + [click('live', -1) for _ in range(6)] + [Position('live', '', 1)]
+        self.assertEqual(verified_loss_streak(rows, 'live'), 6)
+        for outcome in (0, 1, None):
+            self.assertEqual(verified_loss_streak(rows + [click('live', outcome)], 'live'), 0)
 
     def test_previous_context_is_pre_entry_and_only_sent_once_verified(self):
         from candlelab.online_ai import snapshot, verified_feedback

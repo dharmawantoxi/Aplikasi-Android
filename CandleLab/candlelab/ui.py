@@ -1766,13 +1766,14 @@ class CandleLabApp(tk.Tk):
         self._log(INFO, f"{provider} • input OHLC • {online_ai.candle_counts(context)}")
         feedback = online_ai.verified_feedback(self.state.positions, provider, self.position_session)
 
+        loss_streak = online_ai.verified_loss_streak(self.state.positions, self.position_session) if provider == online_ai.GEMINI else 0
         samples = []
 
         def submit():
             if provider == online_ai.GEMINI:
                 samples.append((round(captured % 60, 2), context[-1]))
             args = (provider, inputs, forming, deadline-time.time(), feedback,
-                    datetime.fromtimestamp(captured).strftime("%H:%M:%S"), gate.entry_seconds, tuple(samples))
+                    datetime.fromtimestamp(captured).strftime("%H:%M:%S"), gate.entry_seconds, tuple(samples), loss_streak)
             threading.Thread(target=lambda: result.put(online_ai.predict(*args)), daemon=True).start()
 
         def poll(planned=None, requested_at=None):
