@@ -17,7 +17,10 @@ class OnlineTests(unittest.TestCase):
             if provider == GEMINI:
                 request = opener.return_value.open.call_args.args[0]
                 text = json.loads(request.data)['contents'][0]['parts'][0]['text']
-                self.assertIn('Saat ini 2 LOSS beruntun. Jika posisi berikutnya salah, itu menjadi LOSS ke-3. Pastikan tebakanmu benar.', text)
+                self.assertIn('Saat ini 2 LOSS beruntun. Jika posisi berikutnya salah, itu menjadi LOSS ke-3. Bedakan bukti OHLC dari dugaan', text)
+                self.assertIn('dari bacaan terakhir sampai detik klik, lalu dari klik sampai expiry', text)
+                self.assertIn('Harga saat klik belum diketahui', text)
+                self.assertIn('pergerakan yang belum teramati sebelum klik, jawab tepat BACA_BARU', text)
                 self.assertIn('12:01:03', text)
                 self.assertIn('Tentukan sendiri metode', text)
                 self.assertNotIn('balik', text.lower())
