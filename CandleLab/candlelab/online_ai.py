@@ -162,7 +162,8 @@ def predict(provider, bars, forming, timeout, feedback=(), capture_time=None, en
                        '[detik sejak awal menit, [open, high, low, close]]: ' + json.dumps(samples) + '.')
         prompt += (' Nilai dua selang waktu: dari bacaan terakhir sampai detik klik, lalu dari klik sampai expiry. '
                    'Harga saat klik belum diketahui; jangan gunakan harga saat chart dibaca sebagai harga entry. '
-                   'Jika keputusan bergantung pada pergerakan yang belum teramati sebelum klik, jawab tepat BACA_BARU. '
+                   'Ketidakpastian itu normal. Jika bacaan cukup, pilih arah, metode, dan detik klik tanpa menunggu kepastian. '
+                   'Minta BACA_BARU hanya untuk memeriksa perubahan candle berjalan yang bisa mengubah keputusanmu. '
                    'Kamu boleh meminta lagi selama jendela entry masih terbuka.')
         last = feedback[-1] if feedback else ''
         previous = method_label(last[7:].partition(';')[0]) if last.startswith('Metode ') else ''
@@ -205,13 +206,19 @@ def predict(provider, bars, forming, timeout, feedback=(), capture_time=None, en
         suffix = ''
         second = None
         if provider == GEMINI:
+            if token.count('|') != 2:
+                return CloseSignal(reason='Gemini: format harus BACA_BARU atau ARAH|METODE|DETIK; tanpa klik.')
             token, method, timing = (part.strip() for part in token.split('|'))
+            if token not in ('HIGHER', 'LOWER'):
+                return CloseSignal(reason='Gemini: arah bukan HIGHER atau LOWER; tanpa klik.')
             if not timing.isascii() or not timing.isdecimal() or not 1 <= int(timing) <= min(30, entry_limit):
                 return CloseSignal(reason='Gemini: detik entry tidak valid; tanpa klik.')
             second = int(timing)
             method = method_label(method)
-            if not method or (previous and not review and method != previous):
-                return CloseSignal(reason='Jawaban Gemini tidak sesuai format atau aturan metode; tanpa klik.')
+            if not method:
+                return CloseSignal(reason='Gemini: nama metode kosong atau tidak valid; tanpa klik.')
+            if previous and not review and method != previous:
+                return CloseSignal(reason='Gemini: metode berubah setelah WIN/DRAW; tanpa klik.')
             suffix = f' • metode {method} • target detik {second}'
         direction = {'HIGHER': 1, 'LOWER': -1}[token]
         return CloseSignal(direction, f'Tebakan {provider}{suffix}', online_method=method, entry_second=second)
