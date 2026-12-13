@@ -20,7 +20,7 @@ class OnlineTests(unittest.TestCase):
                 self.assertIn('Saat ini 2 LOSS beruntun. Jika posisi berikutnya salah, itu menjadi LOSS ke-3. Bedakan bukti OHLC dari dugaan', text)
                 self.assertIn('dari bacaan terakhir sampai detik klik, lalu dari klik sampai expiry', text)
                 self.assertIn('Harga saat klik belum diketahui', text)
-                self.assertIn('pergerakan yang belum teramati sebelum klik, jawab tepat BACA_BARU', text)
+                self.assertIn('perubahan candle berjalan yang bisa mengubah keputusanmu', text)
                 self.assertIn('12:01:03', text)
                 self.assertIn('Tentukan sendiri metode', text)
                 self.assertNotIn('balik', text.lower())
@@ -32,6 +32,18 @@ class OnlineTests(unittest.TestCase):
                 self.assertIn('menghindari 4 LOSS berturut-turut', text)
                 self.assertIn('Setelah 3 LOSS berturut-turut yang terverifikasi', text)
                 self.assertTrue(request.full_url.endswith("/models/gemini-3.5-flash-lite:generateContent"))
+
+    @patch.dict('os.environ', {'GEMINI_API_KEY':'test'})
+    @patch('candlelab.online_ai.build_opener')
+    def test_rejection_reasons(self, opener):
+        for reply, reason in [('HIGHER', 'format harus'), ('UP|ABC|12', 'arah bukan'),
+                              ('HIGHER||12', 'nama metode'), ('HIGHER|ABC|0', 'detik entry'),
+                              ('HIGHER|XYZ|12', 'metode berubah')]:
+            data = {'candidates':[{'content':{'parts':[{'text':reply}]}}]}
+            opener.return_value.open.return_value = io.BytesIO(json.dumps(data).encode())
+            answer = predict(GEMINI, [Candle(1,2,1,2)], True, 2, ('Metode ABC; HIGHER: BENAR (WIN)',))
+            self.assertIn(reason, answer.reason)
+            self.assertEqual(answer.predicted_direction, 0)
 
     def test_verified_feedback_filters_provider_pending_and_ties(self):
         from candlelab.online_ai import verified_feedback
