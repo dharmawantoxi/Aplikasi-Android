@@ -1,4 +1,5 @@
 """API resmi; angka OHLC visual dan hasil arah terverifikasi, tanpa gambar atau identitas posisi."""
+from datetime import datetime
 import json
 import os
 from urllib.error import HTTPError, URLError
@@ -85,6 +86,30 @@ def screen_feedback(row):
     else:
         parts.append('pergerakan tidak dapat dibandingkan')
     return 'Pengamatan layar (bukan harga transaksi broker; jangan simpulkan penyebab hasil): ' + '; '.join(parts)
+
+
+def observation_log(row):
+    """Diagnostik lokal: bandingkan hanya frame yang memiliki acuan sama."""
+    bars = row.online_ohlc
+    prediction = bars[-1] if bars and row.online_forming else ()
+    parts = [f'Gemini • klik {row.online_click_time} • OHLC layar (bukan harga broker)']
+    parts.append(f'prediksi {row.stamp}: {json.dumps(prediction)}' if prediction else 'prediksi tidak tersedia')
+    for name, sample in (('dekat klik', row.click_sample), ('menjelang expiry', row.expiry_sample)):
+        if sample:
+            stamp = datetime.fromtimestamp(sample[0]).strftime('%H:%M:%S.%f')[:-3]
+            parts.append(f'{name} {stamp}: {json.dumps(sample[1])}')
+        else:
+            parts.append(f'{name} tidak tersedia')
+    a, b = row.click_sample, row.expiry_sample
+    if (prediction and len(bars) >= 2 and a and b and tuple(bars[-2]) == tuple(a[2]) == tuple(b[2])
+            and prediction[0] == a[1][0] == b[1][0]):
+        def movement(old, new):
+            return 'naik' if new > old else 'turun' if new < old else 'tetap'
+        parts.append(f'acuan cocok; close prediksi→klik {movement(prediction[3], a[1][3])}, '
+                     f'klik→expiry {movement(a[1][3], b[1][3])}')
+    else:
+        parts.append('tiga bacaan tidak dapat dibandingkan (data kurang atau acuan berbeda)')
+    return ' • '.join(parts)
 
 
 def verified_feedback(rows, provider, session):

@@ -756,6 +756,8 @@ class CandleLabApp(tk.Tk):
         side = "Higher" if row.direction == 1 else "Lower"
         message = f"{verdict} • {side} {row.stamp} • History"
         self._history_notice(message, correct)
+        if row.online_click_time and row.session.rpartition(' • ')[2] == online_ai.GEMINI:
+            self._log(INFO, online_ai.observation_log(row))
         self._save_quietly()
 
     def _history_notice(self, message, correct):

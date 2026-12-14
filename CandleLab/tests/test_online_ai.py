@@ -164,3 +164,15 @@ class ScreenObservationTests(unittest.TestCase):
         self.assertIn('close layar teramati tetap', screen_feedback(row))
         row.observe_screen(119.5, bars[1:])
         self.assertIn('tidak dapat dibandingkan', screen_feedback(row))
+
+    def test_three_frame_log(self):
+        from candlelab.positions import Position
+        from candlelab.online_ai import observation_log
+        anchor = (1,3,0,2)
+        row = Position('s', '09:49:02', 1, online_click_time='09:49:22', online_forming=True,
+                       online_ohlc=(anchor,(2,4,1,3)), click_sample=(82,(2,5,1,4),anchor))
+        self.assertIn('menjelang expiry tidak tersedia', observation_log(row))
+        row.expiry_sample = (119,(2,5,0,1),anchor)
+        self.assertIn('close prediksi→klik naik, klik→expiry turun', observation_log(row))
+        row.online_ohlc = ((1,4,0,2),row.online_ohlc[-1])
+        self.assertIn('tidak dapat dibandingkan', observation_log(row))
