@@ -155,15 +155,16 @@ class OnlineTests(unittest.TestCase):
 class ScreenObservationTests(unittest.TestCase):
     def test_nearest_same_minute_and_anchor(self):
         from candlelab.positions import Position
-        from candlelab.online_ai import screen_feedback
-        row = Position('s', '', 1, observed_click_epoch=75)
+        from candlelab.online_ai import observation_log
+        row = Position('s', '', 1, observed_click_epoch=75, online_forming=True,
+                       online_ohlc=((1,3,0,2),(2,4,1,3)))
         bars = [Candle(1,3,0,2), Candle(2,4,1,3)]
         for t in (73, 76, 79, 117, 119, 120):
             row.observe_screen(t, bars)
         self.assertEqual((row.click_sample[0], row.expiry_sample[0]), (76,119))
-        self.assertIn('close layar teramati tetap', screen_feedback(row))
+        self.assertIn('klik→expiry tetap', observation_log(row))
         row.observe_screen(119.5, bars[1:])
-        self.assertIn('tidak dapat dibandingkan', screen_feedback(row))
+        self.assertIn('tidak dapat dibandingkan', observation_log(row))
 
     def test_three_frame_log(self):
         from candlelab.positions import Position
@@ -176,3 +177,20 @@ class ScreenObservationTests(unittest.TestCase):
         self.assertIn('close prediksi→klik naik, klik→expiry turun', observation_log(row))
         row.online_ohlc = ((1,4,0,2),row.online_ohlc[-1])
         self.assertIn('tidak dapat dibandingkan', observation_log(row))
+
+    @patch.dict('os.environ', {'GEMINI_API_KEY':'test'})
+    @patch('candlelab.online_ai.build_opener')
+    def test_logged_observation_in_gemini_request(self, opener):
+        from candlelab.positions import Position
+        from candlelab.online_ai import observation_log, verified_feedback
+        anchor = (1,3,0,2)
+        row = Position('s • '+GEMINI, '09:49:02', 1, broker_score=-1, online_click_time='09:49:22',
+                       online_forming=True, online_ohlc=(anchor,(2,4,1,3)),
+                       click_sample=(82,(2,5,1,4),anchor), expiry_sample=(119,(2,5,0,1),anchor))
+        for expiry in (row.expiry_sample, ()):
+            row.expiry_sample = expiry
+            opener.return_value.open.return_value = io.BytesIO(b'{"candidates":[{"content":{"parts":[{"text":"BACA_BARU"}]}}]}')
+            predict(GEMINI, [Candle(1,2,1,2)], True, 2, verified_feedback([row], GEMINI, row.session))
+            text = json.loads(opener.return_value.open.call_args.args[0].data)['contents'][0]['parts'][0]['text']
+            self.assertIn(observation_log(row), text)
+            self.assertIn('HIGHER: SALAH (LOSS)', text)
