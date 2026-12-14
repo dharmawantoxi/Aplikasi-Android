@@ -1,5 +1,6 @@
 """API resmi; angka OHLC visual dan hasil arah terverifikasi, tanpa gambar atau identitas posisi."""
 from datetime import datetime
+from decimal import Decimal
 import json
 import os
 from urllib.error import HTTPError, URLError
@@ -99,6 +100,16 @@ def observation_log(row):
                      f'klik→expiry {movement(a[1][3], b[1][3])}')
     else:
         parts.append('tiga bacaan tidak dapat dibandingkan (data kurang atau acuan berbeda)')
+    quotes = (row.prediction_quote, row.click_quote, row.expiry_quote)
+    parts.append('Harga tampilan OCR (bukan harga eksekusi): ' + '; '.join(
+        f'{name} {datetime.fromtimestamp(q[0]):%H:%M:%S.%f}={q[1]}' if q else f'{name} tidak tersedia'
+        for name, q in zip(('prediksi', 'klik', 'expiry'), quotes)))
+    for name, first, last in zip(('prediksi→klik', 'klik→expiry'), quotes, quotes[1:]):
+        if first and last:
+            delta = Decimal(last[1]) - Decimal(first[1])
+            parts.append(f'OCR {name} {delta:+f}')
+        else:
+            parts.append(f'OCR {name} tidak tersedia')
     return ' • '.join(parts)
 
 
@@ -131,7 +142,7 @@ def verified_feedback(rows, provider, session):
     return tuple(reversed(items))
 
 
-def predict(provider, bars, forming, timeout, feedback=(), capture_time=None, entry_limit=30, samples=(), loss_streak=0):
+def predict(provider, bars, forming, timeout, feedback=(), capture_time=None, entry_limit=30, samples=(), loss_streak=0, display_price=""):
     if provider not in ONLINE:
         raise ValueError('Penyedia tidak dikenal')
     var = KEYS[provider]
@@ -172,6 +183,7 @@ def predict(provider, bars, forming, timeout, feedback=(), capture_time=None, en
                    'terbaru sebelum memilih arah berikutnya. Rentetan LOSS '
                    'tidak berarti WIN berikutnya lebih mungkin. Keputusan arah sepenuhnya milikmu '
                    'berdasarkan data yang tersedia.')
+        prompt += '\nHarga tampilan OCR saat bacaan ini (bukan harga eksekusi broker): ' + (display_price or 'tidak tersedia') + '.'
         if samples:
             prompt += ('\nPengamatan berurutan atas candle berjalan yang sama (bukan candle tambahan), '
                        '[detik sejak awal menit, [open, high, low, close]]: ' + json.dumps(samples) + '.')

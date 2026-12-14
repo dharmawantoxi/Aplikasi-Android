@@ -45,6 +45,19 @@ class Position:
     click_sample: tuple = ()
     expiry_sample: tuple = ()
 
+    prediction_quote: tuple = ()
+    click_quote: tuple = ()
+    expiry_quote: tuple = ()
+
+    def observe_quote(self, stamp, value):
+        click = self.observed_click_epoch
+        if not value or not click or int(stamp//60) != int(click//60):
+            return
+        for field, target in (('click_quote', click), ('expiry_quote', (int(click//60)+1)*60)):
+            old = getattr(self, field)
+            if abs(stamp-target) <= 3 and (not old or abs(stamp-target) < abs(old[0]-target)):
+                setattr(self, field, (stamp, value))
+
     def observe_screen(self, stamp, bars):
         """Nearest sampled forming candle; never substitute next minute for expiry."""
         click = self.observed_click_epoch
