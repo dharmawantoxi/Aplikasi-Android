@@ -37,7 +37,8 @@ class OnlineTests(unittest.TestCase):
     @patch('candlelab.online_ai.build_opener')
     def test_rejection_reasons(self, opener):
         for reply, reason in [('HIGHER', 'format harus'), ('UP|ABC|12', 'arah bukan'),
-                              ('HIGHER||12', 'nama metode'), ('HIGHER|ABC|0', 'detik entry'),
+                              ('HIGHER||12', 'nama metode kosong'), ('HIGHER|123|12', 'memuat huruf'),
+                              ('HIGHER|A;B|12', 'U+003B'), ('HIGHER|'+'A'*81+'|12', '80 karakter'), ('HIGHER|ABC|0', 'detik entry'),
                               ('HIGHER|XYZ|12', 'metode berubah')]:
             data = {'candidates':[{'content':{'parts':[{'text':reply}]}}]}
             opener.return_value.open.return_value = io.BytesIO(json.dumps(data).encode())
@@ -143,7 +144,7 @@ class OnlineTests(unittest.TestCase):
         from candlelab.online_ai import verified_feedback
         session = 's • ' + GEMINI
         row = Position(session, '', 1, online_method='KONTRAKSI VOLATILITAS')
-        for score, method, valid in [(1,'KONTRAKSI VOLATILITAS',True), (1,'PERCEPATAN CLOSE',False),
+        for score, method, valid in [(1,'KONTRAKSI VOLATILITAS',True), (1,'PERCEPATAN CLOSE',False), (1,'**KONTRAKSI_VOLATILITAS**',True),
                                      (-1,'KONTRAKSI VOLATILITAS',True), (-1,'PERCEPATAN CLOSE',True)]:
             row.broker_score = score
             reply = 'LOWER|' + method + '|15'
@@ -151,7 +152,7 @@ class OnlineTests(unittest.TestCase):
             opener.return_value.open.return_value = io.BytesIO(json.dumps(payload).encode())
             signal = predict(GEMINI, [], True, 2, verified_feedback([row], GEMINI, session), display_price="14189.20")
             self.assertEqual(signal.available, valid)
-            self.assertEqual(signal.online_method, method if valid else '')
+            self.assertEqual(signal.online_method, method.strip('*').replace('_',' ') if valid else '')
 
     def test_count_all_snapshot_candles_including_doji(self):
         from candlelab.online_ai import snapshot, candle_counts
