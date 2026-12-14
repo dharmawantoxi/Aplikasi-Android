@@ -319,3 +319,5 @@ Pencocokan History untuk sesi TF 1 menit: baris hasil baru hanya dapat dipasangk
 
 
 **Harga berjalan Gemini:** sertakan tepi kanan chart dengan angka harga pada label berujung panah saat memilih area. OCR lokal mencari label di ketinggian barunya setiap bacaan; warna tertentu tidak disyaratkan, nilai berasal dari digit dan tanda desimal. Gemini menerima angka tampilan pada snapshot keputusan, lalu setelah History terverifikasi mendapat harga tampilan bertimestamp dekat prediksi, klik dan expiry, dengan selisih prediksi→klik dan klik→expiry dihitung terpisah. Harga OCR bukan harga eksekusi; label hilang, ambigu, format tidak didukung atau keyakinan OCR rendah berarti tidak tersedia, bukan pengganti hasil History.
+
+**Evaluasi usia bacaan Gemini:** log setelah hasil Trading History dan skor sesi di jurnal membagi klik terverifikasi menurut jeda antara bacaan keputusan terakhir (termasuk `BACA_BARU`) dan klik aktual: ≤5 detik, >5 sampai 15 detik, dan >15 detik. Tiap kelompok menampilkan jumlah posisi, WIN/LOSS/DRAW dan WIN/(WIN+LOSS). Ini statistik deskriptif sesi, bukan aturan entry atau bukti bahwa menunggu menyebabkan LOSS.
