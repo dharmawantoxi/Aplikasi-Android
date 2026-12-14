@@ -13,19 +13,19 @@ class OnlineTests(unittest.TestCase):
         for provider, payload, expected in [(GPT, {'choices':[{'message':{'content':'HIGHER'}}]}, 1),
                 (GEMINI, {'candidates':[{'content':{'parts':[{'text':'LOWER|MOMENTUM|30'}]}}]}, -1), (GPT, {}, 0)]:
             opener.return_value.open.return_value = io.BytesIO(json.dumps(payload).encode())
-            self.assertEqual(predict(provider, [Candle(1,2,1,2)], True, 2, ("LOWER: SALAH (LOSS)",), "12:01:03", loss_streak=2, display_price="14189.20").predicted_direction, expected)
+            self.assertEqual(predict(provider, [Candle(1,2,1,2)], True, 2, ("LOWER: SALAH (LOSS)",), "12:01:03", loss_streak=2).predicted_direction, expected)
             if provider == GEMINI:
                 request = opener.return_value.open.call_args.args[0]
                 text = json.loads(request.data)['contents'][0]['parts'][0]['text']
-                self.assertIn('Saat ini 2 LOSS beruntun. Jika posisi berikutnya salah, itu menjadi LOSS ke-3. Bedakan bukti harga dari dugaan', text)
+                self.assertIn('Saat ini 2 LOSS beruntun. Jika posisi berikutnya salah, itu menjadi LOSS ke-3. Bedakan bukti OHLC dari dugaan', text)
                 self.assertIn('dari bacaan terakhir sampai detik klik, lalu dari klik sampai expiry', text)
                 self.assertIn('Harga saat klik belum diketahui', text)
-                self.assertIn('perubahan harga berjalan yang bisa mengubah keputusanmu', text)
+                self.assertIn('perubahan candle berjalan yang bisa mengubah keputusanmu', text)
                 self.assertIn('12:01:03', text)
                 self.assertIn('Tentukan sendiri metode', text)
                 self.assertNotIn('balik', text.lower())
                 self.assertIn('Keputusan arah sepenuhnya milikmu', text)
-                self.assertIn('binary option (opsi biner) berdurasi 1 menit (M1)', text)
+                self.assertIn('binary option (opsi biner) berdasarkan candlestick 1 menit (M1)', text)
                 self.assertIn('60 - detik klik', text)
                 self.assertIn('detik 15, tersisa 45 detik hingga expiry', text)
                 self.assertIn('arah harga dapat tampak acak', text)
@@ -37,21 +37,13 @@ class OnlineTests(unittest.TestCase):
     @patch('candlelab.online_ai.build_opener')
     def test_rejection_reasons(self, opener):
         for reply, reason in [('HIGHER', 'format harus'), ('UP|ABC|12', 'arah bukan'),
-                              ('HIGHER||12', 'nama metode kosong'), ('HIGHER|123|12', 'memuat huruf'),
-                              ('HIGHER|A;B|12', 'U+003B'), ('HIGHER|'+'A'*81+'|12', '80 karakter'), ('HIGHER|ABC|0', 'detik entry'),
+                              ('HIGHER||12', 'nama metode'), ('HIGHER|ABC|0', 'detik entry'),
                               ('HIGHER|XYZ|12', 'metode berubah')]:
             data = {'candidates':[{'content':{'parts':[{'text':reply}]}}]}
             opener.return_value.open.return_value = io.BytesIO(json.dumps(data).encode())
-            answer = predict(GEMINI, [], True, 2, ('Metode ABC; HIGHER: BENAR (WIN)',), display_price="14189.20")
+            answer = predict(GEMINI, [Candle(1,2,1,2)], True, 2, ('Metode ABC; HIGHER: BENAR (WIN)',))
             self.assertIn(reason, answer.reason)
             self.assertEqual(answer.predicted_direction, 0)
-
-    @patch.dict('os.environ', {'GEMINI_API_KEY':'test'})
-    @patch('candlelab.online_ai.build_opener')
-    def test_no_candle_fallback_when_label_missing(self, opener):
-        signal = predict(GEMINI, [Candle(1,2,1,2)], True, 2)
-        self.assertFalse(signal.available)
-        opener.assert_not_called()
 
     def test_verified_feedback_filters_provider_pending_and_ties(self):
         from candlelab.online_ai import verified_feedback
@@ -84,8 +76,8 @@ class OnlineTests(unittest.TestCase):
         row.broker_score = -1
         example, = verified_feedback([row], GEMINI, row.session)
         self.assertIn("Chart dibaca 12:01:03, klik 12:01:12", example)
-        self.assertNotIn(json.dumps(row.online_ohlc), example)
-        self.assertIn('HIGHER: SALAH (LOSS)', example)
+        self.assertIn(json.dumps(row.online_ohlc), example)
+        self.assertIn('berjalan, jeda data-ke-klik 9.2 detik → HIGHER: SALAH (LOSS)', example)
 
     def test_wait_for_actual_verified_click_in_current_session(self):
         from candlelab.online_ai import wait_for_result
@@ -120,7 +112,7 @@ class OnlineTests(unittest.TestCase):
         for reply, direction in [('HIGHER|MOMENTUM|1', 1), ('LOWER|MOMENTUM|30', -1), ('TUNGGU', 0), ('LOWER|MOMENTUM|31', 0), ('LOWER|MOMENTUM|0', 0)]:
             payload = {'candidates':[{'content':{'parts':[{'text':reply}]}}]}
             opener.return_value.open.return_value = io.BytesIO(json.dumps(payload).encode())
-            signal = predict(GEMINI, [], True, 2, ('HIGHER: SALAH (LOSS)',), display_price="14189.20")
+            signal = predict(GEMINI, [Candle(1,2,1,2)], True, 2, ('HIGHER: SALAH (LOSS)',))
             self.assertEqual(signal.predicted_direction, direction)
             prompt = json.loads(opener.return_value.open.call_args.args[0].data)['contents'][0]['parts'][0]['text']
             self.assertIn('SALAH (LOSS)', prompt)
@@ -144,15 +136,15 @@ class OnlineTests(unittest.TestCase):
         from candlelab.online_ai import verified_feedback
         session = 's • ' + GEMINI
         row = Position(session, '', 1, online_method='KONTRAKSI VOLATILITAS')
-        for score, method, valid in [(1,'KONTRAKSI VOLATILITAS',True), (1,'PERCEPATAN CLOSE',False), (1,'**KONTRAKSI_VOLATILITAS**',True),
+        for score, method, valid in [(1,'KONTRAKSI VOLATILITAS',True), (1,'PERCEPATAN CLOSE',False),
                                      (-1,'KONTRAKSI VOLATILITAS',True), (-1,'PERCEPATAN CLOSE',True)]:
             row.broker_score = score
             reply = 'LOWER|' + method + '|15'
             payload = {'candidates':[{'content':{'parts':[{'text':reply}]}}]}
             opener.return_value.open.return_value = io.BytesIO(json.dumps(payload).encode())
-            signal = predict(GEMINI, [], True, 2, verified_feedback([row], GEMINI, session), display_price="14189.20")
+            signal = predict(GEMINI, [Candle(1,2,1,2)], True, 2, verified_feedback([row], GEMINI, session))
             self.assertEqual(signal.available, valid)
-            self.assertEqual(signal.online_method, method.strip('*').replace('_',' ') if valid else '')
+            self.assertEqual(signal.online_method, method if valid else '')
 
     def test_count_all_snapshot_candles_including_doji(self):
         from candlelab.online_ai import snapshot, candle_counts
@@ -190,7 +182,7 @@ class ScreenObservationTests(unittest.TestCase):
     @patch('candlelab.online_ai.build_opener')
     def test_logged_observation_in_gemini_request(self, opener):
         from candlelab.positions import Position
-        from candlelab.online_ai import quote_log, verified_feedback
+        from candlelab.online_ai import observation_log, verified_feedback
         anchor = (1,3,0,2)
         row = Position('s • '+GEMINI, '09:49:02', 1, broker_score=-1, online_click_time='09:49:22',
                        online_forming=True, online_ohlc=(anchor,(2,4,1,3)),
@@ -198,8 +190,7 @@ class ScreenObservationTests(unittest.TestCase):
         for expiry in (row.expiry_sample, ()):
             row.expiry_sample = expiry
             opener.return_value.open.return_value = io.BytesIO(b'{"candidates":[{"content":{"parts":[{"text":"BACA_BARU"}]}}]}')
-            predict(GEMINI, [], True, 2, verified_feedback([row], GEMINI, row.session), display_price="14189.20")
+            predict(GEMINI, [Candle(1,2,1,2)], True, 2, verified_feedback([row], GEMINI, row.session))
             text = json.loads(opener.return_value.open.call_args.args[0].data)['contents'][0]['parts'][0]['text']
-            self.assertIn(quote_log(row), text)
-            self.assertNotIn("OHLC", text)
+            self.assertIn(observation_log(row), text)
             self.assertIn('HIGHER: SALAH (LOSS)', text)

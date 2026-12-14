@@ -14,29 +14,13 @@ CLAUDE = 'Claude Haiku (Anthropic)'
 MISTRAL = 'Mistral Small'
 DIRECT = (GEMINI, DEEPSEEK, CLAUDE, MISTRAL)
 ONLINE = (GPT, *DIRECT)
-
-def parse_method(value):
-    if not isinstance(value, str) or not value.strip():
-        return '', 'nama metode kosong (kolom kedua)'
-    if not value.isprintable():
-        return '', 'nama metode mengandung baris baru atau karakter kontrol'
-    value = value.strip()
-    for wrapper in ('**', '`', '"'):
-        if value.startswith(wrapper) and value.endswith(wrapper):
-            value = value[len(wrapper):-len(wrapper)].strip()
-    label = ' '.join(value.upper().translate(str.maketrans({'_':' ', '–':'-', '—':'-'})).split())
-    if len(label) > 80:
-        return '', 'nama metode melebihi 80 karakter'
-    if not any(c.isalpha() for c in label):
-        return '', 'nama metode harus memuat huruf'
-    bad = next((c for c in label if not c.isalnum() and c not in ' -/().'), None)
-    if bad:
-        return '', f'nama metode mengandung karakter yang tidak didukung (U+{ord(bad):04X})'
-    return label, ''
-
-
 def method_label(value):
-    return parse_method(value)[0]
+    # Validasi bentuk label untuk jurnal/prompt, bukan daftar strategi.
+    if not isinstance(value, str) or not value.isprintable():
+        return ''
+    label = ' '.join(value.upper().split())
+    return label if (0 < len(label) <= 80 and any(c.isalpha() for c in label)
+                     and all(c.isalnum() or c in ' -/().' for c in label)) else ''
 
 KEYS = {GPT: 'OPENAI_API_KEY', GEMINI: 'GEMINI_API_KEY', DEEPSEEK: 'DEEPSEEK_API_KEY',
         CLAUDE: 'ANTHROPIC_API_KEY', MISTRAL: 'MISTRAL_API_KEY'}
@@ -74,7 +58,7 @@ def wait_for_result(rows, session, auto_click, history_region):
 
 def loss_warning(streak):
     return (f'Saat ini {streak} LOSS beruntun. Jika posisi berikutnya salah, '
-            f'itu menjadi LOSS ke-{streak + 1}. Bedakan bukti harga dari dugaan; rentetan ini tidak menentukan arah berikutnya.')
+            f'itu menjadi LOSS ke-{streak + 1}. Bedakan bukti OHLC dari dugaan; rentetan ini tidak menentukan arah berikutnya.')
 
 
 def verified_loss_streak(rows, session):
@@ -116,11 +100,6 @@ def observation_log(row):
                      f'klik→expiry {movement(a[1][3], b[1][3])}')
     else:
         parts.append('tiga bacaan tidak dapat dibandingkan (data kurang atau acuan berbeda)')
-    return ' • '.join(parts) + ' • ' + quote_log(row)
-
-
-def quote_log(row):
-    parts = []
     quotes = (row.prediction_quote, row.click_quote, row.expiry_quote)
     parts.append('Harga tampilan OCR (bukan harga eksekusi): ' + '; '.join(
         f'{name} {datetime.fromtimestamp(q[0]):%H:%M:%S.%f}={q[1]}' if q else f'{name} tidak tersedia'
@@ -131,12 +110,6 @@ def quote_log(row):
             parts.append(f'OCR {name} {delta:+f}')
         else:
             parts.append(f'OCR {name} tidak tersedia')
-    if row.broker_score in (-1, 0, 1) and row.direction in (-1, 1) and row.click_quote and row.expiry_quote:
-        change = Decimal(row.expiry_quote[1]) - Decimal(row.click_quote[1])
-        observed = ((change > 0) - (change < 0)) * row.direction
-        if observed != row.broker_score:
-            parts.append('Arah perubahan OCR tidak sesuai hasil History; gunakan hasil History, '
-                         'bukan selisih OCR, untuk menilai tebakan.')
     return ' • '.join(parts)
 
 
@@ -152,7 +125,7 @@ def verified_feedback(rows, provider, session):
         side = 'HIGHER' if row.direction == 1 else 'LOWER'
         outcome = {1: 'BENAR (WIN)', -1: 'SALAH (LOSS)', 0: 'SERI (DRAW)'}[row.broker_score]
         label = f'{side}: {outcome}'
-        if row.online_ohlc and provider != GEMINI:
+        if row.online_ohlc:
             state = 'berjalan' if row.online_forming else 'tertutup'
             delay = (f', jeda data-ke-klik {row.click_delay_seconds:.1f} detik'
                      if row.click_delay_seconds is not None else '')
@@ -160,7 +133,7 @@ def verified_feedback(rows, provider, session):
         if provider in DIRECT and row.online_click_time:
             label = f'Chart dibaca {row.stamp}, klik {row.online_click_time}; {label}'
         if provider == GEMINI and row.online_click_time:
-            label = f'{quote_log(row)}; jangan simpulkan penyebab hasil dari pengamatan layar; {label}'
+            label = f'{observation_log(row)}; jangan simpulkan penyebab hasil dari pengamatan layar; {label}'
         if provider == GEMINI and method_label(row.online_method):
             label = f'Metode {row.online_method}; {label}'
         items.append(label)
@@ -174,25 +147,19 @@ def predict(provider, bars, forming, timeout, feedback=(), capture_time=None, en
         raise ValueError('Penyedia tidak dikenal')
     var = KEYS[provider]
     key = os.environ.get(var, '').strip()
-    if provider == GEMINI and not display_price:
-        return CloseSignal(reason="Harga OCR tidak tersedia; tanpa klik.")
-    if not key or (provider != GEMINI and not bars):
+    if not key or not bars:
         return CloseSignal(reason=f'{provider}: {var} belum diatur atau candle kosong.')
     review = provider == GEMINI and bool(feedback) and feedback[-1].endswith('SALAH (LOSS)')
-    if provider == GEMINI:
-        prompt = 'Pilih arah harga sampai akhir menit entry berdasarkan harga tampilan OCR bertimestamp.'
-        if capture_time:
-            prompt += f' Saat pembacaan tersisa sekitar {60-int(capture_time[-2:])} detik sampai expiry.'
-    else:
-        ohlc = snapshot(bars)
-        prompt = ('Pilih arah harga sampai akhir menit entry. Jawab tepat HIGHER atau LOWER. '
-                  'Data OHLC visual berurutan dari lama ke baru. Candle terakhir '
-                  + ('masih berjalan: ' if forming else 'sudah tertutup: ')
-                  + json.dumps(ohlc) + "\nJumlah pada data OHLC tersebut: " + candle_counts(ohlc))
+    ohlc = snapshot(bars)
+    instruction = ('Pilih arah harga sampai akhir menit entry. ' if provider == GEMINI else
+                   'Pilih arah harga sampai akhir menit entry. Jawab tepat HIGHER atau LOWER. ')
+    prompt = (instruction + 'Data OHLC visual berurutan dari lama ke baru. Candle terakhir '
+              + ('masih berjalan: ' if forming else 'sudah tertutup: ')
+              + json.dumps(ohlc) + "\nJumlah pada data OHLC tersebut: " + candle_counts(ohlc))
     if provider == GEMINI and loss_streak:
         prompt += '\n' + loss_warning(loss_streak)
     if review:
-        prompt += ('\nSetelah LOSS, putuskan sendiri apakah metode tetap sesuai atau perlu diganti. Bandingkan contoh yang salah dengan harga sekarang. '
+        prompt += ('\nSetelah LOSS, putuskan sendiri apakah metode tetap sesuai atau perlu diganti. Bandingkan contoh yang salah dengan OHLC sekarang. '
                    'Jangan sertakan penjelasan dalam jawaban.')
     if provider in DIRECT:
         prompt += '\nTentukan sendiri metode untuk memilih arah.'
@@ -203,27 +170,27 @@ def predict(provider, bars, forming, timeout, feedback=(), capture_time=None, en
                    + ('. Bandingkan kondisi sebelum WIN/LOSS dengan candle sekarang; jangan otomatis membalik setelah LOSS.'
                       if provider == GPT else '.'))
     if provider == GEMINI:
-        prompt += ('\nIni tebakan arah binary option (opsi biner) berdurasi 1 menit (M1). '
+        prompt += ('\nIni tebakan arah binary option (opsi biner) berdasarkan candlestick 1 menit (M1). '
                    'Expiry adalah akhir menit entry, bukan 60 detik setelah klik. '
                    'Gunakan horizon 60 - detik klik: jika klik pada detik 15, tersisa 45 detik hingga expiry. '
                    'Prediksi perubahan harga hanya selama sisa waktu tersebut. '
                    'HIGHER berarti harga pada akhir menit entry lebih tinggi daripada harga saat entry; '
-                   'LOWER berarti lebih rendah. '
+                   'LOWER berarti lebih rendah. Target bukan sekadar warna candle. '
                    'Pada opsi biner satu menit, arah harga dapat tampak acak. Pola singkat pada '
-                   'harga bisa muncul secara kebetulan. Dalam memilih strategi, prioritaskan risiko '
+                   'OHLC bisa muncul secara kebetulan. Dalam memilih strategi, prioritaskan risiko '
                    'salah tebak beruntun: targetmu adalah menghindari 4 LOSS berturut-turut. '
-                   'Setelah 3 LOSS berturut-turut yang terverifikasi, evaluasi kembali bukti harga '
+                   'Setelah 3 LOSS berturut-turut yang terverifikasi, evaluasi kembali bukti OHLC '
                    'terbaru sebelum memilih arah berikutnya. Rentetan LOSS '
                    'tidak berarti WIN berikutnya lebih mungkin. Keputusan arah sepenuhnya milikmu '
                    'berdasarkan data yang tersedia.')
         prompt += '\nHarga tampilan OCR saat bacaan ini (bukan harga eksekusi broker): ' + (display_price or 'tidak tersedia') + '.'
         if samples:
-            prompt += ('\nHarga tampilan berurutan, '
-                       '[jam baca, harga]: ' + json.dumps(samples) + '.')
+            prompt += ('\nPengamatan berurutan atas candle berjalan yang sama (bukan candle tambahan), '
+                       '[detik sejak awal menit, [open, high, low, close]]: ' + json.dumps(samples) + '.')
         prompt += (' Nilai dua selang waktu: dari bacaan terakhir sampai detik klik, lalu dari klik sampai expiry. '
                    'Harga saat klik belum diketahui; jangan gunakan harga saat chart dibaca sebagai harga entry. '
                    'Ketidakpastian itu normal. Jika bacaan cukup, pilih arah, metode, dan detik klik tanpa menunggu kepastian. '
-                   'Minta BACA_BARU hanya untuk memeriksa perubahan harga berjalan yang bisa mengubah keputusanmu. '
+                   'Minta BACA_BARU hanya untuk memeriksa perubahan candle berjalan yang bisa mengubah keputusanmu. '
                    'Kamu boleh meminta lagi selama jendela entry masih terbuka.')
         last = feedback[-1] if feedback else ''
         previous = method_label(last[7:].partition(';')[0]) if last.startswith('Metode ') else ''
@@ -231,9 +198,9 @@ def predict(provider, bars, forming, timeout, feedback=(), capture_time=None, en
             prompt += f' Prediksimu dengan metode {previous} SALAH.'
         elif previous:
             prompt += f' Pertahankan metode {previous} pada chart baru.'
-        prompt += (' Untuk setiap jawaban arah, tambahkan pemisah | dan nama metode yang digunakan. Kolom METODE wajib diisi dengan nama pilihanmu sendiri, maksimal 80 karakter, mengandung huruf; gunakan huruf, angka, dan spasi tanpa Markdown. '
+        prompt += (' Untuk setiap jawaban arah, tambahkan pemisah | dan nama metode yang digunakan. '
                    f'Jawab hanya BACA_BARU, HIGHER|METODE|DETIK atau LOWER|METODE|DETIK. Pilih detik klik berupa bilangan bulat 1 sampai {entry_limit} '
-                   'sejak awal menit lokal, bukan jeda sejak jawaban. Gunakan urutan harga tampilan, '
+                   'sejak awal menit lokal, bukan jeda sejak jawaban. Gunakan snapshot candle berjalan, '
                    'perhatikan jam baca dan sisakan waktu untuk jawaban tiba. Namai sendiri metode secara konsisten.')
     headers = {'Content-Type': 'application/json'}
     if provider in CHAT:
@@ -274,9 +241,9 @@ def predict(provider, bars, forming, timeout, feedback=(), capture_time=None, en
             if not timing.isascii() or not timing.isdecimal() or not 1 <= int(timing) <= min(30, entry_limit):
                 return CloseSignal(reason='Gemini: detik entry tidak valid; tanpa klik.')
             second = int(timing)
-            method, issue = parse_method(method)
-            if issue:
-                return CloseSignal(reason=f'Gemini: {issue}; tanpa klik.')
+            method = method_label(method)
+            if not method:
+                return CloseSignal(reason='Gemini: nama metode kosong atau tidak valid; tanpa klik.')
             if previous and not review and method != previous:
                 return CloseSignal(reason='Gemini: metode berubah setelah WIN/DRAW; tanpa klik.')
             suffix = f' • metode {method} • target detik {second}'
