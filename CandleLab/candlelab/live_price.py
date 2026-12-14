@@ -1,49 +1,83 @@
-"""OCR lokal khusus label harga hitam berujung panah, bukan seluruh sumbu harga."""
+"""OCR lokal angka pada label harga berujung panah, bukan seluruh sumbu harga."""
 import csv
 import io
 import re
 import subprocess
-from PIL import ImageChops, ImageOps
+from PIL import Image, ImageChops, ImageOps
 from .broker_timer import timer_engine, _command
 
 
 def price_crop(image):
-    # Black tag: vertical right edge and a left point widest at mid-height.
+    # Price badge: vertical right edge and a left point widest at mid-height.
     w, h = image.size
     left = max(0, w - min(400, max(265, w//3)))
     strip = image.crop((left, 0, w, h)).convert('RGB')
-    bright = ImageChops.lighter(ImageChops.lighter(*strip.split()[:2]), strip.getchannel('B'))
-    # Broker may render the badge translucent charcoal rather than pure black.
-    mask = bright.point(lambda v: 255 if v < 72 else 0).tobytes()
-    width = strip.width
-    bands, rows = [], []
-    for y in range(h+1):
-        line = mask[y*width:(y+1)*width]
-        if line.count(255) >= 32:
-            rows.append(y)
-            continue
-        if 12 <= len(rows) <= 100:
-            top, bottom = rows[0], rows[-1]
-            edges = []
-            # Sample off the horizontal price line crossing the exact midpoint.
-            for at in (top+2, top + (bottom-top)*2//5, bottom-2):
-                row = mask[at*width:(at+1)*width]
-                end = row.rfind(b'\xff')
-                # Ignore isolated black pixels farther left than the badge.
-                start = row.rfind(b'\0'*12, 0, end) + 12
-                edges.append((start, end))
-            (x1,r1),(x2,r2),(x3,r3) = edges
-            if (min(x1,x3)-x2 >= 3 and abs(x1-x3)<=6 and max(r1,r2,r3)-min(r1,r2,r3)<=3
-                    and 1.6*len(rows) < r2-x2 < 10*len(rows)):
-                bands.append((max(x1,x3)+1, top+2, min(r1,r2,r3), bottom-1))
-        rows = []
-    if len(bands) == 1:
-        # Max channel retains both red digits and the smaller white prefix.
-        ink = bright.crop(bands[0]).point(lambda v: 0 if v >= 100 else 255)
-        box = ImageOps.invert(ink).getbbox()
-        if box:
-            ink = ink.crop(box)
-            return ImageOps.expand(ink.resize((ink.width*3,ink.height*3)), 12, 'white')
+    # Separate contrasting regions using the crop's histogram (Otsu).
+    # Check both sides of the split: neither colour nor polarity identifies price.
+    gray = ImageOps.grayscale(strip)
+    hist = gray.histogram()
+    total = gray.width * gray.height
+    moment = sum(i*n for i,n in enumerate(hist))
+    count = partial = 0
+    best = -1
+    threshold = 0
+    for i,n in enumerate(hist):
+        count += n
+        partial += i*n
+        if count and count < total:
+            score = (moment*count-partial*total)**2 / (count*(total-count))
+            if score > best:
+                best, threshold = score, i
+    bands = set()
+    # Try several contrast levels; individual themes can have multiple modes.
+    for level in (threshold, threshold//2, threshold//4, 255-(255-threshold)//2, 255-(255-threshold)//4):
+        for polarity in (True, False):
+            mask = gray.point(lambda v: 255 if (v <= level) == polarity else 0).tobytes()
+            width = gray.width
+            rows = []
+            for y in range(h+1):
+                line = mask[y*width:(y+1)*width]
+                if line.count(255) >= 32:
+                    rows.append(y)
+                    continue
+                if 12 <= len(rows) <= 100:
+                    top,bottom = rows[0],rows[-1]
+                    edges = []
+                    for at in (top+2,top+(bottom-top)*2//5,bottom-2):
+                        row = mask[at*width:(at+1)*width]
+                        end = row.rfind(b'\xff')
+                        start = row.rfind(b'\0'*12,0,end) + 12
+                        edges.append((start,end))
+                    (x,r),(tip,m),(u,v) = edges
+                    if min(x,u)-tip >= 3 and abs(x-u)<=6 and max(r,m,v)-min(r,m,v)<=3 and 1.6*len(rows)<m-tip<10*len(rows):
+                        # Reject a neighbouring bell/icon: the triangular tip must
+                        # be connected to the badge and slope on both halves.
+                        starts = []
+                        for dy in (.12,.27,.42,.58,.73,.88):
+                            pos = int(top+dy*(bottom-top))*width
+                            j = max(x,u)+2
+                            while j >= 0 and mask[pos+j]:
+                                j -= 1
+                            starts.append(j+1)
+                        if starts[0] > starts[1] > starts[2] and starts[3] < starts[4] < starts[5]:
+                            bands.add((max(x,u)+1,top+2,min(r,m,v),bottom-1))
+                rows.clear()
+    # Different levels can outline the same tag a pixel apart.
+    if bands and all(max(values)-min(values)<=4 for values in zip(*bands)):
+        bands = {min(bands)}
+    if len(bands) != 1:
+        return None
+    region = strip.crop(bands.pop())
+    # Measure contrast relative to the actual tag background in each channel;
+    # light/dark labels and differently coloured digits use the same rule.
+    bg = region.getpixel((0,0))
+    diff = ImageChops.difference(region, Image.new('RGB', region.size, bg))
+    red, green, blue = diff.split()
+    ink = ImageChops.lighter(ImageChops.lighter(red,green),blue).point(lambda v: 0 if v>=55 else 255)
+    box = ImageOps.invert(ink).getbbox()
+    if box:
+        ink = ink.crop(box)
+        return ImageOps.expand(ink.resize((ink.width*3,ink.height*3)), 12, 'white')
 
 
 def price_text(tsv):
@@ -62,7 +96,7 @@ def inspect_price(image):
             return '', 'Mesin OCR tidak ditemukan.'
         crop = price_crop(image)
         if crop is None:
-            return '', 'Label panah gelap tidak ditemukan secara unik.'
+            return '', 'Lokasi angka harga tidak ditemukan secara unik.'
         data = io.BytesIO()
         crop.save(data, 'PNG')
         result = subprocess.run([*_command(exe), '--psm', '7', '-c', 'tessedit_char_whitelist=0123456789.',

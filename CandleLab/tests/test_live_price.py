@@ -1,5 +1,5 @@
 import unittest
-from PIL import Image, ImageDraw
+from PIL import Image, ImageDraw, ImageOps
 from candlelab.live_price import price_crop, price_text
 from candlelab.positions import Position
 from candlelab.online_ai import observation_log
@@ -20,6 +20,7 @@ class QuoteTests(unittest.TestCase):
         draw.polygon([(252,400),(252,442),(102,442),(84,421),(102,400)], fill='black')
         draw.text((135,415), '14135.28', fill='white')
         self.assertIsNotNone(price_crop(im))
+        self.assertEqual(price_crop(im).tobytes(), price_crop(ImageOps.invert(im)).tobytes())
         self.assertIsNone(price_crop(im.crop((120,0,265,762))))
 
     def test_charcoal_badge_with_price_line(self):
