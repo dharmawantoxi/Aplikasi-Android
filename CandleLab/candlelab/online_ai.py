@@ -14,13 +14,29 @@ CLAUDE = 'Claude Haiku (Anthropic)'
 MISTRAL = 'Mistral Small'
 DIRECT = (GEMINI, DEEPSEEK, CLAUDE, MISTRAL)
 ONLINE = (GPT, *DIRECT)
+
+def parse_method(value):
+    if not isinstance(value, str) or not value.strip():
+        return '', 'nama metode kosong (kolom kedua)'
+    if not value.isprintable():
+        return '', 'nama metode mengandung baris baru atau karakter kontrol'
+    value = value.strip()
+    for wrapper in ('**', '`', '"'):
+        if value.startswith(wrapper) and value.endswith(wrapper):
+            value = value[len(wrapper):-len(wrapper)].strip()
+    label = ' '.join(value.upper().translate(str.maketrans({'_':' ', '–':'-', '—':'-'})).split())
+    if len(label) > 80:
+        return '', 'nama metode melebihi 80 karakter'
+    if not any(c.isalpha() for c in label):
+        return '', 'nama metode harus memuat huruf'
+    bad = next((c for c in label if not c.isalnum() and c not in ' -/().'), None)
+    if bad:
+        return '', f'nama metode mengandung karakter yang tidak didukung (U+{ord(bad):04X})'
+    return label, ''
+
+
 def method_label(value):
-    # Validasi bentuk label untuk jurnal/prompt, bukan daftar strategi.
-    if not isinstance(value, str) or not value.isprintable():
-        return ''
-    label = ' '.join(value.upper().split())
-    return label if (0 < len(label) <= 80 and any(c.isalpha() for c in label)
-                     and all(c.isalnum() or c in ' -/().' for c in label)) else ''
+    return parse_method(value)[0]
 
 KEYS = {GPT: 'OPENAI_API_KEY', GEMINI: 'GEMINI_API_KEY', DEEPSEEK: 'DEEPSEEK_API_KEY',
         CLAUDE: 'ANTHROPIC_API_KEY', MISTRAL: 'MISTRAL_API_KEY'}
@@ -209,7 +225,7 @@ def predict(provider, bars, forming, timeout, feedback=(), capture_time=None, en
             prompt += f' Prediksimu dengan metode {previous} SALAH.'
         elif previous:
             prompt += f' Pertahankan metode {previous} pada chart baru.'
-        prompt += (' Untuk setiap jawaban arah, tambahkan pemisah | dan nama metode yang digunakan. '
+        prompt += (' Untuk setiap jawaban arah, tambahkan pemisah | dan nama metode yang digunakan. Kolom METODE wajib diisi dengan nama pilihanmu sendiri, maksimal 80 karakter, mengandung huruf; gunakan huruf, angka, dan spasi tanpa Markdown. '
                    f'Jawab hanya BACA_BARU, HIGHER|METODE|DETIK atau LOWER|METODE|DETIK. Pilih detik klik berupa bilangan bulat 1 sampai {entry_limit} '
                    'sejak awal menit lokal, bukan jeda sejak jawaban. Gunakan urutan harga tampilan, '
                    'perhatikan jam baca dan sisakan waktu untuk jawaban tiba. Namai sendiri metode secara konsisten.')
@@ -252,9 +268,9 @@ def predict(provider, bars, forming, timeout, feedback=(), capture_time=None, en
             if not timing.isascii() or not timing.isdecimal() or not 1 <= int(timing) <= min(30, entry_limit):
                 return CloseSignal(reason='Gemini: detik entry tidak valid; tanpa klik.')
             second = int(timing)
-            method = method_label(method)
-            if not method:
-                return CloseSignal(reason='Gemini: nama metode kosong atau tidak valid; tanpa klik.')
+            method, issue = parse_method(method)
+            if issue:
+                return CloseSignal(reason=f'Gemini: {issue}; tanpa klik.')
             if previous and not review and method != previous:
                 return CloseSignal(reason='Gemini: metode berubah setelah WIN/DRAW; tanpa klik.')
             suffix = f' • metode {method} • target detik {second}'
