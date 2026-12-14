@@ -60,7 +60,7 @@ def price_crop(image):
                                 j -= 1
                             starts.append(j+1)
                         if starts[0] > starts[1] > starts[2] and starts[3] < starts[4] < starts[5]:
-                            bands.add((max(x,u)+1,top+2,min(r,m,v),bottom-1))
+                            bands.add((max(x,u)+1,top+3,min(r,m,v)-1,bottom-3))
                 rows.clear()
     # Different levels can outline the same tag a pixel apart.
     if bands and all(max(values)-min(values)<=4 for values in zip(*bands)):
