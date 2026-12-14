@@ -211,7 +211,7 @@ class MainActivity : AppCompatActivity() {
         titleInput = EditText(this).apply {
             hint = "Judul novel atau bab (opsional)"
             textSize = 14f
-            singleLine = true
+            setSingleLine(true)
             setTextColor(color(INK))
             setHintTextColor(color(MUTED))
             setPadding(dp(15), 0, dp(15), 0)
@@ -358,7 +358,7 @@ class MainActivity : AppCompatActivity() {
         val keyInput = EditText(this).apply {
             hint = if (geminiApiKey == null) "Tempel API key Gemini" else "API key tersimpan; isi untuk menggantinya"
             inputType = android.text.InputType.TYPE_CLASS_TEXT or android.text.InputType.TYPE_TEXT_VARIATION_PASSWORD
-            singleLine = true
+            setSingleLine(true)
             textSize = 14f
             setPadding(dp(14), 0, dp(14), 0)
             background = rounded(Color.WHITE, 14, LINE)
