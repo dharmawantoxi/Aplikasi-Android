@@ -3,6 +3,7 @@ from __future__ import annotations
 
 from collections import deque
 from pathlib import Path
+import sys
 from datetime import datetime
 import queue
 import threading
@@ -1315,6 +1316,8 @@ class CandleLabApp(tk.Tk):
             self.configure(cursor="")
             self.deiconify()
 
+        source = sys.executable if getattr(sys, "frozen", False) else __file__
+        self._log(INFO, f"CandleLab v{__version__} • berkas aktif: {source}")
         self._log(INFO, f"live dimulai • area {box} • {len(initial.candles)} candle")
         self.live_generation += 1
         self.live_active = True
