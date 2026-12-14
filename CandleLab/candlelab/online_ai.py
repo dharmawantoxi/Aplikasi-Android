@@ -71,25 +71,8 @@ def verified_loss_streak(rows, session):
     return count
 
 
-def screen_feedback(row):
-    parts = []
-    for name, sample in (("klik", row.click_sample), ("expiry", row.expiry_sample)):
-        if sample:
-            stamp, ohlc, _ = sample
-            parts.append(f'{name} detik {stamp % 60:.2f} OHLC {json.dumps(ohlc)}')
-        else:
-            parts.append(f'{name} tidak tersedia')
-    a, b = row.click_sample, row.expiry_sample
-    if a and b and a[2] and tuple(a[2]) == tuple(b[2]) and a[1][0] == b[1][0]:
-        delta = b[1][3] - a[1][3]
-        parts.append('close layar teramati ' + ('naik' if delta > 0 else 'turun' if delta < 0 else 'tetap'))
-    else:
-        parts.append('pergerakan tidak dapat dibandingkan')
-    return 'Pengamatan layar (bukan harga transaksi broker; jangan simpulkan penyebab hasil): ' + '; '.join(parts)
-
-
 def observation_log(row):
-    """Diagnostik lokal: bandingkan hanya frame yang memiliki acuan sama."""
+    """Ringkasan bersama untuk log dan permintaan Gemini: bandingkan hanya frame yang memiliki acuan sama."""
     bars = row.online_ohlc
     prediction = bars[-1] if bars and row.online_forming else ()
     parts = [f'Gemini • klik {row.online_click_time} • OHLC layar (bukan harga broker)']
@@ -132,7 +115,7 @@ def verified_feedback(rows, provider, session):
         if provider in DIRECT and row.online_click_time:
             label = f'Chart dibaca {row.stamp}, klik {row.online_click_time}; {label}'
         if provider == GEMINI and row.online_click_time:
-            label = f'{screen_feedback(row)}; {label}'
+            label = f'{observation_log(row)}; jangan simpulkan penyebab hasil dari pengamatan layar; {label}'
         if provider == GEMINI and method_label(row.online_method):
             label = f'Metode {row.online_method}; {label}'
         items.append(label)
