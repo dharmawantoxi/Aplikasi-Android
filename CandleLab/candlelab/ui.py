@@ -659,18 +659,20 @@ class CandleLabApp(tk.Tk):
             messagebox.showerror("Kalibrasi chart gagal", str(exc), parent=self)
             return False
         from PIL import ImageTk
-        preview = result.annotated_image.copy()
+        gemini = self.state.direction_mode == online_ai.GEMINI
+        preview = (image if gemini else result.annotated_image).copy()
         preview.thumbnail((min(800, self.winfo_screenwidth()-40), self.winfo_screenheight()//2))
         win = tk.Toplevel(self)
         win.title("Kalibrasi chart manual")
         photo = ImageTk.PhotoImage(preview)
         ttk.Label(win, image=photo).pack()
-        from .live_price import read_price
-        quote = read_price(image)
+        from .live_price import inspect_price
+        quote, reason = inspect_price(image)
         ttk.Label(win, text=(f"Harga OCR pada cuplikan ini: {quote}" if quote else
-                            "Harga OCR tidak terbaca. Untuk Gemini, pilih ulang area yang mencakup seluruh label hitam dan ujung panahnya."),
+                            f"Harga OCR tidak terbaca. {reason}"),
                   wraplength=450).pack()
-        ttk.Label(win, text=f"{len(result.detections)} candle terbaca. Periksa tanda pada candle berjalan paling kanan.", wraplength=450).pack()
+        if not gemini:
+            ttk.Label(win, text=f"{len(result.detections)} candle terbaca. Periksa tanda pada candle berjalan paling kanan.", wraplength=450).pack()
         confirmed = []
         def accept():
             confirmed.append(True)
