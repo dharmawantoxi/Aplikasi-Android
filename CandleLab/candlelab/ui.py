@@ -1,6 +1,7 @@
 """Antarmuka desktop CandleLab (Python/Tkinter)."""
 from __future__ import annotations
 
+from collections import deque
 from pathlib import Path
 from datetime import datetime
 import queue
@@ -30,7 +31,6 @@ from .rounds import (
     RoundTracker,
     accuracy_is_meaningful,
 )
-from .chart_diagnostic import ChartDiagnostic
 from .live_monitor import LiveScreenMonitor, MonitorEvent
 from .model import (
     MIN_CANDLES,
@@ -72,7 +72,7 @@ class CandleLabApp(tk.Tk):
         self.live_strategy = LIVE_STRATEGY
         self.position_session = datetime.now().isoformat(sep=" ", timespec="microseconds") + " • " + self.live_strategy
         self.minute_gate = MinuteGate(self.state.entry_seconds)
-        self.chart_diagnostic = ChartDiagnostic()
+        self.quote_history = deque(maxlen=60)
         self.locked_prediction = None
         self.clock = CandleClock()
         self._round_status = ""
@@ -759,14 +759,7 @@ class CandleLabApp(tk.Tk):
         message = f"{verdict} • {side} {row.stamp} • History"
         self._history_notice(message, correct)
         if row.online_click_time and row.session.rpartition(' • ')[2] == online_ai.GEMINI:
-            self._log(INFO, online_ai.observation_log(row))
-            try:
-                path = self.chart_diagnostic.finish(row, self.store.path.parent / 'diagnostik-chart',
-                                                    online_ai.observations_comparable(row))
-                if path:
-                    self._log(INFO, f'Diagnostik chart lokal • kotak ungu = candle terakhir • {path}')
-            except OSError as exc:
-                self._log(INFO, f'Diagnostik chart tidak tersimpan: {exc}')
+            self._log(INFO, online_ai.quote_log(row))
         self._save_quietly()
 
     def _history_notice(self, message, correct):
@@ -1290,7 +1283,7 @@ class CandleLabApp(tk.Tk):
         self._benchmark_direction = DOJI
         self.position_session = datetime.now().isoformat(sep=" ", timespec="microseconds") + " • " + self.live_strategy
         self.minute_gate = MinuteGate(self.state.entry_seconds)
-        self.chart_diagnostic = ChartDiagnostic()
+        self.quote_history = deque(maxlen=60)
         self.locked_prediction = None
         try:
             self.configure(cursor="watch")
@@ -1627,6 +1620,13 @@ class CandleLabApp(tk.Tk):
 
     def _advance_round(self, candles, online_prediction=None):
         """Kunci atau nilai satu putaran tebak otomatis."""
+        if self.live_strategy == online_ai.GEMINI:
+            self.locked_prediction = online_prediction or CloseSignal(reason="Menunggu harga OCR.")
+            self._base_direction = self._pattern_direction = self._proposed_direction = 0
+            self._adaptive_direction = self._conditional_direction = self._ai_direction = 0
+            self._learning_key = self._signal_family = self._round_status = ""
+            self._ai_features = ()
+            return
         history = list(candles[:-1]) if candles else []
         exclude = self.exclude_forming_var.get()
         inputs = history if exclude else candles
@@ -1701,13 +1701,11 @@ class CandleLabApp(tk.Tk):
             return
         if self.live_strategy == online_ai.GEMINI and event.captured:
             self._latest_quote = (event.captured, event.display_price)
-            self.chart_diagnostic.frame(event.captured, result)
-            self.minute_gate.fresh_frame = (event.captured, tuple(result.candles))
+            if event.display_price:
+                self.quote_history.append(self._latest_quote)
             if self.state.positions and self.state.positions[-1].session == self.position_session:
-                self.state.positions[-1].observe_screen(*self.minute_gate.fresh_frame)
                 self.state.positions[-1].observe_quote(*self._latest_quote)
-                self.chart_diagnostic.observed(self.state.positions[-1])
-        if not result.candles:
+        if not result.candles and self.live_strategy != online_ai.GEMINI:
             self.minute_gate.previous = None
             self.minute_gate.reason = "Tidak ada candle terbaca; periksa area chart."
             if self.live_candles:
@@ -1727,6 +1725,10 @@ class CandleLabApp(tk.Tk):
                 count = len(result.candles) - int(self.live_strategy != online_ai.GEMINI and bool(self.exclude_forming_var.get()))
                 wait = online_ai.wait_for_result(self.state.positions, self.position_session,
                                                  self.auto_click_enabled, self.state.history_region)
+                if self.live_strategy == online_ai.GEMINI:
+                    count = bool(event.display_price)
+                    if not count and not wait:
+                        wait = 'Menunggu label harga OCR terbaca.'
                 if wait:
                     self.minute_gate.reason = wait
                 else:
@@ -1755,6 +1757,8 @@ class CandleLabApp(tk.Tk):
             # hanya ditampilkan sekali agar status tidak berkedip.
             self.set_status(self._round_status)
             self._round_status = ""
+        elif self.live_strategy == online_ai.GEMINI:
+            self.set_status(f"LIVE • harga OCR: {event.display_price or 'tidak terbaca'} • {datetime.now():%H:%M:%S}")
         elif changed and result.warning:
             # Peringatan deteksi penting (mis. objek terlalu kecil) didahulukan,
             # tetapi hanya saat urutan berubah agar status tidak berkedip.
@@ -1772,7 +1776,7 @@ class CandleLabApp(tk.Tk):
         gate = self.minute_gate
         deadline = (int(captured // 60) * 60) + gate.entry_seconds
         provider = self.live_strategy
-        bars = tuple(candles)
+        bars = () if provider == online_ai.GEMINI else tuple(candles)
         forming = provider == online_ai.GEMINI or not self.exclude_forming_var.get()
         result = queue.Queue(maxsize=1)
         if provider == online_ai.GEMINI:
@@ -1782,7 +1786,8 @@ class CandleLabApp(tk.Tk):
 
         inputs = bars if forming else bars[:-1]
         context = online_ai.snapshot(inputs)
-        self._log(INFO, f"{provider} • input OHLC • {online_ai.candle_counts(context)}")
+        if provider != online_ai.GEMINI:
+            self._log(INFO, f"{provider} • input OHLC • {online_ai.candle_counts(context)}")
         feedback = online_ai.verified_feedback(self.state.positions, provider, self.position_session)
 
         loss_streak = online_ai.verified_loss_streak(self.state.positions, self.position_session) if provider == online_ai.GEMINI else 0
@@ -1795,10 +1800,11 @@ class CandleLabApp(tk.Tk):
             if provider == online_ai.GEMINI:
                 latest = self._latest_quote
                 quote = latest if latest[0] == captured and latest[1] else ()
-                self.chart_diagnostic.submitted(captured)
+                self._log(INFO, f"Gemini • harga tampilan OCR {latest[1]} • {len(self.quote_history)} bacaan")
                 if loss_streak:
                     self._log(INFO, 'Gemini • peringatan dalam permintaan: ' + online_ai.loss_warning(loss_streak))
-                samples.append((round(captured % 60, 2), context[-1]))
+                samples[:] = [(datetime.fromtimestamp(t).strftime("%H:%M:%S.%f")[:-3], value)
+                              for t, value in self.quote_history]
             args = (provider, inputs, forming, deadline-time.time(), feedback,
                     datetime.fromtimestamp(captured).strftime("%H:%M:%S"), gate.entry_seconds, tuple(samples), loss_streak, quote[1] if quote else "")
             threading.Thread(target=lambda: result.put(online_ai.predict(*args)), daemon=True).start()
@@ -1810,14 +1816,13 @@ class CandleLabApp(tk.Tk):
             if time.time() > deadline:
                 answer = CloseSignal(reason=f'{provider}: jendela entry lewat; tanpa klik.')
             elif requested_at is not None:
-                fresh = gate.frame_after(requested_at)
-                if fresh is not None:
-                    captured, bars = fresh
-                    inputs = bars
-                    context = online_ai.snapshot(bars)
+                stamp, value = self._latest_quote
+                fresh = value and stamp > requested_at and int(stamp // 60) == gate.signal
+                if fresh:
+                    captured = stamp
                     self._log(INFO, f'Gemini • mengirim bacaan baru pada detik {captured%60:.1f}.')
                     submit()
-                self.after(50, poll if fresh is not None else lambda: poll(requested_at=requested_at))
+                self.after(50, poll if fresh else lambda: poll(requested_at=requested_at))
                 return
             elif planned is not None:
                 answer = planned
@@ -1827,7 +1832,7 @@ class CandleLabApp(tk.Tk):
             else:
                 answer = result.get_nowait()
             if answer.signal_type == 'gemini_baca_baru':
-                self._log(INFO, 'Gemini meminta bacaan candle baru; belum ada klik.')
+                self._log(INFO, 'Gemini meminta bacaan harga baru; belum ada klik.')
                 stamp = time.time()
                 self.after(50, lambda: poll(requested_at=stamp))
                 return
@@ -1856,7 +1861,8 @@ class CandleLabApp(tk.Tk):
         detail = arah or self.locked_prediction.reason
         if arah:
             detail += " • " + self.locked_prediction.reason
-        source = ('OHLC langsung • menit lokal' if self.live_strategy in online_ai.DIRECT else
+        source = ('harga OCR • menit lokal' if self.live_strategy == online_ai.GEMINI else
+                  'OHLC langsung • menit lokal' if self.live_strategy in online_ai.DIRECT else
                   'posisi batang' if self.minute_gate.used_geometry else 'urutan warna')
         self._log(INFO, f"Aba-aba 1m • {datetime.fromtimestamp(captured):%H:%M:%S}"
                         f" • {detail} • {source}")
@@ -1877,15 +1883,12 @@ class CandleLabApp(tk.Tk):
             try:
                 if self._maybe_auto_click(self.locked_prediction.predicted_direction, self.locked_prediction.entry_second):
                     row = self.state.positions[-1]
-                    if context:
+                    if context or quote:
                         if self.live_strategy in online_ai.DIRECT:
                             row.online_click_time = datetime.fromtimestamp(self._last_direction_click[0]).strftime("%H:%M:%S")
                         if self.live_strategy == online_ai.GEMINI:
                             row.observed_click_epoch = self._last_direction_click[0]
-                            if self.minute_gate.fresh_frame:
-                                row.observe_screen(*self.minute_gate.fresh_frame)
                             row.observe_quote(*self._latest_quote)
-                            self.chart_diagnostic.clicked(row)
                         row.click_delay_seconds = round(self._last_direction_click[0] - captured, 2)
                         self._log(INFO, f'{self.live_strategy} • jeda data-ke-klik {row.click_delay_seconds:.2f} detik.')
                     if self.state.history_region:
