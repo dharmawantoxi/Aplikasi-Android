@@ -665,6 +665,11 @@ class CandleLabApp(tk.Tk):
         win.title("Kalibrasi chart manual")
         photo = ImageTk.PhotoImage(preview)
         ttk.Label(win, image=photo).pack()
+        from .live_price import read_price
+        quote = read_price(image)
+        ttk.Label(win, text=(f"Harga OCR pada cuplikan ini: {quote}" if quote else
+                            "Harga OCR tidak terbaca. Untuk Gemini, pilih ulang area yang mencakup seluruh label hitam dan ujung panahnya."),
+                  wraplength=450).pack()
         ttk.Label(win, text=f"{len(result.detections)} candle terbaca. Periksa tanda pada candle berjalan paling kanan.", wraplength=450).pack()
         confirmed = []
         def accept():

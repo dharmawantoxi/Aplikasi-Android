@@ -14,6 +14,14 @@ class QuoteTests(unittest.TestCase):
             draw.text((610,y+6),'14189.20',fill='red')
             self.assertEqual(price_crop(im) is not None, y == 40)
 
+    def test_narrow_calibration_keeps_arrow_tip(self):
+        im = Image.new('RGB', (265,762), 'white')
+        draw = ImageDraw.Draw(im)
+        draw.polygon([(252,400),(252,442),(102,442),(84,421),(102,400)], fill='black')
+        draw.text((135,415), '14135.28', fill='white')
+        self.assertIsNotNone(price_crop(im))
+        self.assertIsNone(price_crop(im.crop((120,0,265,762))))
+
     def test_confidence_and_format(self):
         for text, conf, expected in [('14189.20',91,'14189.20'),('14:20',92,''),('1418920',90,''),('14189.20',45,'')]:
             self.assertEqual(price_text(f'conf\ttext\n{conf}\t{text}\n'),expected)
