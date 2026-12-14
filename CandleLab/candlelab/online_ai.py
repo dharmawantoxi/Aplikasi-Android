@@ -131,6 +131,12 @@ def quote_log(row):
             parts.append(f'OCR {name} {delta:+f}')
         else:
             parts.append(f'OCR {name} tidak tersedia')
+    if row.broker_score in (-1, 0, 1) and row.direction in (-1, 1) and row.click_quote and row.expiry_quote:
+        change = Decimal(row.expiry_quote[1]) - Decimal(row.click_quote[1])
+        observed = ((change > 0) - (change < 0)) * row.direction
+        if observed != row.broker_score:
+            parts.append('Arah perubahan OCR tidak sesuai hasil History; gunakan hasil History, '
+                         'bukan selisih OCR, untuk menilai tebakan.')
     return ' • '.join(parts)
 
 
