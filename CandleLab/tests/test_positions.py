@@ -42,26 +42,3 @@ class PositionTests(unittest.TestCase):
         self.assertEqual(flip_evidence(rows, 'tembus:(1, 1)'), (0,0))
         rows[0].adaptive_direction = rows[2].adaptive_direction = -1
         self.assertIn('1 loss menjadi win; 1 win menjadi loss', session_result(rows, 's'))
-
-class QuoteAgeTests(unittest.TestCase):
-    def test_boundaries_verified_clicks_and_session(self):
-        from candlelab.online_ai import GEMINI
-        session = 'baru • ' + GEMINI
-        def row(age, score, click='10:01:15', s=session):
-            return Position(s, '', 1, broker_score=score, online_click_time=click, click_delay_seconds=age)
-        rows = [row(5, 1), row(5.01, -1), row(15, 1), row(15.01, 0), row(None, -1),
-                row(1, None), row(2, 1, ''), row(3, -1, s='lama')]
-        summary = session_result(rows, session)
-        for expected in ('≤5 dtk: n=1, 1W/0L/0D (100.0%)', '>5–15 dtk: n=2, 1W/1L/0D (50.0%)',
-                         '>15 dtk: n=1, 0W/0L/1D (—)', 'jeda tidak tersedia: 1'):
-            self.assertIn(expected, summary)
-
-class QuoteVerdictTests(unittest.TestCase):
-    def test_history_remains_authoritative_for_both_directions_and_draw(self):
-        from candlelab.online_ai import GEMINI, verified_feedback
-        for side, score, conflict in [(1,1,False),(-1,1,True),(1,-1,True),(1,0,True)]:
-            row = Position('s • '+GEMINI, '', side, online_click_time='12:00:14', broker_score=score,
-                           click_quote=(14,'1.000010'), expiry_quote=(59,'1.000015'))
-            text, = verified_feedback([row], GEMINI, row.session)
-            self.assertEqual('tidak sesuai hasil History' in text, conflict)
-            self.assertTrue(text.endswith({1:'BENAR (WIN)',-1:'SALAH (LOSS)',0:'SERI (DRAW)'}[score]))

@@ -1,7 +1,6 @@
 """Jurnal prospektif posisi demo; harga berasal dari riwayat broker, bukan piksel."""
 from dataclasses import dataclass
-from math import isfinite
-from .online_ai import GEMINI, ONLINE
+from .online_ai import ONLINE
 from .loss_switch import AI, SWITCH, PATTERN, REVERSE, CONDITIONAL
 from decimal import Decimal, InvalidOperation
 
@@ -82,28 +81,6 @@ class Position:
         return self.direction * ((b > a) - (b < a))
 
 
-def quote_age_summary(rows, session):
-    """Umur bacaan pengambilan keputusan (bukan umur sampel dekat klik)."""
-    groups = [[0, 0, 0] for _ in range(3)]
-    missing = 0
-    for row in rows:
-        if row.session != session or not row.online_click_time or row.broker_score not in (-1, 0, 1):
-            continue
-        age = row.click_delay_seconds
-        if not isinstance(age, (float, int)) or not isfinite(age) or age < 0:
-            missing += 1
-            continue
-        bucket = groups[0 if age <= 5 else 1 if age <= 15 else 2]
-        bucket[{1: 0, -1: 1, 0: 2}[row.broker_score]] += 1
-    parts = []
-    for label, (w, l, d) in zip(('≤5 dtk', '>5–15 dtk', '>15 dtk'), groups):
-        rate = f'{100*w/(w+l):.1f}%' if w+l else '—'
-        parts.append(f'{label}: n={w+l+d}, {w}W/{l}L/{d}D ({rate})')
-    if missing:
-        parts.append(f'jeda tidak tersedia: {missing}')
-    return 'Usia data-ke-klik Gemini (sesi) • ' + ' • '.join(parts)
-
-
 def session_result(rows, session):
     scores = [r.score() for r in rows if r.session == session]
     wins, losses, ties = (scores.count(k) for k in (1, -1, 0))
@@ -145,8 +122,6 @@ def session_result(rows, session):
         if all(r.pattern_direction in (-1, 1) for r in judged):
             series = [r.score()*r.direction*r.pattern_direction for r in judged]
             comparison += '\nBalik pola saja: ' + summary(series) + f' ({pct(series.count(1))})'
-    if strategy == GEMINI:
-        comparison += '\n' + quote_age_summary(rows, session)
     return (f'{strategy}: {wins} benar, {losses} salah ({pct(wins)})  •  '
             f'Arah terbalik: {losses} benar, {wins} salah ({pct(losses)})\n'
             f'Seri {ties} (di luar akurasi)  •  Belum diisi {scores.count(None)}' + comparison)

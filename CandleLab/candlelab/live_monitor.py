@@ -18,7 +18,7 @@ from typing import Callable, Optional
 
 from .broker_timer import candle_timer_area, read_inline, find_timer, read_timer, timer_engine
 from .screen_capture import capture_region
-from .live_price import inspect_price
+from .live_price import read_price
 from .vision import VisionResult, detect_candles
 
 # Jeda setelah UI menyembunyikan jendela sebelum piksel diambil.
@@ -35,7 +35,6 @@ class MonitorEvent:
     captured: float = 0.0
     timer: str = ""
     display_price: str = ""
-    price_reason: str = ""
 
 
 class LiveScreenMonitor:
@@ -168,9 +167,9 @@ class LiveScreenMonitor:
                         area = candle_timer_area(result.detections, self.region[:2], scale, self.timer_search)
                     self.timer_thread = threading.Thread(target=self._timer_sample, args=(area,), daemon=True)
                     self.timer_thread.start()
-                quote, reason = inspect_price(image) if self.price_enabled else ("", "")
+                quote = read_price(image) if self.price_enabled else ""
                 elapsed = time.monotonic() - started
-                self._emit(MonitorEvent(self.generation, result=result, elapsed=elapsed, captured=captured, display_price=quote, price_reason=reason))
+                self._emit(MonitorEvent(self.generation, result=result, elapsed=elapsed, captured=captured, display_price=quote))
             except Exception as exc:
                 # GUI menampilkan error dan menghentikan sesi; worker tidak memanggil Tk.
                 self._emit(MonitorEvent(self.generation, error=str(exc)))
