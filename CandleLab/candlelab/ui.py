@@ -73,6 +73,7 @@ class CandleLabApp(tk.Tk):
         self.position_session = datetime.now().isoformat(sep=" ", timespec="microseconds") + " • " + self.live_strategy
         self.minute_gate = MinuteGate(self.state.entry_seconds)
         self.quote_history = deque(maxlen=60)
+        self._price_notice_key = None
         self.locked_prediction = None
         self.clock = CandleClock()
         self._round_status = ""
@@ -1291,6 +1292,7 @@ class CandleLabApp(tk.Tk):
         self.position_session = datetime.now().isoformat(sep=" ", timespec="microseconds") + " • " + self.live_strategy
         self.minute_gate = MinuteGate(self.state.entry_seconds)
         self.quote_history = deque(maxlen=60)
+        self._price_notice_key = None
         self.locked_prediction = None
         try:
             self.configure(cursor="watch")
@@ -1710,6 +1712,18 @@ class CandleLabApp(tk.Tk):
             self._latest_quote = (event.captured, event.display_price)
             if event.display_price:
                 self.quote_history.append(self._latest_quote)
+                self._price_notice_key = None
+            else:
+                reason = event.price_reason or 'Angka tidak terbaca.'
+                last = 'belum ada dalam sesi ini'
+                if self.quote_history:
+                    stamp, value = self.quote_history[-1]
+                    last = f'{value} pada {datetime.fromtimestamp(stamp):%H:%M:%S}'
+                price_notice = f'{reason} Harga valid terakhir: {last} (diagnostik saja).'
+                key = (int(event.captured // 60), reason)
+                if key != self._price_notice_key:
+                    self._log(INFO, 'OCR harga • ' + price_notice)
+                    self._price_notice_key = key
             if self.state.positions and self.state.positions[-1].session == self.position_session:
                 self.state.positions[-1].observe_quote(*self._latest_quote)
         if not result.candles and self.live_strategy != online_ai.GEMINI:
@@ -1765,7 +1779,7 @@ class CandleLabApp(tk.Tk):
             self.set_status(self._round_status)
             self._round_status = ""
         elif self.live_strategy == online_ai.GEMINI:
-            self.set_status(f"LIVE • harga OCR: {event.display_price or 'tidak terbaca'} • {datetime.now():%H:%M:%S}")
+            self.set_status(f"LIVE • harga OCR: {event.display_price or (price_notice if event.captured else 'tidak terbaca')} • {datetime.now():%H:%M:%S}")
         elif changed and result.warning:
             # Peringatan deteksi penting (mis. objek terlalu kecil) didahulukan,
             # tetapi hanya saat urutan berubah agar status tidak berkedip.

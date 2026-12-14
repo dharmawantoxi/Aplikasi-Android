@@ -7,7 +7,7 @@ from PIL import Image, ImageChops, ImageOps
 from .broker_timer import timer_engine, _command
 
 
-def price_crop(image):
+def _locate_digits(image):
     # Price badge: vertical right edge and a left point widest at mid-height.
     w, h = image.size
     left = max(0, w - min(400, max(265, w//3)))
@@ -65,8 +65,10 @@ def price_crop(image):
     # Different levels can outline the same tag a pixel apart.
     if bands and all(max(values)-min(values)<=4 for values in zip(*bands)):
         bands = {min(bands)}
-    if len(bands) != 1:
-        return None
+    if not bands:
+        return None, "Lokasi angka harga tidak ditemukan."
+    if len(bands) > 1:
+        return None, "Beberapa kandidat lokasi angka harga; bacaan ambigu."
     region = strip.crop(bands.pop())
     # Measure contrast relative to the actual tag background in each channel;
     # light/dark labels and differently coloured digits use the same rule.
@@ -77,7 +79,12 @@ def price_crop(image):
     box = ImageOps.invert(ink).getbbox()
     if box:
         ink = ink.crop(box)
-        return ImageOps.expand(ink.resize((ink.width*3,ink.height*3)), 12, 'white')
+        return ImageOps.expand(ink.resize((ink.width*3,ink.height*3)), 12, 'white'), ''
+    return None, 'Label ditemukan, tetapi digit tidak terlihat.'
+
+
+def price_crop(image):
+    return _locate_digits(image)[0]
 
 
 def price_text(tsv):
@@ -94,9 +101,9 @@ def inspect_price(image):
         exe = timer_engine()
         if not exe:
             return '', 'Mesin OCR tidak ditemukan.'
-        crop = price_crop(image)
+        crop, reason = _locate_digits(image)
         if crop is None:
-            return '', 'Lokasi angka harga tidak ditemukan secara unik.'
+            return '', reason
         data = io.BytesIO()
         crop.save(data, 'PNG')
         result = subprocess.run([*_command(exe), '--psm', '7', '-c', 'tessedit_char_whitelist=0123456789.',
@@ -106,8 +113,10 @@ def inspect_price(image):
             return '', 'Mesin OCR gagal membaca gambar.'
         quote = price_text(result.stdout.decode(errors='replace'))
         return quote, '' if quote else 'Label ditemukan, tetapi angka desimal belum terbaca dengan yakin.'
-    except (OSError, subprocess.TimeoutExpired, ValueError, KeyError, TypeError):
-        return '', 'Pembacaan OCR gagal atau melebihi batas waktu.'
+    except subprocess.TimeoutExpired:
+        return '', 'Mesin OCR melebihi batas waktu.'
+    except (OSError, ValueError, KeyError, TypeError):
+        return '', 'Pembacaan OCR gagal.'
 
 
 def read_price(image):

@@ -42,3 +42,15 @@ class QuoteTests(unittest.TestCase):
         log = observation_log(row)
         self.assertIn('OCR prediksi→klik tidak tersedia',log)
         self.assertIn('OCR klik→expiry +0.06',log)
+
+    def test_locating_failure_distinguishes_missing_and_ambiguous(self):
+        from candlelab.live_price import _locate_digits
+        im = Image.new('RGB', (265, 300), 'white')
+        self.assertIn('tidak ditemukan', _locate_digits(im)[1])
+        draw = ImageDraw.Draw(im)
+        for y in (50, 180):
+            draw.polygon([(252,y),(252,y+42),(102,y+42),(84,y+21),(102,y)], fill='black')
+            draw.text((135,y+12), '14135.28', fill='white')
+        crop, reason = _locate_digits(im)
+        self.assertIsNone(crop)
+        self.assertIn('ambigu', reason)
