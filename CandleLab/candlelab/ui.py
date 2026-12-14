@@ -40,7 +40,7 @@ from .model import (
 )
 from . import local_ai
 from .loss_switch import AI, SWITCH, PATTERN, MODES, REVERSE, CONDITIONAL, ConditionalReverse, LossSwitch, reverse_base
-from .positions import Position, session_result, flip_evidence
+from .positions import Position, session_result, flip_evidence, quote_age_summary
 from .storage import JsonStore, LIVE_ROUNDS_KEPT
 from .screen_capture import capture_region, capture_after_overlay_closed
 from .screen_ui import select_and_capture
@@ -768,6 +768,7 @@ class CandleLabApp(tk.Tk):
         self._history_notice(message, correct)
         if row.online_click_time and row.session.rpartition(' • ')[2] == online_ai.GEMINI:
             self._log(INFO, online_ai.quote_log(row))
+            self._log(INFO, quote_age_summary(self.state.positions, row.session))
         self._save_quietly()
 
     def _history_notice(self, message, correct):
