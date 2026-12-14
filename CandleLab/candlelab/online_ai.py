@@ -71,6 +71,14 @@ def verified_loss_streak(rows, session):
     return count
 
 
+def observations_comparable(row):
+    bars = row.online_ohlc
+    prediction = bars[-1] if bars and row.online_forming else ()
+    a, b = row.click_sample, row.expiry_sample
+    return bool(prediction and len(bars) >= 2 and a and b and tuple(bars[-2]) == tuple(a[2]) == tuple(b[2])
+            and prediction[0] == a[1][0] == b[1][0])
+
+
 def observation_log(row):
     """Ringkasan bersama untuk log dan permintaan Gemini: bandingkan hanya frame yang memiliki acuan sama."""
     bars = row.online_ohlc
@@ -84,8 +92,7 @@ def observation_log(row):
         else:
             parts.append(f'{name} tidak tersedia')
     a, b = row.click_sample, row.expiry_sample
-    if (prediction and len(bars) >= 2 and a and b and tuple(bars[-2]) == tuple(a[2]) == tuple(b[2])
-            and prediction[0] == a[1][0] == b[1][0]):
+    if observations_comparable(row):
         def movement(old, new):
             return 'naik' if new > old else 'turun' if new < old else 'tetap'
         parts.append(f'acuan cocok; close prediksi→klik {movement(prediction[3], a[1][3])}, '
