@@ -16,7 +16,7 @@ Aplikasi Android untuk menerjemahkan bab novel dengan Google Gemini secara onlin
 ## Menjalankan
 
 1. Buka folder `NovelTranslate` sebagai project di Android Studio.
-2. Gunakan JDK 17 dan Android SDK Platform 36; Gradle akan mengunduh plugin dan dependensi ketika project disinkronkan.
+2. Gunakan JDK 17–23 (Android Studio menyertakan JBR) dan Android SDK Platform 36; Gradle akan mengunduh plugin dan dependensi ketika project disinkronkan.
 3. Jalankan aplikasi pada perangkat Android 7.0 (API 24) atau lebih baru.
 
 Dari terminal:
@@ -29,9 +29,9 @@ APK debug berada di `app/build/outputs/apk/debug/app-debug.apk`.
 
 ### Build sekali klik di Windows
 
-Klik dua kali `build.bat` dari File Explorer. Script akan mencari JDK 17 (termasuk JDK bawaan Android Studio), mendeteksi Android SDK, menjalankan Gradle, lalu menyalin APK ke `build-output/NovelTranslate-debug.apk` dan membuka folder hasilnya. Build pertama memerlukan internet untuk mengunduh Gradle dan dependensi.
+Klik dua kali `build.bat` dari File Explorer. Script akan mencari Java 17–23 (termasuk JDK bawaan Android Studio), mendeteksi Android SDK, menjalankan Gradle, lalu menyalin APK ke `build-output/NovelTranslate-debug.apk` dan membuka folder hasilnya. Build pertama memerlukan internet untuk mengunduh Gradle dan dependensi.
 
-Sebelum menjalankan, pasang Android Studio atau JDK 17 serta **Android SDK Platform 36**. Jika SDK tidak ditemukan, buka Android Studio → **SDK Manager** → pasang **Android 16.0 / API 36**, lalu jalankan `build.bat` lagi. APK yang dibuat adalah APK debug untuk pengujian/manual install, bukan build release Play Store.
+Sebelum menjalankan, pasang Android Studio atau JDK 17–23 serta **Android SDK Platform 36**. Jika SDK tidak ditemukan, buka Android Studio → **SDK Manager** → pasang **Android 16.0 / API 36**, lalu jalankan `build.bat` lagi. APK yang dibuat adalah APK debug untuk pengujian/manual install, bukan build release Play Store.
 
 ## Penggunaan
 
