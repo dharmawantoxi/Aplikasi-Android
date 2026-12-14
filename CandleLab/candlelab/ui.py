@@ -30,6 +30,7 @@ from .rounds import (
     RoundTracker,
     accuracy_is_meaningful,
 )
+from .chart_diagnostic import ChartDiagnostic
 from .live_monitor import LiveScreenMonitor, MonitorEvent
 from .model import (
     MIN_CANDLES,
@@ -71,6 +72,7 @@ class CandleLabApp(tk.Tk):
         self.live_strategy = LIVE_STRATEGY
         self.position_session = datetime.now().isoformat(sep=" ", timespec="microseconds") + " • " + self.live_strategy
         self.minute_gate = MinuteGate(self.state.entry_seconds)
+        self.chart_diagnostic = ChartDiagnostic()
         self.locked_prediction = None
         self.clock = CandleClock()
         self._round_status = ""
@@ -758,6 +760,13 @@ class CandleLabApp(tk.Tk):
         self._history_notice(message, correct)
         if row.online_click_time and row.session.rpartition(' • ')[2] == online_ai.GEMINI:
             self._log(INFO, online_ai.observation_log(row))
+            try:
+                path = self.chart_diagnostic.finish(row, self.store.path.parent / 'diagnostik-chart',
+                                                    online_ai.observations_comparable(row))
+                if path:
+                    self._log(INFO, f'Diagnostik chart lokal • kotak ungu = candle terakhir • {path}')
+            except OSError as exc:
+                self._log(INFO, f'Diagnostik chart tidak tersimpan: {exc}')
         self._save_quietly()
 
     def _history_notice(self, message, correct):
@@ -1281,6 +1290,7 @@ class CandleLabApp(tk.Tk):
         self._benchmark_direction = DOJI
         self.position_session = datetime.now().isoformat(sep=" ", timespec="microseconds") + " • " + self.live_strategy
         self.minute_gate = MinuteGate(self.state.entry_seconds)
+        self.chart_diagnostic = ChartDiagnostic()
         self.locked_prediction = None
         try:
             self.configure(cursor="watch")
@@ -1689,9 +1699,11 @@ class CandleLabApp(tk.Tk):
         if result is None:
             return
         if self.live_strategy == online_ai.GEMINI and event.captured:
+            self.chart_diagnostic.frame(event.captured, result)
             self.minute_gate.fresh_frame = (event.captured, tuple(result.candles))
             if self.state.positions and self.state.positions[-1].session == self.position_session:
                 self.state.positions[-1].observe_screen(*self.minute_gate.fresh_frame)
+                self.chart_diagnostic.observed(self.state.positions[-1])
         if not result.candles:
             self.minute_gate.previous = None
             self.minute_gate.reason = "Tidak ada candle terbaca; periksa area chart."
@@ -1775,6 +1787,7 @@ class CandleLabApp(tk.Tk):
 
         def submit():
             if provider == online_ai.GEMINI:
+                self.chart_diagnostic.submitted(captured)
                 if loss_streak:
                     self._log(INFO, 'Gemini • peringatan dalam permintaan: ' + online_ai.loss_warning(loss_streak))
                 samples.append((round(captured % 60, 2), context[-1]))
@@ -1863,6 +1876,7 @@ class CandleLabApp(tk.Tk):
                             row.observed_click_epoch = self._last_direction_click[0]
                             if self.minute_gate.fresh_frame:
                                 row.observe_screen(*self.minute_gate.fresh_frame)
+                            self.chart_diagnostic.clicked(row)
                         row.click_delay_seconds = round(self._last_direction_click[0] - captured, 2)
                         self._log(INFO, f'{self.live_strategy} • jeda data-ke-klik {row.click_delay_seconds:.2f} detik.')
                     if self.state.history_region:
