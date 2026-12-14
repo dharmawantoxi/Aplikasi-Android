@@ -27,6 +27,12 @@ Dari terminal:
 
 APK debug berada di `app/build/outputs/apk/debug/app-debug.apk`.
 
+### Build sekali klik di Windows
+
+Klik dua kali `build.bat` dari File Explorer. Script akan mencari JDK 17 (termasuk JDK bawaan Android Studio), mendeteksi Android SDK, menjalankan Gradle, lalu menyalin APK ke `build-output/NovelTranslate-debug.apk` dan membuka folder hasilnya. Build pertama memerlukan internet untuk mengunduh Gradle dan dependensi.
+
+Sebelum menjalankan, pasang Android Studio atau JDK 17 serta **Android SDK Platform 36**. Jika SDK tidak ditemukan, buka Android Studio → **SDK Manager** → pasang **Android 16.0 / API 36**, lalu jalankan `build.bat` lagi. APK yang dibuat adalah APK debug untuk pengujian/manual install, bukan build release Play Store.
+
 ## Penggunaan
 
 1. Ketuk badge **Atur AI Online**, buka Google AI Studio dari tautan di dialog, buat API key Gemini, lalu salin key tersebut.
