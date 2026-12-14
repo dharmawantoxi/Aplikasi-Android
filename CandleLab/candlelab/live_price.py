@@ -13,7 +13,8 @@ def price_crop(image):
     left = max(0, w - min(400, max(265, w//3)))
     strip = image.crop((left, 0, w, h)).convert('RGB')
     bright = ImageChops.lighter(ImageChops.lighter(*strip.split()[:2]), strip.getchannel('B'))
-    mask = bright.point(lambda v: 255 if v < 40 else 0).tobytes()
+    # Broker may render the badge translucent charcoal rather than pure black.
+    mask = bright.point(lambda v: 255 if v < 72 else 0).tobytes()
     width = strip.width
     bands, rows = [], []
     for y in range(h+1):
@@ -24,7 +25,8 @@ def price_crop(image):
         if 12 <= len(rows) <= 100:
             top, bottom = rows[0], rows[-1]
             edges = []
-            for at in (top+2, (top+bottom)//2, bottom-2):
+            # Sample off the horizontal price line crossing the exact midpoint.
+            for at in (top+2, top + (bottom-top)*2//5, bottom-2):
                 row = mask[at*width:(at+1)*width]
                 end = row.rfind(b'\xff')
                 # Ignore isolated black pixels farther left than the badge.
@@ -53,19 +55,26 @@ def price_text(tsv):
     return ''
 
 
-def read_price(image):
+def inspect_price(image):
     try:
         exe = timer_engine()
         if not exe:
-            return ''
+            return '', 'Mesin OCR tidak ditemukan.'
         crop = price_crop(image)
         if crop is None:
-            return ''
+            return '', 'Label panah gelap tidak ditemukan secara unik.'
         data = io.BytesIO()
         crop.save(data, 'PNG')
         result = subprocess.run([*_command(exe), '--psm', '7', '-c', 'tessedit_char_whitelist=0123456789.',
                                  '-c', 'tessedit_create_tsv=1'], input=data.getvalue(), capture_output=True,
                                 timeout=1, creationflags=getattr(subprocess, 'CREATE_NO_WINDOW', 0))
-        return price_text(result.stdout.decode(errors='replace')) if not result.returncode else ''
+        if result.returncode:
+            return '', 'Mesin OCR gagal membaca gambar.'
+        quote = price_text(result.stdout.decode(errors='replace'))
+        return quote, '' if quote else 'Label ditemukan, tetapi angka desimal belum terbaca dengan yakin.'
     except (OSError, subprocess.TimeoutExpired, ValueError, KeyError, TypeError):
-        return ''
+        return '', 'Pembacaan OCR gagal atau melebihi batas waktu.'
+
+
+def read_price(image):
+    return inspect_price(image)[0]

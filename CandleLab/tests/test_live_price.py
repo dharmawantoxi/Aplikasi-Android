@@ -22,6 +22,14 @@ class QuoteTests(unittest.TestCase):
         self.assertIsNotNone(price_crop(im))
         self.assertIsNone(price_crop(im.crop((120,0,265,762))))
 
+    def test_charcoal_badge_with_price_line(self):
+        im = Image.new('RGB', (265,540), 'white')
+        draw = ImageDraw.Draw(im)
+        draw.line((0,401,250,401), fill='#333333')
+        draw.polygon([(257,385),(257,417),(152,417),(139,401),(152,385)],fill='#333333')
+        draw.text((170,395),'14122.94',fill='red')
+        self.assertIsNotNone(price_crop(im))
+
     def test_confidence_and_format(self):
         for text, conf, expected in [('14189.20',91,'14189.20'),('14:20',92,''),('1418920',90,''),('14189.20',45,'')]:
             self.assertEqual(price_text(f'conf\ttext\n{conf}\t{text}\n'),expected)
