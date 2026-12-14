@@ -10,7 +10,7 @@ from .broker_timer import timer_engine, _command
 def price_crop(image):
     # Black tag: vertical right edge and a left point widest at mid-height.
     w, h = image.size
-    left = max(0, w - min(400, w//3))
+    left = max(0, w - min(400, max(265, w//3)))
     strip = image.crop((left, 0, w, h)).convert('RGB')
     bright = ImageChops.lighter(ImageChops.lighter(*strip.split()[:2]), strip.getchannel('B'))
     mask = bright.point(lambda v: 255 if v < 40 else 0).tobytes()
