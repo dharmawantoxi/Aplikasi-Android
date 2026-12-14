@@ -1,0 +1,27 @@
+import unittest
+from PIL import Image, ImageDraw
+from candlelab.live_price import price_crop, price_text
+from candlelab.positions import Position
+from candlelab.online_ai import observation_log
+
+
+class QuoteTests(unittest.TestCase):
+    def test_moving_tag_and_ambiguous_tags(self):
+        im = Image.new('RGB', (700, 400), 'white')
+        draw = ImageDraw.Draw(im)
+        for y in (40, 240):
+            draw.polygon([(690,y),(690,y+32),(585,y+32),(570,y+16),(585,y)],fill='black')
+            draw.text((610,y+6),'14189.20',fill='red')
+            self.assertEqual(price_crop(im) is not None, y == 40)
+
+    def test_confidence_and_format(self):
+        for text, conf, expected in [('14189.20',91,'14189.20'),('14:20',92,''),('1418920',90,''),('14189.20',45,'')]:
+            self.assertEqual(price_text(f'conf\ttext\n{conf}\t{text}\n'),expected)
+
+    def test_missing_prediction_still_compares_click_expiry(self):
+        row = Position('s','',1,observed_click_epoch=75)
+        for stamp,price in [(72,'12.12'),(75.2,'12.04'),(119,'12.10'),(120,'99.99')]:
+            row.observe_quote(stamp,price)
+        log = observation_log(row)
+        self.assertIn('OCR prediksi→klik tidak tersedia',log)
+        self.assertIn('OCR klik→expiry +0.06',log)

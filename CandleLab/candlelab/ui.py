@@ -1321,6 +1321,7 @@ class CandleLabApp(tk.Tk):
         self.live_events = queue.Queue(maxsize=3)
         self.live_monitor = LiveScreenMonitor(
             self.live_events, self.screen_region, self.live_generation, interval=2.0,
+            price_enabled=self.live_strategy == online_ai.GEMINI,
             timer_region=None if overlay else self.state.timer_region,
             timer_search=None if overlay else (0, 0, self.winfo_screenwidth(), self.winfo_screenheight()),
         )
@@ -1699,10 +1700,12 @@ class CandleLabApp(tk.Tk):
         if result is None:
             return
         if self.live_strategy == online_ai.GEMINI and event.captured:
+            self._latest_quote = (event.captured, event.display_price)
             self.chart_diagnostic.frame(event.captured, result)
             self.minute_gate.fresh_frame = (event.captured, tuple(result.candles))
             if self.state.positions and self.state.positions[-1].session == self.position_session:
                 self.state.positions[-1].observe_screen(*self.minute_gate.fresh_frame)
+                self.state.positions[-1].observe_quote(*self._latest_quote)
                 self.chart_diagnostic.observed(self.state.positions[-1])
         if not result.candles:
             self.minute_gate.previous = None
@@ -1785,14 +1788,19 @@ class CandleLabApp(tk.Tk):
         loss_streak = online_ai.verified_loss_streak(self.state.positions, self.position_session) if provider == online_ai.GEMINI else 0
         samples = []
 
+        quote = ()
+
         def submit():
+            nonlocal quote
             if provider == online_ai.GEMINI:
+                latest = self._latest_quote
+                quote = latest if latest[0] == captured and latest[1] else ()
                 self.chart_diagnostic.submitted(captured)
                 if loss_streak:
                     self._log(INFO, 'Gemini • peringatan dalam permintaan: ' + online_ai.loss_warning(loss_streak))
                 samples.append((round(captured % 60, 2), context[-1]))
             args = (provider, inputs, forming, deadline-time.time(), feedback,
-                    datetime.fromtimestamp(captured).strftime("%H:%M:%S"), gate.entry_seconds, tuple(samples), loss_streak)
+                    datetime.fromtimestamp(captured).strftime("%H:%M:%S"), gate.entry_seconds, tuple(samples), loss_streak, quote[1] if quote else "")
             threading.Thread(target=lambda: result.put(online_ai.predict(*args)), daemon=True).start()
 
         def poll(planned=None, requested_at=None):
@@ -1833,7 +1841,7 @@ class CandleLabApp(tk.Tk):
                     return
                 if now >= target + 1:
                     answer = CloseSignal(reason=f'Gemini: target detik {answer.entry_second} lewat; tanpa klik.')
-            self._finish_signal(bars, captured, answer, context, forming)
+            self._finish_signal(bars, captured, answer, context, forming, quote)
             self._refresh_live_panels(redraw_chart=False)
             self._refresh_live_hud()
             self._refresh_overlay()
@@ -1842,7 +1850,7 @@ class CandleLabApp(tk.Tk):
             submit()
         poll()
 
-    def _finish_signal(self, candles, captured, online_prediction=None, context=(), forming=False):
+    def _finish_signal(self, candles, captured, online_prediction=None, context=(), forming=False, quote=()):
         self._advance_round(candles, online_prediction)
         arah = {1: "Higher", -1: "Lower"}.get(self.locked_prediction.predicted_direction)
         detail = arah or self.locked_prediction.reason
@@ -1859,7 +1867,7 @@ class CandleLabApp(tk.Tk):
                 pattern_direction=self._pattern_direction, proposed_direction=self._proposed_direction,
                 adaptive_direction=self._adaptive_direction, signal_family=self._signal_family,
                 conditional_direction=self._conditional_direction, ai_features=self._ai_features,
-                ai_direction=self._ai_direction, online_method=self.locked_prediction.online_method, online_ohlc=context, online_forming=forming))
+                ai_direction=self._ai_direction, online_method=self.locked_prediction.online_method, prediction_quote=quote, online_ohlc=context, online_forming=forming))
             del self.state.positions[:-LIVE_ROUNDS_KEPT]
         if self.auto_click_enabled and arah:
             if self.live_strategy in online_ai.DIRECT and not self.state.history_region:
@@ -1876,6 +1884,7 @@ class CandleLabApp(tk.Tk):
                             row.observed_click_epoch = self._last_direction_click[0]
                             if self.minute_gate.fresh_frame:
                                 row.observe_screen(*self.minute_gate.fresh_frame)
+                            row.observe_quote(*self._latest_quote)
                             self.chart_diagnostic.clicked(row)
                         row.click_delay_seconds = round(self._last_direction_click[0] - captured, 2)
                         self._log(INFO, f'{self.live_strategy} • jeda data-ke-klik {row.click_delay_seconds:.2f} detik.')
