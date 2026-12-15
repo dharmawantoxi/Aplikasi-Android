@@ -23,3 +23,9 @@ Pertahankan sebab akibat, biaya kemenangan, musuh cerdas, karakter sampingan ber
 ## Arah reboot (menggantikan gaya dua bab lama)
 
 Kembangkan cerita dari pilihan Lin Tian, aturan dunia dan konflik yang kita ciptakan sendiri, tanpa menjadikan karya lain sebagai acuan. Jaga intensitas melalui taruhan yang jelas: pembaca perlu memahami tujuan Lin Tian, hambatan dan akibat pilihannya sebelum misteri berikutnya muncul. Lin Tian aktif mengambil risiko dan perlahan menjadi sosok yang ditakuti. Setiap bab harus mengubah keadaan, membayar konflik sebelumnya dan membuka tekanan baru. Humor singkat saja. Jangan menghidupkan kembali alur surat kematian dan sepatu. Dua bab lama dibatalkan; tulis ulang satu per giliran.
+
+## Masa kecil dan usia Lin Tian — keputusan penulis
+
+Lin Tian dibesarkan oleh Sekte Pedang Awan Biru sejak kecil. Ia menganggap sekte sebagai rumah dan gurunya sebagai sosok ayah. Tunjukkan kedekatan ini melalui pengalaman bersama agar pengkhianatan kelak terasa sebagai kehilangan keluarga. Identitas dan peran guru dalam pengkhianatan belum ditentukan.
+
+Usia 13 tahun hanya berlaku pada awal cerita. Lin Tian bertambah usia mengikuti waktu yang ia jalani, bukan jumlah bab. Catat waktu yang berlalu dan usia terkini di Progres.md, termasuk setelah lompatan waktu, latihan panjang atau perjalanan antardimensi. Sesuaikan fisik, cara berpikir dan hubungan dengan pengalaman serta tahap hidupnya. Jangan menetapkan ulang usianya menjadi 13 pada awal volume baru.

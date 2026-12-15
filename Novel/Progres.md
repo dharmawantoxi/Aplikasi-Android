@@ -2,6 +2,10 @@
 
 **1/3.000 bab. [Bab 1 — Tiga Belas Detak](001.md), 5658 kata (wc -w). Selanjutnya tulis Bab 2 baru (002.md).** Kedua bab versi lama dihapus atas keputusan penulis, bukan canon.
 
+## Kronologi usia
+
+Bab 1: Lin Tian berusia 13 tahun, sudah sekitar enam tahun dibesarkan di Sekte Pedang Awan Biru (sejak sekitar usia tujuh tahun). Peristiwa utama berlangsung dari pagi hingga menjelang tengah malam hari pertama. Tanggal lahir belum ditetapkan. Ia menganggap sekte sebagai rumah dan gurunya sebagai sosok ayah. Perbarui usia sesuai waktu yang benar-benar berlalu.
+
 ## Mulai tepat di sini
 
 Menjelang tengah malam hari kemenangan, Halaman Kesembilan Sekte Pedang Awan Biru. Lin Tian memakai dua cermin dan melihat cap tangan hitam berjari enam di punggungnya beserta 16 nama persis urutan daftar jatah obat yang dibaca saat makan. Namanya terakhir. Nama anak terkecil dicoret merah, terdengar benda berat jatuh di kamarnya yang dikunci dari dalam. Coretan kedua mulai terbentuk. Tangani bahaya ini segera; kondisi anak belum diketahui. Jangan melompati malam atau mengungkap pengkhianatan besar sebelum lewat 50 bab.
