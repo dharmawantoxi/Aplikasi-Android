@@ -2,12 +2,31 @@
 
 **Untuk melanjutkan tanpa riwayat chat**, berikan instruksi ini di sesi baru yang memiliki akses ke repo:
 
-> Baca Novel/README.md, Pedoman.md, Progres.md, Rancangan.md dan naskah terakhir dalam folder Novel. Ikuti keputusan penulis dan kesinambungan naskah. Jika saya meminta lanjut, tulis hanya satu bab berikutnya, simpan sebagai Markdown bernomor tiga digit minimum, lalu perbarui Progres.md. Jangan menganggap usulan sebagai fakta.
+```text
+Lanjutkan proyek novel Takhta di Atas Tulang Belulang.
+
+Baca seluruh dokumen dalam folder Novel, terutama:
+- README.md
+- Pedoman.md
+- Rancangan.md
+- Progres.md
+- Naskah bab terakhir
+
+Ikuti semua ketetapan penulis dan kesinambungan cerita.
+Jangan mengubah canon tanpa persetujuan saya.
+Tulis satu bab dalam satu waktu.
+Setiap bab harus lebih dari 5.000 kata.
+Perbarui progres setelah menyelesaikan setiap bab.
+
+Lanjutkan dari bab terakhir.
+```
+
+Simpan bab baru sebagai Markdown bernomor tiga digit minimum.
 
 ## Urutan acuan
 
 1. [Pedoman](Pedoman.md) — keputusan penulis. Ubah hanya atas arahan penulis.
-2. [Naskah Bab 1](001.md) dan bab berikutnya — fakta yang sudah dialami pembaca. Jika bertentangan dengan keputusan baru, tandai untuk revisi; jangan diam-diam mengubah sejarah.
+2. [Bab 1](001.md), [Bab 2](002.md) dan bab berikutnya — fakta yang sudah dialami pembaca. Jika bertentangan dengan keputusan baru, tandai untuk revisi; jangan diam-diam mengubah sejarah.
 3. [Progres](Progres.md) — posisi terakhir, tokoh, waktu, benda dan pertanyaan terbuka. Periksa terhadap naskah.
 4. [Rancangan](Rancangan.md) — bank ide dan kerangka 30 volume, **spoiler**, belum mengikat.
 

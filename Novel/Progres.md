@@ -1,8 +1,22 @@
-# Catatan kesinambungan — spoiler sampai Bab 1
+# Catatan kesinambungan — spoiler sampai Bab 2
 
-**1 dari 3.000 bab selesai. Berikutnya Bab 2 (`002.md`), belum ditulis.** [Bab 1 — Harga Sebuah Nama](001.md): 5.289 menurut `wc -w` pada berkas Markdown. Naskah dan pedoman awal masuk main melalui [PR 197](https://github.com/dharmawantoxi/Aplikasi-Android/pull/197), commit naskah `6736d09`. Belum ada judul Bab 2 yang ditetapkan.
+**2 dari 3.000 bab selesai. Berikutnya Bab 3 (`003.md`), belum ditulis.** [Bab 1 — Harga Sebuah Nama](001.md): 5.289 kata, [Bab 2 — Ukuran Seorang Anak](002.md): 5.316 kata (`wc -w` Markdown). Total 10.605. Naskah pertama masuk main lewat [PR 197](https://github.com/dharmawantoxi/Aplikasi-Android/pull/197).
 
-## Titik sambung
+## Titik sambung setelah Bab 2
+
+Tanggal 5 bulan 9, selepas bel makan siang, belakang dapur. Guru Duan membawa kedua sepatu pemberian Wei dan meninggalkan pesan agar Lin Tian menunggu di dapur. Gao Sheng baru bertanya: **“Lin Tian, kau dapat sepatu itu dari siapa?”** Lin Tian belum menjawab. Bibi Gao bersama mereka. Menurut cerita Gao Sheng, ibu kusir menjahit 20 pasang serupa setahun untuk sekte dan menolak memberikannya kepada adik kusir karena masih ingin dia panjang umur. Fungsi sepatu belum terungkap. Jangan simpulkan Wei tahu atau pelaku.
+
+## Bab 2 — perubahan sejak pagi
+
+- Bibi Gao datang sehari lebih awal karena surat atas nama Lin Tian memintanya menjemput tanggal 6 selepas ujian. Bagian atas asli tulisan Lin Tian sembilan hari lalu untuk Gao Sheng. Bagian bawah ditutupi tempelan tulisan tiruan, terbukti saat Gao membuka sudutnya. Balik kertas berisi ukuran anak tulisan ayah Gao, dipakai keluarga sebagai penanda keaslian sejak bulan lalu. Mengapa pemalsu tahu cara itu dan tali ukuran merah berkancing ikan? Bibi terakhir memegang surat tersebut, tali dan tabung miliknya.
+- Keluarga Gao merawat Lin Tian saat demam enam tahun silam (gerobak lalu sebelas hari di rumah menurut cerita Bibi). Tawarannya untuk masuk keluarga sungguh ada sejak musim semi, surat pertama tak sampai. Gao Sheng tahu sejak kunjungan rahasia ibunya bulan lalu, takut ditolak. Lin Tian ingin melihat rumah dan bertemu ayah Gao sebelum memutuskan. Belum ada persetujuan atau kepastian hukum.
+- Menurut Bibi, surat kuning bercap kaki bebek buatan anak bungsunya tiba kemarin bersama dua lembar putih yang dicap orang tua Gao (ayah jempol kiri). Bao membaca lalu membawa lembar kuning tanpa cap mereka. Belum jelas isi asli lembar putih, pengantar sebelum fajar dan arti “Sudah lunas”. Surat kuning bernoda darah, perak serta tanda ujian terakhir pada Lin Tian. Duan mendengar penjelasan soal pertemuan dan surat. Qian kembali ke balai, mengirim pembantu membawa pesan. Bao belum ditemui, gerobak Wei tertahan longsor; pemuda di jalan setapak belum teridentifikasi.
+- Duan dan Gao kembali bersama gerobak sayur, jalak tertangkap. Roda lepas, Lin Tian mendorong ibu dan anak menjauh, Duan menahan gerobak. Bibir dalam Lin Tian pecah, lutut Bibi memar, bahu kiri Gao sakit, tangan Duan kemasukan serpihan dan sepatunya robek. Tenaga Lin Tian gagal sejak langkah pertama; latihan mangkuk menunjukkan reaksi kaget, **penyebab kebocoran tetap belum diketahui**. Jika berulang besok pagi temui Duan sebelum bel kedua. Lin Tian tanpa sepatu, pinjaman Gao belum dikonfirmasi kembali.
+- Masih harus menindaklanjuti tenggat Qian, tanda ujian Gao, cucian, janji malam dan ujian besok. Cek catatan di bawah untuk jadwal. Pengkhianatan utama tetap sesudah 50 bab awal.
+
+## Arsip Bab 1 — keadaan sebelum Bab 2
+
+### Titik sambung lama
 
 Tanggal 5 bulan 9, pagi menjelang siang, sayap timur Balai Urusan Murid, Sekte Pedang Awan Biru. Lin Tian dan Pak Tua Qian baru membaca buku induk ketika Xiaoman menyampaikan pesan dari gerbang depan:
 
