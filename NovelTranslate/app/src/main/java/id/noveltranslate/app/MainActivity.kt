@@ -705,8 +705,6 @@ class MainActivity : AppCompatActivity() {
         textSize = 11f
         insetTop = 0
         insetBottom = 0
-        insetLeft = 0
-        insetRight = 0
         cornerRadius = dp(13)
         setPadding(dp(4), dp(2), dp(4), dp(2))
         setTextColor(color(PINE))
