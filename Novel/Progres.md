@@ -1,6 +1,6 @@
 # Catatan kesinambungan — spoiler sampai Bab 2
 
-**2 dari 3.000 bab selesai. Berikutnya Bab 3 (`003.md`), belum ditulis.** [Bab 1 — Harga Sebuah Nama](001.md): 5.289 kata, [Bab 2 — Ukuran Seorang Anak](002.md): 5.314 kata (`wc -w` Markdown). Total 10.603. Naskah pertama masuk main lewat [PR 197](https://github.com/dharmawantoxi/Aplikasi-Android/pull/197).
+**2 dari 3.000 bab selesai. Berikutnya Bab 3 (`003.md`), belum ditulis.** [Bab 1 — Harga Sebuah Nama](001.md): 5.289 kata, [Bab 2 — Ukuran Seorang Anak](002.md): 5.316 kata (`wc -w` Markdown). Total 10.605. Naskah pertama masuk main lewat [PR 197](https://github.com/dharmawantoxi/Aplikasi-Android/pull/197).
 
 ## Titik sambung setelah Bab 2
 
