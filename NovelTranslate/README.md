@@ -6,6 +6,7 @@ Aplikasi Android untuk menerjemahkan bab novel secara online dengan model Google
 
 - Pilihan 12 bahasa: Bahasa Indonesia, English, Jepang, Mandarin sederhana, Korea, Spanyol, Prancis, Jerman, Portugis, Rusia, Thai, dan Vietnam.
 - Membuka naskah `.txt` lewat pemilih dokumen Android; menerima teks melalui menu **Bagikan** dari aplikasi novel atau menu tindakan setelah teks dipilih, dan juga mendukung tempel manual. Jika aplikasi asal mendukung tindakan teks, tombol **Ganti teks** dapat mengirim hasil kembali ke teks terpilih.
+- Mengenali tautan HTTPS halaman novel yang ditempel/dibagikan. Tombol berubah menjadi **Ambil isi dari link**; aplikasi mencoba mengambil teks bab dari halaman publik agar pengguna bisa memeriksanya sebelum terjemahan.
 - Membaca teks screenshot dengan OCR di perangkat. Gambar dapat dipilih dari penyimpanan atau dibagikan dari galeri/aplikasi lain; hasil OCR ditambahkan ke naskah supaya bisa diperiksa dan diedit sebelum diterjemahkan. OCR memilih model Latin (termasuk Inggris dan Indonesia), Jepang, Mandarin, atau Korea sesuai bahasa sumber.
 - Bab diterjemahkan dalam satu permintaan untuk mempertahankan konteks lintas paragraf; instruksi AI meminta baris kosong dan format dialog tetap dijaga.
 - Menampilkan hitungan karakter, status proses, hasil yang dapat dipilih, serta tindakan salin, bagikan, dan simpan TXT.
@@ -43,9 +44,9 @@ Sebelum menjalankan, pasang Android Studio atau JDK 17–23 serta **Android SDK 
 ## Catatan
 
 - Perlu koneksi internet dan API key Google Gemini yang dibuat di Google AI Studio. Kuota dan/atau biaya mengikuti kebijakan akun serta layanan Google; periksa ketentuan terbaru sebelum memakai.
-- Isi naskah hasil OCR dan pilihan bahasa dikirim ke Google hanya saat Anda menekan **Terjemahkan bab**. Gambar screenshot diproses di perangkat dan tidak diunggah ke Gemini. Jangan kirim teks yang tidak ingin dibagikan ke layanan online. Key disimpan lokal dengan Android Keystore, tetapi tidak ada penyimpanan aplikasi yang dapat melindungi key dari perangkat yang sudah dikompromikan.
+- Untuk tautan, NovelTranslate mengunduh halaman HTTPS dari situs yang Anda berikan dan mengekstrak teks secara lokal. Isi naskah hasil OCR/tautan dan pilihan bahasa dikirim ke Google hanya saat Anda menekan **Terjemahkan bab**. Gambar screenshot diproses di perangkat dan tidak diunggah ke Gemini. Jangan kirim teks yang tidak ingin dibagikan ke layanan online. Key disimpan lokal dengan Android Keystore, tetapi tidak ada penyimpanan aplikasi yang dapat melindungi key dari perangkat yang sudah dikompromikan.
 - Terjemahan AI dapat tetap salah memahami idiom, nama tokoh, atau nuansa. Selalu sunting dan periksa hasil sebelum dipublikasikan.
-- Bila aplikasi novel tidak menyediakan Bagikan atau tindakan teks, salin teks yang dapat dipilih lalu tempel ke NovelTranslate. Jika teks tidak dapat dipilih/disalin, Android tidak mengizinkan aplikasi ini membaca layar atau isi privat aplikasi lain secara langsung.
+- Pengambilan tautan hanya untuk halaman HTTPS yang isinya dapat diakses publik. Situs yang perlu login, memakai JavaScript berat, atau memblokir pengunduhan otomatis mungkin gagal; buka halaman di browser lalu salin teks atau gunakan OCR screenshot. Jika teks di aplikasi asal tidak dapat dipilih/disalin dan screenshot diblokir, Android tidak mengizinkan aplikasi ini membaca isi privat aplikasi lain secara langsung.
 - Batas bab: 80.000 karakter. Aplikasi mengirim satu bab dalam satu permintaan agar konteks cerita tidak terputus; jika hasil terlalu panjang, bagi bab menjadi bagian yang lebih kecil.
 - OCR mengenali teks cetak pada screenshot, bukan tulisan tangan. Hasil dapat keliru akibat resolusi rendah, font dekoratif, efek layar, atau teks terpotong. Periksa hasil OCR sebelum mengirim terjemahan. PDF/EPUB belum tersedia.
 - Penyimpanan otomatis/cloud dan riwayat terjemahan belum tersedia. Simpan hasil penting ke lokasi yang Anda pilih.

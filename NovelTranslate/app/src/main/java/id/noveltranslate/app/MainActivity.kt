@@ -278,10 +278,13 @@ class MainActivity : AppCompatActivity() {
                 override fun onTextChanged(s: CharSequence?, start: Int, before: Int, count: Int) {
                     val chars = s?.length ?: 0
                     countText.text = "%s karakter".format(chars)
+                    val isLink = NovelPageFetcher.isHttpsUrl(s?.toString()?.trim().orEmpty())
                     translateButton.isEnabled = !isBusy && chars > 0 && chars <= MAX_CHARS
+                    translateButton.text = if (isBusy) "Sedang memproses…" else if (isLink) "Ambil isi dari link  →" else "Terjemahkan bab  →"
                     translateButton.alpha = if (translateButton.isEnabled) 1f else .55f
                     if (chars > MAX_CHARS) statusText.text = "Batas bab ${MAX_CHARS / 1000} ribu karakter. Bagi novel menjadi beberapa bab."
-                    else if (statusText.text.startsWith("Batas bab")) statusText.text = "Bab akan dikirim ke Gemini untuk diterjemahkan dengan gaya prosa yang lebih alami."
+                    else if (isLink && !isBusy) statusText.text = "Tautan halaman terdeteksi. Ketuk tombol untuk mengambil isi bab, lalu periksa sebelum menerjemahkan."
+                    else if (statusText.text.startsWith("Batas bab") || statusText.text.startsWith("Tautan halaman")) statusText.text = "Bab akan dikirim ke Gemini untuk diterjemahkan dengan gaya prosa yang lebih alami."
                 }
                 override fun afterTextChanged(s: Editable?) = Unit
             })
@@ -347,6 +350,35 @@ class MainActivity : AppCompatActivity() {
             setPadding(dp(3), dp(18), dp(3), 0)
         }
         content.addView(note)
+    }
+
+    private fun fetchNovelPage(url: String) {
+        outputActions.visibility = View.GONE
+        setBusy(true, "Mengambil isi halaman novel…")
+        lifecycleScope.launch {
+            try {
+                val page = withContext(Dispatchers.IO) { NovelPageFetcher.fetch(url) }
+                val tooLong = page.text.length > MAX_CHARS
+                val text = page.text.take(MAX_CHARS)
+                sourceInput.setText(text)
+                sourceInput.setSelection(sourceInput.length())
+                if (titleInput.text.isNullOrBlank() && page.title.isNotBlank()) titleInput.setText(page.title)
+                statusText.text = if (tooLong) {
+                    "Teks halaman melebihi batas bab; bagian awal dimuat. Periksa lalu bagi menjadi beberapa bagian."
+                } else {
+                    "Isi halaman berhasil diambil. Periksa naskah, lalu tekan Terjemahkan bab."
+                }
+            } catch (e: Exception) {
+                val detail = e.localizedMessage?.takeIf { it.isNotBlank() }
+                    ?: "Situs mungkin memerlukan login atau memblokir akses otomatis."
+                statusText.text = "Isi halaman tidak dapat diambil."
+                resultText.text = "Buka halaman di browser lalu salin teksnya, atau gunakan OCR screenshot. $detail"
+                resultText.setTextColor(color(MUTED))
+                toast("Gagal mengambil isi halaman: $detail")
+            } finally {
+                setBusy(false, statusText.text.toString())
+            }
+        }
     }
 
     private fun configureGemini() {
@@ -423,6 +455,14 @@ class MainActivity : AppCompatActivity() {
         }
         if (original.length > MAX_CHARS) {
             toast("Bab terlalu panjang. Batasnya ${MAX_CHARS / 1000} ribu karakter.")
+            return
+        }
+        if (NovelPageFetcher.isHttpsUrl(original)) {
+            fetchNovelPage(original)
+            return
+        }
+        if (original.startsWith("http://", ignoreCase = true)) {
+            toast("Tautan halaman harus menggunakan HTTPS.")
             return
         }
         if (sourceLanguage.code == targetLanguage.code) {
@@ -602,7 +642,7 @@ class MainActivity : AppCompatActivity() {
     private fun setBusy(busy: Boolean, message: String) {
         isBusy = busy
         translateButton.isEnabled = !busy && sourceInput.text?.isNotEmpty() == true && sourceInput.length() <= MAX_CHARS
-        translateButton.text = if (busy) "Sedang menerjemahkan…" else "Terjemahkan bab  →"
+        translateButton.text = if (busy) "Sedang memproses…" else if (NovelPageFetcher.isHttpsUrl(sourceInput.text?.toString()?.trim().orEmpty())) "Ambil isi dari link  →" else "Terjemahkan bab  →"
         translateButton.alpha = if (translateButton.isEnabled) 1f else .55f
         importButton.isEnabled = !busy
         screenshotButton.isEnabled = !busy
