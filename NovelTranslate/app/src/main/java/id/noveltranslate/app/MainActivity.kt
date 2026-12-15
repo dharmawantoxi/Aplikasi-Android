@@ -540,7 +540,7 @@ class MainActivity : AppCompatActivity() {
         val scroll = ScrollView(this).apply {
             isFillViewport = false
             isVerticalScrollBarEnabled = false
-            addView(form, ScrollView.LayoutParams(-1, -2))
+            addView(form, android.widget.FrameLayout.LayoutParams(-1, -2))
         }
         val builder = AlertDialog.Builder(this)
             .setView(scroll, dp(20), 0, dp(20), dp(4))
