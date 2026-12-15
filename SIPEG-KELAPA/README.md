@@ -14,6 +14,14 @@
 - `tests/ui.cjs`, `tests/navigation.cjs`, `tests/modal.cjs` — pengujian DOM, navigasi dan perlindungan formulir dengan jembatan Apps Script palsu.
 - `tests/performance.cjs` — pemeriksaan regresi jumlah permintaan dan hak akses dengan stub, bukan benchmark waktu nyata.
 
+## Tampilan HP
+
+Pada layar hingga 800 piksel, gunakan tombol **menu** di kiri atas untuk membuka navigasi; ketuk area gelap atau tekan Escape untuk menutupnya. Daftar modul tetap mengikuti hak akun. Pada layar hingga 600 piksel, daftar tabel utama ditampilkan sebagai kartu berlabel agar informasi dan tombol aksi lebih mudah dibaca. Tabel detail tertentu tetap dapat digeser mendatar. Formulir, tombol, tab profil dan preview disesuaikan untuk layar sentuh; geser tab profil ke samping untuk melihat bagian lainnya. Tampilan desktop tetap menggunakan tabel.
+
+Pemilih unggah dokumen tidak membatasi daftar berdasarkan tipe yang dilaporkan penyedia berkas HP, karena sebagian aplikasi pemindai dapat melaporkan tipe yang keliru. Semua file mungkin terlihat, tetapi aplikasi tetap hanya menerima PDF, JPG, dan PNG berdasarkan penanda awal file; server memeriksa lagi saat upload. Jika tipe yang dilaporkan berbeda, file dikirim tanpa kompresi agar isi aslinya tetap terjaga. Ini bukan pemeriksaan menyeluruh atas keamanan atau keutuhan file. Pemilih HP tetap tidak dapat menampilkan file yang hanya tersimpan secara privat di aplikasi lain: ekspor/simpan sebagai PDF ke Download atau Dokumen dan buka folder itu dari pemilih. Foto profil tetap hanya menerima JPG/PNG.
+
+Perubahan ini tidak mengubah hak akses maupun data. Perbarui `index.html` di Apps Script dan buat versi deployment baru untuk memakainya di web app; ZIP dan EXE lama tidak mengubah deployment. EXE yang sudah dibuat tidak ikut diperbarui. Pengujian lokal hanya memeriksa DOM dengan layanan tiruan, bukan tampilan browser, perangkat HP, atau deployment Google yang sebenarnya; uji login, navigasi, formulir, upload dan preview dengan data fiktif di perangkat yang akan digunakan.
+
 ## Akses pegawai tanpa akun pemilik spreadsheet
 
 Pegawai **tidak perlu memakai akun Google pemilik atau diberi akses langsung ke spreadsheet/Drive**. Aplikasi sudah memiliki login SANTAN sendiri; agar akun Google lain dapat membuka halaman, pemilik harus mengatur deployment web app di Apps Script. Perubahan ini tidak dilakukan otomatis oleh ZIP atau peluncur Windows.
