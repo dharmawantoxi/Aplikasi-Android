@@ -19,3 +19,7 @@ Proyek **DocScan Toxi** berada di folder [`DocScanToxi/`](DocScanToxi/). Aplikas
 Proyek **NovelTranslate** berada di folder [`NovelTranslate/`](NovelTranslate/). Aplikasi Android ini menerjemahkan bab novel melalui Google Gemini online, menerima teks dari Bagikan/tempel/TXT, mencoba mengambil isi halaman dari tautan HTTPS, dan membaca screenshot dengan OCR on-device, lalu menyalin, membagikan, atau menyimpan hasil sebagai TXT. Persyaratan dan cara membuat APK tersedia di [NovelTranslate/README.md](NovelTranslate/README.md).
 
 File `splash_screen.py` dan `splash_logo.png` tetap dipertahankan untuk aplikasi desktop lama. CandleLab adalah proyek desktop baru yang terpisah dan tidak mengubah splash tersebut. Splash screen Android menggunakan logo yang sama dan menyesuaikan nama serta versi untuk DocScan Toxi.
+
+## Novel
+
+[Takhta di Atas Tulang Belulang — pedoman, progres dan naskah](Novel/README.md)
