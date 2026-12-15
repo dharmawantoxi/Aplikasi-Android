@@ -102,7 +102,7 @@ class SplashActivity : Activity() {
             gravity = Gravity.CENTER
             setPadding(dp(28), dp(20), dp(28), dp(20))
         }
-        scroll.addView(content, ScrollView.LayoutParams(-1, -2))
+        scroll.addView(content, FrameLayout.LayoutParams(-1, -2))
         root.addView(scroll, FrameLayout.LayoutParams(-1, -1))
 
         val config = resources.configuration
