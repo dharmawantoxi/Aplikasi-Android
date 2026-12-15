@@ -16,7 +16,7 @@ Ia mempelajari berbagai aliran sebelum menciptakan aliran sendiri. Profesi berke
 
 ## Pedoman editorial kerja
 
-Orang ketiga terbatas, pindah sudut pandang antarscene bila perlu. Dialog alami, detail indrawi relevan, humor dan kehangatan sehari-hari seperti Bab 1. Target biasa 5.500–7.000 kata; bab penting 7.000–10.000, klimaks boleh lebih. Contoh ritme fleksibel untuk 6.000 kata: pembukaan 600, situasi 1.000, interaksi 1.200, konflik 1.500, akibat 1.000, penutup 700. Jangan mengisi panjang dengan pengulangan.
+Orang ketiga terbatas, ganti sudut pandang hanya saat berganti adegan. Gunakan bahasa Indonesia yang lugas dan alami. Bila ada beberapa tokoh, sebut nama pelaku saat kata “dia” atau akhiran “-nya” bisa merujuk pada lebih dari satu orang. Jelaskan gerakan dan akibatnya sesuai urutan kejadian. Kenalkan istilah lewat contoh yang bisa dibayangkan. Baca ulang dialog untuk memeriksa apakah kalimatnya terasa wajar saat diucapkan. Dialog alami, detail indrawi relevan, humor dan kehangatan sehari-hari seperti Bab 1. Target biasa 5.500–7.000 kata; bab penting 7.000–10.000, klimaks boleh lebih. Contoh ritme fleksibel untuk 6.000 kata: pembukaan 600, situasi 1.000, interaksi 1.200, konflik 1.500, akibat 1.000, penutup 700. Jangan mengisi panjang dengan pengulangan.
 
 Pertahankan sebab akibat, biaya kemenangan, musuh cerdas, karakter sampingan berambisi sendiri dan dunia yang bergerak di luar pandangan Lin Tian. Ia bisa kalah, salah menilai dan tertipu. Hindari penyelamat mendadak, lonjakan kekuatan gratis, semua orang jatuh cinta, konflik tuan muda berulang, dialog paparan dan pergantian sifat tanpa proses. Tanam petunjuk sebelum pengungkapan.
 
@@ -47,3 +47,7 @@ Guru berpura-pura tunduk. Ia sendiri menuduh Lin Tian mencuri kitab terlarang da
 Para tetua mengumumkan bahwa guru telah mengasingkan diri untuk menebus kelalaian. Sebenarnya ia ditawan untuk memancing Lin Tian kembali jika jejaknya ditemukan. Bertahun-tahun kemudian ia dipaksa mewakili sekte menghadapi mantan muridnya. Lin Tian harus memutuskan nasib sang guru sebelum mengetahui seluruh kebenaran. Jangan pastikan pemaafan atau hasil pertemuan sekarang.
 
 Tanam sejak awal kebiasaan guru memeriksa sendiri keselamatan setiap murid dan aturan bahwa pelaksana hukuman wajib mengawal terhukum. Saat pengkhianatan, tetap dalam sudut pandang Lin Tian. Kelak ungkap penahanan, ancaman dan bantuan guru secara terpisah melalui bukti dan saksi. Kasih sayang menjelaskan pilihan guru tanpa menghapus luka Lin Tian.
+
+## Pilihan kata untuk semua bab
+
+Utamakan bahasa Indonesia sehari-hari yang mudah dipahami saat pertama dibaca. Pilih kata yang akrab, misalnya “lonceng besar” dan “perban”. Hindari kata langka, ungkapan terjemahan yang kaku, dan perumpamaan yang membuat pembaca harus menebak maksudnya. Jika istilah dunia persilatan perlu dipakai, tunjukkan artinya lewat kejadian sederhana saat pertama muncul.
