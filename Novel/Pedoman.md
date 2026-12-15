@@ -47,3 +47,7 @@ Guru berpura-pura tunduk. Ia sendiri menuduh Lin Tian mencuri kitab terlarang da
 Para tetua mengumumkan bahwa guru telah mengasingkan diri untuk menebus kelalaian. Sebenarnya ia ditawan untuk memancing Lin Tian kembali jika jejaknya ditemukan. Bertahun-tahun kemudian ia dipaksa mewakili sekte menghadapi mantan muridnya. Lin Tian harus memutuskan nasib sang guru sebelum mengetahui seluruh kebenaran. Jangan pastikan pemaafan atau hasil pertemuan sekarang.
 
 Tanam sejak awal kebiasaan guru memeriksa sendiri keselamatan setiap murid dan aturan bahwa pelaksana hukuman wajib mengawal terhukum. Saat pengkhianatan, tetap dalam sudut pandang Lin Tian. Kelak ungkap penahanan, ancaman dan bantuan guru secara terpisah melalui bukti dan saksi. Kasih sayang menjelaskan pilihan guru tanpa menghapus luka Lin Tian.
+
+## Pilihan kata untuk semua bab
+
+Utamakan bahasa Indonesia sehari-hari yang mudah dipahami saat pertama dibaca. Pilih kata yang akrab, misalnya “lonceng besar” dan “perban”. Hindari kata langka, ungkapan terjemahan yang kaku, dan perumpamaan yang membuat pembaca harus menebak maksudnya. Jika istilah dunia persilatan perlu dipakai, tunjukkan artinya lewat kejadian sederhana saat pertama muncul.
