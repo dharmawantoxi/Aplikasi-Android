@@ -5,3 +5,17 @@ Kerjakan satu bab per permintaan. Target 3.000 bab, masing-masing lebih dari 5.0
 Lin Tian, 13 tahun, yatim piatu, anak terakhir klan kuno yang dimusnahkan. Dingin, kejam, penuh perhitungan, tetapi berprinsip. Bangun kehidupan perguruan dan konspirasi selama 50 bab pertama sebelum pengkhianatan. Motif berlapis: kitab terlarang, darah kuno, kecemburuan, politik keluarga dan rencana pengorbanan sejak kecil. Tubuh spiritual legendaris.
 
 Ia mempelajari berbagai aliran sebelum menciptakan aliran sendiri. Profesi berkembang bertahap: pengobatan, alkimia, formasi, jimat spiritual dan penempaan artefak mistis. Balas dendam, pembangunan sekte, politik dan kekaisaran lintas alam. Romansa tragis dengan beberapa tragedi yang berkaitan. Akhir kelam: setelah menguasai seluruh alam, ia menjadi sosok yang dahulu dibencinya.
+
+## Keputusan penulis — rincian yang harus bertahan lintas sesi
+
+- Judul final **Takhta di Atas Tulang Belulang**. Latar persilatan Tiongkok kuno fiktif. Aksi, petualangan, misteri, fantasi kelam, intrik politik dan tragedi. Jangan langsung membuka seluruh kosmologi. Dunia awal, tokoh dan akibat keputusan mereka tetap penting setelah perpindahan alam.
+- Lin Tian (林天) berusia **13 tahun saat pembukaan**, bukan 17 seperti draf lama. Kedua orang tua kandung benar-benar meninggal. Ia anak terakhir klan yang dimusnahkan; jangan menganggapnya sudah mengetahui asal-usulnya. Bukan Shen Mo. Sangat kejam dengan prinsip pribadi, bukan penjahat tanpa batas sejak kecil.
+- Bab 1–50: perdalam kehidupan sehari-hari, hubungan dan intrik. Pengkhianatan besar sesudah fase ini; tanggal pastinya belum dipilih. Motif mencakup perebutan kitab dan darah, iri pada bakat, politik keluarga di sekte serta rencana membesarkannya untuk dikorbankan. Tiga keistimewaan berbeda (kitab, darah, tubuh), bukan sistem hadiah atau dunia kecil pribadi.
+- Belajar banyak disiplin lalu menciptakan jalan sendiri. Kelima profesi dipelajari bertahap. Sistem sederhana sekitar **10 ranah total**, bukan daftar lama 13 ranah fana atau puluhan ranah. Jumlah benua belum ditentukan. Tragedi cinta saling berkaitan; bentuk spesifik belum dipilih. Ending gelap, bukan sekadar sedih karena kehilangan cinta.
+- Satu bab per permintaan, minimal **5.001 kata**; bukan menulis semua volume sekaligus. Revisi bab yang diminta tanpa otomatis maju. Target keseluruhan lebih dari 15 juta kata.
+
+## Pedoman editorial kerja
+
+Orang ketiga terbatas, pindah sudut pandang antarscene bila perlu. Dialog alami, detail indrawi relevan, humor dan kehangatan sehari-hari seperti Bab 1. Target biasa 5.500–7.000 kata; bab penting 7.000–10.000, klimaks boleh lebih. Contoh ritme fleksibel untuk 6.000 kata: pembukaan 600, situasi 1.000, interaksi 1.200, konflik 1.500, akibat 1.000, penutup 700. Jangan mengisi panjang dengan pengulangan.
+
+Pertahankan sebab akibat, biaya kemenangan, musuh cerdas, karakter sampingan berambisi sendiri dan dunia yang bergerak di luar pandangan Lin Tian. Ia bisa kalah, salah menilai dan tertipu. Hindari penyelamat mendadak, lonjakan kekuatan gratis, semua orang jatuh cinta, konflik tuan muda berulang, dialog paparan dan pergantian sifat tanpa proses. Tanam petunjuk sebelum pengungkapan.
