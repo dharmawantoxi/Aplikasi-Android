@@ -6,7 +6,7 @@ import java.net.HttpURLConnection
 import java.net.URL
 
 internal object GeminiNovelTranslator {
-    private const val ENDPOINT = "https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent"
+    private const val ENDPOINT = "https://generativelanguage.googleapis.com/v1beta/models/gemini-3.8-flash:generateContent"
     private const val RESPONSE_LIMIT_BYTES = 5 * 1024 * 1024
 
     fun translate(

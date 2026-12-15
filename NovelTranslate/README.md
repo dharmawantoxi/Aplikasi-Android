@@ -1,6 +1,6 @@
 # NovelTranslate
 
-Aplikasi Android untuk menerjemahkan bab novel dengan Google Gemini secara online. Terjemahan memakai instruksi penerjemah sastra agar hasil lebih alami, sambil menjaga makna, suara tokoh, dan pemisah paragraf. Tempel teks, pilih menu Bagikan dari aplikasi novel, atau buka TXT; lalu salin, bagikan, atau simpan terjemahan sebagai TXT.
+Aplikasi Android untuk menerjemahkan bab novel secara online dengan model Google Gemini 3.8 Flash. Terjemahan memakai instruksi penerjemah sastra agar hasil lebih alami, sambil menjaga makna, suara tokoh, dan pemisah paragraf. Tempel teks, pilih menu Bagikan dari aplikasi novel, atau buka TXT; lalu salin, bagikan, atau simpan terjemahan sebagai TXT.
 
 ## Fitur
 
