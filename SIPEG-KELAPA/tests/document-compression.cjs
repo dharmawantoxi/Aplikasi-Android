@@ -22,17 +22,25 @@ const png=(animated=false)=>[137,80,78,71,13,10,26,10,0,0,0,13,73,72,68,82,0,0,0
  const png16=png();png16[24]=16;result=await w.documentFileData(file(png16,'16bit.png','image/png'));assert.equal(result.data,b64(png16));assert.equal(decodeCount,before,'16-bit PNG must not lose precision');
  const mpo=jpeg([255,226,0,6,77,80,70,0]);result=await w.documentFileData(file(mpo,'multi.jpg','image/jpeg'));assert.equal(result.data,b64(mpo),'multi-picture JPEG must remain intact');assert.equal(decodeCount,before);
  const huge=jpeg();huge[7]=0x7f;huge[8]=0xff;result=await w.documentFileData(file(huge,'huge.jpg','image/jpeg'));assert.equal(result.data,b64(huge));assert.equal(decodeCount,before,'oversized dimensions skipped before decode');
- const invalid=[1,2,3,4,5];result=await w.documentFileData(file(invalid,'wrong.jpg','image/jpeg'));assert.equal(result.data,b64(invalid));assert.equal(decodeCount,before);
+ const invalid=[1,2,3,4,5];await assert.rejects(w.documentFileData(file(invalid,'wrong.jpg','image/jpeg')),/Format file tidak valid/);assert.equal(decodeCount,before);
  encodedSize=original.length+10;result=await w.documentFileData(file(original,'large-output.jpg','image/jpeg'));assert.equal(result.data,b64(original),'do not replace with a larger result');
  encodedSize=12;encodedType='image/png';result=await w.documentFileData(file(original,'wrong-output.jpg','image/jpeg'));assert.equal(result.data,b64(original),'encoder format changes are rejected');encodedType=null;
  failDecode=true;result=await w.documentFileData(file(original,'failure.jpg','image/jpeg'));assert.equal(result.data,b64(original),'decode failure preserves original');failDecode=false;
  const normalReader=w.fileData;w.fileData=async b=>{if(!(b instanceof w.File))throw Error('cannot read compressed');return normalReader(b)};result=await w.documentFileData(file(original,'fallback.jpg','image/jpeg'));assert.equal(result.data,b64(original),'unreadable compressed candidate falls back to original');w.fileData=normalReader;
  bitmapSize=[9000,9000];before=draws;result=await w.documentFileData(file(original,'bitmap-large.jpg','image/jpeg'));assert.equal(result.data,b64(original));assert.equal(draws,before,'oversized decoded bitmap is not rendered');bitmapSize=[10,10];
  delete w.createImageBitmap;result=await w.documentFileData(file(original,'old-browser.jpg','image/jpeg'));assert.equal(result.data,b64(original),'unsupported browser keeps original');
- const other=[82,73,70,70];result=await w.documentFileData(file(other,'unknown.webp','image/webp'));assert.equal(result.data,b64(other),'unsupported types are not disguised');
+ const other=[82,73,70,70];await assert.rejects(w.documentFileData(file(other,'unknown.webp','image/webp')),/Format file tidak valid/);
+ for(const type of ['', 'application/octet-stream', 'image/jpeg']){
+  result=await w.documentFileData(file(pdfBytes,'scan.pdf',type));assert.equal(result.mime,'application/pdf');assert.equal(result.data,b64(pdfBytes),'misreported PDF bytes are preserved');
+ }
+ result=await w.documentFileData(file(original,'scan.jpg','application/octet-stream'));assert.equal(result.mime,'image/jpeg');assert.equal(result.data,b64(original));
+ result=await w.documentFileData(file(staticPng,'scan.png',''));assert.equal(result.mime,'image/png');assert.equal(result.data,b64(staticPng));
+ await assert.rejects(w.documentFileData(file(other,'fake.pdf','application/pdf')),/Format file tidak valid/);
  await assert.rejects(w.documentFileData(new w.File([],'empty.pdf',{type:'application/pdf'})),/Pilih file/);
  const src=fs.readFileSync('SIPEG-KELAPA/index.html','utf8');
  assert.equal((src.match(/documentFileData\(/g)||[]).length,7,'every document upload and replacement uses the helper');
  assert(src.includes('original=await fileData(file)'),'profile photo original is not recompressed');
+ assert.equal((src.match(/accept="application\/pdf,image\/jpeg,image\/png"/g)||[]).length,0,'document pickers allow unrecognized provider MIME types');
+ assert(src.includes('accept="image/jpeg,image/png"'),'photo picker is unchanged');
  w.close();console.log('Document compression and PDF preservation checks passed (mock browser encoder).');
 })().catch(err=>{console.error(err);w.close();process.exitCode=1});
