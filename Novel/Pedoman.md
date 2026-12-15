@@ -26,6 +26,6 @@ Kembangkan cerita dari pilihan Lin Tian, aturan dunia dan konflik yang kita cipt
 
 ## Masa kecil dan usia Lin Tian — keputusan penulis
 
-Lin Tian dibesarkan oleh Sekte Pedang Awan Biru sejak kecil. Ia menganggap sekte sebagai rumah dan gurunya sebagai sosok ayah. Tunjukkan kedekatan ini melalui pengalaman bersama agar pengkhianatan kelak terasa sebagai kehilangan keluarga. Identitas dan peran guru dalam pengkhianatan belum ditentukan.
+Lin Tian dibesarkan oleh Sekte Pedang Awan Biru sejak kecil. Ia menganggap sekte sebagai rumah dan gurunya sebagai sosok ayah. Tunjukkan kedekatan ini melalui pengalaman bersama agar pengkhianatan kelak terasa sebagai kehilangan keluarga. Gurunya sungguh menyayangi Lin Tian seperti anak sendiri. Setelah fase awal 50 bab, ketika harus memilih antara menyelamatkan Lin Tian dan melindungi nyawa banyak orang di sekte, ia memilih sekte dan mengkhianati muridnya. Kasih sayangnya selama ini tulus, bukan sandiwara. Nama guru, bentuk ancaman dan tindakan pengkhianatannya belum ditentukan.
 
 Usia 13 tahun hanya berlaku pada awal cerita. Lin Tian bertambah usia mengikuti waktu yang ia jalani, bukan jumlah bab. Catat waktu yang berlalu dan usia terkini di Progres.md, termasuk setelah lompatan waktu, latihan panjang atau perjalanan antardimensi. Sesuaikan fisik, cara berpikir dan hubungan dengan pengalaman serta tahap hidupnya. Jangan menetapkan ulang usianya menjadi 13 pada awal volume baru.
