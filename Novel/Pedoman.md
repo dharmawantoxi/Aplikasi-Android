@@ -26,7 +26,7 @@ Kembangkan cerita dari pilihan Lin Tian, aturan dunia dan konflik yang kita cipt
 
 ## Masa kecil dan usia Lin Tian — keputusan penulis
 
-Lin Tian dibesarkan oleh Sekte Pedang Awan Biru sejak kecil. Ia menganggap sekte sebagai rumah dan gurunya sebagai sosok ayah. Tunjukkan kedekatan ini melalui pengalaman bersama agar pengkhianatan kelak terasa sebagai kehilangan keluarga. Gurunya sungguh menyayangi Lin Tian seperti anak sendiri. Setelah fase awal 50 bab, sang guru TERPAKSA mengkhianati Lin Tian. Ia ingin menyelamatkan muridnya, tetapi penolakannya akan membahayakan nyawa banyak orang di sekte. Tunjukkan upayanya mencari jalan lain dan mengapa upaya itu gagal. Ia tidak rela mengorbankan Lin Tian demi kepentingan sekte, jabatan, atau ambisi pribadi. Bedakan motif para perancang konspirasi dari keterpaksaan sang guru. Kasih sayangnya selama ini tulus, bukan sandiwara. Gurunya memimpin salah satu puncak Sekte Pedang Awan Biru. Setiap puncak memiliki pemimpin, murid, wilayah, sumber daya dan tradisi bela diri sendiri. Lin Tian dibesarkan di puncak gurunya bersama saudara seperguruan. Nama puncak dan nama guru belum ditentukan.
+Lin Tian dibesarkan oleh Sekte Pedang Awan Biru sejak kecil. Ia menganggap sekte sebagai rumah dan gurunya sebagai sosok ayah. Tunjukkan kedekatan ini melalui pengalaman bersama agar pengkhianatan kelak terasa sebagai kehilangan keluarga. Gurunya sungguh menyayangi Lin Tian seperti anak sendiri. Setelah fase awal 50 bab, sang guru TERPAKSA mengkhianati Lin Tian. Ia ingin menyelamatkan muridnya, tetapi penolakannya akan membahayakan nyawa banyak orang di sekte. Tunjukkan upayanya mencari jalan lain dan mengapa upaya itu gagal. Ia tidak rela mengorbankan Lin Tian demi kepentingan sekte, jabatan, atau ambisi pribadi. Bedakan motif para perancang konspirasi dari keterpaksaan sang guru. Kasih sayangnya selama ini tulus, bukan sandiwara. Gurunya memimpin salah satu puncak Sekte Pedang Awan Biru. Setiap puncak memiliki pemimpin, murid, wilayah, sumber daya dan tradisi bela diri sendiri. Lin Tian dibesarkan di puncak gurunya bersama saudara seperguruan. Wen Shou memimpin Puncak Seribu Jalan.
 
 Usia 13 tahun hanya berlaku pada awal cerita. Lin Tian bertambah usia mengikuti waktu yang ia jalani, bukan jumlah bab. Catat waktu yang berlalu dan usia terkini di Progres.md, termasuk setelah lompatan waktu, latihan panjang atau perjalanan antardimensi. Sesuaikan fisik, cara berpikir dan hubungan dengan pengalaman serta tahap hidupnya. Jangan menetapkan ulang usianya menjadi 13 pada awal volume baru.
 
@@ -51,3 +51,17 @@ Tanam sejak awal kebiasaan guru memeriksa sendiri keselamatan setiap murid dan a
 ## Pilihan kata untuk semua bab
 
 Utamakan bahasa Indonesia sehari-hari yang mudah dipahami saat pertama dibaca. Pilih kata yang akrab, misalnya “lonceng besar” dan “perban”. Hindari kata langka, ungkapan terjemahan yang kaku, dan perumpamaan yang membuat pembaca harus menebak maksudnya. Jika istilah dunia persilatan perlu dipakai, tunjukkan artinya lewat kejadian sederhana saat pertama muncul.
+
+## Pengenalan tokoh
+
+Saat tokoh penting pertama kali hadir, beri pembaca gambaran tentang sosoknya, perannya dalam cerita, dan hubungannya dengan tokoh yang sedang diikuti. Pilih satu atau dua ciri yang mudah dibayangkan. Tunjukkan sifatnya lewat tindakan, kebiasaan, cara bicara, atau kenangan singkat yang berkaitan dengan adegan. Jangan hanya menyebut nama atau menghentikan adegan untuk membacakan riwayat hidupnya. Untuk tokoh yang lama tidak muncul, ingatkan pembaca lewat ciri atau hubungan yang sudah dikenal. Bedakan yang diketahui Lin Tian dari rahasia penulis.
+
+## Suasana dunia persilatan dan kepadatan adegan
+
+Gunakan latar, benda, kebiasaan, sapaan dan cara berpikir yang sesuai dengan dunia persilatan Tiongkok kuno fiktif. Hindari teknologi, istilah pekerjaan, tata cara birokrasi dan lelucon khas zaman modern. Gunakan bahasa Indonesia sederhana tanpa memaksakan kata kuno. Tunjukkan waktu lewat tanda alam, pergantian ronda, dupa atau bunyi kentungan bila sesuai.
+
+Pangkas cerita sampingan, candaan, tanya jawab dan penjelasan yang mengulang informasi. Pertahankan adegan tenang bila memperjelas pilihan, hubungan atau risiko. Jangan memanjangkan percakapan demi jumlah kata. Periksa kembali rujukan dan urutan kejadian setelah memangkas adegan.
+
+## Saat memperkenalkan hal baru
+
+Jangan menganggap pembaca sudah tahu aturan dunia persilatan. Saat latihan, benda, kemampuan atau kebiasaan baru pertama kali muncul, jelaskan lewat adegan apa tujuannya, mengapa cara itu dipilih, siapa melakukan apa, dan bagaimana pembaca bisa mengenali keberhasilan atau kegagalannya. Hubungkan dengan masalah yang sudah dialami tokoh. Tunjukkan contoh sebelum memperkenalkan variasi. Rahasia asal-usul boleh disimpan, tetapi tindakan yang sedang dibaca harus bisa dibayangkan tanpa menebak.
