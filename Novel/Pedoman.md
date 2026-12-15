@@ -51,3 +51,7 @@ Tanam sejak awal kebiasaan guru memeriksa sendiri keselamatan setiap murid dan a
 ## Pilihan kata untuk semua bab
 
 Utamakan bahasa Indonesia sehari-hari yang mudah dipahami saat pertama dibaca. Pilih kata yang akrab, misalnya “lonceng besar” dan “perban”. Hindari kata langka, ungkapan terjemahan yang kaku, dan perumpamaan yang membuat pembaca harus menebak maksudnya. Jika istilah dunia persilatan perlu dipakai, tunjukkan artinya lewat kejadian sederhana saat pertama muncul.
+
+## Pengenalan tokoh
+
+Saat tokoh penting pertama kali hadir, beri pembaca gambaran tentang sosoknya, perannya dalam cerita, dan hubungannya dengan tokoh yang sedang diikuti. Pilih satu atau dua ciri yang mudah dibayangkan. Tunjukkan sifatnya lewat tindakan, kebiasaan, cara bicara, atau kenangan singkat yang berkaitan dengan adegan. Jangan hanya menyebut nama atau menghentikan adegan untuk membacakan riwayat hidupnya. Untuk tokoh yang lama tidak muncul, ingatkan pembaca lewat ciri atau hubungan yang sudah dikenal. Bedakan yang diketahui Lin Tian dari rahasia penulis.

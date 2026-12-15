@@ -1,6 +1,6 @@
 # Progres — Takhta di Atas Tulang Belulang
 
-**2/3.000 bab. [Bab 1](001.md) 6.207 kata; [Bab 2 — Separuh Jeruk](002.md) 5.876 kata; total 12.083 menurut wc -w. Berikutnya 003.md.**
+**2/3.000 bab. [Bab 1](001.md) 6.638 kata; [Bab 2 — Separuh Jeruk](002.md) 6.042 kata; total 12.680 menurut wc -w. Berikutnya 003.md.**
 
 ## Titik sambung — akhir hari kedua
 
@@ -23,3 +23,10 @@ Sore hari pertama dekat jembatan, Guru Wen menyuruh Lin Tian mengembalikan tetes
 - Seorang penaksir Balai Perbendaharaan hendak membeli asrama untuk Puncak Cermin. Lin Tian sengaja merobohkan beranda, nilai turun 800 perak; ia harus memperbaikinya. Pengukuran dan akses Cermin dihentikan selama ia bertahan. Peserta 31 mengaku ditawari 20 perak agar gagal; belum terverifikasi, belum disampaikan kepada guru. Motif dan perebutan warisan jangan dianggap sudah terungkap.
 - Tetua Pei, kepala Balai Disiplin dan kakak seperguruan Wen, membacakan keputusan. Putranya Pei An berbagi pengalaman gagal. Hari terakhir pendaftaran: Lin Tian mengambil tempat ke-64 kelompok usia 13–15. Satu-satunya wakil puncak. Ia hanya mampu setengah putaran kincir dan gagal menahan teh di udara. Pengetahuan tentang formasi penghangat, nadi dan tungku membantu membunyikan lonceng lama puncaknya lewat pelat kesembilan, perbedaan suhu dan pengembalian getaran di sela denyut. Belum ada terobosan atau warisan terbangun.
 - Shen Jue, putra ketua, juara dua tahun terakhir, pernah menerima separuh jeruk dari Tian. Belajar pada Wen tiap musim dingin selama tiga tahun. Belum tentu musuh pribadi. Mengapa latihan berbeda dan bagaimana mempertemukan kedua cara belajar? Hormati rahasia di Pedoman.md; pengkhianatan besar setelah fase 50 bab awal.
+
+## Ciri tokoh untuk menjaga kesinambungan
+
+- Wen Shou: tinggi, bahu lebar, pelipis beruban. Suaranya makin pelan saat marah. Membuat mi panjang umur pada hari ulang tahun murid. Pernah memberikan jatah telurnya kepada Tian kecil.
+- Tao Ning berulang tahun ke-17 pada hari pertama. Biasa mengepang rambut untuk bekerja di kebun obat. Mengagumi tulisan Su Lan tentang pemeriksaan pasien.
+- Tetua Pei berjanggut putih tipis, pernah meminta anaknya mengulang ujian ketika kesalahan petugas menguntungkannya. Fan berkumis tipis.
+- Shen Jue beralis tebal dan berlesung pipi kiri. Tian mengenali senyumnya dari pertemuan mereka saat berbagi jeruk. Tian baru mengetahui hubungan Su Lan dengan Jue pada hari kedua.
