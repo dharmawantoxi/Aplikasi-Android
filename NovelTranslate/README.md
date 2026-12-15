@@ -4,7 +4,7 @@ Aplikasi Android untuk menerjemahkan bab novel secara online dengan model Google
 
 ## Fitur
 
-- Splash screen bergaya ToxiFlow dengan identitas NovelTranslate, nama/versi aplikasi, progres animasi, serta transisi ke layar utama.
+- Splash screen memakai logo DharmawanToxi yang sama dengan ToxiFlow, ditambah nama dan versi NovelTranslate, progres animasi, serta transisi ke layar utama.
 - Ikon launcher NovelTranslate memadukan buku terbuka dengan simbol percakapan dan panah terjemahan, tersedia dalam format adaptive, round, dan monochrome. File sumber desainnya ada di `branding/`.
 - Pilihan 12 bahasa: Bahasa Indonesia, English, Jepang, Mandarin sederhana, Korea, Spanyol, Prancis, Jerman, Portugis, Rusia, Thai, dan Vietnam.
 - Membuka naskah `.txt` lewat pemilih dokumen Android; menerima teks melalui menu **Bagikan** dari aplikasi novel atau menu tindakan setelah teks dipilih, dan juga mendukung tempel manual. Jika aplikasi asal mendukung tindakan teks, tombol **Ganti teks** dapat mengirim hasil kembali ke teks terpilih.
