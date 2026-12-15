@@ -16,6 +16,6 @@ Proyek **ToxiFlow**, aplikasi pencatat pemasukan dan pengeluaran yang bekerja se
 
 Proyek **DocScan Toxi** berada di folder [`DocScanToxi/`](DocScanToxi/). Aplikasi ini memindai atau mengimpor dokumen, menyimpannya sebagai PDF/JPG, serta mengekstrak teks. Panduan instalasi, penggunaan, persyaratan, dan pembuatan APK tersedia di [DocScanToxi/README.md](DocScanToxi/README.md).
 
-Proyek **NovelTranslate** berada di folder [`NovelTranslate/`](NovelTranslate/). Aplikasi Android ini menerjemahkan bab novel melalui Google Gemini online, menerima teks lewat Bagikan/tempel manual, dan membaca screenshot dengan OCR on-device, lalu menyalin, membagikan, atau menyimpan hasil sebagai TXT. Persyaratan dan cara membuat APK tersedia di [NovelTranslate/README.md](NovelTranslate/README.md).
+Proyek **NovelTranslate** berada di folder [`NovelTranslate/`](NovelTranslate/). Aplikasi Android ini menerjemahkan bab novel melalui Google Gemini online, menerima teks dari Bagikan/tempel/TXT, mencoba mengambil isi halaman dari tautan HTTPS, dan membaca screenshot dengan OCR on-device, lalu menyalin, membagikan, atau menyimpan hasil sebagai TXT. Persyaratan dan cara membuat APK tersedia di [NovelTranslate/README.md](NovelTranslate/README.md).
 
 File `splash_screen.py` dan `splash_logo.png` tetap dipertahankan untuk aplikasi desktop lama. CandleLab adalah proyek desktop baru yang terpisah dan tidak mengubah splash tersebut. Splash screen Android menggunakan logo yang sama dan menyesuaikan nama serta versi untuk DocScan Toxi.
