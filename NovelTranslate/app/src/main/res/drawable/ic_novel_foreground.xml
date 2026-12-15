@@ -1,0 +1,21 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <group android:scaleX="0.82" android:scaleY="0.82" android:pivotX="54" android:pivotY="54">
+    <!-- Open pages -->
+    <path android:fillColor="#F8F6EB" android:pathData="M19,31 C29,26 41,28 52,35 L52,79 C41,72 29,72 19,79 Z" />
+    <path android:fillColor="#EAF0D9" android:pathData="M56,35 C67,28 79,26 89,31 L89,79 C79,72 67,72 56,79 Z" />
+    <!-- Page edges -->
+    <path android:fillColor="#CAD8B4" android:pathData="M19,78 C30,73 41,74 52,81 L52,85 C41,78 30,78 19,83 Z" />
+    <path android:fillColor="#B8CCA0" android:pathData="M56,81 C67,74 78,73 89,78 L89,83 C78,78 67,78 56,85 Z" />
+    <!-- Quiet text lines -->
+    <path android:fillColor="#829785" android:pathData="M27,41h17c1.1,0 2,0.9 2,2s-0.9,2 -2,2h-17c-1.1,0 -2,-0.9 -2,-2s0.9,-2 2,-2zM27,50h17c1.1,0 2,0.9 2,2s-0.9,2 -2,2h-17c-1.1,0 -2,-0.9 -2,-2s0.9,-2 2,-2zM27,59h13c1.1,0 2,0.9 2,2s-0.9,2 -2,2h-13c-1.1,0 -2,-0.9 -2,-2s0.9,-2 2,-2zM62,43c0,-1.1 0.9,-2 2,-2h17c1.1,0 2,0.9 2,2s-0.9,2 -2,2h-17c-1.1,0 -2,-0.9 -2,-2zM62,52c0,-1.1 0.9,-2 2,-2h17c1.1,0 2,0.9 2,2s-0.9,2 -2,2h-17c-1.1,0 -2,-0.9 -2,-2zM62,61c0,-1.1 0.9,-2 2,-2h13c1.1,0 2,0.9 2,2s-0.9,2 -2,2h-13c-1.1,0 -2,-0.9 -2,-2z" />
+    <!-- Center fold and cover -->
+    <path android:fillColor="#285746" android:pathData="M51,35h5v48h-5z" />
+    <path android:fillColor="#DCEB9B" android:pathData="M16,78 C28,73 41,75 53,83 L53,89 C40,81 28,80 16,85 ZM55,83 C67,75 80,73 92,78 L92,85 C80,80 68,81 55,89 Z" />
+    <!-- Translation sparkle -->
+    <path android:fillColor="#DCEB9B" android:pathData="M79,14 C80.5,19 82,20.5 87,22 C82,23.5 80.5,25 79,30 C77.5,25 76,23.5 71,22 C76,20.5 77.5,19 79,14 Z" />
+    </group>
+</vector>

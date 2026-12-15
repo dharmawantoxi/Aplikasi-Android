@@ -13,6 +13,7 @@ import android.text.TextWatcher
 import android.view.Gravity
 import android.view.View
 import android.widget.EditText
+import android.widget.ImageView
 import android.widget.LinearLayout
 import android.widget.ScrollView
 import android.widget.TextView
@@ -167,13 +168,12 @@ class MainActivity : AppCompatActivity() {
         setContentView(root)
 
         val header = LinearLayout(this).apply { gravity = Gravity.CENTER_VERTICAL }
-        val logo = TextView(this).apply {
-            text = "N"
-            gravity = Gravity.CENTER
-            textSize = 21f
-            typeface = Typeface.create("serif", Typeface.BOLD)
-            setTextColor(color(LIME))
+        val logo = ImageView(this).apply {
+            setImageResource(R.mipmap.ic_launcher)
+            scaleType = ImageView.ScaleType.CENTER_CROP
             background = rounded(PINE, 15)
+            clipToOutline = true
+            contentDescription = "Ikon NovelTranslate"
         }
         header.addView(logo, LinearLayout.LayoutParams(dp(46), dp(46)))
         val brand = column().apply { setPadding(dp(11), 0, 0, 0) }
