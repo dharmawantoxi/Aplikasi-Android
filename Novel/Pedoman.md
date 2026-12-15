@@ -61,3 +61,7 @@ Saat tokoh penting pertama kali hadir, beri pembaca gambaran tentang sosoknya, p
 Gunakan latar, benda, kebiasaan, sapaan dan cara berpikir yang sesuai dengan dunia persilatan Tiongkok kuno fiktif. Hindari teknologi, istilah pekerjaan, tata cara birokrasi dan lelucon khas zaman modern. Gunakan bahasa Indonesia sederhana tanpa memaksakan kata kuno. Tunjukkan waktu lewat tanda alam, pergantian ronda, dupa atau bunyi kentungan bila sesuai.
 
 Pangkas cerita sampingan, candaan, tanya jawab dan penjelasan yang mengulang informasi. Pertahankan adegan tenang bila memperjelas pilihan, hubungan atau risiko. Jangan memanjangkan percakapan demi jumlah kata. Periksa kembali rujukan dan urutan kejadian setelah memangkas adegan.
+
+## Saat memperkenalkan hal baru
+
+Jangan menganggap pembaca sudah tahu aturan dunia persilatan. Saat latihan, benda, kemampuan atau kebiasaan baru pertama kali muncul, jelaskan lewat adegan apa tujuannya, mengapa cara itu dipilih, siapa melakukan apa, dan bagaimana pembaca bisa mengenali keberhasilan atau kegagalannya. Hubungkan dengan masalah yang sudah dialami tokoh. Tunjukkan contoh sebelum memperkenalkan variasi. Rahasia asal-usul boleh disimpan, tetapi tindakan yang sedang dibaca harus bisa dibayangkan tanpa menebak.

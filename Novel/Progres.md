@@ -1,6 +1,6 @@
 # Progres — Takhta di Atas Tulang Belulang
 
-**2/3.000 bab. [Bab 1](001.md) 6.199 kata; [Bab 2 — Separuh Jeruk](002.md) 5.128 kata; total 11.327 menurut wc -w. Berikutnya 003.md.**
+**2/3.000 bab. [Bab 1](001.md) 6.199 kata; [Bab 2 — Separuh Jeruk](002.md) 5.358 kata; total 11.557 menurut wc -w. Berikutnya 003.md.**
 
 ## Titik sambung — akhir hari kedua
 
@@ -9,7 +9,7 @@ Petang di beranda rumah panggung keluarga Shen, Puncak Cermin. Lin Tian (13) mem
 ## Bab 2
 
 - Tetes pertama kembali sejengkal, 71 kegagalan. Lengan kiri terlambat merasa panas sejak sebelum ujian. Su Lan (Nyonya Shen, penglihatan terganggu, pernah mengalami masalah serupa di kaki) melarang latihan qi kiri setidaknya dua bulan. Kanan dibalut dan diberi benang merah penanda bengkak, masih longgar sesudah satu uji tambahan atas izin Su. Jika tetap longgar esok boleh latihan ringan setengah dupa. Tao Ning tiba untuk belajar pemeriksaan; pastikan pelajaran terlaksana. Wen membayar dengan dua keranjang akar teratai, keranjang kedua sempat terbalik.
-- Shen Jue kesulitan membatasi tenaga, tinggal di kamar Tian pada musim dingin saat murid Seribu Jalan bertugas di desa. Kakaknya pernah mengalahkannya saat kecil. Ayah meminta Jue mengalah untuk melindungi makam gurunya, kabarnya lima kepala puncak mendukung. Tian jujur mau menerima demi keluarga, Jue menolak dan menawarkan latihan. Hanya mereka tahu percakapan. Dalam latihan sutra Tian belajar mengatur waktu lewat gerak bahu Jue.
+- Shen Jue kesulitan membatasi tenaga, tinggal di kamar Tian pada musim dingin saat murid Seribu Jalan bertugas di desa. Kakaknya pernah mengalahkannya saat kecil. Ayah meminta Jue mengalah untuk melindungi makam gurunya, kabarnya lima kepala puncak mendukung. Tian jujur mau menerima demi keluarga, Jue menolak dan menawarkan latihan. Hanya mereka tahu percakapan. Benang sutra: Jue belajar membatasi tenaga agar benang tidak putus. Tian menggunakan gerak bahu Jue untuk bersiap dan sentakan di jari sebagai tanda untuk membalas. Dua balasan berturut-turut terasa oleh Jue, belum teruji tanpa petunjuk visual.
 - Fan memberi kayu 30 ranjang bekas untuk tiang berjamur, ditukar bantuan mengosongkan jembatan (cek pelaksanaan). Kantong 20 perak Fan hilang, ditemukan di asrama. Tersangka mengaku disuruh pengurus Cermin membuka jalan bagi Tian; belum terbukti siapa dalang. Wen kini tahu kesaksian nomor 31. Ikan barat asli bersungut patah buatan guru Wen dan Pei ditemukan terkubur; kemungkinan ditukar ketika rantai diperbaiki setelah Tian melihat aslinya. Pengganti berongga memudahkan lulus, risiko larangan ikut 3 tahun jika dianggap curang.
 - Ikan asli berbunyi di beranda saat tetes rambut Wen menyentuh punggung tangan kanan Tian sebelum Jue mengirim qi. Kehangatan menetap di bawah pusar untuk pertama kali setelah pantulan. Belum tahu sumber, durasi, cara mengulang atau apakah cukup membunyikan seluruh lonceng. Bukan penguasaan instan. Pei, Pei An, Wen, Su, Ning dan Jue hadir.
 
