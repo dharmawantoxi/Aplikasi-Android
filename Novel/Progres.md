@@ -1,6 +1,6 @@
 # Progres — Takhta di Atas Tulang Belulang
 
-**2/3.000 bab. [Bab 1](001.md) 6.199 kata; [Bab 2 — Separuh Jeruk](002.md) 5.491 kata; total 11.690 menurut wc -w. Berikutnya 003.md.**
+**2/3.000 bab. [Bab 1](001.md) 6.199 kata; [Bab 2 — Separuh Jeruk](002.md) 5.490 kata; total 11.689 menurut wc -w. Berikutnya 003.md.**
 
 ## Titik sambung — akhir hari kedua
 
