@@ -428,39 +428,134 @@ class MainActivity : AppCompatActivity() {
     }
 
     private fun configureGemini() {
-        val form = column().apply { setPadding(dp(4), dp(2), dp(4), 0) }
-        form.addView(label(
-            "Terjemahan memakai Google Gemini untuk membuat prosa yang lebih alami. Teks bab dan pilihan bahasa akan dikirim ke layanan Google saat diterjemahkan. Kuota atau biaya dapat berlaku.",
-            13f, INK
-        ).apply { setLineSpacing(dp(3).toFloat(), 1f) })
+        val form = column().apply { setPadding(dp(20), dp(18), dp(20), dp(8)) }
+
+        val hero = column().apply {
+            background = gradient(INK, PINE, 20)
+            setPadding(dp(17), dp(16), dp(17), dp(16))
+        }
+        val heroTop = LinearLayout(this).apply { gravity = Gravity.CENTER_VERTICAL }
+        heroTop.addView(label("AI", 12f, INK, true).apply {
+            gravity = Gravity.CENTER
+            background = rounded(LIME, 13)
+        }, LinearLayout.LayoutParams(dp(38), dp(38)))
+        val heroLabels = column().apply { setPadding(dp(11), 0, 0, 0) }
+        heroLabels.addView(label("NOVELTRANSLATE  /  GEMINI", 9f, color(LIME), true).apply {
+            letterSpacing = .08f
+        })
+        heroLabels.addView(label("Hubungkan penerjemah AI", 17f, Color.WHITE, true).apply {
+            setPadding(0, dp(3), 0, 0)
+        })
+        heroTop.addView(heroLabels, LinearLayout.LayoutParams(0, -2, 1f))
+        hero.addView(heroTop)
+        hero.addView(label(
+            "Masukkan API key Gemini untuk mulai menerjemahkan bab novel.",
+            12f, 0xFFE1EAE3.toInt()
+        ).apply {
+            setLineSpacing(dp(2).toFloat(), 1f)
+            setPadding(0, dp(12), 0, 0)
+        })
+        form.addView(hero)
+
+        form.addView(label("API KEY GEMINI", 10f, MUTED, true).apply {
+            letterSpacing = .08f
+            setPadding(0, dp(20), 0, dp(8))
+        })
         val keyInput = EditText(this).apply {
-            hint = if (geminiApiKey == null) "Tempel API key Gemini" else "API key tersimpan; isi untuk menggantinya"
+            hint = if (geminiApiKey == null) "Tempel API key di sini" else "Key sudah tersimpan · isi untuk mengganti"
             inputType = android.text.InputType.TYPE_CLASS_TEXT or android.text.InputType.TYPE_TEXT_VARIATION_PASSWORD
+            imeOptions = android.view.inputmethod.EditorInfo.IME_ACTION_DONE
             setSingleLine(true)
             textSize = 14f
-            setPadding(dp(14), 0, dp(14), 0)
-            background = rounded(Color.WHITE, 14, LINE)
+            setTextColor(color(INK))
+            setHintTextColor(color(MUTED))
+            typeface = Typeface.create("sans-serif", Typeface.NORMAL)
+            setPadding(dp(13), 0, dp(5), 0)
+            background = null
         }
-        form.addView(keyInput, LinearLayout.LayoutParams(-1, dp(50)).apply { topMargin = dp(14) })
-        val getKey = label("Buat/kelola API key di Google AI Studio", 13f, PINE, true).apply {
-            setPadding(0, dp(14), 0, dp(2))
+        val keyEntry = LinearLayout(this).apply {
+            gravity = Gravity.CENTER_VERTICAL
+            background = rounded(Color.WHITE, 14, LINE)
+            setPadding(dp(4), dp(3), dp(9), dp(3))
+        }
+        keyEntry.addView(keyInput, LinearLayout.LayoutParams(0, dp(48), 1f))
+        val reveal = TextView(this).apply {
+            text = "Lihat"
+            textSize = 11f
+            typeface = Typeface.create("sans-serif-medium", Typeface.NORMAL)
+            setTextColor(color(PINE))
+            gravity = Gravity.CENTER
             isClickable = true
             isFocusable = true
+            setPadding(dp(10), dp(9), dp(8), dp(9))
+            contentDescription = "Tampilkan API key"
+        }
+        reveal.setOnClickListener {
+            val visible = keyInput.inputType == (android.text.InputType.TYPE_CLASS_TEXT or android.text.InputType.TYPE_TEXT_VARIATION_VISIBLE_PASSWORD)
+            val cursor = keyInput.selectionStart.coerceAtLeast(0)
+            keyInput.inputType = if (visible) {
+                android.text.InputType.TYPE_CLASS_TEXT or android.text.InputType.TYPE_TEXT_VARIATION_PASSWORD
+            } else {
+                android.text.InputType.TYPE_CLASS_TEXT or android.text.InputType.TYPE_TEXT_VARIATION_VISIBLE_PASSWORD
+            }
+            keyInput.typeface = Typeface.create("sans-serif", Typeface.NORMAL)
+            keyInput.setSelection(cursor.coerceAtMost(keyInput.length()))
+            reveal.text = if (visible) "Lihat" else "Sembunyi"
+            reveal.contentDescription = if (visible) "Tampilkan API key" else "Sembunyikan API key"
+        }
+        keyEntry.addView(reveal, LinearLayout.LayoutParams(-2, -2))
+        form.addView(keyEntry)
+
+        if (geminiApiKey != null) {
+            form.addView(label("✓  KEY TERSIMPAN DI PERANGKAT", 10f, PINE, true).apply {
+                setPadding(dp(2), dp(8), 0, 0)
+            })
+        }
+
+        val secureNote = LinearLayout(this).apply {
+            gravity = Gravity.CENTER_VERTICAL
+            background = rounded(MINT, 15)
+            setPadding(dp(12), dp(11), dp(12), dp(11))
+        }
+        secureNote.addView(label("✓", 12f, Color.WHITE, true).apply {
+            gravity = Gravity.CENTER
+            background = rounded(PINE, 12)
+        }, LinearLayout.LayoutParams(dp(24), dp(24)))
+        secureNote.addView(label(
+            "Key dienkripsi di perangkat. Saat menerjemahkan, teks bab dan pilihan bahasa dikirim ke Google; kuota atau biaya dapat berlaku.",
+            11f, INK
+        ).apply { setLineSpacing(dp(2).toFloat(), 1f) }, LinearLayout.LayoutParams(0, -2, 1f))
+        form.addView(secureNote, LinearLayout.LayoutParams(-1, -2).apply { topMargin = dp(16) })
+
+        val getKey = button("Buka Google AI Studio", outlined = true).apply {
+            textSize = 13f
+            minHeight = dp(44)
             setOnClickListener {
                 runCatching { startActivity(Intent(Intent.ACTION_VIEW, Uri.parse("https://aistudio.google.com/app/apikey"))) }
                     .onFailure { toast("Browser tidak tersedia untuk membuka Google AI Studio.") }
             }
         }
-        form.addView(getKey)
+        form.addView(getKey, LinearLayout.LayoutParams(-1, dp(46)).apply { topMargin = dp(12) })
 
+        val scroll = ScrollView(this).apply {
+            isFillViewport = false
+            isVerticalScrollBarEnabled = false
+            addView(form, ScrollView.LayoutParams(-1, -2))
+        }
         val builder = AlertDialog.Builder(this)
-            .setTitle("Atur terjemahan AI online")
-            .setView(form)
-            .setPositiveButton("Simpan API key", null)
+            .setView(scroll, dp(20), 0, dp(20), dp(4))
+            .setPositiveButton("Simpan key", null)
             .setNegativeButton("Batal", null)
         if (geminiApiKey != null) builder.setNeutralButton("Hapus key", null)
         val dialog = builder.create()
         dialog.setOnShowListener {
+            dialog.window?.setBackgroundDrawable(rounded(Color.WHITE, 24))
+            dialog.getButton(AlertDialog.BUTTON_POSITIVE).apply {
+                setTextColor(color(PINE))
+                typeface = Typeface.create("sans-serif-medium", Typeface.NORMAL)
+            }
+            dialog.getButton(AlertDialog.BUTTON_NEGATIVE).setTextColor(color(MUTED))
+            if (geminiApiKey != null) dialog.getButton(AlertDialog.BUTTON_NEUTRAL).setTextColor(0xFF9C463F.toInt())
             dialog.getButton(AlertDialog.BUTTON_POSITIVE).setOnClickListener {
                 val newKey = keyInput.text?.toString()?.trim().orEmpty()
                 if (newKey.isBlank()) {
