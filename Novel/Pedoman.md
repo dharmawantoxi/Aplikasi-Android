@@ -55,3 +55,9 @@ Utamakan bahasa Indonesia sehari-hari yang mudah dipahami saat pertama dibaca. P
 ## Pengenalan tokoh
 
 Saat tokoh penting pertama kali hadir, beri pembaca gambaran tentang sosoknya, perannya dalam cerita, dan hubungannya dengan tokoh yang sedang diikuti. Pilih satu atau dua ciri yang mudah dibayangkan. Tunjukkan sifatnya lewat tindakan, kebiasaan, cara bicara, atau kenangan singkat yang berkaitan dengan adegan. Jangan hanya menyebut nama atau menghentikan adegan untuk membacakan riwayat hidupnya. Untuk tokoh yang lama tidak muncul, ingatkan pembaca lewat ciri atau hubungan yang sudah dikenal. Bedakan yang diketahui Lin Tian dari rahasia penulis.
+
+## Suasana dunia persilatan dan kepadatan adegan
+
+Gunakan latar, benda, kebiasaan, sapaan dan cara berpikir yang sesuai dengan dunia persilatan Tiongkok kuno fiktif. Hindari teknologi, istilah pekerjaan, tata cara birokrasi dan lelucon khas zaman modern. Gunakan bahasa Indonesia sederhana tanpa memaksakan kata kuno. Tunjukkan waktu lewat tanda alam, pergantian ronda, dupa atau bunyi kentungan bila sesuai.
+
+Pangkas cerita sampingan, candaan, tanya jawab dan penjelasan yang mengulang informasi. Pertahankan adegan tenang bila memperjelas pilihan, hubungan atau risiko. Jangan memanjangkan percakapan demi jumlah kata. Periksa kembali rujukan dan urutan kejadian setelah memangkas adegan.

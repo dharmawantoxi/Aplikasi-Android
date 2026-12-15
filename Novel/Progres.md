@@ -1,10 +1,10 @@
 # Progres — Takhta di Atas Tulang Belulang
 
-**2/3.000 bab. [Bab 1](001.md) 6.638 kata; [Bab 2 — Separuh Jeruk](002.md) 6.042 kata; total 12.680 menurut wc -w. Berikutnya 003.md.**
+**2/3.000 bab. [Bab 1](001.md) 6.199 kata; [Bab 2 — Separuh Jeruk](002.md) 5.128 kata; total 11.327 menurut wc -w. Berikutnya 003.md.**
 
 ## Titik sambung — akhir hari kedua
 
-Petang di beranda rumah panggung keluarga Shen, Puncak Cermin. Lin Tian (13) meminta Tetua Pei memasang kembali ikan asli malam ini. Esok pagi (hari ketiga) pemeriksaan lonceng di depan delapan kepala puncak. Tian meminta uji ulang terbuka juga bagi peserta gagal sebagai saksi, belum ada jaminan dewan menyetujui. Tuntaskan soal kelulusannya. Hari kedua: 6 hari menuju laga melawan Jue, 89 menuju final. Jadwal latihan subuh dan sarapan buatan Jue perlu disesuaikan dengan pemeriksaan. Jangan lupakan pengkhianatan utama baru sesudah fase 50 bab.
+Petang di beranda rumah panggung keluarga Shen, Puncak Cermin. Lin Tian (13) meminta Tetua Pei memasang kembali ikan asli malam ini. Esok pagi (hari ketiga) pemeriksaan lonceng di depan delapan kepala puncak. Tian meminta uji ulang terbuka juga bagi peserta gagal sebagai saksi, belum ada jaminan dewan menyetujui. Tuntaskan soal kelulusannya. Hari kedua: 6 hari menuju laga melawan Jue, 89 menuju final. Jadwal latihan subuh bersama Jue perlu disesuaikan dengan pemeriksaan. Jangan lupakan pengkhianatan utama baru sesudah fase 50 bab.
 
 ## Bab 2
 
@@ -20,7 +20,7 @@ Sore hari pertama dekat jembatan, Guru Wen menyuruh Lin Tian mengembalikan tetes
 ## Bab 1
 
 - Lin Tian, 13 tahun, enam tahun di Puncak Seribu Jalan sejak sekitar tujuh tahun. Murid termuda dari 12 murid aktif. Guru Wen Shou (sosok ayah, kepala puncak) menghitung sendiri murid, membuat mi dan menjanjikan rumah bersama di danau jika gagal. Puncak asal dalam delapan puncak Sekte Pedang Awan Biru. Kakak tertua meninggal dua tahun lalu. Tao Ning, 17, mengurus keuangan dan pengobatan, gagal seleksi tiga hari lalu; membantu adiknya walau khawatir.
-- Seorang penaksir Balai Perbendaharaan hendak membeli asrama untuk Puncak Cermin. Lin Tian sengaja merobohkan beranda, nilai turun 800 perak; ia harus memperbaikinya. Pengukuran dan akses Cermin dihentikan selama ia bertahan. Peserta 31 mengaku ditawari 20 perak agar gagal; belum terverifikasi, belum disampaikan kepada guru. Motif dan perebutan warisan jangan dianggap sudah terungkap.
+- Seorang penaksir Balai Perbendaharaan hendak membeli asrama untuk Puncak Cermin. Penyangga beranda lapuk dan ambruk; Tian menarik pelayan Fan menjauh. Pengukuran dan akses Cermin dihentikan selama ia bertahan. Peserta 31 mengaku ditawari 20 perak agar gagal; belum terverifikasi, belum disampaikan kepada guru. Motif dan perebutan warisan jangan dianggap sudah terungkap.
 - Tetua Pei, kepala Balai Disiplin dan kakak seperguruan Wen, membacakan keputusan. Putranya Pei An berbagi pengalaman gagal. Hari terakhir pendaftaran: Lin Tian mengambil tempat ke-64 kelompok usia 13–15. Satu-satunya wakil puncak. Ia hanya mampu setengah putaran kincir dan gagal menahan teh di udara. Pengetahuan tentang formasi penghangat, nadi dan tungku membantu membunyikan lonceng lama puncaknya lewat pelat kesembilan, perbedaan suhu dan pengembalian getaran di sela denyut. Belum ada terobosan atau warisan terbangun.
 - Shen Jue, putra ketua, juara dua tahun terakhir, pernah menerima separuh jeruk dari Tian. Belajar pada Wen tiap musim dingin selama tiga tahun. Belum tentu musuh pribadi. Mengapa latihan berbeda dan bagaimana mempertemukan kedua cara belajar? Hormati rahasia di Pedoman.md; pengkhianatan besar setelah fase 50 bab awal.
 
