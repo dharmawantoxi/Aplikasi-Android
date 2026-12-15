@@ -22,4 +22,28 @@ Pertahankan sebab akibat, biaya kemenangan, musuh cerdas, karakter sampingan ber
 
 ## Arah reboot (menggantikan gaya dua bab lama)
 
-Referensi rasa baca: Nano Machine. Gunakan tempo sangat tinggi, persaingan status, kejutan dan konsekuensi fisik; dunia, alur dan kemampuan tetap orisinal. Lin Tian aktif mengambil risiko dan perlahan menjadi sosok yang ditakuti. Setiap bab harus mengubah keadaan, membayar konflik sebelumnya dan membuka tekanan baru. Humor singkat saja. Jangan menghidupkan kembali alur surat kematian dan sepatu. Dua bab lama dibatalkan; tulis ulang satu per giliran.
+Kembangkan cerita dari pilihan Lin Tian, aturan dunia dan konflik yang kita ciptakan sendiri, tanpa menjadikan karya lain sebagai acuan. Jaga intensitas melalui taruhan yang jelas: pembaca perlu memahami tujuan Lin Tian, hambatan dan akibat pilihannya sebelum misteri berikutnya muncul. Lin Tian aktif mengambil risiko dan perlahan menjadi sosok yang ditakuti. Setiap bab harus mengubah keadaan, membayar konflik sebelumnya dan membuka tekanan baru. Humor singkat saja. Jangan menghidupkan kembali alur surat kematian dan sepatu. Dua bab lama dibatalkan; tulis ulang satu per giliran.
+
+## Masa kecil dan usia Lin Tian — keputusan penulis
+
+Lin Tian dibesarkan oleh Sekte Pedang Awan Biru sejak kecil. Ia menganggap sekte sebagai rumah dan gurunya sebagai sosok ayah. Tunjukkan kedekatan ini melalui pengalaman bersama agar pengkhianatan kelak terasa sebagai kehilangan keluarga. Gurunya sungguh menyayangi Lin Tian seperti anak sendiri. Setelah fase awal 50 bab, sang guru TERPAKSA mengkhianati Lin Tian. Ia ingin menyelamatkan muridnya, tetapi penolakannya akan membahayakan nyawa banyak orang di sekte. Tunjukkan upayanya mencari jalan lain dan mengapa upaya itu gagal. Ia tidak rela mengorbankan Lin Tian demi kepentingan sekte, jabatan, atau ambisi pribadi. Bedakan motif para perancang konspirasi dari keterpaksaan sang guru. Kasih sayangnya selama ini tulus, bukan sandiwara. Gurunya memimpin salah satu puncak Sekte Pedang Awan Biru. Setiap puncak memiliki pemimpin, murid, wilayah, sumber daya dan tradisi bela diri sendiri. Lin Tian dibesarkan di puncak gurunya bersama saudara seperguruan. Nama puncak dan nama guru belum ditentukan.
+
+Usia 13 tahun hanya berlaku pada awal cerita. Lin Tian bertambah usia mengikuti waktu yang ia jalani, bukan jumlah bab. Catat waktu yang berlalu dan usia terkini di Progres.md, termasuk setelah lompatan waktu, latihan panjang atau perjalanan antardimensi. Sesuaikan fisik, cara berpikir dan hubungan dengan pengalaman serta tahap hidupnya. Jangan menetapkan ulang usianya menjadi 13 pada awal volume baru.
+
+## Puncak Lin Tian — keputusan penulis (C + E)
+
+Dahulu puncak ini berjaya karena para pendahulunya mampu menghubungkan seni bela diri dengan pengobatan, alkimia, formasi, sejarah dan filsafat. Tragedi puluhan tahun silam merenggut sebagian besar ahli senior dan memutus pewarisan ilmu. Generasi berikutnya masih belajar banyak bidang, tetapi banyak yang gagal menyatukannya atau mendalami satu bidang. Puncak lain yang mengutamakan spesialisasi menganggap ajarannya menyimpang. Lin Tian tumbuh di tengah perdebatan itu. Ia kelak harus menemukan jalannya sendiri, bukan sekadar menghafal warisan. Penyebab tragedi belum ditetapkan.
+
+## Uji daya tarik tiap bab
+
+Beri Lin Tian satu tujuan konkret dan alasan mendesak. Perlihatkan aturan dunia lewat pilihan yang ia buat. Sebelum penutup, bayar setidaknya satu janji cerita dengan hasil nyata yang mengubah keadaan. Uji tiap adegan: jika dihapus tanpa mengubah keputusan, hubungan, pengetahuan atau risiko, pangkas. Variasikan ketegangan dengan penemuan, kehangatan atau konflik nilai. Jangan mengulang informasi demi panjang bab, menumpuk teka-teki atau selalu memutus adegan sebelum jawabannya. Biarkan akibat keputusan hari ini memancing pembaca mengikuti bab berikutnya.
+
+## Rahasia penulis — sebab dan akibat pengkhianatan (E; C → F)
+
+Setelah 50 bab awal, kekuatan luar yang memburu garis darah Lin Tian menuntut agar ia diserahkan hidup-hidup, atau seluruh sekte akan dimusnahkan. Para tetua yang bersekongkol menahan saudara seperguruannya agar sang guru tak membawa Lin Tian kabur. Ia mencoba meminta perlindungan dewan dan menawarkan diri sebagai ganti. Dewan menolak melawan, pemburu hanya menginginkan darah Lin Tian.
+
+Guru berpura-pura tunduk. Ia sendiri menuduh Lin Tian mencuri kitab terlarang dan menghancurkan fondasi kultivasinya di depan para murid. Sebagai pelaksana hukuman, ia berhak mengawal terhukum ke tempat penahanan. Dalam perjalanan ia membuka jalan bagi Lin Tian untuk lolos sebelum serah terima, lalu kembali untuk mencegah pembalasan terhadap para sandera. Nama baik dan hasil latihan bertahun-tahun benar-benar hilang. Lin Tian mengira ia lolos berkat usahanya sendiri; ia tidak tahu siapa yang memberinya peluang.
+
+Para tetua mengumumkan bahwa guru telah mengasingkan diri untuk menebus kelalaian. Sebenarnya ia ditawan untuk memancing Lin Tian kembali jika jejaknya ditemukan. Bertahun-tahun kemudian ia dipaksa mewakili sekte menghadapi mantan muridnya. Lin Tian harus memutuskan nasib sang guru sebelum mengetahui seluruh kebenaran. Jangan pastikan pemaafan atau hasil pertemuan sekarang.
+
+Tanam sejak awal kebiasaan guru memeriksa sendiri keselamatan setiap murid dan aturan bahwa pelaksana hukuman wajib mengawal terhukum. Saat pengkhianatan, tetap dalam sudut pandang Lin Tian. Kelak ungkap penahanan, ancaman dan bantuan guru secara terpisah melalui bukti dan saksi. Kasih sayang menjelaskan pilihan guru tanpa menghapus luka Lin Tian.
