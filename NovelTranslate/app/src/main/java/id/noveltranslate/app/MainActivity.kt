@@ -20,6 +20,10 @@ import android.widget.Toast
 import androidx.activity.result.contract.ActivityResultContracts
 import androidx.appcompat.app.AlertDialog
 import androidx.appcompat.app.AppCompatActivity
+import androidx.core.view.ViewCompat
+import androidx.core.view.WindowCompat
+import androidx.core.view.WindowInsetsCompat
+import androidx.core.view.WindowInsetsControllerCompat
 import androidx.lifecycle.lifecycleScope
 import com.google.android.material.button.MaterialButton
 import com.google.android.material.progressindicator.LinearProgressIndicator
@@ -88,9 +92,13 @@ class MainActivity : AppCompatActivity() {
 
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
-        window.statusBarColor = color(PAPER)
-        window.navigationBarColor = color(PAPER)
-        window.decorView.systemUiVisibility = View.SYSTEM_UI_FLAG_LIGHT_STATUS_BAR
+        WindowCompat.setDecorFitsSystemWindows(window, false)
+        window.statusBarColor = Color.TRANSPARENT
+        window.navigationBarColor = Color.TRANSPARENT
+        WindowInsetsControllerCompat(window, window.decorView).apply {
+            isAppearanceLightStatusBars = true
+            isAppearanceLightNavigationBars = true
+        }
         geminiApiKey = ApiKeyVault.load(this)
         buildScreen()
         handleIncomingText(intent)
@@ -140,6 +148,12 @@ class MainActivity : AppCompatActivity() {
         val root = LinearLayout(this).apply {
             orientation = LinearLayout.VERTICAL
             setBackgroundColor(color(PAPER))
+            clipToPadding = false
+        }
+        ViewCompat.setOnApplyWindowInsetsListener(root) { view, insets ->
+            val safeArea = insets.getInsets(WindowInsetsCompat.Type.systemBars() or WindowInsetsCompat.Type.displayCutout())
+            view.setPadding(safeArea.left, safeArea.top, safeArea.right, safeArea.bottom)
+            insets
         }
         val scroll = ScrollView(this).apply {
             isFillViewport = true
@@ -178,22 +192,34 @@ class MainActivity : AppCompatActivity() {
         content.addView(header)
 
         val hero = column().apply {
-            background = rounded(INK, 24)
-            setPadding(dp(20), dp(19), dp(20), dp(19))
+            background = gradient(INK, PINE, 26)
+            setPadding(dp(22), dp(21), dp(22), dp(20))
         }
-        hero.addView(label("BACA CERITA DARI SELURUH DUNIA", 10f, color(LIME), true).apply { letterSpacing = .07f })
-        hero.addView(label("Satu bab.\nBahasa baru.", 29f, Color.WHITE, true).apply {
-            typeface = Typeface.create("serif", Typeface.BOLD)
-            setLineSpacing(dp(1).toFloat(), 1f)
-            setPadding(0, dp(7), 0, dp(5))
+        val heroEyebrow = LinearLayout(this).apply { gravity = Gravity.CENTER_VERTICAL }
+        heroEyebrow.addView(label("NOVELTRANSLATE  /  AI READER", 9f, color(LIME), true).apply {
+            letterSpacing = .1f
+        }, LinearLayout.LayoutParams(0, -2, 1f))
+        heroEyebrow.addView(label("12 BAHASA", 9f, INK, true).apply {
+            background = rounded(LIME, 20)
+            setPadding(dp(9), dp(6), dp(9), dp(6))
         })
-        hero.addView(label("Pilih Bagikan di aplikasi novel, atau tempel teks bab di sini.", 13f, 0xFFD8E4DB.toInt()).apply {
+        hero.addView(heroEyebrow)
+        hero.addView(label("Cerita mengalir.\nNuansa tetap terasa.", 27f, Color.WHITE, true).apply {
+            typeface = Typeface.create("serif", Typeface.BOLD)
+            setLineSpacing(dp(2).toFloat(), 1f)
+            setPadding(0, dp(12), 0, dp(7))
+        })
+        hero.addView(label("Terjemahkan bab novel dengan gaya yang lebih alami, tanpa kehilangan suara tokohnya.", 13f, 0xFFE1EAE3.toInt()).apply {
             setLineSpacing(dp(3).toFloat(), 1f)
         })
-        content.addView(hero, margin(top = 18, bottom = 19))
+        val heroFooter = LinearLayout(this).apply { gravity = Gravity.CENTER_VERTICAL }
+        heroFooter.addView(label("✦  TERJEMAHAN SASTRA", 9f, 0xFFDDEB9A.toInt(), true))
+        heroFooter.addView(label("   •   OCR SCREENSHOT", 9f, 0xFFB7C9BD.toInt(), true))
+        hero.addView(heroFooter, LinearLayout.LayoutParams(-1, -2).apply { topMargin = dp(16) })
+        content.addView(hero, margin(top = 17, bottom = 22))
 
         val chapterRow = LinearLayout(this).apply { gravity = Gravity.CENTER_VERTICAL }
-        chapterRow.addView(label("NASKAH", 11f, INK, true), LinearLayout.LayoutParams(0, -2, 1f))
+        chapterRow.addView(label("01   NASKAH BAB", 12f, INK, true), LinearLayout.LayoutParams(0, -2, 1f))
         importButton = button("Buka file TXT", outlined = true).apply {
             textSize = 12f
             minHeight = dp(40)
@@ -220,27 +246,32 @@ class MainActivity : AppCompatActivity() {
         content.addView(titleInput, LinearLayout.LayoutParams(-1, dp(50)).apply { topMargin = dp(9) })
 
         val languageCard = column().apply {
-            background = rounded(Color.WHITE, 18, LINE)
-            setPadding(dp(14), dp(13), dp(14), dp(13))
+            background = rounded(Color.WHITE, 20, LINE)
+            setPadding(dp(16), dp(15), dp(16), dp(15))
+            elevation = dp(1).toFloat()
         }
-        languageCard.addView(label("TERJEMAHKAN DARI  →  KE", 9f, MUTED, true).apply { letterSpacing = .07f })
+        languageCard.addView(label("ARAH TERJEMAHAN", 10f, MUTED, true).apply { letterSpacing = .08f })
         val langRow = LinearLayout(this).apply {
             gravity = Gravity.CENTER_VERTICAL
-            setPadding(0, dp(7), 0, 0)
+            setPadding(0, dp(9), 0, 0)
         }
         sourceButton = languageButton(sourceLanguage.name)
         targetButton = languageButton(targetLanguage.name)
         sourceButton.setOnClickListener { chooseLanguage(true) }
         targetButton.setOnClickListener { chooseLanguage(false) }
-        langRow.addView(sourceButton, LinearLayout.LayoutParams(0, dp(45), 1f))
+        val sourceLanguageColumn = column()
+        sourceLanguageColumn.addView(label("DARI", 9f, MUTED, true).apply { letterSpacing = .08f })
+        sourceLanguageColumn.addView(sourceButton, LinearLayout.LayoutParams(-1, dp(48)).apply { topMargin = dp(4) })
+        langRow.addView(sourceLanguageColumn, LinearLayout.LayoutParams(0, -2, 1f))
         val swap = TextView(this).apply {
             text = "⇄"
-            textSize = 22f
+            textSize = 21f
             gravity = Gravity.CENTER
             setTextColor(color(PINE))
             contentDescription = "Tukar bahasa"
             isClickable = true
             isFocusable = true
+            background = rounded(MINT, 14)
             setOnClickListener {
                 val previous = sourceLanguage
                 sourceLanguage = targetLanguage
@@ -248,28 +279,35 @@ class MainActivity : AppCompatActivity() {
                 updateLanguageButtons()
             }
         }
-        langRow.addView(swap, LinearLayout.LayoutParams(dp(45), dp(45)))
-        langRow.addView(targetButton, LinearLayout.LayoutParams(0, dp(45), 1f))
+        langRow.addView(swap, LinearLayout.LayoutParams(dp(38), dp(38)).apply { leftMargin = dp(8); rightMargin = dp(8) })
+        val targetLanguageColumn = column()
+        targetLanguageColumn.addView(label("KE", 9f, MUTED, true).apply { letterSpacing = .08f })
+        targetLanguageColumn.addView(targetButton, LinearLayout.LayoutParams(-1, dp(48)).apply { topMargin = dp(4) })
+        langRow.addView(targetLanguageColumn, LinearLayout.LayoutParams(0, -2, 1f))
         languageCard.addView(langRow)
         content.addView(languageCard, margin(top = 14, bottom = 14))
 
         val sourceCard = column().apply {
-            background = rounded(Color.WHITE, 18, LINE)
-            setPadding(dp(15), dp(13), dp(15), dp(12))
+            background = rounded(Color.WHITE, 20, LINE)
+            setPadding(dp(17), dp(15), dp(17), dp(14))
+            elevation = dp(1).toFloat()
         }
         val sourceHead = LinearLayout(this).apply { gravity = Gravity.CENTER_VERTICAL }
         sourceHead.addView(label("TEKS ASLI", 10f, PINE, true), LinearLayout.LayoutParams(0, -2, 1f))
-        countText = label("0 karakter", 10f, MUTED)
+        countText = label("0 karakter", 10f, MUTED, true).apply {
+            background = rounded(PAPER, 20)
+            setPadding(dp(9), dp(5), dp(9), dp(5))
+        }
         sourceHead.addView(countText)
         sourceCard.addView(sourceHead)
         sourceInput = EditText(this).apply {
-            hint = "Tempel teks bab, buka TXT, atau pilih OCR gambar untuk membaca screenshot…\n\nJika aplikasi novel tidak mendukung Bagikan, salin teksnya atau gunakan screenshot. Periksa hasil OCR sebelum menerjemahkan."
+            hint = "Tempel teks bab, masukkan tautan, atau impor screenshot untuk mulai membaca…"
             textSize = 15f
             setTextColor(color(INK))
             setHintTextColor(color(0xFF9AA69E.toInt()))
             gravity = Gravity.TOP or Gravity.START
-            minLines = 8
-            maxLines = 18
+            minLines = 6
+            maxLines = 14
             setPadding(0, dp(11), 0, dp(6))
             background = null
             setLineSpacing(dp(3).toFloat(), 1f)
@@ -311,16 +349,17 @@ class MainActivity : AppCompatActivity() {
         content.addView(statusText)
 
         val resultCard = column().apply {
-            background = rounded(0xFFF0F4EC.toInt(), 18)
-            setPadding(dp(16), dp(14), dp(16), dp(14))
+            background = rounded(MINT, 20)
+            setPadding(dp(18), dp(16), dp(18), dp(16))
+            elevation = dp(1).toFloat()
         }
         val resultHead = LinearLayout(this).apply { gravity = Gravity.CENTER_VERTICAL }
         val resultTitles = column()
-        resultTitles.addView(label("HASIL TERJEMAHAN", 10f, PINE, true).apply { letterSpacing = .06f })
+        resultTitles.addView(label("02   HASIL TERJEMAHAN", 10f, PINE, true).apply { letterSpacing = .06f })
         resultTitles.addView(label(targetLanguage.name, 12f, MUTED).apply { setPadding(0, dp(3), 0, 0) })
         resultHead.addView(resultTitles, LinearLayout.LayoutParams(0, -2, 1f))
         resultCard.addView(resultHead)
-        resultText = label("Hasil terjemahan akan muncul di sini. Kamu bisa menyalin atau menyimpan bab sebagai file TXT.", 15f, 0xFF839087.toInt()).apply {
+        resultText = label("Teks hasil akan muncul di sini setelah bab selesai diterjemahkan. Periksa nama tokoh, dialog, dan nuansa cerita sebelum menyimpannya.", 15f, MUTED).apply {
             setTextIsSelectable(true)
             setLineSpacing(dp(4).toFloat(), 1f)
             setPadding(0, dp(14), 0, dp(8))
@@ -328,21 +367,28 @@ class MainActivity : AppCompatActivity() {
         resultCard.addView(resultText)
         content.addView(resultCard, margin(top = 16))
 
-        outputActions = LinearLayout(this).apply { gravity = Gravity.CENTER_VERTICAL; visibility = View.GONE }
-        outputActions.addView(button("Salin", outlined = true).apply {
+        outputActions = LinearLayout(this).apply {
+            orientation = LinearLayout.VERTICAL
+            visibility = View.GONE
+        }
+        val resultActionRow = LinearLayout(this).apply { gravity = Gravity.CENTER_VERTICAL }
+        resultActionRow.addView(button("Salin", outlined = true).apply {
             setOnClickListener { copyResult() }
         }, LinearLayout.LayoutParams(0, dp(46), 1f))
-        outputActions.addView(button("Simpan TXT", outlined = true).apply {
+        resultActionRow.addView(button("Simpan TXT", outlined = true).apply {
+            textSize = 12f
             setOnClickListener { saveResult() }
         }, LinearLayout.LayoutParams(0, dp(46), 1f).apply { leftMargin = dp(8) })
-        outputActions.addView(button("Bagikan", outlined = true).apply {
+        resultActionRow.addView(button("Bagikan", outlined = true).apply {
             setOnClickListener { shareResult() }
         }, LinearLayout.LayoutParams(0, dp(46), 1f).apply { leftMargin = dp(8) })
-        applyToSourceButton = button("Ganti teks", outlined = true).apply {
+        outputActions.addView(resultActionRow)
+        applyToSourceButton = button("Kembalikan teks ke aplikasi novel", outlined = true).apply {
             visibility = View.GONE
+            textSize = 12f
             setOnClickListener { returnTranslationToSource() }
         }
-        outputActions.addView(applyToSourceButton, LinearLayout.LayoutParams(0, dp(46), 1f).apply { leftMargin = dp(8) })
+        outputActions.addView(applyToSourceButton, LinearLayout.LayoutParams(-1, dp(44)).apply { topMargin = dp(8) })
         content.addView(outputActions, margin(top = 10))
 
         val note = label("Privasi: teks bab dan pilihan bahasa dikirim ke Google Gemini melalui internet. API key disimpan terenkripsi di Android Keystore. Kuota atau biaya layanan dapat berlaku. Periksa kembali hasil AI sebelum diterbitkan.", 11f, MUTED).apply {
@@ -656,14 +702,16 @@ class MainActivity : AppCompatActivity() {
     private fun languageButton(textValue: String) = MaterialButton(this).apply {
         text = textValue
         isAllCaps = false
-        textSize = 12f
+        textSize = 11f
         insetTop = 0
         insetBottom = 0
+        insetLeft = 0
+        insetRight = 0
         cornerRadius = dp(13)
+        setPadding(dp(4), dp(2), dp(4), dp(2))
         setTextColor(color(PINE))
         backgroundTintList = android.content.res.ColorStateList.valueOf(color(MINT))
-        maxLines = 1
-        ellipsize = android.text.TextUtils.TruncateAt.END
+        maxLines = 2
     }
 
     private fun button(textValue: String, primary: Boolean = false, outlined: Boolean = false) = MaterialButton(this).apply {
@@ -695,6 +743,11 @@ class MainActivity : AppCompatActivity() {
         cornerRadius = dp(radiusDp).toFloat()
         if (stroke != null) setStroke(dp(1), color(stroke))
     }
+
+    private fun gradient(start: Int, end: Int, radiusDp: Int) =
+        GradientDrawable(GradientDrawable.Orientation.TL_BR, intArrayOf(color(start), color(end))).apply {
+            cornerRadius = dp(radiusDp).toFloat()
+        }
 
     private fun margin(top: Int = 0, bottom: Int = 0) = LinearLayout.LayoutParams(-1, -2).apply {
         if (top > 0) topMargin = dp(top)
