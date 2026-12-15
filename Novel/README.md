@@ -26,7 +26,7 @@ Simpan bab baru sebagai Markdown bernomor tiga digit minimum.
 ## Urutan acuan
 
 1. [Pedoman](Pedoman.md) — keputusan penulis. Ubah hanya atas arahan penulis.
-2. [Bab 1](001.md), [Bab 2](002.md) dan bab berikutnya — fakta yang sudah dialami pembaca. Jika bertentangan dengan keputusan baru, tandai untuk revisi; jangan diam-diam mengubah sejarah.
+2. [Bab 1 — Tiga Belas Detak](001.md) dan bab berikutnya — fakta yang sudah dialami pembaca. Jika bertentangan dengan keputusan baru, tandai untuk revisi; jangan diam-diam mengubah sejarah.
 3. [Progres](Progres.md) — posisi terakhir, tokoh, waktu, benda dan pertanyaan terbuka. Periksa terhadap naskah.
 4. [Rancangan](Rancangan.md) — bank ide dan kerangka 30 volume, **spoiler**, belum mengikat.
 
