@@ -19,7 +19,6 @@ import android.widget.LinearLayout
 import android.widget.ProgressBar
 import android.widget.ScrollView
 import android.widget.TextView
-import androidx.core.content.ContextCompat
 import androidx.core.view.ViewCompat
 import androidx.core.view.WindowCompat
 import androidx.core.view.WindowInsetsCompat
@@ -87,7 +86,7 @@ class SplashActivity : Activity() {
         val root = FrameLayout(this)
         val frame = GradientDrawable().apply {
             setColor(Color.BLACK)
-            setStroke(dp(2), color(PINE))
+            setStroke(dp(2), BLUE)
         }
         root.background = frame
         setupDarkWindow(root)
@@ -100,40 +99,28 @@ class SplashActivity : Activity() {
         val content = LinearLayout(this).apply {
             orientation = LinearLayout.VERTICAL
             gravity = Gravity.CENTER
-            setPadding(dp(28), dp(20), dp(28), dp(20))
+            setPadding(dp(24), dp(16), dp(24), dp(16))
         }
         scroll.addView(content, FrameLayout.LayoutParams(-1, -2))
         root.addView(scroll, FrameLayout.LayoutParams(-1, -1))
 
         val config = resources.configuration
-        val iconSize = minOf(210, config.screenWidthDp - 72, config.screenHeightDp - 280).coerceAtLeast(112)
+        val logoSize = minOf(300, maxOf(96, minOf(config.screenWidthDp - 48, config.screenHeightDp - 230)))
         val logo = ImageView(this).apply {
-            setImageResource(R.mipmap.ic_launcher)
+            setImageResource(R.drawable.splash_logo)
             scaleType = ImageView.ScaleType.FIT_CENTER
             contentDescription = getString(R.string.splash_logo_description)
         }
-        content.addView(logo, LinearLayout.LayoutParams(dp(iconSize), dp(iconSize)).apply {
-            bottomMargin = dp(22)
-        })
+        content.addView(logo, LinearLayout.LayoutParams(dp(logoSize), dp(logoSize)))
 
         val title = TextView(this).apply {
             text = getString(R.string.app_name)
-            textSize = 25f
+            textSize = 19f
             setTextColor(Color.WHITE)
-            typeface = android.graphics.Typeface.create("serif", android.graphics.Typeface.BOLD)
+            typeface = android.graphics.Typeface.create("sans-serif-medium", android.graphics.Typeface.NORMAL)
             gravity = Gravity.CENTER
         }
         content.addView(title, LinearLayout.LayoutParams(-1, -2))
-
-        val tagline = TextView(this).apply {
-            text = getString(R.string.splash_tagline)
-            textSize = 10f
-            letterSpacing = .12f
-            setTextColor(0xFF9FB0A5.toInt())
-            gravity = Gravity.CENTER
-            setPadding(0, dp(7), 0, 0)
-        }
-        content.addView(tagline, LinearLayout.LayoutParams(-1, -2))
 
         val version = try {
             val info = packageManager.getPackageInfo(packageName, 0)
@@ -143,37 +130,37 @@ class SplashActivity : Activity() {
         }
         val versionLabel = TextView(this).apply {
             text = version
-            textSize = 12f
-            setTextColor(0xFF708078.toInt())
+            textSize = 13f
+            setTextColor(SECONDARY_TEXT)
             gravity = Gravity.CENTER
-            setPadding(0, dp(7), 0, 0)
+            setPadding(0, dp(4), 0, 0)
         }
         content.addView(versionLabel, LinearLayout.LayoutParams(-1, -2))
 
         val loading = TextView(this).apply {
             text = getString(R.string.splash_loading)
-            textSize = 13f
-            setTextColor(color(LIME))
+            textSize = 14f
+            setTextColor(BLUE)
             gravity = Gravity.CENTER
-            setPadding(0, dp(28), 0, dp(12))
+            setPadding(0, dp(16), 0, dp(8))
         }
         content.addView(loading, LinearLayout.LayoutParams(-1, -2))
 
         progress = ProgressBar(this, null, android.R.attr.progressBarStyleHorizontal).apply {
             max = 100
             isIndeterminate = false
-            progressTintList = android.content.res.ColorStateList.valueOf(color(LIME))
-            progressBackgroundTintList = android.content.res.ColorStateList.valueOf(0xFF26332C.toInt())
+            progressTintList = android.content.res.ColorStateList.valueOf(BLUE)
+            progressBackgroundTintList = android.content.res.ColorStateList.valueOf(TRACK)
             contentDescription = getString(R.string.splash_progress_description)
         }
-        content.addView(progress, LinearLayout.LayoutParams(dp(220), dp(7)))
+        content.addView(progress, LinearLayout.LayoutParams(-1, dp(8)))
 
         val copyright = TextView(this).apply {
             text = getString(R.string.splash_copyright)
-            textSize = 10f
-            setTextColor(0xFF66756C.toInt())
+            textSize = 11f
+            setTextColor(SECONDARY_TEXT)
             gravity = Gravity.CENTER
-            setPadding(0, dp(30), 0, 0)
+            setPadding(0, dp(22), 0, 0)
         }
         content.addView(copyright, LinearLayout.LayoutParams(-1, -2))
         setContentView(root)
@@ -195,11 +182,11 @@ class SplashActivity : Activity() {
     }
 
     private fun dp(value: Int): Int = (value * resources.displayMetrics.density + 0.5f).toInt()
-    private fun color(resId: Int): Int = ContextCompat.getColor(this, resId)
 
     companion object {
         private const val STATE_DEADLINE = "splash_deadline"
-        private val PINE = R.color.pine
-        private val LIME = R.color.lime
+        private val BLUE = 0xFF1E88E5.toInt()
+        private val TRACK = 0xFF1A1A1A.toInt()
+        private val SECONDARY_TEXT = 0xFF888888.toInt()
     }
 }

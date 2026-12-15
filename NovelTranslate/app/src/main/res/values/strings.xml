@@ -1,9 +1,8 @@
 <resources>
     <string name="app_name">NovelTranslate</string>
-    <string name="splash_tagline">RUANG BACA  •  TERJEMAHAN NOVEL</string>
-    <string name="splash_loading">Menyiapkan ruang baca…</string>
-    <string name="splash_copyright">© 2026 NovelTranslate</string>
+    <string name="splash_loading">Memuat aplikasi...</string>
+    <string name="splash_copyright">© 2026 DharmawanToxi. Hak cipta dilindungi.</string>
     <string name="splash_version">Versi %1$s</string>
     <string name="splash_progress_description">Memuat NovelTranslate</string>
-    <string name="splash_logo_description">Ikon NovelTranslate</string>
+    <string name="splash_logo_description">Logo buku dan terjemahan NovelTranslate</string>
 </resources>
