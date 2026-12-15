@@ -22,4 +22,4 @@ Pertahankan sebab akibat, biaya kemenangan, musuh cerdas, karakter sampingan ber
 
 ## Arah reboot (menggantikan gaya dua bab lama)
 
-Referensi rasa baca: Nano Machine. Gunakan tempo sangat tinggi, persaingan status, kejutan dan konsekuensi fisik; dunia, alur dan kemampuan tetap orisinal. Lin Tian aktif mengambil risiko dan perlahan menjadi sosok yang ditakuti. Setiap bab harus mengubah keadaan, membayar konflik sebelumnya dan membuka tekanan baru. Humor singkat saja. Jangan menghidupkan kembali alur surat kematian dan sepatu. Dua bab lama dibatalkan; tulis ulang satu per giliran.
+Kembangkan cerita dari pilihan Lin Tian, aturan dunia dan konflik yang kita ciptakan sendiri, tanpa menjadikan karya lain sebagai acuan. Jaga intensitas melalui taruhan yang jelas: pembaca perlu memahami tujuan Lin Tian, hambatan dan akibat pilihannya sebelum misteri berikutnya muncul. Lin Tian aktif mengambil risiko dan perlahan menjadi sosok yang ditakuti. Setiap bab harus mengubah keadaan, membayar konflik sebelumnya dan membuka tekanan baru. Humor singkat saja. Jangan menghidupkan kembali alur surat kematian dan sepatu. Dua bab lama dibatalkan; tulis ulang satu per giliran.
