@@ -1,23 +1,14 @@
-# Progres reboot — spoiler
+# Progres — Takhta di Atas Tulang Belulang
 
-**1/3.000 bab. [Bab 1 — Tiga Belas Detak](001.md), 5658 kata (wc -w). Selanjutnya tulis Bab 2 baru (002.md).** Kedua bab versi lama dihapus atas keputusan penulis, bukan canon.
+**1/3.000 bab. [Bab 1 — Sembilan Puluh Hari](001.md), 6005 kata menurut wc -w. Berikutnya 002.md, belum ditulis.** Versi ini menggantikan Tiga Belas Detak. Abaikan Rumah Utang, Halaman Kesembilan dan akhir versi lama.
 
-## Kronologi usia
+## Titik sambung
 
-Bab 1: Lin Tian berusia 13 tahun, sudah sekitar enam tahun dibesarkan di Sekte Pedang Awan Biru (sejak sekitar usia tujuh tahun). Peristiwa utama berlangsung dari pagi hingga menjelang tengah malam hari pertama. Tanggal lahir belum ditetapkan. Ia menganggap sekte sebagai rumah dan gurunya sebagai sosok ayah. Perbarui usia sesuai waktu yang benar-benar berlalu.
+Sore hari pertama dekat jembatan, Guru Wen menyuruh Lin Tian mengembalikan tetesan air ke atas esok subuh. Tunjukkan hasil latihan di bawah pohon ara tanpa menunda. Dua tangan dibalut, dua bungkus salep. Belum terbukti mampu mengendalikan pantulan sesuka hati. Tujuh hari menuju pertandingan pertama melawan Shen Jue, 90 hari menuju final dan kemungkinan pembubaran. Menang satu pertandingan saja tidak cukup: harus juara satu kelompok umur.
 
-## Mulai tepat di sini
+## Bab 1
 
-Menjelang tengah malam hari kemenangan, Halaman Kesembilan Sekte Pedang Awan Biru. Lin Tian memakai dua cermin dan melihat cap tangan hitam berjari enam di punggungnya beserta 16 nama persis urutan daftar jatah obat yang dibaca saat makan. Namanya terakhir. Nama anak terkecil dicoret merah, terdengar benda berat jatuh di kamarnya yang dikunci dari dalam. Coretan kedua mulai terbentuk. Tangani bahaya ini segera; kondisi anak belum diketahui. Jangan melompati malam atau mengungkap pengkhianatan besar sebelum lewat 50 bab.
-
-## Riwayat aktif
-
-- Lin Tian, 13, yatim, enam tahun di gunung, Penempaan Tubuh tahap akhir. Tujuh orang pernah menyalurkan qi kepadanya dengan akibat buruk. Tujuh belas hari lalu Shen Yu menawarkan pekerjaan sebagai penampung qi; malam berikutnya memaksa dibantu empat teman. Kuku kiri Lin Tian dicabut, tumbuh kembali. Shen Yu dirawat 11 hari. Kelima belas teman sekamar ikut kehilangan jatah obat. Pembantu rumah obat menjual kuku kaki pengganti kepada keluarga Shen, bagian Lin Tian 50 poin, tiga habis untuk pembalut.
-- Pagi: 47 + 40 poin taruhan menjatuhkan Shen Jue + 3 dari Lu Yan habis membeli sejam di Rumah Utang. Nenek Bai (pernah menang catur lawan ketua, utang dua juta lebih, tambah enam ribu) merasakan pahit di ibu jarinya. Lin Tian melihat jalur cahaya dan merasakan qi selama 13 detak; uji berikut makin singkat. Dugaan Bai: tenaga lama tersimpan, bereaksi pada kontak baru. Belum terkontrol, bukan terobosan. Kembali ke Bai bila menemukan cara membangkitkan sendiri.
-- Siang: Shen Jue, putra ketua, kakak Shen Yu, menang 20 kali. Lin Tian mempertaruhkan hak tinggal dan jasad, sempat jatuh. Memancing qi es dengan membongkar penipuan kuku (Jue tampaknya mengonsumsinya). Suara Yu keluar dari mulut Lin Tian. Terlihat tangan berjari enam di jantung Jue dan ingatan tanda serupa di punggung Yu serta lelaki dengan enam jarum giok. Tabib Meng ingin Lin Tian hidup, saksi taruhan, dihalangi pengawal setelah Jue diperingatkan Lin Tian. Motif dan identitas pelaku belum pasti.
-- Keduanya keluar arena, tetapi sabuk Jue lebih dahulu. Lu Yan, murid dalam tahun kedua dengan bekas luka bakar, dan adik jangkungnya dari Perguruan Selatan membuktikannya. Ketua Shen mengesahkan kemenangan lewat pasal 31. Lin Tian memegang kunci, seluruh 15 tempat diberi kepada teman kamar tujuh Asrama Timur, obat mulai besok. Permintaan tempat bagi adik Yan ditolak, tiga poin belum diganti. Jue memberi cermin dan pesan telah memeriksa punggung Yu tanpa menyebut hasilnya.
-- Cedera: lutut kiri dibidai, wajib bertongkat 20 hari, dilarang lari sampai diizinkan tabib perempuan. Dada sakit, kepala dan bibir luka, wajah bengkak. Jangan pulih instan. Tidak ada jaminan cadangan qi tersisa.
-
-## Catatan untuk penulisan berikutnya
-
-Puncak asal Lin Tian dahulu berjaya dan kini merosot; ajaran lintas ilmunya dipandang menyimpang. Bedakan puncak asal dari Halaman Kesembilan yang baru dimenangkan. Kaitkan pengetahuan masa kecil dengan keputusan mendesak di kamar anak pertama. Tunjukkan hasilnya sebelum membuka konflik lain. Hubungan administratif puncak, asrama dan halaman belum ditentukan; jangan mengarangnya sebagai fakta lama.
+- Lin Tian, 13 tahun, enam tahun di Puncak Seribu Jalan sejak sekitar tujuh tahun. Murid termuda dari 12 murid aktif. Guru Wen Shou (sosok ayah, kepala puncak) menghitung sendiri murid, membuat mi dan menjanjikan rumah bersama di danau jika gagal. Puncak asal dalam delapan puncak Sekte Pedang Awan Biru. Kakak tertua meninggal dua tahun lalu. Tao Ning, 17, mengurus keuangan dan pengobatan, gagal seleksi tiga hari lalu; membantu adiknya walau khawatir.
+- Seorang penaksir Balai Perbendaharaan hendak membeli asrama untuk Puncak Cermin. Lin Tian sengaja merobohkan beranda, nilai turun 800 perak; ia harus memperbaikinya. Pengukuran dan akses Cermin dihentikan selama ia bertahan. Peserta 31 mengaku ditawari 20 perak agar gagal; belum terverifikasi, belum disampaikan kepada guru. Motif dan perebutan warisan jangan dianggap sudah terungkap.
+- Tetua Pei, kepala Balai Disiplin dan kakak seperguruan Wen, membacakan keputusan. Putranya Pei An berbagi pengalaman gagal. Hari terakhir pendaftaran: Lin Tian mengambil tempat ke-64 kelompok usia 13–15. Satu-satunya wakil puncak. Ia hanya mampu setengah putaran kincir dan gagal menahan teh di udara. Pengetahuan tentang formasi penghangat, nadi dan tungku membantu membunyikan genta lama puncaknya lewat lempeng kesembilan, perbedaan suhu dan pengembalian getaran di sela denyut. Belum ada terobosan atau warisan terbangun.
+- Shen Jue, putra ketua, juara dua tahun terakhir, pernah menerima separuh jeruk dari Tian. Belajar pada Wen tiap musim dingin selama tiga tahun. Belum tentu musuh pribadi. Mengapa latihan berbeda dan bagaimana mempertemukan kedua cara belajar? Hormati rahasia di Pedoman.md; pengkhianatan besar setelah fase 50 bab awal.
