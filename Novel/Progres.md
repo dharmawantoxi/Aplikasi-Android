@@ -1,12 +1,17 @@
 # Progres — Takhta di Atas Tulang Belulang
 
-**3 dari 3.000 bab** · [Bab 1](001.md) 6.954 kata · [Bab 2](002.md) 5.304 kata · [Bab 3 — Satu Langkah ke Belakang](003.md) 6.393 kata · total 18.651 menurut `wc -w`. Berikutnya `004.md`.
+**3 dari 3.000 bab** · [Bab 1](001.md) 7.309 kata · [Bab 2](002.md) 5.503 kata · [Bab 3 — Satu Langkah ke Belakang](003.md) 6.881 kata · total 19.693 menurut `wc -w`. Berikutnya `004.md`.
 
 Bab 1 dan 2 versi ini menggantikan alur ujian lonceng dan latihan embun serta benang. Jangan meneruskan cedera tangan, pemeriksaan Su Lan, ikan perunggu atau jadwal uji ulang dari draf lama. Acuan tetap Pedoman.md dan naskah aktif.
 
 ## Titik sambung — sore hari kedua, tanggal 4 bulan 9
 
-Lin Tian (13) dan Wen Shou di tangga dekat kedai tahu. Besok subuh latihan, Tian ingin mencoba gerakannya dengan Tao Ning. Wen meminta Tian membawa enam perak sewa kebun tertunggak ke rumah perempuan tua yang dahulu mengajari kakak tertua menahan dorongan. Belum ada nama atau janji mengajar. Wen juga berencana memeriksa bantuan ke keluarga korban wabah. Laga tanggal 7 bulan 9, arena timur setelah gong pertama. Dua hari penuh persiapan. Batas pembubaran 89 hari lagi.
+Lin Tian (13) dan Wen Shou di tangga dekat kedai tahu. Besok subuh latihan, Tian ingin mencoba gerakannya dengan Tao Ning. Wen meminta Tian membawa enam perak sewa kebun tertunggak ke rumah perempuan tua yang dahulu mengajari kakak tertua menahan dorongan. Perempuan itu setiap musim dingin memilih Tian untuk menurunkan keranjang, lalu mundur selangkah. Kakak tertua butuh tiga tahun untuk berhasil. Wen menyiratkan Jue juga mengenal langkah mundur itu. Belum ada nama atau janji mengajar. Wen juga berencana memeriksa bantuan ke keluarga korban wabah. Laga tanggal 7 bulan 9, arena timur setelah gong pertama. Dua hari penuh persiapan. Batas pembubaran 89 hari lagi.
+
+## Benang emosi lintas bab
+
+- Liang kembali duduk di sisi kiri Tian saat murid lain menjauh. Ia meminta Tian datang sebelum fajar, lalu kehilangan hak membawa panji. Saat menerima kembali tanda muridnya, ia menggenggam tangan yang ditakuti orang lain. Papan nama dan panji sama-sama rusak, tetapi kerugian Liang tidak terhapus hanya karena surat palsu terbongkar.
+- Di pasar peserta memberi jalan karena takut, dan Tian memanfaatkan kesempatan itu. Pei An (15) mengorbankan kesempatan terakhirnya. Pita biru dipakai mengikat sepatu sepupu. Jue sudah mendengar kejadian dari Du Heng malam hari pertama. Wen berjaga di tepi lingkaran. Tian berani memakai tangan kiri dan tidak mengalami denyut kedua saat berlatih. Jangan anggap bahayanya sudah hilang.
 
 ## Bab 3 — siang hingga sore hari kedua
 
