@@ -1,6 +1,6 @@
 # Progres — Takhta di Atas Tulang Belulang
 
-**3 dari 3.000 bab** · [Bab 1](001.md) 8.164 kata · [Bab 2](002.md) 5.833 kata · [Bab 3 — Satu Langkah ke Belakang](003.md) 7.199 kata · total 21.196 menurut `wc -w`. Berikutnya `004.md`.
+**3 dari 3.000 bab** · [Bab 1](001.md) 8.086 kata · [Bab 2](002.md) 5.833 kata · [Bab 3 — Satu Langkah ke Belakang](003.md) 7.199 kata · total 21.118 menurut `wc -w`. Berikutnya `004.md`.
 
 Bab 1 dan 2 versi ini menggantikan alur ujian lonceng dan latihan embun serta benang. Jangan meneruskan cedera tangan, pemeriksaan Su Lan, ikan perunggu atau jadwal uji ulang dari draf lama. Acuan tetap Pedoman.md dan naskah aktif.
 
@@ -15,7 +15,7 @@ Lin Tian (13) dan Wen Shou di tangga dekat kedai tahu. Besok subuh latihan, Tian
 
 ## Benang emosi lintas bab
 
-- Liang kembali duduk di sisi kiri Tian saat murid lain menjauh. Ia meminta Tian datang sebelum fajar, lalu kehilangan hak membawa panji. Saat menerima kembali tanda muridnya, ia menggenggam tangan yang ditakuti orang lain. Papan nama dan panji sama-sama rusak, tetapi kerugian Liang tidak terhapus hanya karena surat palsu terbongkar.
+- Liang duduk di sisi kiri Tian saat murid lain menjauh. Xiaomei memberi roti sebagai terima kasih. Ajakan Liang bertemu di arena membuat Tian takut melukai lawan. Pemeriksaan Wen menunjukkan tidak ada qi Du Heng yang tertinggal, bukan bukti bahwa tidak ada perpindahan sementara. Ia meminta Tian datang sebelum fajar, lalu kehilangan hak membawa panji. Saat menerima kembali tanda muridnya, ia menggenggam tangan yang ditakuti orang lain. Papan nama dan panji sama-sama rusak, tetapi kerugian Liang tidak terhapus hanya karena surat palsu terbongkar.
 - Di pasar peserta memberi jalan karena takut, dan Tian memanfaatkan kesempatan itu. Pei An (15) mengorbankan kesempatan terakhirnya. Pita biru dipakai mengikat sepatu sepupu. Jue sudah mendengar kejadian dari Du Heng malam hari pertama. Wen berjaga di tepi lingkaran. Tian berani memakai tangan kiri dan tidak mengalami denyut kedua saat berlatih. Jangan anggap bahayanya sudah hilang.
 
 ## Bab 3 — siang hingga sore hari kedua
