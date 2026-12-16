@@ -1,12 +1,17 @@
 # Progres — Takhta di Atas Tulang Belulang
 
-**3 dari 3.000 bab** · [Bab 1](001.md) 7.907 kata · [Bab 2](002.md) 5.503 kata · [Bab 3 — Satu Langkah ke Belakang](003.md) 6.881 kata · total 20.291 menurut `wc -w`. Berikutnya `004.md`.
+**3 dari 3.000 bab** · [Bab 1](001.md) 8.164 kata · [Bab 2](002.md) 5.833 kata · [Bab 3 — Satu Langkah ke Belakang](003.md) 7.199 kata · total 21.196 menurut `wc -w`. Berikutnya `004.md`.
 
 Bab 1 dan 2 versi ini menggantikan alur ujian lonceng dan latihan embun serta benang. Jangan meneruskan cedera tangan, pemeriksaan Su Lan, ikan perunggu atau jadwal uji ulang dari draf lama. Acuan tetap Pedoman.md dan naskah aktif.
 
 ## Titik sambung — sore hari kedua, tanggal 4 bulan 9
 
 Lin Tian (13) dan Wen Shou di tangga dekat kedai tahu. Besok subuh latihan, Tian ingin mencoba gerakannya dengan Tao Ning. Wen meminta Tian membawa enam perak sewa kebun tertunggak ke rumah perempuan tua yang dahulu mengajari kakak tertua menahan dorongan. Perempuan itu setiap musim dingin memilih Tian untuk menurunkan keranjang, lalu mundur selangkah. Kakak tertua butuh tiga tahun untuk berhasil. Wen menyiratkan Jue juga mengenal langkah mundur itu. Belum ada nama atau janji mengajar. Wen juga berencana memeriksa bantuan ke keluarga korban wabah. Laga tanggal 7 bulan 9, arena timur setelah gong pertama. Dua hari penuh persiapan. Batas pembubaran 89 hari lagi.
+
+## Sambungan naskah
+
+- Senja hari pertama: Tian ikut mengantar tandu sampai kedai. Liang tertidur; lewat Ning ia meminta Tian kembali sebelum fajar. Pagi kedua: antar roti dulu, kembali ke pasar untuk ujian, lalu pendakian resmi. Setelah pemeriksaan hasil, Pei An menjemput Ibu Xu, Fan memanggil Tian ke pondok.
+- Bab 3 langsung menyambung percakapan di pondok. Pei An dan dua penjaga mendahului rombongan ke pasar. Ning menjaga anak-anak ketika Ibu Xu ke balai. Latihan berlangsung sesudah Ibu Xu pulang menjelang sore.
 
 ## Benang emosi lintas bab
 
