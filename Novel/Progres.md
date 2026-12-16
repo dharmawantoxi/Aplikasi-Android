@@ -1,6 +1,6 @@
 # Progres — Takhta di Atas Tulang Belulang
 
-**3 dari 3.000 bab** · [Bab 1](001.md) 5.341 kata · [Bab 2](002.md) 5.397 kata · [Bab 3 — Satu Langkah ke Belakang](003.md) 6.393 kata · total 17.131 menurut `wc -w`. Berikutnya `004.md`.
+**3 dari 3.000 bab** · [Bab 1](001.md) 5.581 kata · [Bab 2](002.md) 5.719 kata · [Bab 3 — Satu Langkah ke Belakang](003.md) 6.393 kata · total 17.693 menurut `wc -w`. Berikutnya `004.md`.
 
 Bab 1 dan 2 versi ini menggantikan alur ujian lonceng dan latihan embun serta benang. Jangan meneruskan cedera tangan, pemeriksaan Su Lan, ikan perunggu atau jadwal uji ulang dari draf lama. Acuan tetap Pedoman.md dan naskah aktif.
 
@@ -30,5 +30,6 @@ Di pondok penjaga dekat gerbang, Guru Wen menyatakan Shen Jue sendiri mengambil 
 ## Bab 2 — subuh sampai menjelang siang hari kedua
 
 - Xu Liang, anak penjual roti dan murid Bangau, cedera pergelangan kiri. Tanda murid diambil sementara, panji akan diserahkan kepada pengganti sore ini. Adiknya Xiaomei. Sepatu basah karena membasuh kaki pegal dengan air hangat di kuil. Liang mengajari Tian kapan menghemat qi. Papan bergambar tangga dipinjam Tian. Tao Ning dan saudara lain membantu keluarga Xu mengantar roti.
+- Perlombaan Seribu Tangga menguji ilmu meringankan tubuh. Antara kedai dan kuil: kiri serta kanan berkelok dengan undakan biasa, tengah lurus dengan 30 undakan setinggi bahu Tian. Saat latihan Tian gagal di lompatan kedelapan. Liang menyarankan kiri; saat ujian kiri terhambat, Tian memilih kanan yang lebih panjang, tiba tiga langkah sesudah Pei An yang lewat tengah tetapi masih bisa berlari. Sesudah kuil, jalan utama menuju gerbang berbeda dari jalan kereta yang ditutup.
 - Ujian: pasar → cap kedai tahu → cap kuil → gerbang. Tian membantu mengurai desakan orang di halaman kuil. Mencapai gerbang urutan 65 dengan kekuatan fisik setelah qi habis. Pei An (pita biru, tahi lalat di antara alis) mengaku menarik sepupu, dicoret ayahnya. Sepupunya yang berkepang dua berhasil mengulang. Tian menempati kursi peserta ke-64. Lawan pertama Shen Jue, putra ketua dan juara dua tahun berturut-turut, pernah berbagi jeruk dengan Tian tiga tahun lalu. Jue memanggil Wen Paman Guru dan mengatakan kepada ayahnya tak akan mengalah. Belum jelas kepada siapa. Tanggal pertandingan pertama belum disebut dalam versi ini. Sisa 89 hari ke final.
 - Fan dari Perbendaharaan membeli 40 roti untuk penjaga dengan 40 keping tembaga, Tian menitipkan uangnya ke Ning untuk Ibu Xu. Surat penghentian pesanan Bangau: 20 keping perak, cap jempol Liang; ibunya mengaku hanya menerima dua keping sebagai uang muka. Surat kedua: 20 keping untuk mundur, atas nama Wen. Penjaga kuil melihat orang berkerudung abu-abu membawa panji baru sebelum Liang ditemukan terluka. Cek kesaksian, jangan campur kedua surat atau jenis uang. Liang belum menceritakan sendiri kejadian soal pembayaran.
