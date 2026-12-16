@@ -1,6 +1,6 @@
 # Progres — Takhta di Atas Tulang Belulang
 
-**3 dari 3.000 bab** · [Bab 1](001.md) 5.545 kata · [Bab 2](002.md) 5.307 kata · [Bab 3 — Satu Langkah ke Belakang](003.md) 6.393 kata · total 17.245 menurut `wc -w`. Berikutnya `004.md`.
+**3 dari 3.000 bab** · [Bab 1](001.md) 6.595 kata · [Bab 2](002.md) 5.304 kata · [Bab 3 — Satu Langkah ke Belakang](003.md) 6.393 kata · total 18.292 menurut `wc -w`. Berikutnya `004.md`.
 
 Bab 1 dan 2 versi ini menggantikan alur ujian lonceng dan latihan embun serta benang. Jangan meneruskan cedera tangan, pemeriksaan Su Lan, ikan perunggu atau jadwal uji ulang dari draf lama. Acuan tetap Pedoman.md dan naskah aktif.
 
@@ -21,6 +21,8 @@ Lin Tian (13) dan Wen Shou di tangga dekat kedai tahu. Besok subuh latihan, Tian
 Di pondok penjaga dekat gerbang, Guru Wen menyatakan Shen Jue sendiri mengambil cap kepala puncak atas nama ketua sekte **dua malam lalu**, sebelum sidang. Shen Jue mengatakan ayahnya berada di rumah bersamanya malam itu. Lanjutkan dari tanggapan Jue, jelaskan waktu dan keadaan pengambilan cap. Belum ada bukti siapa yang berdusta, apakah surat asli, kapan ditandatangani, atau siapa dalangnya. Hadir: Wen, Jue, Lin Tian, Tetua Pei, Fan, Tao Ning dan Ibu Xu. Pei An baru kembali dari gerbang. Jangan langsung anggap Xu Liang atau Jue bersalah. Tuntaskan pertanyaan konkret sebelum menambah misteri. Pengkhianatan besar guru tetap sesudah fase awal 50 bab.
 
 ## Bab 1 — hari pertama
+
+- Pembukaan E: ingatan usia tujuh tahun, suara meniru ibu yang sudah meninggal, cincin ayah, lantai amblas ke saluran air. Wen menemukan Tian tanpa cincin. Ayah juga meninggal (tidak disaksikan Tian). Enam tahun kemudian Du Heng (15, Bangau) menurunkan papan Seribu Jalan sebelum keputusan dibacakan. Liang bersaksi Tian menang taruhan mengangkat papan; papan dipasang kembali dalam keadaan retak. Saat Du menekan papan, Tian melihat lingkaran mirip cincin di telapak kiri dan merasakan denyut asing; Du kehilangan tenaga sesaat lalu pulih. Tian bercerita kepada Wen. Penyebab belum diketahui, bukan peningkatan kekuatan permanen. Belum ada bukti Luo memerintahkan pelepasan papan. Lanjutkan petunjuk tanpa membuka identitas klan terlalu dini.
 
 - Lin Tian 13 tahun, murid termuda dari 12 murid Puncak Seribu Jalan. Enam tahun dibesarkan Wen Shou. Berlatih fisik mengangkut beras, kuat berjalan jauh. Bisa menghimpun qi di dantian dan menggunakan ilmu meringankan tubuh sebentar. Tenaga cepat habis, sebab belum diketahui, tabib tidak menemukan sumbatan meridian. Belum ada terobosan. Pengobatan di selatan perlu berhenti latihan dua tahun; biaya dan keputusan belum tuntas. Lukisan ayah Wen hilang dari dinding; Tian menduga dijual, belum pasti.
 - Wen tinggi berbahu lebar, pelipis memutih, menganggap murid keluarga. Tao Ning 17 tahun, berkepang, belajar pengobatan, ulang tahun hari pertama. Kakak tertua meninggal dua tahun lalu setelah memaksa tubuh mengeluarkan qi yang sudah habis demi menolong dua adik seperguruan. Sejak itu Wen takut kehilangan murid lain. Jangan lupa percakapan dapur: berhenti saat tenaga habis.
