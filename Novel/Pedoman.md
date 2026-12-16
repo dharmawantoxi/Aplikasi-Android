@@ -65,3 +65,5 @@ Pangkas cerita sampingan, candaan, tanya jawab dan penjelasan yang mengulang inf
 ## Saat memperkenalkan hal baru
 
 Jangan menganggap pembaca sudah tahu aturan dunia persilatan. Saat latihan, benda, kemampuan atau kebiasaan baru pertama kali muncul, jelaskan lewat adegan apa tujuannya, mengapa cara itu dipilih, siapa melakukan apa, dan bagaimana pembaca bisa mengenali keberhasilan atau kegagalannya. Hubungkan dengan masalah yang sudah dialami tokoh. Tunjukkan contoh sebelum memperkenalkan variasi. Rahasia asal-usul boleh disimpan, tetapi tindakan yang sedang dibaca harus bisa dibayangkan tanpa menebak.
+
+- Setelah kejadian genting, tunjukkan akibatnya pada tokoh, hubungan, dan keputusan mereka sebelum beralih ke urusan sehari-hari. Jangan memutus ketegangan dengan basa-basi, lelucon, atau perintah administratif. Wibawa pendekar terlihat dari pilihan dan tindakan saat menghadapi bahaya, bukan bahasa berbunga-bunga.
