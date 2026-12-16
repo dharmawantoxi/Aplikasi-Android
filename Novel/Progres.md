@@ -1,6 +1,6 @@
 # Progres — Takhta di Atas Tulang Belulang
 
-**3 dari 3.000 bab** · [Bab 1](001.md) 5.581 kata · [Bab 2](002.md) 5.728 kata · [Bab 3 — Satu Langkah ke Belakang](003.md) 6.393 kata · total 17.702 menurut `wc -w`. Berikutnya `004.md`.
+**3 dari 3.000 bab** · [Bab 1](001.md) 5.545 kata · [Bab 2](002.md) 5.307 kata · [Bab 3 — Satu Langkah ke Belakang](003.md) 6.393 kata · total 17.245 menurut `wc -w`. Berikutnya `004.md`.
 
 Bab 1 dan 2 versi ini menggantikan alur ujian lonceng dan latihan embun serta benang. Jangan meneruskan cedera tangan, pemeriksaan Su Lan, ikan perunggu atau jadwal uji ulang dari draf lama. Acuan tetap Pedoman.md dan naskah aktif.
 
