@@ -71,3 +71,9 @@ Jangan menganggap pembaca sudah tahu aturan dunia persilatan. Saat latihan, bend
 ## Proses editorial yang disepakati
 
 Penulis adalah editor utama. Satu bab dikerjakan bertahap di chat, sekitar 1.000 kata per kiriman. Tunggu koreksi atau izin melanjutkan. Bagian bukan bab terpisah dan tidak wajib berakhir dengan kejutan. Persetujuan bagian tidak sama dengan ACC keseluruhan bab. Jangan menyimpan draf ke repo. Setelah ACC penuh, satukan narasi yang disetujui tanpa mengubah kalimat, hilangkan label bagian dan catatan editorial, pertahankan pemisah adegan. Perbarui progres dan hitung kata. Tidak ada batas atas kaku. Bab 1 adalah acuan gaya. Bila ketetapan lama bertentangan dengan naskah ACC, tandai untuk editor, jangan mengubah naskah diam-diam.
+
+## Pengetahuan tokoh dan dialog — keputusan editorial Bab 2
+
+Bedakan informasi pembaca, narator, dan masing-masing tokoh. Sebelum memakai fakta, pastikan tokoh punya sumber yang jelas: pengalaman, pengamatan, kesaksian, dokumen, atau kesimpulan yang masuk akal. Dugaan bukan kepastian. Jangan membuat isi pikiran tokoh menyangkal apa yang sebenarnya ia tahu demi kejutan.
+
+Tokoh tidak harus bercerita atau menjelaskan diri. Pertimbangkan kepentingan, kepercayaan dan risiko sebelum membuatnya bicara. Biarkan tindakan, reaksi atau peristiwa berikutnya mengungkap hubungan dan rencana bila lebih alami. Jangan mengganti penjelasan berlebihan dengan dialog yang sengaja samar. Contoh: Su mengenal Wen tetapi belum tahu riwayatnya dengan Zhao; Wen tidak perlu menceritakan masa lalu mereka hanya karena pembaca sudah mengetahuinya.
