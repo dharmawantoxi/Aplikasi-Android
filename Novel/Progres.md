@@ -1,10 +1,22 @@
 # Progres — Takhta di Atas Tulang Belulang
 
-**2 dari 3.000 bab** · [Bab 1 — Sembilan Puluh Hari](001.md) 5.341 kata · [Bab 2 — Orang Terakhir di Gerbang](002.md) 5.397 kata · total 10.738 menurut `wc -w`. Berikutnya `003.md`, belum ditulis.
+**3 dari 3.000 bab** · [Bab 1](001.md) 5.341 kata · [Bab 2](002.md) 5.397 kata · [Bab 3 — Satu Langkah ke Belakang](003.md) 6.393 kata · total 17.131 menurut `wc -w`. Berikutnya `004.md`.
 
-Kedua naskah ini menggantikan alur ujian lonceng dan latihan embun serta benang. Jangan meneruskan cedera tangan, pemeriksaan Su Lan, ikan perunggu atau jadwal uji ulang dari draf lama. Acuan tetap Pedoman.md dan naskah aktif.
+Bab 1 dan 2 versi ini menggantikan alur ujian lonceng dan latihan embun serta benang. Jangan meneruskan cedera tangan, pemeriksaan Su Lan, ikan perunggu atau jadwal uji ulang dari draf lama. Acuan tetap Pedoman.md dan naskah aktif.
 
-## Titik sambung — menjelang tengah hari kedua
+## Titik sambung — sore hari kedua, tanggal 4 bulan 9
+
+Lin Tian (13) dan Wen Shou di tangga dekat kedai tahu. Besok subuh latihan, Tian ingin mencoba gerakannya dengan Tao Ning. Wen meminta Tian membawa enam perak sewa kebun tertunggak ke rumah perempuan tua yang dahulu mengajari kakak tertua menahan dorongan. Belum ada nama atau janji mengajar. Wen juga berencana memeriksa bantuan ke keluarga korban wabah. Laga tanggal 7 bulan 9, arena timur setelah gong pertama. Dua hari penuh persiapan. Batas pembubaran 89 hari lagi.
+
+## Bab 3 — siang hingga sore hari kedua
+
+- Pei menerima pengakuan saat ujian. Shen Jue menjemput kotak obat dua malam lalu untuk ayahnya yang sakit dan berada di kamar belakang saat dewan bersidang di depan. Cap Wen menjadi jaminan utang 20 perak ke perbendaharaan untuk perjalanan selatan. Jue menjatuhkan cap kemarin pagi, sudutnya pecah. Kotak kembali dibawa pengawal. Uang pinjaman belum dibelanjakan, rencana ke tabib belum diputuskan. Jangan anggap utang sudah lunas.
+- Luo, pengurus dapur Bangau, menggelapkan 18 dari 20 perak ganti rugi pesanan roti. Uang dikembalikan, pesanan berlanjut hingga awal musim dingin, Ibu Xu menerima 40 tembaga, tanda murid Liang kembali. Panji tetap diganti. Tao Ning hendak memeriksa Liang besok. Lelaki berjubah hijau menawarkan ongkos belajar agar Liang mengalah, identitas belum terbukti. Pernyataannya tentang kebiasaan berlari janggal sebab baru satu kali saat itu. Pei menyelidiki saksi lain.
+- Cap utuh pada pengakuan suap ternyata potongan kertas asli yang ditempel. Diduga dari daftar biaya wabah yang Ning serahkan ke Luo dua bulan lalu (enam ikat daun murbei di belakang). Tetua Pei menyatakan surat palsu, kelulusan Tian sah. Siapa pemalsu dan apakah terkait piutang 186 perak Puncak Bangau belum diketahui. Lukisan ayah Wen aman di bawah ranjang.
+- Putaran pertama: dorong/tarik di lingkaran kapur tanpa pukulan. Satu kaki menginjak luar berarti kalah, lingkaran diperkecil jika dupa habis. Jue membuat Tian keluar empat kali saat mencoba. Ketika Tian mundur sendiri sebelum disentuh, Jue harus berhenti sejenak. Keduanya menyadari jeda itu. Belum ada terobosan tenaga.
+- Shen Jue dahulu belajar pada Wen saat musim dingin. Ia salah satu dari dua anak yang diselamatkan kakak tertua dua tahun lalu. Ayahnya memintanya mengalah bila melawan Seribu Jalan untuk membalas budi. Jue menolak, Tian sepakat bertanding sungguh-sungguh dan memanggilnya Kak Jue. Identitas anak kedua belum ditentukan.
+
+## Arsip titik sambung Bab 2 — menjelang tengah hari kedua
 
 Di pondok penjaga dekat gerbang, Guru Wen menyatakan Shen Jue sendiri mengambil cap kepala puncak atas nama ketua sekte **dua malam lalu**, sebelum sidang. Shen Jue mengatakan ayahnya berada di rumah bersamanya malam itu. Lanjutkan dari tanggapan Jue, jelaskan waktu dan keadaan pengambilan cap. Belum ada bukti siapa yang berdusta, apakah surat asli, kapan ditandatangani, atau siapa dalangnya. Hadir: Wen, Jue, Lin Tian, Tetua Pei, Fan, Tao Ning dan Ibu Xu. Pei An baru kembali dari gerbang. Jangan langsung anggap Xu Liang atau Jue bersalah. Tuntaskan pertanyaan konkret sebelum menambah misteri. Pengkhianatan besar guru tetap sesudah fase awal 50 bab.
 

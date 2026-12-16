@@ -26,10 +26,10 @@ Simpan bab baru sebagai Markdown bernomor tiga digit minimum.
 ## Urutan acuan
 
 1. [Pedoman](Pedoman.md) — keputusan penulis. Ubah hanya atas arahan penulis.
-2. [Bab 1 — Sembilan Puluh Hari](001.md), [Bab 2 — Orang Terakhir di Gerbang](002.md) dan bab berikutnya — fakta yang sudah dialami pembaca. Jika bertentangan dengan keputusan baru, tandai untuk revisi; jangan diam-diam mengubah sejarah.
+2. [Bab 1 — Sembilan Puluh Hari](001.md), [Bab 2 — Orang Terakhir di Gerbang](002.md), [Bab 3 — Satu Langkah ke Belakang](003.md) dan bab berikutnya — fakta yang sudah dialami pembaca. Jika bertentangan dengan keputusan baru, tandai untuk revisi; jangan diam-diam mengubah sejarah.
 3. [Progres](Progres.md) — posisi terakhir, tokoh, waktu, benda dan pertanyaan terbuka. Periksa terhadap naskah.
 4. [Rancangan](Rancangan.md) — bank ide dan kerangka 30 volume, **spoiler**, belum mengikat.
 
-Setelah setiap bab, periksa jumlah kata (`wc -w Novel/003.md`, sesuaikan nomor), waktu tempuh, umur, luka, uang, barang, kemampuan dan siapa mengetahui apa. Catat ringkasan baru, perubahan hubungan, petunjuk yang terbayar dan janji yang belum ditunaikan. Pertahankan riwayat bab lama. Simpan naskah dan catatan dalam satu commit. Dorong ke remote agar sesi baru bisa mengambilnya; gunakan branch yang memuat pembaruan sampai bergabung ke main.
+Setelah setiap bab, periksa jumlah kata (`wc -w Novel/004.md`, sesuaikan nomor), waktu tempuh, umur, luka, uang, barang, kemampuan dan siapa mengetahui apa. Catat ringkasan baru, perubahan hubungan, petunjuk yang terbayar dan janji yang belum ditunaikan. Pertahankan riwayat bab lama. Simpan naskah dan catatan dalam satu commit. Dorong ke remote agar sesi baru bisa mengambilnya; gunakan branch yang memuat pembaruan sampai bergabung ke main.
 
 Indeks pencatatan jangka panjang: 01 ketetapan; 02 karakter; 03 hubungan; 04 geografi; 05 organisasi; 06 ranah; 07 teknik; 08 alkimia; 09 artefak; 10 formasi; 11 ekonomi; 12 kronologi; 13 inventaris; 14 misteri; 15 ringkasan; 16 konflik aktif. Belum ada aplikasi atau basis data terpisah: format pilihan penulis adalah dokumen dan naskah dalam repo.
