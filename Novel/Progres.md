@@ -1,6 +1,6 @@
 # Progres — Takhta di Atas Tulang Belulang
 
-**3 dari 3.000 bab** · [Bab 1](001.md) 7.309 kata · [Bab 2](002.md) 5.503 kata · [Bab 3 — Satu Langkah ke Belakang](003.md) 6.881 kata · total 19.693 menurut `wc -w`. Berikutnya `004.md`.
+**3 dari 3.000 bab** · [Bab 1](001.md) 7.907 kata · [Bab 2](002.md) 5.503 kata · [Bab 3 — Satu Langkah ke Belakang](003.md) 6.881 kata · total 20.291 menurut `wc -w`. Berikutnya `004.md`.
 
 Bab 1 dan 2 versi ini menggantikan alur ujian lonceng dan latihan embun serta benang. Jangan meneruskan cedera tangan, pemeriksaan Su Lan, ikan perunggu atau jadwal uji ulang dari draf lama. Acuan tetap Pedoman.md dan naskah aktif.
 
@@ -26,6 +26,8 @@ Lin Tian (13) dan Wen Shou di tangga dekat kedai tahu. Besok subuh latihan, Tian
 Di pondok penjaga dekat gerbang, Guru Wen menyatakan Shen Jue sendiri mengambil cap kepala puncak atas nama ketua sekte **dua malam lalu**, sebelum sidang. Shen Jue mengatakan ayahnya berada di rumah bersamanya malam itu. Lanjutkan dari tanggapan Jue, jelaskan waktu dan keadaan pengambilan cap. Belum ada bukti siapa yang berdusta, apakah surat asli, kapan ditandatangani, atau siapa dalangnya. Hadir: Wen, Jue, Lin Tian, Tetua Pei, Fan, Tao Ning dan Ibu Xu. Pei An baru kembali dari gerbang. Jangan langsung anggap Xu Liang atau Jue bersalah. Tuntaskan pertanyaan konkret sebelum menambah misteri. Pengkhianatan besar guru tetap sesudah fase awal 50 bab.
 
 ## Bab 1 — hari pertama
+
+- Urutan adegan: ingatan usia tujuh tahun → enam tahun kemudian. Pagi: latihan gagal 26 undakan sebelum gerbang, duel, pemeriksaan Wen, panggilan ke aula (sidang semula pekan depan dimajukan ke malam sebelumnya). Menjelang tengah hari: dapur saat menyiapkan mi ulang tahun Ning. Siang: berjalan tanpa qi dari pasar untuk menilai rute, menemukan bekas roda di kuil, kembali lewat tangga utama. Sore: dua rombongan membersihkan jalan. Senja: uji waktu dengan dupa baru dari pasar, qi hanya pada tanjakan setelah kedai, pertolongan di sungai, jalan ditutup. Ujian resmi baru besok.
 
 - Pembukaan E: ingatan usia tujuh tahun, suara meniru ibu yang sudah meninggal, cincin ayah, lantai amblas ke saluran air. Wen menemukan Tian tanpa cincin. Ayah juga meninggal (tidak disaksikan Tian). Enam tahun kemudian Du Heng (15, Bangau) menurunkan papan Seribu Jalan sebelum keputusan dibacakan. Liang bersaksi Tian menang taruhan mengangkat papan; papan dipasang kembali dalam keadaan retak. Saat Du menekan papan, Tian melihat lingkaran mirip cincin di telapak kiri dan merasakan denyut asing; Du nyaris tewas; Wen menghubungkan kedua anak lewat tangannya sampai Du pulih. Tangan Wen dingin dan gemetar. Para saksi menjauhi Tian. Wen pernah merasakan dua denyut pada Tian saat menemukannya sendirian di sungai; pemilik denyut kedua malam itu belum diketahui. Tian bercerita kepada Wen. Penyebab belum diketahui, bukan peningkatan kekuatan permanen. Belum ada bukti Luo memerintahkan pelepasan papan. Lanjutkan petunjuk tanpa membuka identitas klan terlalu dini.
 
