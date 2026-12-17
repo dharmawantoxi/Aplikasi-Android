@@ -1,8 +1,8 @@
-# Catatan kesinambungan — Bab 1 (ACC)
+# Catatan kesinambungan — Bab 1–2 (ACC)
 
-Acuan resmi: [Bab 1](001.md). Nomor di bawah merujuk bagian penyuntingan. Jangan gunakan versi lama.
+Acuan resmi: [Bab 1](001.md) dan [Bab 2](002.md). Nomor di bawah merujuk bagian penyuntingan. Jangan gunakan versi lama.
 
-## Urutan aktif, menggantikan seluruh putaran terdahulu
+## Bab 1 — urutan aktif, menggantikan seluruh putaran terdahulu
 
 - 1–2. Tian 7 tahun. Target topeng emas sejak awal: tangkap hidup. Perak mencocokkan gambar, kirim satu orang ke aula (selatan kebun bambu), dua ke gerbang selatan. Tian menyaksikan perak menyiksa Fu; Fu menahan pengejar, akhir Fu tidak diketahui. Yue memutar ke barat lalu utara. Laporan lama bukan lokasi terkini.
 - 3–4. Cangshan membunuh Changfeng. Pengakuan soal kepala pengawal belum terbukti. Emas pergi atas laporan, Zhentian membakar ruang kitab dan lolos, pisau paha kanan dicabut sebelum balutan. Sun Yao dilihat Zhentian mengambil darah, akses dan pengetahuan musuh belum pasti. Sutra hitam pada Cangshan, tanda lahir bahu kanan berbeda dari naga.
@@ -14,3 +14,10 @@ Acuan resmi: [Bab 1](001.md). Nomor di bawah merujuk bagian penyuntingan. Jangan
 ## Kewajiban yang terus berlaku
 
 B5 ayah melarang membuka asal dan menekankan pertanyaan tentang dirinya; B10 ibu melarang memperlihatkan kitab kepada orang yang ditemui. Mencari Wen bukan izin membuka semua rahasia. Cek siapa tahu apa setiap perkenalan, pemeriksaan luka, pengungkapan kitab. Bedakan temuan, dugaan dan pengakuan. Jangan paksa akhir menggantung per 1.000 kata. Sebelum bab baru rencanakan satu bab, uji sebab akibat dua arah, perbarui catatan per bagian. Beri tahu editor saat minimum dan saat bab selesai.
+## Bab 2 — Anak yang Diburu (ACC)
+
+- Pagi: makam Yue di kaki bukit dekat tiga pinus (satu bercabang dua), nisan tanpa nama, kantong obat ikut dikubur. Perahu didorong ke danau. Tumit kiri Tian dibalut ulang setelah masuk air; lutut diobati. Wen mengenali keluarga lewat Yue, nama Tian dan cerita jendela. Tian hanya menduga siapa yang melukai ayahnya.
+- Tiga orang bayaran tewas. Satu salinan lukisan di katun kelabu tanpa nama, bukan sutra hitam pasukan utama. Menurut tawanan, perekrut bertopeng hitam di Penginapan Sumber Rezeki menyuruh mengikuti dan melapor. Qian Rong pemilik, keterlibatan belum terbukti. Surat pencarian bertanggal tiga hari sebelumnya memakai dalih penculikan. Keaslian cap belum dipastikan.
+- Chen Bao kembali ke keluarga. Kepala desa Chen Daniu memberi kuda betina cokelat berdahi putih dan pakaian setelah Wen mengobati adiknya. Chen Dashan melihat sekitar 30 tawanan termasuk Lin Bo, empat tandu (dua tertutup). Tak mengenali Zhentian atau Cangshan. Api di atap bukan penentu waktu pasti. Jangan samakan rombongan ini dengan tawanan gerbang selatan tanpa bukti.
+- Tian menyamar sebagai Xiao Tian, salep cokelat, rambut terurai, pakaian biru muda dan sepatu pengganti. Kitab kini dalam bungkusan pakaian lama diikat kain ibunya, dipeluk Tian. Wen belum melihat isinya. Ia sudah memeriksa naga kiri yang memudar, tidak menemukan cincin atau hambatan meridian. Jangan ulang penemuan pertama.
+- Wen membawa pedang, keranjang berisi akar rumput sisik merah untuk murid, gambar jalan dan tiga keping penginapan; lukisan disimpan di balik pakaian. Dari jurang mereka melihat orang berpakaian hitam dan debu di pemakaman, bukan wajah atau nasib keluarga. Jejak timur sampai jalan batu. Belum ada ikatan guru-murid atau janji taruhan.
