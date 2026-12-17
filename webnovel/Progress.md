@@ -10,4 +10,4 @@ Source: [Bab 1 — Malam Terakhir Keluarga Lin](../Novel/001.md), approved revis
 | [4. The River Beneath the Tomb](004.md) | 877–1171 | 2,679 |
 | [5. The Man in the Painting](005.md) | 1173–1545 | 2,629 |
 
-Total: **13,081 words**. Next: Chapter 6, after Indonesian Bab 2 is approved.
+Total: **13,081 words**. Next: Chapter 6, starting with approved [Bab 2](../Novel/002.md).
