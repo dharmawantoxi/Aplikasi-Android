@@ -31,3 +31,6 @@ Keep personal names in family-name-first order. Retain Tian'er, Yue'er and Ling'
 | rumput sisik merah | redscale grass |
 | kakak / adik seperguruan | senior / junior martial sibling (e.g. Senior Brother in direct address) |
 | Yang Mulia | my lord / our lord |
+| Danau Bulan Sabit | Crescent Lake |
+| Paman Kakek Keempat | Fourth Granduncle |
+| meridian / dantian | meridians / dantian |
