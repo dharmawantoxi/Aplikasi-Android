@@ -27,7 +27,7 @@ Simpan bab baru sebagai Markdown bernomor tiga digit minimum.
 ## Urutan acuan
 
 1. [Pedoman](Pedoman.md) — keputusan penulis. Ubah hanya atas arahan penulis.
-2. [Draf revisi Bab 1](../Draft/Bab-01-Malam-Terakhir-Keluarga-Lin.md) — menunggu ACC. Baca [catatan kesinambungan](Kesinambungan.md).
+2. [Bab 1 — Malam Terakhir Keluarga Lin](001.md) — ACC. Baca [catatan kesinambungan](Kesinambungan.md).
 3. [Progres](Progres.md) — posisi terakhir, tokoh, waktu, benda dan pertanyaan terbuka. Periksa terhadap naskah.
 4. [Rancangan](Rancangan.md) — bank ide dan kerangka 30 volume, **spoiler**, belum mengikat.
 

@@ -1,6 +1,6 @@
-# Catatan kerja — Bab 1 revisi 1–10 di chat, belum ACC
+# Catatan kesinambungan — Bab 1 (ACC)
 
-Bukan naskah. Jangan lanjut dari Bab 4 di Progres.md. Naskah lama Indonesia dan Inggris sudah dihapus; jangan impor surat, kesaksian atau adegan lama. Minimum kata tercapai, penutup sudah dikirim. Tunggu keputusan editor atas koreksi; jangan rakit dari ingatan jika teks sumber hilang.
+Acuan resmi: [Bab 1](001.md). Nomor di bawah merujuk bagian penyuntingan. Jangan gunakan versi lama.
 
 ## Urutan aktif, menggantikan seluruh putaran terdahulu
 
@@ -14,7 +14,3 @@ Bukan naskah. Jangan lanjut dari Bab 4 di Progres.md. Naskah lama Indonesia dan 
 ## Kewajiban yang terus berlaku
 
 B5 ayah melarang membuka asal dan menekankan pertanyaan tentang dirinya; B10 ibu melarang memperlihatkan kitab kepada orang yang ditemui. Mencari Wen bukan izin membuka semua rahasia. Cek siapa tahu apa setiap perkenalan, pemeriksaan luka, pengungkapan kitab. Bedakan temuan, dugaan dan pengakuan. Jangan paksa akhir menggantung per 1.000 kata. Sebelum bab baru rencanakan satu bab, uji sebab akibat dua arah, perbarui catatan per bagian. Beri tahu editor saat minimum dan saat bab selesai.
-
-## Audit: usulan belum ACC
-
-Selaraskan laporan, urutan terowongan, jalur pengejar, tindakan Cangshan, obat, senjata, waktu sebelum fajar, pengetahuan Yue, dayung dan kaki Tian. Pada sambungan B10 pertahankan lokasi kitab, jangan ulang adegan tanya identitas versi lama. Periksa ulang prosa persis saat ACC.
