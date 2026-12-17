@@ -77,3 +77,9 @@ Penulis adalah editor utama. Satu bab dikerjakan bertahap di chat, sekitar 1.000
 Bedakan informasi pembaca, narator, dan masing-masing tokoh. Sebelum memakai fakta, pastikan tokoh punya sumber yang jelas: pengalaman, pengamatan, kesaksian, dokumen, atau kesimpulan yang masuk akal. Dugaan bukan kepastian. Jangan membuat isi pikiran tokoh menyangkal apa yang sebenarnya ia tahu demi kejutan.
 
 Tokoh tidak harus bercerita atau menjelaskan diri. Pertimbangkan kepentingan, kepercayaan dan risiko sebelum membuatnya bicara. Biarkan tindakan, reaksi atau peristiwa berikutnya mengungkap hubungan dan rencana bila lebih alami. Jangan mengganti penjelasan berlebihan dengan dialog yang sengaja samar. Contoh: Su mengenal Wen tetapi belum tahu riwayatnya dengan Zhao; Wen tidak perlu menceritakan masa lalu mereka hanya karena pembaca sudah mengetahuinya.
+
+## Kesinambungan alur — keputusan editorial Bab 3
+
+Tuntaskan konflik yang sedang berlangsung beserta akibatnya sebelum beralih ke plot baru. Satu konflik boleh melintasi beberapa bab. Jangan memotong momen penting demi kejutan, tokoh atau misteri baru. Misteri jangka panjang boleh menunggu. Perpindahan adegan harus mengikuti sebab dan akibat.
+
+Cek naskah sebelumnya sebelum menambahkan informasi. Tanda naga terkait garis keluarga Lin, bukan milik Zhao Wuhen. Keberadaannya terdeteksi sejak dalam kandungan setelah jeda tujuh ratus tahun; tandanya terlihat di telapak kiri Tian setelah cincin menghilang di makam. Wen sudah membaca surat dan memeriksanya di Bab 2. Bedakan dari tanda hitam para utusan.
