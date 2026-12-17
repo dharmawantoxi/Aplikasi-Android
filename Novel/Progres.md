@@ -1,13 +1,35 @@
 # Progres — Takhta di Atas Tulang Belulang
 
-**2 dari 3.000 bab** · 23.768 kata isi cerita, tanpa judul dan pemisah adegan.
+**3 dari 3.000 bab** · 35.995 kata isi cerita, tanpa judul dan pemisah adegan.
 
 - [Bab 1 — Malam Terakhir Keluarga Lin](001.md): 10.497 kata, ACC bagian 1–9.
 - [Bab 2 — Hutang Sebuah Nyawa](002.md): 13.271 kata (13.293 menurut `wc -w`), ACC seluruh bab dengan revisi bagian 4–6 dan 10.
+- [Bab 3 — Seorang Sahabat dari Masa Lalu](003.md): 12.227 kata (12.245 menurut `wc -w`), bagian 1 revisi dan 2–10.
 
-Naskah lama di `97b2410` bukan acuan. Bab 3 belum ditulis. Saat diminta, kirim Bagian 1 di chat, bukan ke repo.
+Naskah lama di `97b2410` bukan acuan. Bab 4 belum ditulis. Saat diminta, kirim Bagian 1 di chat, bukan ke repo.
 
-## Titik sambung Bab 3 — hari yang sama, sebelum senja
+## Titik sambung Bab 4 — masih di danau, selepas tengah hari
+
+Mulai dari reaksi Zhao dan Wen atas ucapan Tian: “Supaya setelah dewasa nanti, aku bisa membunuhnya.” Zhao berjongkok, baru mengaku ikut menyebabkan kematian Shen Yue. Wen belum menjawab permintaan belajar pedang. Tian (7) menangis dalam gendongannya, belum menjadi murid. Jangan meloncat ke sekte atau membuka plot baru.
+
+- Dahi dan kaki Tian dibalut ulang, jangan berjalan sampai besok pagi. Wen berjanji tidak meninggalkannya. Zhao menurunkan keranjang obat, membawa giok dan pedang Wen buatannya sendiri (janji mengganti pedang belum terpenuhi). Lengan kiri Zhao kembali berdarah. Wen belum membuka atau menyerahkan kitab hitam. Su kembali memakai topeng; Zhao melepasnya.
+- Pengejar di sekitar danau dipulangkan. Tujuan: bekas kediaman saudagar Chen, 20 li utara Qinghe. Sebelum senja hari ini, Zhao hendak membuktikan kepada Han Tong (Utusan Ketiga) bahwa Su berhasil menemukan Tian hidup. Wen berpura-pura menjadi tawanan Zhao, Tian tahu mereka berpura-pura untuk menjemput anak Bibi. Belum berangkat. Su Ling terakhir terlihat dua hari lalu. Han Tong membunuh Su Wan menurut Zhao. Dugaan Wen tentang kepingan utusan dan Formasi Dua Belas Penjaga belum diuji.
+- Bila Ling bebas, Su hendak menempuh tiga hari berkuda dari Qinghe ke Luoyang untuk membawa pergi 25 orang lain. Penyerahan Tian kepada topeng emas dijadwalkan tujuh hari lagi. Wen sudah lima hari pergi; obat muridnya cukup untuk sepuluh hari sejak keberangkatan. Bawa pulang akar rumput sisik merah.
+
+## Riwayat dan batas pengetahuan — Bab 3
+
+- Tian mengenali Zhao dari bekas luka dan ingatan di makam. Ia tertidur saat pertemuan kedua sahabat, pengakuan Su tentang umpan, pembahasan surat Mu dan penyakit Zhao. Jangan berikan semua pengetahuan itu kepadanya. Su mendengar sebagian percakapan, bukan otomatis seluruh riwayat Gunung Salju.
+- Menurut Zhao, topeng emas menyelamatkannya 20 tahun lalu. Tahun ketiga pencarian, Zhao menghindari Wen dan Zhentian di kedai, ikut membunuh rombongan pencari (Lin Qingshan, Lin Yong, Lin Guang). Tanda hitam sejak sekitar 18 tahun lalu sebagian menggantikan fungsi jantung. Mu Qingsong memeriksanya, menyurati Zhao enam bulan lalu, meninggal empat bulan lalu. Surat menyebut Cangshan menyembuhkan kasus serupa. Menurut Zhao, Cangshan mempelajari kitab hitam; Zhentian memintanya membawa Tian dan kitab kepada Wen. Isi kitab dan cara penyembuhan belum diketahui.
+- Zhao mengaku membuat Yue jatuh ke sungai lalu mencoba menolongnya. Su memerintahkan penggunaan jenazah sebagai umpan. Keterpaksaan tidak menghapus tanggung jawab mereka.
+
+### Catatan untuk keputusan penulis — belum direvisi
+
+- Bab 1: Tian mendengar benturan lalu melihat ibunya terlempar. Bab 3: awalnya tidak tahu, kemudian mengaku melihat Zhao memukulnya. Bedakan kesimpulan anak dari kesaksian langsung.
+- Bab 2: Wen menunggu 20 tahun sejak perpisahan di Qinghe. Bab 3: ia dan Zhentian masih mencari Zhao bersama pada tahun ketiga. Periksa juga kapan Wen mengenal Zhao (sekitar 20 tahun lalu di Bab 2, pedang hadiah 22 tahun lalu di Bab 3).
+- Bab 2: kotak Su Wan di depan pintu keesokan pagi. Bab 3: Su menyebut penyerahan di ruangan bersama Zhao. Bagian 6 dan 7 juga memberi alasan berbeda mengapa Zhao memilih Su untuk mencari Mu.
+- Bab 1: Zhao memberi tahu Yue bahwa Zhentian masih hidup di saat ia sudah berada di makam. Pastikan urutan pesan terakhir, pengejaran dan kematian Zhentian sebelum menetapkan apakah Zhao berbohong.
+
+## Arsip akhir Bab 2 — hari yang sama, sebelum senja
 
 Tian dan Wen berjalan dari makam ke danau, belum menuju sekte. Tian (7) menggenggam jari **Paman Wen**, belum menjadi murid. Kaki terluka setelah berjalan tanpa alas, balutan dahi kembali berdarah. Wen hendak merawatnya dan menunggu pertemuan. Ia berjanji membangunkan Tian sebelum fajar besok dan menemaninya kembali ke makam. Ia punya sebelas murid; tanaman obat untuk muridnya masih perlu dibawa pulang.
 
