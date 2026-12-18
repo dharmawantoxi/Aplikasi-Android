@@ -8,6 +8,12 @@ Keluarga Lin diserang untuk merebut Lin Tian hidup-hidup. Shen Yue membawanya ke
 
 Wen Shou menguburkan Shen Yue, menolong Chen Bao dan membawa Tian ke Desa Shiqiao. Keterangan Chen Dashan dan jejak di persimpangan mengarahkan mereka ke jalan timur setelah jembatan Jurang Batu Putih dibakar.
 
-## Titik sambung Bab 3
+## Pekerjaan aktif — bukan perubahan ACC
 
-Senja pada hari yang sama dengan kematian Yue. Tian (7 tahun) dan Wen baru meninggalkan jurang berdua di atas seekor kuda. Tian meminta diajari bela diri untuk membunuh topeng perak, tetapi ingin menemukan ayah dan kakeknya dahulu. Wen belum menjawab permintaan itu. Ikuti jejak tawanan menuju bekas pertambangan besi; keberadaan mereka di sana belum dipastikan. Baca [kesinambungan](Kesinambungan.md). Bab 3 belum dimulai.
+- Bab 1: `Novel/001.md` dipilih sebagai acuan. Abaikan versi ringkas di Draft/.
+- [Draf pengganti Bab 2](../Draft/Bab-02-Suara-dari-Seberang-Danau.md) belum ACC. Audit terakhir menemukan masalah logika; revisi dan audit ulang sesuai [PraKirim.md](PraKirim.md) sebelum penyerahan berikutnya. Sambungkan langsung dari Bab 1 ACC, bukan dari Bab 2 lama.
+- Jangan lanjutkan draf Bab 3 lama. Susun ulang setelah Bab 2 pengganti disetujui. Jangan gunakan titik sambung di bawah untuk alur pengganti.
+
+## Titik sambung Bab 3 dari Bab 2 ACC terdahulu
+
+Senja pada hari yang sama dengan kematian Yue. Tian (7 tahun) dan Wen baru meninggalkan jurang berdua di atas seekor kuda. Tian meminta diajari bela diri untuk membunuh topeng perak, tetapi ingin menemukan ayah dan kakeknya dahulu. Wen belum menjawab permintaan itu. Ikuti jejak tawanan menuju bekas pertambangan besi; keberadaan mereka di sana belum dipastikan. Baca [kesinambungan](Kesinambungan.md).

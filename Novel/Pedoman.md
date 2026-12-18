@@ -16,13 +16,13 @@ Ia mempelajari berbagai aliran sebelum menciptakan aliran sendiri. Profesi berke
 
 ## Pedoman editorial kerja
 
-Orang ketiga terbatas, ganti sudut pandang hanya saat berganti adegan. Gunakan bahasa Indonesia yang lugas dan alami. Bila ada beberapa tokoh, sebut nama pelaku saat kata “dia” atau akhiran “-nya” bisa merujuk pada lebih dari satu orang. Jelaskan gerakan dan akibatnya sesuai urutan kejadian. Kenalkan istilah lewat contoh yang bisa dibayangkan. Baca ulang dialog untuk memeriksa apakah kalimatnya terasa wajar saat diucapkan. Dialog alami, detail indrawi relevan, kehangatan keluarga melalui tindakan dan detail seperti manisan persik di Bab 1. Target biasa 5.500–7.000 kata; bab penting 7.000–10.000, klimaks boleh lebih. Contoh ritme fleksibel untuk 6.000 kata: pembukaan 600, situasi 1.000, interaksi 1.200, konflik 1.500, akibat 1.000, penutup 700. Jangan mengisi panjang dengan pengulangan.
+Orang ketiga terbatas, ganti sudut pandang hanya saat berganti adegan. Gunakan bahasa Indonesia yang lugas dan alami. Bila ada beberapa tokoh, sebut nama pelaku saat kata “dia” atau akhiran “-nya” bisa merujuk pada lebih dari satu orang. Jelaskan gerakan dan akibatnya sesuai urutan kejadian. Kenalkan istilah lewat contoh yang bisa dibayangkan. Baca ulang dialog untuk memeriksa apakah kalimatnya terasa wajar saat diucapkan. Dialog alami, detail indrawi relevan, kehangatan keluarga melalui tindakan dan detail yang benar-benar hadir dalam naskah. Target biasa 5.500–7.000 kata; bab penting 7.000–10.000, klimaks boleh lebih. Contoh ritme fleksibel untuk 6.000 kata: pembukaan 600, situasi 1.000, interaksi 1.200, konflik 1.500, akibat 1.000, penutup 700. Jangan mengisi panjang dengan pengulangan.
 
 Pertahankan sebab akibat, biaya kemenangan, musuh cerdas, karakter sampingan berambisi sendiri dan dunia yang bergerak di luar pandangan Lin Tian. Ia bisa kalah, salah menilai dan tertipu. Hindari penyelamat mendadak, lonjakan kekuatan gratis, semua orang jatuh cinta, konflik tuan muda berulang, dialog paparan dan pergantian sifat tanpa proses. Tanam petunjuk sebelum pengungkapan.
 
 ## Arah reboot (menggantikan gaya dua bab lama)
 
-Kembangkan cerita dari pilihan Lin Tian, aturan dunia dan konflik yang kita ciptakan sendiri, tanpa menjadikan karya lain sebagai acuan. Jaga intensitas melalui taruhan yang jelas: pembaca perlu memahami tujuan Lin Tian, hambatan dan akibat pilihannya sebelum misteri berikutnya muncul. Lin Tian aktif mengambil risiko dan perlahan menjadi sosok yang ditakuti. Setiap bab harus mengubah keadaan, membayar konflik sebelumnya dan membuka tekanan baru. Humor singkat saja. Jangan menghidupkan kembali alur surat kematian dan sepatu. Dua bab lama dibatalkan; tulis ulang satu per giliran.
+Kembangkan cerita dari pilihan Lin Tian, aturan dunia dan konflik yang kita ciptakan sendiri, tanpa menjadikan karya lain sebagai acuan. Jaga intensitas melalui taruhan yang jelas: pembaca perlu memahami tujuan Lin Tian, hambatan dan akibat pilihannya sebelum misteri berikutnya muncul. Lin Tian aktif mengambil risiko dan perlahan menjadi sosok yang ditakuti. Setiap bab harus mengubah keadaan, membayar konflik sebelumnya dan membuka tekanan baru. Humor singkat saja. Jangan menghidupkan kembali alur surat kematian dan sepatu. Jangan hidupkan kembali versi yang telah dibatalkan. Status terbaru tercatat di Progres.md.
 
 ## Masa kecil dan usia Lin Tian — keputusan penulis
 
@@ -82,7 +82,7 @@ Tokoh tidak harus bercerita atau menjelaskan diri. Pertimbangkan kepentingan, ke
 
 Tuntaskan konflik yang sedang berlangsung beserta akibatnya sebelum beralih ke plot baru. Satu konflik boleh melintasi beberapa bab. Jangan memotong momen penting demi kejutan, tokoh atau misteri baru. Misteri jangka panjang boleh menunggu. Perpindahan adegan harus mengikuti sebab dan akibat.
 
-Cek naskah sebelumnya sebelum menambahkan informasi. Tanda naga terkait garis keluarga Lin, bukan milik Zhao Wuhen. Keberadaannya terdeteksi sejak dalam kandungan setelah jeda tujuh ratus tahun; tandanya terlihat di telapak kiri Tian setelah cincin menghilang di makam. Wen sudah membaca surat dan memeriksanya di Bab 2. Bedakan dari tanda hitam para utusan.
+Cek naskah sebelumnya sebelum menambahkan informasi. Tanda naga terkait garis keluarga Lin, bukan milik Zhao Wuhen. Keberadaannya terdeteksi sejak dalam kandungan setelah jeda tujuh ratus tahun; tandanya terlihat di telapak kiri Tian setelah cincin menghilang di makam. Tidak ada surat Zhentian. Pastikan apa yang Wen saksikan atau periksa dari versi aktif; jangan mengulang penemuan pertama. Jangan menjadikan Tian syarat mutlak membuka makam yang sudah dimasuki sebelum kelahirannya. Bedakan dari tanda hitam para utusan.
 
 ## Pertemuan dan hubungan tokoh — keputusan editorial Bab 4
 
@@ -117,6 +117,6 @@ Penulis membaca sebagai editor sekaligus pembaca. Jangan mendahului cerita denga
 - Su Qingxue disiplin, cepat memilih kepentingan orang dekat di atas orang asing. Menutup informasi bila membuka kelemahan, memberi perintah langsung. Ling berhak memiliki sikap sendiri.
 - Han Tong memakai wewenang untuk keuntungan dan kesenangan pribadi, suka mempermalukan yang lemah di depan saksi, berhitung bila terancam kehilangan kedudukan.
 
-## Pemeriksaan wajib sebelum mengirim setiap bagian
+## Pemeriksaan wajib setiap bab dan revisi
 
-Baca catatan revisi aktif di Kesinambungan.md, akhir bagian sebelumnya dan adegan sumber yang berkaitan. Pisahkan versi ACC lama dari revisi aktif. Jika sumber hilang dan fakta menentukan adegan, minta kutipan, jangan mengarang penghubung. Telusuri mundur setiap klaim baru (terutama syarat mutlak, waktu, identitas, kemampuan, benda dan pengetahuan) dan cari contoh yang membantahnya. Periksa posisi, waktu tempuh, luka, barang bawaan dan saksi. Uji sebab → tindakan → akibat, termasuk alasan menempuh cara berisiko bila cara lain tersedia. Baca ulang draf dari sisi pembaca. Bila bertentangan, benahi sebelum kirim, jangan menambal dengan rahasia baru. Bila menyangkut perubahan kanon, minta keputusan penulis. Perbarui catatan kerja tiap bagian tanpa menyimpan prosa sebelum ACC bab.
+Ikuti [PraKirim.md](PraKirim.md) secara otomatis dari perencanaan sampai verifikasi. Tidak ada penyerahan per 1.000 kata. Bab 1 versi ACC di Novel/001.md tetap acuan, bukan versi padatnya. Aturan editorial berlaku bersama, bukan saling menggantikan. Ketentuan spesifik tokoh berlaku bila tokoh itu hadir; judul catatan bab terdahulu bukan perintah mengulang plot yang telah ditinggalkan.

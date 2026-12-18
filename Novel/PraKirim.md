@@ -1,0 +1,48 @@
+# Prosedur wajib sebelum menyerahkan bab
+
+Berlaku untuk setiap bab baru **dan setiap revisi**, termasuk revisi kecil. Editor menentukan selera dan kanon; pemeriksaan teknis dan perbaikan adalah tugas penulis naskah, tanpa permintaan kedua. Koreksi terdahulu tetap berlaku kecuali secara eksplisit diganti. Catat keputusan baru di pedoman yang relevan agar tidak bergantung pada riwayat chat.
+
+**Rencanakan → tulis utuh → audit kontradiksi → perbaiki → audit ulang → baca sebagai pembaca → verifikasi dan serahkan.** Jika ada masalah, kembali ke perbaikan. Jangan mengirim versi antara untuk menguji gaya, memberi nilai sendiri, atau meminta editor mencari kesalahan. Permintaan audit saja bukan izin menulis ulang.
+
+## 1. Tetapkan sumber dan arah
+
+- Baca README, Pedoman, Kesinambungan, Progres, Rancangan, naskah ACC terakhir dan adegan sumber terkait. Untuk bab pengganti, mulai dari akhir bab ACC **sebelumnya**. Pisahkan peristiwa versi yang diganti, draf, rencana rahasia dan fakta resmi. Jangan menggabungkannya. Bila ada konflik kanon yang hanya dapat diputuskan editor, hentikan dan tanyakan hal spesifik itu saja.
+- Kerjakan satu bab Indonesia per giliran. Tentukan tujuan mendesak Lin Tian, tindakan lawan selama waktu yang sama, keputusan yang mengubah keadaan, akibat serta janji cerita yang dibayar. Jangan melompat ke kehidupan sekte sebelum konflik danau beserta akibat langsungnya tertangani. Konflik boleh melintasi bab; jangan meninggalkannya demi subplot atau misteri pengganti.
+- Susun catatan kerja per adegan di luar naskah: waktu dan durasi, tempat, sudut pandang, orang yang hadir, tujuan, pengetahuan beserta sumbernya, kondisi masuk → tindakan → kondisi keluar. Gunakan catatan untuk memeriksa cerita, bukan sebagai paparan bagi pembaca.
+
+## 2. Tulis untuk pembaca yang cepat kehilangan minat
+
+Acuan gaya adalah **Novel/001.md versi ACC**, bukan versi ringkas di Draft. Mulai dari tekanan emosional penutup sebelumnya. Tulis prosa Indonesia modern yang akrab, sinematik, orisinal dan sesuai dunia persilatan. Narasi dominan. Pakai orang ketiga terbatas, pindah fokus saat berganti adegan dengan penanda tempat, waktu atau hubungan sebab yang jelas.
+
+- Pangkas kejadian yang tidak mengubah pilihan, risiko, hubungan, pengetahuan atau emosi. Jangan memangkas gerakan penghubung hingga adegan terasa seperti gambar terputus. Ikuti perhatian tokoh: pemicu, gerak, reaksi, benturan dan akibat. Variasikan panjang kalimat dan paragraf; hindari laporan kegiatan, pengulangan subjek dan satu paragraf untuk setiap gerakan.
+- Kenalkan tokoh, istilah dan kemampuan lewat tindakan yang mudah dibayangkan. Gunakan nama bila rujukan kabur. Hindari tokoh sampingan berlebihan, daftar logistik, sejarah panjang, perjalanan dan latihan rutin tanpa perkembangan. Ringkas perpindahan yang aman; perlambat momen penting agar akibatnya terasa.
+- Dialog punya maksud, suara khas dan menyatu dengan tindakan. Baca seolah diucapkan. Hindari basa-basi, interogasi berulang, nasihat, penjelasan motif tanpa kepentingan, kalimat sengaja samar dan sentimentalitas paksa. Jangan mengukur kualitas lewat persentase dialog atau pemangkasan kata.
+- Jaga Lin Tian sebagai pusat pengalaman, berdaya sesuai usia dan pengalaman. Musuh punya agenda dan strategi. Jangan lunakkan kekejaman atau hilangkan dampak fisik dan psikologis. Adegan tenang boleh menarik tanpa pertarungan. Akhiri dengan perubahan nyata dan alasan alami untuk terus membaca, bukan kejutan acak.
+
+## 3. Audit dua arah atas naskah lengkap
+
+Untuk setiap jawaban, cari bukti di teks. **Maju:** apakah setiap sebab menimbulkan akibat yang semestinya? **Mundur:** apakah setiap hasil punya penyebab, kesempatan dan persiapan sebelumnya? Cari juga bukti yang membantah asumsi sendiri.
+
+| Periksa | Pertanyaan yang wajib dijawab |
+|---|---|
+| Sambungan | Apakah pembukaan cocok dengan keadaan terakhir, umur, waktu, luka, janji, larangan, tujuan, perintah dan rahasia? Apakah akhir menyediakan keadaan awal yang mungkin untuk bab berikutnya? |
+| Pengetahuan | Siapa menyaksikan, mendengar, mengenali atau hanya menduga? Kapan dan lewat siapa informasi tiba? Bedakan kesaksian, kebohongan, fakta narator dan pengetahuan pembaca. Jangan menyamakan mengenal nama, wajah, suara dan hubungan pribadi. |
+| Waktu dan medan | Gambar urutan posisi, arah, jarak pandang, jangkauan suara/serangan, rute, lama perjalanan dan kegiatan simultan. Siapa tiba dulu? Benarkah ada waktu untuk mengobati, mengubur atau melarikan diri? |
+| Lawan | Uji dari sisi musuh: mengapa tidak memblokir jalan, menggeledah, mengikat, mengejar atau memanfaatkan sandera? Siapa berwenang memberi perintah? Apakah tembakan, sasaran dan risiko sejalan dengan tujuan menangkap hidup-hidup? |
+| Tubuh dan aksi | Telusuri tiap anggota tubuh, ikatan, posisi tangan, pegangan, arah serangan dan respons. Uji batas tenaga, biaya jurus, luka kumulatif, darah, rasa sakit, daya angkut dan pemulihan. Tunjukkan cara tokoh selamat; jangan pindahkan orang seketika. |
+| Inventaris dan saksi | Cocokkan jumlah orang, kendaraan, korban, saksi, barang, uang, pakaian, obat, senjata dan amunisi. Telusuri pemilik, perpindahan, barang rusak/hilang, jejak serta kemungkinan lokasi atau identitas terbongkar. |
+| Karakter | Apakah pilihan masuk akal dengan informasi saat itu, ketakutan, kebiasaan, kepentingan dan alternatif yang tersedia? Siapa membayar harga kemenangan? Adakah kebetulan atau kebodohan yang memudahkan plot? |
+
+## 4. Perbaiki dan uji ulang
+
+Catat temuan kerja dengan lokasi, bukti, dampak, perbaikan dan hasil uji ulang. Benahi akar masalah, bukan dengan kebetulan, kemampuan baru, surat atau rahasia dadakan. Telusuri perubahan ke adegan sebelum dan sesudahnya, termasuk pihak yang tidak sedang disorot. Ulangi **seluruh** audit pada teks hasil revisi, bukan hanya kalimat yang diubah. Periksa pula semua koreksi lama agar satu perbaikan tidak membatalkan yang lain.
+
+Baca ulang utuh tanpa mengandalkan catatan. Di mana pembaca kehilangan arah, perlu membaca dua kali, merasa menunggu, atau kehilangan minat? Dapatkah setiap gerakan penting dibayangkan tanpa menebak? Apakah emosi dan ketegangan berlanjut melewati pemisah adegan? Bila penyuntingan mengubah teks, periksa kembali kontinuitas dan ritmenya. Jangan mengklaim bebas kesalahan atau menandai pemeriksaan yang tidak dilakukan.
+
+## 5. Syarat penyerahan dan ACC
+
+- Sebelum mengirim, pastikan tidak ada temuan terbuka yang diketahui. Verifikasi judul, nama, istilah, tanda petik, pemisah adegan, paragraf ganda/terpotong dan **lebih dari 5.000 kata isi cerita**. Hitung berdasarkan spasi, kecualikan judul, pemisah dan penanda kutipan `>`. Panjang bukan target pemangkasan. Jangan tambahkan pengisi.
+- Periksa perubahan Git, jalankan `git diff --cached --check` setelah memilih berkas, pastikan hanya berkas yang dimaksud berubah. Simpan draf utuh di `Draft/`, bukan folder sementara. Commit dan push ke branch kerja; pastikan tautan menunjuk berkas yang benar di remote. Bila gagal, laporkan apa adanya. Jangan membuka atau menggabungkan PR tanpa permintaan.
+- Kirim hanya tautan GitHub, jumlah kata dan status singkat tanpa naskah, spoiler, rencana rahasia atau laporan audit kecuali diminta. Jangan otomatis maju ke bab berikutnya.
+- Setelah **ACC penuh** pindahkan versi yang disetujui ke `Novel/NNN.md` tanpa perubahan prosa. Pertahankan pemisah adegan, tanpa label bagian atau catatan editorial. Perbarui Progres dan Kesinambungan, termasuk konsekuensi terbuka, serta petakan dampak penggantian sumber ke progres terjemahan. Jangan diam-diam menimpa terjemahan.
+- Hanya bila diminta, terjemahkan naskah ACC ke `webnovel/` dalam bahasa Inggris alami sesuai pedomannya, tanpa menambah/menghilangkan isi. Selesaikan seluruh rentang yang diminta tanpa ACC per pecahan. Verifikasi cakupan, istilah, nomor, judul, batas adegan, jumlah kata, glosarium dan pemetaan sumber.

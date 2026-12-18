@@ -13,7 +13,7 @@ Acuan resmi: [Bab 1](001.md) dan [Bab 2](002.md). Nomor di bawah merujuk bagian 
 
 ## Kewajiban yang terus berlaku
 
-B5 ayah melarang membuka asal dan menekankan pertanyaan tentang dirinya; B10 ibu melarang memperlihatkan kitab kepada orang yang ditemui. Mencari Wen bukan izin membuka semua rahasia. Cek siapa tahu apa setiap perkenalan, pemeriksaan luka, pengungkapan kitab. Bedakan temuan, dugaan dan pengakuan. Jangan paksa akhir menggantung per 1.000 kata. Sebelum bab baru rencanakan satu bab, uji sebab akibat dua arah, perbarui catatan per bagian. Beri tahu editor saat minimum dan saat bab selesai.
+B5 ayah melarang membuka asal dan menekankan pertanyaan tentang dirinya; B10 ibu melarang memperlihatkan kitab kepada orang yang ditemui. Mencari Wen bukan izin membuka semua rahasia. Cek siapa tahu apa setiap perkenalan, pemeriksaan luka, pengungkapan kitab. Bedakan temuan, dugaan dan pengakuan. Jangan paksa akhir menggantung per 1.000 kata. Sebelum bab baru rencanakan satu bab, uji sebab akibat dua arah, ikuti [prosedur prapenyerahan](PraKirim.md) dan kirim status hanya setelah bab lengkap diperiksa ulang.
 ## Bab 2 — Anak yang Diburu (ACC)
 
 - Pagi: makam Yue di kaki bukit dekat tiga pinus (satu bercabang dua), nisan tanpa nama, kantong obat ikut dikubur. Perahu didorong ke danau. Tumit kiri Tian dibalut ulang setelah masuk air; lutut diobati. Wen mengenali keluarga lewat Yue, nama Tian dan cerita jendela. Tian hanya menduga siapa yang melukai ayahnya.
