@@ -34,8 +34,6 @@ Keep personal names in family-name-first order. Retain Tian'er, Yue'er and Ling'
 | Danau Bulan Sabit | Crescent Lake |
 | Paman Kakek Keempat | Fourth Granduncle |
 | meridian / dantian | meridians / dantian |
-| Desa Shiqiao | Shiqiao Village |
-| Penginapan Sumber Rezeki | Wellspring Inn |
-| Jurang Batu Putih / Gunung Batu Putih | White Stone Gorge / White Stone Mountain |
-| Pengurus Lin Bo | Steward Lin Bo |
-| kepala pengawal Kota Qinghe | commander of the Qinghe city guard |
+| peluit bambu | bamboo whistle |
+| Gunung Salju | Snow Mountain |
+| Tabib Sun | Physician Sun |
