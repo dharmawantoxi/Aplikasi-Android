@@ -10,4 +10,4 @@ Keluarga Lin diserang untuk merebut Lin Tian hidup-hidup. Shen Yue membawanya ke
 
 Masih pada hari kematian Shen Yue. Setelah memakamkan kedua orang tuanya, Lin Tian (7 tahun) menuntun Wen Shou yang terluka meninggalkan bukit ke barat. Zhao Wuhen hidup dan pengejaran belum berakhir. Lihat [kesinambungan](Kesinambungan.md).
 
-Bangun ulang Bab 3 dari akibat Bab 2 ini hanya atas permintaan. Draf lama Bab 1 dan 3 bukan acuan. Terjemahan Bab 2 baru belum dibuat.
+Bangun ulang Bab 3 dari akibat Bab 2 ini hanya atas permintaan. Draf lama Bab 1 dan 3 bukan acuan. Bab 2 telah diterjemahkan menjadi Chapter 6–8.

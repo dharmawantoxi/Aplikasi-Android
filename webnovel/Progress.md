@@ -12,14 +12,12 @@ Source: [Bab 1 — Malam Terakhir Keluarga Lin](../Novel/001.md), approved revis
 
 Bab 1: **13,081 words**.
 
-Current [Bab 2 — Suara dari Seberang Danau](../Novel/002.md): not yet translated. Chapters 6–10 below are legacy translations of [Anak yang Diburu](https://github.com/dharmawantoxi/Aplikasi-Android/blob/2bbbf6a/Novel/002.md), not current continuity. Chapter breaks replace scene dividers before Chapters 8, 9 and 10.
+Source: [Bab 2 — Suara dari Seberang Danau](../Novel/002.md). Complete. Replaces the former Chapters 6–10.
 
 | Chapter | Source lines | Story words |
 |---|---|---:|
-| [6. A Grave Without a Name](006.md) | 5–301 | 2,309 |
-| [7. A Hundred Pieces of Silver](007.md) | 303–603 | 2,332 |
-| [8. The Boy Who Wouldn’t Speak](008.md) | 607–893 | 2,396 |
-| [9. Prisoners of White Stone Gorge](009.md) | 897–1225 | 2,615 |
-| [10. The Man in the Silver Mask](010.md) | 1229–1549 | 2,425 |
+| [6. The Whistle on the Red Cord](006.md) | 5–263 | 2,696 |
+| [7. A Voice Across the Lake](007.md) | 265–527 | 2,640 |
+| [8. Two Short Blasts, One Long](008.md) | 529–803 | 2,593 |
 
-Bab 2: **12,077 words**. Total: **25,158 words**. Historical totals. Remap from Chapter 6 when translation is requested.
+Bab 2: **7,929 words**. Total: **21,010 words**. Next: Chapter 9 upon approval of Bab 3.
