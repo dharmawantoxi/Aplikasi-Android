@@ -16,8 +16,7 @@ Ikuti semua ketetapan penulis dan kesinambungan cerita.
 Jangan mengubah canon tanpa persetujuan saya.
 Tulis satu bab dalam satu waktu.
 Setiap bab harus lebih dari 5.000 kata.
-Kirim draf di chat sekitar 1.000 kata per bagian. Tunggu koreksi atau persetujuan sebelum melanjutkan.
-Jangan ubah repo untuk draf. Hanya setelah saya ACC keseluruhan bab, satukan semua bagian tanpa mengubah isi dan perbarui progres.
+Simpan draf lengkap yang sudah diperiksa di Draft/ dalam repo. Di chat cukup kirim tautan dan status singkat, tanpa naskah. Setelah ACC penuh, pindahkan ke Novel/ dan perbarui progres.
 
 Lanjutkan dari bab terakhir.
 ```

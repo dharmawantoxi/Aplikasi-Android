@@ -70,7 +70,7 @@ Jangan menganggap pembaca sudah tahu aturan dunia persilatan. Saat latihan, bend
 
 ## Proses editorial yang disepakati
 
-Penulis adalah editor utama. Satu bab dikerjakan bertahap di chat, sekitar 1.000 kata per kiriman. Tunggu koreksi atau izin melanjutkan. Bagian bukan bab terpisah dan tidak wajib berakhir dengan kejutan. Persetujuan bagian tidak sama dengan ACC keseluruhan bab. Jangan menyimpan draf ke repo. Setelah ACC penuh, satukan narasi yang disetujui tanpa mengubah kalimat, hilangkan label bagian dan catatan editorial, pertahankan pemisah adegan. Perbarui progres dan hitung kata. Tidak ada batas atas kaku. Bab 1 adalah acuan gaya. Bila ketetapan lama bertentangan dengan naskah ACC, tandai untuk editor, jangan mengubah naskah diam-diam.
+Penulis adalah editor utama. Simpan satu bab lengkap yang sudah diperiksa di Draft/ dalam repo. Kirim hanya tautan dan status singkat di chat. Setelah ACC penuh, pindahkan ke Novel/ narasi yang disetujui tanpa mengubah kalimat, hilangkan label bagian dan catatan editorial, pertahankan pemisah adegan. Perbarui progres dan hitung kata. Tidak ada batas atas kaku. Bab 1 adalah acuan gaya. Bila ketetapan lama bertentangan dengan naskah ACC, tandai untuk editor, jangan mengubah naskah diam-diam.
 
 ## Pengetahuan tokoh dan dialog — keputusan editorial Bab 2
 
