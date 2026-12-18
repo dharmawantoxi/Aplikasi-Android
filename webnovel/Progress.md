@@ -12,7 +12,7 @@ Source: [Bab 1 — Malam Terakhir Keluarga Lin](../Novel/001.md), approved revis
 
 Bab 1: **13,081 words**.
 
-Source: [Bab 2 — Anak yang Diburu](../Novel/002.md), approved Indonesian text. Complete. Chapter breaks replace scene dividers before Chapters 8, 9 and 10.
+Current [Bab 2 — Suara dari Seberang Danau](../Novel/002.md): not yet translated. Chapters 6–10 below are legacy translations of [Anak yang Diburu](https://github.com/dharmawantoxi/Aplikasi-Android/blob/2bbbf6a/Novel/002.md), not current continuity. Chapter breaks replace scene dividers before Chapters 8, 9 and 10.
 
 | Chapter | Source lines | Story words |
 |---|---|---:|
@@ -22,4 +22,4 @@ Source: [Bab 2 — Anak yang Diburu](../Novel/002.md), approved Indonesian text.
 | [9. Prisoners of White Stone Gorge](009.md) | 897–1225 | 2,615 |
 | [10. The Man in the Silver Mask](010.md) | 1229–1549 | 2,425 |
 
-Bab 2: **12,077 words**. Total: **25,158 words**. Next: Chapter 11, after Indonesian Bab 3 is approved.
+Bab 2: **12,077 words**. Total: **25,158 words**. Historical totals. Remap from Chapter 6 when translation is requested.
