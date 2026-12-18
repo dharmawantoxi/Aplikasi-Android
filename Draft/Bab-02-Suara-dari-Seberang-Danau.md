@@ -92,9 +92,15 @@ Zhao Wuhen menyentakkan tali itu hingga putus. Ujung yang pendek tersangkut di s
 
 Dari bawah gerbang, Sun Yao berjalan kembali sambil menyeka kedua tangan dengan kain. Ia membisikkan beberapa patah kata ke telinga Zhao Wuhen, kemudian menyerahkan selembar kertas yang diambilnya dari kantong obat.
 
-“Orang-orang yang berangkat semalam lewat jalan pemburu seharusnya sudah sampai di sisi barat danau,” kata Sun Yao. “Kalau mereka masih hidup, arus akan membawa mereka ke sini.”
+“Orang-orang yang kaukirim semalam sudah memeriksa muara di selatan,” kata Sun Yao. “Tertutup longsoran. Tinggal yang di utara.”
 
-Angin gunung mengangkat ujung kertas ketika Zhao Wuhen membukanya. Lin Zhentian melihat gambar dua aliran sungai yang bercabang di antara pegunungan.
+Angin gunung mengangkat ujung kertas ketika Zhao Wuhen membukanya. Lin Zhentian melihat gambar dua aliran sungai yang bercabang di antara pegunungan. Kuku Sun Yao menyusuri cabang sebelah utara sampai ke sebuah teluk kecil.
+
+“Suruh mereka siapkan perahu di tanjung,” kata Zhao Wuhen. “Aku mau dua orang di tebing sebelum kita sampai.”
+
+“Di sana hanya ada satu jalan naik. Seorang pemanah saja sudah cukup menutupnya.”
+
+“Kalau begitu, bawa sisanya memutar lewat air terjun. Jangan bergerak sebelum mendengar peluit.”
 
 Delapan tahun lalu, ketika mereka bertiga memasuki makam, Sun Yao menghabiskan sebagian besar waktunya menyalin tulisan kuno di dinding. Bahkan ketika Lin Cangshan memanggilnya untuk memeriksa perahu, orang tua itu masih membawa kuas dan kertas.
 
@@ -264,7 +270,7 @@ Sedikit demi sedikit Wen Shou berhasil mengetahui apa yang terjadi di lorong dek
 
 “Dia lihat gambarku dulu. Yang di kain hitam.”
 
-Wen Shou menoleh ke perahu yang masih tersangkut di pasir. Dari atas tebing di dekat air terjun tadi, ia bisa melihatnya dengan jelas. Ia menurunkan Lin Tian dari batu. Baru saja ia hendak menyuruhnya naik ke bukit agar ia bisa menghanyutkan perahu itu, anak itu meraih ranting di tangannya.
+Wen Shou menoleh ke perahu yang masih tersangkut di pasir. Dari atas tebing di dekat air terjun tadi, ia bisa melihatnya dengan jelas. Ia menurunkan Lin Tian dari batu. Ia hendak menghanyutkan perahu itu sebelum ada orang lain yang melihatnya. Lin Tian meraih ranting di tangannya untuk menggambar lagi.
 
 Dari seberang danau terdengar bunyi peluit.
 
@@ -300,7 +306,7 @@ Kali ini Wen Shou menangkap pinggangnya dan langsung membawanya masuk ke balik a
 
 Wen Shou tetap menahan mulutnya. Dengan sebelah tangan ia menyibak ranting di depan wajah Lin Tian.
 
-“Lihat siapa yang duduk di belakang ayahmu.”
+“Lihat siapa yang ada di belakang ayahmu.”
 
 Di tengah perahu, dua orang berseragam hitam duduk mendayung. Di antara keduanya berdiri seorang lelaki berambut putih di kedua pelipis. Sebelah lengannya terikat pada dada. Di tangan kanannya tergantung seutas tali merah dengan peluit bambu di ujungnya.
 
@@ -322,7 +328,7 @@ Wen Shou menurunkan tangan dari mulutnya. Perahu itu sedang melintasi teluk keci
 
 Di sisi barat, dari arah air terjun, sekawanan burung mendadak beterbangan.
 
-Wen Shou meraba pinggangnya. Tadi ketika mendengar bunyi perahu bergesekan dengan batu, ia meninggalkan pedangnya di samping makam Shen Yue. Tiga puluh langkah mendaki lereng terbuka memisahkan mereka dari senjata itu.
+Wen Shou meraba pinggangnya. Tadi ketika mendengar bunyi perahu bergesekan dengan batu, ia meninggalkan pedangnya di samping makam Shen Yue. Ada tiga puluh langkah dari sini ke makam. Di sepanjang kaki lereng, air hujan menggerus tanah hingga membentuk parit yang cukup dalam bagi seorang anak.
 
 Di atas air, pendayung di sebelah kiri mengangkat dayung. Perahu berbelok ke arah mereka.
 
@@ -342,7 +348,9 @@ Lin Zhentian menoleh. Adik seperguruannya sedang mengamati sepotong kayu yang ti
 
 “Seharusnya kau minta aku mengantar mereka sampai ke kota.”
 
-Lin Zhentian menunduk. Sejak naik ke perahu ia berusaha menggeser tali yang mengikat kedua kakinya ke paku yang mencuat di bawah bangku pendayung depan. Kini simpulnya sudah tersangkut, tetapi setiap kali ia menarik kaki, yang bergerak justru penyangga bangku itu.
+Sebelum naik ke perahu, Zhao Wuhen sendiri yang menggeledahnya, mengikat pergelangan tangannya dan menekan titik di pergelangan tangannya hingga kesepuluh jarinya mati rasa. Kedua kakinya ditambatkan pada penyangga bangku depan dengan tali berlapis kulit. Sudah sekian lama Lin Zhentian menariknya sedikit demi sedikit dengan kaki kiri. Kulit itu bahkan tak tergores paku. Namun setiap kali perahu terangkat ombak, ada yang berderak di bawah bangku.
+
+Ia menunggu ombak berikutnya. Kali ini kepala paku ikut terangkat.
 
 Di belakangnya Zhao Wuhen kembali meniup peluit.
 
@@ -354,9 +362,13 @@ Ia segera memalingkan wajah. Terlambat.
 
 “Rupanya benar perahu itu,” kata Zhao Wuhen.
 
-Ia menyelipkan peluit ke balik ikat pinggang, lalu mengangkat tangan memberi isyarat ke arah tebing. Dari atas sana terdengar sahutan peluit pendek. Pemanah yang bersembunyi di antara bebatuan berbalik dan mengarahkan busurnya ke pohon willow.
+Ia mengikat sisa tali peluit pada gesper sabuknya, lalu mengangkat tangan memberi isyarat ke arah tebing. Dari atas sana terdengar sahutan peluit pendek. Pemanah yang bersembunyi di antara bebatuan berbalik dan mengarahkan busurnya ke pohon willow.
 
-“Panggil dia sekali lagi.”
+“Bidik yang dewasa saja! Bakal kupenggal kepala siapa pun yang melukai anak itu!”
+
+Lalu ia menekan ibu jari ke luka di paha Lin Zhentian.
+
+“Sekali lagi. Suruh dia kemari.”
 
 Lin Zhentian menatap mulut terowongan yang gelap. Di sebelah baratnya ada bekas longsoran yang membentuk dinding batu curam di tepi danau. Siapa pun yang menghindari pemanah dengan berlari menyusuri tepian akan terhenti di sana.
 
@@ -364,23 +376,23 @@ Ia menghirup udara sedalam yang sanggup ditahan paru-parunya.
 
 “Tian'er! Naik ke bukit!”
 
-Zhao Wuhen menghantam tengkuknya. Dahi Lin Zhentian membentur tepi perahu. Ia merapatkan kedua lutut ke dada, menumpukan telapak kaki pada bangku di belakangnya, lalu menendang sekuat tenaga.
+Pukulan Zhao Wuhen membuat dahinya membentur sisi perahu. Pendayung di belakangnya buru-buru bangkit untuk menahannya. Begitu berat tubuh lelaki itu terangkat dari bangku, Lin Zhentian menyelipkan tumit kiri di bawah papan tempat duduknya dan menjatuhkan diri ke luar perahu.
 
-Kayu tua itu patah pada sambungan paku. Lin Zhentian menjatuhkan diri ke danau sambil menyeret pendayung yang duduk di atasnya.
+Tali menegang. Terdengar bunyi kayu pecah, disusul teriakan pendayung yang ikut terjungkal ketika mencoba meraih kerahnya.
 
 ***
 
 Lin Tian melihat ayahnya jatuh ke air tepat ketika Wen Shou mendorongnya ke balik batang pohon.
 
-Anak panah pertama menghantam akar willow, menembus kayu sampai separuh batangnya. Anak panah kedua melintas di atas kepala mereka dan menancap di pasir di antara kedua kaki seorang lelaki yang baru muncul dari arah air terjun.
+Anak panah menghantam akar willow tepat di tempat kepala Wen Shou tadi. Dari sela akar Lin Tian melihat sepasang sepatu menginjak pasir di hadapannya.
 
-Lelaki itu mengangkat golok untuk melindungi kepala sambil berteriak mengumpat pemanah di seberang. Di belakangnya masih ada dua orang lagi. Yang paling belakang membawa jala dengan deretan pemberat besi di sepanjang tepinya.
+Seorang lelaki bergolok membungkuk hendak mencengkeram rambutnya. Di belakangnya masih ada dua orang lagi. Yang paling belakang membawa jala dengan deretan pemberat besi di sepanjang tepinya.
 
-Wen Shou mendorong Lin Tian ke arah lereng.
+Wen Shou menendang pergelangan tangan lelaki itu dan mendorong Lin Tian masuk ke parit.
 
-“Ambil pedang Paman!”
+“Tunduk! Ikuti parit sampai ke pinus!”
 
-Lin Tian berlari. Ketika telapak kaki kirinya menginjak tanah, rasa perih menjalar dari tumit sampai ke betis. Ia terjatuh, bangkit dengan kedua tangan penuh pasir, lalu meneruskan larinya dengan bertumpu pada ujung kaki.
+Lin Tian berlari membungkuk di antara kedua dinding tanah. Ketika telapak kaki kirinya menginjak tanah, rasa perih menjalar dari tumit sampai ke betis. Ia terjatuh, bangkit dengan kedua tangan penuh pasir, lalu meneruskan larinya dengan bertumpu pada ujung kaki.
 
 Di belakangnya terdengar gemerincing besi. Bayangan hitam melewati kepalanya dan terbentang lebar di atas rerumputan.
 
@@ -394,7 +406,9 @@ Bunyi tulang patah terdengar sampai ke lereng.
 
 Kedua kaki lelaki itu terkulai. Ia jatuh terduduk di antara akar pohon, tepat di tempat Shen Yue mengembuskan napas terakhirnya.
 
-Lin Tian memaksa dirinya kembali berlari.
+Di ujung parit, Lin Tian merangkak naik ke balik gundukan tanah. Dari sana ia melihat kedua lelaki bergolok memisahkan diri, seorang di tiap sisi Wen Shou. Tangan Paman meraba pinggangnya lagi.
+
+Baru saat itu Lin Tian mengerti apa yang dicari Paman sejak tadi.
 
 Di atas bukit kecil itu, pedang Wen Shou masih tertancap di samping lempengan batu yang baru diukir separuh. Lin Tian meraih gagangnya dengan kedua tangan, menjejakkan kaki kanan di atas batu, lalu menarik sekuat tenaga.
 
@@ -432,7 +446,7 @@ Wen Shou menangkis sekali. Golok lawannya terangkat tinggi, membuka seluruh bagi
 
 Ia membiarkan lelaki itu pingsan di rerumputan dan segera menarik Lin Tian ke balik pohon pinus.
 
-Di seberang danau, kedua pemanah di tanjung sudah berlari menyusuri tepian. Pemanah di atas tebing masih di tempatnya, tetapi dari sudut itu bukit melindungi mereka selama mereka tidak mendekati tepinya.
+Kedua pemanah dari tanjung kini sudah melewati ujung teluk. Sesekali bulu putih di tabung panah mereka tampak di sela gelagah di utara muara. Pemanah di atas tebing masih di tempatnya, tetapi dari sudut itu bukit melindungi mereka selama mereka tidak mendekati tepinya.
 
 Lin Tian berusaha melihat ke danau dari sela akar pohon.
 
@@ -442,7 +456,7 @@ Lin Tian berusaha melihat ke danau dari sela akar pohon.
 
 “Dia bisa berenang. Dulu Ayah yang mengajariku.”
 
-Ia terus mencari di antara riak air. Perahu panjang itu berputar perlahan. Seorang pendayung berlutut di haluan sambil menjulurkan dayung ke air. Rekannya sudah berpegangan pada salah satu sisi perahu. Dengan dibantu lelaki berambut putih, ia mengangkat sesuatu yang berat dari bawah permukaan danau.
+Ia terus mencari di antara riak air. Perahu panjang itu berputar perlahan. Seorang pendayung berlutut di haluan sambil menjulurkan dayung ke air. Rekannya sudah memanjat kembali dan kini berpegangan pada sisi perahu. Dengan dibantu lelaki berambut putih, ia mengangkat sesuatu yang berat dari bawah permukaan danau.
 
 Mula-mula terlihat rambut hitam yang panjang, lalu jubah biru tua dan wajah yang berlumuran darah.
 
@@ -498,13 +512,13 @@ Ia melangkah keluar dari balik pinus. Pandangan Zhao Wuhen langsung beralih ke r
 
 “Turunkan anak itu dulu.”
 
-Ia menarik rambut Lin Zhentian, mengangkat wajahnya dari papan dan menghadapkan kepalanya ke bukit. Di bawah dagu lelaki itu kini menempel sebilah pisau pendek.
+Zhao Wuhen mengaitkan ujung sepatu di bawah bahu Lin Zhentian dan menggulingkannya hingga wajahnya menghadap bukit. Di bawah dagu lelaki itu kini menempel sebilah pisau pendek.
 
 “Satu nyawa ditukar satu nyawa. Kau antar anaknya sampai ke air, aku lepaskan ayahnya.”
 
 Dari balik pohon, Lin Tian melihat bibir ayahnya bergerak. Ia menunggu suara itu sampai kepadanya seperti tadi. Yang terdengar hanya bunyi air menampar lambung perahu.
 
-Sambil menunggu jawaban, Wen Shou menyandarkan busur pada batang pinus dan berlutut di balik akar yang mencuat. Ia menanggalkan jubah, menggulungnya di bawah siku kiri untuk menyangga lengan yang terluka, lalu menancapkan ketiga anak panah di tanah dalam jangkauan tangan kanan.
+Wen Shou mundur selangkah ke balik pinus. Di luar pandangan Zhao Wuhen, ia menyandarkan busur pada batang pinus dan berlutut di balik akar yang mencuat. Ia menanggalkan jubah, menggulungnya di bawah siku kiri untuk menyangga lengan yang terluka, lalu menancapkan ketiga anak panah di tanah dalam jangkauan tangan kanan.
 
 “Kau mau aku percaya kau akan melepaskan Zhentian?”
 
@@ -532,21 +546,23 @@ Setiap kali Lin Zhentian hendak mengusir kawanan kera yang turun mencuri buah pe
 
 Sampai keesokan paginya, telinga itu masih berdenging.
 
-Di haluan perahu, Lin Zhentian mendadak menjatuhkan dagu ke dada, menjepit punggung pisau di antara rahang dan tulang selangka. Zhao Wuhen menarik tangannya. Pada saat yang sama, Lin Zhentian membuka mulut.
+Zhao Wuhen rupanya juga ingat. Ia segera menarik pisau dari leher Lin Zhentian dan menutup telinga kanannya dengan punggung tangan sambil memiringkan kepala hingga telinga kiri menempel pada bahu.
 
-Permukaan danau di depan perahu amblas membentuk cekungan lebar.
+Lin Tian menunggu air danau bergolak seperti air kolam di kebun Kakek. Ayah membuka mulut. Yang keluar hanya darah.
 
-Deru yang menyusulnya menenggelamkan suara air terjun. Meskipun sudah menutup telinga, Lin Tian masih merasakan getarannya sampai ke gigi. Di puncak pohon, dahan-dahan pinus terayun keras dan ratusan buah pinus berjatuhan di sekelilingnya.
+Namun di samping Lin Tian ada yang menarik napas. Tanah di bawah sikunya bergetar. Ketika ia menoleh, kedua ujung jubah yang tergulung di bawah lengan Wen Shou sudah berkibar lurus ke arah danau.
 
-Kedua pendayung roboh. Darah mengalir dari telinga mereka. Zhao Wuhen terhuyung sampai ke bangku belakang, menabrak salah satu dayung hingga patah.
+Deru itu datang dari atas kepalanya. Ia buru-buru merapatkan telapak tangan ke telinga. Ayah telah memperdaya lelaki itu. Ia sendiri pun ikut tertipu.
 
-Wen Shou sudah meraih busur.
+Di perahu, kedua pendayung jatuh menimpa dayung. Salah satu gagangnya patah. Zhao Wuhen terhuyung dan jatuh terduduk di bangku belakang.
+
+Darah mengalir dari sudut bibir Wen Shou. Ia menyekanya dengan bahu kanan sambil meraih busur.
 
 Sambil menjatuhkan tubuh ke belakang, ia menumpukan telapak kaki kanan pada pegangan busur. Tangan kirinya yang ditopang gulungan jubah menahan batang panah agar tak bergeser. Begitu kaki kanannya lurus, ia melepaskan tali dari genggaman tangan kanan.
 
 Zhao Wuhen menepis anak panah pertama dengan pisau. Wen Shou sudah menekuk lutut dan memasang panah kedua sebelum percikan air di samping perahu surut. Ketika Zhao Wuhen berusaha menegakkan tubuh, anak panah kedua menembus paha kirinya dan menancap pada bangku di bawahnya.
 
-Di haluan, Lin Zhentian menarik kedua kakinya hingga bisa menjangkau potongan kayu yang masih tersangkut di tali. Ia menyentakkannya lepas, lalu bangkit dengan berpegangan pada sisi perahu. Di antara kedua kepalannya mencuat ujung kayu setajam tombak.
+Di haluan, Lin Zhentian menekuk kaki kirinya. Sepotong penyangga bangku masih tersangkut di tali yang menjuntai dari pergelangan kakinya. Ia menjepit kayu itu di antara kedua pergelangan tangannya yang terikat dan menyeret diri melewati pendayung pertama dengan bertumpu pada siku.
 
 Wen Shou melihat kedua pendayung tak lagi bergerak. Perahu itu mulai terseret ke tengah danau. Ia menjatuhkan busur, menyambar pedang dan berlari menuruni lereng.
 
@@ -556,7 +572,9 @@ Ia baru mencapai nisan ibunya ketika terdengar bunyi tali busur dari atas tebing
 
 Wen Shou memutar tubuh dan menebas anak panah yang mengarah ke punggungnya. Dari balik pepohonan di sebelah utara, kedua pemanah lain muncul di tepi air. Mereka mengangkat busur hampir bersamaan.
 
-Di haluan, Lin Zhentian melangkahi pendayung yang roboh dan mengangkat potongan kayu di atas leher Zhao Wuhen. Kedua pemanah di tepian menggeser bidikan mereka dari Wen Shou ke punggungnya.
+Punggung pendayung kedua menjadi tumpuan Lin Zhentian untuk bangkit berlutut. Ujung kayu yang runcing sudah di atas tenggorokan Zhao Wuhen ketika salah seorang pemanah di tepian berteriak, “Dia mau membunuh Tuan Zhao!”
+
+Kedua busur beralih dari Wen Shou ke arah perahu.
 
 ***
 
@@ -568,7 +586,7 @@ Anak panah pertama menembus sisi perahu. Yang kedua menghantam punggung Lin Zhen
 
 Lin Tian berhenti berlari.
 
-Ayahnya masih berdiri di haluan. Kayu di tangannya terlepas. Ia menunduk memandang ujung besi di dadanya, kemudian berbalik perlahan ke arah bukit.
+Ayahnya masih berlutut di depan lelaki itu. Kayu di tangannya terlepas. Ia menunduk memandang ujung besi di dadanya, kemudian berbalik perlahan ke arah bukit.
 
 Lin Tian melambaikan tangan.
 
@@ -584,7 +602,7 @@ Isyarat yang sama seperti ketika mereka berburu dan ia harus merunduk supaya tid
 
 Lin Tian menjatuhkan diri ke rumput.
 
-Anak panah dari tebing melintas di atas kepalanya, menuju Wen Shou yang berlari menjemputnya. Wen Shou merendahkan bahu, membiarkan anak panah lewat di atas tengkuknya, lalu berputar mengikuti ayunan pedang. Bilah itu terlepas dari tangannya dan melesat ke arah tebing.
+Di lereng di belakangnya, Wen Shou sedang berlari turun menjemputnya. Anak panah dari tebing melesat ke arah leher Wen Shou. Wen Shou merendahkan bahu, membiarkan anak panah lewat di atas tengkuknya, lalu berputar mengikuti ayunan pedang. Bilah itu terlepas dari tangannya dan melesat ke arah tebing.
 
 Pemanah di atas sana jatuh ke air dengan pedang menembus perutnya.
 
@@ -596,7 +614,7 @@ Kali ini, bahkan dari atas bukit, Lin Tian bisa mendengar suara ayahnya.
 
 Zhao Wuhen mendongak.
 
-Lin Zhentian menerjangnya. Bahunya menghantam dada lelaki itu tepat di tempat Kakek Fu melukainya semalam. Keduanya terlempar melewati sisi perahu dan jatuh ke danau.
+Lin Zhentian menolakkan kaki kirinya pada rusuk perahu dan menerjangnya. Bahunya menghantam dada lelaki itu tepat di tempat Kakek Fu melukainya semalam. Keduanya terlempar melewati sisi perahu dan jatuh ke danau.
 
 Air menyembur tinggi. Perahu panjang itu terbalik, menumpahkan kedua pendayung ke air. Sesaat kemudian, di bawah lambung yang mengapung terbalik, warna merah mulai menyebar.
 
@@ -613,6 +631,8 @@ Di balik lereng, Lin Tian mengintip dari sela akar pinus dan mulai menghitung da
 Pada hitungan keempat puluh, Wen Shou muncul seorang diri.
 
 Ia menarik napas dan menyelam kembali.
+
+Di sisi lain lambung yang terbalik, sebuah tangan mencengkeram patahan dayung. Lin Tian sempat melihat rambut putih di pelipis lelaki yang menyandarkan dagu pada kayu itu sebelum arus membawanya melewati ujung perahu ke arah tanjung.
 
 Lin Tian mulai menghitung dari awal.
 
@@ -684,17 +704,37 @@ Wen Shou menelan ludah. Ia harus berdeham sebelum bisa menjawab.
 
 “Cukup.”
 
-Ia mematahkan ujung panah yang menembus dada Lin Zhentian, mengangkat sahabatnya ke bahu kanan dan membawa lelaki itu mendaki lereng. Lin Tian mengikuti dari belakang sambil memegangi ujung jubah ayahnya agar tidak terseret di tanah.
+Wen Shou mencoba mengangkat Lin Zhentian. Baru setengah berdiri, lututnya sudah tertekuk kembali. Lin Tian mengulurkan tangan untuk membantunya.
+
+“Ambilkan jubah Paman di atas, Tian'er.”
+
+Mereka membaringkan Lin Zhentian di atas jubah hijau itu. Wen Shou melilitkan kedua ujungnya pada pinggang dan berjalan mundur mendaki lereng. Setiap kali ia berhenti untuk menarik napas, Lin Tian menyelipkan batu di bawah kaki ayahnya agar tubuhnya tidak merosot.
 
 Di atas bukit, lelaki yang urat kakinya dipotong Wen Shou sudah sadar. Ia berusaha merangkak menuruni lereng di sisi lain. Begitu melihat Wen Shou kembali, ia segera berhenti dan mengangkat kedua tangan.
 
-Wen Shou membaringkan Lin Zhentian di samping makam Shen Yue, lalu menghampiri lelaki itu. Lin Tian melihatnya berjongkok untuk mendengarkan sesuatu. Tak lama kemudian, ia meninggalkan lelaki itu dalam keadaan terikat dan berjalan ke tepi bukit menghadap utara.
+Wen Shou berhenti di bawah pinus. Ia mengikat tangan lelaki itu dengan sisa tali di pinggang lelaki itu, lalu menunjuk jalan setapak di belakang bukit.
 
-Di tepi utara, jauh di seberang teluk, sesekali terlihat kilatan cahaya pada mata tombak di sela batang pohon. Pemanah yang melarikan diri tadi sudah mencapai barisan berkuda itu. Di belakangnya, dua orang turun dari kuda dan berlari menuju air.
+“Berapa orang lagi yang lewat sana?”
 
-Ketika ditanya dari mana bantuan akan datang, tawanan itu menunjuk jalan yang harus dilalui pasukan berkuda. Mereka perlu memutari dua teluk dan menyeberangi hulu air terjun untuk sampai ke bukit. Wen Shou pernah menempuh jalan yang sama kemarin. Bahkan dengan berganti kuda di tengah jalan, mereka masih memerlukan hampir satu jam.
+“Cuma kami berempat. Yang berkuda masih di utara.”
 
-Di belakang ketiga pinus, sebidang batu miring membentang sampai ke punggung tebing di atas bekas longsoran. Dari sana Wen Shou bisa membawa Lin Tian keluar ke barat. Kuda tak akan bisa mengikuti mereka.
+Wen Shou menyeretnya ke balik punggung bukit dan mengikatnya pada pohon di bawah jalan setapak. Dari sana bahkan pucuk ketiga pinus tak kelihatan.
+
+Dari sela pinus Lin Tian melihat kilatan mata tombak di seberang teluk utara. Dua orang berkuda turun di tanjung dan berlari ke air sambil mengulur tali. Yang lain mengikuti lengkung teluk menjauhi mereka.
+
+“Mereka bisa lewat jalan pemanah tadi,” bisik Lin Tian.
+
+Wen Shou menunjuk celah di antara gelagah. Dari atas bukit terlihat jalur sempit yang menghubungkan tanjung dan muara. Di tengahnya, sebilah titian kayu melintang di atas aliran air yang deras.
+
+“Tunggu di balik pinus. Kalau ada yang naik, panggil Paman.”
+
+Lin Tian melihat Wen Shou turun ke tepi utara dengan golok rampasan. Di ujung titian, ia menyelipkan golok ke bawah papan dan menekannya dengan kaki. Patok kayu terangkat dari tanah. Arus memutar titian itu, menghantamkannya ke batu sampai patah.
+
+Ketika Wen Shou kembali, ia duduk lama di samping Lin Tian. Tangan kanannya gemetar sewaktu hendak melepaskan golok. Lin Tian membantunya membuka jari-jarinya satu per satu.
+
+“Sekarang mereka harus memutar lewat hulu,” katanya setelah napasnya reda. “Kemarin Paman naik kuda dari sana. Hampir sejam baru sampai di air terjun.”
+
+Di belakang pinus ada jalan keluar yang sudah dilihat Lin Tian sewaktu mengambil jubah. Sebidang batu miring membentang ke barat, melewati puncak longsoran. Di bawahnya tebing terjal. Ia tak tahu bagaimana caranya membawa Ayah lewat sana.
 
 Lin Tian mengambil sekop kecil dari samping nisan. Ia sudah berhasil mengangkat segumpal tanah ketika Wen Shou kembali.
 
@@ -704,15 +744,29 @@ Wen Shou mengambil keranjangnya dari balik pinus. Ia mengeluarkan sisa kain pemb
 
 “Kau bantu Paman mengangkat batunya.”
 
-Di bawah lapisan rumput, akar ketiga pinus saling melilit. Berkali-kali Wen Shou harus menancapkan mata sekop pada akar yang sama untuk memutuskannya. Setiap kali sabuk di bahunya kembali basah, ia berhenti sebentar untuk mengencangkannya. Lin Tian mengangkat batu-batu kecil dan menyeret akar ke pinggir lubang sampai kuku-kukunya berdarah.
+Wen Shou menyibakkan rumput di sisi kanan makam Shen Yue. Alih-alih menggali dari atas, ia menyingkirkan sebagian tanah yang tadi ditimbunnya dan mengikis dinding lubang dari samping. Tanah di bawah akar pinus itu lunak. Lin Tian menggali dengan kedua tangan dari ujung yang lain sampai tampak sudut kantong obat ibunya.
 
-Kali ini ia tidak pergi ketika tanah mulai menutupi wajah ayahnya. Ia berlutut di tepi lubang, menyingkirkan kerikil dari setiap sekop tanah yang hendak dituangkan Wen Shou ke sana.
+“Jangan lebih dalam lagi, Paman. Nanti tangannya tidak sejajar.”
+
+Wen Shou berhenti. Setelah melihat letak kantong itu, ia mengangguk dan mulai meratakan tanah di bagian kaki.
+
+Kali ini Lin Tian tidak pergi ketika tanah mulai menutupi wajah ayahnya. Ia berlutut di tepi lubang, menyingkirkan kerikil dari setiap sekop tanah yang hendak dituangkan Wen Shou ke sana.
 
 Ketika mereka selesai, barisan kuda sudah melintasi teluk pertama.
 
-Wen Shou menutup kedua gundukan dengan lempengan rumput yang mereka sisihkan. Ia mengikis huruf pertama nama Shen Yue dari nisan, membalik batu itu dan menanamnya di antara kedua makam, rata dengan tanah.
+Lin Tian mengangkat batu nisan ibunya. Ia ingin meminta Paman menuliskan nama Ayah di sebelah nama Ibu, tetapi di seberang teluk, mata tombak yang tadi berkilat di antara pepohonan sudah tampak berderet di jalan mendaki bukit.
 
-Tepat di belakangnya tumbuh tiga pohon pinus. Salah satu batangnya bercabang dua sejak dekat pangkal.
+“Orang yang Paman ikat tadi tahu kita di sini.”
+
+“Dia juga melihat Paman membawa ayahmu naik.” Wen Shou mengulurkan tangan meminta batu itu.
+
+Mereka menutup kedua makam dengan lembaran rumput. Wen Shou mengikis huruf pada nisan dengan golok dan menanam batu itu rata dengan tanah. Bekas galian masih tampak jelas di antara rumput yang terinjak-injak. Lin Tian hendak mengambil lebih banyak rumput, tetapi Wen Shou menahannya.
+
+“Kalau mereka membongkarnya, Paman?”
+
+Wen Shou menatap tanah di bawah lututnya. “Kalau kita masih di sini waktu mereka datang, siapa yang akan kembali memeriksanya nanti?”
+
+Lin Tian menoleh ke ketiga pinus di belakang makam. Salah satu batangnya bercabang dua sejak dekat pangkal.
 
 “Kalau kau berdiri menghadap danau, ayahmu di kanan,” kata Wen Shou.
 
@@ -736,14 +790,14 @@ Ia sudah hafal wajah lelaki itu sekarang.
 
 “Zhao Wuhen.”
 
-Lin Tian mengulangi nama itu pelan-pelan. Ia membantu Wen Shou memasukkan sekop ke dalam keranjang. Di samping jubah hijau tinggal sebatang anak panah yang masih tertancap di tanah. Wen Shou mengambilnya bersama busur, mengikat keranjang pada pinggang dengan jubahnya, lalu berjongkok membelakangi Lin Tian.
+Lin Tian mengulangi nama itu pelan-pelan. Ia membantu Wen Shou memasukkan sekop ke dalam keranjang. Di samping akar pinus tinggal sebatang anak panah yang masih tertancap di tanah. Wen Shou mengambilnya bersama busur, menyampirkan keranjang di punggung dan melangkah ke batu miring. Baru dua langkah ia harus berpegangan pada batang pinus.
 
-Anak itu naik dari sebelah kanan agar tidak menyentuh bahu yang terluka.
+Lin Tian menyusul dengan bertumpu pada ujung kaki kirinya. Di bagian batu yang licin, ia menyelipkan tangan ke dalam genggaman Wen Shou.
 
 Di bawah sana, peluit kembali berbunyi.
 
 Sejak pertama kali Ayah mengajarinya menggunakan peluit di kebun murbei, ada satu hal yang selalu dilakukan Lin Tian setiap kali mendengar panggilan itu. Di mana pun ia berada, ia akan berhenti dan menunggu sampai Ayah datang menjemputnya.
 
-Kali ini ia merapatkan kedua lengan di leher Wen Shou.
+Kali ini Lin Tian menarik tangan Wen Shou dan melangkah lebih dahulu.
 
 “Jangan berhenti, Paman.”
