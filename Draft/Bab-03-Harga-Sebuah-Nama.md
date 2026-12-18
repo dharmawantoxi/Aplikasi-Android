@@ -2,824 +2,814 @@
 
 ## Bab 3 — Harga Sebuah Nama
 
-Wen Shou hendak menjelaskan berapa tahun yang diperlukan untuk mengejar kepandaian seorang pendekar yang sanggup menghancurkan pedang dengan tangan kosong. Namun sebelum ia sempat membuka mulut, Lin Tian sudah menarik lengan bajunya.
+Di antara orang-orang yang dibawa menyeberangi jembatan pagi tadi, ada satu orang yang pasti bisa membantu Lin Tian menemukan ayahnya.
 
-“Paman, ajari aku lari dulu.”
+Pengurus Lin Bo.
 
-Dulu, kalau mereka berlomba di halaman rumah, Shen Yue selalu membiarkannya berlari lebih dahulu sampai ke ujung jalan. Sebelum ia sempat menyentuh pintu gerbang, ibunya sudah menunggu di sana.
+Pernah suatu kali Lin Zhentian pergi sejak pagi untuk berburu. Sampai lewat tengah malam ia belum juga pulang. Shen Yue sudah menyuruh orang menyiapkan kuda ketika Lin Bo datang membawa sepasang sepatu bot yang berlumuran lumpur.
 
-Lin Tian meraba bagian dalam siku kirinya. Di situlah ia melihat darah mengalir dari balik lengan baju ibunya ketika Shen Yue memasangkan sepatunya semalam.
+Sepatu itu milik Lin Zhentian. Ia menitipkannya kepada penjaga gerbang timur sore tadi dan masuk ke rumah tanpa alas kaki agar tidak mengotori lantai yang baru dipel.
 
-“Ibu sudah terluka. Masih harus menggendongku.”
+Lin Bo menemukan kepala keluarga mereka tertidur di kamar putranya, terjepit di antara dinding dan badan Lin Tian yang melintang di atas ranjang.
 
-Wen Shou menunduk. Anak itu masih mengusap lekuk sikunya.
+Sampai sekarang Lin Tian masih ingat betapa keras ibunya mencubit telinga Ayah malam itu.
 
-“Kalau ayahmu mengizinkan, Paman sendiri yang akan mengajarimu.”
+“Paman Wen, nanti kalau sudah sampai, kita cari Pengurus Lin dulu.”
 
-Di persimpangan jalan, Wen Shou menghentikan kudanya untuk memeriksa apakah ada jejak baru selama mereka berada di atas bukit. Setelah itu mereka berbelok ke timur, menyusuri jalan berbatu yang tadi sore hanya sempat diperiksanya sampai tikungan pertama.
+Ia menceritakan kejadian malam itu sambil sesekali menoleh untuk melihat apakah Wen Shou mendengarkan. Ketika sampai pada bagian ayahnya ditarik turun dari ranjang, sudut mulut lelaki itu terangkat sedikit.
 
-Di balik tikungan, jalan menyempit. Bekas roda kereta yang bertahun-tahun menggilas batu membentuk dua alur sejajar, cukup dalam hingga beberapa kali kuku kuda mereka tersangkut di dalamnya.
+“Dulu kalau Paman datang diam-diam untuk mengajak ayahmu pergi minum, orang pertama yang harus kami hindari juga dia.”
 
-Lin Tian mencoba menghitung berapa kali mereka harus berhenti. Baru sampai hitungan keempat, ia sudah tertidur.
+Untuk pertama kalinya sejak melihat jembatan yang terbakar, Lin Tian merasa mereka akan menemukan ayahnya malam ini.
 
-Ia terbangun ketika dahinya membentur punggung tangan Wen Shou yang memegang tali kekang. Untuk beberapa saat ia lupa sedang berada di mana. Di hadapannya terbentang jalan menurun yang diterangi sisa cahaya senja. Di sebelah kiri jalan, jauh di dasar lereng, tampak deretan atap rumah berwarna kelabu.
+Di persimpangan, Wen Shou membelokkan kuda ke timur mengikuti jejak rombongan tawanan. Sebelum memasuki jalan berbatu di kaki gunung, ia menepuk bahu Lin Tian.
 
-Dari bawah terdengar derit roda, disusul suara seorang lelaki mengumpat.
+“Perkara belajar ilmu bela diri tadi, kalau ayahmu mengizinkan, Paman sendiri yang akan mengajarimu.”
 
-Wen Shou segera turun. Di sebelah kanan jalan terdapat sebidang tanah datar tempat dua kereta biasa berpapasan. Ia menuntun kudanya ke sana, melewati semak yang tumbuh setinggi dada, lalu membawanya masuk ke balik pepohonan.
+Lin Tian sudah memikirkan apa yang akan dikatakannya supaya Ayah mengizinkan. Ia akan meminta Wen Shou mengajarinya berlari lebih dahulu. Semalam, bahkan ketika darah dari lengan ibunya sudah menetes sampai ke tanah, Shen Yue masih harus menggendongnya setiap kali mereka dikejar.
 
-Ketika kereta itu muncul di tikungan, Lin Tian sudah duduk bersama Wen Shou di belakang sebatang pohon tumbang.
+Ia baru hendak menanyakan berapa lama waktu yang diperlukan untuk bisa berlari secepat ibunya ketika dari balik tikungan terdengar suara cambuk meletus.
 
-Dua ekor bagal menarik kereta dengan susah payah. Seorang lelaki bertelanjang dada berjalan di samping roda sambil membawa sepotong kayu. Setiap kali kedua bagal berhenti untuk beristirahat, ia mengganjal roda belakang dengan kayu itu agar kereta tidak menggelinding turun.
+Seekor bagal meringkik panjang.
 
-Di atas bak kereta ada dua gulung tikar panjang yang dibentangkan berdampingan. Dari bawah salah satunya menjulur sepasang kaki yang mengenakan sepatu bersulam bunga biru.
+Wen Shou menarik tali kekang. Di sisi jalan yang menempel pada tebing ada sebidang tanah datar tertutup semak. Ia membawa kuda ke sana, turun bersama Lin Tian, lalu menyibak ranting di depannya.
 
-Menjelang tempat jalan melebar, salah satu bagal berhenti lagi. Lelaki yang membawa ganjal segera menyelipkannya ke bawah roda, lalu membungkuk dengan kedua tangan bertumpu pada lutut.
+Dari bawah lereng muncul dua ekor bagal yang menarik kereta. Salah satunya pincang. Setiap kali kakinya tertekuk, cambuk kusir menghantam punggungnya.
 
-Ia menyentak ujung tikar hingga separuhnya tergulung ke depan.
+Di samping kereta berjalan seorang lelaki bertelanjang dada. Begitu roda depan mencapai tanah datar, ia menyelipkan ganjal kayu ke bawah roda belakang dan menyuruh kusir berhenti.
 
-Lin Tian melihat empat orang terbaring berdempetan di atas bak kereta. Pergelangan kaki mereka terikat pada palang kayu. Salah seorang di antaranya mengangkat tangan untuk menghalau ujung tikar yang menyapu wajahnya.
+Ada tangan manusia terjepit di sela papan bak kereta.
 
-Lelaki bertelanjang dada itu menarik tangan orang tersebut keluar dari balik tikar.
+Lelaki itu menariknya keluar. Jari-jari yang berlumuran darah mencengkeram lengannya. Ia mengumpat, memukul tangan itu beberapa kali dengan gagang golok, lalu menyibak tikar yang menutupi muatan kereta.
 
-“Nah, yang ini tadi masih bisa mencakar. Sekarang sudah tidak bisa.”
+“Yang ini masih kuat mencakar. Nanti masukkan dia dulu.”
 
-Kusir tertawa. Rekannya mencampakkan tangan itu kembali ke atas bak, kemudian berjalan ke depan untuk meminta kantong air.
+Seorang perempuan memiringkan tubuh untuk melindungi tangannya. Rambut yang menutupi wajahnya tersangkut pada paku di pinggir bak. Ketika ia berusaha melepaskannya dengan gigi, Lin Tian melihat bekas luka kecil yang membelah alis kirinya.
 
-Lin Tian mencengkeram lengan Wen Shou.
+“Bibi Luo!”
 
-“Paman, yang tangannya ditarik tadi Bibi Luo.”
+Suaranya tenggelam oleh derit papan. Lelaki bertelanjang dada itu sudah naik ke bak kereta dan menindih punggung perempuan tersebut dengan lutut. Ia melilitkan rambutnya pada kepalan tangan kiri, lalu mencabut golok.
 
-Angin meniup ujung tikar kembali menutupi wajah perempuan itu. Lin Tian berusaha bangkit untuk melihat tiga orang lainnya. Wen Shou menahannya.
+Sebilah pedang menembus papan samping dan berhenti sejengkal dari selangkangannya.
 
-“Tunggu di sini sampai Paman memanggilmu.”
+Lelaki itu tersentak mundur. Bilah pedang itu ditarik keluar. Sebelum sempat melepaskan rambut perempuan itu, gagang pedang menghantam rahangnya dari samping. Ia terjungkal keluar dari kereta dengan segumpal rambut masih tergenggam di tangan.
 
-Ia mengamati jalan di bawah mereka. Sejak kereta itu berhenti, belum tampak penunggang kuda ataupun orang lain menyusul dari tikungan.
+Kusir melompat turun di sisi seberang. Lin Tian hanya sempat melihat topinya bergerak di atas punggung bagal sebelum sebuah tangan menjambak tengkuknya dan membenturkan kepalanya ke batang penarik.
 
-Lelaki bertelanjang dada tengah mendongak menuangkan air ke mulut ketika sebutir batu menghantam lekuk di bawah lututnya. Kakinya tertekuk. Ia tersedak dan air menyembur dari mulutnya, membasahi kaki kusir.
+Kedua bagal meronta. Ganjal di bawah roda terlepas.
 
-Kusir baru sempat mengangkat cambuk ketika seseorang menangkap lengannya dan menariknya turun dari kereta. Dagunya membentur pinggiran bak hingga beberapa giginya patah. Ia jatuh di antara kedua roda, mengerang sambil menutupi mulutnya.
+Kereta mulai meluncur mundur ke arah jurang.
 
-Rekannya merangkak ke bawah kereta. Dari balik papan di atas kepalanya, ia mencabut sebilah golok pendek.
+Lin Tian mengangkat kedua tangan ke mulut. Dari balik semak ia bisa melihat roda belakang menggelinding semakin cepat, lalu mendadak terangkat dari tanah.
 
-Wen Shou menginjak pergelangan tangannya hingga tulangnya patah.
+Wen Shou berdiri di belakang kereta, bahu kirinya menyangga bak. Sepasang alur panjang terbentuk di tanah di bawah kedua kakinya. Begitu tumitnya menyentuh batu yang menonjol di tengah jalan, ia mendorong kereta itu kembali ke tempat datar.
 
-Jeritan lelaki itu mengejutkan kedua bagal. Mereka menarik kereta maju beberapa langkah. Ganjal kayu tertinggal di belakang roda. Ketika kedua hewan itu berhenti dan kereta mulai mundur, lelaki di bawahnya masih berusaha menarik tangan dari bawah sepatu Wen Shou.
-
-Roda belakang menggilas ujung rambutnya.
-
-Wen Shou menahan kereta dengan sebelah tangan, lalu menyeret lelaki itu keluar dan menyuruhnya memasang kembali ganjal roda.
-
-Wen Shou mengikat dan menyumpal mulut kedua lelaki itu, lalu menyeret mereka ke balik tikungan. Ia memeriksa kolong kereta dan membuka kedua tikar. Setelah memastikan keempat orang di atasnya memang terluka dan tak bersenjata, ia memotong tali di kaki mereka. Baru kemudian ia memanggil Lin Tian.
+Kali ini ia mengganjal rodanya dengan batu.
 
 ***
 
-Setiap pagi sebelum masuk ke ruang belajar, Lin Tian harus duduk di depan cermin menunggu Luo Suyin menyisir rambutnya. Kalau ibunya sedang pergi, ia boleh memilih sendiri pita yang hendak dipakainya. Pernah sekali ia memilih tiga sekaligus. Luo Suyin mengikatkan ketiganya di kepalanya dan membiarkannya pergi menemui guru baca tulisnya dalam keadaan seperti itu.
+Selama Wen Shou mengikat kedua lelaki itu di balik tikungan, Lin Tian berusaha menghitung berapa banyak orang yang terbaring di bawah tikar. Ia melihat sepasang sepatu perempuan di dekat kaki Bibi Luo. Di sebelahnya ada dua pasang sepatu lelaki.
 
-Lin Tian paling tidak suka kalau Bibi Luo mulai merapikan rambut di sekitar telinganya. Ada bekas luka di ujung ibu jari kanan perempuan itu. Setiap kali bagian yang kasar tersebut bergesekan dengan daun telinganya, ia selalu merasa geli.
+Salah satunya hitam dengan pinggiran putih.
 
-Kini tangan kanan Bibi Luo terbungkus kain kotor. Dari balik kain tersebut hanya menyembul tiga jari.
+Ayah memakai sepatu seperti itu semalam.
 
-Wen Shou naik ke bak kereta. Lin Tian menunggu di bawah sambil berpegangan pada papan samping.
+Ia menunggu sampai Wen Shou memeriksa kereta dan melambaikan tangan kepadanya. Begitu keluar dari semak, ia langsung berlari ke belakang kereta. Tumit kirinya terasa seperti tertusuk paku ketika ia menginjak batu. Ia tetap berusaha memanjat sampai Wen Shou mengangkatnya ke atas.
 
-Di sebelah Luo Suyin terbaring seorang pemuda dengan perut dibalut kain. Kedua tangannya masih menekan luka di bawah pusar. Ketika Wen Shou menyentuh lehernya, kulit pemuda itu masih hangat, tetapi nadinya sudah tidak berdenyut.
+Pemilik sepatu hitam itu masih muda. Kedua tangannya menekan gulungan kain yang sudah basah oleh darah di bawah pusar. Saat kereta terguncang tadi, kepalanya terkulai ke samping hingga pipinya menempel pada bahu Luo Suyin.
 
-Dua orang lain yang terbaring di sisi sebelahnya masih hidup. Seorang perempuan tua dengan luka di kepala dan seorang lelaki yang punggungnya penuh bekas cambukan. Tak seorang pun di antara mereka yang dikenali Lin Tian.
+Wen Shou mengangkat kepala pemuda itu dan menyelipkan lipatan tikar di bawahnya. Setelah meraba lehernya cukup lama, ia menutup kedua mata yang masih terbuka.
 
-Lin Tian ingin menanyakan ayah dan kakeknya. Namun lelaki dengan punggung penuh luka itu sudah membuka mata dan sedang mengamatinya. Ia menelan kembali pertanyaannya.
+Lin Tian melihat sepatu di ujung kakinya lagi. Dari dekat baru kelihatan jahitan kasar di bagian depan. Ada lubang cukup besar di ujung sepatu kanan hingga kuku ibu jarinya menyembul keluar.
 
-Wen Shou menanyakan siapa yang menyuruh kedua lelaki tadi membawa mereka pergi.
+Ia beringsut ke sebelah Bibi Luo.
 
-“Pengawas tambang. Katanya kami akan diantar ke rumah tabib di kota. Saya dengar Pengurus Lin menyuruhnya menunggu sampai anak-anak masuk dapur.”
+“Dia masih bicara waktu kami berangkat,” gumam perempuan itu. “Katanya kalau tabibnya minta uang, di dalam sepatunya ada sedikit.”
 
-Wen Shou berhenti membuka ikatan kain di tangan perempuan itu.
+Di kaki pemuda itu, Wen Shou berhenti memotong tali.
 
-Dari bawah kereta, Lin Tian mendongak.
+“Siapa yang bilang kalian dibawa ke tabib?”
 
-Bibi Luo sedang memandang ke arah jalan yang menuju ke tambang. Ketika Wen Shou melepaskan lapisan kain terakhir dari tangannya, perempuan itu menggigit bibir hingga berdarah.
+“Pengurus Lin. Dia sendiri yang membantu saya naik.”
 
-Ibu jari dan telunjuknya telah dipotong tepat di pangkal. Serat kain yang melekat pada daging ikut tercabut saat balutannya dilepas. Darah kembali mengalir di sela ketiga jari yang tersisa.
+Lin Tian segera mendekat. Hampir saja ia menanyakan ayahnya kalau lelaki di ujung kereta tidak tiba-tiba membuka mata.
 
-Di rumah pengawas siang tadi, Luo Suyin diminta menyebutkan tempat-tempat yang biasa dikunjungi Shen Yue bersama putranya. Selama ia masih bisa menjawab, orang di hadapannya hanya mencatat. Begitu ia mengaku tak tahu ke rumah siapa Shen Yue akan membawa putranya kalau terjadi sesuatu kepada kepala keluarga, orang itu meletakkan kuas.
+Ia belum pernah melihat lelaki itu. Begitu pula perempuan tua yang berbaring di sebelahnya dengan kepala berbalut kain. Ia turun dari kereta dan menunggu di samping roda sampai Wen Shou selesai memeriksa keduanya.
 
-Luo Suyin masih ingat betapa hati-hatinya lelaki itu menggulung kertas agar tidak terkena percikan darah.
+Bekas cambukan di punggung lelaki itu cukup parah, tetapi ia masih sanggup duduk. Dengan bantuannya, Wen Shou memindahkan Luo Suyin ke tepi bak agar lebih mudah merawat lukanya.
+
+Barulah Lin Tian melihat mengapa tadi Bibi Luo harus menggunakan gigi untuk melepaskan rambutnya.
+
+Tangan kirinya bengkak dihantam gagang golok. Di tangan kanan, ibu jari dan telunjuknya sudah hilang.
+
+Setiap pagi sebelum berangkat ke ruang belajar, Lin Tian duduk di depan cermin menunggu Luo Suyin menyisir rambutnya. Pada ujung ibu jari kanan perempuan itu ada bekas luka yang keras dan kasar. Setiap kali Bibi Luo merapikan rambut di belakang telinganya, ia selalu mengangkat bahu karena geli. Kadang-kadang perempuan itu sengaja mengulanginya sampai ia tertawa dan mengacaukan ikatan rambut yang hampir selesai.
+
+Lin Tian merapatkan kedua tangan ke telinganya ketika Wen Shou melepaskan kain yang melekat pada pangkal jari perempuan itu.
+
+Jeritannya masih terdengar.
+
+Setelah darah berhenti mengalir, Luo Suyin menceritakan apa yang terjadi di tambang. Siang tadi ia dibawa menghadap pengawas bernama Gao. Di atas meja lelaki itu terbentang sebuah lukisan. Wajah anak yang disisirnya setiap pagi.
+
+Gao menyuruhnya menyebutkan semua tempat yang biasa dikunjungi Shen Yue bersama putranya. Selama ia bisa menjawab, lelaki itu hanya mencatat. Ketika ditanya ke rumah siapa Shen Yue akan membawa anaknya jika terpaksa meninggalkan lembah, Luo Suyin mengaku tidak tahu.
+
+Gao meletakkan kuas.
+
+Sebelum menyuruh bawahannya menekan tangan Luo Suyin ke meja, ia sempat menggulung lukisan itu agar tidak terkena percikan darah.
 
 “Setelah jari pertama, saya menyebut rumah adik mendiang suami saya. Setelah jari kedua, saya bilang orang itu sudah pindah dan saya tidak tahu alamat barunya.”
 
-Wen Shou menaburkan obat pada lukanya.
-
-“Apakah adik suamimu benar-benar sudah pindah?”
+“Di mana adik suamimu sekarang?”
 
 “Suami saya anak tunggal.”
 
-Lin Tian melihat perempuan itu menyeka keringat di dagunya menggunakan bahu. Ia mengambil kantong air dari tempat duduk kusir dan mengangkatnya setinggi yang bisa dijangkau tangannya.
+Lin Tian menurunkan tangan dari telinganya.
 
-Luo Suyin memandangi simpul pada bungkusan yang dipeluk anak itu. Ujung kain putihnya menjuntai sampai ke lutut.
+Pagi tadi ia masih mengira orang-orang yang mengejarnya akan pergi kalau mereka tidak berhasil menemukannya. Ia membayangkan Gao membuka gulungan lukisan itu lagi setelah Bibi Luo dibawa keluar. Di depan meja sudah menunggu orang lain yang dikenalnya.
 
-Ia menerima kantong itu dengan tangan kiri. Setelah meneguk beberapa suap, ia menyuruh Lin Tian menyimpan sisanya untuk perempuan tua di ujung kereta.
+Ia mengambil kantong air dari tempat duduk kusir, membuka sumbatnya dan mengangkatnya ke bibir Luo Suyin.
 
-Sampai Wen Shou selesai membalut tangannya, ia masih sesekali melirik kain itu.
+Perempuan itu minum beberapa teguk. Setetes air mengalir dari sudut bibirnya ke dagu. Ketika Lin Tian mendekat untuk menyekanya, tangan kiri perempuan itu terangkat perlahan.
 
-***
-
-Kedua pengangkut kereta itu bekerja di kandang bagal milik seorang saudagar di Qinghe. Menurut pengakuan mereka, sejak tiga hari lalu kandang tersebut disewa untuk mengangkut bahan makanan ke bekas tambang besi.
-
-Baru sore tadi mereka diminta mengangkut orang.
-
-Bergantian Wen Shou membawa mereka ke balik pepohonan untuk ditanyai. Keduanya memberikan jawaban yang sama mengenai tempat tujuan dan upah mereka.
-
-Sepuluh keping perak untuk setiap orang yang mereka buang ke dalam tungku pembakaran kapur di balik bukit. Separuhnya telah dibayarkan.
-
-Untuk menagih sisanya mereka harus membawa pulang tali pengikat kaki para korban beserta surat jalan yang sudah dibubuhi cap penjaga tungku.
-
-Wen Shou menemukan surat itu di balik lapisan topi kusir. Di atasnya tertulis empat keranjang bangkai anjing.
-
-Setelah mengikat kedua lelaki itu pada sebatang pohon di balik tikungan, Wen Shou kembali ke kereta. Perempuan tua itu telah sadar. Lelaki yang terluka di punggung bahkan sudah mampu duduk dengan bersandar pada papan. Ia pernah mengurus bagal di gudang keluarga Lin. Wen Shou menanyakan apakah ia sanggup mengendalikan kereta sampai ke Desa Shiqiao.
-
-Lelaki itu bersedia, tetapi baru mendengar nama desa tersebut, Luo Suyin memaksa diri bangkit. Darah merembes di pinggangnya. Siang tadi ia mendengar orang-orang di rumah pengawas membicarakan upah bagi para pencari anak di Shiqiao.
-
-Wen Shou kembali memikirkan surat bercap merah yang ditunjukkan Chen Daniu. Kalau orang-orang dari Qinghe datang lagi, membawa kereta berisi para pelayan keluarga Lin ke sana bisa menyeret seluruh desa ke dalam urusan ini.
-
-Lelaki yang duduk di ujung kereta menawarkan jalan lain. Di belakang bengkel pandai besi di kaki gunung terdapat beberapa pondok pembakar arang. Salah satunya milik kakak iparnya. Ia biasa menginap di situ ketika harus mengambil arang untuk gudang.
-
-Wen Shou membantunya pindah ke tempat kusir, lalu memeriksa balutan di pinggang Luo Suyin. Di bawahnya terdapat dua luka tusuk yang sudah dijahit dengan benang kasar. Salah satu jahitannya lepas. Ia membersihkan luka itu dan menutupnya kembali.
-
-Saat Wen Shou hendak turun, Luo Suyin meraih ujung lengan bajunya.
-
-“Dua anak saya masih di bawah sana.”
-
-Yang sulung baru sebelas tahun, adiknya delapan. Sejak siang keduanya disuruh mencuci mangkuk di dapur tambang.
-
-Wen Shou turun dari kereta untuk mengambil obat bagi perempuan tua itu. Lin Tian mengikutinya ke belakang kereta.
-
-“A'Lan sama Douzi,” bisiknya. “Aku bisa tunjukkan yang mana anak Bibi.”
-
-Ketika ia kembali ke samping roda, Luo Suyin mengulurkan tangan kiri. Ujung jarinya menyentuh rambut Lin Tian yang terurai di belakang telinga. Ia menyibaknya sedikit, tepat di tempat yang selalu membuat anak itu mengangkat bahu karena geli.
+Ujung jarinya menyibak rambut Lin Tian tepat di belakang telinga.
 
 Lin Tian mengangkat bahu.
 
-Bibir perempuan itu bergetar. Ia merapikan kembali rambut Lin Tian hingga menutupi sebagian wajahnya, kemudian berbaring sambil memalingkan muka dari dua orang di sebelahnya.
+Luo Suyin memandangnya lama sekali. Kemudian ia merapikan rambut itu hingga kembali menutupi sebagian wajahnya yang diolesi salep cokelat.
 
-“Jangan biarkan mereka mengikat rambutmu,” bisiknya.
+“Jangan diikat dulu,” bisiknya.
+
+Ia memalingkan wajah ke arah tebing. Sampai Wen Shou selesai menjahit luka di pinggangnya, perempuan itu tidak sekali pun menoleh lagi.
 
 ***
 
-Wen Shou kembali ke balik tikungan. Terdengar suara langkah terseret di tanah berbatu, disusul bunyi sesuatu yang berat jatuh di antara semak.
+Hari hampir gelap ketika Wen Shou kembali dari balik tikungan. Ia membawa bungkusan uang dan selembar surat jalan yang ditemukan di balik lapisan topi kusir.
 
-Tak lama kemudian, Wen Shou kembali seorang diri. Ia membawa dua puluh keping perak yang dibungkus dengan sehelai kain dan seikat anak kunci.
+Lelaki yang terluka di punggung memperkenalkan diri sebagai Wang, bekas pengurus bagal di gudang keluarga Lin. Ia mengenal jalan ke Qinghe dan sejak tadi heran mengapa kusir memilih mendaki lereng padahal jalan ke kota menyusuri kaki gunung.
 
-Ia menyerahkan uang itu kepada Luo Suyin dan kunci-kunci kereta kepada lelaki di tempat kusir.
+Setelah membaca surat yang disodorkan Wen Shou, ia meminta Lin Tian mengambilkan kantong air. Ia membasahi ujung lengan bajunya dan menggosok noda lumpur di surat itu sampai kertasnya hampir sobek.
 
-Ia meminta pengemudi kereta mengirim seseorang untuk menunggu di persimpangan menuju bengkel. Di sanalah mereka akan bertemu jika ia berhasil membawa keluar kedua anak Luo Suyin.
+“Tanda tungku kapur,” katanya akhirnya. “Dulu saya sering mengantar kayu ke sana.”
 
-Luo Suyin menyebutkan nama kedua anaknya. Ketika Wen Shou berjalan ke depan untuk memeriksa tali kekang, ia memanggil Lin Tian mendekat.
+Di atas gambar tungku itu tercatat muatan yang harus diserahkan kepada penjaga tungku sebelum tengah malam. Empat keranjang bangkai anjing.
+
+Kedua pengangkut tadi mendapat upah sepuluh keping perak untuk setiap orang yang mereka buang ke dalam tungku. Separuhnya sudah dibayar. Mereka bisa mengambil sisanya setelah kembali ke tambang dengan membawa surat yang telah dicap penjaga tungku sebagai tanda terima.
+
+Wang memandang pemuda yang sudah meninggal di sebelahnya.
+
+“Anak itu sampai melepas ikat pinggangnya sendiri supaya saya bisa mengikat luka di perutnya. Sepanjang jalan dia takut kehabisan darah sebelum sampai ke tabib.”
+
+Ia melipat surat itu dan menyelipkannya ke balik baju. Dengan susah payah ia merangkak ke tempat kusir. Ia hendak membawa mereka ke pondok kakak iparnya, seorang pembakar arang yang tinggal di belakang bengkel pandai besi di kaki gunung.
+
+Luo Suyin menolak pergi.
+
+Ia mencoba turun begitu Wang meraih tali kekang. Luka di pinggangnya kembali merembeskan darah. Wen Shou terpaksa menahannya di bak kereta.
+
+“Kedua anak saya masih di tambang. Tadi saya janji akan menjemput mereka di dapur sesudah bertemu tabib.”
+
+Lin Tian mengenal kedua anak itu. A'Lan, yang sulung, baru berumur sebelas tahun dan sudah lebih tinggi daripada ibunya. Adiknya biasa dipanggil Douzi. Ia setahun lebih tua daripada Lin Tian. Sejak kaki kanannya terlindas roda, ujung sepatunya selalu lebih cepat aus di sebelah kanan.
+
+Setiap kali Luo Suyin harus menginap untuk menjaga Lin Tian yang sakit, kedua anak itu ikut tidur di kamar sebelah.
+
+“Paman, aku tahu yang mana anak Bibi.”
+
+Ia mengira Wen Shou akan segera mengajaknya naik kuda. Namun lelaki itu justru membawanya menjauh dari kereta dan berjongkok di depannya.
+
+“Kalau Pengurus Lin yang menaikkan mereka ke kereta, ada kemungkinan dia tahu ke mana kereta ini pergi.”
+
+“Tapi Bibi sendiri bilang mereka mau dibawa ke tabib.”
+
+“Ya. Itu yang dia katakan kepada bibimu.”
+
+Dari atas kereta terdengar suara Wang membujuk Luo Suyin agar mau berbaring. Lin Tian menoleh ke jalan menurun yang akan mereka lewati. Di ujung jalan itu, di antara rumah-rumah beratap kelabu, beberapa lampu sudah menyala.
+
+Bisa saja Pengurus Lin dibohongi seperti Bibi Luo. Ia ingin mengatakan itu kepada Wen Shou. Namun ia teringat bagaimana Wang langsung mengenali cap di surat jalan. Di rumah, setiap kali ada kiriman barang, orang yang memeriksa suratnya sebelum mengizinkan kereta masuk adalah Lin Bo.
+
+“Nanti biar Paman yang tanya dia,” katanya.
+
+Wen Shou mengangguk. Ia menyerahkan uang kedua pengangkut kepada Wang dan meminta seseorang menunggu mereka di persimpangan menuju bengkel. Setelah itu ia kembali memeriksa jahitan di pinggang Luo Suyin.
+
+Sebelum kereta berangkat, perempuan itu memanggil Lin Tian mendekat.
 
 “Kalau bertemu Douzi, jangan bilang tangan Bibi dipotong. Kakaknya boleh tahu.”
 
-Ia menunggu sampai Lin Tian mengangguk sebelum meminta lelaki di depan menjalankan kereta.
+Lin Tian mengangguk. Ia berjalan di samping kereta sampai jalan mulai mendaki. Ketika melewati tikungan, ia melihat dua garis panjang bekas tumit yang terseret sampai ke tepi semak.
 
-Wen Shou mencabut ganjal roda. Kedua bagal kembali menarik beban mereka menaiki lereng. Dari belakang, Lin Tian masih bisa melihat Luo Suyin berpegangan pada papan samping menggunakan tangan kiri hingga kereta itu menghilang di tikungan.
+Di sela dedaunan tampak tangan kusir mencengkeram segumpal tanah. Seekor semut merayap melintasi matanya yang terbuka. Rekannya tergeletak di sebelahnya dengan leher terpuntir.
 
-Ketika mereka melewati tikungan, Lin Tian melihat dua garis panjang bekas tumit yang terseret sampai ke tepi semak. Di sela dedaunan tampak tangan kusir dengan jari-jari mencengkeram segumpal tanah. Seekor semut merayap melintasi matanya yang terbuka. Di sampingnya tergeletak rekannya dengan leher terpuntir.
+Lin Tian berhenti berjalan.
 
-Lin Tian mempercepat langkah sampai sejajar dengan Wen Shou. Sepanjang perjalanan kembali ke tempat mereka menambatkan kuda, ia berusaha mengingat ciri kedua anak Luo Suyin yang bisa dikenali dari jauh. A'Lan sudah lebih tinggi daripada ibunya. Douzi selalu menyeret kaki kanan sejak terlindas roda.
-
-***
-
-Dari bekas saluran air di belakang permukiman pekerja, Wen Shou bisa melihat hampir seluruh halaman tambang.
-
-Di sebelah utara berdiri dua gudang besar yang dipisahkan jalan selebar tiga langkah. Di sebelah selatan, berhadapan dengan kedua gudang itu, terdapat sebuah rumah dengan serambi yang ditopang enam tiang kayu. Anak tangganya baru diganti. Serpihan kayu berwarna pucat masih berserakan di tanah.
-
-Wen Shou menghitung tujuh ekor kuda di bawah atap panjang dekat sumur. Di sampingnya terdapat dua kereta pengangkut barang dengan batang penarik terangkat ke udara.
-
-Bangunan yang paling dekat dengan tempat mereka bersembunyi adalah dapur. Dari lubang besar di atapnya mengepul asap yang sesekali turun ke saluran air dan membuat mata Lin Tian perih.
-
-Mereka makan sambil duduk di dasar saluran. Kuda mereka ditambatkan di seberang punggung bukit, cukup jauh agar ringkikannya tidak terdengar dari bawah.
-
-Setelah menghabiskan rotinya, Wen Shou memperhatikan dua orang yang berjaga di mulut jalan. Seorang duduk menghadap lereng. Rekannya lebih sering berpaling ke arah dapur.
-
-Kedua orang itu membawa senjata. Begitu pula tiga orang yang baru keluar dari dapur sambil membawa mangkuk masing-masing. Ketiganya berjalan ke gudang di sebelah barat.
-
-Menurut Luo Suyin, semula seluruh tawanan ditahan di gudang timur. Menjelang siang, orang-orang yang pernah bekerja di halaman dalam dipanggil satu per satu ke rumah pengawas. Mereka yang selesai ditanyai dibawa ke gudang lain di sebelah barat.
-
-Keempat orang yang terluka dan harus diusung sejak keluar dari lembah ditanyai paling akhir. Tandu mereka diletakkan di halaman sampai pengawas menyuruh kusir membawanya pergi.
-
-Ketika ditanya mengenai Lin Bo, Luo Suyin hanya tahu bahwa pengurus itu masih berada di rumah pengawas saat ia meninggalkan tambang.
-
-Wen Shou pernah bertemu Lin Bo beberapa kali. Selama bertahun-tahun, setiap kali ia datang berkunjung, lelaki itulah yang menyambutnya di pintu samping dan mengantarnya ke halaman tempat tinggal Lin Zhentian.
-
-Ada satu kebiasaan Lin Bo yang dahulu sering membuat Wen Shou jengkel. Sekalipun ia tiba di tengah malam dan Zhentian sendiri yang keluar membukakan pintu, pengurus itu tetap akan menyusul dengan buku tamu dan meminta Wen Shou menuliskan namanya.
-
-Kalau ada orang yang tahu siapa saja yang pernah bertamu ke kediaman keluarga Lin, orang itu pasti Lin Bo.
-
-Di sebelahnya, Lin Tian tiba-tiba menaruh sisa roti di atas lutut.
-
-“Paman, itu mereka.”
-
-Dua anak perempuan berjalan keluar dari pintu belakang dapur menuju sebuah bak penampungan air di ujung saluran. Anak yang lebih tinggi membawa dua ember kosong. Adiknya berjalan di belakang sambil memegang sepotong kain yang dililitkan pada telapak tangan. Setiap kali kaki kirinya melangkah, ujung sepatu kanan anak itu menggores tanah.
-
-Di belakang kedua anak itu berjalan seorang lelaki kurus dengan mangkuk di tangan. Ia berhenti di pertengahan jalan, duduk di atas batu dan mulai menyantap makan malamnya. Dari tempatnya duduk, ia dapat melihat kepala kedua anak itu di atas bibir bak.
-
-Wen Shou melirik ke arah dapur. Dari celah pintu yang terbuka, ia melihat seorang perempuan tua sedang membungkuk di depan tungku.
-
-Wen Shou menyuruh Lin Tian tetap menunduk di dasar saluran. Ia merayap mendekati batu tempat penjaga itu duduk, terlindung oleh dinding saluran yang cukup tinggi untuk menyembunyikan tubuhnya.
-
-Di depan bak, Douzi sedang berusaha membuka kain di telapak tangannya menggunakan gigi. A'Lan meletakkan ember dan membantunya. Di bawah cahaya lampu minyak yang digantung pada sebatang bambu, terlihat beberapa lepuh besar di telapak tangan anak perempuan itu.
-
-Douzi menoleh ke arah penjaga.
-
-Tepat pada saat itu, sebuah tangan menutupi mulut lelaki tersebut. Mangkuk di tangannya terlepas. Wen Shou menangkapnya sebelum jatuh dan meletakkannya di atas batu.
-
-A'Lan segera meraih bahu adiknya. Sebelum ia sempat berteriak, Wen Shou menyebut nama Luo Suyin.
-
-“Dia menyuruh saya menjemput kalian.”
-
-Lelaki kurus itu terkulai. Wen Shou menyeretnya ke balik batu, mengikatnya dengan ikat pinggangnya sendiri, lalu memberi isyarat kepada Lin Tian untuk mendekat.
-
-Douzi mengenali bungkusan di pelukan anak itu lebih dahulu. Ia menunjuk simpul kain putih yang kedua ujungnya menyembul seperti telinga kelinci.
-
-“Dulu ibuku yang mengajari Nyonya mengikat begitu.”
-
-Lin Tian mendekat dan berbisik, “Dulu kau bilang mirip telinga keledai.”
-
-Douzi mendongak. Matanya membesar.
-
-“Panggil aku Xiao Tian,” bisik Lin Tian sebelum anak itu sempat menyebut namanya.
-
-Mendengar ibunya sudah dalam perjalanan ke pondok pembakar arang, A'Lan mencengkeram kedua bahu Lin Tian. Ia ingin tahu bagaimana keadaan ibunya saat mereka bertemu. Lin Tian baru bercerita sampai saat ia mengambilkan air minum ketika A'Lan memotong ucapannya.
-
-“Ibu pegang kantong air pakai tangan yang mana?”
-
-Lin Tian melirik Douzi. Anak itu sedang memungut mangkuk yang ditinggalkan penjaga di atas batu.
-
-“Kiri,” bisiknya.
-
-A'Lan menunduk dan mulai menimba air. Ember pertama sudah penuh ketika Wen Shou tiba di sampingnya. Ia terus saja menuangkan air sampai sebagian besar bagian depan bajunya basah.
-
-Wen Shou mengambil gayung dari tangannya.
-
-“Pengurus Lin yang menyuruh mereka memotong jari ibuku.”
-
-Lin Tian menoleh dengan cepat. Douzi sudah berjalan ke arah batu untuk mengambil mangkuk yang ditinggalkan penjaga tadi.
-
-“Tadi siang saya disuruh mengantarkan makanan ke rumah pengawas. Ibu saya ada di lantai. Waktu saya masuk, Pengurus Lin bilang, kalau sudah dipotong satu masih berbohong, potong saja satu lagi.”
-
-Lin Tian menunggu A'Lan mengatakan bahwa ia salah dengar. Pengurus Lin pernah menggendongnya dari kandang sampai ke kamar ketika kakinya terkilir. Sepanjang jalan lelaki itu mengomel karena seseorang membiarkan anak sekecil dia memanjat pagar kandang sendirian.
-
-Sesampainya di kamar, ia sendiri yang memanggil Bibi Luo untuk membawakan air hangat.
-
-“Waktu dia bilang begitu, dia lihat kau?”
-
-A'Lan mengangguk. “Dia yang menyuruhku tutup pintu.”
-
-Di sepanjang lengan yang dipakainya untuk mengangkat ember, kulit A'Lan melepuh tersiram kuah panas dari mangkuk yang dijatuhkannya siang tadi. Douzi terkena kuah yang sama saat membantunya membersihkan lantai.
-
-Wen Shou memandang ke arah rumah pengawas. Lampu masih menyala di dua jendela. Di balik salah satunya, bayangan seseorang sesekali bergerak melintasi celah papan.
-
-Dari dapur terdengar suara perempuan tua memanggil kedua anak itu. A'Lan segera menjawab. Ia mengusap wajahnya dengan lengan baju yang masih kering, lalu mengangkat ember.
-
-Baru dua langkah, beban di tangannya terasa ringan. Wen Shou telah mengambil alih kedua ember dan berjalan di sampingnya.
+Di depan, Wang memecut bagal. Kereta itu perlahan menghilang di balik lereng, membawa serta pemuda yang masih menyimpan uang untuk membayar tabib di dalam sepatunya.
 
 ***
 
-Perempuan tua di dapur sedang mengangkat ikan dari kukusan ketika A'Lan masuk bersama seorang lelaki asing. Ia nyaris menjatuhkan piring ke dalam kuali.
+Lin Tian menemukan Douzi lebih dahulu.
 
-“Nenek Fang, dia yang menolong Ibu.”
+Dari balik dinding saluran air yang sudah kering, ia melihat anak perempuan itu berdiri di depan pintu belakang dapur. Kaki kanannya bertumpu pada ambang pintu. Sesekali ia mengangkat tubuh dengan berpegangan pada bingkai pintu, berusaha melihat jalan yang menanjak di belakang atap rumah pengawas.
 
-Perempuan itu melirik pedang di pinggang Wen Shou, kemudian menutup pintu yang menghadap halaman dengan ujung kakinya.
+Ia masih menunggu kereta ibunya kembali.
 
-Wen Shou ingin tahu berapa orang bersenjata yang berjaga malam itu.
+A'Lan keluar membawa ember. Seorang penjaga mengikuti mereka sampai ke bak penampungan air, meletakkan tombaknya di dinding bak, lalu berjongkok untuk membasuh muka.
 
-Nenek Fang mengangkat delapan jari. Sambil memindahkan ikan ke dua nampan, ia menyebutkan tempat masing-masing mengambil makan malam. Tiga orang di gudang barat, dua di mulut jalan, seorang di belakang dapur. Dua nampan terakhir untuk Pengawas Gao dan Lin Bo.
+Wen Shou meraih bahu Lin Tian. Anak itu segera menunjuk kedua kakak beradik tersebut.
 
-Pedang Lin Bo baru dikembalikan sore tadi. Kini ia makan semeja dengan pengawas, sementara empat porsi nasi untuk orang-orang yang dibawa pergi masih tersisa di dasar kuali.
+Dari tempat mereka bersembunyi, saluran air membentang sampai ke bawah bak. Lin Tian tetap di tempatnya sementara Wen Shou menyusuri dasar saluran sambil membungkuk. Ia sempat kehilangan sosok lelaki itu di balik rumpun ilalang.
 
-Wen Shou memberi tahu Nenek Fang bahwa pemuda yang terluka di perut tak selamat. Perempuan tua itu membalik salah satu mangkuk kosong di atas meja. Di balik jeruji gudang barat, adik pemuda itu masih menunggu sambil menimang bayi.
+Penjaga di depan bak baru selesai membasuh muka ketika sebuah tangan muncul dari bawah dan menarik kerahnya. Tumitnya terangkat. Dalam sekejap ia lenyap ke dalam saluran.
 
-Dari luar terdengar tiga ketukan beruntun. Seseorang memukul sepotong besi yang tergantung di dekat mulut jalan. Kedua anak perempuan itu segera merapat ke dinding dapur.
+Ember terlepas dari tangan A'Lan.
 
-Nenek Fang mengenali tanda kedatangan kereta. Ia segera mengecilkan api tungku.
+Wen Shou menangkap pegangannya sebelum ember itu menghantam batu. Ia meletakkannya di depan kaki A'Lan sambil mengatakan sesuatu yang tak terdengar oleh Lin Tian. Kemudian ia memberi isyarat supaya Lin Tian mendekat.
 
-Wen Shou mendekati jendela dapur. Dari pintu masuk tambang terdengar derap seekor kuda. Penunggangnya mengangkat lentera untuk menerangi jalan yang penuh lubang.
+Di dasar saluran, penjaga itu terbaring telungkup dengan kedua tangan terikat di belakang punggung. Lin Tian harus melangkahi kakinya untuk mencapai bak.
 
-Di belakangnya, dua ekor bagal menarik sebuah kereta kosong.
+“Dia bilang Ibu menyuruhnya menjemput kami,” kata Douzi begitu melihatnya. “Kau juga lihat ibuku?”
 
-***
+Lin Tian mengangguk. Ia mendekat dan berbisik agar kedua anak itu memanggilnya Xiao Tian di depan orang lain. Ketika Douzi mengenali suaranya dan hendak berseru, ia segera menempelkan telunjuk ke bibir.
 
-Orang yang turun dari kuda mengenakan pakaian seorang pegawai kantor pengawal kota. Sebuah tabung bambu tergantung pada ikat pinggangnya. Setelah menyerahkan tali kekang kepada penjaga yang menyambutnya, ia berjalan ke rumah pengawas tanpa menunggu kusir turun dari kereta.
+Ia menceritakan pertemuannya dengan Luo Suyin di lereng. Ketika ia sampai pada bagian ibunya minum dari kantong air, A'Lan memotong ceritanya.
 
-Tak lama kemudian, seorang lelaki berjubah cokelat keluar membawa lentera.
+“Ibu pegang kantongnya pakai tangan yang mana?”
 
-Lin Tian merapatkan wajah ke celah pintu.
+“Aku yang pegang.”
 
-Dari tempatnya berdiri, Lin Tian hanya bisa melihat punggung lelaki itu. Namun begitu lelaki itu melangkah turun dari serambi, ia langsung mengenalinya. Kaki kiri Lin Bo selalu sedikit mengarah keluar akibat tulang yang pernah patah semasa muda.
+A'Lan menunduk. Ia mengusap gagang ember dengan telapak tangan sampai serpihan kayu yang mencuat di permukaannya menusuk kulit. Lin Tian harus menarik tangannya agar ia berhenti.
 
-Ia mengangkat lentera, memeriksa bagian dalam kereta, kemudian memanggil kedua penjaga yang masih makan di depan gudang barat.
+Waktu itulah ia melihat lepuh di sepanjang lengan A'Lan.
 
-Orang ketiga yang tadi duduk mengorek gigi berjalan ke arah dapur. Ia menyelipkan dua jari ke mulut dan bersiul.
+Siang tadi, ketika mengantar makan ke rumah pengawas, A'Lan menjatuhkan semangkuk kuah panas begitu pintu dibuka. Ibunya sedang berlutut di depan meja. Di atas meja ada sepotong ibu jari.
 
-Tak ada jawaban dari belakang dapur.
+Ia sempat mendengar suara seseorang menyuruh mereka memotong satu lagi kalau perempuan itu masih berbohong.
 
-“Pergi lihat ke belakang,” kata Lin Bo. “Jangan-jangan dia tidur lagi.”
+“Pengurus Lin berdiri di sebelahku waktu bilang begitu. Sesudah itu dia menyuruhku keluar dan menutup pintu.”
 
-Wen Shou menarik Lin Tian menjauh dari pintu.
+Lin Tian menunggu A'Lan melanjutkan. Ia ingin tahu siapa lagi yang berdiri di dekat pintu. Mungkin A'Lan mendengar orang yang berada di belakang Lin Bo.
 
-Di sudut dapur terdapat sebuah meja panjang dengan tumpukan kayu bakar di bawahnya. Ia meminta Nenek Fang menemani ketiga anak di belakang meja itu, kemudian mengambil tempat di samping pintu.
+Namun begitu ia menanyakan hal itu, A'Lan mengangkat wajah.
 
-Penjaga tersebut membuka pintu dan langsung melangkah masuk. Sebelum kakinya yang kedua melewati ambang, Wen Shou sudah menjepit lehernya dengan lengan. Tumit lelaki itu menggesek lantai beberapa kali sebelum kedua kakinya lemas.
+“Dia pegang daguku supaya aku lihat muka Ibu. Katanya kalau aku tahu tempat Nyonya bersembunyi, aku masih bisa menolongnya.”
 
-Wen Shou mengambil pedang pendek dari pinggang penjaga itu, lalu menyodorkannya kepada Nenek Fang.
+Douzi merapat ke sisi kakaknya. Ia memandang A'Lan, lalu beralih kepada Lin Tian.
 
-“Kalau saya sudah keluar, tutup pintunya. Jangan biarkan anak-anak keluar sebelum saya kembali.”
+“Apa yang dipotong?”
 
-Di halaman, seorang perempuan sedang berlutut di depan pintu gudang. Ia memeluk kaki salah seorang penjaga dengan kedua tangan terikat, berusaha menahannya agar tidak membawa pergi anak perempuan yang meronta dalam gendongannya.
+Lin Tian teringat pesan Luo Suyin. Ia mencari-cari jawaban, tetapi A'Lan sudah menarik adiknya ke dalam pelukan.
 
-Penjaga itu mengangkat lutut dan menghantam wajahnya. Perempuan itu jatuh telentang. Darah menyembur dari hidungnya setiap kali ia menarik napas.
+Dari seberang bak terdengar pintu terbuka.
 
-“Bawa ibunya juga!” seru Lin Bo. “Bukan yang di ujung itu. Yang di bawah kakimu!”
+“Kenapa lama sekali?”
 
-Penjaga tersebut menurunkan anak perempuan tadi dan menyeret ibunya bangkit.
-
-Enam orang tawanan dibawa keluar dari gudang. Dua di antaranya adalah lelaki tua yang terpaksa berjalan membungkuk karena tangan mereka diikat pada tali yang sama dengan anak kecil tadi.
-
-Penjaga yang memegang ujung tali menariknya kuat-kuat. Anak itu terangkat dari tanah. Sebelum kedua kakinya menyentuh tanah kembali, ujung pedang telah menembus tenggorokan penjaga dari samping.
-
-Darah hangat menyembur ke wajah anak itu.
-
-Wen Shou menarik pedang dan menangkap ujung tali yang terlepas dari genggaman penjaga. Sekali tebas, bagian tali di antara tangan anak itu dan kedua lelaki tua di sampingnya putus.
-
-Penjaga kedua mencengkeram kerah salah seorang lelaki tua dan menariknya ke depan sebagai perisai. Ujung goloknya muncul dari bawah ketiak tawanan itu, menikam perut Wen Shou.
-
-Wen Shou memutar pinggang. Bilah golok merobek sabuknya. Ia menjepit pergelangan tangan lawan di bawah siku dan menyentak ke atas. Tulang lengan penjaga itu patah dengan bunyi keras. Begitu cengkeramannya terlepas dari kerah tawanan, Wen Shou menghantam pelipisnya dengan gagang pedang.
-
-Lin Bo menjatuhkan lentera.
-
-“Tuan Wen?”
-
-Kusir yang tadi berada di atas kereta segera meraih tombak pendek di bawah tempat duduknya. Ia menikam dari atas, mengarah ke bahu Wen Shou.
-
-Wen Shou melangkah rapat ke sisi kereta. Batang tombak menghantam papan di belakang tubuhnya. Ia menebas ke atas, memutus tangan kanan kusir tepat di pergelangan.
-
-Lelaki itu menjerit dan jatuh ke bak kereta.
-
-Di seberang halaman, penjaga yang tadi mengantar kuda milik pegawai kota berlari ke arah gerbang sambil berteriak memanggil rekannya. Wen Shou mengangkat kaki dan menendang tombak yang baru saja terjatuh.
-
-Batang tombak berputar di udara. Bagian pangkalnya menghantam belakang kepala penjaga hingga lelaki itu tersungkur di dekat sumur.
-
-Lin Bo sudah mencabut pedang. Namun, ketika Wen Shou berbalik menghadapinya, pengurus itu mundur dan mengangkat sebelah tangan.
-
-“Tunggu! Saya tahu di mana kepala keluarga berada!”
-
-Pintu rumah pengawas terbuka dengan keras.
-
-“Lin Bo, menyingkir!”
-
-Seorang lelaki bertubuh tinggi melangkah keluar sambil mengangkat busur. Jaraknya dengan Wen Shou kurang dari dua puluh langkah. Ujung anak panah yang telah ditariknya mengarah tepat ke tengah halaman.
-
-Lin Bo segera menjatuhkan diri.
-
-Tali busur berdenting.
-
-Di belakang Wen Shou, perempuan yang hidungnya patah baru saja berhasil meraih anaknya. Kalau ia mengelak, anak panah itu akan menembus salah seorang dari mereka.
-
-Wen Shou membalik pergelangan tangannya. Mata panah membentur sisi pedang dan melesat ke bawah, menancap di tanah di antara kedua kakinya.
-
-Pengawas Gao sudah meraih anak panah kedua ketika pedang Wen Shou meluncur ke arahnya. Bilah sepanjang tiga kaki itu menembus bahu kanannya dan menancap pada tiang serambi. Busur terlepas dari tangannya.
-
-Penjaga terakhir di mulut jalan berlari masuk sambil membawa sepasang kait besi. Ia sempat melihat keadaan di sekitar kereta dan tubuh atasannya yang terpaku pada tiang.
-
-Ia berbalik dan lari.
-
-Wen Shou mengejarnya sampai ke mulut jalan. Lelaki itu melemparkan kedua kaitnya ke belakang, menerobos pagar kayu yang sudah lapuk dan berlari menuruni lereng.
-
-Wen Shou menepis kait pertama. Kait kedua tersangkut pada lengan bajunya dan merobek kain sampai ke siku. Ketika ia tiba di pagar, suara ranting yang diinjak pelarian itu sudah terdengar jauh di bawah lereng.
-
-Dari belakang terdengar derap kaki kuda.
-
-Lin Bo telah menaiki kuda milik pegawai kota.
+Seorang perempuan tua membawa lampu keluar dari dapur. A'Lan segera menyeka mata dan memanggilnya. Begitu perempuan itu melihat penjaga di dasar saluran, ia memadamkan lampu dan menyuruh mereka cepat masuk.
 
 ***
 
-Ia memacu kudanya lurus ke arah Wen Shou.
+Perempuan tua itu biasa dipanggil Nenek Fang. Di rumah keluarga Lin, ia bekerja di dapur luar yang menyediakan makanan bagi para penjaga gerbang. Lin Tian pernah melihatnya mengangkat kuali sebesar bak mandi dengan kedua tangan. Malam ini, ketika hendak menuangkan air untuk Douzi, ia harus meletakkan mangkuk di lantai karena tangannya gemetar.
 
-“Naik, Tuan Wen! Kalau dia sampai ke jalan besar, kita tidak akan bisa mengejarnya lagi!”
+Seorang lelaki baru saja datang dari Qinghe. Nenek Fang mengenali seragam pengawal kota yang dikenakannya. Ia membawa kereta kosong seperti kereta yang tadi mengangkut Luo Suyin.
 
-Wen Shou menunggu sampai kuda itu mendekat, kemudian menangkap tali kekangnya. Lin Bo nyaris terjungkal dari pelana ketika tunggangannya berhenti mendadak.
+Sekarang Lin Bo sedang memilih siapa yang akan naik.
 
-“Turun, Lin Bo.”
+Dari celah papan dapur, Lin Tian bisa melihat gerobak pengangkut bijih yang terbalik di tengah halaman. Di belakangnya berdiri gudang panjang dengan jeruji besi di jendela. Tangan-tangan terulur di sela jeruji. Seorang penjaga berjalan menyusuri dinding sambil memukulkan gagang tombaknya ke setiap tangan yang tidak segera ditarik masuk.
 
-Lin Bo turun dari pelana. Kali ini, tanpa diminta, ia melepaskan pedang dari pinggang dan meletakkannya di tanah.
+Pintu gudang terbuka. Seorang lelaki berjubah cokelat keluar menggandeng anak perempuan yang rambutnya dikepang dua.
 
-Lin Bo baru melangkah mundur ketika Wen Shou menyambar ujung sabuknya dan memuntir kedua lengannya ke belakang. Ia mengikat pergelangan tangan pengurus itu pada tiang kandang, lalu menghalau kudanya ke dalam pagar.
+Lin Tian mengenali cara lelaki itu berjalan. Ujung kaki kirinya selalu sedikit mengarah keluar akibat tulang yang pernah patah semasa muda.
 
-Dari arah rumah pengawas terdengar suara kaca pecah. Wen Shou melompati pagar pendek yang memisahkan kandang kuda dari halaman.
+Ia merapatkan mata ke celah papan.
 
-Asap mulai keluar dari jendela yang ditutup papan.
+Anak perempuan itu menangis dan menolak berjalan. Lin Bo berjongkok untuk membujuknya. Dari balik lengan baju ia mengeluarkan sesuatu yang dibungkus kertas minyak. Ia membuka kertas itu, mematahkan isinya menjadi dua, lalu memberikan separuh kepada anak tersebut.
 
-Wen Shou mencabut pedangnya dari bahu Pengawas Gao. Lelaki itu jatuh menimpa ambang pintu sambil mendekap lukanya. Wen Shou melangkahinya dan menerobos masuk.
+Manisan kacang.
 
-Di belakang sebuah sekat kayu, pegawai kota sedang mengumpulkan lembaran kertas yang berserakan di lantai. Pelita kaca yang pecah tergeletak di dekat kakinya. Minyak yang tumpah sudah terbakar hingga ke bawah meja.
+Setiap selesai berbelanja ke kota, Lin Bo selalu membawakan sebungkus untuk Lin Tian. Sebelum menyerahkannya, ia akan mematahkan manisan itu menjadi dua dan meminta Lin Tian memilih potongan yang lebih besar. Kalau ibunya kebetulan lewat, mereka berdua akan menyembunyikan tangan di belakang punggung.
 
-Lelaki itu melemparkan segenggam kertas ke dalam api.
+Di halaman, anak perempuan itu akhirnya bersedia digandeng sampai ke kereta.
 
-Wen Shou menangkap tengkuknya dan membenturkan wajahnya ke permukaan meja. Ketika ia melepaskan pegangan, lelaki itu jatuh dengan dua gigi depan tertinggal di antara lembaran kertas.
+Begitu ia cukup dekat, kusir menariknya naik dan mengikat kedua tangannya.
 
-Ia menyambar kendi air di atas meja dan menyiramkannya ke tumpukan kertas yang terbakar. Api di bawah meja masih menjalar mengikuti tumpahan minyak. Wen Shou merobohkan sekat kayu ke atasnya, lalu menginjak papan sekat hingga lidah api terakhir padam.
+“Xiaoman!”
 
-Hampir separuh isi tumpukan itu telah hangus.
+Seorang perempuan menerobos keluar dari gudang. Penjaga di pintu menyongsongnya dengan hantaman lutut tepat di wajah. Ia jatuh telentang. Darah menyembur dari hidungnya ketika ia berusaha menarik napas.
 
-Di antara lembaran yang selamat, ia menemukan sehelai sutra hitam.
+Lin Bo menoleh ke arah gudang.
 
-Wajah Lin Tian kembali menatapnya.
+“Bawa ibunya juga. Suaminya mana?”
 
-Kali ini, di bawah lukisan tercantum nama lengkap, usia, tinggi badan, serta letak tanda lahir di bahu kanan anak tersebut. Di bagian belakang, bahkan terdapat keterangan mengenai waktu yang dihabiskannya di ruang belajar setiap pagi.
+Di samping Lin Tian terdengar desis pendek. Wen Shou sudah menarik pedang dari sarungnya.
 
-Wen Shou membaca dua baris terakhir di bagian depan sebelum menyelipkan kain itu ke balik pakaiannya.
+Nenek Fang memberitahunya bahwa sebagian besar pengawal berangkat ke kota menjelang petang. Yang tertinggal hanya dua penjaga gudang, dua orang di gerbang, lelaki di saluran air dan Pengawas Gao. Gao ada di rumah seberang bersama pegawai yang baru datang dari Qinghe.
 
-Ia memeriksa tabung bambu yang tergantung di pinggang pegawai kota. Tutupnya sudah terbuka. Di dalamnya hanya tersisa selembar kertas yang digulung rapat.
+Saat Wen Shou hendak keluar, Lin Tian meraih sabuknya.
 
-Nama enam orang tertulis di sana. Di samping setiap nama terdapat keterangan singkat mengenai pekerjaan mereka di kediaman keluarga Lin.
+“Paman, jangan bunuh Pengurus Lin dulu.”
 
-Orang pertama bertugas mengurus kuda milik Lin Zhentian. Orang kedua pernah mengantar Shen Yue pulang ke rumah orang tuanya. Di urutan ketiga dan keempat tercantum nama sepasang suami istri yang bekerja di dapur halaman dalam.
+Ia merasakan tangan Wen Shou menepuk punggung tangannya sekali. Kemudian pintu menutup dan Nenek Fang segera menurunkan palang.
 
-Orang kelima adalah seorang perempuan yang biasa mencuci pakaian Lin Tian.
+Lin Tian kembali ke celah papan.
 
-Nama terakhir ditulis dengan goresan kuas yang lebih tipis.
+Penjaga yang tadi memukul tangan para tawanan sedang menarik seorang lelaki keluar dari gudang. Rekannya menahan pintu agar orang-orang di dalam tidak ikut keluar. Begitu lelaki itu sampai di halaman, salah satu penjaga berbalik menghadap dapur.
 
-*Lin Xiaoman, enam tahun. Anak perempuan juru masak.*
+Mulutnya baru terbuka ketika ujung pedang menembus tenggorokannya.
 
-Di samping nama itu tidak ada keterangan lain selain sebuah tanda lingkaran merah.
+Darah memercik ke jeruji. Penjaga di pintu segera mendorong lelaki yang baru diseretnya ke arah Wen Shou. Dari bawah ketiak tawanan itu, ujung golok menikam ke depan.
+
+Lin Tian melihat bilah golok menghilang di balik jubah Wen Shou.
+
+Ia mencengkeram papan dengan kedua tangan.
+
+Sesaat kemudian, ujung golok muncul kembali dari sisi lain jubah, merobek kain di pinggang. Wen Shou sudah memiringkan tubuh. Ia menjepit lengan yang memegang golok di bawah sikunya, lalu menyentak ke atas.
+
+Lengan penjaga itu tertekuk ke arah yang salah. Tulang putih mencuat dari kulit di atas pergelangan. Sebelum ia sempat menarik lengannya, gagang pedang Wen Shou menghantam pelipisnya.
+
+Kedua orang di gerbang berlari masuk. Yang seorang memukul besi yang tergantung pada tiang hingga dentangnya memenuhi halaman. Rekannya berlari lurus ke arah dapur.
+
+Lin Tian mundur dari celah papan.
+
+“Nenek!”
+
+Tubuh lelaki itu menghantam pintu. Palang kayu melengkung ke dalam. Di dekat engsel, salah satu papan terlepas dari pakunya.
+
+Nenek Fang mendorong anak-anak ke belakang tungku. Ia baru mengangkat pisau dapur ketika mata tombak menerobos celah papan dan menyayat punggung tangannya.
+
+Dari luar terdengar teriakan menyuruh mereka membuka pintu belakang.
+
+A'Lan menahan palangnya dengan kedua tangan. Lin Tian merangkak ke samping tungku dan menarik Douzi yang masih berusaha mengintip ke halaman. Di bawah meja ada ruang sempit di antara dua tumpukan kayu bakar. Ia mendorong Douzi masuk lebih dahulu, menyusul ke dalam, lalu menarik seikat kayu menutupi kaki mereka.
+
+Hantaman kedua mematahkan palang pintu depan.
+
+Sepasang sepatu bot melangkahi pecahan kayu. Nenek Fang mengayunkan pisau dapur. Terdengar benturan besi, lalu pisau itu meluncur di lantai dan berhenti dekat lutut Lin Tian.
+
+“Buka pintunya!”
+
+A'Lan mengangkat palang. Dari bawah meja, Lin Tian melihat ujung tombak berbalik ke arahnya. Lelaki itu rupanya hendak keluar melalui saluran air.
+
+Kaki Douzi menyenggol gagang pisau.
+
+Sepasang sepatu bot itu berhenti.
+
+Lin Tian meraih pisau di lantai. Gagangnya licin oleh darah Nenek Fang. Ia memegangnya dengan kedua tangan dan mengarahkan mata pisau ke celah di antara kayu bakar.
+
+Ujung tombak menyibak tumpukan di depan mereka.
+
+“Keluar.”
+
+Douzi menjerit.
+
+Tepat ketika tangan lelaki itu terulur ke bawah meja, Lin Tian mengayunkan pisau sekuat tenaga.
+
+Mata pisau membentur tulang. Jari kelingking lelaki itu putus dan jatuh ke pangkuan Douzi.
+
+Tangan yang berlumuran darah menyambar rambut Lin Tian. Kepalanya membentur tepi meja. Ia terlempar keluar dan jatuh menimpa pecahan palang pintu.
+
+Dari lantai ia melihat mata tombak terangkat di atas wajahnya.
+
+Nenek Fang memeluk pinggang lelaki itu dari belakang. Tusukannya meleset, menggores pipi Lin Tian dan menghunjam lantai tanah di samping telinganya.
+
+Lelaki itu menghantamkan siku ke wajah Nenek Fang. Sekali. Dua kali. Pelukannya terlepas.
+
+Sebelum tombak sempat dicabut, sebuah tangan mencengkeram batangnya dari samping.
+
+Wen Shou mematahkan tombak itu dengan satu hentakan. Ujung batang yang runcing ia tikamkan ke bawah dagu penjaga hingga menembus langit-langit mulutnya.
+
+Lelaki itu ambruk di atas meja. Kedua kakinya menendang lantai beberapa kali, lalu berhenti.
+
+Di luar, dentang besi sudah berhenti. Yang terdengar sekarang hanya jeritan seorang anak memanggil ibunya.
 
 ***
 
-Ketika Wen Shou kembali ke halaman, Nenek Fang sudah berdiri di ambang pintu dapur. Pedang pendek yang tadi ia berikan kini berada di tangan salah seorang lelaki tua yang dibebaskannya di dekat kereta. Lelaki itu sedang memotong tali pengikat tangan orang-orang yang berdesakan keluar dari gudang barat.
+Wen Shou menekan sepotong kain ke pipi Lin Tian. Anak itu terus menatap kolong meja.
 
-Empat orang segera berlari ke halaman untuk mengikat para penjaga yang masih hidup.
+Douzi merangkak keluar sambil menangis. Ketika ia berdiri, potongan jari tadi jatuh dari lipatan roknya. A'Lan segera menendangnya ke bawah tungku.
 
-Kusir yang kehilangan tangan kanan tewas kehabisan darah di bak kereta. Pengawas Gao masih sadar, meskipun darah dari bahunya telah membasahi hampir seluruh bagian depan pakaiannya.
+Perut Lin Tian bergejolak. Ia membungkuk dan memuntahkan roti yang tadi dimakannya sampai tak ada lagi yang keluar selain air liur. Tangannya masih mengepal seperti sedang memegang gagang pisau.
 
-Di kandang dekat sumur, dua bekas pekerja gudang sudah berdiri mengapit Lin Bo. Yang seorang memegang sebilah golok, yang lain menggenggam ujung sabuk pengikat tangannya.
+Di sebelahnya, Nenek Fang berusaha duduk. Bibir atasnya pecah sampai ke bawah hidung. Salah satu gigi depannya goyah. Ia meraba gigi itu dengan lidah, lalu mencabutnya sendiri dan meludah ke lantai.
 
-Di anak tangga dapur, perempuan yang tadi dihantam lutut penjaga duduk membungkuk. Suaminya menekan hidungnya dengan kain. Anak perempuan mereka bersembunyi di belakang kakinya.
+“Yang kecil kena?”
 
-Gudang timur sudah kosong. Wen Shou meminta Nenek Fang menghitung seluruh bekas tawanan, termasuk dirinya sendiri dan kedua anak Luo Suyin.
+Baru setelah melihat kedua anak Luo Suyin berdiri berpelukan di dekat pintu belakang, ia menoleh kepada Lin Tian.
 
-Ia menunjukkan tempat kedua penjaga yang ditinggalkannya di sekitar dapur, lalu mengambil kain dari keranjangnya untuk menghentikan perdarahan di bahu Gao. Ketika ia selesai, lelaki itu sudah tak sadarkan diri.
+“Kau sendiri?”
 
-Wen Shou kembali ke dapur.
+Lin Tian menggeleng meskipun pipinya terasa terbakar.
 
-Lin Tian keluar dari bawah meja begitu melihatnya. Di lengannya tergantung bungkusan pakaian. Sebelah tangannya menggandeng Douzi yang sejak tadi menggigit ujung kain pembalut telapak tangannya.
+Wen Shou mengangkat dagunya untuk memeriksa luka. Ujung tombak menyayat kulit dari bawah tulang pipi sampai ke dekat telinga. Darahnya banyak, tetapi lukanya dangkal. Ketika Wen Shou membersihkan darah di pelipisnya, sebagian salep cokelat ikut terhapus.
 
-Wen Shou hendak mengantar mereka bertiga ke kereta ketika Lin Tian menahan langkahnya.
+Tatapan Nenek Fang berhenti pada bekas luka tipis di ujung alis kanan Lin Tian.
 
-“Bawa Pengurus Lin ke sini, Paman. Aku mau dengar sendiri apa katanya tentang Ayah.”
+Dari halaman seseorang memanggilnya. Perempuan tua itu segera bangkit dan menutup celah pintu dengan tubuhnya.
 
-Lin Tian memandang pintu dapur yang terbuka lebar. Ia menarik dua ikat kayu bakar ke depan meja hingga celah di antara keduanya hanya cukup lebar untuk mengintip.
+“Ambil air bersih untuk anak tabib ini!”
 
-Wen Shou mengantar A'Lan dan Douzi keluar lewat pintu belakang. A'Lan sempat membungkus sisa nasi dari mangkuk di dekat tungku dengan selembar daun. Ia menyimpannya di saku. Wen Shou menitipkan kedua anak itu kepada Nenek Fang dan meminta mereka merahasiakan pertemuan di bak penampungan air. Di depan orang lain, Lin Tian akan diperkenalkan sebagai anak pembantunya, Xiao Tian.
+Ia tetap berdiri di sana sampai Wen Shou selesai mengoleskan kembali salep di wajah Lin Tian.
 
-Dua puluh enam orang. Tepat seperti hitungan mereka di dapur.
+Setelah Nenek Fang pergi bersama kedua anak itu, Lin Tian baru melihat darah yang menetes dari lengan baju Wen Shou.
 
-Wen Shou menyuruh beberapa lelaki menyiapkan kereta. Kedua pekerja gudang membawa Lin Bo ke dapur dan mendudukkannya di bangku. Ayah anak perempuan tadi menyusul mereka. Di tangannya masih ada kain yang basah oleh darah istrinya.
+Sebuah mata panah masih tertanam di bagian luar lengan kirinya. Batangnya sudah dipatahkan dekat kulit. Setiap kali lelaki itu menekuk siku, darah menetes dari ujung jarinya.
 
-Lin Bo langsung mengakui bahwa ia sendiri yang memilih keenam orang dalam daftar dari tabung bambu. Hanya ketika ujung jari Wen Shou berhenti di lingkaran merah di samping nama Xiaoman ia mengangkat wajah.
+“Paman kena waktu di mana?”
 
-“Kalau kedua orang tuanya dibawa, kepada siapa saya harus menitipkannya?”
+“Di depan pintu ini.”
 
-Ayah anak itu melemparkan kain berdarah ke wajah Lin Bo.
+Tadi Pengawas Gao menembak dari serambi rumahnya saat mendengar penjaga memukul besi. Anak panah pertama menancap di pintu gudang. Yang kedua mengenai Wen Shou ketika ia berbalik mendengar jeritan Douzi.
 
-“Waktu kau menempelkan pisau ke telinga Xiaoman siang tadi, kau juga khawatir tak ada yang mengurusnya?”
+Dari tempatnya duduk, Lin Tian bisa melihat serambi itu melalui pintu yang jebol. Busur tergeletak di anak tangga. Di belakangnya ada sepasang kaki menjulur keluar dari ambang pintu.
 
-Lin Bo memalingkan wajah. Kain itu jatuh ke pangkuannya.
+“Dia masih bisa memanah?”
+
+“Pedang Paman masih di dadanya.”
+
+Wen Shou menyuruh Lin Tian memegang lampu. Dengan sebilah pisau kecil ia memperlebar luka di lengannya, menyelipkan ujung pisau ke bawah kait mata panah, lalu mencungkilnya keluar bersama segumpal daging.
+
+Tangan Lin Tian gemetar sampai minyak lampu tumpah ke jarinya.
+
+Ia menaruh lampu di lantai dan duduk di sebelah Wen Shou. Ketika lelaki itu selesai menaburkan obat, Lin Tian mengambil ujung kain pembalut dan melilitkannya pada lengan yang terluka. Ia pernah melihat ibunya melakukan hal yang sama untuk ayahnya. Pada lilitan terakhir, ia memasukkan ujung kain ke bawah lapisan sebelumnya dan menariknya dengan gigi.
+
+“Kalau tadi aku keluar waktu disuruh, apa dia akan membiarkan Nenek pergi?”
+
+Wen Shou menguji ikatan di lengannya. Ia menggerakkan kelima jarinya, lalu menyuruh Lin Tian melonggarkan lilitan paling bawah sedikit.
+
+“Waktu Paman masuk, dia sedang berusaha mencabut tombak untuk menikammu lagi. Kau mau percaya orang seperti itu?”
+
+Lin Tian menatap lubang di lantai tempat tombak tadi menancap. Ia mengukur jaraknya dari pecahan kayu yang tadi mengganjal kepalanya.
+
+Dua jari.
+
+Ia teringat tangan yang terulur kepadanya semalam. Di bawah sepatu lelaki bertopeng perak, jari-jari Kakek Fu patah satu per satu sampai ia berhenti meronta dalam gendongan ibunya.
+
+Seandainya Kakek Fu tidak menarik kaki orang itu ketika hitungan sampai dua, ia pasti sudah turun.
+
+Dari halaman terdengar suara Lin Bo memanggil Wen Shou.
+
+Lin Tian segera menyingkir dari pintu.
+
+***
+
+Dari Nenek Fang, Lin Tian akhirnya tahu apa yang terjadi di halaman selama ia bersembunyi di bawah meja. Lelaki yang tadi dijadikan perisai oleh penjaga gudang adalah ayah Xiaoman, anak perempuan yang dibujuk Lin Bo dengan manisan kacang. Setelah Wen Shou mematahkan lengan penjaga di pintu gudang, ayah Xiaoman mengambil goloknya dan memotong tali pengikat tangan teman-temannya.
+
+Mereka berhasil menangkap kusir dan Lin Bo ketika keduanya hendak melarikan diri dengan kereta. Pegawai kota ditemukan bersembunyi di kamar Pengawas Gao. Rekan mereka yang ditinggalkan Wen Shou di saluran air sudah diangkat dan dikurung di gudang bersama penjaga yang patah lengan. Hanya penjaga yang memukul besi di gerbang yang berhasil lolos menuruni lereng.
+
+Sekarang para bekas tawanan sedang menyiapkan kereta untuk membawa orang-orang yang terluka. Menurut ayah Xiaoman, kalau mereka segera berangkat, mereka masih bisa mencapai persimpangan sebelum pelarian itu kembali bersama bala bantuan dari Qinghe.
+
+Wen Shou membawa Lin Tian ke rumah pengawas melalui pintu samping. Di sana ia mendudukkannya di balik sekat kayu dekat jendela. Dari celah ukiran pada sekat, Lin Tian bisa melihat meja tempat Gao menginterogasi Bibi Luo.
+
+Ada bekas bacokan di tepi meja. Di dalam celah yang ditinggalkan mata golok, darah sudah mengering kehitaman.
+
+Lin Tian menggeser bangkunya sampai bagian meja itu tertutup tiang sekat.
+
+Di seberang kamar, pegawai kota duduk terikat di lantai. Kedua matanya bengkak dipukul orang. Wen Shou menyuruh ayah Xiaoman membawanya ke serambi dan memasukkan Lin Bo seorang diri.
+
+“Tadi waktu tertangkap di dekat kereta, dia berteriak kepada Paman bahwa dia tahu di mana ayahmu berada,” kata Wen Shou pelan kepada Lin Tian. “Kalau ada yang mau kau tanyakan, tunggu sampai dia keluar.”
+
+Lin Tian menarik rambut ke depan untuk menutupi pipinya yang terluka. Begitu terdengar langkah di ambang pintu, ia menahan napas.
+
+Lin Bo berjalan masuk dengan kedua tangan terikat di depan perut. Di sepanjang rahangnya ada bekas pukulan. Ia tampak lega begitu melihat Wen Shou.
+
+“Tuan Wen, syukurlah Tuan masih di sini. Tolong keluarkan saya lewat belakang. Orang-orang di luar hendak membunuh saya.”
+
+“Di mana Zhentian?”
+
+“Di pemakaman. Sebelum fajar saya harus sudah sampai di pos penjagaan di kaki gunung. Dari sana orang-orang mereka akan membawa saya menyeberang.”
+
+Lin Tian bangkit dari bangkunya.
+
+Jembatan sudah terbakar. Tadi sore ia melihat sendiri ujung tali yang putus menggantung di dinding jurang. Kalau masih ada jalan lain, mereka bisa kembali ke tempat ia meninggalkan ayahnya semalam.
+
+Wen Shou menanyakan keadaan Lin Cangshan. Untuk pertama kalinya sejak masuk ke kamar, Lin Bo ragu-ragu menjawab. Ia belum mendengar kabar tentang ayah Zhentian. Terakhir kali ia melihat kepala keluarga mereka, lelaki itu masih mempertahankan pintu aula.
+
+Kabar tentang pemakaman baru diterimanya malam ini dari pegawai yang menunggu di serambi.
+
+“Tuan bisa tanya sendiri. Dia datang menjemput saya.”
+
+“Kalau begitu, untuk apa kau menaikkan anak kecil itu ke kereta?”
+
+Lin Bo memandang pintu. Bayangan ayah Xiaoman tampak jelas di atas kertas jendela.
+
+“Gao meminta saya memilih orang-orang yang tahu ke mana Nyonya mungkin membawa Tuan Muda. Saya memilih kedua orang tuanya. Kalau mereka pergi, siapa yang akan mengurus anak itu?”
+
+Pintu terbuka begitu keras hingga membentur dinding.
+
+Ayah Xiaoman melemparkan selembar kertas ke meja. Bersamanya jatuh sebuah kantong yang dikenali Lin Tian. Pada pinggirannya ada sulaman dua ekor ikan merah buatan mendiang istri Lin Bo. Dulu dari kantong itulah pengurus itu mengeluarkan uang untuk membelikan Lin Tian manisan.
+
+“Waktu kau menempelkan pisau ke telinga anakku siang tadi, kau juga khawatir tak ada yang mengurusnya?”
+
+Lin Bo mundur selangkah.
 
 “Gao yang menyuruhku.”
 
 “Gao juga yang menyuruhmu menawar? Mula-mula dia cuma mau bayar separuh untuk anak kecil. Kau bilang telinga anakku sama berharganya dengan telingaku.”
 
-Lin Bo bangkit. Salah seorang pekerja gudang menghantam alisnya dengan pangkal gagang golok. Ia terhuyung dan jatuh terduduk kembali di bangku.
+Ayah Xiaoman membalik kantong itu. Enam keping perak berjatuhan di atas meja. Sekeping menggelinding ke tepi, jatuh ke lantai, lalu berhenti di bawah sekat.
 
-“Periksa kantongnya, Tuan.”
+Wen Shou meratakan kertas yang tadi dilemparkan ke meja. Ia membacakan nama-nama yang tertulis di sana. Lin Tian mengenal pengurus kuda ayahnya, kusir ibunya dan perempuan yang biasa mencuci pakaiannya. Dua nama berikutnya milik orang tua Xiaoman.
 
-Wen Shou melepaskan kantong di pinggang pengurus itu dan membaliknya di atas meja.
+Nama terakhir ditambahkan di bawah kelima nama itu dengan tinta yang lebih tipis.
 
-Enam keping perak berukuran sama menggelinding keluar. Sekeping jatuh ke lantai, berputar sebentar di dekat kaki bangku, kemudian berhenti di depan sepatu Lin Tian.
+“Lin Xiaoman. Enam tahun.”
 
-Dari bawah meja, anak itu bisa melihat bekas gigitan kecil di tepi kepingan tersebut.
+Di bawah sekat, Lin Tian memungut keping perak yang jatuh dekat kakinya.
 
-“Satu keping untuk setiap nama,” kata Lin Bo. “Saya sudah berikan daftarnya tadi siang. Uangnya baru diantar bersama kereta.”
+Ia pernah membantu Lin Bo menggiling tinta. Kalau airnya terlalu banyak, warna tinta akan memudar begitu kuas menyentuh kertas. Lin Bo biasanya menyuruhnya menggiling lagi sampai cukup hitam. Kadang-kadang ia membiarkan Lin Tian menuliskan namanya sendiri pada potongan kertas bekas sebelum mereka mulai bekerja.
 
-Ayah Xiaoman belum selesai. Pagi tadi ia disuruh menurunkan tiga mayat dari kereta yang datang lewat jalan utara. Lima orang yang masih hidup tetap di atas kereta. Ia melihat sendiri Lin Bo menerima bayaran setelah menyebutkan nama mereka kepada Gao.
+Ia membayangkan Lin Bo mencelupkan kuas ke sisa tinta di batu, lalu menambahkan nama Xiaoman setelah harga yang dimintanya disetujui.
 
-Atas desakan Wen Shou, Lin Bo menyebut nama dua pengawal gerbang, seorang penjaga kandang bernama Lin An, serta dua pelayan aula leluhur. Ia juga mengenal ketiga orang yang meninggal. Ketiganya bersaudara dan tinggal bersama ibu mereka di permukiman sebelah timur.
+Dari balik sekat terdengar suara Lin Bo menyebut putranya.
 
-Tidak ada nama yang ditunggu Lin Tian.
+Pagi tadi, katanya, orang-orang Gao membawa putranya ke Qinghe sebagai sandera. Menjelang petang seorang penjaga kembali membawa pedang miliknya bersama dua potong jari putranya. Jika ia tidak menyerahkan daftar itu sebelum hari gelap, besok mereka akan mengirim kepala anaknya.
 
-Wen Shou menarik kertas dari atas meja.
+“Anak saya cuma satu, Tuan Wen.”
 
-“Tadi kau bilang tahu di mana Zhentian berada.”
+Ayah Xiaoman mengangkat goloknya. Wen Shou menangkap pergelangan tangannya.
 
-“Di pemakaman.”
+“Anak saya juga cuma satu,” kata lelaki itu.
 
-Di bawah meja, siku Lin Tian menyenggol mangkuk. Lin Bo hendak membungkuk, tetapi Wen Shou sudah menggeser bangku hingga lutut pengurus itu terjepit di bawah tepi meja.
+Wen Shou melepaskan golok dari tangannya dan menyuruhnya menunggu di luar bersama Lin Bo. Setelah pintu tertutup, Lin Tian keluar dari balik sekat.
 
-“Kau melihatnya sendiri?”
+“Paman, yang bawa jari anaknya itu siapa?”
 
-Terakhir kali Lin Bo melihat Zhentian, kepala keluarga Lin masih berada di aula. Kabar mengenai pemakaman baru diterimanya dari pegawai kota yang datang bersama kereta kosong tadi. Mengenai Lin Cangshan, ia tak mendengar apa pun.
+Wen Shou membuka pintu dan menanyakan hal tersebut kepada Lin Bo. Dari serambi terdengar jawaban bahwa orangnya sudah mati. Penjaga yang ditikam di depan gudang.
 
-Wen Shou menyuruh salah seorang pekerja gudang menjemput pegawai itu.
+Lin Tian menatap bekas bacokan di meja.
 
-Ayah Xiaoman mengambil kain dari pangkuan Lin Bo. Ketika ia menggulung kain itu, suaranya merendah.
+“Coba tanya Bibi Luo kapan jarinya dipotong.”
 
-“Sekarang ceritakan bagaimana anakmu bisa pulang naik kuda sementara empat orang lain masih terikat di kereta.”
+“Tadi siang, Tian'er.”
 
-Barulah Wen Shou tahu bahwa Lin An, penjaga kandang yang disebut Lin Bo di antara lima tawanan, adalah putranya sendiri. Menurut Lin Bo, orang-orang Gao memerlukan penunjuk jalan ke Qinghe. Mereka membawa Lin An dan menyuruh Lin Bo memilih orang-orang yang mengenal kebiasaan keluarga Lin.
+“Kalau Pengurus Lin baru dapat jari anaknya sore tadi, kenapa siang-siang dia sudah menyuruh orang memotong jari Bibi?”
 
-“Sore tadi pedang saya dikembalikan bersama dua jari anak saya. Kalau saya tidak menyerahkan daftarnya sebelum gelap, besok mereka kirim kepalanya.”
+Tangan Wen Shou masih memegang daun pintu. Dari luar, Lin Bo memanggilnya lagi.
 
-Sebagai saksi, ia menunjuk penjaga yang tadi terkena hantaman tombak di dekat sumur. Orang itulah yang mengantarkan pedang beserta bungkusan berisi kedua jari putranya.
-
-Orang yang dimaksud belum bergerak sejak tersungkur di dekat sumur. Seorang pekerja baru saja menutupi wajahnya dengan kain untuk menghalau lalat. Dari tempatnya duduk, Lin Bo bisa melihatnya dengan jelas melalui pintu dapur.
+Kali ini ia menutup pintu tepat di depan wajah pengurus itu.
 
 ***
 
-Dua orang lelaki membawa masuk pegawai kota. Mereka mendudukkannya di lantai dekat tungku. Bagian depan seragamnya basah oleh darah dari mulut dan hidung.
+Lin Tian kembali ke balik sekat sebelum Wen Shou membawa pegawai kota masuk.
 
-Wen Shou meminta mereka membawa Lin Bo keluar dahulu.
+Pegawai kota mengenal anak Lin Bo. Mereka berdua berangkat dari tambang pagi tadi bersama rombongan pengawal yang kembali ke Qinghe. Putra pengurus itu, Lin An, mendapat bayaran untuk menunjukkan jalan pintas yang biasa dipakai keluarga Lin saat mengirim kuda ke kota.
 
-Pegawai itu kesulitan bicara. Setiap beberapa kata ia harus berhenti untuk meludahkan darah yang menggenang di sela giginya. Wen Shou memberinya air untuk berkumur dan membiarkannya bercerita sejak ia meninggalkan Qinghe.
+Terakhir kali mereka bertemu di kandang belakang Penginapan Sumber Rezeki sore tadi, Lin An baru saja memenangkan dua putaran dadu. Jari-jarinya masih lengkap ketika ia menggulung lengan baju lawannya untuk mencari dadu yang disembunyikan di sana.
 
-Di pos kaki gunung, tiga ekor merpati sudah kembali dari seberang jurang. Yang terakhir tiba menjelang petang, membawa perintah untuk menghentikan pencarian di jalan utara. Orang-orang di pemakaman menemukan aliran air di bawah makam. Menurut seorang tabib tua di sana, air itu mengalir ke barat.
+Wen Shou mengeluarkan sekeping kayu dari keranjang dan meletakkannya di depan pegawai itu. Lin Tian mengenali keping kayu yang diambil dari orang-orang yang memburunya di hutan.
 
-Semua penunggang kuda yang tersedia diperintahkan menyisir sungai dan danau di sebelah barat.
+Pegawai itu membalik kepingan tersebut dengan ujung kaki. Menurutnya, siapa pun yang menyewa kamar di penginapan itu akan mendapat satu. Ia sendiri menginap di sana sejak dua malam lalu.
 
-Wen Shou teringat tiga batang pinus di kaki bukit. Tanah di bawah salah satunya masih merah dan gembur.
+Ketika Wen Shou menanyakan siapa yang menyuruhnya menjemput Lin Bo, ia menyebut kepala pos penjagaan di kaki gunung. Dalam perjalanan dari Qinghe tadi ia singgah di sana untuk berganti kuda. Seekor merpati baru tiba membawa kabar dari pemakaman di seberang jurang.
 
 “Bagaimana keadaan Lin Zhentian?”
 
 “Dia sudah mati.”
 
-Di bawah meja, Lin Tian berhenti mengusap bekas gigitan di tepi keping perak.
+Di belakang sekat, keping perak terlepas dari tangan Lin Tian.
 
-Tadi, ketika Lin Bo menyebut pemakaman, ia masih bisa membayangkan ayahnya duduk bersandar di dinding batu, menunggu seseorang datang menjemput. Ia bahkan sudah memikirkan bagaimana mereka akan membawa Ayah pulang. Ada dua kereta di dekat sumur. Kalau salah satunya diberi alas jerami tebal, kaki Ayah tak akan terlalu sakit saat melewati jalan berbatu.
+Ia mendengar bunyinya membentur lantai, lalu suara Wen Shou menyuruh orang itu mengulangi perkataannya. Selebihnya hilang di tengah dengung panjang yang memenuhi kedua telinganya.
 
-Sekarang yang terbayang olehnya justru tikar di atas kereta Bibi Luo. Sepasang kaki yang menjulur keluar. Tangan Wen Shou di leher pemuda yang sudah tak bernapas.
+Tadi, ketika Lin Bo mengatakan mereka bisa menyeberang sebelum fajar, Lin Tian sudah memikirkan bagaimana caranya membawa Ayah pulang. Kaki kanan Ayah terluka. Ia tak akan sanggup menunggang kuda sendirian. Mereka harus membawa salah satu kereta dari halaman dan mengalasi baknya dengan jerami tebal supaya kaki Ayah tidak terlalu sakit saat melewati jalan berbatu.
 
-Perutnya mendadak bergejolak. Ia membenamkan wajah ke dalam bungkusan dan memuntahkan roti yang dimakannya tadi ke lipatan baju lamanya.
+Sekarang yang terbayang olehnya justru sepasang sepatu hitam di ujung tikar. Tangan Wen Shou di leher pemuda yang sudah tak bernapas.
 
-Wen Shou menuntut agar lelaki itu mengulangi persis bunyi perintah yang dibacakan kepadanya di pos. Kali ini ia hanya ingin mendengar bagian mengenai Lin Zhentian.
+Ia membungkuk untuk mencari keping perak tadi. Lantai di bawahnya kabur. Ia mengusap mata dengan lengan baju dan meraba-raba ke bawah bangku sampai tangannya menyentuh dinding.
 
-“Mayat kepala keluarga Lin berada di depan makam. Kirim orang yang mengenalnya untuk memastikan.”
+Seseorang mengangkat bangku itu.
 
-“Kalau sudah tahu itu mayat Zhentian, untuk apa kalian masih perlu memastikan?”
+“Tian'er.”
 
-Pegawai itu menunduk. Darah menetes dari dagunya ke lantai.
+Wen Shou berlutut di depannya. Pintu kamar sudah tertutup. Hanya mereka berdua yang masih di sana.
 
-Wen Shou menyuruh kedua lelaki di luar membawa pegawai itu pergi. Setelah pintu tertutup, ia menggeser bangku dan berjongkok di depan meja.
+“Aku tadi mau bilang ke Ayah kalau Ibu dikubur di bawah pohon yang bercabang dua.”
 
-Lin Tian duduk bersandar pada dinding, kedua lutut tertekuk rapat ke dada. Ia menggosok noda di kain dengan ujung lengan bajunya. Air matanya terus menetes ke tempat yang sama.
+Ia terpaksa berhenti untuk menarik napas. Pipi yang terluka terasa perih setiap kali air mata melewati tepi balutan.
 
-Wen Shou menyodorkan air untuk berkumur. Lin Tian meneguknya, tersedak, lalu buru-buru meraih lengan Wen Shou saat lelaki itu hendak mengambil kembali kantong air.
+“Paman, di batu itu belum ada nama Ibu.”
 
-“Paman, kalau mereka belum tahu siapa yang mati, kenapa dia bilang itu Ayah?”
+Wen Shou merengkuhnya. Wajah Lin Tian menempel di bahu lelaki itu. Ia berusaha menahan suara tangisnya supaya orang di luar tidak mendengar. Semakin ia menahannya, semakin sakit dadanya. Akhirnya ia menggigit kain jubah Wen Shou dan menangis sampai kehabisan napas.
 
-Wen Shou belum sempat menjawab ketika Lin Tian memintanya memanggil kembali Lin Bo. Ia menggeser kayu bakar agar anak itu bisa keluar.
+Lama kemudian, ketika ia sudah bisa mendengar dengan jelas lagi, Wen Shou mengeluarkan sepotong kertas sempit dari balik lengan bajunya.
 
-Lin Tian menggeleng. Ia meletakkan keping perak di telapak tangan Wen Shou.
+“Orang tadi belum pernah bertemu ayahmu. Ini salinan perintah yang dia bawa dari pos.”
+
+Kertas itu basah di satu ujung. Lin Tian mengenali nama keluarganya, tetapi tulisan selebihnya terlalu kecil dan rapat. Wen Shou membacakannya perlahan.
+
+“Ditemukan jenazah di depan makam. Diduga Lin Zhentian. Kirim orang yang mengenalinya untuk memastikan.”
+
+Lin Tian mengambil kertas itu dengan kedua tangan.
+
+“Yang mana tulisan diduga?”
+
+Wen Shou menunjukkannya.
+
+Ia mengusap huruf itu dengan ibu jari. Mendadak ia takut tintanya akan luntur dan hanya nama ayahnya yang tertinggal. Ia segera melepaskan kertas itu.
+
+“Jadi Pengurus Lin mau dibawa ke sana untuk melihatnya?”
+
+“Ya.”
+
+“Kalau dia pulang dan bilang itu Ayah, bagaimana kita tahu dia tidak bohong lagi?”
+
+Di halaman, seseorang memanggil Wen Shou. Kereta sudah siap. Dari kaki gunung terdengar bunyi kentungan malam terbawa angin.
+
+Wen Shou menyuruh mereka berangkat lebih dahulu menuju persimpangan dekat bengkel. Ia meminta dua orang tetap tinggal untuk menjaga Lin Bo. Setelah itu ia mengambil keping perak di bawah bangku dan meletakkannya di tangan Lin Tian.
+
+“Kau masih mau bertanya sendiri kepadanya?”
+
+Lin Tian menggeleng.
 
 “Kalau aku keluar, nanti dia punya tujuh.”
 
-Wen Shou menutup jemarinya di atas kepingan itu. Ia masih berjongkok di depan meja ketika Lin Tian mendekatkan mulut ke telinganya dan membisikkan apa yang ingin ia tanyakan.
-
-Tak lama kemudian, Lin Bo kembali ke dapur. Ia mendapati Wen Shou berdiri di depan tungku, membelakanginya.
-
-Atas permintaan Lin Tian, Wen Shou menanyakan siapa saja yang berada di aula saat Lin Bo terakhir kali melihat Zhentian. Lin Cangshan tak ada di sana. Ketika Lin Bo masuk, Zhentian sedang menyuruh orang mencari istri dan anaknya.
-
-Tinggal satu pertanyaan lagi.
-
-“Kalau wajah mayat itu sudah rusak, bagaimana kau bisa yakin itu Zhentian?”
-
-Lin Bo membisu.
-
-Dari tempatnya bersembunyi, Lin Tian melihat Wen Shou mengangkat lengan kiri.
-
-“Di sini ada bekas luka bakar. Kau ingat?”
-
-“Benar, Tuan. Di sebelah dalam siku.”
-
-Lin Tian hampir berseru membantah. Ia buru-buru menutup mulut dengan tangan.
-
-Bekas luka itu ada di sebelah kanan. Bentuknya seperti telinga kelinci. Ketika masih kecil, ia sering menggambar mata dan kumis di bawahnya dengan kuas ayahnya.
-
-Setelah Lin Bo dibawa keluar, Lin Tian merangkak dari bawah meja. Ia hendak membetulkan ucapan Wen Shou ketika lelaki itu lebih dahulu menyingsingkan lengan baju kanannya sendiri dan menunjuk bagian dalam siku.
-
-Lin Tian mengangguk pelan. Baru sekarang ia mengerti mengapa tadi Wen Shou berdiri membelakangi Lin Bo, menghadap tepat ke celah di antara dua ikat kayu bakar.
-
 ***
 
-Pegawai kota akhirnya mengaku bahwa ia mendengar kabar kematian Zhentian dari kepala pos. Perintah tertulis yang dibacakan kepadanya hanya menyebutkan penemuan jenazah. Ia harus mengantar Lin Bo ke pos sebelum fajar untuk dibawa menyeberang.
+Atas permintaan Lin Tian, Wen Shou memanggil Lin Bo masuk untuk terakhir kalinya. Kali ini ia berdiri di depan sekat sehingga Lin Tian bisa melihat kedua tangannya lewat celah ukiran.
 
-Wen Shou menyuruhnya menggambar jalan menuju pos di atas abu tungku. Pos itu menempati bekas rumah pemungut cukai di bawah tanjakan menuju jurang. Ketika ia berangkat, di sana masih ada enam penunggang kuda dan dua pemanah di loteng yang menghadap jalan. Ia tidak tahu bagaimana mereka akan menyeberangkan Lin Bo. Ia sendiri hanya diperintahkan mengetuk pintu samping tiga kali dan menyerahkan pengurus itu bersama surat jalan.
+“Kalau wajah jenazah itu rusak, apa kau masih bisa mengenalinya?”
 
-Surat jalan itu masih terselip di balik ikat pinggangnya. Wen Shou menyimpannya dan menyuruh kedua penjaga membawa lelaki itu keluar.
+Lin Bo segera mengangguk. Tiga puluh dua tahun ia bekerja untuk keluarga Lin. Sejak Zhentian masih kecil, dialah yang mengurus pakaian dan perlengkapan latihannya.
 
-Sebelum kereta pertama meninggalkan halaman, Wen Shou sempat memeriksa kembali kertas yang tersisa di rumah pengawas. Ia menemukan potongan kecil bertuliskan dua huruf terakhir nama Zhentian. Bagian di atas dan di bawah nama itu sudah hangus.
+Wen Shou menyingsingkan lengan baju kiri sampai melewati siku. Balutan yang dipasang Lin Tian tadi sudah bernoda merah.
 
-Ia juga menemukan buku pengeluaran tambang. Halaman-halaman awal mencatat pembelian pakan kuda, beras, minyak lampu dan arang. Di bagian belakang tercantum nama orang-orang yang menerima bayaran sejak kemarin sore.
+“Bekas luka bakar di sebelah sini masih ada?”
 
-Nama Lin An tertulis dua kali.
+“Masih, Tuan. Di sebelah dalam siku.”
 
-Baris pertama mencatat upah untuk enam ekor kuda yang diserahkan semalam. Baris kedua mencatat upah mengantar tiga pengawal ke Qinghe pagi tadi. Di samping masing-masing jumlah tertera cap ibu jari berwarna merah.
+Lin Tian hampir berseru membantah.
 
-Wen Shou membawa buku tersebut ke halaman.
+Bekas luka itu ada di sebelah kanan. Bentuknya menyerupai telinga kelinci. Dulu, kalau ayahnya tertidur di ruang kerja, ia suka mencelupkan kuas ke dalam tinta dan menggambar mata serta kumis di bawahnya.
 
-Kain di wajah lelaki dekat sumur bergerak naik turun. Wen Shou mengangkatnya. Lelaki itu sudah membuka mata. Setelah memeriksa luka di kepalanya, Wen Shou menanyakan apa saja yang ia bawa dari Qinghe untuk Lin Bo.
+Di balik punggung, tangan kanan Wen Shou terangkat. Telunjuknya menyentuh bagian dalam siku kanan, lalu berhenti di sana.
 
-Selain pedang, Lin An menitipkan sebungkus kue wijen yang habis dimakan penjaga itu di jalan. Saat meninggalkan Qinghe, ia baru saja kalah dua keping perak dari Lin An di meja judi.
+Lin Tian kembali duduk.
 
-“Jarinya lengkap, Tuan. Dia sendiri yang menggulung lengan baju saya sampai ke siku karena mengira saya menyembunyikan dadu.”
+Ia membiarkan Lin Bo bercerita bagaimana sewaktu kecil ayahnya tersiram air mendidih dan bagaimana pengurus itu sendiri yang menggendongnya pergi mencari tabib.
 
-Ketika Wen Shou menyuruhnya mengosongkan kantong, selembar kertas terlipat jatuh bersama beberapa keping uang tembaga. Di sudutnya ada noda minyak. Surat itu terselip di bawah kue. Ia tak berani memberikannya kepada Lin Bo karena takut ditagih kuenya.
+Sesudah Lin Bo dibawa keluar, Wen Shou menarik pedangnya dari dada Gao di ambang pintu depan. Ketika ia berbalik, Lin Tian masih menunggunya di belakang sekat.
 
-Tulisan di dalamnya pendek saja. Lin An meminta ayahnya membawakan sepasang sepatu ke kandang di belakang Penginapan Sumber Rezeki. Sepatu yang dipakainya sudah menganga di bagian depan. Di bawahnya ada pesan supaya kue wijen itu dimakan selagi hangat.
+“Dulu yang menggendong Ayah siapa?”
 
-Wen Shou teringat tiga keping kayu yang diambilnya dari orang-orang yang memburu Lin Tian di hutan.
+“Paman. Baru sampai di tengah jalan kami berdua jatuh ke selokan.”
 
-Ia membawa surat dan buku pengeluaran itu ke depan Lin Bo.
+Wen Shou membersihkan bilah pedangnya pada jubah Gao.
 
-“Anakmu minta dibawakan sepatu.”
+“Bekas lukanya di kanan, kan?”
 
-Lin Bo membaca surat itu dua kali. Matanya beralih ke arah sumur. Lelaki yang tadi terbaring dengan wajah tertutup kain kini sudah duduk bersandar pada dinding sumur.
+“Ya.”
 
-Kali ini Lin Bo mengakui bahwa hanya empat orang hidup yang terikat di kereta. Lin An datang bersama para pengawal sebagai penunjuk jalan. Sesudah menerima upah, ia mengantar tiga orang ke Qinghe. Saat itu keempat tawanan masih di halaman tambang.
+Lin Tian mengembuskan napas. Sejak tadi ia takut Wen Shou juga salah ingat.
 
-Ke mana mereka dibawa setelah itu, Lin Bo mengaku tidak tahu.
+Di halaman, kedua pekerja yang tinggal bersama mereka sudah menyiapkan kuda. Kusir dan pegawai kota diikat pada dua tiang terpisah di gudang. Kedua pekerja sudah memalang pintu dari luar dan mengganjalnya dengan gerobak pengangkut bijih.
 
-Kali ini Wen Shou tak punya waktu lagi untuk memeriksa kebenaran ucapan pengurus itu. Orang yang lolos di lereng tadi sudah cukup lama pergi. Kalau ia berhasil mencegat penunggang kuda di jalan besar, bantuan dari pos bisa datang sebelum tengah malam.
+Ketika Wen Shou mengangkat Lin Tian ke pelana, anak itu melihat sehelai sutra hitam menyembul dari balik jubah Wen Shou.
 
-Dua pekerja gudang mengambil kuda Wen Shou di balik bukit. Sementara itu, Wen Shou menanyai penjaga dekat sumur tentang jalan yang ditempuhnya dari Qinghe. Ia juga melewati rumah cukai. Dari jalan, katanya, orang bisa melihat kedua pemanah di loteng. Di belakang rumah ada bekas saluran penggilingan yang sudah kering. Sewaktu masih bekerja di sana, ia dan kawan-kawannya sering menyelinap lewat saluran itu untuk berjudi di belakang kandang.
+Ia mengenali warna dan kilap kain yang dikeluarkan lelaki bertopeng perak semalam sebelum memerintahkan kedua bawahannya kembali ke gerbang selatan.
 
-Wen Shou membagi para penjaga yang masih hidup ke dua gudang. Masing-masing diikat pada tiang yang berjauhan, senjata mereka dikumpulkan di kereta. Kedua pintu dipalang dari luar. Itu hanya akan menahan mereka sampai bala bantuan datang.
+Wen Shou menemukannya di laci meja Gao saat mencari salinan perintah dari pos. Setelah kedua pekerja membawa Lin Bo mendahului mereka, ia membuka lipatan sutra itu di atas pelana.
 
-Empat dari tujuh kuda di kandang dipasangkan pada kedua kereta barang. Tiga sisanya dituntun bersama rombongan. Kuda pegawai kota diserahkan kepada pengurus kuda keluarga Lin yang mengenal jalan ke bengkel. Ia berangkat lebih dahulu untuk mencari orang yang menunggu di persimpangan.
+Di bawah cahaya lentera, Lin Tian melihat wajahnya sendiri. Bahkan tahi lalat kecil di bawah mata kirinya tergambar jelas. Di bawah lukisan ada dua baris tulisan merah.
 
-***
+Pada baris kedua ia menemukan namanya.
 
-Mereka meninggalkan bekas tambang besi menjelang kentungan kedua.
-
-Setelah jenazah kusir diturunkan dan darahnya dicuci dengan air sumur, kereta yang dibawa pegawai kota dimuati karung beras dan senjata rampasan. Tiga bekas pekerja kandang dan gudang memegang kendali kereta. Nenek Fang menempatkan dua perempuan yang masih kuat di kereta paling belakang untuk menjaga mereka yang terluka, lalu menyuruh orang-orang yang sanggup berjalan turun setiap kali jalan menanjak. Kedua pekerja bersenjata yang sejak tadi mengawasi Lin Bo tetap berjalan mengapitnya.
-
-Nenek Fang duduk di depan bersama A'Lan dan Douzi. Di pangkuannya terdapat sebuah kuali kecil yang dibungkus kain. Rupanya ia masih sempat membawa sisa nasi dari dapur.
-
-Ayah Xiaoman membagikan lima keping perak dari meja dapur kepada kelima orang dewasa yang namanya tertera di kertas tadi.
-
-Keping terakhir masih berada di tangan Wen Shou.
-
-Lin Tian melihat Xiaoman duduk di belakang kereta pertama. Ibunya bersandar pada tumpukan karung, hidungnya disumpal dua gulung kain. Sejak naik ke kereta, anak itu terus memegang telinga kirinya.
-
-“Paman, yang satu lagi untuk dia.”
-
-Wen Shou menyusul kereta dan menyerahkan kepingan itu kepada ayah Xiaoman. Ketika kembali, ia mendapati Lin Tian duduk di atas batu sambil berusaha melepas sepatu kiri. Darah sudah merembes sampai ke bagian belakang sepatu.
-
-Ia mengganti balutan pada tumit anak itu, lalu mengangkatnya ke pelana. Lin Tian menarik bungkusan ke pangkuannya. Noda di baju yang dipakainya untuk menyeka mulut tadi sudah mengering.
-
-Di depan mereka, Lin Bo tersandung. Salah seorang penjaganya menarik tali di tangannya hingga ia terpaksa berlari beberapa langkah.
-
-Wen Shou menunggu sampai kereta di depan mereka melewati tikungan. Ia mengeluarkan kain katun kelabu dari balik jubahnya. Lin Tian sudah hendak menerimanya ketika ia melihat sutra yang diselamatkan dari rumah pengawas di tangan Wen Shou.
-
-Kain sutra hitam.
-
-Ia mengenali warna dan kilapnya. Lelaki bertopeng perak mengeluarkan kain seperti itu sebelum menyuruh kedua bawahannya kembali ke gerbang selatan.
-
-Wen Shou membentangkan kedua lukisan itu berdampingan di atas pelana. Ia mengangkat lentera yang dibawanya hingga cukup dekat untuk memperlihatkan perbedaan di antara keduanya.
-
-Pada kain kelabu, wajah Lin Tian digambar dengan beberapa goresan tinta. Pada kain sutra, bahkan bekas luka tipis di ujung alis kanannya terlihat jelas.
-
-Lin Tian mengikuti baris pertama yang ditulis dengan tinta merah menggunakan telunjuk. Ada dua huruf yang belum pernah dipelajarinya. Ia mengenali nama keluarganya, tetapi tidak mengerti apa yang dimaksud dengan keseluruhan kalimat tersebut.
-
-Pada baris kedua ia menemukan namanya sendiri.
-
-Wen Shou membacakan perintah yang tertulis di sana.
+Wen Shou membacakan tulisan itu untuknya.
 
 “Seluruh anggota keluarga Lin boleh dibunuh. Lin Tian harus ditangkap hidup-hidup.”
 
-Setelah tahu bunyi kalimatnya, Lin Tian bisa menebak arti salah satu huruf yang belum dikenalnya. Membunuh. Ia menyalin huruf itu di atas pahanya dengan ujung jari. Goresan pertama terlalu panjang. Ia mengulanginya sampai bentuknya serupa.
+Lin Tian mengikuti baris pertama dengan ujung telunjuk. Sekarang ia tahu arti huruf yang tadi tidak dikenalnya. Membunuh.
 
-“Kalau waktu itu aku ikut orang bertopeng perak, apakah dia tetap akan membunuh Kakek Fu?”
+Ia menyalinnya di atas paha dengan ujung jari. Goresan pertama terlalu panjang. Ia melihat kembali tulisan pada sutra dan mengulanginya sampai bentuknya serupa.
 
-Wen Shou merendahkan lentera. Lin Tian menunjuk dua baris tinta merah di atas sutra itu.
+“Paman, waktu orang bertopeng perak itu menyuruhku ikut dengannya, dia sudah baca tulisan ini.”
 
-“Sebelum dia menyuruhku mendekat,” lanjut Lin Tian, “dia menyuruh dua orang pergi ke gerbang selatan. Semua yang ditangkap di sana harus dibunuh.”
+Semalam ia sempat melihat lelaki itu mencocokkan wajahnya dengan lukisan sebelum menyimpan kembali kain tersebut. Setelah itu ia menyuruh kedua bawahannya membunuh seluruh tawanan di gerbang selatan.
 
-“Menurut Paman, ya.”
+Lalu dengan tangan yang sama ia mengajak Lin Tian mendekat dan berjanji akan membiarkan Kakek Fu hidup.
 
-Lin Tian tidak lagi menggerakkan jarinya.
-
-Di depan mereka, salah satu roda kereta masuk ke lubang. Beberapa orang berlari untuk membantu mendorongnya keluar. Terdengar suara kayu berderak, disusul teriakan kusir menyuruh mereka menjauh dari roda.
+Tadi di halaman, Lin Bo juga menggandeng Xiaoman sampai ke kereta.
 
 “Waktu dia menghitung sampai dua, aku sudah minta Ibu menurunkanku.”
 
-Lin Tian melipat kembali kain kelabu, kemudian menyerahkannya kepada Wen Shou. Kain sutra hitam masih terbentang di atas pahanya.
+Lin Tian melipat kain itu mengikuti bekas lipatannya. Ia meminta izin menyimpannya untuk diperlihatkan kepada ayahnya nanti. Wen Shou membantunya menyelipkan sutra itu di balik simpul kain putih yang mengikat bungkusan di pangkuannya.
 
-“Yang ini mau kusimpan, Paman. Aku mau memperlihatkannya kepada Ayah.”
-
-Wen Shou membantunya melipat kain itu hingga cukup kecil untuk diselipkan di balik simpul bungkusan. Ia merapatkan simpulnya, lalu berjalan di samping kuda ketika kereta di depan mulai bergerak lagi.
+Setelah itu mereka menyusul Lin Bo.
 
 ***
 
-Di persimpangan dekat bengkel, penunggang yang mereka kirim lebih dahulu menunggu bersama seorang pembakar arang. Lelaki itu membawa mereka menyusuri jalan di belakang bengkel, melewati dua tungku dari tanah liat yang masih mengepulkan asap. Di ujung jalan, di bawah atap sebuah pondok, tampak kereta dengan ganjal kayu terselip di belakang rodanya.
+Di persimpangan menuju bengkel, Wang menunggu di atas seekor bagal. Luka di punggung membuatnya sulit duduk tegak. Ia duduk membungkuk sambil berpegangan pada leher hewan itu.
 
-A'Lan melompat turun begitu melihat sepasang bagal di samping pondok. Douzi mencoba menyusul. Kaki kanannya tersangkut di papan belakang dan ia jatuh ke pelukan Nenek Fang.
+Begitu melihat Wen Shou, ia memutar bagalnya dan membawa mereka ke belakang bengkel.
 
-Dari dalam pondok terdengar suara Luo Suyin memanggil kedua anaknya.
+Dari dalam pondok pertama terdengar suara Douzi menangis.
 
-Wen Shou baru selesai menurunkan Lin Tian ketika A'Lan berlari keluar lagi.
+Lin Tian meluncur turun sebelum Wen Shou sempat membantunya. Ia berlari terpincang-pincang ke pintu. Dalam perjalanan tadi ia sudah berkali-kali memikirkan bagaimana harus memberitahukan kepada Bibi Luo bahwa Douzi mendengar percakapan mereka di dekat bak.
 
-“Tuan, darah Ibu merembes sampai ke tikar.”
+Di dalam pondok, Luo Suyin masih hidup. Ia sedang berusaha membelai kepala putri bungsunya dengan tangan kiri yang bengkak. Di sampingnya A'Lan memegang sepotong kain yang basah oleh darah di pinggang ibunya.
 
-Ia langsung masuk bersamanya.
+Lin Tian segera menyingkir agar Wen Shou bisa masuk.
 
-Di bawah cahaya lampu, kulit Luo Suyin tampak pucat kekuningan. Guncangan sepanjang perjalanan telah merobek dua jahitan lagi di pinggangnya. Douzi berlutut di dekat kepala ibunya, sibuk menyingkirkan rambut yang menempel di pipi perempuan itu.
+Guncangan sepanjang perjalanan telah merobek dua jahitan di pinggang Luo Suyin. Kali ini A'Lan yang memegang lampu sementara Lin Tian membantu menahan ujung kain bersih di bawah luka. Douzi berlutut di dekat bantal, menyingkirkan rambut yang menempel pada pipi ibunya.
 
-Wen Shou membuka kantong obat. Ia menyuruh A'Lan mendekatkan lampu, lalu meminta Nenek Fang membawa air panas dan kain bersih.
+Ketika Wen Shou selesai mengikat benang, Luo Suyin melepaskan ujung selimut yang digigitnya. Ia memanggil Douzi dan memperlihatkan sendiri bagian tangan yang hilang.
 
-Ketika ia mulai menjahit, Luo Suyin menggigit ujung selimut. Tangan kirinya meremas tikar. Tangan kanan yang terbalut tergeletak di samping tubuhnya.
-
-Douzi baru melihatnya ketika hendak menyelipkan selimut ke bawah siku ibunya.
-
-“Kak, kenapa tangan Ibu begitu?”
-
-Lampu di tangan A'Lan bergoyang. Lin Tian maju untuk memegang bagian bawahnya. Bersama-sama mereka menahan lampu itu sampai Wen Shou selesai mengikat benang.
-
-Luo Suyin melepaskan selimut dari mulutnya.
-
-“Dua jari Ibu dipotong orang.”
-
-Douzi menatap balutan itu lama sekali. Kemudian ia memandang tangan kanannya sendiri dan melipat dua jarinya ke dalam telapak tangan.
-
-Setelah ibunya menunjukkan jari mana yang hilang, Douzi membetulkan letak jari yang dilipatnya. Ia mencoba memungut sisir kayu di samping bantal. Dua kali sisir itu terlepas sebelum akhirnya berhasil dijepit dengan jari tengah dan jari manis.
+Anak itu memandang tangan kanannya sendiri, kemudian melipat ibu jari dan telunjuk ke dalam telapak. Ia mencoba memungut sisir kayu di samping bantal. Dua kali sisir itu terlepas sebelum berhasil dijepit dengan jari tengah dan jari manis.
 
 “Ibu bisa pakai tanganku dulu.”
 
 Ia mulai menyisir rambut ibunya dari ujung, sedikit demi sedikit, seperti yang biasa dilakukan Luo Suyin setiap kali rambutnya kusut.
 
-Di luar, seseorang memanggil nama Lin Bo. A'Lan bergeser ke depan pintu.
+Lin Tian hendak keluar ketika Luo Suyin menarik ujung lengan bajunya.
 
-“Jangan biarkan dia masuk.”
+“Pipimu kenapa?”
+
+“Tersayat sedikit.”
+
+Ia membungkuk supaya perempuan itu bisa melihat balutannya. Tangan kiri Luo Suyin terangkat lagi untuk merapikan rambut di belakang telinganya. Kali ini Lin Tian menahan bahunya agar tidak bergerak sampai perempuan itu selesai.
+
+“Bibi, Pengurus Lin ada di luar.”
+
+Tangan itu berhenti.
+
+“Dia tahu Bibi masih hidup?”
+
+Lin Tian menggeleng. Ia sendiri belum mendengar seorang pun memberitahukan kepada Lin Bo apa yang terjadi dengan kereta pertama.
+
+“Kalau begitu, jangan beri tahu dia.”
 
 ***
 
-Sebelum kentungan berikutnya, kereta harus sudah pergi dari pondok.
+Sebelum rombongan meninggalkan pondok, Lin Tian mencari Xiaoman. Ia menemukan anak itu duduk bersama ibunya di atas tumpukan karung. Di tangannya masih ada separuh manisan kacang yang sudah hancur diremas.
 
-Pembakar arang itu membawa Wen Shou ke belakang bengkel dan menunjukkan jalan setapak yang biasa dipakai untuk mengangkut arang melintasi bukit. Di seberangnya ada rumah kerabatnya. Bagal bisa lewat satu per satu, tetapi untuk membawa Luo Suyin mereka memerlukan tandu.
+Lin Tian menyerahkan keping perak dari bawah sekat kepada ayah Xiaoman. Lima keping yang lain sudah diambil lelaki itu dari meja Gao untuk dibagikan kepada orang-orang yang namanya tercantum dalam daftar.
 
-Bekas roda di jalan tanah akan menuntun pengejar sampai ke pelataran batu di depan bengkel. Ayah Xiaoman tahu cara membuat mereka meneruskan pengejaran ke arah kota. Di ujung pelataran ada kubangan tempat para kusir biasa mencuci roda sebelum masuk Qinghe. Ia akan membawa kereta melewati kubangan itu dan meninggalkan jejak lumpur di sepanjang jalan menuju kota.
+“Yang ini punya Xiaoman.”
 
-Ia menoleh kepada istrinya. Perempuan itu masih bernapas lewat mulut. Ia mengulurkan tangan, meraih sabuk suaminya dan menahannya sebentar. Kemudian ia melepaskannya untuk mengangkat Xiaoman turun.
+Lelaki itu menerima perak tersebut. Ia hendak mengatakan sesuatu, tetapi putrinya sudah menarik lengan bajunya, meminta air untuk mencuci tangan. Ia menyimpan perak itu dan mengangkat anaknya ke dekat tempayan.
 
-Tiga lelaki lain bersedia membawa kereta yang tersisa, termasuk kereta yang mengangkut Luo Suyin tadi. Jenazah pemuda yang tertinggal di bak dipindahkan ke dalam pondok dan ditutupi tikar. Pembakar arang berjanji akan menguburkannya setelah rombongan pergi.
+Di belakang pondok, para lelaki bergantian mengusung tandu menaiki jalan setapak yang biasa dipakai pembakar arang. Kakak ipar Wang akan membawa mereka melewati bukit menuju rumah kerabatnya. Kereta kosong diteruskan ke jalan besar menuju Qinghe agar orang yang mengikuti bekas roda tidak berhenti mencari di bengkel.
 
-Keempat kusir akan meninggalkan kereta di jalan tanah menuju Qinghe, melepaskan hewan penariknya dan kembali lewat kebun murbei. Seorang pembakar arang lain menunggu mereka di ujung kebun untuk menunjukkan jalan memutari bukit. Wen Shou memberikan uang untuk bekal dan meminta mereka berangkat segera.
+Wen Shou menemani para pengusung melewati bagian jalan yang paling terjal. Wen Shou mendudukkan Lin Tian di atas kuda dan menuntunnya di belakang tandu sampai mereka mencapai puncak. Di sana Nenek Fang menerima bungkusan obat dari Wen Shou beserta petunjuk untuk mengganti balutan.
 
-Ia sendiri membantu mengikat dua batang kayu pada sisi panjang sebuah pintu yang dilepas dari engselnya. Setelah Luo Suyin dibaringkan di atasnya, ia memeriksa sekali lagi jahitan di pinggang perempuan itu. Darahnya sudah berhenti.
+Sebelum berpisah, A'Lan mendekati Lin Tian. Ia merogoh saku dan mengeluarkan sesuatu yang dibungkus daun.
 
-A'Lan berjalan di samping tandu sambil menggandeng Douzi. Di tangannya ada bungkusan daun berisi nasi yang tadi diambilnya dari dapur. Setiap kali para pengusung berhenti di tanjakan, ia menyuapi adiknya sedikit.
+“Aku ambil waktu Nenek menyuruh kami keluar. Kukira kau belum makan.”
 
-Wen Shou menuntun kuda yang ditunggangi Lin Tian sambil menyertai mereka sampai ke puncak. Di sana ia menyerahkan sisa obat dan menjelaskan kepada Nenek Fang cara mengganti balutan. Dari bawah bukit terdengar derak roda terakhir menjauh dari bengkel.
+Nasi di dalamnya sudah dingin. Sebagian menempel di daun ketika Lin Tian membukanya. Ia baru sadar betapa laparnya ia setelah suapan pertama masuk ke mulut.
 
-Ketika mereka berdua kembali ke pondok, kedua pekerja gudang masih menjaga Lin Bo di dekat tungku. Atas permintaan Wen Shou, mereka menunggu sampai rombongan hilang dari pandangan sebelum melepaskan kain penutup mata pengurus itu.
+A'Lan menyusul tandu. Lin Tian turun dan duduk di atas batu menghabiskan nasi sambil memperhatikan cahaya lampu yang bergerak turun di seberang bukit. Sesekali sebuah lampu berhenti menunggu lampu di belakangnya. Lama-kelamaan semuanya hilang di balik pepohonan.
 
-“Bawa saya ke pos,” kata Lin Bo begitu kain di mulutnya ditarik keluar. “Mereka mengenal saya. Tuan bisa memakai baju pengawal tadi dan mengantar saya sampai ke pintu.”
+Ketika ia kembali ke pondok bersama Wen Shou, hanya Lin Bo dan kedua lelaki yang menjaganya yang masih menunggu di dekat tungku arang.
 
-Wen Shou menyuruh kedua pekerja itu menyusul rombongan. Setelah mereka pergi, ia membuka surat jalan di bawah cahaya lampu pondok.
+Sejak di persimpangan tadi, mata pengurus itu ditutup kain. Kedua penjaganya baru membuka penutup itu setelah Wen Shou memastikan rombongan sudah jauh. Kemudian mereka menyusul yang lain lewat jalan setapak.
 
-Lin Tian memperhatikan tanda tangan di bawah cap merah. Goresan terakhirnya panjang, sampai menyentuh pinggir kertas. Ia teringat buku tamu yang selalu dibawa Lin Bo.
+Lin Bo mengerjapkan mata beberapa kali. Begitu mengenali Wen Shou, ia segera menawarkan diri untuk membawanya ke pos. Ia tahu pintu mana yang harus diketuk dan berapa kali. Kalau tangannya dibebaskan dan pedangnya dikembalikan, katanya, ia bisa mengaku telah menangkap Wen Shou di jalan.
 
-Lin Bo menoleh ke arah anak itu.
+Wen Shou membiarkannya bicara sambil memeriksa ikatan di tangannya.
 
-“Kalau di sana juga disuruh menulis, Paman tahu nama orang yang bajunya mau Paman pakai?”
+Tadi di rumah pengawas, pegawai kota sudah menggambarkan letak pos itu di belakang surat perintah penjemputan. Bekas rumah pemungut cukai di bawah tanjakan menuju jurang. Dua pemanah berjaga di loteng yang menghadap jalan. Di belakang rumah ada saluran penggilingan yang sudah kering. Dari sanalah Wen Shou bermaksud mengamati pos sebelum memutuskan bagaimana mereka bisa menyeberang.
 
-Wen Shou memandang tanda tangan pegawai kota di bawah cap merah. Ia bisa membaca namanya. Meniru tulisan tangannya di bawah pengawasan orang yang mengenal pemilik nama itu lain perkara.
+Ia menyumpal kembali mulut Lin Bo dan membantu pengurus itu naik ke atas kuda. Kedua kakinya diikat di bawah perut kuda. Tali kekangnya dipegang sendiri oleh Wen Shou.
 
-“Tak perlu menulis apa pun,” kata Lin Bo cepat. “Begitu pintu terbuka, biar saya yang bicara.”
+Lin Tian masih memperhatikan jalan yang mereka lewati bersama para pengusung tandu tadi.
 
-Wen Shou mengangkat kepala.
+“Paman, kalau orang di pos bertanya siapa yang membunuh Gao, Pengurus Lin pasti bilang Paman yang membunuhnya.”
 
-“Begitu kau berteriak, berapa lama menurutmu dua pemanah di loteng perlu membidik?”
+“Karena itu Paman tak akan membiarkannya masuk sendirian.”
 
-Lin Bo menutup mulut.
+“Bukan itu.”
 
-Wen Shou menyumpal kembali mulut Lin Bo, menaikkannya ke salah satu kuda cadangan dan mengikat kedua kakinya di bawah perut kuda. Ia akan memeriksa saluran penggilingan dari luar lebih dahulu. Sampai ia tahu siapa yang menjaga bagian belakang rumah cukai, Lin Bo akan tetap bersamanya, jauh dari jangkauan pemanah dan tak bisa memanggil siapa pun.
+Lin Tian menarik lengan baju Wen Shou agar lelaki itu mendekat. Di atas kuda sebelah, Lin Bo memiringkan kepala. Lin Tian melihatnya. Ia mengajak Wen Shou berjalan ke balik pintu pondok sebelum melanjutkan.
 
-Saat Wen Shou hendak memadamkan lampu, Lin Tian menarik ujung lengan bajunya.
+“Kalau dia bilang semua orang di tambang sudah lari, mereka akan cari Bibi Luo juga.”
 
-“Paman, kalau mereka benar-benar membawa Pengurus Lin melihat Ayah, nanti aku mau tanya dia satu hal.”
+“Menurutmu apa yang akan dia katakan kalau ditanya tentang bibimu?”
 
-Wen Shou menunjuk sikunya.
+Lin Tian teringat surat jalan yang digosok Wang sampai hampir robek. Ia bergegas ke tempat Wang tadi menambatkan tunggangannya, lalu berhenti. Wang sudah pergi bersama rombongan. Surat itu ikut terbawa di balik bajunya.
 
-Lin Tian menggeleng. “Kalau dia tahu Paman sengaja bilang kiri, dia tinggal jawab kanan.”
+Namun ia masih ingat jumlah yang tertulis di atas gambar tungku.
 
-Lin Tian membuka mulut. Di atas kuda sebelah, Lin Bo memiringkan kepala untuk mendengarkan.
+“Dia akan bilang Bibi sudah mati.”
 
-Kali ini anak itu melihatnya.
+Dari balik pintu, Lin Tian mengamati lelaki yang dahulu selalu ia tunggu kepulangannya dari kota. Sepanjang jalan tadi ia ingin menyeret Lin Bo ke hadapan Bibi Luo. Ia ingin melihat bagaimana pengurus itu akan menjelaskan dua jari yang hilang dari tangan perempuan tersebut.
 
-“Nanti saja, Paman. Kalau dia sudah pulang.”
+Sekarang ia mengerti mengapa Bibi Luo memintanya tutup mulut.
+
+“Kalau begitu, biarkan dia bilang begitu, Paman.”
+
+Wen Shou mengangguk. Ia memadamkan lampu pondok dan membawa Lin Tian kembali ke kuda mereka. Ia mengulur tali penuntun kuda Lin Bo dan menyuruhnya berjalan lebih dahulu.
+
+Menjelang ujung pelataran, Lin Tian meminta Wen Shou berhenti sebentar. Masih ada satu hal yang harus dipastikan sebelum mereka tiba di pos.
+
+“Kalau nanti dia sudah melihat orang yang di depan makam itu, aku mau ikut bertanya.”
+
+Wen Shou menunjuk bagian dalam siku kanannya.
+
+Lin Tian menggeleng. Kalau Lin Bo sadar bahwa Wen Shou sengaja menyebut sebelah kiri, ia tinggal menjawab kanan. Ia bahkan sudah tahu letak lukanya.
+
+“Aku mau suruh dia menggambar bentuknya.”
+
+Wen Shou menoleh kepada Lin Bo. Pengurus itu masih berusaha mendengarkan percakapan mereka, tetapi jarak antara kedua kuda cukup jauh. Dari tempatnya menunggu di ujung tali, ia hanya bisa melihat Lin Tian menggerakkan telunjuk di atas telapak tangan Wen Shou.
+
+Dua telinga kelinci.
+
+Dulu, setiap kali terbangun dan mendapati ada gambar kelinci di lengannya, Ayah akan mengambil kuas dan mengejar Lin Tian sampai berhasil menggambar kumis di kedua pipinya.
+
+Untuk pertama kalinya malam itu Lin Tian mencoba mengingat seperti apa bentuk luka di lengan ayahnya tanpa tambahan mata dan kumis buatannya.
+
+Ia menggambarnya sekali lagi di telapak tangan Wen Shou.
+
+“Telinga yang ini lebih pendek, Paman. Ujungnya terbelah sedikit.”
+
+Ia menunggu sampai Wen Shou bisa menggambarnya kembali dengan benar. Baru setelah itu ia membiarkan lelaki itu menarik tali kekang dan membawa mereka turun menuju jurang.
