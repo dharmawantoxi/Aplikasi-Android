@@ -754,15 +754,21 @@ Wen Shou mengangkat Lin Zhentian. Di tengah lereng, ia berhenti sebentar ketika 
 
 Di atas bukit, pemanah yang ditinggalkan Wen Shou di bawah pinus sudah siuman. Ia baru berhasil duduk ketika Wen Shou membaringkan Lin Zhentian di samping makam Shen Yue. Matanya beralih ke busur yang patah, lalu ke jalan setapak di belakangnya.
 
-“Kalau kau mau turun, temanmu di bawah perlu dibantu. Lututnya pecah.”
-
-Lelaki itu buru-buru mengangkat kedua tangan.
+Wen Shou mencabut pisau dari pinggang lelaki itu sebelum tangannya sempat meraih gagang.
 
 “Berapa orang yang lewat air terjun bersamamu?”
 
-“Cuma kami berempat. Yang berkuda masih di utara.”
+“Cuma kami berempat.”
 
-Wen Shou mengambil pisau di pinggang pemanah itu dan menyuruhnya turun ke parit. Begitu sampai di bawah, lelaki itu memapah temannya masuk ke balik pepohonan, menjauhi danau.
+“Yang berkuda?”
+
+“Masih di utara. Mereka menunggu kami memasang titian.”
+
+“Di mana titiannya?”
+
+Pemanah itu menunjuk ke arah muara. “Di balik gelagah. Sudah kami pasang tadi.”
+
+Wen Shou mematahkan lehernya dengan sekali putar. Ia membaringkan tubuh itu di balik pinus, lalu menyelipkan pisau rampasan ke ikat pinggang.
 
 Di seberang teluk utara, mata tombak berkilat di sela pepohonan. Dua penunggang kuda turun di tanjung dan berlari ke air sambil mengulur tali. Di belakang mereka, barisan berkuda mulai terpecah. Sebagian mengikuti lengkung teluk ke arah hulu. Tiga orang menyusuri tepian mengikuti jejak para pemanah.
 
@@ -772,7 +778,7 @@ Wen Shou menunjuk celah di antara gelagah. Dari atas bukit tampak jalur sempit y
 
 “Tunggu di balik pinus. Kalau ada yang naik, panggil Paman.”
 
-Wen Shou turun ke tepian. Baru setelah ia berdiri di ujung titian, dari balik gelagah di seberang muncul tiga mata tombak. Kuda paling depan sudah mengangkat kaki untuk menginjak papan.
+Di kaki lereng, lelaki yang remuk lututnya baru merangkak sampai ke tepi parit. Wen Shou menghabisinya dengan satu hantaman di tengkuk tanpa memperlambat langkah menuju muara. Baru setelah ia berdiri di ujung titian, dari balik gelagah di seberang muncul tiga mata tombak. Kuda paling depan sudah mengangkat kaki untuk menginjak papan.
 
 Wen Shou menghunus pedang. Sekali tebas, kedua patok di ujung titian terpenggal rata dengan tanah. Ia menyelipkan ujung sepatu ke bawah papan dan menyentaknya ke atas. Kuda di seberang meringkik sambil berdiri di atas kedua kaki belakang. Penunggangnya jatuh telentang di antara gelagah.
 
@@ -806,11 +812,11 @@ Kali ini, ketika tanah mulai menutupi wajah ayahnya, Lin Tian tidak pergi. Ia te
 
 Ketika mereka selesai, barisan kuda sudah melintasi teluk pertama.
 
-Lin Tian mengangkat nisan ibunya. Ia ingin meminta Wen Shou mengukirkan nama ayahnya juga. Namun di lereng bawah, di antara rumput yang rebah di dekat parit, masih tampak bekas sepatu pemanah yang tadi dilepaskan Wen Shou.
+Lin Tian mengangkat nisan ibunya. Ia ingin meminta Wen Shou mengukirkan nama ayahnya juga. Dari seberang teluk terdengar suara sangkakala. Lin Tian menoleh. Di antara pepohonan, sesekali tampak kilatan baju zirah para penunggang kuda.
 
-“Orang tadi tahu kita di sini.”
+Ia mengusap huruf yang diukir Wen Shou pagi tadi dengan ibu jari.
 
-“Dia juga melihat Paman membawa ayahmu naik.”
+“Paman, kalau mereka lihat tulisan ini…”
 
 Wen Shou mengulurkan tangan meminta batu itu.
 
