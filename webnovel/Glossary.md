@@ -37,3 +37,4 @@ Keep personal names in family-name-first order. Retain Tian'er, Yue'er and Ling'
 | peluit bambu | bamboo whistle |
 | Gunung Salju | Snow Mountain |
 | Tabib Sun | Physician Sun |
+| titian kayu | wooden bridge / footbridge |
