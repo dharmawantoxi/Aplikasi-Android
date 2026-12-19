@@ -1,4 +1,4 @@
-# Catatan kesinambungan — Bab 1–2 (ACC)
+# Catatan kesinambungan — Bab 1–3 (ACC)
 
 Acuan resmi: [Bab 1](001.md) dan [Bab 2](002.md). Nomor di bawah merujuk bagian penyuntingan. Jangan gunakan versi lama.
 
@@ -25,3 +25,10 @@ B5 ayah melarang membuka asal dan menekankan pertanyaan tentang dirinya; B10 ibu
 - Tian mengenali lelaki bertopeng perak, kini tahu wajah dan nama Zhao Wuhen. Zhao dan Wen saling mengenal; jangan anggap Tian memahami riwayat mereka. Belum ada pengangkatan murid. Tian memilih berjalan terus meski mendengar peluit.
 - Makam di tiga pinus menghadap danau: Yue kiri, Zhentian kanan, nisan tanpa nama. Keempat penyerang jalur air terjun tewas. Dua pemanah utara mundur, satu terluka. Lokasi berisiko ditemukan. Titian rusak, pasukan berkuda memutar lewat hulu. Zhao kembali di tanjung dengan peluit, lengan kiri dan paha terluka.
 - Tian memegang potongan tali merah, tumit kiri masih sakit. Wen tidak terluka di bahu. Pedang, pisau rampasan, keranjang dan sekop dibawa. Busur patah ditinggal. Keduanya berjalan kaki ke barat lewat batu miring. Jangan impor pertemuan, kuda atau tujuan perjalanan versi lama.
+
+## Bab 3 — Di Antara Kedua Alis (ACC)
+
+- Hari yang sama, tebing barat → tangga ikan batu → pemandian keluarga Lin. Tian menyimpan gasing di keranjang. Ia tahu jalan belakang ke tempat latihan. Kitab tetap tersembunyi. Sun menanyakan cara mengambil cincin dari tangan anak; jangan samakan dengan melihat naga.
+- Tian mengulurkan pisau melalui lubang pembuangan. Cangshan memutus dua jari kanan Sun; Wen mencabut jarum. Satu pengawal lolos dan melapor. Cangshan terluka, kaki kiri dibelat, bertongkat, memegang pedang Wen. Ia tahu kedua orang tua Tian meninggal dan letak makam. Wen membawa keranjang dan menjaga Sun yang terikat.
+- Zhao terluka, masih mengendalikan tawanan di persimpangan. A-Shun membawa jenazah Fu dalam gentong dan mengembalikan peluit kepada Tian yang menyimpannya bersama potongan tali merah. Jenazah dibungkus dan dibawa masuk halaman dengan kereta. Pesan pada penanda buku bambu disimpan kembali di jubah Fu. Pertukaran Sun dengan penyintas di tempat latihan pedang belum disepakati. Usungan menjauh; jangan pastikan posisi Zhao tanpa bukti baru.
+- Tian mengetahui Zhao murid kakeknya bersama Zhentian. Wen sahabat lama, bukan saudara seperguruan. Tian ingin belajar membunuh Zhao; kakeknya belum menjawab pertanyaan tentang mengenali wajah Zhao sebelum melempar pedang. Wen menunjukkan sasaran panah pertama. Belum ada janji menerima murid.

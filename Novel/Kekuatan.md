@@ -15,4 +15,8 @@ Belum ada angka ranah, jarak maksimum atau peringkat mutlak yang ditetapkan. Pis
 
 Wen Shou melampaui seluruh regu biasa. Ia menguasai senjata lawan, menyerang dengan suara, memanah melintasi teluk dan melintasi air dengan beberapa pijakan. Bukan teleportasi. Zhao mengenali tekniknya, memanfaatkan sandera dan mampu menangkis tembakan pertama meski terluka. Zhentian memaksakan perlawanan terakhir menghadapi Zhao ketika luka pukulan topeng emas belum pulih. Kemampuan medis Wen tidak membalik kerusakan itu.
 
-Bangun ulang Bab 3. Wen tidak terluka di bahu, masih membawa pedang, tidak membawa busur. Jangan gunakan kebutuhan mengobati bahu sebagai alasan masuk pemandian. Keempat penyerang yang lewat air terjun tewas. Bedakan dari dua pemanah di utara yang mundur ke hutan, satu terluka di bahu. Zhentian tidak tertembak. Tinjau ulang kesaksian, tujuan, taktik Zhao dan daya ancam Sun sebelum menulis.
+Wen tidak terluka di bahu, masih membawa pedang, tidak membawa busur. Jangan gunakan kebutuhan mengobati bahu sebagai alasan masuk pemandian. Keempat penyerang yang lewat air terjun tewas. Bedakan dari dua pemanah di utara yang mundur ke hutan, satu terluka di bahu. Zhentian tidak tertembak.
+
+## Bab 3 — ACC
+
+Sun mengancam lewat kawat pada jarum di tengkuk sandera, bukan duel setara Wen. Cangshan tetap mampu mengatasi pengawal setelah jarum dicabut tetapi kemudian roboh dan perlu belat. Tian membantu lewat pengetahuan pemandian, bukan kemampuan tempur. Zhao muntah darah dan sulit membuka genggaman kanan; jangan pulihkan tanpa sebab.

@@ -21,4 +21,15 @@ Source: [Bab 2 — Suara dari Seberang Danau](../Novel/002.md), approved dialogu
 | [8. The Man Behind His Father](008.md) | 465–695 | 2,418 |
 | [9. Two Short Blasts, One Long](009.md) | 697–913 | 2,340 |
 
-Bab 2: **9,532 words**. Total: **22,299 words**. Next: Chapter 10 upon approval of Bab 3.
+Bab 2: **9,532 words**. Total: **22,299 words**.
+
+Source: [Bab 3 — Di Antara Kedua Alis](../Novel/003.md). Complete. The scene divider on line 559 becomes the break before Chapter 13.
+
+| Chapter | Source lines | Story words |
+|---|---|---:|
+| [10. The Banner Below the Cliff](010.md) | 5–195 | 2,446 |
+| [11. Beneath the Floorboards](011.md) | 197–381 | 2,426 |
+| [12. Side by Side](012.md) | 383–557 | 2,336 |
+| [13. Between the Brows](013.md) | 561–771 | 2,374 |
+
+Bab 3: **9,582 words**. Total: **31,881 words**. Next: Chapter 14 upon approval of Bab 4.
