@@ -24,23 +24,25 @@ Di danau, sebuah perahu kecil berbelok ke arah mereka.
 
 Lelaki di bawah mengangkat dua jari ke mulut. Kali ini Lin Tian bisa melihat sendiri bagaimana bibirnya mengerucut sewaktu membalas bunyi peluit dari tanjung.
 
-“Dia sudah melihat kita?”
+“Dia sudah melihat kita?” bisik Lin Tian sambil merapat ke sisi Wen Shou.
 
-“Belum. Dia sedang mencari tempat memasang tangga.”
+Wen Shou menggeleng tanpa mengalihkan pandangannya dari lelaki di bawah tebing.
+
+“Dia sedang mencari tempat memasang tangga.”
 
 Wen Shou menunjuk gulungan tali di haluan perahu. Beberapa batang kayu pendek menyembul di sela lilitannya.
 
 Di belakang mereka ada jalan yang cukup lebar untuk dilalui dua orang berdampingan. Ujungnya menghilang di balik longsoran. Di depan, batu tempat mereka bertumpu makin lama makin sempit hingga tinggal selebar telapak tangan. Lin Tian masih berusaha mencari sambungannya di sisi lain tebing ketika Wen Shou melepaskan keranjang dari punggung.
 
-“Pilih. Duduk di sini atau naik ke belakang Paman?”
+Wen Shou menepuk bibir keranjang. “Mau duduk di sini atau naik ke punggung Paman?”
 
 Lin Tian mengintip ke dalam keranjang. Di antara bungkusan kain dan gulungan akar tanaman obat, ujung sekop yang tadi dipakai untuk menggali makam mencuat ke atas.
 
 Ia segera merangkul leher Wen Shou dari belakang.
 
-“Kalau begitu, keranjangnya kau yang pegang.”
+“Kalau begitu…” Wen Shou meraih kedua tali keranjang. “Yang ini kau yang pegang.”
 
-Wen Shou menyampirkan kedua talinya di lengan Lin Tian. Anak itu baru hendak bertanya bagaimana caranya memegang keranjang sambil bergantungan di leher orang ketika batu tempatnya berlutut tiba-tiba melesat ke atas.
+Ia menyampirkannya di lengan Lin Tian. Anak itu baru hendak bertanya bagaimana caranya memegang keranjang sambil bergantungan di leher orang ketika batu tempatnya berlutut tiba-tiba melesat ke atas.
 
 Ia hampir menjerit. Untunglah wajahnya terbenam di rambut Wen Shou.
 
@@ -64,9 +66,9 @@ Pada anak tangga pertama, di bawah lumut yang terkelupas bekas injakan sepatu ba
 
 Ia meronta minta turun.
 
-“Paman, di atas nanti ada yang mulutnya besar sekali. Kalau hujan, airnya keluar dari mulut.”
+“Paman…” Lin Tian baru ingat orang-orang di perahu. Ia menangkupkan tangan di samping mulut dan berbisik, “Di atas nanti ada yang mulutnya besar sekali. Kalau hujan, airnya keluar dari mulut.”
 
-“Pernah kemari?”
+Wen Shou menyingkirkan lumut dari ekor ikan itu dengan ujung sepatu. “Kau pernah kemari?”
 
 Lin Tian sudah mendahului naik. Ia menghitung sampai tujuh, menyibakkan tanaman rambat di dinding, lalu merogoh mulut ikan batu sebesar kepalanya. Di dalamnya masih ada sebuah gasing kayu. Sebelah sisinya sudah ditumbuhi jamur putih.
 
@@ -76,17 +78,19 @@ Musim panas lalu, gara-gara gasing itu, Fu harus turun sampai ke danau untuk men
 
 Wen Shou mengambil gasing itu dan memeriksa bagian bawahnya. Sambil mengembalikannya ia bertanya, “Jalan yang biasa dilalui kereta?”
 
-“Ada jalan lain. Kakek Fu suka lewat sana kalau menggendongku. Nanti keluarnya di belakang tempat orang berlatih pedang.”
+Lin Tian menggeleng. “Ada jalan lain. Kakek Fu suka lewat sana kalau menggendongku. Nanti keluarnya di belakang tempat orang berlatih pedang.”
 
-“Bisa kau tunjukkan?”
+“Bisa kau tunjukkan?” Wen Shou sudah berbalik hendak naik.
 
-Lin Tian mengangguk. Kemudian ia teringat sesuatu.
+Lin Tian mengangguk. Ia menyusul dua langkah, lalu berhenti. Gasing di tangannya masih menyisakan sedikit lumut di bagian ujung. Ia menggosoknya pelan dengan ibu jari.
 
-“Paman, kalau di rumah tak ada orang lagi, kita ke mana?”
+“Paman, kalau di rumah tak ada orang lagi, kita ke mana?” Ibu jarinya berhenti menggosok.
+
+Lin Tian menyelipkan gasing ke dalam keranjang.
 
 Di luar celah, ujung galah beradu dengan batu. Orang di perahu memanggil lagi, kali ini lebih dekat. Wen Shou mengambil keranjangnya dan membungkuk membelakangi Lin Tian.
 
-“Kita cari mereka yang dibawa pergi semalam. Kau masih ingat berapa orang yang kau lihat waktu keluar dari rumah?”
+“Kita cari mereka yang dibawa pergi semalam.” Wen Shou menunggu sampai kedua lengan kecil itu melingkari lehernya lagi. “Masih ingat berapa orang yang kau lihat waktu keluar dari rumah?”
 
 Sampai mereka melewati belokan pertama, Lin Tian masih menghitung dengan jari. Baru saja ia teringat kedua anak tukang masak yang bersembunyi di bawah meja, dari depan tercium bau yang membuat hidungnya perih.
 
@@ -106,7 +110,7 @@ Pemanah yang terluka itu berusaha bangkit. Zhao Wuhen menahannya dengan ujung se
 
 “Ke mana mereka pergi?”
 
-“Ke barat, Tuan. Anak itu berjalan di depan.”
+“Ke barat, Tuan.” Pemanah itu menelan ludah bercampur darah sebelum melanjutkan. “Anak itu berjalan di depan.”
 
 Zhao Wuhen menunggu sampai kedua orang itu menyingkir dari jalan, kemudian menarik tali kekang. Kudanya tak mau berputar. Baru setelah salah seorang pengawal datang membantunya, ia menyadari bahwa sejak tadi ia menarik kedua sisi tali sama kuat dengan satu tangan.
 
@@ -118,7 +122,7 @@ Di balik kelopak matanya kembali terbayang wajah Lin Zhentian sewaktu menerjangn
 
 Kali ini, kalau tak ada dayung patah yang hanyut di depan hidungnya, mungkin sekarang mereka berdua masih terbaring di dasar danau.
 
-“Panggil Sun Yao.”
+“Panggil Sun Yao.” Suaranya serak. Pengawal yang memegangi tangannya terpaksa mendekat untuk mendengar perintah itu.
 
 “Tabib Sun sudah naik ke pemandian, Tuan. Katanya Tuan Lin tak akan tahan dibawa lebih jauh.”
 
@@ -133,6 +137,8 @@ Jalan kereta ke pemandian mengitari separuh gunung. Di atas kuda yang baik, oran
 Hari ini yang digendongnya cuma seorang anak.
 
 Zhao Wuhen melepas peluit dari gesper dan menyelipkannya ke balik sabuk supaya tak tersangkut sewaktu turun dari pelana.
+
+Zhao Wuhen menahan pengawal itu dengan siku kanannya.
 
 “Peringatkan Sun Yao. Wen Shou membawa anak itu ke tempatnya.”
 
@@ -152,7 +158,7 @@ Dua pengusung mengangkatnya dari tanah. Baru beberapa langkah mereka berjalan, t
 
 Dari balik tirai, Zhao Wuhen mendengar laporan tentang para tawanan yang dilepasnya di jembatan pagi tadi. Semuanya sudah ditangkap kembali, termasuk perempuan yang menggendong bayi.
 
-“Beri mereka makan. Nanti mereka harus berjalan cukup jauh.”
+“Beri mereka makan.” Dari dalam usungan terdengar suara Zhao Wuhen, cukup keras untuk menghentikan langkah orang yang baru selesai melapor. “Nanti mereka harus berjalan cukup jauh.”
 
 ***
 
@@ -170,7 +176,7 @@ Pada jendela bundar yang menghadap mereka tampak deretan jeruji hitam. Selama Li
 
 Ujungnya terangkat melewati bingkai jendela, kemudian turun kembali dengan bagian tajam menghadap ke atas.
 
-“Itu tombak, Paman.”
+Lin Tian menarik ujung lengan baju Wen Shou. “Itu tombak, Paman.”
 
 Seorang lelaki berseragam hitam melintas di depan jendela sambil membawa tombak lain.
 
@@ -186,15 +192,15 @@ Setiap kali berendam di kolam bersama kakeknya, ia suka menempelkan tangan pada 
 
 Ia menelan potongan roti yang tersangkut di tenggorokan. Orang-orang itu sudah masuk ke dalam kamar. Jendela bundar kembali tertutup deretan tombak.
 
-“Paman, kita harus ke sana.”
+“Paman, kita harus ke sana.” Lin Tian sudah bergeser dari balik batu ketika Wen Shou menahan lututnya.
 
 Ia menceritakan bekas luka di betis itu. Wen Shou mendengarkan sambil menatap jendela. Dari dalam kamar, seseorang menarik daun jendela bundar hingga menutup rapat. Sesaat sebelum kedua sisinya bertemu, Lin Tian sempat melihat wajah orang itu.
 
-“Tabib Sun juga di sana!”
+“Tabib Sun juga di sana!” Lin Tian menoleh kepada Wen Shou, berharap lelaki itu ikut merasa lega.
 
 Ia hendak bangkit. Wen Shou segera menariknya turun.
 
-“Kau lihat sendiri dia mengobati kakekmu?”
+“Kau lihat dia mengobati kakekmu?” bisik Wen Shou.
 
 “Dia yang biasa memasang jarum. Kalau Kakek habis berendam…”
 
@@ -252,7 +258,7 @@ Suara roda kembali terdengar, kali ini disertai derit pintu yang dibuka. Kali in
 
 Lin Tian berbisik di telinga Wen Shou.
 
-“Itu Kakek.”
+“Itu Kakek.” Meski berbisik, Lin Tian masih harus menggigit bibir supaya suaranya tak meninggi.
 
 Di atas terdengar gemuruh air mengucur. Tak lama kemudian terdengar suara orang menyuruh kedua pengusung menutup pancuran dan mendorong bak itu ke tengah kamar.
 
@@ -262,23 +268,25 @@ Roda kembali berderit. Tepat di atas sumbat terdengar bunyi kayu beradu. Orang y
 
 Tangan Wen Shou menekan bahu Lin Tian. Anak itu menahan napas.
 
-“Kalau begitu, beruntung sekali saya sudah tidak bekerja di sini. Dulu setiap kali Anda kehilangan uang, peti obat saya yang pertama digeledah.”
+Dari atas terdengar tawa pendek. “Beruntung sekali saya sudah tidak bekerja di sini. Dulu setiap kali Anda kehilangan uang, peti obat saya yang pertama digeledah.”
 
-“Dulu aku tak pernah keberatan membayarmu, Sun Yao. Kalau kau perlu uang, kenapa tidak datang kepadaku? Sampai harus kaujual pula nyawa anakku.”
+“Aku tak pernah keberatan membayarmu, Sun Yao.” Suara kakeknya tak lagi terdengar geli. “Kalau kau perlu uang, kenapa tidak datang kepadaku? Sampai harus kaujual pula nyawa anakku.”
 
 Terdengar bunyi tutup kotak dibuka.
 
 “Saya malah menjahit luka di dadanya sebelum dia dibawa ke danau. Kalau bukan karena saya, sejak semalam Anda sudah kehilangan anak.”
 
-“Lalu kenapa lukaku kaujahit juga? Bukankah lebih mudah bagimu kalau aku mati saja?”
+“Luka anakku kaujahit. Lukaku juga.” Lin Cangshan terbatuk lagi. “Kenapa tak kaubiarkan saja aku mati?”
+
+Tutup kotak itu mengatup.
 
 “Kalau Anda mati, kepada siapa lagi saya bisa menanyakan cara mengambil cincin itu dari tangan seorang anak?”
 
 Lin Tian buru-buru mengepalkan tangan kiri. Di atas, sesuatu yang berat diseret melewati lantai sampai debu berjatuhan dari sela papan.
 
-“Mendekatlah, akan kubisikkan.”
+“Mendekatlah,” bisik Lin Cangshan. Begitu pelannya sampai Lin Tian harus menempelkan telinga ke papan. “Akan kuberi tahu.”
 
-“Dari sini pun saya dengar.”
+Suara Sun Yao masih datang dari tempat yang sama. “Dari sini pun saya dengar.”
 
 “Takut kugigit lagi?”
 
@@ -300,7 +308,7 @@ Wen Shou mengulurkan tangan meminta jarumnya kembali. Lin Tian mencoba menjepit 
 
 Ia mendongak. Jari kaki itu masih menunggu, terpisah lebar-lebar. Lin Tian menyentuh pangkalnya. Di situ kulitnya berkerut dan licin terkena air. Sebatang jarum yang begitu halus tentu sulit sekali dijepit.
 
-“Paman, bagaimana kalau pakai pisau yang tadi?”
+Lin Tian menyentuh gagang pisau di pinggang Wen Shou. “Paman, kalau pakai yang ini?”
 
 Wen Shou mengeluarkan pisau rampasan dari ikat pinggang. Ia mencoba memasukkan gagangnya ke lubang. Muat. Ketika ia hendak mendorongnya lebih jauh, dari atas terdengar ketukan tergesa-gesa.
 
@@ -310,7 +318,7 @@ Kedua jari kaki itu seketika menghilang.
 
 Wen Shou membalik pisau, membungkus mata pisaunya dengan ujung baju Lin Tian dan membantu anak itu menggenggamnya erat-erat.
 
-“Kalau dia minta lagi, dorong gagangnya ke atas. Begitu dia mengambilnya, turun dan tunggu di dekat keranjang.”
+“Gagangnya dulu,” bisik Wen Shou di telinganya. “Begitu dia mengambilnya, turun dan tunggu di dekat keranjang.”
 
 Ia melangkah ke tangga. Setiba di depan pintu kecil, ia menyusupkan ujung pedang ke sela kedua daun pintu.
 
@@ -320,7 +328,7 @@ Di depan cermin, Sun Yao baru selesai memutar sehelai kawat halus pada pangkal j
 
 Di cermin tampak seorang utusan berdiri di ambang pintu. Daun teh masih melekat di sepanjang lengan bajunya. Ia memberi hormat, napasnya tersengal.
 
-“Tabib Sun, Tuan Zhao memperingatkan, Wen Shou sedang menuju kemari bersama anak keluarga Lin.”
+“Tabib Sun, pesan dari Tuan Zhao.” Ia melirik ke arah bak sebelum melanjutkan dengan suara rendah. “Wen Shou sedang menuju kemari bersama anak keluarga Lin.”
 
 Sun Yao mengangkat pandangan ke cermin di hadapannya. Di sana ia bisa melihat wajah lelaki tua yang duduk membelakanginya dalam bak. Sejak pagi, sewaktu ia memperlihatkan kepala salah seorang adik Lin Cangshan sekalipun, mata itu tetap terpejam. Sekarang keduanya terbuka lebar.
 
@@ -340,7 +348,9 @@ Lin Cangshan menoleh sedikit. Kawat di telunjuk Sun Yao menegang. Seketika lelak
 
 “Kalau kau masuk dari jendela, Wen Shou, aku yang mati duluan,” katanya di sela batuk.
 
-“Kalau dari pintu?”
+“Kalau dari pintu?” Suara Wen Shou kini terdengar tepat di bawah ambang pintu kayu bakar.
+
+Lin Cangshan menahan batuk. Dalam cermin, matanya melirik tangan kanan Sun Yao.
 
 “Coba saja.”
 
@@ -350,15 +360,17 @@ Sun Yao menarik kedua kakinya ke belakang. Sudah bertahun-tahun ia tidak bertemu
 
 Ia menyuruh pengawal menurunkan tirai bambu di antara bak dan tangga. Dari balik kisi yang renggang ia masih bisa melihat Wen Shou berdiri di ambang pintu.
 
+Sun Yao memiringkan kepala, mencari sosok kecil di belakang Wen Shou.
+
 “Anak itu di mana?”
 
-“Kalau orangmu menemukannya di dapur, suruh mereka kemari.”
+Wen Shou bergeser sedikit, menutup pandangannya ke tangga. “Kalau orangmu menemukannya di dapur, suruh mereka kemari.”
 
 Dua pengawal di luar bergegas menyusuri serambi menuju dapur. Utusan Zhao Wuhen tetap di ambang pintu, tangan di gagang golok.
 
 Sun Yao mengendurkan tarikan kawat. Lin Cangshan perlahan bisa bernapas kembali.
 
-“Saya cuma perlu anak itu duduk sebentar di pangkuan kakeknya. Sesudah itu Tuan Wen boleh membawa mereka berdua pergi.”
+“Saya cuma perlu anak itu duduk sebentar di pangkuan kakeknya.” Nada suara Sun Yao kembali seramah saat menyambut pasien. “Sesudah itu Tuan Wen boleh membawa mereka berdua pergi.”
 
 Wen Shou memandang kawat di telunjuknya.
 
@@ -416,11 +428,11 @@ Lin Cangshan menjatuhkan tombak. Ia meraba belakang kepala Lin Tian, lalu mengan
 
 Di ujung kawat ada sebatang jarum hitam yang panjangnya hampir sejengkal.
 
-“Kalau kau terlambat sedikit saja mencabut jarum itu, Wen Shou…”
+“Kalau kau terlambat sedikit saja mencabut jarum itu, Wen Shou…” Suara kakeknya serak di dekat telinga Lin Tian.
 
 Lin Cangshan tak meneruskan ucapannya. Lin Tian sudah membungkuk hendak memungut jarum hitam itu.
 
-“Jangan diinjak,” kata Wen Shou.
+“Jangan disentuh.” Ujung sarung pedang Wen Shou lebih dulu menggeser jarum itu ke kolong meja.
 
 Ia duduk di punggung Sun Yao sambil mengikat kedua siku tabib itu dengan sabuk. Di belakangnya, tirai bambu yang terbelah dua bergoyang pelan. Seorang pengawal terbaring di bawahnya, ujung tombaknya menembus lantai. Di ambang pintu serambi seorang lagi duduk bersandar, dagu terkulai di atas dada. Beberapa helai daun teh melekat di pipinya.
 
@@ -450,35 +462,35 @@ Lin Tian duduk di belakang kakeknya sambil memegangi cermin. Dari pantulannya We
 
 Di atas tikar tempat mereka duduk tergeletak pisau yang diselipkan Lin Tian melalui lubang tadi. Gagangnya terbelah. Di salah satu sisinya ada bekas cekungan yang kalau diperhatikan baik-baik mirip sekali dengan bentuk kuku kaki kakeknya.
 
-“Waktu Kakek angkat kaki, rantainya ditahan dengan apa?”
+Lin Tian memiringkan cermin sedikit agar bisa melihat kaki kakeknya. “Kek, tadi waktu Kakek angkat kaki, rantainya ditahan pakai apa?”
 
-“Dengan kaki satunya.”
+Lin Cangshan menggerakkan ibu jari kaki kanannya. Lin Tian baru memperhatikan lekuk mata rantai di kulitnya.
 
-“Lalu bagaimana Kakek bisa sampai ke tangannya?”
+“Lalu bagaimana pisau Kakek bisa sampai ke tangannya?”
 
-“Dia sendiri yang mendekatkan tangan ke kaki Kakek. Kalau tadi dia tak membungkuk, paling-paling Kakek cuma bisa memotong ikat pinggangnya.”
+“Dia sendiri yang mendekatkan tangannya.” Lin Cangshan membungkukkan badan meniru Sun Yao. “Kalau dia tetap duduk tegak, paling-paling Kakek cuma bisa memotong ikat pinggangnya.”
 
 Wen Shou mengencangkan simpul terakhir. Lin Cangshan meringis.
 
 “Dulu waktu Zhentian memperkenalkanmu kepadaku, katanya kau tabib terbaik di antara teman-temannya. Sampai sekarang aku masih ingin tahu berapa orang tabib yang dia kenal.”
 
-“Waktu itu cuma aku dan orang yang suka mencabut gigi di pasar selatan.”
+Wen Shou menyelipkan ujung kain ke bawah simpul. “Waktu itu cuma aku dan orang yang suka mencabut gigi di pasar selatan.”
 
-“Yang matanya tinggal satu?”
+Lin Cangshan memicingkan sebelah mata. “Yang matanya tinggal satu?”
 
-“Sekarang sudah buta.”
+“Sekarang sudah buta,” sahut Wen Shou tanpa mengangkat kepala.
 
 Lin Cangshan tertawa sampai terbatuk. Lin Tian buru-buru menyodorkan saputangan yang tadi disiapkan Wen Shou. Kali ini, sewaktu saputangan itu dibuka, hanya ada sedikit bercak merah di bagian tengahnya.
 
-“Bagus. Sekarang ceritakan bagaimana kau bisa bertemu ayahmu di danau. Tadi Sun Yao bilang ayahmu dibawa ke sana. Waktu kalian turun dari bukit, dia lewat jalan mana?”
+“Bagus.” Lin Cangshan melipat saputangan itu dengan bagian yang bernoda di sebelah dalam. “Sekarang giliranmu, Tian'er. Tadi Sun Yao bilang ayahmu dibawa ke danau. Kau sempat bertemu dengannya?”
 
 Lin Tian menoleh ke arah Wen Shou. Lelaki itu sedang membereskan sisa kain. Mendengar pertanyaan Lin Cangshan tangannya berhenti.
 
-“Dia masih di sana, Kek.”
+Lin Tian mengangguk kecil. “Ayah masih di sana, Kek.”
 
-“Masih ada orang kita yang menemaninya?”
+“Sendirian?” Lin Cangshan berhenti melipat saputangan.
 
-“Ada Ibu.”
+Lin Tian menggeleng. “Ada Ibu.”
 
 Wajah kakeknya tampak lega. Ia bahkan sempat menyuruh Wen Shou mengambilkan selembar kertas dari meja supaya bisa menggambarkan jalan yang aman bagi mereka berdua untuk turun ke lembah. Wen Shou tidak bergerak.
 
@@ -486,13 +498,15 @@ Baru ketika Lin Cangshan hendak mengulangi permintaannya, Lin Tian berhasil meng
 
 “Aku yang minta supaya mereka dikubur bersebelahan.”
 
-Di dalam cermin, seutas benang merah mengalir dari tengkuk Lin Cangshan. Lin Tian segera meletakkan cermin dan menekan luka itu dengan saputangan. Wen Shou menyusul dengan dua jari di punggung lelaki tua itu.
+Di dalam cermin, seutas benang merah mengalir dari tengkuk Lin Cangshan. Lin Tian segera meletakkan cermin dan menekan luka itu dengan bagian saputangan yang masih bersih. Wen Shou menyusul dengan dua jari di punggung lelaki tua itu.
 
 Lin Cangshan diam saja ketika mereka membaringkannya kembali. Tangannya meraba tikar sampai menemukan tangan Lin Tian.
 
+Lama sekali baru terasa genggaman itu menguat.
+
 “Di mana?”
 
-“Di bukit dekat danau. Ada tiga pohon pinus. Yang satu batangnya bercabang dua.”
+“Di bukit dekat danau.” Lin Tian mendekatkan wajah ke wajah kakeknya. “Ada tiga pohon pinus. Yang satu batangnya bercabang dua.”
 
 Lin Tian berusaha menggambarkan letak makam dengan tangan yang bebas. Sewaktu sampai pada bagian kanan dan kiri ia mulai bingung. Di sini danau ada di belakang mereka. Ia pindah duduk menghadap danau, tetapi kakeknya tak mau melepaskan tangannya sehingga akhirnya ia terpaksa duduk di sebelah kepala Lin Cangshan dengan lengan menyilang di depan dada.
 
@@ -502,15 +516,15 @@ Ketika sampai pada cerita tentang tangan ayahnya yang bergerak menyuruhnya merun
 
 “Tangan ayahmu masih diikat?”
 
-“Sudah putus talinya. Waktu dia menahan pukulan Zhao Wuhen.”
+Lin Tian menggeleng. “Talinya sudah putus waktu Ayah menahan pukulan Zhao Wuhen.”
 
-“Dengan apa dia menahannya?”
+Lin Cangshan mengangkat sedikit kepalanya dari tikar. “Bagaimana dia menahannya?”
 
 Lin Tian merapatkan kedua pergelangan tangan dan mendorongnya ke depan. Ia lupa bahwa tangannya masih digenggam. Tangan kakeknya ikut terangkat.
 
 Lin Cangshan memandangi kedua tangan itu lama sekali. Lalu ia membalik tangan Lin Tian dan mengusap pergelangannya dengan ibu jari, tepat di tempat kedua tulang tadi bertemu.
 
-“Dulu sampai sebesar ini pun dia masih suka terbalik. Setiap habis latihan, di sini selalu biru.”
+“Waktu seumur kau, dia masih sering terbalik.” Ibu jarinya mengusap tempat yang sama sekali lagi. “Setiap habis latihan, di sini selalu biru.”
 
 Lin Tian ingin tahu sebesar apa yang dimaksud kakeknya. Namun ketika ia membungkuk untuk bertanya, lelaki tua itu sudah memalingkan wajah ke dinding. Air matanya mengalir melewati pangkal hidung dan menetes ke tikar.
 
@@ -524,7 +538,9 @@ Sampai di dekat telinga, sisir itu tersangkut.
 
 “Aduh.”
 
-“Maaf, Kek.”
+“Maaf, Kek.” Lin Tian buru-buru memutar sisir untuk melepaskan rambut yang tersangkut.
+
+Sebelum ia sempat menyisir lagi, sebuah jari menyibakkan rambut yang menutupi matanya.
 
 “Mana ikat rambutmu sendiri?”
 
@@ -558,7 +574,7 @@ Kusirnya turun sebelum sampai di gerbang. Sewaktu membungkuk untuk mengambil bal
 
 Lin Tian mencengkeram lengan kakeknya.
 
-“Peluit Ayah.”
+“Peluit Ayah,” bisiknya.
 
 Kusir itu memakai topi bambu lebar. Dari balik kereta, Lin Tian hanya bisa melihat bagian bawah wajahnya. Di dagunya tumbuh janggut pendek yang masih hitam. Kedua tangannya pun bisa bergerak leluasa ketika ia meletakkan pengganjal di belakang roda, lalu berjalan ke sisi kereta yang lain untuk membetulkan ikatan gentong.
 
@@ -584,9 +600,9 @@ Ia menoleh ke tikungan jalan. Peluit di dadanya berayun, membentur kancing bajun
 
 “Siapa yang memberimu ini?”
 
-“Orang di atas usungan itu, Tuan Besar.”
+A-Shun menunjuk ke tikungan dengan tangan gemetar. “Orang di atas usungan itu, Tuan Besar.”
 
-Dengan suara gemetar A-Shun menceritakan bagaimana keretanya ditahan sewaktu ia hendak mengambil air. Ia baru diizinkan melanjutkan perjalanan setelah sebuah usungan tertutup tiba dari lembah. Orang yang memberinya peluit ikut naik sampai ke tikungan bersama empat pengusungnya.
+A-Shun menceritakan bagaimana keretanya ditahan sewaktu ia hendak mengambil air. Ia baru diizinkan melanjutkan perjalanan setelah sebuah usungan tertutup tiba dari lembah. Orang yang memberinya peluit ikut naik sampai ke tikungan bersama empat pengusungnya.
 
 Di sanalah mereka berpapasan dengan pengawal yang melarikan diri dari pemandian. Begitu mendengar Lin Cangshan sudah bebas, lelaki di atas usungan meminta kuas dan menyuruh A-Shun membelakangi kereta.
 
@@ -594,7 +610,7 @@ Di sanalah mereka berpapasan dengan pengawal yang melarikan diri dari pemandian.
 
 Lin Tian segera menjulurkan kepala. Wen Shou menahannya dengan sebelah tangan.
 
-“Jangan dulu.”
+“Jangan dulu,” bisik Wen Shou.
 
 Dari tempatnya berdiri di balik tembok, Wen Shou memandang sepanjang jalan sampai ke tikungan. Di sana, di antara daun-daun kebun teh yang bergoyang tertiup angin, tampak empat orang mengangkat usungan. Mereka bergerak menjauhi pemandian.
 
@@ -620,15 +636,15 @@ Di punggung tangan itu, diikat dengan benang kasar, ada sepotong bambu pipih. Be
 
 Lin Tian berusaha membuka ikatan benang itu. Setiap kali ia menarik salah satu ujungnya, jari-jari tangan Fu yang patah ikut bergerak. Ia takut menyakitinya.
 
-“Biar Kakek saja.”
+“Biar Kakek saja.” Lin Cangshan menyentuh punggung tangan cucunya sampai Lin Tian mau melepaskan benang itu.
 
 Dengan ujung pedang Lin Cangshan memutus benang itu, lalu mengangkat tubuh pelayan tuanya turun dari kereta. Ketika ia duduk di tepi jalan dengan kepala Fu di pangkuannya, Lin Tian baru berani bertanya.
 
-“Dia masih hidup?”
+“Dia masih hidup?” tanya Lin Tian lirih.
 
 Lin Cangshan menggeleng.
 
-“Waktu Kakek mengangkatnya tadi, badannya sudah kaku.”
+“Waktu Kakek mengangkatnya tadi…” Ia merapikan jubah abu-abu di dada Fu. “Badannya sudah kaku.”
 
 Lin Tian duduk di sampingnya. Ia ingin menutup bagian kepala yang terluka dengan rambut putih yang terurai, tetapi helai-helai rambut itu melekat satu sama lain. Setelah mencoba beberapa kali, ia mengambil topi bambu A-Shun yang jatuh di jalan dan meletakkannya miring di samping kepala Fu.
 
@@ -648,13 +664,13 @@ Lin Tian menatap orang tua itu.
 
 Lin Cangshan membalik keping bambu itu. Di belakangnya tak ada tulisan lain.
 
-“Dulu dia belajar pedang pada Kakek bersama ayahmu.”
+“Dulu dia belajar pedang pada Kakek.” Lin Cangshan membalik lagi keping itu, ibu jarinya menutupi nama yang baru dibacanya. “Bersama ayahmu.”
 
 Lin Tian mencoba mengingat siapa saja yang pernah dilihatnya berlatih bersama Lin Zhentian. Di depan rumah latihan ada deretan patok kayu. Kalau murid-murid lain sudah pulang, Fu biasanya mendudukkannya di atas patok paling rendah untuk menonton ayahnya berlatih sendirian sampai gelap.
 
 “Waktu dia belajar, Kakek Fu juga mengantarnya ke ruang belajar setiap pagi?”
 
-“Dulu kakinya pernah patah. Selama tiga bulan Paman Fu menggendongnya ke sana.”
+Lin Cangshan menunduk memandangi Fu. “Dulu kaki Wuhen pernah patah. Selama tiga bulan Paman Fu menggendongnya ke sana.”
 
 Di dekat gerbang, A-Shun mulai terisak. Ia berkali-kali mengatakan bahwa ia tak tahu yang dimasukkan ke gentongnya adalah Fu, sampai Lin Cangshan menyuruhnya mengambil selimut dari kereta untuk membungkus jenazah.
 
@@ -664,13 +680,15 @@ Ia menyimpannya di balik baju bersama potongan tali merah dari kerah ayahnya.
 
 “Kakek mau menukar Tabib Sun dengan orang-orang kita?”
 
+Pandangan Lin Cangshan menyusuri jalan yang menurun ke arah lembah.
+
 “Di tempat itu dulu Wuhen belajar menyergap orang. Dia tahu di mana harus menaruh pemanah supaya tak terlihat oleh siapa pun yang datang dari sini.”
 
 Lin Cangshan menyelipkan keping bambu itu ke dalam jubah Fu, tepat di tempat orang tua itu biasa menyimpannya.
 
 “Waktu di danau dia juga begitu, Kek. Dia menyuruh Ayah memanggilku. Orang yang membawa jala menunggu di belakang kami.”
 
-“Lalu bagaimana kau bisa lolos?”
+Tangan Lin Cangshan berhenti di lipatan jubah Fu. “Lalu bagaimana kau bisa lolos?”
 
 “Paman Wen menarik jalanya.”
 
@@ -682,13 +700,15 @@ Lin Cangshan menatapnya.
 
 “Kenapa kau ingin tahu?”
 
-“Aku mau belajar juga.”
+“Aku mau belajar juga.” Kali ini Lin Tian menatap lurus ke mata kakeknya.
 
 A-Shun kembali membawa selimut tebal yang dilipat dua. Lin Tian membantunya membentangkan selimut itu di jalan. Setelah tubuh Fu dipindahkan ke atasnya, ia membetulkan letak tangan kanan yang terkulai di luar selimut, lalu melipat ujung kain sampai menutupi jari-jari yang patah.
 
-“Dulu setiap Kakek menyuruhmu bangun pagi untuk berlatih, kau selalu merangkak masuk ke tempat tidur ibumu.”
+“Dulu setiap Kakek menyuruhmu bangun pagi untuk berlatih…” Lin Cangshan sempat tersenyum. “Kau selalu merangkak masuk ke tempat tidur ibumu.”
 
 “Besok aku yang membangunkan Kakek.”
+
+Senyum itu perlahan hilang.
 
 Lin Cangshan masih memandanginya. Lin Tian menunggu sampai A-Shun selesai mengikat selimut di kedua ujung sebelum mendekatkan mulut ke telinga kakeknya. Ia tidak ingin Tabib Sun mendengar apa yang hendak dikatakannya.
 
@@ -702,13 +722,13 @@ Lin Tian baru ingat betapa tajam pendengaran orang yang belajar ilmu bela diri. 
 
 Lin Cangshan bertumpu pada tongkatnya dan bangkit. Tabib Sun menyurutkan langkah sampai punggungnya menempel pada pintu gerbang. Senyumnya hilang, tetapi matanya tetap tertuju kepada Lin Tian.
 
-“Semalam kakekmu sendiri cuma berhasil melukai sebelah lengannya.”
+“Semalam,” lanjut Sun Yao pelan, “kakekmu sendiri cuma berhasil melukai sebelah lengannya.”
 
 Lin Tian teringat lengan yang terikat di dada Zhao Wuhen sewaktu berdiri di atas perahu. Waktu itu hanya sebelah tangannya yang bisa bergerak. Dengan tangan itulah ia memegang peluit, menyakiti Lin Zhentian, kemudian menempelkan pisau ke lehernya.
 
-“Kenapa Kakek tidak membunuhnya?”
+Lin Tian menoleh kepada kakeknya. “Kenapa Kakek tidak membunuhnya?”
 
-“Kakek sudah mencoba.”
+“Kakek sudah mencoba.” Jawabannya begitu cepat sampai Lin Tian terkejut.
 
 Lin Cangshan mengangkat pedang. Dengan ujungnya ia menunjuk sebatang pohon di seberang jalan. Pada batang itu ada dua cabang tumbuh begitu rapat sampai pangkalnya menyatu.
 
@@ -718,7 +738,7 @@ Ujung pedang bergeser sedikit ke sebelah kanan.
 
 “Dia sempat memiringkan kepala. Pedang Kakek menembus lengannya. Baru sesudah dia memanggil Kakek, Kakek melihat wajahnya.”
 
-“Kalau waktu itu Kakek sudah melihat wajahnya, apa Kakek masih akan membunuhnya?”
+“Kalau waktu itu Kakek sudah melihat wajahnya…” Lin Tian menunggu sampai kakeknya berpaling dari kedua dahan itu. “Apa Kakek masih akan membunuhnya?”
 
 Lin Cangshan perlahan menurunkan pedang. Dari balik pagar terdengar derit roda saat A-Shun menuntun kudanya masuk ke halaman membawa jenazah Fu. Sampai kedua roda kereta melewati ambang gerbang, Lin Tian masih belum mendapat jawaban.
 
@@ -728,15 +748,15 @@ Namun ada satu hal yang harus ia tanyakan lebih dahulu.
 
 “Paman, waktu di danau tadi, dia bilang dia yang mengajari Paman berenang. Betul?”
 
-“Ya. Dia pernah menarik Paman dari bawah es di Gunung Salju.”
+Wen Shou mengangguk. “Dia pernah menarik Paman dari bawah es di Gunung Salju.”
 
-“Berarti Paman juga kenal dia.”
+Lin Tian memandangi tangan yang baru saja membantunya berdiri. “Sudah lama Paman kenal dia?”
 
 “Sejak sebelum ayahmu menikah.”
 
 Lin Tian melepaskan tangannya.
 
-“Kalau begitu, Paman juga tak akan menjawab kalau kutanya?”
+“Kalau begitu…” Ia melirik kakeknya yang masih berdiri dengan pedang terulur ke bawah. “Paman juga tak akan menjawab kalau kutanya?”
 
 Wen Shou memandangnya sebentar, kemudian berjongkok supaya Lin Tian tak perlu lagi mendongak.
 
