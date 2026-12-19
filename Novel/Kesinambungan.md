@@ -2,7 +2,7 @@
 
 Acuan resmi: [Bab 1](001.md) dan [Bab 2](002.md). Nomor di bawah merujuk bagian penyuntingan. Jangan gunakan versi lama.
 
-## Bab 1 — versi sinematik ACC, 9.143 kata
+## Bab 1 — versi sinematik ACC, 9.560 kata
 
 Gunakan naskah 001.md untuk adegan sumber. Fu disebut dengan nama dalam narasi. Hanya satu pengawal kembali dari terowongan untuk melapor; nasibnya sesudah itu belum dinyatakan.
 
