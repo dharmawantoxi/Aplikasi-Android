@@ -120,3 +120,23 @@ Penulis membaca sebagai editor sekaligus pembaca. Jangan mendahului cerita denga
 ## Pemeriksaan wajib setiap bab dan revisi
 
 Ikuti [PraKirim.md](PraKirim.md) secara otomatis dari perencanaan sampai verifikasi. Tidak ada penyerahan per 1.000 kata. Bab 1 versi ACC di Novel/001.md tetap acuan, bukan versi padatnya. Aturan editorial berlaku bersama, bukan saling menggantikan. Ketentuan spesifik tokoh berlaku bila tokoh itu hadir; judul catatan bab terdahulu bukan perintah mengulang plot yang telah ditinggalkan.
+
+## Revisi sinematik seluruh bab — arahan terbaru
+
+Tulis ulang berurutan dari Bab 1, satu bab utuh per giliran. Pertahankan inti peristiwa dan kepribadian, bukan susunan paragraf. Naskah ACC tetap sumber fakta sampai penggantinya disetujui. Jangan gunakan draf ringkas lama sebagai sasaran panjang atau ritme.
+
+Narator bukan anggota keluarga tokoh. Di luar ucapan langsung, termasuk atribusi dialog, gunakan nama atau hubungan yang jelas menurut konteks (Lin Cangshan, kakeknya, lelaki tua itu; Wen Shou, bukan Paman Wen). Biarkan sapaan alami dalam dialog. Pertahankan orang ketiga terbatas dengan pergantian fokus antaradegan. Perlihatkan kejadian langsung tanpa terus mengantarkannya dengan “Lin Tian melihat/mendengar”. Bangun ruang lewat pergerakan, bukan inventaris. Tuntun perhatian pembaca dari pemicu ke reaksi dan akibat dengan gerakan utuh, tempo bervariasi dan jeda emosional. Simpan perhitungan teknis di catatan kerja. Uji lagi sebutan narator, kejernihan ruang, urutan tindakan, pengulangan dan kelancaran setiap sambungan pada versi final.
+
+## Hierarki kekuatan — berlaku untuk semua pihak
+
+Nilai kemampuan dari prestasi dan kondisi nyata, bukan jabatan. Pendekar kelas atas mendominasi prajurit biasa, bahkan dalam jumlah besar. Pasukan terlatih bisa menuntut keseriusan; formasi khusus hanya mengancam bila cara kerjanya relevan dan sudah dibangun. Antarlawan sekelas, pengalaman, teknik, siasat dan kondisi menentukan. Melawan kekuatan jauh di atasnya, lolos saja bisa menjadi kemenangan. Ini pedoman relatif, bukan rumus jumlah lawan.
+
+Untuk tiap tokoh penting catat secara internal ranah (jika sudah pasti), pembanding, reaksi, jangkauan, ketahanan, teknik, kelemahan, bukti dan ancaman yang sepadan. Uji setiap luka: siapa mampu menembus pertahanan, kapan dan dengan biaya apa? Jangan menaikkan pangkat prajurit mendadak, melupakan kemampuan yang pernah terlihat atau berulang kali menjadikan perlindungan anak alasan untuk melukai seorang ahli. Tunjukkan perbedaan lewat akibat tindakan. Periksa juga apakah kekuatan itu seharusnya bisa mencegah peristiwa berikutnya. Lihat [catatan kekuatan](Kekuatan.md).
+
+- Saat tokoh menguasai lawan, periksa apa yang diketahui lawan dan risiko jika ia kembali ke pihaknya. Keputusan menahan, melepaskan atau menghabisinya harus masuk akal bagi tokoh saat itu, bukan demi kebutuhan alur atau kesan baik hati. Telusuri akibatnya sampai ke adegan berikutnya.
+
+Wen Shou adalah sahabat Lin Zhentian dan pemimpin Puncak Seribu Jalan, bukan murid Lin Cangshan atau saudara seperguruan Zhao Wuhen. Bedakan hubungan pribadi di Gunung Salju dari hubungan perguruan Zhentian dan Wuhen di keluarga Lin.
+
+Dalam dialog, bedakan kewibawaan pemimpin, sikap bawahan terlatih, keakraban sahabat dan keberanian lawan. Biarkan bawahan mengambil inisiatif tanpa menanyakan langkah rutin. Tampilkan pertanyaan bila jawabannya memengaruhi keputusan, hubungan atau ketegangan. Ringkas laporan dan perintah teknis lewat tindakan atau narasi; jangan menggantinya dengan rentetan jawaban hormat yang seragam. Periksa seluruh bab, termasuk dialog tokoh utama.
+
+Dialog Bab 1 dan seterusnya: pembaca perlu bisa membayangkan suara dan gerak tokoh sekaligus. Utamakan reaksi yang menggantikan jawaban lisan, misalnya gelengan sambil tetap mengawasi lawan. Biarkan keadaan, hubungan dan kegiatan yang sedang berlangsung menentukan volume, jeda dan tekanan. Jangan menempelkan gestur, keterangan nada atau atribusi pada tiap giliran. Baca ulang percakapan bersama paragraf di sekitarnya; pastikan penutur, posisi tubuh, benda dan perubahan emosi tetap jelas.

@@ -1,0 +1,18 @@
+# Pembanding kekuatan — catatan internal
+
+Belum ada angka ranah, jarak maksimum atau peringkat mutlak yang ditetapkan. Pisahkan bukti ACC dan usulan revisi. Perbarui setelah ACC, termasuk dampak pada bab berikutnya.
+
+## Bukti Bab 1 ACC
+
+- Lin Cangshan: menghabisi kepungan dengan tongkat, menebas beberapa nisan dari jauh, melukai Zhao di sela duel. Bisa ditandingi topeng emas; serangan dari belakang berdampak nyata.
+- Topeng emas: mengalihkan tebasan Cangshan, menerobos pertahanan aula, satu pukulan merusak tubuh Zhentian dan Yue masing-masing. Topengnya bisa digores; bukan kebal.
+- Lin Zhentian: walau terluka parah masih memecahkan topeng dan menahan Zhao. Serangan ke luka dan keterkejutan membuka pertahanannya. Jangan pulihkan tanpa sebab.
+- Zhao Wuhen: menangkap serangan bersenjata, mengenali kebiasaan lawan lama. Dada cedera oleh Fu, lengan kiri ditembus pedang Cangshan. Masih berbahaya dengan kanan; tidak boleh memakai kiri seperti biasa.
+- Fu: pengalaman puluhan tahun, mengorbankan cadangan tenaga untuk menghantam Zhao. Shen Yue: jarum, ilmu meringankan tubuh dan duel jarak dekat. Batasnya ditentukan kerusakan meridian oleh topeng emas dan harga tiga pil terlarang.
+- Lin Tian: tujuh tahun, belum terlatih; bisa mengalihkan perhatian lawan, bukan mengatasi pendekar dewasa. Cincin belum membuktikan kekuatan bertarung.
+
+## Bab 2 sinematik — ACC
+
+Wen Shou melampaui seluruh regu biasa. Ia menguasai senjata lawan, menyerang dengan suara, memanah melintasi teluk dan melintasi air dengan beberapa pijakan. Bukan teleportasi. Zhao mengenali tekniknya, memanfaatkan sandera dan mampu menangkis tembakan pertama meski terluka. Zhentian memaksakan perlawanan terakhir menghadapi Zhao ketika luka pukulan topeng emas belum pulih. Kemampuan medis Wen tidak membalik kerusakan itu.
+
+Bangun ulang Bab 3. Wen tidak terluka di bahu, masih membawa pedang, tidak membawa busur. Jangan gunakan kebutuhan mengobati bahu sebagai alasan masuk pemandian. Keempat penyerang yang lewat air terjun tewas. Bedakan dari dua pemanah di utara yang mundur ke hutan, satu terluka di bahu. Zhentian tidak tertembak. Tinjau ulang kesaksian, tujuan, taktik Zhao dan daya ancam Sun sebelum menulis.

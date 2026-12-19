@@ -2,7 +2,9 @@
 
 Acuan resmi: [Bab 1](001.md) dan [Bab 2](002.md). Nomor di bawah merujuk bagian penyuntingan. Jangan gunakan versi lama.
 
-## Bab 1 — urutan aktif, menggantikan seluruh putaran terdahulu
+## Bab 1 — versi sinematik ACC, 9.560 kata
+
+Gunakan naskah 001.md untuk adegan sumber. Fu disebut dengan nama dalam narasi. Hanya satu pengawal kembali dari terowongan untuk melapor; nasibnya sesudah itu belum dinyatakan.
 
 - 1–2. Tian 7 tahun. Target topeng emas sejak awal: tangkap hidup. Perak mencocokkan gambar, kirim satu orang ke aula (selatan kebun bambu), dua ke gerbang selatan. Tian menyaksikan perak menyiksa Fu; Fu menahan pengejar, akhir Fu tidak diketahui. Yue memutar ke barat lalu utara. Laporan lama bukan lokasi terkini.
 - 3–4. Cangshan membunuh Changfeng. Pengakuan soal kepala pengawal belum terbukti. Emas pergi atas laporan, Zhentian membakar ruang kitab dan lolos, pisau paha kanan dicabut sebelum balutan. Sun Yao dilihat Zhentian mengambil darah, akses dan pengetahuan musuh belum pasti. Sutra hitam pada Cangshan, tanda lahir bahu kanan berbeda dari naga.
@@ -15,11 +17,11 @@ Acuan resmi: [Bab 1](001.md) dan [Bab 2](002.md). Nomor di bawah merujuk bagian 
 
 B5 ayah melarang membuka asal dan menekankan pertanyaan tentang dirinya; B10 ibu melarang memperlihatkan kitab kepada orang yang ditemui. Mencari Wen bukan izin membuka semua rahasia. Cek siapa tahu apa setiap perkenalan, pemeriksaan luka, pengungkapan kitab. Bedakan temuan, dugaan dan pengakuan. Jangan paksa akhir menggantung per 1.000 kata. Sebelum bab baru rencanakan satu bab, uji sebab akibat dua arah, ikuti [prosedur prapenyerahan](PraKirim.md) dan kirim status hanya setelah bab lengkap diperiksa ulang.
 
-## Bab 2 — Suara dari Seberang Danau (ACC)
+## Bab 2 — Suara dari Seberang Danau (revisi dialog ACC, 8.310 kata)
 
 - Pagi di Danau Bulan Sabit. Wen mengenali putra Zhentian lewat kisah jendela. Tian tetap menyembunyikan kitab di balik kain putih. Tidak ada surat. Perintah kedua orang tua tetap berlaku.
 - Di makam, darah tidak membuka pintu. Sun Yao menyimpan salinan jalur air. Zhentian melihat tandu Cangshan kosong; nasib Cangshan dan Fu belum pasti. Zhao mengaku orangnya menjemput tawanan di jalan menuju bekas tambang. Jangan memberi Tian atau Wen pengetahuan dari adegan yang tidak mereka saksikan.
-- Zhao mengambil peluit bambu dan memaksa Zhentian mengungkap panggilan berburu. Dua pendek, satu panjang: balas lalu tunggu. Zhentian memperingatkan Tian dan berbalik melawan. Wen menggunakan serangan suara. Zhentian tertembak, jatuh bersama Zhao, diselamatkan Wen dari danau lalu meninggal di sisi Tian.
+- Zhao mengambil peluit bambu dan memaksa Zhentian mengungkap panggilan berburu. Dua pendek, satu panjang: balas lalu tunggu. Zhentian memperingatkan Tian dan berbalik melawan. Wen menggunakan serangan suara. Zhentian memaksakan perlawanan meski luka topeng emas belum pulih, menghantam dada Zhao yang dilukai Fu, jatuh bersama Zhao, diselamatkan Wen dari danau lalu meninggal di sisi Tian.
 - Tian mengenali lelaki bertopeng perak, kini tahu wajah dan nama Zhao Wuhen. Zhao dan Wen saling mengenal; jangan anggap Tian memahami riwayat mereka. Belum ada pengangkatan murid. Tian memilih berjalan terus meski mendengar peluit.
-- Makam di tiga pinus menghadap danau: Yue kiri, Zhentian kanan, nisan tanpa nama. Tawanan terikat di balik bukit tahu mereka membawa jenazah naik. Lokasi berisiko ditemukan. Titian rusak, pasukan berkuda memutar lewat hulu. Zhao kembali di tanjung dengan peluit, lengan kiri dan paha terluka.
-- Tian memegang potongan tali merah, tumit kiri masih sakit. Wen kelelahan, luka tembus bahu kiri, pedang jatuh ke danau bersama pemanah. Keranjang, sekop, busur dan satu anak panah dibawa. Keduanya berjalan kaki ke barat lewat batu miring. Jangan impor pertemuan, kuda atau tujuan perjalanan versi lama.
+- Makam di tiga pinus menghadap danau: Yue kiri, Zhentian kanan, nisan tanpa nama. Keempat penyerang jalur air terjun tewas. Dua pemanah utara mundur, satu terluka. Lokasi berisiko ditemukan. Titian rusak, pasukan berkuda memutar lewat hulu. Zhao kembali di tanjung dengan peluit, lengan kiri dan paha terluka.
+- Tian memegang potongan tali merah, tumit kiri masih sakit. Wen tidak terluka di bahu. Pedang, pisau rampasan, keranjang dan sekop dibawa. Busur patah ditinggal. Keduanya berjalan kaki ke barat lewat batu miring. Jangan impor pertemuan, kuda atau tujuan perjalanan versi lama.
