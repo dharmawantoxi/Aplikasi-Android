@@ -2,211 +2,223 @@
 
 ## Bab 1 — Malam Terakhir Keluarga Lin
 
-Setetes darah jatuh ke punggung tangan Lin Tian ketika ibunya memasangkan sepatu kedua.
+Malam itu, Lin Tian terbangun oleh bunyi pintu kamarnya dibuka.
 
-Baru saat itu ia terbangun sepenuhnya.
+Ibunya masuk tanpa membawa lampu. Ia menutup pintu, langsung menuju lemari dan mengeluarkan pakaian Lin Tian. Sehelai baju jatuh di tengah jalan. Shen Yue melangkahinya begitu saja.
 
-Sejak ibunya membangunkannya tadi, ia hanya memikirkan dua hal. Apakah Ayah akan ikut pergi dan bolehkah ia membawa layang-layang yang dibuatkan Ayah kemarin? Gambar naga di atasnya belum selesai.
+“Ibu?”
 
-Shen Yue sudah memakaikan bajunya dan mengikat rambutnya dengan pita hitam. Baru sekarang Lin Tian melihat darah mengalir dari balik lengan kiri baju putih ibunya hingga ke ujung jari.
+Lin Tian duduk di atas ranjang, sebelah tangan mengucek mata. Cahaya lilin di meja kecil di sampingnya menerangi rambut panjang Shen Yue yang terurai berantakan. Beberapa helai melekat di dahinya yang basah oleh keringat.
+
+“Bangun, Tian'er. Kita harus pergi sekarang.”
+
+“Ke mana?”
+
+“Jauh.”
+
+Shen Yue menyelipkan tangan putranya ke lengan baju, merapikan kerahnya, lalu mengumpulkan rambutnya ke belakang untuk diikat dengan pita hitam. Sepanjang itu Lin Tian duduk manis membelakanginya. Hanya ketika mendengar mereka akan pergi jauh ia menoleh, membuat sebagian rambut yang sudah terkumpul lepas lagi.
+
+“Ayah ikut?”
+
+“Tentu saja.”
+
+“Kalau begitu, aku mau bawa layang-layang yang dibuatkan Ayah kemarin.”
+
+“Besok Ayah buatkan yang baru.”
+
+“Tapi yang ini naganya belum selesai digambar.”
+
+“Nanti kita minta Ayah menyelesaikannya.”
+
+Jawaban itu sudah cukup bagi Lin Tian. Usianya baru tujuh tahun. Selama ayah dan ibunya ikut, bepergian jauh di tengah malam pun kedengarannya menyenangkan.
+
+Ia menjulurkan kedua kaki dari tepi ranjang. Shen Yue berjongkok di depannya untuk memasangkan sepatu. Ketika Lin Tian mengulurkan tangan hendak membantu menarik bagian belakang sepatunya, setetes darah jatuh di punggung tangannya.
+
+Darah itu menetes dari siku ibunya.
+
+Di bawah cahaya lilin, baru sekarang kelihatan betapa luas noda merah yang membasahi lengan kiri pakaian putih Shen Yue. Kainnya robek dekat siku. Setiap kali lengannya ditekuk, darah merembes keluar dari balik sobekan itu.
 
 “Ibu terluka?”
 
-Terdengar bunyi kayu patah di atas kepala mereka. Shen Yue menyambar putranya dan melompat mundur.
+Shen Yue mendadak merangkulnya dan melompat mundur.
 
-Balok atap jatuh menghancurkan ranjang tempat Lin Tian duduk sesaat sebelumnya.
+Dentuman keras mengguncang kamar. Sebatang balok atap patah di tengah dan menghantam ranjang tepat di tempat Lin Tian duduk tadi. Papan ranjang pecah, menumpahkan bantal dan selimut ke lantai bersama hujan pecahan genting.
 
-Pintu kamar terempas. Kakek Fu berdiri di ambang pintu dengan sebilah pedang patah di tangan kanan.
+Pintu depan terbanting terbuka.
 
-Lin Tian yang baru berusia tujuh tahun hampir tak mengenali pelayan tua yang setiap pagi mengantarnya ke ruang belajar.
+“Nyonya, mereka sudah masuk halaman kedua!”
 
-Telinga kiri Kakek Fu terpotong bersama sebagian kulit kepalanya. Darah membasahi kerah jubah abu-abunya. Sepotong kain melilit perutnya, menahan luka sayat yang panjang.
+Di ambang pintu berdiri Fu, pelayan tua keluarga Lin, rambut putihnya berantakan, sebilah pedang patah tergenggam di tangan kanan. Lin Tian mengenal suaranya. Setiap pagi, suara itulah yang terdengar dari balik pintu, mengingatkannya bahwa sudah waktunya pergi ke ruang belajar.
 
-“Nyonya, mereka sudah memasuki halaman kedua!”
+Namun ketika lelaki tua itu menoleh untuk melihat ke belakang, Lin Tian buru-buru menyembunyikan muka di bahu ibunya.
 
-“Bagaimana dengan kedua paman?”
+Telinga kiri Fu telah terpotong bersama sebagian kulit kepalanya. Darah mengalir di sepanjang rahang hingga kerah jubah abu-abunya basah kuyup. Sehelai kain yang dililitkan beberapa kali di perut nyaris tak sanggup menutup luka sayatan panjang di sana.
 
-“Keduanya gugur. Tuan Besar sudah menarik mundur para pengawal ke aula leluhur.”
+“Bagaimana dengan kedua paman?” tanya Shen Yue.
 
-Lin Tian hendak bertanya apa artinya gugur ketika Kakek Fu membuka pintu belakang dan memberi isyarat agar ibunya mengikuti.
+“Keduanya gugur. Tuan Besar sudah menarik para pengawal ke aula leluhur.”
 
-Hawa panas menerpa wajah Lin Tian. Di sebelah timur, keluarga-keluarga yang terjebak di antara rumah yang terbakar mengangkat anak mereka tinggi-tinggi, mengulurkannya kepada siapa pun yang bisa menjangkau dari seberang tembok.
+Lin Tian masih ingin bertanya apa artinya gugur. Fu sudah melangkahi balok yang melintang di lantai dan membuka pintu belakang.
 
-Di dekat kolam ikan, seorang lelaki tertelungkup dengan tombak menembus punggungnya.
+Begitu pintu itu terbuka, hawa panas menerpa wajah mereka.
+
+Api telah menjalar sepanjang deretan rumah di timur. Setiap kali angin bertiup, bara beterbangan melintasi halaman, jatuh di antara orang-orang yang berlarian menggendong anak atau memapah kerabat yang terluka. Fu mendahului mereka, menyingkirkan apa saja yang menghalangi jalan dengan pedang patahnya.
+
+Di dekat kolam ikan, langkahnya sedikit menyimpang untuk menghindari tubuh seorang lelaki yang tertelungkup di atas batu. Sebatang tombak tertancap di punggungnya. Darah mengalir melalui celah batu ke dalam kolam.
 
 “Paman Chen!”
 
-Sore tadi lelaki itu masih memanjat pohon untuk mengambilkan layang-layangnya. Lin Tian terus memanggil sampai ibunya menutupi matanya.
+Sore tadi lelaki itulah yang memanjat pohon untuk mengambil layang-layang Lin Tian. Sekarang, meski dipanggil berkali-kali dari jarak begitu dekat, ia tak juga mengangkat kepala.
 
-Mereka baru saja memasuki lorong yang menghubungkan halaman belakang dengan kebun bambu ketika Kakek Fu tiba-tiba berhenti.
+Shen Yue menutupi mata anaknya dengan telapak tangan.
 
-“Nyonya, mundur!”
+Untuk beberapa saat Lin Tian hanya bisa mendengar derap langkah dan benturan senjata. Sekali, bunyi logam beradu terdengar begitu dekat sampai ia mengangkat bahu untuk melindungi telinga.
 
-Sesosok bayangan hitam melesat dari atas atap.
+Lalu di depan mereka, Fu berteriak menyuruh Shen Yue mundur.
 
-Kakek Fu segera mengangkat pedang patahnya untuk menahan serangan. Telapak tangan lawannya menghantam sisi datar bilah pedang hingga baja tersebut pecah berkeping-keping.
+Mereka baru memasuki lorong beratap yang menghubungkan halaman belakang dengan kebun bambu. Sesosok bayangan meluncur dari atap. Fu mengangkat pedang patahnya melintang di atas kepala, tepat ketika sebuah telapak tangan menghantam sisi datar bilahnya. Baja itu pecah berkeping-keping.
 
-Kekuatan pukulan itu menjalar melalui lengan Kakek Fu hingga ke kedua kakinya, membuat lantai batu di bawahnya retak dan amblas sedalam mata kaki.
-
-Shen Yue yang berada beberapa langkah di belakangnya turut terkena hempasan tenaga dalam. Punggungnya menghantam tiang penyangga lorong hingga kayu sebesar tubuh orang dewasa itu retak.
-
-Darah menyembur dari mulutnya.
+Hantaman itu menjalar dari lengan Fu ke kedua kakinya. Lantai batu amblas sampai sebatas mata kaki. Retakan menjalar hingga ke pangkal tiang di samping Shen Yue. Hantaman angin menyusul, membanting punggung perempuan itu ke tiang sampai darah menyembur dari mulutnya.
 
 “Ibu!”
 
-Lin Tian memegang wajah ibunya dengan kedua tangan. Darah hangat membasahi telapak tangannya ketika ia berusaha membersihkan bibir perempuan itu.
+Lin Tian meraih wajah ibunya dengan kedua tangan. Ia berusaha menyeka darah di dagu Shen Yue, tetapi semakin diseka, semakin banyak darah hangat yang mengalir di sela jarinya.
 
-Di hadapan mereka, seorang lelaki berjubah hitam perlahan menurunkan tangan kanannya. Seluruh wajahnya tertutup topeng perak tanpa hiasan.
+Beberapa langkah di depan mereka, seorang lelaki berjubah hitam menurunkan tangannya. Cahaya api dari halaman memantul pada topeng perak yang menutupi wajahnya.
 
-Ia mengamati Lin Tian sejenak, kemudian mengeluarkan selembar kain sutra hitam dari balik jubahnya. Setelah mencocokkan wajah anak itu dengan lukisan pada kain tersebut, ia menyimpannya kembali.
+Ia mengeluarkan selembar sutra hitam. Sambil membentangkannya di depan dada, ia bergantian memandangi gambar pada kain itu dan wajah Lin Tian.
 
-Tiga lelaki berpakaian hitam melompati tembok halaman dan berlutut di belakangnya.
-
-Salah seorang dari mereka melaporkan bahwa gerbang selatan telah dikuasai. Tujuh belas anggota keluarga Lin berhasil ditangkap ketika berusaha melarikan diri, sebagian besar terdiri dari perempuan dan anak-anak.
+Tiga orang melompati tembok dan berlutut di belakangnya. Gerbang selatan sudah mereka kuasai. Tujuh belas anggota keluarga Lin tertangkap saat berusaha keluar, kebanyakan perempuan dan anak-anak.
 
 “Kalian berdua kembali ke gerbang selatan. Bunuh seluruh tawanan.”
 
-Ia kemudian menunjuk lelaki yang tersisa.
+Lelaki bertopeng perak melipat kainnya dan menunjuk orang ketiga.
 
-“Pergi ke aula leluhur. Beri tahu Yang Mulia bahwa aku telah menemukan Lin Tian di sebelah selatan kebun bambu.”
+“Pergi ke aula leluhur. Beri tahu Yang Mulia bahwa aku sudah menemukan Lin Tian.”
 
-Ketiganya segera berpencar.
+Ketiga orang itu berpencar. Begitu sosok terakhir menghilang di atas tembok, Fu menghentakkan kaki hingga batu yang menjepit kedua pergelangan kakinya pecah. Ia menerjang sambil mengayunkan tinju ke kepala lelaki bertopeng perak.
 
-Kakek Fu menghentakkan kedua kakinya hingga lantai batu yang menjepit pergelangan kakinya pecah. Ia menerjang maju, mengayunkan kepalan tangan ke arah kepala lelaki bertopeng perak.
+Lawannya hanya perlu memiringkan kepala. Tinju Fu lewat di samping telinganya. Sebelum tangan itu sempat ditarik kembali, telapak kiri lelaki bertopeng perak sudah menghantam rusuk Fu.
 
-Lawan di hadapannya hanya memiringkan kepala sedikit. Pukulan Kakek Fu melintas di samping telinganya, sementara telapak tangan kirinya menghantam rusuk lelaki tua itu.
-
-Tiga tulang rusuk Kakek Fu patah seketika.
-
-Tubuhnya terlempar menembus pagar kayu dan jatuh ke halaman. Belum sempat ia bangkit, sebelah kaki telah menginjak tangan kanannya yang bertumpu di tanah.
+Tiga tulang rusuknya patah. Tubuhnya terlempar menembus pagar kayu di sisi lorong dan jatuh di halaman. Ia baru sempat menumpukan tangan kanan ke tanah ketika sebuah sepatu menginjaknya.
 
 “Kau sudah tua, Paman Fu.”
 
-Mendengar panggilan itu, Kakek Fu mendongak dengan mata terbelalak.
+Fu mendongak. Matanya terbelalak mendengar panggilan itu.
 
-Lelaki bertopeng perak menambah tekanan pada kakinya. Tulang-tulang jari Kakek Fu remuk satu per satu di bawah telapak sepatunya. Jeritan lelaki tua itu membuat Lin Tian meronta dalam gendongan ibunya.
+Lelaki bertopeng perak menambah tekanan pada kakinya. Satu demi satu tulang jari Fu remuk di bawah telapak sepatunya. Mendengar jeritan lelaki tua yang sejak kecil menemaninya bermain itu, Lin Tian meronta dalam gendongan ibunya.
 
 “Jangan sakiti Kakek Fu!”
 
-Lelaki bertopeng perak menghentikan gerakannya. Ia menoleh kepada Lin Tian yang menangis sambil berusaha melepaskan diri dari pelukan Shen Yue, kemudian mengulurkan tangan.
+Jeritan itu berhenti. Lelaki bertopeng perak mengulurkan tangan kepadanya.
 
 “Kemarilah. Kalau kau ikut denganku, aku akan membiarkannya hidup.”
 
-Lin Tian berhenti meronta.
+Lin Tian berhenti meronta. Di bawah kaki lelaki itu, Fu menggeleng pelan.
 
-Ia memandangi tangan yang terulur ke arahnya, kemudian menatap Kakek Fu yang masih tergeletak di tanah. Lelaki tua itu menggeleng pelan.
+“Kau punya waktu sampai kuhitung tiga.”
 
-“Kau masih punya waktu sampai kuhitung tiga.”
-
-Lelaki bertopeng perak menggeser kakinya ke pergelangan tangan Kakek Fu.
+Ujung sepatu itu bergeser ke pergelangan tangan Fu.
 
 “Satu.”
 
-Shen Yue mundur selangkah. Tangan kanannya meraba bagian belakang pinggang, tempat ia menyelipkan tiga batang jarum perak sepanjang jari telunjuk.
+Shen Yue mundur selangkah. Tangan kanannya meraba tiga batang jarum perak sepanjang telunjuk yang terselip di belakang pinggang.
 
 “Dua.”
 
 “Ibu, turunkan aku.”
 
-Pada saat perhatian lelaki bertopeng perak tertuju kepada Lin Tian, Kakek Fu mendadak mencengkeram pergelangan kakinya menggunakan tangan kiri.
+Lelaki bertopeng perak membuka telapak tangannya lebih lebar untuk menyambut Lin Tian. Saat itulah tangan kiri Fu mencengkeram pergelangan kakinya.
 
 “Pergi!”
 
-Shen Yue segera melemparkan ketiga jarum peraknya.
+Tiga batang jarum melesat dari tangan Shen Yue. Dua mengarah ke lubang mata pada topeng, satu lagi ke tenggorokan. Lelaki itu mengibaskan lengan baju untuk menangkisnya, lalu menghunjamkan telapak tangan ke kepala Fu.
 
-Dua di antaranya mengarah tepat ke lubang mata pada topeng perak, sementara jarum terakhir melesat menuju tenggorokan. Lelaki itu mengibaskan lengan bajunya untuk menangkis ketiga jarum tersebut, kemudian menghantamkan telapak tangan ke kepala Kakek Fu.
+Fu menyentak pergelangan kaki lawannya sekuat tenaga. Tubuh lawannya oleng. Pukulan yang semestinya meremukkan kepala Fu menghantam tanah di samping telinganya hingga berlubang sedalam setengah lengan.
 
-Namun, Kakek Fu telah lebih dahulu menarik kakinya dengan sekuat tenaga.
-
-Tubuh lelaki bertopeng perak kehilangan keseimbangan. Pukulannya meleset dan menghantam tanah di samping kepala Kakek Fu, meninggalkan sebuah lubang sedalam setengah lengan.
-
-Kesempatan sesingkat itu sudah cukup bagi Shen Yue.
-
-Ia menjejakkan kaki pada tiang penyangga lorong, melompati tembok halaman, kemudian mengerahkan ilmu meringankan tubuhnya untuk menyeberangi kebun bambu.
+Ketika lelaki itu mengangkat kepala, Shen Yue sudah menjejakkan kaki pada tiang penyangga lorong. Dengan satu lompatan ia membawa putranya melewati tembok dan mengerahkan ilmu meringankan tubuh untuk menyeberangi kebun bambu.
 
 ***
 
-Lelaki bertopeng perak menghantam bahu kiri Kakek Fu hingga tulang selangkanya patah. Begitu cengkeraman pada kakinya terlepas, ia melompat ke atas tembok.
+Satu pukulan lagi mematahkan tulang selangka kiri Fu. Begitu cengkeramannya terlepas, lelaki bertopeng perak melompat ke atas tembok.
 
-Tepat ketika ujung sepatunya menyentuh genting, terdengar bunyi kayu berderak dari arah lorong.
+Ujung sepatunya baru menyentuh genting ketika dari belakang terdengar bunyi kayu berderak.
 
-Kakek Fu telah kembali berdiri. Punggungnya bersandar pada tiang yang retak tadi. Setiap kali ia menarik napas, darah segar mengalir dari mulutnya.
+Fu sudah berdiri lagi.
 
-Debu dan pecahan genting di sekitar kakinya mulai bergetar. Retakan di tiang itu menjalar ke atas hingga mencapai balok penyangga atap.
+Punggungnya bersandar pada tiang lorong. Darah segar mengalir dari mulutnya setiap kali ia menarik napas. Di sekitar kakinya, pecahan genting bergetar dan debu perlahan terangkat dari tanah. Retakan di belakang kepalanya merambat naik sampai ke balok penyangga atap.
 
-Lelaki bertopeng perak mengenali apa yang hendak dilakukan pelayan tua itu. Ia segera melompat menjauhi tembok, tetapi Kakek Fu telah lebih dahulu menyusulnya ke udara.
+Lelaki bertopeng perak segera melompat menjauhi tembok. Ia tahu apa yang hendak dilakukan Fu. Namun sebelum sempat mendarat, orang tua itu sudah menyusulnya di udara.
 
-Dalam sekali embusan napas, Kakek Fu mengerahkan seluruh tenaga dalam yang selama puluhan tahun ia himpun di dantian, tepat di bawah pusar.
+Selama puluhan tahun Fu menghimpun tenaga dalam sedikit demi sedikit di dalam dantian, tempat menyimpan tenaga di bawah pusar. Kini ia memaksa seluruhnya mengalir keluar sekaligus melalui jalur-jalur meridian di tubuhnya.
 
-Pembuluh darah di kedua matanya pecah. Lengan kirinya hanya sanggup terangkat separuh sebelum bahunya menyerah. Ia merapatkan siku ke rusuk, menundukkan kepala dan menghantamkan bahu kanannya ke dada lawan.
+Pembuluh darah di kedua matanya pecah. Lengan kirinya baru terangkat separuh ketika bahunya menyerah. Ia merapatkan siku ke rusuk, menunduk dan menghantamkan bahu kanan ke dada lawannya.
 
-Lelaki bertopeng perak menyilangkan kedua lengan di depan dada.
+Lelaki bertopeng perak masih sempat menyilangkan kedua lengan.
 
-Benturan kedua tenaga dalam itu menghancurkan tembok di bawah mereka.
+Benturan itu meruntuhkan tembok di bawah mereka.
 
 ***
 
-Gelombang udara menyusul Shen Yue sampai ke tengah kebun bambu. Ia membungkuk melindungi kepala putranya dari hujan pecahan genting.
+Di tengah kebun, batang-batang bambu melengkung hampir menyentuh tanah. Beberapa di antaranya patah. Shen Yue merunduk, melindungi kepala putranya dari pecahan genting yang berhamburan melewati mereka.
 
 “Kakek Fu masih di sana, Bu!”
 
-Shen Yue terus berlari. Begitu utusan tadi sampai di aula leluhur, jalan di sekitar kebun bambu akan dikepung.
+Shen Yue terus berlari. Ia mendengar sendiri perintah yang diberikan kepada kedua orang di gerbang selatan. Selama masih berada di kebun, mereka bisa disusul dari arah aula atau dihadang dari gerbang.
 
-Ia memutar ke barat lewat pekarangan para pelayan. Sungai yang membelah lembah seharusnya bisa menuntunnya ke utara, tetapi puluhan pemanah sudah berjajar di tebing seberang. Mayat-mayat tersangkut di tiang jembatan.
+Di ujung kebun ia membelok ke barat, menyelinap di antara rumah-rumah pelayan. Biasanya dari sana cukup mengikuti sungai ke utara untuk mencapai kebun persik. Malam ini, obor berjajar di atas jembatan. Di bawah kaki orang-orang yang berjaga, beberapa mayat tersangkut di antara tiang penyangga.
 
-Ia menyelinap di belakang gudang hasil panen dan mendaki lereng. Saat mencapai pagar kebun persik di ujung utara permukiman, kedua kakinya mulai goyah.
+Shen Yue berbalik sebelum cahaya obor mencapai wajah putranya. Ia mengambil jalan memutar melewati gudang hasil panen. Dari balik gudang, di seberang hamparan pohon persik, akhirnya tampak rumah kecil yang ditujunya.
 
-Kakinya tersandung akar pohon. Ia sempat memutar tubuh agar punggungnya lebih dahulu menghantam tanah, tetapi sebuah tangan telah menopang bahunya dari belakang.
+Selama menyeberangi kebun bambu tadi, kedua kakinya nyaris tak menyentuh tanah. Sekarang, untuk melangkahi pagar rendah saja ia harus berpegangan. Ujung sepatunya tersangkut akar. Ia memutar tubuh agar punggungnya lebih dahulu membentur tanah.
 
 “Turunkan anak itu.”
 
-Seorang lelaki tua bertubuh kurus berdiri di sampingnya. Rambut dan janggutnya telah memutih seluruhnya. Jubah cokelat yang dikenakannya memiliki beberapa tambalan di bagian siku.
+Seorang lelaki tua bertubuh kurus berdiri di sampingnya. Rambut dan janggutnya sudah putih seluruhnya. Jubah cokelatnya bertambal di bagian siku. Tangan kirinya bertumpu pada tongkat bambu yang setiap pagi menemaninya berkeliling kebun.
 
 “Kakek!”
 
-Begitu diturunkan, Lin Tian berlari ke pelukan Lin Cangshan. Kakeknya tinggal di rumah kayu di tengah kebun ini sejak menyerahkan kedudukan kepala keluarga kepada ayah Lin Tian, Lin Zhentian, lima belas tahun silam.
+Begitu diturunkan, Lin Tian langsung berlari kepadanya. Sebuah cincin emas yang belum pernah dilihatnya berkilau di telunjuk kanan kakeknya ketika lelaki tua itu mengulurkan tangan untuk membantu Shen Yue berdiri.
 
-Di tangan kirinya tergenggam tongkat bambu yang biasa digunakannya untuk berjalan. Di jari telunjuk kanannya terpasang sebuah cincin emas yang belum pernah dilihat Lin Tian sebelumnya.
+Sejak menyerahkan kedudukan kepala keluarga Lin kepada putranya lima belas tahun lalu, Lin Cangshan tinggal di kebun persik. Di Lembah Naga Tidur, yang dihuni lebih dari seribu anggota keluarga Lin, kini sebuah tangga di depan rumah kecil itu menjadi tempat paling aman yang bisa ditemukan Shen Yue untuk membawa putranya.
 
-Lin Cangshan membantu menantunya duduk di tangga depan rumah, kemudian memeriksa luka di lengan kirinya.
+Lin Cangshan membantu menantunya duduk di tangga dan memeriksa denyut nadinya.
 
 “Siapa yang melukaimu?”
 
 “Seorang lelaki bertopeng emas.”
 
-Lin Cangshan menekan dua titik di lengan Shen Yue untuk menghentikan perdarahan. Sambil menunggu menantunya menelan pil yang ia berikan, ia mendengar kabar jatuhnya gerbang selatan. Bahkan jalan pemburu di pegunungan barat sudah dikuasai musuh.
+Lin Cangshan menekan dua titik di lengan Shen Yue untuk menghentikan perdarahan, lalu menyuruhnya menelan sebutir pil dari botol porselen kecil. Sambil menunggu napas perempuan itu kembali teratur, ia mendengarkan kabar dari kediaman utama.
 
-“Bagaimana dengan terowongan di bawah aula leluhur?”
+Kedua halaman sudah jatuh. Di gerbang selatan ada tujuh belas orang yang mungkin saat ini pun sudah tak bernyawa.
+
+“Kenapa kalian tidak lewat terowongan di bawah aula?”
 
 “Mereka sudah menunggu di pintu keluarnya, Ayah.”
 
-Tangan Lin Cangshan berhenti di atas tutup botol obat.
+Tangan Lin Cangshan berhenti memasang tutup botol.
 
-Tiga puluh tujuh anak sudah masuk ke terowongan itu bersama enam pengawal. Hanya satu pengawal yang kembali. Ia meninggal di aula tak lama setelah menyampaikan kabar penyergapan itu.
+Sebelum musuh menembus halaman pertama, Lin Zhentian telah memberangkatkan tiga puluh tujuh anak dari permukiman terluar lewat terowongan itu. Enam pengawal mengantar mereka. Ketika anak-anak rombongan kedua sudah berkumpul di aula, hanya seorang pengawal yang kembali, terluka begitu parah hingga nyaris tak sanggup menyampaikan apa yang menunggu mereka di ujung sana.
 
-Lin Zhentian membatalkan keberangkatan rombongan kedua dan menyuruh istrinya menjemput Lin Tian. Dalam perjalanan ke kamar putranya, Shen Yue nyaris tewas di tangan lelaki bertopeng emas. Dua tetua yang tadi dikabarkan gugur itulah yang menahan pengejarnya.
+Shen Yue berada di samping suaminya ketika Lin Zhentian membatalkan keberangkatan berikutnya. Lin Zhentian menyuruh Fu membuka jalan ke kebun persik dan meminta istrinya menjemput putra mereka.
 
-“Siapa yang menyarankan Zhentian menggunakan terowongan?”
+Dalam perjalanan ke kamar Lin Tian itulah Shen Yue berpapasan dengan lelaki bertopeng emas. Satu pukulannya hampir merenggut nyawa Shen Yue. Ia berhasil lolos setelah kedua paman suaminya datang menghalangi lelaki itu.
+
+“Siapa yang menyarankan Zhentian memakai terowongan?”
 
 “Paman Keempat.”
 
-Dari lima orang yang dahulu menggali pintu keluar itu dengan tangan sendiri, tinggal tiga yang masih hidup. Lin Cangshan, putranya, dan adik kandungnya, Lin Changfeng.
+Dari lima orang yang mengetahui jalan rahasia itu sejak dibangun, dua sudah meninggal sepuluh tahun lalu. Tiga yang tersisa adalah Lin Cangshan sendiri, putranya, dan adik kandungnya, Lin Changfeng.
 
-Dari balik pepohonan persik terdengar suara langkah kaki.
-
-Lin Cangshan memasukkan botol obat ke dalam jubahnya.
+Dari balik pohon persik terdengar langkah kaki mendekati pagar.
 
 “Bawa Tian'er masuk.”
 
-Shen Yue segera bangkit dan menggandeng putranya menuju pintu rumah.
+Shen Yue menggandeng putranya naik ke rumah. Mereka baru melewati pintu ketika seorang lelaki berusia sekitar enam puluh tahun memasuki pekarangan. Dua belas orang berpakaian hitam mengikutinya. Atas isyarat tangannya, empat orang memisahkan diri untuk memutari rumah.
 
-Seorang lelaki berusia sekitar enam puluh tahun muncul dari balik pepohonan. Jubah biru yang dikenakannya masih bersih, bahkan sepatu kainnya tidak ternoda sedikit pun oleh darah.
+Lin Cangshan mengenal kebiasaan adiknya sejak mereka masih kecil. Setiap kali gugup, Lin Changfeng selalu menggosok cincin giok di ibu jarinya.
 
-Dua belas lelaki berpakaian hitam berjalan mengikutinya. Atas isyarat tangannya, mereka berpencar mengelilingi pekarangan.
-
-Lin Cangshan memperhatikan adiknya melewati pagar. Sejak mereka berdua masih kecil, Lin Changfeng selalu menggosok cincin giok di ibu jarinya setiap kali merasa gugup.
-
-Malam ini, jari-jarinya terus bergerak.
+Sejak membuka pagar tadi, jari-jarinya belum juga berhenti bergerak.
 
 “Berapa banyak yang mereka janjikan kepadamu?”
 
@@ -214,223 +226,203 @@ Lin Changfeng berhenti beberapa langkah di depan kakaknya.
 
 “Seluruh kekayaan keluarga Lin.”
 
-Tiga puluh tahun Changfeng mengurus tambang, perkebunan dan ratusan toko keluarga Lin. Tahun lalu, ketika ia hendak membeli satu tambang besi atas nama putranya dengan uang keluarga, lima tetua menentangnya. Keponakannya sendiri yang menolak mengeluarkan uang itu.
+Selama tiga puluh tahun dialah yang mengurus usaha keluarga. Ia tahu berapa banyak emas dan perak di ruang perbendaharaan, usaha mana yang menguntungkan dan mana yang bertahun-tahun menggerogoti simpanan mereka. Sebagian besar kekayaan yang kini dinikmati keluarga Lin terkumpul selama ia memegang kendali.
 
-“Serahkan kunci ruang perbendaharaan beserta seluruh buku catatan simpanan keluarga. Aku tahu kau masih menyimpannya sejak menyerahkan kedudukanmu kepada Zhentian.”
+Puluhan tambang dan perkebunan, ratusan toko yang tersebar di seluruh kekaisaran, semuanya dipercayakan kepadanya. Namun tahun lalu, ketika ia ingin memakai sepuluh ribu keping perak untuk membeli satu tambang besi atas nama putranya, ia harus menghadap lima tetua hanya untuk mendengar keponakannya sendiri menolak permintaan itu.
 
-Lin Cangshan mengamati kedudukan orang-orang yang dibawa adiknya. Delapan orang masih berada di halaman depan, sedangkan empat lainnya telah menghilang ke belakang rumah.
+“Serahkan kunci ruang perbendaharaan, Kakak. Sekalian dengan buku catatan simpanan keluarga. Aku tahu keduanya masih kausimpan.”
 
-Changfeng mencabut pedang. Begitu terdengar pintu didobrak di belakang rumah, Lin Cangshan menoleh.
+“Sejak kapan kau berurusan dengan mereka?”
 
-Delapan orang di halaman depan telah menunggu kesempatan tersebut. Empat orang pertama menyerangnya dari kedua sisi menggunakan golok, sementara empat lainnya berlari menuju pintu rumah.
+“Setelah malam ini, apa bedanya bagimu?”
 
-Lin Cangshan menghentakkan ujung tongkat bambunya ke lantai batu.
+Lin Changfeng mencabut pedang. Hampir bersamaan dengan itu, dari belakang rumah terdengar bunyi pintu didobrak.
 
-Sebongkah batu sebesar kepala orang dewasa terangkat dari tanah. Dengan satu tendangan, ia melontarkan batu tersebut ke arah penyerang terdepan.
+Lin Cangshan menoleh.
 
-Kepala lelaki itu pecah ketika batu menghantam wajahnya. Tubuhnya terlempar menimpa dua rekannya yang berlari di belakang. Orang terakhir berhasil mencapai tangga, tetapi sebelum sempat menginjak anak tangga kedua, ujung tongkat bambu telah menembus tengkuknya dan keluar melalui mulut.
+Empat orang menerjang dari kedua sisi. Empat lainnya langsung berlari menuju pintu rumah.
+
+Lin Cangshan menghentakkan tongkatnya ke lantai. Sebongkah batu sebesar kepala manusia terangkat. Ia menendangnya ke arah tangga, tepat ke wajah orang yang paling depan.
+
+Kepala lelaki itu pecah. Tubuhnya terlempar menimpa dua orang di belakangnya. Orang keempat berhasil menginjak anak tangga pertama, tetapi sebelum kakinya mencapai anak tangga kedua, ujung tongkat Lin Cangshan sudah menembus tengkuknya hingga keluar dari mulut.
 
 Lin Cangshan mencabut tongkatnya sambil memutar tubuh.
 
-Dua bilah golok beradu di tempat kepalanya berada sesaat sebelumnya. Ia menyapu kedua kaki pemilik golok tersebut, kemudian menghantam dada mereka sebelum tubuh keduanya menyentuh tanah.
+Dua golok menyambar dari samping. Lin Cangshan merunduk hingga kedua bilah itu beradu di atas kepalanya. Sebelum kedua penyerang sempat menarik senjata, ujung tongkatnya sudah menghantam dada mereka bergantian. Tulang dada keduanya remuk. Mereka tewas sebelum tubuh mereka menyentuh tanah.
 
-Tulang dada kedua penyerang itu remuk. Mereka tewas seketika.
+Dua penyerang di sisi lain mundur ke arah pagar. Di dekat tangga, kedua orang yang tertimpa mayat tadi sudah bangkit kembali. Dari dalam rumah terdengar bunyi perabotan pecah.
 
-Dua orang lainnya segera membatalkan serangan dan mundur ke arah pagar. Kedua rekan mereka yang tertimpa mayat tadi sudah bangkit dan kembali mengangkat senjata.
+Lin Changfeng menghadang kakaknya di depan pintu. Pedangnya baru terayun separuh ketika tongkat bambu menghantam siku kanannya. Senjatanya terlepas. Pukulan berikutnya menghancurkan tempurung lutut kirinya.
 
-Dari dalam rumah terdengar suara perabotan pecah.
-
-Lin Changfeng menghadang jalan menuju pintu. Pedangnya baru terayun separuh ketika tongkat bambu kakaknya menghantam siku kanannya. Pedang itu terlepas. Pukulan berikutnya menghancurkan tempurung lutut kirinya.
-
-Sebelum Lin Changfeng sempat jatuh berlutut, kakaknya sudah menerobos kepungan. Keempat penyerang yang tersisa tewas dalam perjalanan singkat dari tangga hingga ke sudut rumah. Dua orang patah leher, dua lainnya tersungkur dengan pelipis pecah.
+Sebelum Lin Changfeng jatuh berlutut, kakaknya sudah menerobos kepungan menuju jendela kamar. Keempat orang yang masih mencoba menghalanginya tewas di sepanjang jalan dari tangga sampai ke sudut rumah. Dua patah leher, dua lagi pecah pelipisnya.
 
 ***
 
-Shen Yue mencabut jarum perak dari leher lawannya dan membiarkan tubuh lelaki itu jatuh di depan pintu kamar.
+Shen Yue mencabut jarum perak dari leher lawannya. Tubuh lelaki itu merosot di ambang kamar, membuka jalan bagi orang kedua.
 
-Di belakangnya, Lin Tian berlindung di celah antara ranjang dan dinding. Beberapa saat sebelumnya, ibunya menyuruhnya bersembunyi di sana begitu terdengar suara langkah kaki dari arah dapur.
+Di celah antara ranjang dan dinding, Lin Tian bisa melihat sepasang sepatu hitam melangkahi mayat itu. Baru satu kaki menapak lantai kamar, Shen Yue mengayunkan bangku kayu ke lututnya. Terdengar bunyi tulang patah. Lutut lelaki itu tertekuk ke arah yang salah. Ia jatuh menjerit dan goloknya terlepas.
 
-Dari tempat persembunyiannya, Lin Tian dapat melihat sebagian ruangan melalui kolong ranjang.
+Shen Yue menyambar gagangnya. Sekali tebas, tenggorokan lelaki itu terbuka. Darah menyembur ke kaki ranjang.
 
-Sepasang sepatu hitam melangkahi mayat di depan pintu. Pemiliknya baru saja memasuki kamar ketika Shen Yue mengayunkan bangku kayu ke arah lututnya.
+Dua orang di luar kamar saling pandang. Seorang mengeluarkan gulungan tali dan memberi isyarat kepada temannya untuk memutari rumah.
 
-Krak!
+Shen Yue segera menarik Lin Tian keluar dari celah di samping ranjang. Sesaat kemudian jendela di atas kepala mereka pecah dihantam dari luar. Seorang lelaki melompat masuk. Kedua kakinya belum sempat menyentuh lantai ketika sebuah tangan menjangkau tengkuknya dari belakang dan memuntir kepalanya.
 
-Lutut lelaki itu tertekuk ke arah yang salah. Ia jatuh sambil menjerit, melepaskan golok yang segera disambar Shen Yue.
-
-Dalam satu tebasan, tenggorokannya terbuka. Darah menyembur mengenai kaki ranjang.
-
-Dua orang yang tersisa di luar kamar saling berpandangan. Salah seorang di antaranya mengeluarkan gulungan tali dari pinggang dan memberi isyarat kepada rekannya untuk bergerak memutari rumah.
-
-Shen Yue segera menghampiri Lin Tian dan menariknya keluar dari tempat persembunyian, menjauhi jendela di sisi ranjang.
-
-Sesaat kemudian, daun jendela pecah dihantam dari luar.
-
-Seorang lelaki melompat masuk. Kedua kakinya belum sempat menyentuh lantai ketika sebuah tangan mencengkeram kerah belakang jubahnya dan menyeretnya kembali keluar.
-
-Terdengar bunyi tulang leher patah.
-
-Lin Cangshan muncul di balik jendela.
+Lehernya patah. Di balik tubuh yang jatuh itu muncul wajah Lin Cangshan.
 
 “Yang terakhir?”
 
-Shen Yue menunjuk pintu kamar.
+Shen Yue menunjuk pintu. Lelaki yang membawa tali sudah berlari ke arah dapur. Dari luar jendela Lin Cangshan melemparkan tongkatnya. Bambu itu melesat melintasi kamar, menembus punggung lelaki tadi dan menancapkannya pada tiang di ujung lorong.
 
-Lelaki yang membawa gulungan tali sudah berlari menuju dapur ketika Lin Cangshan melemparkan tongkat bambunya melewati jendela. Tongkat itu menembus punggung lelaki tersebut dan menancapkannya pada tiang kayu di ujung lorong.
-
-Shen Yue menjatuhkan goloknya. Sejak mengayunkan senjata tadi, tangan kanannya mulai gemetar hebat hingga jarum yang masih terselip di antara jarinya jatuh ke lantai. Rasa nyeri dari dada menjalar hingga ke pangkal leher, membuatnya kesulitan menarik napas.
-
-Lin Cangshan memperhatikan keadaan menantunya sejenak sebelum kembali ke halaman depan.
-
-Di halaman, Lin Changfeng menyeret kaki kirinya sampai ke pagar. Jarinya baru menyentuh palang terbawah ketika sebuah golok menembus betis kanannya.
-
-Lin Cangshan memungut pedang adiknya dan menghampirinya.
-
-“Siapa yang membuka gerbang untuk mereka?”
-
-“Kepala pengawal gerbang selatan! Dia yang mengatur pergantian penjagaan malam ini!”
-
-“Berapa banyak yang masuk?”
-
-“Enam ratus… mungkin tujuh ratus. Aku tidak tahu berapa banyak yang datang setelahnya.”
-
-Lin Cangshan meletakkan ujung pedang di bawah dagu adiknya.
-
-“Siapa yang memimpin mereka?”
-
-“Seorang lelaki bertopeng emas. Aku tidak pernah melihat wajahnya. Selama ini aku hanya berhubungan dengan Utusan Pertama.”
-
-Lin Changfeng perlahan menggeser tangan kirinya ke balik lengan jubah.
-
-“Aku masih bisa membantumu keluar dari lembah, Kakak. Mereka—”
-
-Sebilah belati pendek mendadak menyambar perut Lin Cangshan.
-
-Lelaki tua itu menggeser tubuhnya. Ujung belati hanya merobek bagian samping jubahnya sebelum pedang di tangannya menebas pergelangan tangan Lin Changfeng.
-
-Tangan kiri beserta belati yang digenggamnya jatuh ke tanah.
-
-Lin Changfeng belum sempat menjerit ketika pedang miliknya sendiri menembus tenggorokannya.
-
-Lin Cangshan mencabut pedang tersebut, membuangnya ke rumput dan meninggalkan jasad adiknya di samping pagar.
+Golok di tangan Shen Yue jatuh berdenting. Jarum perak ikut terlepas dari sela jari kanannya yang gemetar. Nyeri dari dada menjalar sampai ke pangkal leher. Ia kesulitan menarik napas.
 
 ***
 
-Di kamar, Lin Cangshan membantu Shen Yue membuka balutan di lengan kiri. Garis-garis ungu sudah menjalar dari siku ke bahu. Ia memeriksa nadi menantunya sekali lagi.
+Di halaman depan, Lin Changfeng menyeret kaki kirinya menuju pagar. Jari-jarinya baru menyentuh palang terbawah ketika sebilah golok melesat dari belakang dan menembus betis kanannya. Ia tersungkur.
 
-“Berapa butir Pil Pembakar Darah yang kau telan?”
+Kakaknya berjalan mendekat sambil memungut pedang yang tadi terlepas dari tangannya.
+
+“Siapa yang membuka gerbang?”
+
+“Kepala pengawal gerbang selatan! Dia yang mengatur pergantian penjagaan malam ini.”
+
+“Berapa orang yang masuk?”
+
+“Enam ratus… mungkin tujuh ratus. Aku tidak tahu berapa banyak yang datang kemudian.”
+
+Ujung pedang mengangkat dagunya.
+
+“Siapa yang memimpin mereka?”
+
+“Orang bertopeng emas. Aku tak pernah melihat wajahnya. Selama ini aku hanya berhubungan dengan Utusan Pertama.”
+
+Tangan kiri Lin Changfeng perlahan masuk ke balik lengan jubahnya.
+
+“Aku masih bisa membantumu keluar dari lembah, Kakak. Mereka—”
+
+Sebilah belati menyambar perut Lin Cangshan. Ia menggeser tubuh. Ujung belati merobek sisi jubahnya, lalu jatuh ke tanah bersama tangan kiri yang menggenggamnya.
+
+Lin Changfeng membuka mulut hendak menjerit. Pedangnya sendiri sudah menembus lehernya.
+
+Lin Cangshan mencabut pedang itu, membuangnya ke rumput dan meninggalkan jenazah adiknya di samping pagar.
+
+***
+
+Di kamar, Shen Yue sedang berusaha membuka ikatan kain di lengan kiri dengan gigi. Lin Cangshan membantunya melepas simpul. Di bawah kain tampak garis-garis keunguan yang menjalar sampai ke bahu.
+
+Kali ini, sambil memeriksa denyut nadinya, Lin Cangshan mengirim sedikit tenaga dalam melalui pergelangan tangannya.
+
+“Berapa butir Pil Pembakar Darah yang kautelan?”
 
 “Tiga.”
 
-Sebutir pil terlarang itu bisa mengembalikan kekuatan seorang pendekar untuk sesaat dengan mengorbankan beberapa tahun usianya. Shen Yue menelan tiga butir ketika sebagian besar meridian, jalur tenaga dalam di dadanya, sudah rusak. Obat yang diberikan Lin Cangshan tadi hanya memperlambat perdarahan di dalam tubuhnya.
+Shen Yue tahu benar mengapa obat itu dilarang di keluarga Lin. Seorang pendekar yang sudah kehabisan tenaga bisa bangkit dan bertarung lagi setelah menelan sebutir saja. Sebagai gantinya, orang yang sehat sekalipun bisa kehilangan beberapa tahun umurnya.
+
+Ia telah menelan tiga butir ketika sebagian besar meridian di dadanya sudah rusak.
 
 “Berapa lama lagi, Ayah?”
 
-“Dengan keadaanmu sekarang, sulit bagimu bertahan sampai fajar.”
+Lin Cangshan melepaskan tangannya.
 
-Lin Cangshan menyerahkan botol porselen yang masih berisi dua butir pil kepada menantunya.
+“Sulit bagimu bertahan sampai fajar.”
 
-“Minum kalau dadamu mulai terasa sesak lagi. Jangan mengerahkan tenaga dalam kecuali benar-benar terpaksa.”
+Di belakang mereka, di samping ranjang, tak terdengar suara apa pun.
 
-Shen Yue menyimpan botol tersebut di dalam kantong obatnya, kemudian mengambil selembar kain sutra hitam dari balik pakaiannya.
+Lin Cangshan menyerahkan botol porselen yang masih berisi dua butir obat.
 
-“Zhentian menemukan ini pada salah seorang penyerang yang berhasil ditangkap sebelum pertahanan halaman pertama ditembus.”
+“Minum kalau dadamu mulai sesak lagi. Jangan mengerahkan tenaga dalam kalau tidak terpaksa.”
 
-Di atas sutra selebar dua telapak tangan itu terlukis wajah cucunya. Di bawahnya tercantum usia, tinggi badan dan letak tanda lahir di bahu kanan. Dua baris terakhir ditulis dengan tinta merah.
+Shen Yue menyimpan botol itu di kantong obat, kemudian mengeluarkan selembar sutra hitam selebar dua telapak tangan.
+
+“Zhentian menemukannya pada salah seorang penyerang yang kami tangkap.”
+
+Lin Cangshan mendekatkan kain itu ke lilin. Wajah cucunya terlukis di sana. Di bawahnya tercantum usia, tinggi badan dan letak tanda lahir di bahu kanan. Dua baris terakhir ditulis dengan tinta merah.
 
 > Seluruh anggota keluarga Lin boleh dibunuh.
->
+
 > Lin Tian harus ditangkap hidup-hidup.
 
-Di balik kain tercatat letak kamar Lin Tian, nama orang-orang yang mendampinginya, bahkan jam belajarnya setiap pagi.
+Ia membalik kain itu. Di belakangnya ada keterangan tentang letak kamar Lin Tian, nama orang-orang yang biasa menemaninya, sampai berapa lama anak itu berada di ruang belajar setiap pagi.
 
-“Zhentian menemukan tujuh lembar lagi pada mayat di halaman pertama,” kata Shen Yue.
+“Berapa banyak yang membawa gambar ini?”
 
-Pelukisnya tak melewatkan tahi lalat di bawah mata kiri Lin Tian ataupun bekas luka tipis di ujung alis kanannya. Dua bulan lalu, Changfeng mendatangkan seorang pelukis dari ibu kota dengan alasan hendak melengkapi silsilah keluarga.
+“Di halaman saja Zhentian menemukan tujuh lembar dari orang-orang yang mati.”
 
-Hasil kerjanya masih tergantung di ruang tamu Lin Cangshan.
+Pelukisnya bahkan tak melewatkan tahi lalat kecil di bawah mata kiri Lin Tian. Dua bulan lalu Lin Changfeng mendatangkan seorang pelukis dari ibu kota. Hasil pekerjaan orang itu masih tergantung di ruang tamu, tepat di tempat Lin Cangshan biasa duduk menerima tamu.
 
-Lin Cangshan melipat kain sutra itu dan menyimpannya di balik jubah.
+Ia melipat kain sutra dan menyimpannya di balik jubah.
 
-“Zhentian ingin aku membuka makam leluhur?”
+“Zhentian menyuruhmu kemari supaya kubukakan makam leluhur?”
 
-Shen Yue mengangguk. “Dia akan menyusul begitu bisa meninggalkan aula.”
+“Dia akan menyusul setelah meninggalkan aula.”
 
-Di bawah pemakaman di utara kebun persik tersembunyi bangunan yang sudah berdiri jauh sebelum keluarga Lin menetap di lembah ini.
+Lin Cangshan membuka lemari di sudut kamar. Di bagian paling bawah tersimpan sebuah kotak panjang berisi pedang bersarung hitam. Ia menarik bilahnya beberapa jari dari sarung, memeriksanya di bawah cahaya lilin, lalu menyelipkannya di pinggang bersama sekantong obat.
 
-Lin Cangshan mengambil pedang bersarung hitam dan sekantong obat dari lemari di sudut kamar.
-
-Di dekat jendela yang telah hancur, Lin Tian sedang memperhatikan halaman. Dari tempatnya berdiri, ia dapat melihat tubuh Lin Changfeng tergeletak di samping pagar. Tangan kiri lelaki itu terpisah dari lengannya, sementara darah dari lehernya telah membentuk genangan di tanah.
-
-Lin Tian mengenali jubah biru yang dikenakannya. Tiga bulan lalu, Paman Kakek Keempat datang ke pesta ulang tahunnya dengan membawa seekor burung jalak dalam sangkar bambu. Burung itu masih dipeliharanya di dekat jendela kamar.
+Di dekat jendela, Lin Tian sedang memandangi jubah biru yang terhampar di rumput. Tiga bulan lalu pemilik jubah itu datang ke pesta ulang tahunnya membawa seekor burung jalak dalam sangkar bambu. Sangkar itu masih tergantung di dekat jendela kamarnya.
 
 “Kek, apa Paman Kakek Keempat juga menyuruh mereka membunuh Paman Chen?”
 
-Lin Cangshan menghampiri cucunya.
-
-“Kakek tidak tahu siapa yang membunuh Paman Chen. Tapi orang-orang yang menyerang rumah kita malam ini masuk dengan bantuan dia.”
+“Kakek tidak tahu siapa yang membunuh Paman Chen. Tapi orang-orang itu bisa masuk ke rumah kita karena dia.”
 
 “Kenapa?”
 
 “Dia ingin mengambil harta keluarga kita.”
 
-Lin Tian mengerutkan kening. Sepanjang ingatannya, rumah Paman Kakek Keempat jauh lebih besar daripada rumahnya. Bahkan ketika berkunjung ke sana, ia pernah tersesat karena terlalu banyak halaman yang harus dilewati untuk kembali ke ruang depan.
+Lin Tian mengerutkan kening. Rumah paman kakeknya jauh lebih besar daripada rumah mereka. Sekali waktu ia bahkan tersesat di sana karena begitu banyak halaman yang harus dilewati untuk kembali ke ruang depan.
 
-Ia hendak menanyakan sesuatu ketika kakeknya tiba-tiba menoleh ke arah pintu.
+Ia hendak bertanya lagi ketika dari luar terdengar bunyi logam menggores batu.
 
-Dari luar terdengar suara benda logam bergesekan dengan batu.
-
-Lin Cangshan segera meniup lilin di atas meja dan berjalan menuju ruang depan. Melalui celah pintu yang terbuka, ia melihat seorang lelaki bertubuh tinggi sedang menaiki tangga menuju pekarangan.
-
-Jubah biru tuanya robek di beberapa tempat. Rambut yang terlepas dari ikatan menutupi sebagian wajah, sementara ujung pedang panjang di tangan kanannya terus menggores permukaan tangga.
-
-Begitu mencapai anak tangga terakhir, lelaki itu berhenti di depan mayat Lin Changfeng. Ia membalik tubuh pamannya menggunakan ujung sepatu.
+Lin Cangshan meniup lilin. Dari celah pintu depan tampak seorang lelaki tinggi berambut kusut menaiki tangga. Ujung pedang di tangan kanannya menggores setiap anak tangga yang dilewati. Sampai di atas ia berhenti untuk membalik tubuh Lin Changfeng dengan ujung sepatu.
 
 “Zhentian!”
 
-Shen Yue mengenali suaminya dan segera keluar dari rumah. Lin Tian berlari menyusul.
+Shen Yue berlari mendahului putranya.
 
 “Ayah!”
 
-Lin Zhentian menoleh. Ia sempat mengangkat tangan kirinya sebelum kedua lututnya kehilangan kekuatan. Shen Yue berhasil menangkap tubuh suaminya sesaat sebelum wajah lelaki itu menghantam tanah.
+Lin Zhentian menoleh. Ia sempat mengangkat tangan kiri menyambut anaknya sebelum kedua lututnya tertekuk. Shen Yue menangkapnya sesaat sebelum wajahnya menghantam tanah.
 
-Lin Cangshan membantu membaringkan putranya di halaman.
+Ketika mereka membaringkannya di halaman, barulah tampak gagang pisau yang mencuat dari paha kanannya. Di atasnya, dari dada sampai perut, jubah biru tua itu terbelah bersama daging di baliknya. Sebagian tulang rusuk terlihat di sela luka.
 
-Sebilah pisau pendek masih tertancap di paha kanan Lin Zhentian. Luka sayatan memanjang dari dada hingga ke perut, cukup dalam hingga memperlihatkan sebagian tulang rusuknya.
+Lin Cangshan menggunting kain di sekitar pisau. Setelah meraba letak mata pisaunya, ia menekan beberapa titik di pangkal paha putranya dan mencabut pisau itu dalam sekali tarik. Shen Yue segera menyodorkan serbuk obat. Mereka bekerja tanpa bertukar sepatah kata sampai paha itu terbalut beberapa lapis kain bersih.
 
-Lin Cangshan menekan pangkal paha putranya sebelum mencabut pisau itu dalam satu tarikan. Ia menaburkan serbuk obat, membalut luka, lalu melihat bercak hitam di leher Zhentian.
+Saat hendak merawat luka di dada, Lin Cangshan menemukan bercak hitam di sisi leher putranya.
 
-Dengan bantuan Shen Yue ia memiringkan tubuh putranya dan merobek bagian belakang jubahnya.
+“Bantu aku membalik tubuhnya.”
 
-Bekas telapak tangan berwarna hitam terlihat jelas di antara kedua tulang belikat Lin Zhentian. Kulit di sekitarnya telah berubah keunguan. Puluhan garis hitam tipis menjalar hingga ke tengkuk dan bagian belakang kedua lengannya.
+Shen Yue memiringkan tubuh suaminya. Begitu pakaian di punggung Lin Zhentian dirobek, terlihat jelas bekas telapak tangan hitam di antara kedua tulang belikatnya. Dari kulit yang sudah ungu di sekelilingnya, garis-garis hitam menjalar ke tengkuk dan kedua lengan.
 
-Shen Yue menyingkap lengan kirinya sendiri. Garis-garis keunguan yang sebelumnya hanya mencapai bahu kini telah menjalar ke pangkal leher.
+Shen Yue menyingkap lengan bajunya sendiri. Garis ungu yang tadi masih di bahu kini sudah mencapai pangkal leher.
 
-“Kapan kau terkena pukulan ini?” tanyanya.
+“Kapan kau terkena pukulan ini?”
 
 “Ketika mempertahankan pintu aula.”
 
-Lin Zhentian mengambil botol obat yang disodorkan ayahnya dan menelan dua butir pil. Sementara ayahnya membalut luka di dada, ia menceritakan apa yang terjadi setelah kedua pamannya gugur.
+Lin Zhentian menelan dua butir pil pemberian ayahnya. Selagi Lin Cangshan membalut dadanya, ia menceritakan bagaimana pertahanan terakhir keluarga Lin runtuh setelah kedua pamannya gugur.
 
-Sesudah pukulan di punggung itu, Lin Zhentian tak sanggup berdiri. Ia masih hidup karena seorang utusan datang melaporkan bahwa Lin Tian ditemukan di selatan kebun bambu.
+Lelaki bertopeng emas berhasil menyusulnya di pintu aula. Sesudah satu pukulan di punggung, Lin Zhentian tak sanggup berdiri lagi. Beberapa pengawal yang berbalik hendak menolongnya tewas sebelum sempat menghunus senjata.
 
-Lelaki bertopeng emas langsung meninggalkan aula. Bawahannya yang tinggal diperintahkan menyita semua kitab ilmu bela diri keluarga Lin.
+Yang menyelamatkan nyawanya justru seorang utusan pihak lawan.
 
-Lin Zhentian membakar ruang kitab sebelum mereka sempat memasukinya. Sembilan pengawal membantunya menerobos pintu samping. Ia sendiri lolos lewat perkebunan murbei.
+Orang itu datang membawa kabar dari selatan kebun bambu. Begitu mendengar Lin Tian sudah ditemukan, lelaki bertopeng emas meninggalkan aula bersama sebagian besar anak buahnya. Mereka yang tinggal mendapat perintah mengangkut seluruh kitab ilmu bela diri keluarga Lin.
 
-Tak seorang pun dari kesembilan pengawal itu sampai ke kebun persik.
+Lin Zhentian lebih dahulu membakar ruang penyimpanan kitab. Di tengah kekacauan itu sembilan pengawal membawanya menerobos pintu samping aula.
 
-Lin Zhentian menoleh kepada putranya yang sejak tadi berjongkok di dekat kakinya.
+Dari sembilan orang itu, tak seorang pun sampai ke kebun persik.
+
+“Ada yang melihatmu kemari?”
+
+“Saya memutar lewat kebun murbei. Tak ada yang mengikuti saya.”
+
+Lin Tian masih berjongkok di dekat kakinya. Lin Zhentian menyentuh bahu putranya.
 
 “Tian'er, ambilkan Ayah semangkuk air.”
 
-Lin Tian segera berlari menuju rumah.
+Begitu anak itu masuk rumah, ia mencengkeram lengan ayahnya.
 
-Setelah memastikan putranya sudah masuk, Lin Zhentian meraih lengan ayahnya.
+“Ayah, kita harus membuka makam sekarang. Mereka mungkin sudah tahu ada ruang di bawahnya.”
 
-“Ayah, kita harus segera membuka makam. Mereka mungkin sudah mengetahui keberadaan ruang bawah tanah.”
-
-“Changfeng tidak pernah mengetahui tempat itu.”
+“Changfeng tidak tahu tempat itu.”
 
 “Bukan Paman Keempat.”
 
@@ -442,45 +434,59 @@ Lin Cangshan mengangkat wajah.
 
 “Dia masih hidup?”
 
-“Bahkan keadaannya terlihat jauh lebih sehat dibandingkan ketika terakhir kali meninggalkan lembah.”
+“Jauh lebih sehat daripada waktu meninggalkan lembah.”
 
-Delapan tahun silam, ketika Shen Yue baru mengandung Lin Tian, Sun Yao ikut masuk ke ruang di bawah makam bersama Lin Cangshan dan Lin Zhentian. Lin Cangshan memercayakan terjemahan kitab-kitab pengobatan yang ditemukan di sana kepada tabib yang sudah hampir empat puluh tahun merawat keluarganya itu.
+Delapan tahun silam, ketika Shen Yue baru mengetahui dirinya mengandung, hanya tiga orang yang memasuki ruang bawah tanah di makam leluhur. Dua di antaranya kini duduk di halaman ini. Orang ketiga adalah Sun Yao.
 
-Setengah tahun kemudian Sun Yao pulang ke kampung halamannya. Ketika kabar kematiannya tiba tiga tahun setelah itu, Lin Cangshan sendiri yang mengirim seratus keping emas untuk pemakaman.
+Hampir empat puluh tahun tabib itu mengabdi kepada keluarga Lin. Ia merawat Lin Zhentian sejak kecil dan membantu kelahiran sebagian besar anak keluarga utama. Ketika menemukan beberapa kitab pengobatan kuno di dalam makam, Lin Cangshan mempercayakan pekerjaan menerjemahkannya kepada Sun Yao.
 
-“Apa yang dilakukan orang tua itu di aula?”
+Setengah tahun kemudian, tabib itu minta diri pulang ke kampung halaman untuk menghabiskan sisa umurnya bersama anak cucu.
+
+“Apa yang dia lakukan di aula?”
 
 “Mengambil darah Paman Kedua dan Paman Ketiga.”
 
-Lin Zhentian melihatnya sendiri ketika para pengawal membawanya mundur dari pintu aula. Sun Yao berjongkok di antara jenazah kedua tetua, menyayat pergelangan tangan mereka, kemudian menampung darahnya ke dalam botol-botol porselen.
+Saat ditarik mundur oleh para pengawalnya, Lin Zhentian melihat Sun Yao berjongkok di antara kedua jenazah itu. Ia menyayat pergelangan tangan mereka dan menampung darahnya dalam botol-botol porselen. Beberapa lelaki bersenjata berdiri mengelilinginya, menjaga agar tak ada yang mengganggunya bekerja.
 
-Beberapa lelaki bersenjata bahkan berjaga di sekelilingnya selama ia melakukan pekerjaan tersebut.
+Dari tangga terdengar langkah kecil yang terburu-buru. Lin Tian datang membawa semangkuk air dengan kedua tangan. Meskipun ia sudah berhati-hati, sebagian airnya masih tumpah ketika ia menuruni tangga.
 
-Lin Cangshan hendak menanyakan lebih lanjut ketika Lin Tian keluar dari rumah membawa semangkuk air dengan kedua tangan. Sebagian airnya tumpah saat ia menuruni tangga.
-
-Lin Zhentian menerima mangkuk tersebut dan meminum beberapa teguk. Sisanya ia gunakan untuk membersihkan darah yang mulai mengering di sekitar matanya.
+Lin Zhentian minum beberapa teguk. Sisanya ia pakai untuk membasuh darah yang mengering di sekitar matanya.
 
 “Kita berangkat sekarang.”
 
-Lin Cangshan membantu putranya berdiri. Setelah memastikan balutan di pahanya cukup kuat, ia menyerahkan kembali pedang Lin Zhentian, kemudian memimpin mereka meninggalkan pekarangan melalui jalan setapak di belakang rumah.
+Lin Cangshan mengambil pedang putranya dari tanah. Setelah mengembalikan pedang itu, ia membantu Lin Zhentian berdiri.
 
 ***
 
-Setiap musim semi, di tengah perjalanan dua li menuju pemakaman, Lin Tian selalu berhenti di sungai untuk mencari kepiting. Malam ini ia terpeleset di batu berlumut dan jatuh berlutut sampai kulitnya terkelupas. Ia langsung bangkit. Ibunya sedang memapah Ayah dan Kakek sudah jauh di depan.
+Dua li jalan menuju pemakaman keluarga biasanya menjadi bagian yang paling disukai Lin Tian setiap kali mereka berziarah di musim semi. Di ujung kebun persik ada sungai kecil. Kalau ia membalik batu-batu di bagian yang dangkal, hampir selalu ada kepiting bersembunyi di bawahnya.
 
-Di kaki tangga batu, Lin Cangshan memberi isyarat agar mereka menunggu. Kedua lentera di rumah penjaga masih menyala. Tak seorang pun keluar menyambutnya.
+Malam itu, sewaktu menyeberang, sepatunya tergelincir di atas batu berlumut. Lututnya menghantam dasar sungai sampai kulitnya terkelupas. Ia buru-buru bangkit dan berlari mengejar kedua orang tuanya.
 
-Keempat penjaga tewas di meja makan. Wajah salah seorang terbenam dalam mangkuk sup. Ketika Lin Cangshan membalik tangannya, kuku-kukunya sudah hitam.
+Shen Yue yang memapah suaminya baru melihat putranya berjalan pincang ketika mereka sampai di kaki gunung. Ia hendak memeriksa lutut anak itu, tetapi Lin Cangshan yang berjalan di depan mengangkat tangan menyuruh mereka berhenti.
 
-Ia mengenali lukisan dua bangau pada kendi putih di tengah meja. Arak bunga pir dari Qinghe. Setiap musim gugur seorang saudagar mengirimkan dua puluh kendi seperti itu kepada Changfeng.
+Di ujung tangga batu, sepasang patung naga mengapit gerbang pemakaman. Di samping gerbang berdiri rumah penjaga makam. Kedua lentera di depannya masih menyala, pintunya terbuka lebar, namun tak seorang pun keluar menyambut mereka.
 
-Lin Cangshan memanggil keluarganya. Mereka mendaki di antara deretan nisan sampai ke makam leluhur pertama di kaki tebing. Hanya sebongkah batu hitam polos setinggi dada yang menandai makam itu.
+Lin Cangshan naik seorang diri. Dengan ujung sarung pedang ia mendorong daun pintu sampai merapat ke dinding.
 
-Lin Zhentian melepaskan tangannya dari bahu Shen Yue dan duduk bersandar pada dinding tebing.
+Empat lelaki berjubah abu-abu masih duduk mengelilingi meja makan. Wajah salah satunya terbenam dalam mangkuk sup. Yang lain bersandar ke dinding dengan mulut ternganga, sisa makanan terselip di sela giginya.
+
+Keempatnya sudah mati.
+
+Lin Cangshan membalik tangan salah seorang penjaga. Kukunya menghitam. Ketika ia membuka mulut lelaki itu, bagian bawah lidahnya pun sudah hitam.
+
+Di tengah meja ada kendi porselen putih bergambar sepasang bangau. Setiap musim gugur, seorang saudagar dari Kota Qinghe mengirim dua puluh kendi arak bunga pir seperti itu sebagai hadiah ulang tahun Lin Changfeng. Beberapa kali Lin Cangshan ikut mencicipinya di rumah adiknya.
+
+Ia meletakkan kembali kendi itu dan memanggil keluarganya naik.
+
+Mereka melewati puluhan makam batu yang berjajar mengikuti lereng. Makin tinggi mereka mendaki, makin tebal lumut yang menyelimuti batu nisan. Di bawah tebing yang menjulang hampir tegak lurus, mereka berhenti di depan makam leluhur pertama keluarga Lin.
+
+Di sana tak ada nama yang bisa dibaca. Hanya sebongkah batu hitam polos setinggi dada orang dewasa.
+
+Lin Zhentian melepaskan pegangannya pada bahu istrinya dan duduk bersandar ke tebing.
 
 “Tian'er, kemari.”
 
-Lin Tian menghampiri ayahnya.
+Lin Tian menghampirinya.
 
 “Mulai sekarang, kalau ada orang yang menanyakan dari mana asalmu, jangan pernah menyebut Lembah Naga Tidur.”
 
@@ -488,595 +494,503 @@ Lin Tian menghampiri ayahnya.
 
 “Terutama kalau mereka bertanya tentang Ayah.”
 
-Lin Zhentian kemudian menyuruhnya mengikuti sang ibu.
+Ia menyuruh putranya mengikuti Shen Yue. Di depan makam, Lin Cangshan sudah membersihkan lumut di kaki batu hitam. Ia memasukkan kepala cincin emasnya ke sebuah lekukan kecil yang tersembunyi di balik lumut, lalu mengalirkan tenaga dalam melalui telunjuknya.
 
-Di depan makam, Lin Cangshan telah membersihkan lapisan lumut yang menutupi bagian bawah batu hitam. Di baliknya terdapat sebuah lekukan kecil berbentuk lingkaran.
+Seutas garis keemasan muncul di bawah jarinya. Garis itu menjalar ke atas, bercabang dan melingkar-lingkar di permukaan batu. Ketika ujung terakhirnya bertemu, tampak seekor naga emas melilit batu hitam itu dari atas sampai bawah.
 
-Ia memasukkan kepala cincin emas di jari telunjuknya ke dalam lekukan tersebut, kemudian mengalirkan tenaga dalam melalui jarinya.
+Tanah di bawah kaki mereka bergemuruh. Sedikit demi sedikit naga itu tenggelam bersama batu yang dililitnya. Akar pohon di tebing meregang, lalu putus ketika dinding batu di belakang makam terbelah dua.
 
-Garis-garis keemasan perlahan muncul di permukaan batu. Berawal dari tempat cincin itu menempel, garis-garis tersebut menyebar ke segala arah hingga membentuk ukiran seekor naga yang melingkari seluruh permukaan batu hitam.
+Udara dingin berbau tanah basah berembus dari dalam gunung. Di antara bebatuan yang masih berjatuhan, terbentang tangga yang ujungnya hilang dalam kegelapan.
 
-Dari dalam tanah terdengar suara gemuruh.
-
-Batu hitam itu perlahan tenggelam. Bersamaan dengan itu, dinding tebing di belakang makam terbelah tepat di bagian tengah. Kedua sisinya bergeser ke arah berlawanan, menjatuhkan bebatuan dan akar pepohonan yang selama ini tumbuh di celah-celahnya.
-
-Di balik dinding tersebut terbentang sebuah tangga batu yang menurun jauh ke dalam gunung. Udara dingin berembus dari mulut tangga, membawa bau tanah basah.
-
-Lin Cangshan melepaskan cincin emas dari jarinya dan menyerahkannya kepada Shen Yue.
+Lin Cangshan melepaskan cincin emasnya dan menyerahkannya kepada Shen Yue.
 
 “Bawa cincin ini. Setelah sampai di bawah, gunakan untuk menutup pintu dari dalam.”
 
-Shen Yue menerima cincin tersebut, kemudian menggandeng putranya menuruni tangga.
+Shen Yue menggandeng putranya menuruni tangga. Belasan anak tangga kemudian, cahaya bulan di belakang mereka sudah tak cukup untuk menerangi pijakan berikutnya.
 
-Belasan langkah di bawah tanah, cahaya bulan tak lagi mencapai anak tangga. Shen Yue menitipkan cincin di telapak tangan kiri Lin Tian agar bisa menyalakan lilin.
+“Pegang ini sebentar, Tian'er.”
 
-Di bawah nyala api, Lin Tian melihat seekor naga mungil terukir pada kepala cincin. Ia mendekatkan tangan untuk melihat kumisnya yang sehalus benang.
+Ia menaruh cincin di telapak kiri putranya, lalu mengeluarkan pemantik dan sebatang lilin pendek dari kantong obat.
 
-Tiba-tiba, kepala naga itu bergerak.
+Begitu lilin menyala, Lin Tian mendekatkan tangannya ke cahaya. Naga yang tadi begitu besar di permukaan batu kini melingkar di tengah telapak tangannya. Begitu halus ukirannya hingga setiap sisik dan kedua kumis panjang di samping mulutnya terlihat jelas.
 
-Lin Tian mendekatkan wajahnya. Ia mengira nyala lilin yang bergoyang telah membuatnya salah melihat. Namun, sesaat kemudian, tubuh naga yang semula melingkari permukaan cincin perlahan terlepas dari ukirannya.
+Tiba-tiba kepala naga itu terangkat.
 
-Cincin itu mulai terasa panas. Lin Tian secara spontan mengibaskan tangannya.
+Lin Tian mendekatkan wajah, mengira nyala lilin yang bergoyang membuatnya salah lihat. Namun di depan matanya, satu demi satu cakar kecil itu melepaskan diri dari permukaan cincin.
 
-Benda tersebut tidak terjatuh.
+Panas menyengat telapak tangannya. Ia mengibaskan tangan sekuat tenaga. Cincin itu tak juga jatuh.
 
 “Ibu!”
 
-Shen Yue menoleh dan mendapati cahaya keemasan memancar dari telapak tangan putranya.
+Shen Yue menangkap pergelangan tangan putranya. Cahaya keemasan memancar di sela jari anak itu. Ia hendak mencungkil cincin itu keluar, tetapi kukunya hanya menggaruk kulit. Separuh cincin sudah terbenam dalam daging.
 
-Ia segera meraih pergelangan tangan Lin Tian. Ketika hendak mengambil cincin tersebut, ujung jarinya justru membentur kulit telapak tangan anak itu.
+Dalam beberapa tarikan napas, bagian terakhirnya ikut lenyap. Rasa panas itu mereda. Tak ada setetes darah pun di tangan Lin Tian.
 
-Separuh bagian cincin telah tenggelam ke dalam daging.
+Di tempat cincin tadi tergeletak, seekor naga kecil menggeliat setiap kali ia menekuk jari.
 
-Saat panasnya mereda, cincin itu sudah lenyap. Kulit telapak tangannya utuh. Di bawahnya, seekor naga emas membuka mata.
+Shen Yue menaruh lilin di tangga. Ia memeriksa punggung tangan putranya, meraba pergelangan hingga siku, mencari benjolan sekecil apa pun.
 
-Lin Tian menekuk jari. Tubuh naga itu ikut menggeliat.
+“Masih sakit?”
 
-Shen Yue meraba tangan putranya sampai ke siku. Tak ada benjolan di bawah kulitnya. Ia mengangkat lilin dan menengadah ke mulut lorong.
+Lin Tian menggeleng.
+
+Dari tempat mereka berdiri masih tampak sepotong langit malam di ujung tangga. Shen Yue meraih lilinnya kembali dan berseru ke atas.
 
 “Ayah! Cincinnya hilang!”
 
-Suara Shen Yue menggema di sepanjang tangga. Beberapa saat kemudian, Lin Cangshan muncul di mulut lorong.
+Gema suaranya belum lenyap ketika Lin Cangshan muncul di mulut lorong.
 
 “Apa maksudmu hilang?”
 
-“Cincinnya masuk ke tangan Tian'er. Sekarang ada gambar naga di telapak tangannya!”
+“Masuk ke tangan Tian'er! Sekarang ada gambar naga di telapak tangannya!”
 
-Lin Cangshan menuruni beberapa anak tangga. Dari kejauhan, ia dapat melihat cahaya keemasan di antara jari-jari cucunya.
-
-Ia baru hendak mendekat ketika terdengar suara Lin Zhentian dari luar.
+Lin Cangshan turun beberapa langkah. Cahaya keemasan di antara jari cucunya sudah terlihat dari tempatnya berdiri. Ia hendak mendekat ketika putranya berteriak dari luar.
 
 “Ayah, mereka datang!”
 
-Lin Cangshan segera menghentikan langkahnya.
+Lin Cangshan berhenti.
 
 “Terus turun! Jangan menunggu kami!”
 
 ***
 
-Di selatan kebun bambu, lelaki bertopeng emas hanya menemukan reruntuhan lorong dan utusan kepercayaannya yang terluka. Pencarian di barat pun gagal. Dari semua regu yang dikirim ke rumah para tetua, hanya regu pengiring Changfeng yang belum melapor.
+Di selatan kebun bambu, lelaki bertopeng emas hanya menemukan lorong yang runtuh dan utusan kepercayaannya yang terluka. Pencarian di permukiman barat tak membuahkan hasil. Dari semua rombongan yang dikirim ke rumah para tetua, tinggal dua belas orang yang belum memberi kabar.
 
-Ia menemukan mereka di kebun persik. Dua belas mayat tergeletak bersama Changfeng. Darahnya belum kering.
+Mereka pergi bersama Lin Changfeng ke kebun persik.
 
-Di belakang rumah, jejak sepatu kecil terselip di antara bekas pijakan orang dewasa. Bercak darah menuntunnya ke pemakaman. Ia mendahului anak buahnya mendaki lereng.
+Ketika lelaki bertopeng emas tiba di sana, kedua belas anak buahnya sudah tewas bersama Lin Changfeng. Darah di halaman belum kering. Di belakang rumah, di antara bekas pijakan orang dewasa, tercetak jejak sepatu seorang anak. Tak jauh dari sana ada bercak darah di jalan setapak menuju pemakaman.
 
-Dari atas lereng, Lin Zhentian melihat puluhan obor bergerak mendekati pemakaman.
+Ia meninggalkan sebagian besar pengikutnya dan menyusuri jalan itu lebih dahulu.
 
-Orang-orang yang membawa obor masih berada di seberang sungai kecil ketika sosok pertama melompati gerbang batu. Dalam dua lompatan berikutnya, lelaki itu telah melewati separuh tangga menuju makam leluhur pertama.
+***
 
-Rambut panjangnya yang seputih salju tergerai melewati bahu. Di bawah cahaya bulan, topeng emas yang menutupi wajahnya tampak berkilauan.
+Dari atas lereng, puluhan obor masih tampak di seberang sungai ketika seorang lelaki melompati gerbang pemakaman. Dua lompatan kemudian ia sudah melewati separuh tangga. Rambut panjang seputih salju tergerai di balik bahunya. Cahaya bulan berkilau di permukaan topeng emasnya.
 
-Lin Zhentian mencabut pedang dan memaksakan diri berdiri.
-
-Sebelum sempat meninggalkan mulut lorong, ayahnya telah mendahuluinya.
+Lin Zhentian mencabut pedang dan memaksa diri berdiri. Sebelum ia sempat meninggalkan mulut lorong, ayahnya sudah mendahuluinya.
 
 “Jaga tangga di belakangmu!”
 
-Lin Cangshan melesat menuruni lereng sambil mencabut pedang dari sarungnya. Ketika jarak di antara kedua lelaki itu tersisa sekitar sepuluh langkah, ia mengayunkan pedang mendatar.
+Lin Cangshan menghunus pedang sambil meluncur menuruni lereng. Jarak mereka masih sepuluh langkah ketika ia menebas mendatar. Udara bergetar. Lelaki bertopeng emas menginjak sebuah nisan dan melompat tinggi.
 
-Udara di sepanjang lintasan pedangnya bergetar.
+Di bawahnya, lima batu nisan terpenggal sama rata. Tebasan itu terus melaju menuruni lereng dan menghantam dua orang yang baru melewati gerbang.
 
-Lelaki bertopeng emas segera menjejakkan kaki pada sebuah batu nisan dan melompat tinggi.
+Lelaki bertopeng emas melesat melewati kepala Lin Cangshan, langsung menuju pintu makam. Lin Cangshan berputar dan menyusulnya dengan satu tusukan ke atas. Lawannya menarik kepala. Ujung pedang menggores topeng dari pipi kiri hingga dagu.
 
-Di bawahnya, lima batu nisan terpotong pada ketinggian yang sama. Tebasan tenaga dalam tersebut terus melaju menuruni lereng hingga menghantam dua orang berpakaian hitam yang baru saja melewati gerbang.
-
-Tubuh keduanya terbelah di bagian pinggang.
-
-Lelaki bertopeng emas berputar di udara, kemudian melesat melewati kepala Lin Cangshan menuju pintu makam.
-
-Ujung sepatunya baru menyentuh tanah ketika sebilah pedang menyambar lehernya dari samping.
-
-Ia menarik kepala ke belakang. Ujung pedang menggores permukaan topeng emasnya, meninggalkan guratan panjang dari pipi kiri hingga ke dagu.
-
-Lin Cangshan telah kembali berdiri di antara dirinya dan pintu masuk makam.
-
-“Pedang Pembelah Gunung.”
-
-Lelaki bertopeng emas menyentuh bekas goresan pada topengnya.
+Saat mendarat, lelaki itu meraba goresan di wajahnya.
 
 “Lin Cangshan, rupanya kau masih hidup.”
 
-Lin Cangshan tidak menjawab. Ia mengangkat pedangnya dan kembali menyerang.
+Pedang Lin Cangshan kembali menyambar. Kali ini telapak kanan lawannya menghantam sisi datar pedang, membelokkan tebasan sampai sebuah makam di samping mereka hancur. Tangan kirinya menyusul ke dada Lin Cangshan.
 
-Kali ini lelaki bertopeng emas tidak menghindar. Telapak tangan kanannya menghantam sisi datar pedang, membelokkan arah tebasan hingga menghancurkan sebuah makam di sebelahnya. Tangan kirinya menyusul dengan sebuah pukulan ke dada Lin Cangshan.
+Lin Cangshan memutar tubuh, membiarkan pukulan lewat di samping bahunya sambil menghantam siku lawan dengan gagang pedang. Keduanya mundur beberapa langkah. Di antara mereka tangga batu sudah hancur, debunya membubung menutupi lereng.
 
-Lin Cangshan memutar tubuh dan membiarkan pukulan itu melintas di samping bahunya. Bersamaan dengan gerakan tersebut, gagang pedangnya menghantam siku lawan.
-
-Keduanya mundur beberapa langkah. Lapisan batu yang menutupi tangga di antara mereka telah hancur. Debu beterbangan menutupi sebagian lereng.
-
-Ketika belasan anak buahnya tiba di pemakaman, lelaki bertopeng emas segera memberikan perintah.
+Belasan orang muncul dari balik debu.
 
 “Utusan Pertama, lewat tebing sebelah timur! Bawa anak itu keluar!”
 
-Seorang lelaki bertopeng perak memisahkan diri dari rombongan. Dua bawahannya menyusul.
+Seorang lelaki bertopeng perak memisahkan diri dari rombongan. Dua orang menyusul di belakangnya.
 
-Lin Cangshan melihat mereka berlari menuju dinding tebing dan segera mengayunkan pedang. Namun, sebelum tebasannya mencapai sasaran, lelaki bertopeng emas telah menerjang masuk ke dalam jangkauan pedangnya.
+Lin Cangshan mengayunkan pedang ke arah mereka. Dua telapak tangan sudah lebih dahulu menerobos masuk ke dalam jangkauan pedangnya, satu ke dada, satu lagi ke perut. Ia terpaksa menarik pedangnya untuk menahan serangan lelaki bertopeng emas.
 
-Dua telapak tangan menghantam ke arah dada dan perutnya secara bersamaan. Lin Cangshan terpaksa menarik kembali pedangnya.
+Di sebelah timur, lelaki bertopeng perak menjejak celah-celah batu pada dinding tebing. Dalam beberapa langkah ia sudah berada di atas tonjolan batu terakhir. Begitu melompat turun di depan makam, sebilah pedang menyambutnya.
 
-Di sebelah timur pemakaman, lelaki bertopeng perak menjejakkan kaki pada celah-celah batu di dinding tebing. Setiap pijakan membawanya beberapa depa lebih tinggi, hingga akhirnya ia melompati sebuah tonjolan batu dan mendarat di depan makam leluhur pertama.
+Ia memiringkan tubuh. Ujung pedang merobek jubah hitamnya. Belum sempat ia memperbaiki pijakan, Lin Zhentian sudah menusuk tiga kali berturut-turut ke tenggorokan, jantung dan perut.
 
-Sebilah pedang langsung menyambutnya.
+Dua tusukan pertama berhasil ditangkis. Pada tusukan ketiga, lelaki bertopeng perak menangkap pergelangan tangan Lin Zhentian dan menyentakkannya ke depan. Lututnya menghantam luka di paha kanan Lin Zhentian sampai darah kembali merembes dari balik perban.
 
-Ia memiringkan tubuh. Ujung pedang merobek bagian depan jubahnya yang sudah rusak akibat pertempuran sebelumnya.
+Lin Zhentian terhuyung. Ia membuka genggaman tangan kanannya. Sebelum pedang itu jatuh, tangan kirinya menangkap gagang dan menyayat lengan lawan hingga cengkeraman di pergelangannya terlepas.
 
-Lin Zhentian tidak memberinya kesempatan memperbaiki pijakan. Tiga tusukan berikutnya menyusul hampir bersamaan, masing-masing mengarah ke tenggorokan, jantung, dan perut.
+Di balik jubah hitam yang robek tampak memar lebar di dada. Setiap kali tangan kiri lelaki itu terangkat, napasnya memberat.
 
-Lelaki bertopeng perak menangkis dua tusukan pertama sebelum menangkap pergelangan tangan Lin Zhentian pada tusukan ketiga. Dengan satu sentakan, ia menarik tubuh lawannya ke depan dan menghantam luka di paha kanannya menggunakan lutut.
+Lin Zhentian segera menusuk ke tengah memar itu. Lawannya menyilangkan kedua lengan di depan dada. Tepat sebelum ujung pedang menyentuhnya, Lin Zhentian membalik pergelangan tangan.
 
-Darah kembali merembes melalui perban.
+Gagang pedang menghantam sisi kiri topeng perak.
 
-Lin Zhentian kehilangan keseimbangan. Ia segera melepaskan pedangnya, menangkap gagangnya dengan tangan kiri, kemudian menyayat lengan lelaki bertopeng perak.
-
-Cengkeraman pada pergelangan tangannya terlepas.
-
-Dari balik jubah lawannya yang terkoyak, Lin Zhentian melihat memar lebar di bagian dada. Setiap kali lelaki itu mengangkat tangan kirinya, napasnya terdengar berat.
-
-Lin Zhentian segera mengarahkan serangan berikutnya ke bagian tubuh tersebut. Lelaki bertopeng perak mengangkat kedua lengan untuk melindungi dada.
-
-Namun, sesaat sebelum ujung pedang mengenainya, Lin Zhentian membalik pergelangan tangan dan menghantamkan gagang pedang ke sisi kiri topeng lawannya.
-
-Prak!
-
-Topeng perak yang sebelumnya telah retak itu pecah. Beberapa keping logam jatuh berserakan di antara kaki mereka.
-
-Lelaki tersebut melompat mundur sambil menutupi wajahnya. Sebilah pedang kembali menyambar, memaksanya mengangkat tangan untuk menangkis.
-
-Untuk sesaat, seluruh wajahnya terlihat jelas di bawah cahaya bulan.
-
-Sebuah bekas luka panjang membentang dari sudut mata kanan hingga ke dagu. Rambut di kedua pelipisnya telah memutih, dan wajahnya jauh lebih kurus dibandingkan terakhir kali Lin Zhentian melihatnya.
-
-Namun, ia masih mengenali lelaki itu.
+Topeng yang sudah retak itu pecah. Beberapa keping jatuh di antara kaki mereka. Di baliknya tampak bekas luka panjang dari sudut mata kanan sampai ke dagu. Rambut di kedua pelipis lelaki itu telah memutih. Pipinya jauh lebih cekung daripada terakhir kali mereka bertemu.
 
 “Wuhen?”
 
-Dua puluh tahun lalu, Lin Zhentian menyaksikan adik seperguruannya jatuh ke jurang di Gunung Salju. Tiga bulan ia memimpin pencarian di dasar jurang itu.
+Lelaki itu melepaskan sisa topeng yang menggantung di telinganya.
 
-Kini Zhao Wuhen berdiri di hadapannya dengan seragam orang-orang yang membantai keluarga Lin. Ia melirik pintu makam di belakang Zhentian, lalu pedang di tangan kiri kakak seperguruannya.
+Sebuah nisan terlempar dari lereng dan menghantam dinding tebing beberapa langkah dari mereka. Lin Zhentian tak menoleh sedikit pun.
 
-“Kau masih punya kebiasaan buruk yang sama.”
+Dua puluh tahun lalu ia menyaksikan lelaki ini jatuh ke jurang di Gunung Salju. Tiga bulan lamanya ia memimpin puluhan orang menyusuri dasar jurang, mencari jasad adik seperguruannya.
 
-Lin Zhentian baru menyadari kesalahannya ketika dua jari Zhao Wuhen telah menghantam luka terbuka di dadanya.
+Zhao Wuhen melirik pintu makam yang terbuka di belakang Lin Zhentian. Pandangannya turun ke pedang di tangan kiri kakak seperguruannya.
+
+Dua jari menghantam luka terbuka di dada Lin Zhentian.
 
 “Kau selalu menurunkan ujung pedang saat terkejut.”
 
-Darah menyembur dari mulut Lin Zhentian. Tubuhnya terhuyung hingga punggungnya membentur dinding tebing. Pedang yang sejak tadi digenggamnya terlepas dan jatuh di antara kedua kakinya.
-
-Dua pendekar yang menyusul Zhao Wuhen melalui sisi timur tebing berhasil melewati penjagaannya.
+Darah menyembur dari mulut Lin Zhentian. Punggungnya membentur tebing. Pedangnya jatuh di antara kedua kaki dan dua orang yang menyusul Zhao Wuhen dari timur berhasil menerobos masuk.
 
 “Kejar perempuan itu! Jangan lukai anaknya!”
 
-Kedua orang tersebut segera menuruni tangga.
+Zhao Wuhen hendak turun menyusul mereka ketika tangan kanannya tersentak ke belakang. Lin Zhentian mengunci pergelangan tangan itu di bawah ketiak.
 
-Zhao Wuhen hendak mengikuti mereka ketika tangan kanannya mendadak ditarik ke belakang. Lin Zhentian telah mencengkeram pergelangan tangannya dan menguncinya di bawah ketiak.
+Siku kiri Zhao Wuhen menghantam wajahnya. Hidung Lin Zhentian patah. Hantaman kedua merontokkan dua giginya. Kedua tangannya justru semakin erat memeluk lengan Zhao Wuhen.
 
-Zhao Wuhen memutar tubuh, menghantamkan siku kiri ke wajah kakak seperguruannya.
+Dari arah pemakaman terdengar siulan tajam.
 
-Hidung Lin Zhentian patah. Pukulan kedua merontokkan dua giginya. Meskipun demikian, kedua tangannya masih mencengkeram erat lengan Zhao Wuhen.
+Zhao Wuhen memiringkan kepala. Sebilah pedang melesat melewati pipinya, menembus lengan kiri bagian atas dan menancap di tebing di belakangnya.
 
-Dari arah pemakaman terdengar suara siulan tajam.
-
-Zhao Wuhen segera memiringkan kepala. Sebilah pedang melesat melewati pipinya, menembus lengan kiri bagian atas, lalu menancap pada dinding tebing di belakangnya.
-
-Pedang Lin Cangshan.
+Ia mengenal lilitan kulit cokelat tua pada gagang pedang itu.
 
 “Guru!”
 
-Panggilan itu terlontar dari mulut Zhao Wuhen ketika melihat lelaki tua tersebut melesat ke arahnya.
+Lin Cangshan yang melesat ke arahnya sempat melihat wajah muridnya. Sesaat kemudian sebuah telapak tangan menghantam punggungnya dari belakang. Tubuhnya terlempar menuruni lereng, menghancurkan dua nisan sebelum jatuh berguling di antara makam.
 
-Lin Cangshan sempat melihat wajah muridnya sebelum sebuah telapak tangan menghantam punggungnya dari belakang. Tubuhnya terlempar menuruni lereng. Ia menghantam dua batu nisan sebelum akhirnya jatuh berguling di antara makam.
+Lelaki bertopeng emas menyusul. Kakinya menghentak ke kepala Lin Cangshan, meleset sejengkal saat orang tua itu berguling ke samping. Tanah tempat kepalanya tadi terbaring amblas sebesar tempayan.
 
-Lelaki bertopeng emas menyusulnya. Tanpa memberikan kesempatan kepada Lin Cangshan untuk bangkit, ia mengangkat kaki dan menghentakkannya ke arah kepala lelaki tua itu.
+Bertumpu pada kedua tangan, Lin Cangshan mengayunkan kaki ke lutut lawan. Lelaki itu melompat mundur menghindar, tetapi tendangan berikutnya menyusul dari bawah dan menghantam dagunya hingga topeng emasnya terangkat sedikit.
 
-Lin Cangshan berguling ke samping. Tanah tempat kepalanya berada sekejap sebelumnya amblas, meninggalkan lubang sebesar tempayan.
+Lin Cangshan menyambar golok dari tangan seorang penyerang yang tewas dan menebas leher lawannya.
 
-Dengan bertumpu pada kedua tangan, Lin Cangshan mengayunkan kakinya ke arah lutut lawan. Lelaki bertopeng emas melompat menghindar, tetapi tendangan berikutnya menyusul dari bawah dan menghantam dagunya.
-
-Topeng emas itu terangkat sedikit.
-
-Lin Cangshan segera bangkit. Ia menyambar sebilah golok dari tangan seorang penyerang yang sudah tewas dan mengayunkannya ke leher lawannya.
-
-Golok tersebut patah dalam sekali benturan.
+Dalam sekali benturan, golok itu patah.
 
 ***
 
-Jauh di bawah kaki mereka, Shen Yue menggendong Lin Tian menuruni tangga. Sejak tikungan pertama, batu-batu biru yang berpendar di dinding cukup terang hingga ia bisa memadamkan lilin dan menyimpannya kembali.
+Jauh di bawah pemakaman, butiran batu jatuh ke rambut Lin Tian. Ia menengadah dari bahu ibunya. Setiap kali terdengar dentuman dari atas, debu mengepul di sepanjang tangga, menutupi cahaya kebiruan yang memancar dari batu-batu kecil di kedua dinding.
 
-Setiap benturan di atas menjatuhkan debu ke wajah Lin Tian. Ia terus menoleh dari balik bahu ibunya. Belum ada yang menyusul.
+Sejak melewati tikungan pertama, Shen Yue sudah memadamkan lilin dan menyimpannya kembali. Lin Tian bisa melihat cukup jauh ke belakang untuk mengenali siapa pun yang turun menyusul mereka. Namun sampai lehernya pegal karena terus menoleh, tak seorang pun muncul.
 
-“Ibu, turunkan aku. Aku bisa berjalan sendiri.”
+“Ibu, turunkan aku. Aku bisa jalan sendiri.”
 
-Kali ini Shen Yue menurut.
+Kali ini Shen Yue menurut. Begitu kaki putranya menapak tangga, ia bersandar ke dinding sambil menekan dada. Napasnya pendek-pendek. Bibirnya mulai membiru.
 
-Shen Yue menurunkannya dan bersandar ke dinding sambil menekan dada. Bibirnya membiru. Dengan susah payah ia membuka botol porselen pemberian Lin Cangshan dan menelan dua pil terakhir.
+“Ibu masih punya obat?”
 
-Begitu nyerinya mereda, ia menggandeng tangan kanan Lin Tian menuruni tangga yang licin oleh rembesan air.
+Shen Yue mengangguk. Ia menuangkan isi botol porselen pemberian Lin Cangshan ke telapak tangan. Dua butir terakhir itu ditelannya sekaligus.
 
-Di ujung tangga, mereka menemukan sebuah tiang batu setinggi pinggang orang dewasa. Permukaan atasnya berbentuk persegi. Di bagian tengah terdapat sebuah lekukan kecil yang dikelilingi ukiran menyerupai sisik naga.
+Setelah nyeri di dadanya mereda, ia menggandeng tangan kanan putranya. Mereka turun perlahan. Di bagian bawah tangga, rembesan air dari dinding membuat permukaan batu licin.
 
-Shen Yue mengenali bentuk lekukan itu. Sama persis dengan yang digunakan Lin Cangshan untuk membuka makam.
+Sebuah tiang setinggi pinggang Shen Yue menunggu di ujung tangga. Di tengah permukaannya yang persegi ada lekukan bulat dikelilingi ukiran sisik. Ukurannya persis sebesar kepala cincin yang tadi dipakai Lin Cangshan untuk membuka makam.
 
-Ia segera berjongkok dan memeriksa telapak tangan kiri putranya. Gambar naga tersebut masih berada di sana, meskipun cahaya keemasannya telah jauh meredup.
+Shen Yue berjongkok dan membuka telapak kiri Lin Tian. Naga itu masih di sana, meski cahaya emasnya sudah jauh meredup.
 
-Dari atas terdengar suara langkah kaki. Seseorang sedang menuruni tangga dengan cepat.
+Dari atas terdengar langkah kaki berlari menuruni tangga.
 
 “Ayah?”
 
-Lin Tian hendak berbalik ketika ibunya menariknya mendekati tiang batu.
+Lin Tian hendak berbalik. Shen Yue menariknya ke dekat tiang.
 
 “Tian'er, letakkan tangan kirimu di sini.”
 
-Lin Tian menempelkan telapak tangannya pada permukaan tiang. Tidak terjadi apa-apa.
+Ia menempelkan telapak tangan. Tak terjadi apa-apa. Shen Yue menggesernya sedikit hingga tubuh naga yang melingkar tepat menutupi lekukan.
 
-Shen Yue menggeser tangan putranya hingga bagian tengah gambar naga tepat berada di atas lekukan.
+Cahaya keemasan merambat keluar dari sela jari Lin Tian, memenuhi alur ukiran di sekeliling tangannya. Jauh di atas terdengar gemuruh yang sama seperti saat tebing terbelah.
 
-Cahaya keemasan merambat dari bawah telapak tangan Lin Tian, memenuhi alur-alur ukiran di seluruh permukaan tiang. Hampir bersamaan dengan itu, terdengar gemuruh dari arah pintu masuk.
+Langkah kaki itu masih terdengar. Semakin dekat.
 
-Langkah kaki di dalam lorong masih terdengar. Semakin dekat.
-
-Shen Yue meraih tangan putranya dan berlari meninggalkan tiang batu.
+Shen Yue menarik tangan putranya dan berlari meninggalkan tiang.
 
 ***
 
-Di mulut makam, Zhao Wuhen mengangkat kepala ketika merasakan dinding di sampingnya bergeser.
+Di mulut makam, kedua sisi tebing mulai merapat.
 
-Pedang yang menembus lengan kirinya masih tertancap pada batu. Sementara Lin Zhentian, yang kini berlutut di tanah, belum juga melepaskan tangan kanannya.
+Pedang Lin Cangshan masih memaku lengan kiri Zhao Wuhen ke dinding. Di kakinya, Lin Zhentian sudah jatuh berlutut, tetapi tangan kanan Zhao Wuhen masih terkunci di bawah ketiaknya.
 
-Zhao Wuhen mengangkat lutut dan menghantam wajah Lin Zhentian. Kali ini cengkeraman pada lengannya terlepas.
+Zhao Wuhen menghantam wajah Lin Zhentian dengan lutut. Begitu lengannya bebas, ia mencabut pedang dari tebing. Darah mengucur dari kedua sisi lengan kirinya. Ia melangkah ke celah yang kian sempit, lalu tersandung bilah pedang yang melintang di depan lututnya.
 
-Ia segera mencabut pedang yang menancap di lengannya. Darah segar mengucur dari kedua sisi luka.
-
-Ketika hendak memasuki lorong, sebilah pedang melintang di depan lututnya.
-
-Lin Zhentian telah mengambil kembali senjatanya.
+Lin Zhentian sudah memungut senjatanya kembali.
 
 “Kau benar-benar ingin mati?”
 
-Zhao Wuhen menghantam sisi pedang tersebut dengan gagang pedang gurunya. Bilahnya terlepas dari genggaman Lin Zhentian dan terpental ke tengah pemakaman.
+Zhao Wuhen menghantam sisi bilah itu dengan gagang pedang gurunya. Senjata Lin Zhentian terpental jauh ke tengah pemakaman.
 
-Namun, waktu yang terbuang sudah cukup bagi kedua sisi tebing untuk merapat. Batu hitam di depan makam kembali terangkat dari dalam tanah.
+Ketika ia menoleh kembali, kedua sisi tebing sudah menyatu. Batu hitam di depan makam terangkat dari dalam tanah.
 
-Zhao Wuhen menempelkan telapak tangannya ke permukaan tebing dan mendorongnya menggunakan tenaga dalam. Debu berjatuhan dari atas, tetapi kedua bagian batu itu tidak bergeser sedikit pun.
+Zhao Wuhen menempelkan telapak tangan ke tebing dan mengerahkan tenaga dalam. Debu berguguran dari atas. Di bawah tangannya, batu itu tak bergeser sedikit pun.
 
-Ia berbalik. Lin Zhentian masih berlutut di tanah, berusaha mengatur napas.
-
-Zhao Wuhen mencengkeram rambut kakak seperguruannya dan menyeretnya ke depan batu hitam.
+Ia berbalik, mencengkeram rambut kakak seperguruannya dan menyeretnya ke depan batu hitam.
 
 “Buka kembali pintunya.”
 
 ***
 
-Di ujung lorong, Shen Yue dan Lin Tian tiba di sebuah gua yang sangat luas.
+Di ujung lorong, Shen Yue hampir tak mendengar lagi suara langkah kaki yang mengejar mereka. Gemuruh air memenuhi seluruh gua.
 
-Ribuan batu bercahaya biru memenuhi langit-langitnya. Sebuah sungai mengalir membelah dasar gua, menghilang ke dalam terowongan besar di bawah dinding sebelah timur.
-
-Di seberang sungai berdiri sebuah bangunan batu dengan dua tiang besar di bagian depan. Satu-satunya jalan menuju bangunan tersebut adalah sebuah jembatan batu yang membentang di atas derasnya arus sungai.
-
-Delapan patung manusia berdiri di sepanjang kedua sisi jembatan.
-
-Shen Yue baru saja menginjakkan kaki di atas jembatan ketika suara seorang lelaki terdengar dari belakang.
+Jauh di atas kepala mereka, ribuan batu biru bercahaya menerangi sebuah sungai yang membelah dasar gua. Di seberang sungai berdiri bangunan batu dengan dua tiang besar di depan pintunya. Untuk sampai ke sana mereka harus menyeberangi jembatan tanpa pagar yang di kedua sisinya berjajar delapan patung manusia.
 
 “Berhenti!”
 
-Seorang pendekar berpakaian hitam muncul dari ujung lorong dengan golok terhunus. Beberapa langkah di belakangnya, seorang lagi menyusul.
+Shen Yue baru menginjakkan kaki di jembatan. Dari lorong muncul dua lelaki berpakaian hitam dengan golok terhunus.
 
 “Lari ke seberang, Tian'er!”
 
-Shen Yue mendorong putranya ke depan dan berbalik menghadapi kedua pengejar.
+Ia mendorong putranya maju, lalu berbalik sambil menarik dua jarum perak terakhir dari balik ikat pinggang.
 
-Jembatan batu itu hanya cukup lebar untuk dilalui tiga orang dewasa secara berdampingan. Di sepanjang kedua sisinya tidak terdapat pagar pengaman. Delapan patung manusia berdiri di atas landasan persegi yang menjorok ke badan jembatan, mempersempit ruang gerak di beberapa bagian.
+Di pangkal jembatan, tiga orang dewasa masih bisa berjalan bersisian. Di antara dua patung pertama, landasan batu yang menjorok ke tengah jalan memaksa kedua pengejar itu mengubah langkah. Yang di depan mengangkat golok melindungi dada. Rekannya melompat ke atas landasan di sebelah kanan untuk melewati Shen Yue dari samping.
 
-Shen Yue mundur hingga mencapai sepasang patung pertama. Dari balik ikat pinggangnya, ia mengeluarkan dua batang jarum perak terakhir.
+Kedua jarum melesat ke arahnya. Ia menangkis yang pertama. Jarum kedua menembus paha kirinya tepat ketika ia hendak melompat ke patung berikutnya. Kakinya tertekuk dan ia tergelincir dari landasan.
 
-Pendekar yang berada di depan segera memperlambat langkah begitu melihat senjata di tangan perempuan itu. Ia menggeser goloknya ke depan dada, sementara rekannya melompat ke atas landasan patung di sebelah kanan.
+Shen Yue hendak menyusulnya ketika seberkas cahaya menyambar dari samping. Ia menarik tubuh ke belakang. Ujung golok yang mengincar perutnya menyayat lengan kanan dari siku sampai dekat pergelangan.
 
-Mereka bermaksud melewatinya dari dua arah.
+Penyerangnya mengangkat golok lagi. Kali ini Shen Yue maju merapat sebelum bilah itu turun. Pangkal telapak tangannya menghantam dagu lelaki itu dari bawah. Saat kepala lawannya tersentak ke belakang, ia mencengkeram kerahnya dan membenturkan kepala itu ke sudut landasan patung.
 
-Shen Yue segera melemparkan kedua jarumnya ke arah lelaki yang berada di atas landasan.
+Tengkoraknya pecah. Goloknya berdenting di lantai jembatan.
 
-Lelaki itu mengayunkan golok untuk menangkis. Sebatang jarum terpental ke sungai, sedangkan jarum lainnya menembus paha kirinya. Ia kehilangan pijakan ketika hendak melompat ke landasan berikutnya.
+Shen Yue baru membungkuk untuk mengambilnya ketika sebuah tendangan menghantam pinggangnya. Tubuhnya terlempar melewati sisi jembatan. Kedua tangannya sempat meraih tepian batu. Di bawah kakinya, air sungai menghantam bebatuan beberapa depa di bawah sana.
 
-Shen Yue bergerak mendekatinya, tetapi sebuah tebasan dari samping memaksanya menarik tubuh ke belakang. Ujung golok menyayat lengan kanannya dari siku hingga mendekati pergelangan.
+Lelaki yang terluka di paha berjalan tertatih mendekati tangannya. Ia mencabut jarum dari kakinya, membuangnya ke sungai dan mengangkat golok.
 
-Darah langsung membasahi lengan bajunya.
+Sebongkah batu menghantam belakang kepalanya.
 
-Penyerang tersebut kembali mengangkat golok. Sebelum sempat mengayunkannya, Shen Yue melangkah masuk dan menghantamkan pangkal telapak tangan ke dagunya.
-
-Kepala lelaki itu tersentak ke belakang. Shen Yue mencengkeram kerahnya, menarik tubuhnya ke samping, lalu membenturkan bagian belakang kepalanya ke sudut landasan patung.
-
-Tengkoraknya pecah. Ia terjatuh dengan darah mengalir deras dari belakang kepala. Goloknya terlepas dari genggaman dan berdenting di lantai jembatan.
-
-Shen Yue membungkuk untuk mengambil senjata tersebut ketika seseorang menendang pinggangnya.
-
-Tubuhnya terlempar ke samping. Ia sempat menangkap tepian jembatan dengan kedua tangan sebelum seluruh tubuhnya jatuh ke sungai.
-
-Derasnya arus menghantam bebatuan beberapa depa di bawah kakinya.
-
-Lelaki yang pahanya tertusuk jarum berjalan tertatih menghampirinya. Ia mencabut jarum tersebut, membuangnya ke sungai, kemudian mengangkat golok.
-
-Sebuah batu menghantam belakang kepalanya.
-
-Ia menoleh.
-
-Beberapa langkah di belakangnya, Lin Tian berdiri dengan kedua tangan menggenggam sebongkah batu lain yang dipungutnya di ujung jembatan.
+Ia menoleh. Beberapa langkah di belakangnya, Lin Tian sudah mengangkat batu kedua dengan kedua tangan.
 
 “Jangan bunuh ibuku!”
 
-Anak itu melemparkan batu keduanya. Kali ini lelaki tersebut berhasil menghindar. Ia melangkah mendekati Lin Tian sambil mengulurkan tangan untuk menangkapnya.
+Kali ini lelaki itu sempat mengelak. Ia mengulurkan tangan hendak menangkap Lin Tian. Baru selangkah, kaki kirinya disentak dari belakang.
 
-Baru selangkah, kaki kirinya mendadak ditarik dari belakang.
+Punggungnya menghantam jembatan. Goloknya jatuh ke sungai. Dengan bertumpu pada kaki yang dicengkeramnya, Shen Yue menarik tubuhnya naik sampai sebelah siku bertumpu di atas batu. Lelaki itu berusaha duduk. Shen Yue meraih kakinya yang satu lagi, lalu menarik keduanya melewati tepi jembatan.
 
-Punggungnya menghantam lantai jembatan. Golok yang dibawanya terlepas dan jatuh ke sungai.
+Tangan lelaki itu sempat menyambar pakaian Shen Yue. Jahitan di pinggangnya robek. Ia jatuh dengan kepala lebih dahulu menghantam batu. Darah menyebar di sekeliling batu itu sebelum arus menyeret tubuhnya yang tak lagi bergerak.
 
-Dengan bertumpu pada kaki lelaki tersebut, Shen Yue berhasil mengangkat sebagian tubuhnya ke atas jembatan. Ketika lawannya mencoba bangkit, ia menarik kedua kaki lelaki itu keluar dari tepian.
+Shen Yue merangkak naik dan berbaring telentang. Luka di lengan kanannya menganga setelah menahan berat tubuhnya tadi.
 
-Pendekar tersebut meraih salah satu lipatan pakaian Shen Yue.
+“Ibu, tanganmu…”
 
-Jahitan di bagian pinggangnya robek. Tubuh lelaki itu meluncur ke bawah dan menghantam sebongkah batu dengan kepala lebih dahulu. Darah menyebar di sekitar batu sebelum tubuhnya yang tak lagi bergerak terseret arus.
+“Ambilkan kain dari pinggang orang itu.”
 
-Shen Yue merangkak kembali ke atas jembatan. Ia berbaring telentang selama beberapa saat, berusaha mengatur napas. Luka di lengan kanannya terbuka lebar akibat menahan berat tubuhnya tadi.
+Lin Tian menoleh ke mayat di dekat patung. Perlahan ia mendekat, meraih ujung ikat pinggang kain yang menjuntai di lantai. Sebagian terjepit di bawah punggung lelaki itu. Ia harus menariknya berkali-kali sebelum kain itu terlepas.
 
-Lin Tian berlari menghampiri ibunya. Atas permintaan Shen Yue, ia memberanikan diri mendekati mayat di samping patung dan menarik lepas kain di pinggangnya. Kain itu langsung merah begitu dililitkan pada lengan kanan ibunya.
+Shen Yue melilitkan kain ke lengan kanan dan meminta putranya mengencangkan simpul. Kemudian ia mencoba mengalirkan tenaga dalam ke kedua kaki. Baru sampai pinggang, alirannya terputus. Rasa nyeri kembali menusuk dadanya.
 
-Shen Yue mencoba mengalirkan tenaga dalam menuju kedua kakinya. Baru mencapai pinggang, aliran tersebut terputus dan rasa nyeri kembali menjalar ke dadanya.
+Ia berpegangan pada landasan patung untuk bangkit. Sepanjang sisa perjalanan menyeberangi jembatan, tangannya bertumpu di bahu Lin Tian.
 
-Shen Yue berpegangan pada landasan patung untuk berdiri. Sepanjang sisa perjalanan menyeberangi jembatan, tangannya bertumpu pada bahu putranya.
+Di antara sepasang patung terakhir, Lin Tian mengenali lelaki yang kedua tangannya bertumpu pada gagang pedang. Setiap tahun menjelang perayaan musim semi, ayahnya memimpin seluruh keluarga berlutut di hadapan lukisan lelaki itu di aula leluhur.
 
-Di ujung jembatan, Lin Tian mengenali satu dari delapan patung itu. Setiap menjelang perayaan musim semi, ayahnya membawa seluruh keluarga berlutut di depan lukisan lelaki yang sama di aula leluhur. Di hadapannya berdiri patung perempuan yang menatang tungku kecil.
+Leluhur pertama keluarga Lin.
+
+Di seberangnya berdiri patung perempuan yang menatang tungku kecil. Enam orang lain membawa berbagai benda, dari gulungan kitab sampai alat musik berdawai. Tak satu pun wajah mereka dikenalnya.
 
 ***
 
-Pintu bangunan batu di seberang jembatan terbuka lebar. Shen Yue menyalakan kembali lilinnya. Pada dinding di sebelah mereka terpahat iring-iringan orang yang dipimpin seorang penunggang kuda menuju celah pegunungan.
+Kedua daun pintu bangunan batu itu terbuka. Di ambang pintu Shen Yue menyalakan kembali lilinnya. Cahaya biru yang memenuhi gua hanya sanggup menerangi beberapa langkah pertama di ruangan luas berdebu itu.
+
+Sewaktu mereka berjalan menyusuri dinding, cahaya lilin bergeser dari pahatan seorang pendekar yang berlatih pedang ke sekelompok orang yang meracik obat. Di samping mereka, seorang pandai besi mengangkat palu di depan tungku menyala. Air yang merembes dari langit-langit telah mengikis sebagian wajahnya.
+
+Lin Tian berhenti di depan iring-iringan panjang kereta kuda. Ratusan orang membawa barang bawaan melintasi pegunungan, mengikuti seorang penunggang kuda berjubah panjang dengan pedang di punggungnya. Di ujung perjalanan mereka tampak sebuah lembah yang diapit dua tebing tinggi.
+
+Di antara puncak-puncak gunung itu ada dua yang setiap pagi tampak dari jendela kamar Lin Tian.
 
 “Ibu, ini rumah kita.”
 
-Lin Tian menunjuk punggung gunung yang dilihatnya setiap hari dari jendela kamar. Di bawahnya hanya ada sungai dan pepohonan. Belum ada satu rumah pun.
+Shen Yue mendekatkan lilin.
 
-Pada tulisan yang mulai terkikis di bawah pahatan, Shen Yue masih bisa membaca nama Lin Beiyuan. Leluhur pertama keluarga Lin itu memimpin keluarganya pindah ke Lembah Naga Tidur tujuh ratus tahun silam.
+Lembah itu memang Lembah Naga Tidur. Hanya saja, di tempat rumah mereka seharusnya berdiri, yang tumbuh masih pepohonan. Tak ada permukiman, aula leluhur ataupun jembatan batu yang menghubungkan kedua sisi sungai.
 
-Di ujung ruangan, suara gemuruh air terdengar dari balik pintu.
+Di bawah pahatan itu Shen Yue masih bisa membaca nama Lin Beiyuan. Tujuh ratus tahun silam, lelaki yang patungnya mereka lewati di ujung jembatan itulah yang memimpin keluarga Lin memasuki Lembah Naga Tidur.
 
-Di luar pintu ada serambi beratap yang menjorok ke sungai. Di bawahnya, di atas dua penyangga, tergeletak sebuah perahu kayu. Sepasang dayung dan sebatang galah bambu tersimpan di bawah lambungnya.
+Di ujung ruangan ada pintu lain. Begitu Shen Yue melewatinya, udara lembap dari sungai menerpa wajahnya. Sebuah perahu kayu bertumpu pada penyangga batu di bawah atap serambi. Di kolongnya tersimpan dua dayung dan sebatang galah bambu.
 
-Shen Yue menyerahkan lilin kepada Lin Tian. Papan tempat duduk patah saat ia menekannya, tetapi kayu lambungnya masih keras. Di ujung serambi, landasan batu melandai sampai ke air.
+“Pegang sebentar, Tian'er. Jauhkan apinya dari bajumu.”
 
-Lima puluh langkah dari sana, sungai terbelah dua.
+Shen Yue menyerahkan lilin, lalu menyapu debu di dalam perahu dengan telapak tangan. Lapisan minyak pada kayu sudah mengelupas. Satu papan tempat duduk patah ketika ditekan. Ia membuangnya ke samping dan memeriksa badan perahu. Syukurlah, papan tebal di bawahnya masih keras.
 
-Zhentian hanya sempat mengatakan bahwa sungai ini mengalir ke luar lembah. Di depan Shen Yue, sebagian besar air mengalir deras ke terowongan timur. Cabang selatan begitu sempit hingga ia ragu perahu bisa melewatinya.
+Di ujung serambi ada landasan miring yang turun ke air. Di dekatnya tersusun batang-batang kayu bulat untuk menggelindingkan perahu. Sambil memeriksa kayu itu, Shen Yue memandang ke hilir.
 
-Pada tiang serambi ia menemukan gambar perahu dan dua alur yang dipahat mengikuti percabangan sungai. Alur ke timur berakhir di ukiran air terjun. Di ujung alur selatan tertulis nama sebuah danau di balik pegunungan yang mengurung lembah.
+Sekitar lima puluh langkah dari serambi, sebongkah batu besar membelah aliran sungai. Sebagian besar air mengalir ke terowongan lebar di timur. Sisanya berbelok ke selatan, masuk ke celah sempit di antara dua dinding batu.
+
+Lin Zhentian sempat memberitahunya bahwa sungai di bawah makam bisa membawa mereka keluar dari lembah. Ia tak pernah mengatakan sungai itu bercabang.
+
+Shen Yue memeriksa kedua ujung serambi. Pada salah satu tiang penyangga atap, ia menemukan gambar aliran sungai. Di ujung cabang timur terukir air terjun. Di ujung cabang selatan ada tiga huruf.
 
 Danau Bulan Sabit.
 
-Sebelum berangkat, Shen Yue kembali ke dalam untuk mencari bekal. Ia membuka pengait kotak hitam di atas meja batu. Isinya hanya sebuah kitab tanpa judul, tebalnya dua jari dan beratnya hampir menyamai sebilah pedang panjang.
+Ia pernah ke sana. Antara danau itu dan Lembah Naga Tidur terbentang pegunungan yang sekarang ada di atas kepala mereka.
 
-Pada halaman pertama, delapan orang yang patungnya berjajar di jembatan duduk mengelilingi sebuah meja. Shen Yue mengenali Lin Beiyuan dan perempuan dengan tungku kecil itu.
+Sebelum menurunkan perahu, Shen Yue kembali ke ruangan untuk mencari barang yang masih bisa mereka gunakan. Di atas meja batu panjang di tengah ruangan terletak sebuah kotak hitam. Ia membuka pengaitnya.
 
-Di halaman berikutnya, ratusan garis merah dan hitam bersilangan pada gambar tubuh manusia. Dari belasan baris tulisan kuno di sampingnya, hanya beberapa huruf yang ia kenal.
+Di dalamnya hanya ada sebuah kitab bersampul hitam tanpa judul.
 
-Ia sudah hendak mengembalikan kitab itu ketika melihat ukiran seekor naga melingkar di belakang sampul hitamnya.
+Saat mengangkatnya, Shen Yue nyaris menjatuhkannya kembali. Kitab yang tebalnya hanya dua jari itu hampir seberat pedang panjang. Lembarannya kelabu, tipis dan lentur, terasa dingin di ujung jari.
 
-Ia menarik tangan kiri putranya dan membandingkan keduanya. Letak cakar, lengkungan tubuh, hingga arah kepala naga tersebut sama persis.
+Di halaman pertama, delapan orang duduk mengelilingi meja. Seorang perempuan memegang tungku kecil. Di sampingnya, seorang lelaki tua membawa gulungan kitab dan seorang pemuda berambut panjang memangku alat musik berdawai. Shen Yue mengenali sosok-sosok yang berdiri di sepanjang jembatan.
 
-Shen Yue menyelipkan kitab itu ke balik pakaian dan mengencangkan ikat pinggangnya.
+Ia membalik halaman. Ratusan garis halus memenuhi gambar tubuh manusia. Di sebelahnya berderet tulisan kuno yang hanya sebagian kecil bisa ia baca.
 
-Kembali di serambi, Shen Yue melihat dua batang kayu bulat di bawah penyangga perahu. Ia menyelipkan galah bambu ke bawah haluan. Dua kali galah bambu terlepas dari tangan Shen Yue yang licin oleh darah. Biasanya ia sanggup mengangkat haluan perahu itu seorang diri. Kini dengan pengungkit pun ia kesulitan mengangkatnya sejengkal.
+Shen Yue sudah hendak mengembalikan kitab itu ke dalam kotak ketika ibu jarinya menyentuh ukiran di belakang sampul.
+
+Seekor naga kecil dengan tubuh melingkar.
+
+Ia menarik tangan kiri Lin Tian dan mendekatkannya ke sampul. Dari letak cakar sampai lengkung tubuhnya, kedua naga itu sama persis.
+
+Shen Yue menyelipkan kitab ke balik pakaian dan mengencangkan ikat pinggangnya.
+
+***
+
+Dua kali galah bambu terlepas dari tangan Shen Yue. Darah yang merembes dari balutan di lengannya membuat telapak tangannya licin.
+
+Dalam keadaan sehat, ia bisa mengangkat sebelah ujung perahu seorang diri. Sekarang, meski sudah menyelipkan galah di bawahnya sebagai pengungkit, ia bahkan kesulitan menggeser penyangganya.
 
 Lin Tian meletakkan lilin di lantai dan berlari menghampirinya.
 
-“Kalau Ibu sudah mengangkatnya, dorong kayu bulat itu ke bawah perahu. Pakai kakimu, Tian'er. Jangan masukkan tangan.”
+“Aku bisa membantu apa, Bu?”
 
-Pada percobaan ketiga Lin Tian berhasil menyelipkan kayu pertama di bawah haluan. Setelah kayu kedua terpasang di bawah buritan, mereka menyingkirkan penyangga dan menggelindingkan perahu menuruni landasan.
+“Kalau Ibu sudah mengangkat perahunya, dorong kayu bulat itu ke bawah. Pakai kaki. Jangan masukkan tanganmu ke sana.”
 
-Shen Yue menahan buritan agar tak hanyut. Sedikit air merembes di sambungan papan depan. Ia menjejalkan potongan kain ke celah itu dengan ujung dayung. Setelah rembesan berhenti, Lin Tian menyerahkan dayung kedua dan galah kepadanya.
+Pada percobaan ketiga, haluan perahu terangkat cukup tinggi. Lin Tian mendorong batang kayu dengan telapak sepatunya. Mereka mengulangi pekerjaan yang sama di buritan. Sesudah kedua penyangga disingkirkan, Shen Yue mendorong pelan. Kayu di bawah perahu mulai menggelinding menuruni landasan.
+
+Begitu haluannya menyentuh air, Shen Yue menahan buritannya. Ia membiarkan perahu mengapung di tepi sambil mengawasi sambungan papan. Sedikit air merembes masuk di bagian depan. Ia menyumpalkan potongan kain ke dalam celah dengan ujung dayung dan menunggu sampai air berhenti merembes.
+
+Lin Tian menyerahkan dayung kedua dan galah kepadanya.
 
 “Tian'er, naiklah.”
 
-Lin Tian melangkahkan satu kaki ke dalam perahu, kemudian berhenti.
-
-Ia menoleh ke arah pintu bangunan yang menghadap jembatan. Sejak meninggalkan pemakaman, ia beberapa kali mendengar suara benturan dari atas tangga. Sekarang, selain gemuruh air sungai, tidak ada suara lain yang terdengar dari arah tersebut.
+Sebelah kaki Lin Tian sudah di dalam perahu ketika ia menoleh ke arah jembatan. Sejak meninggalkan pemakaman, beberapa kali ia mendengar dentuman dari atas tangga. Sekarang tinggal suara sungai.
 
 “Ibu, kalau kita membawa perahunya, nanti Ayah dan Kakek naik apa?”
 
-Dari serambi, Shen Yue masih bisa melihat ujung jembatan yang kosong. Cincin yang dibutuhkan suaminya untuk membuka pintu makam sudah menyatu dengan tangan anak di sampingnya.
+Melalui pintu yang terbuka, Shen Yue masih bisa melihat sebagian jembatan. Sejak kedua pengejar itu tewas, tak ada orang lain muncul dari lorong. Ia tak tahu apa yang terjadi pada suami dan ayah mertuanya di luar sana. Bahkan kalau mereka berhasil membunuh semua pengejar, cincin yang dipakai untuk membuka makam sudah menyatu dengan tangan Lin Tian.
 
-Ia membantu Lin Tian naik dan mendudukkannya di tengah perahu.
+“Mereka harus mencari jalan lain.”
 
-“Pintu makam sudah tertutup, Tian'er. Ayah dan Kakek tidak bisa menyusul kita lewat sini.”
+“Kita tunggu saja, Bu. Perahunya cukup untuk kita berempat.”
+
+Shen Yue membantunya naik dan mendudukkannya di tengah perahu.
+
+“Pintu makam sudah tertutup, Tian'er. Ayah dan Kakek tak bisa menyusul kita lewat sini.”
 
 Lin Tian segera membuka telapak tangan kirinya.
 
 “Aku bisa membukanya lagi, Bu.”
 
-Ia hendak bangkit, tetapi Shen Yue telah mendorong perahu menjauhi tepian menggunakan galah bambu.
+Ia hendak bangkit. Shen Yue sudah menancapkan ujung galah di landasan dan mendorong perahu menjauhi serambi.
 
-Jarak di antara mereka dan landasan batu perlahan melebar.
-
-Lin Tian masih memandangi tangannya ketika perahu berputar mengikuti arus sungai. Ia ingat betul bagaimana pintu makam menutup setelah dirinya menyentuh tiang batu.
-
-Seandainya ia tidak menyentuhnya, mungkin sekarang ayah dan kakeknya sudah berada di atas perahu bersama mereka.
+Cahaya lilin yang tertinggal di lantai semakin jauh. Ketika arus memutar haluan perahu, Lin Tian masih memandangi tangannya. Seandainya tadi ia tak menyentuh tiang itu, barangkali sekarang mereka berempat sudah duduk bersama di sini.
 
 ***
 
-Shen Yue meletakkan galah bambu dan mengambil salah satu dayung.
+Deru air terjun makin keras.
 
-Tujuan mereka berada di sebelah selatan, tetapi arus yang lebih deras membawa perahu menuju terowongan timur. Sejak meninggalkan tepian, ia terus mendayung dari sisi kiri untuk mengarahkan haluan menjauhi arus utama.
+Shen Yue meletakkan galah dan meraih dayung. Sejak meninggalkan serambi, arus utama terus menarik mereka ke timur. Ia mendayung dari kiri untuk mengarahkan haluan ke celah sempit di selatan. Pada mulanya perahu bergerak mengikuti kehendaknya. Makin dekat ke batu yang membelah sungai, makin berat dayung di tangannya.
 
-Pada awalnya, perahu masih bergerak mengikuti arah yang dikehendakinya. Namun, semakin dekat mereka dengan percabangan sungai, semakin berat dayung di tangannya.
+Air menghantam batu dan berputar di depannya. Darah kembali merembes dari luka di lengan kanan. Shen Yue menggenggam dayung erat-erat dan memaksa tenaga dalam mengalir ke kedua lengannya.
 
-Di depan sana, air menghantam tonjolan batu yang membelah sungai, menciptakan pusaran-pusaran kecil di sekitarnya. Dari dalam terowongan sebelah timur terdengar gemuruh air terjun yang sebelumnya hanya terlihat pada ukiran di tiang serambi.
-
-Shen Yue menggenggam dayung lebih erat. Luka di lengan kanannya kembali mengeluarkan darah. Perban yang dibuat dari ikat pinggang pengejar tadi telah basah seluruhnya.
-
-Ia memaksa tenaga dalamnya mengalir menuju kedua lengan.
-
-Sekali kayuhan, haluan perahu berhasil berbelok. Kayuhan kedua membawa mereka mendekati mulut terowongan sebelah selatan.
-
-Pada kayuhan ketiga, rasa sakit yang menusuk dadanya membuat Shen Yue kehilangan pegangan. Dayung terlepas dari kedua tangannya dan terseret arus menuju terowongan timur.
+Kayuhan pertama membelokkan haluan. Kayuhan kedua membawa mereka keluar dari arus utama. Pada kayuhan ketiga, dadanya serasa ditusuk dari dalam. Jari-jarinya terbuka dan dayung terlepas ke air.
 
 Perahu berputar menyamping.
 
 “Tian'er, tiarap!”
 
-Lin Tian segera menjatuhkan tubuhnya ke dasar perahu.
+Lin Tian menjatuhkan diri ke dasar perahu. Shen Yue menyambar galah dan menghunjamkan ujungnya ke celah batu di depan mereka. Arus mendorong buritan, membengkokkan bambu itu sampai kedua tangan Shen Yue terdesak ke dada.
 
-Shen Yue menyambar galah bambu dan menancapkan ujungnya ke celah batu di depan mereka. Dengan bertumpu pada galah tersebut, ia mendorong perahu menjauhi pusaran.
+Galah patah di tengah.
 
-Batang bambu melengkung menahan berat perahu yang terus didorong arus.
+Haluan menghantam sisi terowongan selatan. Shen Yue terlempar ke depan bersama air yang tumpah melewati sisi perahu. Di dasar perahu Lin Tian merasakan beberapa guncangan lagi, lalu mereka meluncur masuk ke kegelapan.
 
-Krak!
-
-Galah itu patah di bagian tengah.
-
-Haluan perahu menghantam sisi terowongan selatan. Benturan tersebut membuat tubuh Shen Yue terpelanting ke depan, sementara sebagian air sungai tumpah membasahi dasar perahu.
-
-Lin Tian merasakan tubuh perahu berguncang beberapa kali sebelum meluncur memasuki kegelapan.
-
-Suara air terjun perlahan menjauh.
+Perlahan suara air terjun menjauh.
 
 ***
 
-Di dalam terowongan selatan, gelap begitu pekat hingga Lin Tian harus meraba dasar perahu untuk mencari ibunya. Jemarinya menyentuh rambut basah di bawah papan tempat duduk.
+Tak ada batu biru bercahaya di terowongan ini. Lin Tian merangkak sambil meraba dasar perahu sampai tangannya menyentuh sepatu ibunya.
 
 “Ibu?”
 
-Ia mengguncang bahu Shen Yue sampai terdengar suara batuk. Begitu bangkit, ibunya langsung meraba kepala dan kedua lengannya, mencari luka.
+Ia meraba lebih jauh. Shen Yue terbaring di antara tempat duduk.
 
-“Aku tidak apa-apa, Bu.”
+“Ibu, bangun!”
 
-Lilin mereka tertinggal di serambi. Dalam gelap, bunyi lambung bergesekan dengan batu terdengar begitu dekat di telinga Lin Tian.
+Shen Yue terbatuk. Saat berusaha bangkit, kepalanya membentur bagian bawah papan tempat duduk. Ia menggeser tubuh keluar, lalu meraih putranya.
 
-Shen Yue meraih dayung yang tersisa dan menyerahkannya kepada Lin Tian.
+“Bagian mana yang sakit?”
 
-“Kalau perahunya membentur batu, gunakan ujung dayung ini untuk mendorongnya. Jangan pakai tanganmu.”
+“Aku tidak apa-apa.”
 
-Lin Tian menerima dayung tersebut dengan kedua tangan.
+Shen Yue masih meraba kepala dan kedua lengannya sebelum bersandar ke dinding perahu. Di kantong obatnya masih ada pemantik. Lilinnya tertinggal di serambi.
 
-Beberapa saat kemudian, ia mendengar suara ibunya kembali terbatuk. Kali ini lebih lama daripada sebelumnya. Ketika batuk itu berhenti, Lin Tian merasakan kepala ibunya bersandar pada bahunya.
+Ia mencari dayung yang tersisa dan menyerahkannya kepada Lin Tian.
+
+“Kalau perahunya membentur batu, pakai ujung dayung ini untuk mendorongnya menjauh.”
+
+Lin Tian menerima dayung dengan kedua tangan. Tak lama kemudian ibunya batuk lagi. Kali ini lama sekali baru berhenti. Kepala Shen Yue perlahan bersandar di bahu putranya.
 
 “Ibu mau tidur?”
 
 “Sebentar saja.”
 
-Setiap kali terdengar bunyi gesekan, Lin Tian menjulurkan dayung ke sisi perahu dan mendorong sekuat tenaga. Lama-kelamaan lengannya pegal. Lututnya perih terendam air yang menggenang di dasar perahu. Beberapa kali ia nyaris tertidur sebelum akhirnya melihat titik terang di kejauhan.
+Sepanjang perjalanan Lin Tian duduk condong ke depan, mendengarkan suara air yang bergesekan dengan dinding perahu. Begitu terdengar bunyi kayu menggesek batu, ia menjulurkan dayung ke arah suara itu dan mendorong sekuat tenaga.
+
+Entah berapa lama ia duduk begitu. Kedua lengannya pegal. Setiap bergeser, lututnya yang lecet perih terkena air di dasar perahu. Beberapa kali kepalanya terangguk sampai hampir membentur gagang dayung.
+
+Lalu di kejauhan muncul setitik cahaya.
 
 “Ibu, kita sudah sampai!”
 
-Ia mengguncang bahu Shen Yue. Ibunya menggerakkan kepala dan perlahan membuka mata.
+Ia mengguncang bahu Shen Yue. Perempuan itu menggerakkan kepala dan perlahan membuka mata. Cahaya di depan mereka melebar menjadi mulut terowongan. Di baliknya terbentang danau berselimut kabut.
 
-Di hadapan mereka, sebuah lubang besar memperlihatkan permukaan danau yang diselimuti kabut. Langit di balik pegunungan mulai berubah warna, meskipun matahari belum terlihat.
+Perahu meluncur keluar dari gunung.
 
-Perahu mereka meluncur keluar dari terowongan.
+Dalam cahaya pagi yang redup, Lin Tian akhirnya bisa melihat apa yang selama ini terendam bersama kakinya. Gumpalan darah memenuhi dasar perahu di antara mereka. Bagian depan pakaian Shen Yue merah seluruhnya. Garis-garis gelap dari lehernya telah menjalar naik ke wajah.
 
-Cahaya pagi yang redup mulai menerangi bagian dalam perahu. Barulah Lin Tian melihat keadaan ibunya.
-
-Darah memenuhi bagian depan pakaian Shen Yue. Garis-garis kehitaman yang sebelumnya berada di leher kini telah menjalar melewati rahang hingga ke kedua pipinya.
-
-Di dasar perahu, tepat di antara kaki mereka, terdapat gumpalan darah yang bercampur dengan air sungai.
-
-Lin Tian melepaskan dayungnya.
+Dayung terlepas dari tangan Lin Tian dan jatuh di dalam perahu.
 
 “Ibu…”
 
-Shen Yue mengangkat tangan untuk menyeka mulutnya. Ketika mencoba menggerakkan jari-jari tangan kiri, ia mendapati seluruh lengannya telah kehilangan rasa.
-
-Di sebelah barat muara ada tepian landai yang ditumbuhi pohon willow. Shen Yue meraih dayung dengan tangan kanannya.
+Shen Yue hendak menyeka mulut. Lengan kirinya tak bergerak. Ia menggunakan tangan kanan untuk memungut dayung, lalu menunjuk hamparan pasir di barat mulut terowongan.
 
 “Tian'er, bantu Ibu.”
 
-Lin Tian memegang bagian tengah batang dayung. Bersama-sama mereka mengayuh sampai haluan kandas di pasir. Lin Tian melompat ke air setinggi paha dan menyodorkan bahu untuk membantu ibunya turun.
+Lin Tian memegang bagian tengah dayung. Shen Yue menggenggam ujung gagangnya. Bersama-sama mereka mengayuh sampai haluan kandas di pasir.
 
-Baru beberapa langkah, Shen Yue jatuh berlutut dan nyaris menyeretnya ke air. Mereka mencapai darat dengan berpegangan satu sama lain. Di bawah pohon willow besar, Shen Yue bersandar di antara akar yang mencuat dari tanah.
+Lin Tian melompat turun ke air dan merapat ke sisi perahu supaya ibunya bisa bertumpu pada bahunya. Baru beberapa langkah, kedua kaki Shen Yue mulai kehilangan tenaga. Berkali-kali mereka hampir jatuh sebelum akhirnya mencapai tanah kering.
 
-Lin Tian berlari kembali ke perahu. Tadi, dalam perjalanan menuju makam, ia mendengar botol-botol porselen beradu di kantong obat Kakek. Mungkin Kakek sempat menitipkannya kepada Ibu.
+Di bawah pohon willow dekat tepian, Shen Yue menurunkan tubuh dan bersandar pada batangnya.
 
-Ia merogoh sampai ke kolong tempat duduk. Yang ada di sana hanya sisa galah bambu yang patah.
+Lin Tian berlari kembali ke perahu. Ia ingat kakeknya membawa sekantong obat dari kebun persik. Sepanjang jalan menuju makam ia mendengar botol-botol porselen beradu di dalamnya. Barangkali sebelum mereka berpisah, kantong itu sempat diberikan kepada ibunya.
+
+Ia mengangkat dayung, meraba kolong tempat duduk, lalu memeriksa sela papan. Yang ditemukannya hanya potongan galah bambu.
 
 “Tian'er.”
 
-Lin Tian menoleh. Ibunya sedang berusaha melepaskan ikat pinggang menggunakan sebelah tangan.
-
-Ia berlari menghampirinya dan membantu membuka simpul kain yang telah mengeras oleh darah. Dari balik pakaian, Shen Yue mengeluarkan kitab hitam yang diambilnya dari dalam makam.
-
-Bagian bawah sampulnya basah, tetapi lembaran di dalamnya tidak menyerap air.
+Di bawah pohon, Shen Yue sedang berusaha membuka ikat pinggang dengan sebelah tangan. Lin Tian berlari menghampirinya dan membantu mengurai simpul kain yang mengeras oleh darah. Dari balik pakaian ibunya keluar kitab hitam yang mereka temukan di dalam gunung. Bagian bawah sampulnya basah, tetapi air tak meresap ke lembaran di dalamnya.
 
 “Masukkan ini ke dalam bajumu.”
 
-Lin Tian menerima kitab tersebut dengan kedua tangan.
-
-Beratnya membuat bagian depan pakaiannya langsung melorot setelah kitab dimasukkan. Shen Yue mengambil kain pengikat pinggangnya sendiri dan meminta Lin Tian melilitkannya beberapa kali di luar pakaian agar kitab itu tidak terjatuh.
+Begitu kitab itu masuk, baju Lin Tian melorot di bagian depan. Shen Yue melilitkan ikat pinggang putihnya sendiri ke tubuh putranya untuk menahan berat kitab itu.
 
 “Kalau bertemu seseorang di jalan, jangan keluarkan kitab ini.”
 
-Lin Tian mengangguk.
-
-Ia kemudian berjongkok di samping ibunya dan memeriksa kantong obat yang terlepas bersama ikat pinggang tadi. Di antara barang-barang di dalamnya, ia menemukan botol porselen pemberian kakeknya.
-
-Ia membalik dan mengguncangkan botol itu untuk memastikan tidak ada pil yang tersangkut di dalamnya.
+Lin Tian mengangguk. Ia segera berjongkok untuk memeriksa kantong obat di pinggang ibunya. Di dalamnya masih ada botol porselen. Ia membalik botol itu dan mengguncangnya di atas telapak tangan. Tak ada sebutir pil pun yang jatuh.
 
 “Di mana rumah tabib, Bu?”
 
-Shen Yue memandang pepohonan yang membentang di sepanjang tepian danau.
+Shen Yue memandang deretan pohon di sepanjang tepi danau. Terakhir kali ia datang kemari, ia belum menikah dengan Lin Zhentian. Seingatnya, permukiman terdekat ada di balik perbukitan di barat. Orang dewasa yang mengenal jalannya pun perlu berjam-jam untuk sampai ke sana.
 
-Terakhir kali ia mengunjungi tempat ini adalah sebelum menikah dengan Lin Zhentian. Seingatnya, permukiman terdekat berada di balik perbukitan sebelah barat. Bahkan seorang dewasa yang mengenal jalan membutuhkan waktu berjam-jam untuk mencapainya.
-
-Ia mencoba berdiri. Kedua kakinya tidak lagi dapat digerakkan.
+Ia mencoba bangkit. Kedua kakinya sudah tak bisa digerakkan.
 
 “Tian'er, dengarkan Ibu.”
 
-Shen Yue menarik putranya mendekat menggunakan tangan kanan.
+Dengan tangan kanan ia menarik putranya mendekat.
 
 “Pernahkah ayahmu memperlihatkan lukisan dua pendekar yang tergantung di ruang kerjanya?”
 
-Lin Tian mengangguk.
+Lin Tian mengangguk. Dalam lukisan itu ayahnya berdiri di puncak gunung bersama seorang lelaki berjubah hijau. Keduanya membawa pedang dengan sarung berwarna sama.
 
-Dalam lukisan itu, ayahnya berdiri di puncak gunung bersama seorang lelaki berjubah hijau. Keduanya membawa pedang dengan sarung berwarna sama.
+“Lelaki di sebelah ayahmu bernama Wen Shou. Dia tinggal di Sekte Pedang Awan Biru.”
 
-“Lelaki yang berdiri di sebelah ayahmu bernama Wen Shou. Dia tinggal di Sekte Pedang Awan Biru.”
+Shen Yue berhenti sebentar untuk menarik napas.
 
-Shen Yue berhenti untuk mengatur napas.
+“Kalau ada orang yang bersedia menolongmu, minta dia mengantarmu menemui Paman Wen.”
 
-“Kalau kau berhasil menemukan seseorang yang bersedia menolongmu, mintalah dia mengantarmu menemui Paman Wen.”
-
-“Apakah Paman Wen seorang tabib?”
+“Paman Wen seorang tabib?”
 
 “Dia pandai mengobati orang.”
 
 “Kalau begitu, Ibu tunggu di sini. Aku akan mencarinya.”
 
-Lin Tian segera bangkit. Tangannya tertahan. Shen Yue masih menggenggam ujung lengan bajunya.
+Lin Tian bangkit, tetapi ujung lengan bajunya tertahan. Shen Yue masih menggenggamnya.
 
-“Jangan masuk terlalu jauh ke hutan. Susuri tepian danau ke arah sana.”
+“Jangan masuk terlalu jauh ke hutan. Susuri tepi danau ke sana.”
 
-Ia menunjuk ke sebelah barat, mengikuti lengkungan garis pantai.
-
-Lin Tian baru hendak berlari ketika ibunya kembali memanggil.
+Ia menunjuk ke barat. Lin Tian baru hendak berlari ketika ibunya memanggil lagi.
 
 “Tian'er.”
 
 “Ya, Bu?”
 
-Shen Yue memandang wajah putranya beberapa saat.
+Shen Yue memandangi wajah putranya beberapa saat.
 
 “Siapa nama orang yang harus kau cari?”
 
@@ -1086,81 +1000,67 @@ Shen Yue memandang wajah putranya beberapa saat.
 
 “Sekte Pedang Awan Biru.”
 
-Shen Yue melepaskan genggamannya.
+Jari-jari Shen Yue melepaskan lengan bajunya.
 
 “Pergilah.”
 
-Tanah berpasir di sepanjang tepian danau perlahan berganti menjadi hamparan bebatuan.
+Pasir di sepanjang tepi danau perlahan berganti lumpur dan bebatuan. Ketika kaki kiri Lin Tian terperosok, sepatunya tertinggal di dalam lumpur. Ia sempat berjongkok mencarinya. Lubang bekas pijakannya sudah tertutup kembali.
 
-Sepatu kiri Lin Tian terlepas ketika kakinya terperosok ke dalam lumpur. Ia sempat berusaha mencarinya, tetapi lumpur telah menutupi lubang bekas pijakannya.
-
-Lin Tian melanjutkan perjalanan tanpa sepatu kiri.
-
-Tidak lama kemudian, pecahan batu menyayat bagian bawah tumitnya. Ia berhenti sebentar untuk mencabut serpihan yang masih menancap, kemudian kembali berlari.
+Ia berlari terus tanpa sepatu kiri. Tak lama kemudian sebilah pecahan batu menyayat tumitnya. Ia berhenti untuk mencabut serpihan yang menancap, lalu kembali berlari.
 
 ***
 
-Sekitar setengah li dari tempat perahu mereka kandas, seorang lelaki berjubah hijau sedang berjongkok di antara dua bongkah batu besar.
+Sekitar setengah li dari tempat perahu itu kandas, seorang lelaki berjubah hijau sedang membersihkan tanah dari akar tanaman yang baru digalinya di dekat air terjun.
 
-Usianya sekitar empat puluh tahun. Tubuhnya tinggi dengan bahu lebar. Beberapa helai rambut di sekitar pelipisnya telah memutih.
+Usianya sekitar empat puluh tahun. Tubuhnya tinggi, bahunya lebar. Di kedua pelipisnya sudah tumbuh beberapa helai uban. Sebilah pedang bersarung hitam tergeletak di dekat kakinya bersama keranjang bambu berisi tanaman obat.
 
-Di dekat kakinya terletak sebuah keranjang bambu berisi berbagai tanaman dan sebilah pedang bersarung hitam.
+Namanya Wen Shou. Ia memimpin Puncak Seribu Jalan, salah satu dari tujuh puncak di Sekte Pedang Awan Biru.
 
-Lelaki itu bernama Wen Shou, pemimpin Puncak Seribu Jalan, salah satu dari tujuh puncak di Sekte Pedang Awan Biru.
+Tiga hari lalu seorang pemburu mengabarinya bahwa rumput sisik merah tumbuh di sekitar Danau Bulan Sabit. Sudah lama ia mencari akar tanaman itu untuk mengobati salah seorang muridnya. Sesudah dua malam di pegunungan, baru pagi ini ia menemukan beberapa rumpun di sela bebatuan dekat air terjun.
 
-Dua malam ia menyusuri pegunungan di sekitar Danau Bulan Sabit mengikuti petunjuk seorang pemburu. Baru pagi ini ia menemukan rumput sisik merah yang akarnya ia perlukan untuk mengobati seorang muridnya.
-
-Wen Shou sedang membersihkan akar terakhir ketika mendengar teriakan dari kejauhan.
+Ia sedang membersihkan akar terakhir ketika di sela deru air terdengar suara orang berteriak.
 
 “Tolong!”
 
-Ia menghentikan pekerjaannya.
+Wen Shou berhenti bekerja. Suara itu terdengar lagi, kali ini disusul tangis seorang anak.
 
-Suara itu kembali terdengar. Kali ini disusul suara tangisan seorang anak.
+Ia meletakkan tanaman ke dalam keranjang dan naik ke atas batu. Dari balik deretan willow muncul seorang anak lelaki dengan pakaian berlumuran darah. Sepatunya tinggal sebelah. Setiap kali kaki kirinya menapak, ada bercak merah tertinggal di atas batu.
 
-Wen Shou meletakkan tanaman di dalam keranjang dan berdiri di atas batu untuk melihat keadaan di sepanjang tepian danau.
+Begitu melihat Wen Shou, anak itu berlari ke arahnya. Belum sepuluh langkah, kakinya tersangkut akar pohon.
 
-Seorang anak lelaki berlari dari balik deretan pohon willow. Pakaiannya berlumuran darah. Salah satu sepatunya telah hilang, sementara kaki kirinya meninggalkan bercak merah di atas bebatuan.
-
-Anak itu melihat keberadaannya dan segera berlari ke arahnya. Belum sampai sepuluh langkah, kakinya tersandung akar pohon.
-
-Wen Shou melompat turun dan menangkap tubuhnya sebelum wajah anak tersebut menghantam tanah.
+Wen Shou melompat turun dan menangkapnya sebelum wajahnya membentur tanah.
 
 “Paman, tolong ibuku!”
 
 “Di mana?”
 
-Lin Tian menunjuk ke arah datangnya.
+Lin Tian menunjuk ke belakang.
 
 “Di bawah pohon besar. Dia terluka. Obatnya sudah habis.”
 
-Wen Shou menggendongnya dan segera mengikuti arah yang ditunjukkan. Dalam beberapa lompatan, mereka telah melewati jarak yang sebelumnya ditempuh Lin Tian dengan berlari hingga kehabisan napas.
+Wen Shou menggendongnya dan berlari ke arah yang ditunjuk. Hanya dalam beberapa lompatan, mereka sudah melewati jarak yang tadi ditempuh Lin Tian sampai kehabisan napas.
 
-Di bawah sebuah pohon willow, seorang perempuan berpakaian putih duduk bersandar dengan kepala tertunduk.
-
-Wen Shou mengenali wajah perempuan itu.
+Di bawah sebatang willow, seorang perempuan berpakaian putih duduk bersandar dengan kepala tertunduk.
 
 “Shen Yue?”
 
-Ia segera menurunkan Lin Tian dan berlutut di sampingnya.
+Wen Shou segera menurunkan anak itu dan berlutut di sampingnya. Dua jari menekan pergelangan tangan Shen Yue, kemudian berpindah ke leher. Tak ada denyut di kedua tempat itu. Saat ia membuka kelopak mata perempuan itu, tampak garis-garis hitam sudah menjalar sampai ke sekeliling matanya.
 
-Dua jarinya menekan pergelangan tangan Shen Yue. Tidak menemukan denyut nadi, ia berpindah ke sisi leher, kemudian membuka kelopak mata perempuan itu.
+Wen Shou menempelkan telapak tangan di punggung Shen Yue dan mengalirkan tenaga dalam.
 
-Wajah Wen Shou berubah ketika melihat garis-garis hitam yang menjalar hingga ke sekitar kedua mata.
+Sesaat kemudian ia menarik tangannya kembali.
 
-Ia menempelkan telapak tangan pada punggung Shen Yue dan mengalirkan tenaga dalam. Beberapa saat kemudian, ia menghentikannya.
+Jantung Shen Yue sudah berhenti berdetak. Darahnya tak lagi mengalir. Sebagian besar meridian yang terhubung dengan organ dalamnya telah hancur.
 
-Jantung Shen Yue telah berhenti berdetak. Tidak ada lagi aliran darah di tubuhnya, dan sebagian besar meridian yang terhubung dengan organ dalamnya telah hancur.
-
-Wen Shou menarik kembali tangannya. Ia memperhatikan pakaian perempuan itu yang berlumuran darah, luka sayatan pada kedua lengannya, kemudian perahu yang kandas di tepian danau.
+Dari luka sayatan di kedua lengan perempuan itu, pandangan Wen Shou beralih ke perahu yang kandas di tepi danau.
 
 “Di mana ayahmu?”
 
-Lin Tian membuka mulut, tetapi segera mengurungkan niatnya. Ia teringat pesan ayahnya sebelum memasuki makam.
+Lin Tian membuka mulut, lalu teringat pesan ayahnya sebelum memasuki makam.
 
 “Paman, apakah ibuku bisa disembuhkan?”
 
-Wen Shou menoleh. Anak itu masih berjongkok di samping ibunya dengan kedua tangan memegang ujung pakaian perempuan tersebut.
+Anak itu masih berjongkok di samping Shen Yue, menggenggam tangan ibunya dengan kedua tangan.
 
 “Dari mana kalian datang?”
 
@@ -1168,38 +1068,46 @@ Lin Tian menunduk dan menggeleng.
 
 “Ayah melarangku memberitahukannya kepada orang lain.”
 
-Wen Shou tidak melanjutkan pertanyaannya.
+Wen Shou tak bertanya lagi.
 
-“Paman, apakah Paman tahu jalan menuju Sekte Pedang Awan Biru?”
+“Paman tahu jalan ke Sekte Pedang Awan Biru?”
 
-“Ibu menyuruhku mencari Paman Wen Shou. Katanya dia pandai mengobati orang.”
+“Untuk apa kau ke sana?”
+
+“Ibu menyuruhku mencari seseorang. Katanya dia pandai mengobati orang.”
+
+“Siapa?”
+
+“Paman Wen Shou.”
 
 Wen Shou terdiam.
 
-“Bisakah Paman mengantarku menemuinya?”
+“Paman kenal dia?”
 
-Wen Shou membungkukkan tubuh hingga wajah mereka sejajar.
+“Ya.”
+
+“Bisa antarkan aku menemuinya?”
+
+Wen Shou membungkuk sampai wajah mereka sejajar.
 
 “Akulah Wen Shou.”
 
-Lin Tian memandangi wajah lelaki di hadapannya. Jubah hijau, rambut yang diikat ke belakang, serta sebilah pedang bersarung hitam yang dilihatnya tadi di dekat keranjang obat.
-
-Ia mencoba mengingat kembali lukisan di ruang kerja ayahnya. Lelaki dalam lukisan itu memang terlihat jauh lebih muda, tetapi bentuk alis dan wajahnya memiliki banyak kemiripan dengan orang di hadapannya.
+Lin Tian memperhatikan rambut yang diikat ke belakang dan jubah hijau yang dikenakan lelaki itu. Dalam lukisan di ruang kerja ayahnya, pendekar yang berdiri di puncak gunung jauh lebih muda. Tetapi bentuk alisnya sama. Begitu pula wajahnya.
 
 “Benarkah Paman Wen?”
 
 Wen Shou mengangguk.
 
-Wajah Lin Tian seketika berubah cerah. Ia segera menarik tangan lelaki itu dan meletakkannya di atas pergelangan tangan ibunya.
+Wajah Lin Tian seketika berseri. Ia menarik tangan Wen Shou dan menempelkannya ke dada ibunya.
 
 “Kalau begitu, cepat obati ibuku, Paman Wen!”
 
-Wen Shou kembali memandang Shen Yue. Ia merapikan pakaian perempuan itu yang tersingkap ketika diperiksa tadi, kemudian menoleh kepada anak kecil di sampingnya.
+Wen Shou merapikan pakaian Shen Yue yang tersingkap, lalu berbalik kepada anak itu.
 
 “Siapa namamu, Nak?”
 
 “Lin Tian.”
 
-Wen Shou menatap mata anak itu.
+Wen Shou menatap matanya.
 
 “Tian'er, ibumu sudah meninggal.”
