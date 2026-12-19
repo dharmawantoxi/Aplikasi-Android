@@ -12,4 +12,4 @@ Masih pada hari kematian Shen Yue. Setelah memakamkan kedua orang tuanya, Lin Ti
 
 ## Revisi sinematik
 
-Bab 1 versi sinematik sudah ACC dan diterjemahkan (Chapter 1–5). Bab 2 sinematik ACC dan diterjemahkan (Chapter 6–8). Berikutnya bangun ulang Bab 3 dari inti alur `Draft/Bab-03-Murid-Ketiga.md`, bukan Harga Sebuah Nama. Baca arahan terbaru di akhir Pedoman. Jangan maju ke Bab 4 selama revisi ini.
+Bab 1 versi sinematik sudah ACC dan diterjemahkan (Chapter 1–5). Bab 2 sinematik ACC dan diterjemahkan (Chapter 6–8). Draf Bab 3 aktif, belum ACC: `Draft/Bab-03-Di-Antara-Kedua-Alis.md`. Baca arahan terbaru di akhir Pedoman. Jangan maju ke Bab 4 selama revisi ini.
