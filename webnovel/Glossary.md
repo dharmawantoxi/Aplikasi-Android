@@ -4,8 +4,8 @@ Keep personal names in family-name-first order. Retain Tian'er, Yue'er and Ling'
 
 | Indonesian | English |
 |---|---|
-| Kakek Fu / Paman Fu | Grandpa Fu / Uncle Fu |
-| Kakek (Lin Cangshan) | Grandfather |
+| Kakek Fu / Paman Fu | Grandpa Fu / Uncle Fu in speech; Fu in narration |
+| Kakek (Lin Cangshan) | Grandfather in speech; Lin Cangshan or his grandfather in narration |
 | Tuan Muda / Nyonya | Young Master / my lady |
 | Pil Pembakar Darah | Bloodburn Pill |
 | aula leluhur / makam leluhur | ancestral hall / ancestral tomb |

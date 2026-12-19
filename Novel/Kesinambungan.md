@@ -2,7 +2,9 @@
 
 Acuan resmi: [Bab 1](001.md) dan [Bab 2](002.md). Nomor di bawah merujuk bagian penyuntingan. Jangan gunakan versi lama.
 
-## Bab 1 — urutan aktif, menggantikan seluruh putaran terdahulu
+## Bab 1 — versi sinematik ACC, 9.143 kata
+
+Gunakan naskah 001.md untuk adegan sumber. Fu disebut dengan nama dalam narasi. Hanya satu pengawal kembali dari terowongan untuk melapor; nasibnya sesudah itu belum dinyatakan.
 
 - 1–2. Tian 7 tahun. Target topeng emas sejak awal: tangkap hidup. Perak mencocokkan gambar, kirim satu orang ke aula (selatan kebun bambu), dua ke gerbang selatan. Tian menyaksikan perak menyiksa Fu; Fu menahan pengejar, akhir Fu tidak diketahui. Yue memutar ke barat lalu utara. Laporan lama bukan lokasi terkini.
 - 3–4. Cangshan membunuh Changfeng. Pengakuan soal kepala pengawal belum terbukti. Emas pergi atas laporan, Zhentian membakar ruang kitab dan lolos, pisau paha kanan dicabut sebelum balutan. Sun Yao dilihat Zhentian mengambil darah, akses dan pengetahuan musuh belum pasti. Sutra hitam pada Cangshan, tanda lahir bahu kanan berbeda dari naga.
