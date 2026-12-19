@@ -12,12 +12,13 @@ Source: [Bab 1 — Malam Terakhir Keluarga Lin](../Novel/001.md), approved dialo
 
 Bab 1: **12,767 words**.
 
-Source: [Bab 2 — Suara dari Seberang Danau](../Novel/002.md), approved cinematic revision. Complete.
+Source: [Bab 2 — Suara dari Seberang Danau](../Novel/002.md), approved dialogue revision. Complete.
 
 | Chapter | Source lines | Story words |
 |---|---|---:|
-| [6. The Whistle on the Red Cord](006.md) | 5–283 | 2,683 |
-| [7. A Voice Across the Lake](007.md) | 285–579 | 2,691 |
-| [8. Two Short Blasts, One Long](008.md) | 581–887 | 2,671 |
+| [6. The Whistle on the Red Cord](006.md) | 5–239 | 2,328 |
+| [7. A Voice Across the Lake](007.md) | 241–463 | 2,446 |
+| [8. The Man Behind His Father](008.md) | 465–695 | 2,418 |
+| [9. Two Short Blasts, One Long](009.md) | 697–913 | 2,340 |
 
-Bab 2: **8,045 words**. Total: **20,812 words**. Next: Chapter 9 upon approval of Bab 3.
+Bab 2: **9,532 words**. Total: **22,299 words**. Next: Chapter 10 upon approval of Bab 3.

@@ -38,3 +38,4 @@ Keep personal names in family-name-first order. Retain Tian'er, Yue'er and Ling'
 | Gunung Salju | Snow Mountain |
 | Tabib Sun | Physician Sun |
 | titian kayu | wooden bridge / footbridge |
+| dua tiupan pendek, satu panjang | two short blasts, one long |

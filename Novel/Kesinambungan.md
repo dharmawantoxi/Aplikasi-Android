@@ -17,7 +17,7 @@ Gunakan naskah 001.md untuk adegan sumber. Fu disebut dengan nama dalam narasi. 
 
 B5 ayah melarang membuka asal dan menekankan pertanyaan tentang dirinya; B10 ibu melarang memperlihatkan kitab kepada orang yang ditemui. Mencari Wen bukan izin membuka semua rahasia. Cek siapa tahu apa setiap perkenalan, pemeriksaan luka, pengungkapan kitab. Bedakan temuan, dugaan dan pengakuan. Jangan paksa akhir menggantung per 1.000 kata. Sebelum bab baru rencanakan satu bab, uji sebab akibat dua arah, ikuti [prosedur prapenyerahan](PraKirim.md) dan kirim status hanya setelah bab lengkap diperiksa ulang.
 
-## Bab 2 — Suara dari Seberang Danau (ACC)
+## Bab 2 — Suara dari Seberang Danau (revisi dialog ACC, 8.310 kata)
 
 - Pagi di Danau Bulan Sabit. Wen mengenali putra Zhentian lewat kisah jendela. Tian tetap menyembunyikan kitab di balik kain putih. Tidak ada surat. Perintah kedua orang tua tetap berlaku.
 - Di makam, darah tidak membuka pintu. Sun Yao menyimpan salinan jalur air. Zhentian melihat tandu Cangshan kosong; nasib Cangshan dan Fu belum pasti. Zhao mengaku orangnya menjemput tawanan di jalan menuju bekas tambang. Jangan memberi Tian atau Wen pengetahuan dari adegan yang tidak mereka saksikan.
