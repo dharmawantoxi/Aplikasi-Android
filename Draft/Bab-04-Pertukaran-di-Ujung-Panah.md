@@ -282,6 +282,16 @@ Pengawal itu menatapnya dengan rahang terkatup. Wen Shou tidak mengulangi pertan
 
 Pengawal itu ragu sebentar. “Belum. Sejak tadi pagi hanya bisa memegang mangkuk dengan dua tangan.”
 
+Lin Tian berdiri dua langkah di belakang Wen Shou. Ia sudah di sana sejak pengawal itu ditarik melewati pagar.
+
+“Kenapa kalian mau menangkap aku hidup-hidup?”
+
+Pengawal itu menoleh ke anak itu. Rahangnya yang terkatup perlahan mengendur. “Aku cuma bawa gambar.” Ia menelan ludah. “Perintahnya jangan dilukai anak itu. Selebihnya bukan urusan orang sepertiku.”
+
+“Siapa yang memberi perintah?”
+
+“Utusan Pertama.” Pengawal itu menatap tanah. “Kami cuma menerima gambar dan urutan berangkat. Siapa di atasnya lagi — itu urusan yang lebih besar daripada kepalaku.”
+
 Wen Shou berdiri. “Makan. Nanti kuceritakan apa yang akan terjadi padamu.”
 
 “Kau tidak akan membunuhku?” tanya pengawal itu ke belakang.
@@ -322,7 +332,15 @@ Lin Cangshan tidak menjawab. Ia memandang cucunya yang masih berdiri dengan tang
 
 Lin Tian menelan ludah. “Aku tidak bilang apa-apa. Yang bilang Sun Yao.”
 
-“Aku tahu.” Lin Cangshan mengetuk tanah dengan ujung pedang yang sudah kembali ke tangannya. “Dan kau tidak akan berhenti bertanya tentang hal itu juga, kan?”
+“Aku tahu.” Lin Cangshan mengetuk tanah dengan ujung pedang yang sudah kembali ke tangannya.
+
+Lin Tian menelan ludah. “Kakek. Kenapa mereka mau menangkap aku hidup-hidup? Yang lain boleh dibunuh — aku tidak.”
+
+Lin Cangshan tidak menjawab segera. “Karena mereka sudah mengenalmu jauh sebelum malam itu.” Ia mengetuk tanah sekali lagi. “Pelukis yang menggambar wajahmu datang tiga bulan lalu. Orang itu tahu di mana kau tidur dan berapa lama kau di ruang belajar — sebelum ada seorang pun di keluarga ini sadar ada bahaya.”
+
+“Kau tahu siapa yang memerintahkan semuanya?”
+
+“Belum semuanya.” Wajah kakeknya menjadi lebih tegang. “Dan kau tidak akan berhenti bertanya setelah ini juga, kan?”
 
 “Apa?” tanya Lin Tian, sebelum sadar bahwa pertanyaannya yang tertunda sejak danau sudah terbaca di wajahnya.
 
@@ -330,7 +348,7 @@ Lin Tian menelan ludah. “Aku tidak bilang apa-apa. Yang bilang Sun Yao.”
 
 Lin Tian tidak mengangguk. Ia hanya menunggu.
 
-“Besok,” kata Lin Cangshan. “Hari ini kita kubur Fu, kita periksa enam orang itu, dan kita tutup gerbang sebelum matahari terbenam.” Ia menatap jalan yang kosong di depan mereka. “Besok, kalau kau masih mau bertanya, aku akan jawab — supaya kau tahu apa yang harus kau pelajari lebih dulu.”
+“Besok,” kata Lin Cangshan. “Hari ini kita kubur Fu, kita periksa enam orang itu, dan kita tutup gerbang sebelum matahari terbenam.” Ia menatap jalan yang kosong di depan mereka. “Sebelum fajar kita keluar lembah ini. Zhao sudah tahu yang kita sembunyikan — dia akan kembali dengan lebih banyak orang.” Matanya kembali ke cucunya. “Besok, kalau kau masih mau bertanya, aku akan jawab sebagian yang belum kuberitahu — termasuk cara aku melempar pedang itu. Supaya kau tahu apa yang harus kau pelajari lebih dulu.”
 
 Wen Shou mengangkat keranjang obatnya dari anak tangga dan menepuk tutupnya dua kali. Gasing kayu di dalamnya bergerak sedikit. “Kalau begitu besok kita mulai dari langkah kaki. Bukan dari pedang.”
 
