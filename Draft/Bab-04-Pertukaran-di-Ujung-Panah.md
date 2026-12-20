@@ -38,7 +38,7 @@ Wen Shou menarik Sun Yao setengah langkah ketika tawanan itu mencoba mencondongk
 
 “Hitunganmu selalu tepat.”
 
-“Hitungan musuh juga.” Wen Shou memperketat simpul di tangan Sun Yao sedikit sampai tawanan itu meringis. “Mereka berdiri supaya terlihat. Itu berarti mereka masih bisa dipakai sebagai tawaran.”
+“Dan enam itu disengaja.” Wen Shou memperketat simpul di tangan Sun Yao sedikit sampai tawanan itu meringis. “Mereka berdiri di situ supaya kita melihatnya. Artinya, mereka masih bisa ditukar.”
 
 Lin Tian berdiri mendengarkan dengan tangan di saku. Ia tidak ikut menghitung, tetapi ia menyimpan setiap angka yang diucapkan — enam, dua, satu tabib — dan mencocokkannya dengan wajah-wajah yang tadi ia lihat dari atas dinding. Di dalam kepalanya, angka itu sudah berubah menjadi nama: perempuan tua yang selalu mengambil roti pertama dari dapur sebelum subuh, dua lelaki yang bertukar tangan di bahu seperti orang yang sudah lama mengangkat karung bersama, dan yang duduk dengan kain kepala yang pernah meminjamkan kapaknya kepada Fu untuk membelah kayu bakar.
 
@@ -84,7 +84,7 @@ Wen Shou hanya mengangguk. Tidak ada perubahan di wajahnya, tetapi tali di tanga
 
 Dari ujung jalan, terdengar derit dua pasang roda kecil disertai derap langkah yang berselang.
 
-Itu bukan kereta barang. Itu sebuah usungan beroda yang ditutup kain, digiring empat orang, diiringi dua baris pengawal yang berjalan tanpa tombak — hanya golok di pinggang, dan langkah mereka diatur oleh satu tarikan napas panjang setiap empat langkah. Udara di jalan menjadi berdebu, dan dari balik kain itu terdengar sesekali bunyi kain yang tersentak oleh batuk — pendek, tertahan, seperti orang yang menekan sesuatu dengan dada sampai ia kembali masuk. Sun Yao yang berjalan di tali Wen Shou menatap usungan itu dengan tangan yang mengepal di balik bebatnya. Di sisi lain jalan, seorang pemanah naik ke atas batu besar dan duduk dengan lutut terangkat, busur tergeletak di pangkuan. Bahunya masih dibalut kain, dan tangan kirinya yang menarik tali busur bergerak lebih lambat dari tangan kanan.
+Itu bukan kereta barang. Itu sebuah usungan beroda yang ditutup kain, digiring empat orang, diiringi dua baris pengawal yang berjalan tanpa tombak — hanya golok di pinggang, dan langkah mereka diatur oleh satu tarikan napas panjang setiap empat langkah. Udara di jalan menjadi berdebu, dan dari balik kain itu terdengar sesekali bunyi kain yang tersentak oleh batuk — pendek dan tertahan. Sun Yao yang berjalan di tali Wen Shou menatap usungan itu dengan tangan yang mengepal di balik bebatnya. Di sisi lain jalan, seorang pemanah naik ke atas batu besar dan duduk dengan lutut terangkat, busur tergeletak di pangkuan. Bahunya masih dibalut kain, dan tangan kirinya yang menarik tali busur bergerak lebih lambat dari tangan kanan.
 
 Wen Shou memandang pemanah itu sebentar. “Yang di batu. Satu dari dua yang mundur dari hutan utara.”
 
@@ -98,9 +98,9 @@ Wen Shou memandang pemanah itu sebentar. “Yang di batu. Satu dari dua yang mun
 
 Lin Cangshan mengangguk pelan. “Jangan mulai dari dia.”
 
-“Tidak akan.” Wen Shou memiringkan kepalanya setengah derajat ke arah lapangan latihan. “Kalau busurnya turun, ia harus melihatku lebih dulu sebelum matanya sampai ke gerbang.”
+“Tidak akan.” Wen Shou memiringkan kepalanya setengah derajat ke arah lapangan latihan. “Kalau ia menembak, ia harus melewatiku lebih dulu.”
 
-Lin Cangshan menatap cucunya sebentar, lalu kembali ke jalan. “Maka kita atur jaraknya supaya tidak satu pihak pun berada di tempat yang salah.”
+Lin Cangshan menatap cucunya sebentar, lalu kembali ke jalan. “Maka kita jaga jaraknya supaya tidak ada yang berdiri tanpa perlindungan.”
 
 Usungan tertutup itu berhenti di tengah jalan, jarak dua puluh langkah dari gerbang. Kainnya tidak dibuka. Sebuah suara datang dari balik kain itu, sedikit serak, dan berhenti di tengah kata untuk menelan ludah.
 
@@ -118,11 +118,11 @@ Lin Cangshan tidak menjawab. Pedang di tangannya tetap menyentuh tanah.
 
 “Supaya busur di batu itu tidak bisa melihat semua orang,” balas suara dari balik kain.
 
-“Supaya busur di batu itu punya pilihan yang sama dengan kita.” Wen Shou tidak menaikkan suaranya. “Kau boleh menolak. Aku akan duduk di bawah bayang pagar dengan tabibmu, dan kita lihat siapa yang muntah lebih dulu.”
+“Supaya semua orang di sini punya risiko yang sama.” Wen Shou tidak menaikkan suaranya. “Kau boleh menolak. Aku akan duduk di sini bersama tabibmu. Kita lihat siapa yang bertahan lebih lama.”
 
 Dari balik kain terdengar suara yang ingin menjadi tawa, tetapi berubah menjadi batuk pendek. Ketika batuk itu berakhir, kain itu tenang kembali, dan selama beberapa tarikan napas tidak ada yang bergerak. Lin Tian menghitung napasnya sendiri sampai sepuluh sebelum suara itu datang lagi.
 
-“Fu sudah kubawa pulang sendiri,” kata Zhao Wuhen. “Yang kuminta hanya dia. Tabibku.” Suara itu menjadi lebih rendah, dan kali ini tidak ada tawa di dalamnya. “Tangan kananku belum bisa membuka, Guru. Sejak tadi pagi aku muntah tiap kali bergerak. Kau yang mengajariku menghitung jarak — sekarang hitunglah, berapa lama lagi aku bisa memegang pedang dengan tangan begini.”
+“Fu bukan yang kuminta,” kata Zhao Wuhen. “Yang kuminta hanya dia. Tabibku.” Suara itu menjadi lebih rendah, dan kali ini tidak ada tawa di dalamnya. “Tangan kananku belum bisa membuka, Guru. Sejak tadi pagi aku muntah tiap kali bergerak. Kau yang mengajariku menghitung jarak — sekarang hitunglah, berapa lama lagi aku bisa memegang pedang dengan tangan begini.”
 
 “Kalau kau butuh tabib,” kata Lin Cangshan, “kau tidak akan mengirim orang-orang itu ke lapangan latihan dengan tangan kosong.”
 
@@ -132,7 +132,7 @@ Dari balik kain terdengar suara yang ingin menjadi tawa, tetapi berubah menjadi 
 
 Kain itu tenang sebentar. “Mereka makan.”
 
-“Enam orang makan dari tangan yang membunuh tuan mereka.” Lin Cangshan mengetuk tanah dengan ujung pedang. “Itu bukan pilihan, Zhao. Itu angka.”
+“Enam orang makan dari tangan yang membunuh tuan mereka.” Lin Cangshan mengetuk tanah dengan ujung pedang. “Itu bukan pilihan, Zhao. Kau hanya menghitung mereka.”
 
 Lin Tian memandang enam orang itu. Dua yang bertongkat, yang duduk dengan kain kepala, tiga yang berdiri dengan bahu jatuh — enam. Di depan mereka, pengawal baju kelabu tetap berdiri paling tegak. Tidak ada yang memegang senjata. Tidak ada yang berlari. Perempuan tua dengan kain kebun di pinggang bahkan sudah menoleh ke arah dapur, seolah jalan pulangnya adalah jalan menuju api yang masih menyala.
 
@@ -140,15 +140,15 @@ Lin Tian memandang enam orang itu. Dua yang bertongkat, yang duduk dengan kain k
 
 Kain itu tidak bergerak selama beberapa tarikan napas. “Fu adalah orangku.”
 
-“Fu adalah orang yang menggigit peluit sampai berbekas.” Lin Cangshan mengangkat pedangnya setinggi dada, bukan ke arah usungan, hanya supaya suaranya tidak perlu diturunkan. “Kau yang menyuruhnya mengambil peluit itu. Kau yang tahu dia tidak akan pulang tanpa membawa sesuatu. Maka jenazahnya kau terima, atau pertukaran ini tidak terjadi di depan gerbangku.”
+“Fu memang orangmu, Zhao.” Lin Cangshan mengangkat pedangnya setinggi dada, bukan ke arah usungan, hanya supaya suaranya tidak perlu diturunkan. “Kau yang menyuruhnya mengambil peluit itu. Kau yang tahu dia tidak akan pulang tanpa membawa sesuatu. Maka jenazahnya kau terima, atau pertukaran ini tidak terjadi di depan gerbangku.”
 
 “Pertukaran ini tidak terjadi dimanapun kalau tabibku tidak sampai ke tempatku hidup-hidup.”
 
-“Dia sudah berdiri dua puluh langkah dari tempatmu.” Wen Shou menepuk bahu Sun Yao dua kali — satu untuk maju. “Dan tiga jarinya masih menempel pada tangannya. Itu lebih banyak daripada yang bisa kau katakan untuk dirimu sendiri.”
+“Dia sudah berdiri dua puluh langkah dari tempatmu.” Wen Shou menepuk bahu Sun Yao dua kali — satu untuk maju. “Tiga jarinya masih ada di tangannya. Sedangkan tanganmu sendiri sudah tidak bisa membuka.”
 
 Sun Yao menarik tali itu sampai Wen Shou mendengarkan desisnya sendiri. “Kau tidak akan—”
 
-“Duduk,” kata Wen Shou, dan menekan simpul di tangan kanan tawanan itu hanya sedikit. Sun Yao berlutut di tanah dengan suara tertahan. “Kau yang bilang kau cuma tabib. Maka duduk seperti tabib, bukan seperti orang yang sedang menawar nyawa.”
+“Duduk,” kata Wen Shou, dan menekan simpul di tangan kanan tawanan itu hanya sedikit. Sun Yao berlutut di tanah dengan suara tertahan. “Kau sendiri yang bilang kau cuma tabib. Kalau begitu, duduk dan diam.”
 
 Dari balik kain itu tidak ada jawaban. Kemudian derit roda kecil bergerak mundur dua langkah, dan seorang pengawal melangkah keluar dari barisan, membawa tiga ikat tali tambahan.
 
@@ -156,7 +156,7 @@ Dari balik kain itu tidak ada jawaban. Kemudian derit roda kecil bergerak mundur
 
 “Dan busur di batu itu tetap di batu,” tambah Lin Cangshan.
 
-“Tetap di batu,” ulang Wen Shou. “Kalau busurnya turun sebelum kedua kelompok bertemu, tangan kiri tabibmu yang akan kulepas lebih dulu. Bukan dari pergelangan.”
+“Tetap di batu,” ulang Wen Shou. “Kalau ia menembak sebelum kedua kelompok bertemu, aku lepas tangan kiri tabibmu.”
 
 “Anak itu tetap di balik gerbang selama pertukaran.” Kain itu bergerak, seolah penghuninya menunjuk. “Aku tidak mau anak panah liar mengenai pewaris keluarga Lin karena salah hitung.”
 
@@ -172,7 +172,7 @@ Sun Yao mendadak menoleh ke arah usungan tertutup di tengah jalan dan menarik ta
 
 Maka A-Shun berjalan ke kereta dengan tali di tangannya. Ia berhenti di sisi selimut tebal untuk waktu yang lebih lama daripada yang diperlukan, menepuk ujung kain yang menutupi jari-jari patah Fu dua kali, seperti menepuk bahu orang yang sedang tidur. Ketika ia mengangkat ujung selimut itu, matanya tertutup sebentar. Dua pengawal dari barisan Zhao datang memegang sisi belakang kain itu tanpa diminta — tangan mereka menjauh dari pinggang sejak memegang kain, dan Wen Shou memandang mereka sampai berdiri di posisi yang benar.
 
-Sebelum berangkat, A-Shun melipat ujung selimut yang menutupi wajah Fu sampai hanya rambut putihnya yang tersisa, lalu membetulkan simpul di kaki kain itu untuk kedua kalinya. “Aku kembalikan dia seperti dia pergi,” bisiknya, lebih kepada dirinya sendiri daripada kepada siapa pun. “Bukan seperti aku menemukannya di gentong.” Pengawal dari barisan Zhao memandangnya melakukan itu tanpa berkata-kata, dan untuk pertama kalinya tangan lelaki itu tidak bergerak mendekati pinggang.
+Sebelum berangkat, A-Shun melipat ujung selimut yang menutupi wajah Fu sampai hanya rambut putihnya yang tersisa, lalu membetulkan simpul di kaki kain itu untuk kedua kalinya. “Aku bawa dia pulang seperti saat dia berangkat,” bisiknya kepada dirinya sendiri. “Bukan seperti saat aku menemukannya di gentong.” Pengawal dari barisan Zhao memandangnya melakukan itu tanpa berkata-kata, dan untuk pertama kalinya tangan lelaki itu tidak bergerak mendekati pinggang.
 
 Tiga orang berjalan ke tengah jalan membawa Fu di antara mereka. Sepanjang jalan tidak ada yang bicara, dan langkah mereka disetel ke langkah paling lambat di antara semua orang yang berjalan pada hari itu.
 
@@ -214,7 +214,7 @@ Kemudian usungan itu berbalik. Sebelum barisan menjauh, kedua pengawal yang meme
 
 Dan pengawal baju kelabu itu tidak berhenti.
 
-Ia baru saja melewati pagar ketika tangannya bergerak ke pinggang — gerakan yang sudah dilatih berulang kali, tanpa ragu, tanpa suara. Bukan gerakan orang yang baru kehilangan senjata; itu gerakan orang yang tahu persis di mana senjatanya akan berada kalau ia masih memilikinya. Pisau pendek muncul di antara jari-jarinya dari lipatan bajunya, dan tubuhnya berbelok ke arah usungan tempat Lin Cangshan duduk dengan pedang terulur di tanah.
+Ia baru saja melewati pagar ketika tangannya bergerak ke pinggang — gerakan yang sudah dilatih berulang kali, tanpa ragu, tanpa suara. Bukan gerakan orang yang panik. Itu gerakan orang yang sudah berlatih berkali-kali. Pisau pendek muncul di antara jari-jarinya dari lipatan bajunya, dan tubuhnya berbelok ke arah usungan tempat Lin Cangshan duduk dengan pedang terulur di tanah.
 
 “BAHAYA!”
 
@@ -230,7 +230,7 @@ Pedang Wen Shou — yang tidak ada di tangannya — tetap di tangan Lin Cangshan
 
 Yang bergerak adalah kaki Wen Shou. Satu langkah, dan bahu pengawal itu sudah menabrak pagar kayu. Kayu itu berderit, tetapi tidak patah. Tangan pengawal itu mencari pegangan di bilah pagar, menemukan udara, dan Wen Shou mengangkat dagunya dengan telapak tangan terbalik sampai kepala itu menoleh ke langit. Lutut yang satu lagi jatuh ke tanah, dan tangan yang kosong dipaksa membelakangi punggung dalam satu simpul yang tidak memberi ruang untuk bergerak.
 
-Seluruh urutan itu berlangsung lebih pendek daripada satu teriakan A-Shun yang terpotong di tengah.
+Semua itu selesai sebelum suara teriakan Lin Tian hilang.
 
 “Lepaskan!” teriak Zhao Wuhen dari balik kain. Suaranya pecah di kata kedua.
 
@@ -254,11 +254,11 @@ Wen Shou menunggu sampai Lin Cangshan mengangguk sekali. Kemudian ia menarik pen
 
 “Wen Shou.” Suara dari balik kain itu kini hanya bisikan yang dipaksa keluar. “Tabibku sudah di tangan orangku. Ingat itu.”
 
-“Tabibmu kehilangan dua jari di tangan kanan karena kesalahannya sendiri.” Wen Shou melangkah mundur dua langkah ke sisi gerbang, mengambil ujung tali yang tergeletak di tanah, dan melipatnya rapi. “Suruh dia mengobati tanganmu sebelum mengobati ambisi.”
+“Tabibmu kehilangan dua jari di tangan kanan karena kesalahannya sendiri.” Wen Shou melangkah mundur dua langkah ke sisi gerbang, mengambil ujung tali yang tergeletak di tanah, dan melipatnya rapi. “Suruh dia mengobati tanganmu lebih dulu.”
 
 Sun Yao belum terlihat. Yang terlihat hanyalah kain usungan yang bergerak mundur, diiringi dua baris pengawal, dan pemanah di atas batu besar yang berdiri perlahan dengan busur tetap di tangan kanan.
 
-Kemudian dari balik kain itu, suara Sun Yao datang — jauh lebih kuat daripada yang seharusnya dimiliki orang yang baru kehilangan dua jari, seperti orang yang tahu bahwa ini adalah satu-satunya kali suaranya akan didengar oleh orang yang tepat.
+Kemudian dari balik kain itu, suara Sun Yao datang — jauh lebih kuat daripada yang seharusnya dimiliki orang yang baru kehilangan dua jari, seperti orang yang tahu ini kesempatan terakhirnya.
 
 “Zhao Wuhen!” Suara itu memecah jalan yang sudah hampir tenang. “Cincin di tangan anak itu — yang kau tanyakan padaku di bawah lantai — cara mengambilnya hanya bisa ditanyakan kepada Guru! Jangan biarkan dia mati, dan jangan biarkan anak itu pergi!”
 
@@ -290,7 +290,7 @@ Wen Shou berdiri. “Makan. Nanti kuceritakan apa yang akan terjadi padamu.”
 
 “Kau tidak akan membunuhku?” tanya pengawal itu ke belakang.
 
-“Belum.” Wen Shou berhenti setengah langkah. “Kau masih punya harga — sebagai tawaran untuk pertukaran berikutnya, selama Zhao Wuhen masih menghitung orang-orangnya.”
+“Belum.” Wen Shou berhenti setengah langkah. “Kau belum kubunuh karena kau masih bisa ditukar. Zhao Wuhen masih menghitung orang-orangnya.”
 
 Ia meninggalkan lelaki itu dengan A-Shun yang kembali membawa semangkuk nasi dan pandangan yang ingin bertanya banyak hal.
 
@@ -302,7 +302,7 @@ Lin Cangshan duduk kembali di atas usungan. Ia mengulurkan pedangnya kepada Wen 
 
 Sebelum pergi, A-Shun berhenti di sisi Lin Cangshan. “Yang paling tua bilang dapurnya masih ada beras, Tuan Besar. Dia yang tahu — empat puluh tahun dia masak di rumah ini.”
 
-“Maka suruh dia masak.” Lin Cangshan tidak membuka mata. “Nasi pertama bukan untuk kita.”
+“Maka suruh dia masak.” Lin Cangshan tidak membuka mata. “Nasi pertama untuk mereka, bukan untuk kita.”
 
 A-Shun berhenti lagi di ambang. “Satu lagi, Tuan Besar. Tadi siang ada dua penunggang berdiri di tikungan jalan menuju pasar — tidak lewat, hanya berdiri. Yang paling tua bilang mereka sudah ada di sana sejak sebelum kita kembali dari danau.”
 
@@ -318,7 +318,7 @@ A-Shun pergi dengan orang-orang yang berjalan tertatih-tatih ke dalam halaman. D
 
 “Kita dapat enam orang yang masih hidup.” Lin Cangshan membuka matanya. “Dan kita tahu Zhao Wuhen muntah setiap kali bergerak. Itu dua hal yang tidak kita punya tadi pagi.”
 
-“Satu hal lagi yang kita punya tadi pagi,” kata Wen Shou, “dan baru saja hilang.”
+“Ada satu hal yang tadi pagi masih rahasia,” kata Wen Shou, “sekarang sudah tidak.”
 
 Lin Cangshan tidak menjawab. Ia memandang cucunya yang masih berdiri dengan tangan menekan peluit di sakunya.
 
@@ -342,7 +342,7 @@ Ketika matahari mulai condong ke barat, Wen Shou menarik dua bilah kayu penahan 
 
 “Malam ini kau tidur di dalam,” kata Wen Shou kepada Lin Tian tanpa menoleh. “Bukan karena kau tidak boleh berjaga. Karena besok kau harus bisa berjalan jauh tanpa berhenti.”
 
-Lin Tian tidak menjawab. Ia sudah berdiri di ambang sejak usungan kakeknya dibawa masuk, memandang jalan yang kosong sampai garis-garis cahaya terakhir berpindah ke dinding seberang. Di kepalanya, suara Sun Yao masih berputar — bukan karena kata-katanya, tetapi karena cara lelaki itu menoleh sekali sebelum kain usungan jatuh, seperti orang yang sudah menghitung berapa langkah yang tersisa sebelum semua pilihan tertutup.
+Lin Tian tidak menjawab. Ia sudah berdiri di ambang sejak usungan kakeknya dibawa masuk, memandang jalan yang kosong sampai garis-garis cahaya terakhir berpindah ke dinding seberang. Di kepalanya, suara Sun Yao masih berputar — bukan karena isi kata-katanya, tetapi karena ia tahu persis kapan harus mengucapkannya.
 
 Di balik tembok, enam orang yang pulang memakan roti yang belum pernah mereka lihat sejak semalam. Di selokan tepi jalan, pisau pengawal baju kelabu masih tergeletak di air yang mengalir pelan — A-Shun sudah mengambilnya dan menaruhnya di bawah batu dekat gerbang, tempat semua orang bisa melihatnya. Dan di halaman, kuda pincang itu mengangkat kepala, menoleh ke arah gerbang yang tidak ditutup, lalu kembali makan jerami yang tersisa di palangnya.
 
