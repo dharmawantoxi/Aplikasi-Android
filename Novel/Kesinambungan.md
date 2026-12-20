@@ -36,7 +36,7 @@ B5 ayah melarang membuka asal dan menekankan pertanyaan tentang dirinya; B10 ibu
 
 ## Bab 4 — Pertukaran di Ujung Panah (ACC)
 
-- Pertukaran terjadi di tengah jalan depan gerbang pemandian, bukan di lapangan latihan. Enam orang keluarga yang masih hidup kembali ke halaman dan belum tahu apa pun; jenazah Fu diserahkan ke pihak Zhao tanpa ucapan.
+- Pertukaran terjadi di tengah jalan depan gerbang pemandian, bukan di lapangan latihan. Enam orang keluarga yang masih hidup kembali ke halaman dan belum tahu apa pun; jenazah Fu dikubur hari itu juga sebelum keluarga meninggalkan lembah.
 - Pengawal baju kelabu (yang lolos dari pemandian) bergerak dengan pisau tersembunyi ke arah Lin Cangshan; Lin Tian berteriak, Wen Shou melumpuhkannya dalam sekejap tanpa senjata. Pengawal itu kini tawanan pihak keluarga, terikat di jeruji kereta, masih hidup untuk ditukar nanti. Ia mengaku perintah datang dari Utusan Pertama dan pesannya: jangan lukai anak itu.
 - Sun Yao kembali ke Zhao Wuhen, berteriak bahwa cincin di tangan anak hanya bisa diambil dengan cara yang diketahui Lin Cangshan. Zhao kini tahu Lin Tian memegang cincin. Tangan kanan Sun cacat (tiga jari), tapi masih bisa mengobati; tangan kanan Zhao belum bisa membuka, muntah darah sejak tadi pagi.
 - Dua penunggang menjaga tikungan jalan menuju pasar; jalan keluar lembah dijaga, satu cabang muara selatan tertutup longsoran. Lin Cangshan memutuskan keluar lembah sebelum fajar. Belum disebut jalur mana.
