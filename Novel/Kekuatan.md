@@ -20,3 +20,8 @@ Wen tidak terluka di bahu, masih membawa pedang, tidak membawa busur. Jangan gun
 ## Bab 3 — ACC
 
 Sun mengancam lewat kawat pada jarum di tengkuk sandera, bukan duel setara Wen. Cangshan tetap mampu mengatasi pengawal setelah jarum dicabut tetapi kemudian roboh dan perlu belat. Tian membantu lewat pengetahuan pemandian, bukan kemampuan tempur. Zhao muntah darah dan sulit membuka genggaman kanan; jangan pulihkan tanpa sebab.
+
+
+## Bab 4 — ACC
+
+Sun kembali cacat ke Zhao: tangan kanan tiga jari, tapi tangan kiri masih bisa bekerja — jangan pulihkan tangan kanan tanpa sebab. Zhao belum bisa membuka genggaman kanan dan muntah darah; jangan pulihkan tanpa sebab. Pengawal tawanan bukan ancaman bagi master. Pemanah utara (bahu kiri) tetap di sisi Zhao, busur tangan kanan. Lin Cangshan bertahan berdiri singkat dengan pedang Wen lalu duduk kembali — kaki kiri dibelat, jangan biarkan ia bertarung penuh. Wen Shou tidak terluka; tanpa busur (busur patah di Bab 2), senjata: pedang di Cangshan, tali, pisau rampasan di ikat pinggang.

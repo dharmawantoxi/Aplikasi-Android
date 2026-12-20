@@ -32,3 +32,13 @@ B5 ayah melarang membuka asal dan menekankan pertanyaan tentang dirinya; B10 ibu
 - Tian mengulurkan pisau melalui lubang pembuangan. Cangshan memutus dua jari kanan Sun; Wen mencabut jarum. Satu pengawal lolos dan melapor. Cangshan terluka, kaki kiri dibelat, bertongkat, memegang pedang Wen. Ia tahu kedua orang tua Tian meninggal dan letak makam. Wen membawa keranjang dan menjaga Sun yang terikat.
 - Zhao terluka, masih mengendalikan tawanan di persimpangan. A-Shun membawa jenazah Fu dalam gentong dan mengembalikan peluit kepada Tian yang menyimpannya bersama potongan tali merah. Jenazah dibungkus dan dibawa masuk halaman dengan kereta. Pesan pada penanda buku bambu disimpan kembali di jubah Fu. Pertukaran Sun dengan penyintas di tempat latihan pedang belum disepakati. Usungan menjauh; jangan pastikan posisi Zhao tanpa bukti baru.
 - Tian mengetahui Zhao murid kakeknya bersama Zhentian. Wen sahabat lama, bukan saudara seperguruan. Tian ingin belajar membunuh Zhao; kakeknya belum menjawab pertanyaan tentang mengenali wajah Zhao sebelum melempar pedang. Wen menunjukkan sasaran panah pertama. Belum ada janji menerima murid.
+
+
+## Bab 4 — Pertukaran di Ujung Panah (ACC)
+
+- Pertukaran terjadi di tengah jalan depan gerbang pemandian, bukan di lapangan latihan. Enam orang keluarga yang masih hidup kembali ke halaman dan belum tahu apa pun; jenazah Fu diserahkan ke pihak Zhao tanpa ucapan.
+- Pengawal baju kelabu (yang lolos dari pemandian) bergerak dengan pisau tersembunyi ke arah Lin Cangshan; Lin Tian berteriak, Wen Shou melumpuhkannya dalam sekejap tanpa senjata. Pengawal itu kini tawanan pihak keluarga, terikat di jeruji kereta, masih hidup untuk ditukar nanti. Ia mengaku perintah datang dari Utusan Pertama dan pesannya: jangan lukai anak itu.
+- Sun Yao kembali ke Zhao Wuhen, berteriak bahwa cincin di tangan anak hanya bisa diambil dengan cara yang diketahui Lin Cangshan. Zhao kini tahu Lin Tian memegang cincin. Tangan kanan Sun cacat (tiga jari), tapi masih bisa mengobati; tangan kanan Zhao belum bisa membuka, muntah darah sejak tadi pagi.
+- Dua penunggang menjaga tikungan jalan menuju pasar; jalan keluar lembah dijaga, satu cabang muara selatan tertutup longsoran. Lin Cangshan memutuskan keluar lembah sebelum fajar. Belum disebut jalur mana.
+- Lin Tian menuntut jawaban: kenapa ia dicari hidup-hidup. Cangshan mengaku sudah mengenali ancaman jauh sebelum malam itu (pelukis tiga bulan lalu) dan berjanji menjawab sebagian besok, termasuk soal lemparan pedangnya kepada Zhao. Belum ada janji menerima murid; Wen menyebut latihan dimulai dari langkah kaki.
+- A-Shun masih kusir; kuda pincang di halaman; keranjang obat Wen di dalam ambang gerbang; peluit bambu + potongan tali merah di kantong Lin Tian; gasing di keranjang.

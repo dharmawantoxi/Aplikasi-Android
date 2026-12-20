@@ -42,3 +42,7 @@ Keep personal names in family-name-first order. Retain Tian'er, Yue'er and Ling'
 | Tuan Besar (sapaan A-Shun kepada Lin Cangshan) | Old Master |
 | pemandian keluarga Lin | the Lin family’s baths |
 | penanda buku bambu | bamboo bookmark |
+| usungan | litter |
+| lapangan latihan | practice yard |
+| kain kebun | gardening cloth |
+| gasing | spinning top |
