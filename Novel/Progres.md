@@ -1,11 +1,11 @@
 # Progres — Takhta di Atas Tulang Belulang
 
-**4 dari 3.000 bab disetujui · 27.941 kata.** [Bab 1 — Malam Terakhir Keluarga Lin](001.md) · ACC · 6.834 kata isi cerita (revisi).
-[Bab 2 — Suara dari Seberang Danau](002.md) · ACC · 8.271 kata isi cerita.
+**4 dari 3.000 bab disetujui · 25.358 kata.** [Bab 1 — Malam Terakhir Keluarga Lin](001.md) · ACC · 6.834 kata isi cerita (revisi).
+[Bab 2 — Suara dari Seberang Danau](002.md) · ACC · 5.688 kata isi cerita (ditulis ulang).
 [Bab 3 — Di Antara Kedua Alis](003.md) · ACC · 7.648 kata isi cerita.
 [Bab 4 — Pertukaran di Ujung Panah](004.md) · ACC · 5.188 kata isi cerita.
 
-Keluarga Lin diserang untuk merebut Lin Tian hidup-hidup. Setelah melarikan diri dari kediaman bersama Shen Yue, Tian melihat cincin makam menyatu di telapak kirinya. Mereka lolos melalui makam leluhur dan sungai bawah tanah menuju Danau Bulan Sabit. Shen Yue meninggal di tepi danau sebelum Tian kembali membawa Wen Shou. Nasib Fu dan Lin Cangshan belum diketahui; Lin Zhentian masih ditahan Zhao Wuhen di luar makam saat pintu batu menutup.
+Serangan terhadap keluarga Lin menargetkan Lin Tian hidup-hidup. Shen Yue meninggal di tepi Danau Bulan Sabit; Wen Shou menguburkannya di bawah tiga pinus. Zhao Wuhen memaksa Lin Zhentian memanggil putranya, lalu membawa Tian ke tepi danau dengan perahu. Zhentian tewas setelah melawan Zhao dan dimakamkan di samping Shen Yue. Tian kini berjalan ke barat bersama Wen Shou; Lin Cangshan dan Fu belum ditemukan.
 
 ## Titik sambung Bab 5
 

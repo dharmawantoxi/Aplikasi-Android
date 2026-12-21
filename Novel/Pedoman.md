@@ -123,6 +123,10 @@ Penulis membaca sebagai editor sekaligus pembaca. Jangan mendahului cerita denga
 
 Ikuti [PraKirim.md](PraKirim.md) secara otomatis dari perencanaan sampai verifikasi. Tidak ada penyerahan per 1.000 kata. Bab 1 versi ACC di Novel/001.md tetap acuan fakta dan kesinambungan, bukan acuan gaya. Aturan editorial berlaku bersama, bukan saling menggantikan. Ketentuan spesifik tokoh berlaku bila tokoh itu hadir; judul catatan bab terdahulu bukan perintah mengulang plot yang telah ditinggalkan.
 
+## Penyebutan tokoh — arahan terbaru
+
+Hindari sebutan umum seperti “perempuan itu”, “lelaki itu”, “anak itu”, “orang itu”, atau “sosok itu” ketika tokohnya sudah bernama. Sebut nama tokoh agar rujukan jelas, terutama bila beberapa orang hadir dalam adegan. Gunakan sebutan umum hanya jika identitas memang belum diketahui tokoh sudut pandang atau pembaca; ganti dengan nama segera setelah identitas diketahui. Periksa narasi dan dialog atribusi agar kata ganti atau sebutan tidak membuat pembaca menebak.
+
 ## Revisi sinematik seluruh bab — arahan terbaru
 
 Tulis ulang berurutan dari Bab 1, satu bab utuh per giliran. Pertahankan inti peristiwa dan kepribadian, bukan susunan paragraf. Naskah ACC tetap sumber fakta dan kesinambungan sampai penggantinya disetujui; jangan gunakan prosa, susunan paragraf, atau ritmenya sebagai acuan gaya. Setiap revisi harus punya suara dan pengolahan adegan tersendiri, dengan bahasa Indonesia alami, ritme luwes, serta narasi yang matang. Jangan gunakan draf ringkas lama sebagai sasaran panjang atau ritme.
