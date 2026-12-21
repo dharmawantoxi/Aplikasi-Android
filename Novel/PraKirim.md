@@ -12,7 +12,7 @@ Berlaku untuk setiap bab baru **dan setiap revisi**, termasuk revisi kecil. Edit
 
 ## 2. Tulis untuk pembaca yang cepat kehilangan minat
 
-Acuan gaya adalah **Novel/001.md versi ACC**, bukan versi ringkas di Draft. Mulai dari tekanan emosional penutup sebelumnya. Tulis prosa Indonesia modern yang akrab, sinematik, orisinal dan sesuai dunia persilatan. Narasi dominan. Pakai orang ketiga terbatas, pindah fokus saat berganti adegan dengan penanda tempat, waktu atau hubungan sebab yang jelas.
+**Novel/001.md versi ACC adalah sumber fakta dan kesinambungan, bukan acuan gaya.** Mulai dari tekanan emosional penutup sebelumnya. Tulis prosa Indonesia modern yang akrab, sinematik, orisinal dan sesuai dunia persilatan. Narasi dominan. Pakai orang ketiga terbatas, pindah fokus saat berganti adegan dengan penanda tempat, waktu atau hubungan sebab yang jelas.
 
 - Pangkas kejadian yang tidak mengubah pilihan, risiko, hubungan, pengetahuan atau emosi. Jangan memangkas gerakan penghubung hingga adegan terasa seperti gambar terputus. Ikuti perhatian tokoh: pemicu, gerak, reaksi, benturan dan akibat. Variasikan panjang kalimat dan paragraf; hindari laporan kegiatan, pengulangan subjek dan satu paragraf untuk setiap gerakan.
 - Kenalkan tokoh, istilah dan kemampuan lewat tindakan yang mudah dibayangkan. Gunakan nama bila rujukan kabur. Hindari tokoh sampingan berlebihan, daftar logistik, sejarah panjang, perjalanan dan latihan rutin tanpa perkembangan. Ringkas perpindahan yang aman; perlambat momen penting agar akibatnya terasa.

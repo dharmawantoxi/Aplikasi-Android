@@ -72,7 +72,7 @@ Jangan menganggap pembaca sudah tahu aturan dunia persilatan. Saat latihan, bend
 
 ## Proses editorial yang disepakati
 
-Penulis adalah editor utama. Simpan satu bab lengkap yang sudah diperiksa di Draft/ dalam repo. Kirim hanya tautan dan status singkat di chat. Setelah ACC penuh, pindahkan ke Novel/ narasi yang disetujui tanpa mengubah kalimat, hilangkan label bagian dan catatan editorial, pertahankan pemisah adegan. Perbarui progres dan hitung kata. Tidak ada batas atas kaku. Bab 1 adalah acuan gaya. Bila ketetapan lama bertentangan dengan naskah ACC, tandai untuk editor, jangan mengubah naskah diam-diam.
+Penulis adalah editor utama. Simpan satu bab lengkap yang sudah diperiksa di Draft/ dalam repo. Kirim hanya tautan dan status singkat di chat. Setelah ACC penuh, pindahkan ke Novel/ narasi yang disetujui tanpa mengubah kalimat, hilangkan label bagian dan catatan editorial, pertahankan pemisah adegan. Perbarui progres dan hitung kata. Tidak ada batas atas kaku. Naskah ACC menjadi acuan fakta dan kesinambungan, bukan gaya. Bila ketetapan lama bertentangan dengan naskah ACC, tandai untuk editor, jangan mengubah naskah diam-diam.
 
 ## Pengetahuan tokoh dan dialog — keputusan editorial Bab 2
 
@@ -121,11 +121,17 @@ Penulis membaca sebagai editor sekaligus pembaca. Jangan mendahului cerita denga
 
 ## Pemeriksaan wajib setiap bab dan revisi
 
-Ikuti [PraKirim.md](PraKirim.md) secara otomatis dari perencanaan sampai verifikasi. Tidak ada penyerahan per 1.000 kata. Bab 1 versi ACC di Novel/001.md tetap acuan, bukan versi padatnya. Aturan editorial berlaku bersama, bukan saling menggantikan. Ketentuan spesifik tokoh berlaku bila tokoh itu hadir; judul catatan bab terdahulu bukan perintah mengulang plot yang telah ditinggalkan.
+Ikuti [PraKirim.md](PraKirim.md) secara otomatis dari perencanaan sampai verifikasi. Tidak ada penyerahan per 1.000 kata. Bab 1 versi ACC di Novel/001.md tetap acuan fakta dan kesinambungan, bukan acuan gaya. Aturan editorial berlaku bersama, bukan saling menggantikan. Ketentuan spesifik tokoh berlaku bila tokoh itu hadir; judul catatan bab terdahulu bukan perintah mengulang plot yang telah ditinggalkan.
+
+## Penyebutan tokoh — arahan terbaru
+
+Hindari sebutan umum seperti “perempuan itu”, “lelaki itu”, “anak itu”, “orang itu”, atau “sosok itu” ketika tokohnya sudah bernama. Sebut nama tokoh agar rujukan jelas, terutama bila beberapa orang hadir dalam adegan. Gunakan sebutan umum hanya jika identitas memang belum diketahui tokoh sudut pandang atau pembaca; ganti dengan nama segera setelah identitas diketahui. Periksa narasi dan dialog atribusi agar kata ganti atau sebutan tidak membuat pembaca menebak.
 
 ## Revisi sinematik seluruh bab — arahan terbaru
 
-Tulis ulang berurutan dari Bab 1, satu bab utuh per giliran. Pertahankan inti peristiwa dan kepribadian, bukan susunan paragraf. Naskah ACC tetap sumber fakta sampai penggantinya disetujui. Jangan gunakan draf ringkas lama sebagai sasaran panjang atau ritme.
+Tulis ulang berurutan dari Bab 1, satu bab utuh per giliran. Pertahankan inti peristiwa dan kepribadian, bukan susunan paragraf. Naskah ACC tetap sumber fakta dan kesinambungan sampai penggantinya disetujui; jangan gunakan prosa, susunan paragraf, atau ritmenya sebagai acuan gaya. Setiap revisi harus punya suara dan pengolahan adegan tersendiri, dengan bahasa Indonesia alami, ritme luwes, serta narasi yang matang. Jangan gunakan draf ringkas lama sebagai sasaran panjang atau ritme.
+
+Untuk penulisan ulang Bab 2, `Novel/002.md` yang lama hanya sumber fakta, urutan, dan kesinambungan sampai penggantinya disetujui. Jangan jadikan prosa, susunan adegan, atau ritmenya sebagai contoh gaya.
 
 Narator bukan anggota keluarga tokoh. Di luar ucapan langsung, termasuk atribusi dialog, gunakan nama atau hubungan yang jelas menurut konteks (Lin Cangshan, kakeknya, lelaki tua itu; Wen Shou, bukan Paman Wen). Biarkan sapaan alami dalam dialog. Pertahankan orang ketiga terbatas dengan pergantian fokus antaradegan. Perlihatkan kejadian langsung tanpa terus mengantarkannya dengan “Lin Tian melihat/mendengar”. Bangun ruang lewat pergerakan, bukan inventaris. Tuntun perhatian pembaca dari pemicu ke reaksi dan akibat dengan gerakan utuh, tempo bervariasi dan jeda emosional. Simpan perhitungan teknis di catatan kerja. Uji lagi sebutan narator, kejernihan ruang, urutan tindakan, pengulangan dan kelancaran setiap sambungan pada versi final.
 
