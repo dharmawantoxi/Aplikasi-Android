@@ -20,16 +20,16 @@ Source: [Bab 2 — Suara dari Seberang Danau](../Novel/002.md), approved rewrite
 
 Bab 2: **6,454 words**. Total: **14,613 words**.
 
-Source: [Bab 3 — Di Antara Kedua Alis](../Novel/003.md). Complete. The scene divider on line 559 becomes the break before Chapter 10.
+Source: [Bab 3 — Di Antara Kedua Alis](../Novel/003.md), updated from the approved Indonesian manuscript. Complete. The English chapter breaks follow the four scene sections in the revised source.
 
 | Chapter | Source lines | Story words |
 |---|---|---:|
-| [7. The Banner Below the Cliff](007.md) | 5–195 | 2,397 |
-| [8. Beneath the Floorboards](008.md) | 197–381 | 2,426 |
-| [9. Side by Side](009.md) | 383–557 | 2,336 |
-| [10. Between the Brows](010.md) | 561–771 | 2,366 |
+| [7. Between the Pines and the Lake](007.md) | 1–153 | 1,433 |
+| [8. The Needle at the Nape](008.md) | 154–403 | 2,384 |
+| [9. The Questions That Remain](009.md) | 404–533 | 904 |
+| [10. The Whistle and the Choice](010.md) | 534–816 | 2,044 |
 
-Bab 3: **9,525 words**. Total: **24,138 words**.
+Bab 3: **6,765 words**. Total: **21,378 words**.
 
 Source: [Bab 4 — Pertukaran di Ujung Panah](../Novel/004.md). Complete. Chapter 12 ends on Zhao Wuhen's plea; Chapter 13 ends on Wen Shou's rebuke at the fence. Synced after corpse-handover removal and plain-language pass.
 
@@ -39,4 +39,4 @@ Source: [Bab 4 — Pertukaran di Ujung Panah](../Novel/004.md). Complete. Chapte
 | [12. The Middle of the Road](012.md) | 123–233 | 2,300 |
 | [13. Before Dawn](013.md) | 235–359 | 2,379 |
 
-Bab 4: **7,058 words**. Total: **31,196 words**. Next: Chapter 14 upon approval of Bab 5.
+Bab 4: **7,058 words**. Total: **28,436 words**. Next: Chapter 14 upon approval of Bab 5.
