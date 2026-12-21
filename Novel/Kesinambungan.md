@@ -42,3 +42,15 @@ B5 ayah melarang membuka asal dan menekankan pertanyaan tentang dirinya; B10 ibu
 - Dua penunggang menjaga tikungan jalan menuju pasar; jalan keluar lembah dijaga, satu cabang muara selatan tertutup longsoran. Lin Cangshan memutuskan keluar lembah sebelum fajar. Belum disebut jalur mana.
 - Lin Tian menuntut jawaban: kenapa ia dicari hidup-hidup. Cangshan mengaku sudah mengenali ancaman jauh sebelum malam itu (pelukis tiga bulan lalu) dan berjanji menjawab sebagian besok, termasuk soal lemparan pedangnya kepada Zhao. Belum ada janji menerima murid; Wen menyebut latihan dimulai dari langkah kaki.
 - A-Shun masih kusir; kuda pincang di halaman; keranjang obat Wen di dalam ambang gerbang; peluit bambu + potongan tali merah di kantong Lin Tian; gasing di keranjang.
+
+## Bab 5 — Dua Penunggang (ACC)
+
+- Masih hari yang sama, dari senja sampai sebelum fajar. Nasi pertama dibagikan kepada enam orang sebelum keluarga makan. Fu dikubur di kebun belakang dapur, dibungkus selimut tebal, ditandai kayu polos tanpa nama, sebelum rombongan berangkat.
+- Wen Shou mengeluarkan keping bambu dari jubah Fu sebelum tanah diturunkan; keping bambu dan uang perak penunggang kini disimpan Wen Shou. Gasing tetap di keranjang obat.
+- Tawanan pengawal baju kelabu dibebaskan dari jeruji untuk berjalan, tangan diikat ulang di depan dada. Pengakuannya: rombongan empat berangkat lewat pos jalan pasar, gambar diterima tiga hari sebelum berangkat, satu jatuh di pemandian (tidak pernah keluar), dirinya lolos, dua sisanya berpisah di tikungan. Yang menggambar tidak pernah ia lihat; dibayar untuk satu tahun.
+- Dua penunggang di tikungan = dua orang rombongan empat itu, dibayar lewat pos sejak empat hari. Laporan ke pos begitu matahari naik; tanpa tanda, pos mengirim orang lain. Keduanya dilumpuhkan Wen dengan tali tanpa senjata, diikat berdampingan di kaki batu besar, dan DITINGGALKAN terikat di sana hidup-hidup.
+- Gambar wajah Lin Tian (kertas terlipat empat, tulisan: anak laki-laki, tujuh tahun, jangan sampai mati) dari kain minyak penunggang — kini di saku Lin Tian bersama peluit bambu dan tali merah.
+- Rute keluar dipilih: JALAN PASAR, lewat tikungan sebelum laporan jatuh tempo; selatan tertutup longsoran, barat batu miring/puncak longsoran, utara hutan pemanah — tersingkir. Berangkat sebelum matahari terbit; gerbang ditinggal terbuka dengan kayu penahan.
+- Persiapan: roda kereta diikat tali sementara (tidak tahan jalan berbatu), keranjang obat pindah ke punggung kuda, kuda pincang ikut tertambat di belakang, kursi Lin Cangshan diangkut A-Shun bergantian dengan satu orang dari enam.
+- Janji langkah kaki dimulai di ambang gerbang (dorong tanah, jangan menghentak; betulkan pada langkah berikutnya). Janji jawaban Lin Cangshan belum ditepati. Lin Tian berjalan di tengah; kalau dipanggil, jangan jawab sebelum melihat wajahnya.
+- Bab berakhir di jalan menuju pasar sebelum sampai ujung lembah; pos akan sadar setelah matahari naik.
