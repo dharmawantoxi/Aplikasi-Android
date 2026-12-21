@@ -5,6 +5,7 @@
 [Bab 3 — Di Antara Kedua Alis](003.md) · ACC · 7.661 kata isi cerita.
 [Bab 4 — Pertukaran di Ujung Panah](004.md) · ACC · 5.057 kata isi cerita.
 [Bab 5 — Dua Penunggang](005.md) · ACC · 5.100 kata isi cerita.
+[Bab 6 — Cara Melempar Pedang](006.md) · 5.084 kata isi cerita (draf menunggu ACC).
 
 Keluarga Lin diserang untuk merebut Lin Tian hidup-hidup. Shen Yue membawanya keluar melalui makam leluhur menuju Danau Bulan Sabit. Ia meninggal sebelum Tian kembali membawa Wen Shou.
 
