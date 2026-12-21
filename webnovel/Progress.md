@@ -34,12 +34,12 @@ Source: [Bab 3 — Di Antara Kedua Alis](../Novel/003.md). Complete. The scene d
 
 Bab 3: **9,531 words**. Total: **31,730 words**.
 
-Source: [Bab 4 — Pertukaran di Ujung Panah](../Novel/004.md). Complete. Chapter 14 ends on Zhao Wuhen's plea; Chapter 15 ends on Wen Shou's rebuke at the fence. Synced after corpse-handover removal and plain-language pass.
+Source: [Bab 4 — Pertukaran di Ujung Panah](../Novel/004.md), approved action revision. Complete. Chapter 14 ends on Lin Cangshan's rebuke that to Zhao the six are only numbers; Chapter 15 ends on Cangshan quietly calling Wen after the capture at the fence. Synced after the action-dominant revision and plain-language pass.
 
 | Chapter | Source lines | Story words |
 |---|---|---:|
-| [14. The Gate Left Open](014.md) | 5–121 | 2,379 |
-| [15. The Middle of the Road](015.md) | 123–233 | 2,300 |
-| [16. Before Dawn](016.md) | 235–359 | 2,379 |
+| [14. The Gate Left Open](014.md) | 5–99 | 2,326 |
+| [15. The Middle of the Road](015.md) | 101–207 | 2,336 |
+| [16. Before Dawn](016.md) | 209–312 | 2,371 |
 
-Bab 4: **7,058 words**. Total: **38,788 words**. Next: Chapter 17 upon approval of Bab 5.
+Bab 4: **7,033 words**. Total: **38,763 words**. Next: Chapter 17 upon approval of Bab 5.
