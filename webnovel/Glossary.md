@@ -47,3 +47,6 @@ Keep personal names in family-name-first order. Retain Tian'er, Yue'er and Ling'
 | lapangan latihan | practice yard |
 | kain kebun | gardening cloth |
 | gasing | spinning top |
+| kebun teh | tea garden |
+| ronda | night watch |
+| kain minyak | oilcloth |

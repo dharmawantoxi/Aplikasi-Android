@@ -42,4 +42,14 @@ Source: [Bab 4 — Pertukaran di Ujung Panah](../Novel/004.md), approved action 
 | [15. The Middle of the Road](015.md) | 101–207 | 2,336 |
 | [16. Before Dawn](016.md) | 209–312 | 2,371 |
 
-Bab 4: **7,033 words**. Total: **38,763 words**. Next: Chapter 17 upon approval of Bab 5.
+Bab 4: **7,033 words**. Total: **38,763 words**.
+
+Source: [Bab 5 — Dua Penunggang](../Novel/005.md). Complete. Chapter 17 ends on the prisoner's count of four; Chapter 18 ends on the order of march at the threshold; Chapter 19 runs to the column moving toward the valley's end.
+
+| Chapter | Source lines | Story words |
+|---|---|---:|
+| [17. The First Rice](017.md) | 5–49 | 2,378 |
+| [18. The Road That Remains](018.md) | 51–109 | 2,346 |
+| [19. The Face in Oilcloth](019.md) | 111–163 | 2,307 |
+
+Bab 5: **7,031 words**. Total: **45,794 words**. Next: Chapter 20 upon approval of Bab 6.
