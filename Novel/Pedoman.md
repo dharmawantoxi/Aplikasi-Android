@@ -127,6 +127,8 @@ Ikuti [PraKirim.md](PraKirim.md) secara otomatis dari perencanaan sampai verifik
 
 Tulis ulang berurutan dari Bab 1, satu bab utuh per giliran. Pertahankan inti peristiwa dan kepribadian, bukan susunan paragraf. Naskah ACC tetap sumber fakta dan kesinambungan sampai penggantinya disetujui; jangan gunakan prosa, susunan paragraf, atau ritmenya sebagai acuan gaya. Setiap revisi harus punya suara dan pengolahan adegan tersendiri, dengan bahasa Indonesia alami, ritme luwes, serta narasi yang matang. Jangan gunakan draf ringkas lama sebagai sasaran panjang atau ritme.
 
+Untuk penulisan ulang Bab 2, `Novel/002.md` yang lama hanya sumber fakta, urutan, dan kesinambungan sampai penggantinya disetujui. Jangan jadikan prosa, susunan adegan, atau ritmenya sebagai contoh gaya.
+
 Narator bukan anggota keluarga tokoh. Di luar ucapan langsung, termasuk atribusi dialog, gunakan nama atau hubungan yang jelas menurut konteks (Lin Cangshan, kakeknya, lelaki tua itu; Wen Shou, bukan Paman Wen). Biarkan sapaan alami dalam dialog. Pertahankan orang ketiga terbatas dengan pergantian fokus antaradegan. Perlihatkan kejadian langsung tanpa terus mengantarkannya dengan “Lin Tian melihat/mendengar”. Bangun ruang lewat pergerakan, bukan inventaris. Tuntun perhatian pembaca dari pemicu ke reaksi dan akibat dengan gerakan utuh, tempo bervariasi dan jeda emosional. Simpan perhitungan teknis di catatan kerja. Uji lagi sebutan narator, kejernihan ruang, urutan tindakan, pengulangan dan kelancaran setiap sambungan pada versi final.
 
 ## Hierarki kekuatan — berlaku untuk semua pihak
