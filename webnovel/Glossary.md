@@ -41,8 +41,12 @@ Keep personal names in family-name-first order. Retain Tian'er, Yue'er and Ling'
 | dua tiupan pendek, satu panjang | two short blasts, one long |
 | Tuan Besar (sapaan A-Shun kepada Lin Cangshan) | Old Master |
 | pemandian keluarga Lin | the Lin family’s baths |
-| penanda buku bambu | bamboo bookmark |
-| usungan | litter |
+| keping bambu | bamboo bookmark |
+| kursi panjang / kursi yang diangkut orang | litter |
+| kursi beroda (kain tertutup) | covered litter on small wheels |
 | lapangan latihan | practice yard |
 | kain kebun | gardening cloth |
 | gasing | spinning top |
+| kebun teh | tea garden |
+| ronda | night watch |
+| kain minyak | oilcloth |
