@@ -168,3 +168,34 @@ Penulis memberi izin eksplisit untuk membangun ulang cerita mulai Bab 1 dan meng
 - Kasih sayang Wen Shou kepada Lin Tian harus sungguh-sungguh. Pengkhianatan kelak bukan demi ambisi atau kepentingan pribadi; ia dipaksa oleh ancaman nyata terhadap banyak nyawa dan berusaha mencari jalan lain terlebih dahulu. Jangan membocorkan rahasia itu dalam narasi awal.
 - Kerjakan satu bab penuh per giliran. Simpan pengganti Bab 1 di Draft/001.md. Jangan mengubah Novel/001.md atau bab ACC lain, Progres.md, Kesinambungan.md, maupun terjemahan sebelum bab pengganti disetujui. Setelah ACC, pindahkan naskah persis ke Novel/ dan perbarui semua catatan serta terjemahan yang terdampak.
 - Karena reboot berjalan berurutan, jangan menulis Bab 7 atau melanjutkan titik sambung lama. Ganti bab dari awal secara berurutan; setiap bab baru harus menyambung ke versi reboot yang telah disetujui, bukan ke bab lama yang belum diganti.
+
+
+## Pengenalan karakter dan pengenalan ulang — aturan wajib untuk semua bab
+
+Tokoh penting tidak boleh muncul hanya sebagai nama yang menjalankan fungsi plot. Saat pertama kali hadir, perkenalkan secara alami melalui adegan: (1) ciri fisik yang mudah diingat dan relevan, (2) peran atau hubungan tokoh dengan orang yang sedang menjadi fokus, (3) satu kebiasaan, pilihan, atau reaksi yang memperlihatkan wataknya, dan (4) cara bicara atau sikap yang membedakannya dari tokoh lain bila ia berbicara. Tidak perlu memasukkan semua rincian sekaligus; sebarkan melalui tindakan dan interaksi.
+
+Jangan membuat paragraf biodata yang menghentikan cerita. Hindari deskripsi generik seperti “tampan”, “cantik”, “berwibawa”, “dingin”, atau “misterius” tanpa ciri yang bisa dibayangkan dan bukti perilaku. Pilih detail spesifik: bentuk wajah, rambut, postur, bekas luka, pakaian yang biasa dipakai, cara bergerak, kebiasaan tangan, atau ekspresi yang berulang. Jangan menumpuk semua ciri fisik dalam satu kalimat panjang.
+
+Setiap tokoh penting harus memiliki profil kerja internal yang konsisten: usia/perkiraan usia, penampilan, suara dan pilihan kata, temperamen, tujuan saat ini, ketakutan atau kelemahan, hubungan dengan tokoh lain, kemampuan yang sudah terbukti, serta apa yang ia ketahui dan tidak ketahui. Profil ini adalah alat kesinambungan, bukan daftar yang ditampilkan kepada pembaca. Jangan mengarang rincian yang belum diputuskan sebagai fakta permanen; jika belum diketahui, biarkan terbuka.
+
+Saat tokoh kembali setelah lama tidak muncul, berikan pengingat singkat melalui ciri khas, kebiasaan, posisi, atau hubungan yang relevan dengan adegan. Jangan mengulang seluruh deskripsi. Jika beberapa tokoh hadir bersamaan, gunakan nama dan tindakan yang jelas agar pembaca tidak perlu menebak siapa yang bergerak atau berbicara.
+
+Tokoh sampingan juga harus terasa sebagai manusia yang punya kepentingan sendiri. Jangan memberi semua tokoh nada bicara, moral, kecerdasan, atau reaksi yang sama. Perbedaan watak harus terlihat dari keputusan ketika menghadapi masalah, bukan hanya label narator. Jangan membuat tokoh langsung akrab, percaya, takut, hormat, atau membenci tanpa pengalaman atau alasan yang dibangun.
+
+Sebelum menyerahkan setiap bab, audit daftar tokoh: siapa yang baru muncul, apakah pembaca dapat membayangkan sosoknya, apakah perannya jelas, apakah tindakannya sesuai watak dan pengetahuannya, apakah suaranya berbeda, dan apakah pengenalan ulang untuk tokoh lama cukup tanpa berlebihan. Jika tokoh tidak penting untuk adegan, jangan memaksakan deskripsi.
+
+## Dialog hidup dan percakapan — aturan wajib untuk semua bab
+
+Dialog harus terdengar seperti percakapan yang sedang terjadi, bukan naskah aktor yang bergiliran mengucapkan kalimat pendek. Hindari pola berulang pertanyaan-jawaban-pertanyaan-jawaban, terutama ketika semua pertanyaan hanya meminta kepastian yang sama. Jangan membuat satu tokoh mengajukan serangkaian pertanyaan hipotetis dan tokoh lain menjawab semuanya dengan kalimat pendek yang rapi.
+
+Sebelum menulis dialog, tentukan tujuan percakapan: apa yang ingin dicapai tiap tokoh, apa yang tidak ingin ia katakan, apa yang dipertaruhkan, dan bagaimana hubungan mereka memengaruhi pilihan kata. Percakapan harus mengubah sesuatu: keputusan, pemahaman, jarak hubungan, emosi, atau risiko. Jika tidak, ringkas dengan narasi atau hapus.
+
+Variasikan bentuk percakapan. Tokoh boleh menjawab dengan tindakan, diam, mengalihkan topik, menolak menjawab, salah memahami, menyela, atau mengungkapkan sesuatu tanpa ditanya. Gunakan jeda dan gerak tubuh hanya ketika membawa makna, bukan sebagai hiasan pada setiap giliran. Jangan semua jawaban berupa kalimat bijak, lengkap, dan tepat sasaran. Orang yang sedang takut, marah, terluka, kelelahan, atau berduka tidak selalu berbicara dengan susunan yang sempurna.
+
+Jangan menjadikan dialog sebagai sarana menyampaikan informasi yang kedua tokoh sudah tahu. Hindari penjelasan terselubung untuk pembaca. Berikan informasi melalui tindakan, konteks, konflik, atau narasi bila lebih alami. Jangan membuat anak kecil berbicara seperti orang dewasa atau mengajukan pertanyaan abstrak yang tidak sesuai usia dan pengalaman.
+
+Gunakan dialog seperlunya. Narasi harus membawa suasana, konteks, perubahan emosi, dan akibat. Jangan memperpanjang dialog hanya agar adegan terasa hidup; percakapan singkat boleh dipakai jika memang kuat, tetapi jangan seluruh bab dipenuhi kalimat pendek yang berpola sama. Setelah menulis adegan, baca dialog beserta narasi sebelum dan sesudahnya dengan suara keras. Jika terdengar seperti latihan peran, tanya-jawab formal, atau semua tokoh punya suara serupa, tulis ulang adegan tersebut.
+
+## Audit akhir wajib sebelum draf diserahkan
+
+Lakukan pemeriksaan khusus terhadap seluruh bab, bukan hanya sampel adegan: (1) pengenalan dan konsistensi karakter; (2) suara khas setiap penutur; (3) pola tanya-jawab berulang; (4) dialog yang hanya mengulang informasi; (5) emosi yang tidak tercermin dalam tindakan atau pilihan kata; (6) atribusi dan posisi fisik yang membingungkan; (7) kontinuitas pengetahuan dan ingatan; (8) apakah tiap percakapan mengubah sesuatu. Revisi semua bagian yang gagal. Jangan menyerahkan bab dengan alasan “contoh dialog saja yang buruk” jika pola serupa muncul di tempat lain.
