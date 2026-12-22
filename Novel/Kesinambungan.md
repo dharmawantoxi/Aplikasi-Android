@@ -1,12 +1,12 @@
 # Catatan kesinambungan — Penulisan Ulang Baru
 
-<badge>Belum ada canon bab</badge>
+**Status: belum ada canon bab.**
 
 ## Status
 
 Bab 1–6 versi terdahulu telah dibatalkan. Semua urutan kejadian, petunjuk, konflik, lokasi, cedera, status tokoh, informasi yang diketahui tokoh, dan hubungan sebab-akibat yang hanya berasal dari bab-bab tersebut **tidak boleh diperlakukan sebagai canon** dalam penulisan ulang.
 
-Tidak ada bab yang saat ini berstatus ACC. Kesinambungan baru akan dibangun dari Bab 1 yang sedang ditulis di folder `Draft/`, lalu dikunci dan diperbarui hanya setelah pengguna menyetujui bab tersebut.
+Tidak ada bab yang saat ini berstatus ACC. `Draft/001.md` sudah tersedia untuk diperiksa, tetapi seluruh kejadian dan detail yang diajukan di dalamnya tetap berstatus draf. Kesinambungan baru akan dikunci dan diperbarui hanya setelah pengguna menyetujui bab tersebut.
 
 ## Acuan yang tetap berlaku
 
