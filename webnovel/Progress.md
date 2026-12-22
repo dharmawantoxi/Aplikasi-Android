@@ -31,12 +31,13 @@ Source: [Bab 3 — Di Antara Kedua Alis](../Novel/003.md), updated from the appr
 
 Bab 3: **6,765 words**. Total: **21,378 words**.
 
-Source: [Bab 4 — Pertukaran di Ujung Panah](../Novel/004.md). Complete. Chapter 12 ends on Zhao Wuhen's plea; Chapter 13 ends on Wen Shou's rebuke at the fence. Synced after corpse-handover removal and plain-language pass.
+Source: [Bab 4 — Pertukaran di Ujung Panah](../Novel/004.md), translated from the approved Indonesian manuscript. Complete. The revised source is divided into four English chapters at natural scene and turning-point boundaries.
 
 | Chapter | Source lines | Story words |
 |---|---|---:|
-| [11. The Gate Left Open](011.md) | 5–121 | 2,379 |
-| [12. The Middle of the Road](012.md) | 123–233 | 2,300 |
-| [13. Before Dawn](013.md) | 235–359 | 2,379 |
+| [11. The Exchange at Arrowpoint](011.md) | 1–330 | 2,665 |
+| [12. The Exchange in the Middle of the Road](012.md) | 331–650 | 2,373 |
+| [13. A Place for the Dead](013.md) | 651–950 | 2,216 |
+| [14. The Questions He Would Ask](014.md) | 951–1,296 | 2,471 |
 
-Bab 4: **7,058 words**. Total: **28,436 words**. Next: Chapter 14 upon approval of Bab 5.
+Bab 4: **9,725 words**. Total: **31,103 words**. Next: Chapter 15 upon approval of Bab 5.
