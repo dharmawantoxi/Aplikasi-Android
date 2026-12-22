@@ -1,10 +1,12 @@
 # Progres — Takhta di Atas Tulang Belulang
 
-**2 dari 3.000 bab disetujui · 11775 kata isi cerita.**
+**3 dari 3.000 bab disetujui · 18628 kata isi cerita.**
 
 [Bab 1 — Lentera Terakhir Keluarga Lin](001.md) · ACC · 6.641 kata isi cerita (reboot).
 
 [Bab 2 — Tiga Anak di Puncak Seribu Jalan](002.md) · ACC · 5.134 kata isi cerita (reboot).
+
+[Bab 3 — Nama yang Tidak Ada dalam Daftar](003.md) · ACC · 6.853 kata isi cerita (reboot).
 
 ## Ringkasan fondasi cerita
 
@@ -13,3 +15,8 @@ Lin Tian berusia tujuh tahun ketika kediaman keluarga Lin diserang. Serangan itu
 Di Puncak Seribu Jalan, ketiga anak mendapat perawatan dan izin tinggal sementara di bawah tanggung jawab Wen Shou. Balai Tetua menambahkan penjagaan dan membatasi gerak mereka. Tian memberikan keterangan bahwa para penyerang menyebut namanya dan diperintahkan membawa dirinya hidup-hidup. Ia berusaha agar A-Shun dan Lin Mei tidak dipisahkan darinya. Wen Shou mulai mengajarkan dasar keseimbangan dan sikap berdiri, tetapi latihan Tian dibatasi oleh cedera lututnya. Kakek Cangshan belum ditemukan. Seorang lelaki tak dikenal datang ke gerbang sekte dan menanyakan Lin Tian, menandakan bahwa keberadaan anak itu mulai diketahui pihak luar. Wen Shou memperketat penjagaan dan tetap menyelidiki tanda tiga garis bersilang.
 
 Naskah lama sebelum reboot tidak lagi menjadi acuan kesinambungan. Bab-bab berikutnya akan dibangun berurutan dari bab reboot yang telah mendapat ACC.
+
+
+Di hari peninjauan izin tinggal, lonceng pagar utara ditemukan telah dipotong dan seseorang mengirim surat palsu bercap lama Balai Catatan untuk memindahkan Tian. Penyelidikan menunjukkan cap tersebut meniru cap sebelum kebakaran gudang arsip enam tahun silam. Tetua Luo menemukan catatan inventaris lama tentang sebuah peti dan daftar nama yang keberadaannya tidak terlacak. Nama Lin Tian juga tidak tercantum dalam daftar keluarga Lin yang pernah diserahkan ke sekte, meskipun ia sudah lahir saat daftar itu dibuat.
+
+Seorang penyusup berhasil mendekati ruang obat di Puncak Seribu Jalan dengan membawa denah bangunan. Ia tertangkap sebelum berhasil masuk dan mengaku dibayar untuk membawa Tian hidup-hidup ke gerbang bawah. Pemberi tugasnya digambarkan sebagai lelaki berjubah abu-abu; dua orang lain diduga menunggu di dekat jalan sungai. Penyusup menyebut perintah agar suatu tanda pada tubuh Tian tidak hilang atau rusak, tetapi keberadaan dan bentuk tanda tersebut belum diverifikasi. Tian belum mengetahui keterangan ini. Izin tinggal ketiga anak diperpanjang tujuh hari, dan penjagaan puncak diperketat.
