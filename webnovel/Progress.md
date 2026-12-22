@@ -40,7 +40,7 @@ Source: [Bab 4 — Pertukaran di Ujung Panah](../Novel/004.md), translated from 
 | [13. A Place for the Dead](013.md) | 651–950 | 2,216 |
 | [14. The Questions He Would Ask](014.md) | 951–1,296 | 2,471 |
 
-Bab 4: **9,725 words**. Total: **31,103 words**. Next: Chapter 15 upon approval of Bab 5.
+Bab 4: **9,725 words**. Total: **31,103 words**.
 
 Source: [Bab 5 — Janji Sebelum Fajar](../Novel/005.md), translated from the approved Indonesian manuscript. Complete. The source is divided into four English chapters at scene and turning-point boundaries.
 
