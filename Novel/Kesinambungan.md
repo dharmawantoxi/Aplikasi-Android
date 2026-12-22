@@ -151,3 +151,26 @@ Acuan resmi dimulai dari [Bab 1](001.md) versi reboot. Naskah lama yang masih te
 - Tian terus memisahkan fakta dari dugaan dalam catatannya. Ia menyadari orang yang datang ke gerbang belum tentu orang yang mencari anak-anak; belum ada bukti cukup untuk menyimpulkan keduanya sama atau berbeda.
 - Identitas lelaki berjubah cokelat, dua orang dalam kesaksian Ma Deren, pembayar Liu An, serta pihak di balik serangan keluarga Lin tetap belum diketahui. Makna kertas dan hubungannya dengan penyelidikan belum dipastikan. Lambang tiga garis tetap tidak terhubung dengan bukti baru ini.
 - Lin Cangshan tetap belum ditemukan. Shen Yue dan Lin Zhentian tetap dianggap tewas sebagaimana ditetapkan pada Bab 1.
+
+
+## Bab 1 — Lentera Terakhir Keluarga Lin (revisi ACC, 22 Desember 2026)
+
+Versi revisi ini menggantikan versi Bab 1 sebelumnya sebagai canon. Jumlah kata isi cerita: 8.422.
+
+### Fakta, karakter, dan kesinambungan tambahan
+
+- Bab 1 versi revisi memperkuat identitas dunia persilatan melalui penjagaan bersenjata, disiplin keluarga, persiapan pertahanan, teknik bertarung, perbedaan kemampuan, dan konsekuensi bentrokan. Detail teknik yang muncul hanya berlaku sebagaimana digambarkan; jangan menganggapnya sebagai penetapan sistem tingkat kultivasi atau hierarki lengkap.
+- Lin Zhentian tampil sebagai pendekar dan kepala keluarga yang memberi perintah singkat serta berorientasi taktis. Kemampuan pedangnya harus konsisten dengan adegan pertahanan terakhirnya; jangan menaikkan atau menurunkan kekuatannya tanpa sebab cerita.
+- Shen Yue memiliki kecermatan medis dan kemampuan bertarung yang mengandalkan ketepatan, pengetahuan tubuh, serta keputusan taktis, bukan kekuatan kasar. Jangan mengubahnya menjadi petarung yang mengandalkan tenaga besar tanpa perkembangan.
+- Lin Cangshan bertarung dengan tongkat besi dan pendekatan analitis. Kemampuannya terlihat melalui pembacaan gerak dan pengambilan posisi; nasibnya tetap belum diketahui setelah serangan.
+- Wen Shou adalah pendekar berpengalaman dan pemimpin Puncak Seribu Jalan. Cara bertarungnya harus mencerminkan ketenangan, efisiensi, pembacaan ruang, dan keputusan cepat. Ia tetap sahabat Zhentian dan kelak guru Tian.
+- Lin Tian berusia tujuh tahun. Ia bukan pendekar matang; pengetahuan dan geraknya terbatas pada apa yang wajar untuk anak yang pernah mendapat dasar latihan. Ketakutan, kebingungan, dan keterbatasan fisiknya harus tetap sesuai usia.
+- Suara tokoh harus dibedakan berdasarkan watak, pengalaman, posisi, dan tujuan. Jangan menyamaratakan dialog mereka menjadi petuah atau penjelasan yang seragam.
+- Fakta inti serangan tetap: gerbang barat dibuka dari dalam; para penyerbu diperintahkan membawa Tian hidup-hidup; Shen Yue dan Lin Zhentian dianggap tewas sebagaimana disaksikan/diberitakan dalam alur; Lin Cangshan belum ditemukan; Tian, A-Shun, dan Lin Mei diselamatkan Wen Shou.
+- Tanda tiga garis bersilang tetap petunjuk yang belum terpecahkan. Jangan menghubungkan semua goresan tiga garis, catatan, orang asing, atau kelompok berbeda tanpa bukti eksplisit.
+- Revisi ini tidak menetapkan tingkat kultivasi resmi, identitas penyerang, motif penculikan, keberadaan tanda pada tubuh Tian, ataupun nasib Cangshan.
+
+### Catatan koreksi kesinambungan
+
+- Gunakan teks Novel/001.md yang baru disetujui sebagai satu-satunya versi Bab 1 resmi. Ringkasan lama Bab 1 dalam catatan ini harus dibaca bersama tambahan revisi ini; bila ada perbedaan, teks revisi yang ACC menjadi acuan utama.
+- Saat menulis bab selanjutnya, audit usia, lokasi, urutan kejadian, luka, stamina, senjata, kemampuan, dan batas pengetahuan setiap tokoh. Jangan membuat karakter mengetahui hal yang belum mereka saksikan atau diberitahukan.
