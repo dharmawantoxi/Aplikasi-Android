@@ -199,3 +199,26 @@ Gunakan dialog seperlunya. Narasi harus membawa suasana, konteks, perubahan emos
 ## Audit akhir wajib sebelum draf diserahkan
 
 Lakukan pemeriksaan khusus terhadap seluruh bab, bukan hanya sampel adegan: (1) pengenalan dan konsistensi karakter; (2) suara khas setiap penutur; (3) pola tanya-jawab berulang; (4) dialog yang hanya mengulang informasi; (5) emosi yang tidak tercermin dalam tindakan atau pilihan kata; (6) atribusi dan posisi fisik yang membingungkan; (7) kontinuitas pengetahuan dan ingatan; (8) apakah tiap percakapan mengubah sesuatu. Revisi semua bagian yang gagal. Jangan menyerahkan bab dengan alasan “contoh dialog saja yang buruk” jika pola serupa muncul di tempat lain.
+
+
+## Suara tokoh, identitas dialog, dan watak — aturan wajib
+
+Setiap tokoh penting harus memiliki suara yang dapat dikenali bahkan ketika nama penuturnya dihilangkan. Sebelum menulis adegan, tetapkan untuk tiap tokoh: latar pendidikan dan perguruan, usia, kedudukan, pengalaman, temperamen, tujuan saat itu, hal yang ia sembunyikan, kebiasaan memilih kata, panjang kalimat, tingkat keterusterangan, serta cara bereaksi ketika marah, takut, terluka, atau berhadapan dengan orang yang lebih kuat. Perbedaan suara bukan sekadar kosakata atau aksen; ia harus lahir dari cara tokoh memandang dunia.
+
+Jangan membuat semua tokoh berbicara dengan pola kalimat, kebijaksanaan, kesopanan, dan irama yang sama. Pendekar senior dapat berbicara singkat karena terbiasa memberi perintah; tetua dapat menguji bukti sebelum menyimpulkan; tabib dapat memperhatikan kondisi tubuh dan risiko; murid muda dapat lebih spontan, ingin diakui, atau meniru gurunya; anak kecil menggunakan pemahaman dan kosakata sesuai usia. Tokoh licik dapat menghindari jawaban, mengalihkan pokok, menawar, atau memakai kesopanan sebagai senjata. Tokoh yang marah tidak harus berteriak; tokoh kuat tidak harus terus mengancam. Hindari menjadikan semua orang pemberi nasihat atau penyampai informasi.
+
+Susun lembar suara internal untuk tokoh utama dan tokoh pendukung yang sering muncul. Uji dengan menutup nama penutur pada beberapa dialog: pembaca seharusnya dapat menebak siapa yang berbicara dari pilihan kata, sikap, dan tujuan. Jika semua dialog masih bisa dipertukarkan antar tokoh, tulis ulang. Perubahan suara harus mengikuti perkembangan karakter dan pengalaman, bukan berubah tanpa sebab.
+
+## Martial arts sebagai fondasi cerita — aturan wajib
+
+Novel ini adalah kisah martial arts yang berkembang menuju xianxia, bukan drama kehidupan sehari-hari yang sesekali memiliki perkelahian. Seni bela diri, kultivasi, perguruan, persaingan aliran, reputasi pendekar, teknik, senjata, sumber daya latihan, dan konsekuensi kekuatan harus terasa dalam struktur dunia sejak fase awal. Kehidupan sehari-hari tetap boleh hadir, tetapi dibentuk oleh dunia persilatan: siapa yang berhak mengajar, siapa yang menguasai sumber daya, bagaimana murid memperoleh teknik, mengapa sebuah wilayah takut pada pendekar, bagaimana luka dalam memengaruhi latihan, dan apa harga dari kekalahan.
+
+Kekuatan karakter wajib tampak melalui bukti adegan, bukan hanya gelar, reputasi, atau kalimat bahwa seseorang sangat kuat. Tunjukkan kemampuan membaca niat dan gerak lawan, penguasaan jarak, pijakan, timing, tenaga, teknik senjata, pertahanan, ketahanan, kecepatan, kontrol napas/tenaga dalam, serta keputusan taktis. Pilih detail yang sesuai tahap dunia dan jangan menumpuk istilah tanpa penjelasan. Gerakan harus jelas secara ruang dan sebab-akibat: posisi, serangan, respons, dampak, biaya, dan perubahan keadaan.
+
+Buat hierarki kemampuan yang konsisten. Pembaca harus bisa merasakan perbedaan antara orang biasa, murid pemula, murid terlatih, ahli, dan pendekar tingkat tinggi melalui apa yang mampu mereka lakukan dan apa yang belum mampu dilakukan. Jangan membuat semua pertarungan seimbang. Kesenjangan tingkat harus menghasilkan konsekuensi nyata: serangan yang tak terbaca, senjata yang terpental, tekanan yang melumpuhkan, atau kebutuhan untuk melarikan diri dan memakai medan. Jangan memberi kemenangan gratis; teknik kuat memiliki batas, biaya, risiko, kebutuhan persiapan, atau kelemahan yang dapat dimanfaatkan.
+
+Setiap bab tidak wajib memiliki duel besar, tetapi harus menjaga denyut genre. Hadirkan secara alami latihan, pengamatan teknik, pemilihan senjata, perbedaan aliran, disiplin perguruan, penilaian kekuatan, bekas pertarungan, ancaman reputasi, atau keputusan yang dipengaruhi tingkat kemampuan. Adegan tenang harus tetap membawa identitas dunia persilatan dan menggerakkan tujuan, latihan, hubungan guru-murid, persaingan, atau konflik kekuatan. Jangan mengganti aksi dengan uraian abstrak tentang betapa hebatnya seorang pendekar.
+
+## Pemeriksaan adegan bela diri
+
+Sebelum menyelesaikan adegan aksi, pastikan pembaca dapat memahami siapa berada di mana, apa yang hendak dicapai, teknik atau cara apa yang digunakan, mengapa serangan berhasil/gagal, bagaimana tingkat kemampuan memengaruhi hasil, cedera atau tenaga apa yang terkuras, dan apa akibatnya setelah pertarungan. Hindari gerakan kabur seperti “beradu jurus beberapa kali” bila momen itu menentukan hasil. Jangan menjelaskan setiap gerakan kecil secara mekanis; pilih gerakan yang mengubah taktik atau taruhan.
