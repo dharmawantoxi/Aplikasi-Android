@@ -1,6 +1,6 @@
 # Progres — Takhta di Atas Tulang Belulang
 
-**5 dari 3.000 bab disetujui · 30091 kata isi cerita.**
+**6 dari 3.000 bab disetujui · 35407 kata isi cerita.**
 
 [Bab 1 — Lentera Terakhir Keluarga Lin](001.md) · ACC · 6.641 kata isi cerita (reboot).
 
@@ -34,3 +34,6 @@ Seorang penyusup berhasil mendekati ruang obat di Puncak Seribu Jalan dengan mem
 - Status: ACC dan masuk ke Novel/005.md.
 - Panjang isi cerita: 5.101 kata.
 - Ringkasan: Penyelidikan perahu menemukan bahwa dua huruf pada papan adalah tanda tukang lama, bukan pesan penyewa. Pemilik perahu, Luo Da, tidak terbukti mengetahui rencana penculikan. Han Zhen menemukan Liu An, warga yang dibayar dua keping perak untuk mengikat perahu di tepi sungai; ia tidak mengenali dua penyewa dan mengaku diperintah orang tak dikenal. Di pondok pembakar arang ditemukan api kecil dan kertas yang sebagian terbakar, tetapi isi dan hubungannya belum dipastikan. Jejak menuju jalur timur masih tidak cukup untuk mengidentifikasi siapa pun. Tian mengoreksi catatannya: Qiu San tidak menyaksikan sendiri dua orang di jalan sungai. Penyelidikan tetap terbuka; seorang sosok tak dikenal terlihat menuju gerbang bawah pada akhir bab.
+
+
+[Bab 6 — Gerbang yang Tidak Dibuka](006.md) · ACC · 5.316 kata isi cerita (reboot).
