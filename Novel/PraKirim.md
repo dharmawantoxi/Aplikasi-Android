@@ -46,3 +46,19 @@ Baca ulang utuh tanpa mengandalkan catatan. Di mana pembaca kehilangan arah, per
 - Kirim hanya tautan GitHub, jumlah kata dan status singkat tanpa naskah, spoiler, rencana rahasia atau laporan audit kecuali diminta. Jangan otomatis maju ke bab berikutnya.
 - Setelah **ACC penuh** pindahkan versi yang disetujui ke `Novel/NNN.md` tanpa perubahan prosa. Pertahankan pemisah adegan, tanpa label bagian atau catatan editorial. Perbarui Progres dan Kesinambungan, termasuk konsekuensi terbuka, serta petakan dampak penggantian sumber ke progres terjemahan. Ganti rentang terjemahan lama sesuai sumber baru; periksa penomoran dan hapus pecahan usang.
 - Segera setelah ACC penuh bab Indonesia (termasuk revisi), tanpa menunggu permintaan tambahan, terjemahkan naskah ACC ke `webnovel/` dalam bahasa Inggris alami sesuai pedomannya, tanpa menambah/menghilangkan isi. Selesaikan seluruh rentang yang diminta tanpa ACC per pecahan. Verifikasi cakupan, istilah, nomor, judul, batas adegan, jumlah kata, glosarium dan pemetaan sumber.
+
+
+## 6. Audit pengenalan karakter dan kesinambungan watak
+
+- Untuk setiap tokoh penting yang baru muncul, pastikan pembaca mendapat gambaran fisik yang spesifik dan mudah dibayangkan, peran/hubungan yang jelas, serta bukti watak melalui tindakan atau kebiasaan. Sebarkan detail secara alami; jangan menulis biodata atau menumpuk semua ciri dalam satu paragraf.
+- Pastikan setiap tokoh memiliki suara, pilihan kata, tempo bicara, kepentingan, kelemahan, dan cara bereaksi yang berbeda. Jangan membuat semua tokoh berbicara dengan nada yang sama atau langsung akrab, percaya, takut, hormat, maupun membenci tanpa dasar.
+- Untuk tokoh yang kembali setelah lama tidak muncul, berikan pengingat singkat melalui ciri, kebiasaan, posisi, atau hubungan yang relevan. Jangan mengulang deskripsi lengkap.
+- Audit semua tokoh yang hadir, termasuk tokoh sampingan. Jangan menambahkan deskripsi jika tidak relevan dengan adegan, tetapi jangan biarkan tokoh penting sekadar nama tanpa sosok, hubungan, dan karakter yang dapat dikenali.
+
+## 7. Audit dialog agar tidak terdengar seperti naskah aktor
+
+- Periksa seluruh percakapan dalam bab, bukan hanya contoh atau adegan pembuka. Tandai rentetan pertanyaan dan jawaban pendek yang berulang, terutama pola satu tokoh bertanya terus-menerus sementara tokoh lain memberi jawaban rapi dan seragam.
+- Untuk setiap percakapan, tetapkan tujuan dan kepentingan masing-masing tokoh, hal yang sengaja disembunyikan, serta perubahan yang terjadi setelah percakapan. Jika tidak ada perubahan pada keputusan, pengetahuan, hubungan, emosi, atau risiko, ringkas melalui narasi atau hapus.
+- Variasikan respons: tindakan, diam, jeda, pengalihan, penolakan, salah paham, selaan, atau pengungkapan spontan. Jangan menempelkan gestur atau keterangan nada pada setiap giliran. Jangan membuat semua jawaban terdengar bijak, lengkap, dan tepat.
+- Jangan memakai dialog untuk menyampaikan informasi yang sudah diketahui kedua tokoh hanya demi pembaca. Pastikan usia, pengalaman, keadaan fisik dan emosi memengaruhi cara tokoh berbicara. Anak kecil tidak boleh terdengar seperti orang dewasa.
+- Baca percakapan bersama narasi di sekitarnya dengan suara keras. Jika terdengar seperti latihan peran, tanya-jawab formal, atau setiap tokoh sekadar menunggu giliran mengucapkan kalimat, tulis ulang adegan itu. Lakukan audit ulang setelah revisi.
