@@ -102,3 +102,21 @@ Acuan resmi dimulai dari [Bab 1](001.md) versi reboot. Naskah lama yang masih te
 - Tetua Luo mengetahui adanya catatan inventaris yang tidak lengkap dari gudang arsip yang terbakar. Ia belum mengetahui keberadaan peti atau daftar nama yang disebut dalam catatan.
 - Identitas lelaki berjubah abu-abu, dua orang yang diduga menunggu di jalan sungai, dan hubungan mereka dengan penyerangan keluarga Lin belum diketahui.
 - Jangan menganggap lelaki berjubah abu-abu sama dengan lelaki bertopi lebar dan membawa tongkat yang bertanya tentang Tian pada Bab 2. Belum ada bukti yang menyamakan keduanya.
+
+
+## Bab 4 — fakta dan batas kesinambungan
+- Qiu San tetap ditahan dan belum dibebaskan. Pergelangan kanannya retak akibat pukulan sarung pedang Wen Shou; ia masih hidup setelah kapsul keramiknya dicegah untuk ditelan. Isi cairan kapsul belum teridentifikasi.
+- Qiu San menggambarkan pemberi tugas sebagai lelaki berjubah abu-abu, suara agak serak, bagian bawah wajah tertutup, tubuh sedang, dan kaki kiri sedikit kaku. Ia tidak tahu nama atau usia orang itu. Ciri-ciri ini merupakan kesaksian Qiu San, belum diverifikasi.
+- Qiu San mengatakan dua orang menunggu di dekat jalan sungai. Mereka menyewa perahu dari penduduk desa, lalu pergi ke hilir. Identitas dan tujuan mereka belum diketahui. Kemiripan bahwa salah satu penyewa berkaki kiri kaku bukan bukti bahwa ia adalah pemberi tugas.
+- Pemilik perahu belum terbukti mengetahui rencana penculikan. Jangan menetapkannya sebagai kaki tangan tanpa bukti baru.
+- Gudang garam lama di jalan selatan hanya disebut Qiu San sebagai tempat yang dilarang didatangi jika ia gagal. Lokasi itu belum diperiksa; jangan menganggap ada markas atau bukti di sana sebelum cerita menetapkannya.
+- Tetua Luo menemukan satu cetakan lama yang tidak tercatat telah dimusnahkan. Ini tidak membuktikan cetakan itu masih ada atau digunakan untuk membuat surat palsu. Pemeriksaan daftar pemusnahan belum selesai.
+- Inventaris kebakaran enam tahun lalu menyebut peti yang hilang, daftar nama, dan ruang bawah, tetapi hubungan ketiganya belum dipastikan. Lokasi ruang bawah tidak jelas dan sebagian bangunan lama mungkin runtuh.
+- Potongan logam tiga garis yang ditemukan Wen Shou di dekat tempat Lin Zhentian bertahan belum terbukti milik penyerang. Tiga guratan pendek pada cap lama berbeda dari lambang tiga garis tersebut.
+- Lin Tian meminta pemeriksaan tubuh setelah mendengar pengakuan Qiu San. Tabib Qiu tidak menemukan tanda atau bekas yang mencurigakan pada bagian tubuh yang diperiksa dengan aman. Ini tidak membuktikan mutlak bahwa tanda yang dimaksud tidak ada; tidak ada pemeriksaan invasif dan tidak perlu mengulanginya tanpa alasan baru.
+- Tian, A-Shun, dan Lin Mei masih tinggal bersama di Puncak Seribu Jalan di bawah perlindungan Wen Shou. Lin Tian berusia tujuh tahun dan lututnya masih dalam pemulihan; ia boleh berjalan terbatas di jalur datar dengan izin Tabib Qiu, belum boleh berlari atau berlatih berat. Lin Mei tidak lagi demam tetapi masih perlu istirahat. Luka pipi A-Shun mulai menutup.
+- Tian dan A-Shun membuat denah kediaman keluarga Lin berdasarkan ingatan masing-masing. Bagian yang tidak mereka lihat tetap ditandai “belum tahu”; denah bukan bukti bahwa penyerang menggunakan semua jalan yang tergambar.
+- Masa izin tinggal sementara anak-anak akan ditinjau Balai Tetua pada hari ketujuh setelah perpanjangan. Keputusan peninjauan belum diceritakan.
+- Di akhir bab, perahu yang sebelumnya disewa ditemukan kembali tanpa penumpang. Ada dua huruf tergores di papan bagian dalam; belum dikenali, belum dibaca sebagai nama, dan tidak boleh dihubungkan dengan lambang tiga garis atau kelompok tertentu.
+- Lelaki berjubah abu-abu belum ditemukan. Dua orang yang menunggu di jalan sungai juga belum ditemukan. Belum ada bukti bahwa mereka sama dengan lelaki berjubah cokelat bertopi lebar dan tongkat yang bertanya tentang Tian di gerbang sekte pada Bab 2.
+- Lin Tian tetap tidak mengetahui dalang serangan keluarga Lin, alasan dirinya harus dibawa hidup-hidup, atau makna lambang tiga garis. Wen Shou belum memiliki jawaban pasti atas hal-hal tersebut.
