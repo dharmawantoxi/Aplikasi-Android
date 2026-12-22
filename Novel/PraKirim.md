@@ -79,3 +79,19 @@ Baca ulang utuh tanpa mengandalkan catatan. Di mana pembaca kehilangan arah, per
 - [ ] Adegan bela diri jelas secara posisi, tujuan, serangan, respons, dampak, biaya, dan akibat. Istilah teknik diperkenalkan melalui konteks yang bisa dibayangkan.
 - [ ] Walau tanpa duel besar, bab tetap membawa denyut genre melalui latihan, senjata, perguruan, aliran, penilaian kekuatan, reputasi, atau konsekuensi kultivasi.
 - [ ] Adegan tenang tidak tenggelam menjadi basa-basi domestik; ia tetap menggerakkan latihan, tujuan, konflik, persaingan, atau hubungan guru-murid dalam dunia persilatan.
+
+
+## 10. Audit kontradiksi dan kesinambungan menyeluruh
+- [ ] Kronologi, jam, durasi, cuaca, dan lama perjalanan konsisten dari awal hingga akhir.
+- [ ] Peta lokasi, arah, jarak, akses, pintu, jalur masuk/keluar, serta perpindahan tokoh dapat diikuti dan tidak saling bertentangan.
+- [ ] Usia, rupa, pakaian, nama, gelar, jabatan, hubungan, dan cara panggilan konsisten.
+- [ ] Luka, kelelahan, kemampuan fisik, senjata, barang bawaan, dan kepemilikan benda dilacak dari adegan ke adegan.
+- [ ] Tokoh tidak muncul di lokasi tanpa perpindahan; benda yang telah ditinggalkan tidak muncul lagi tanpa diambil; luka tidak pulih atau memburuk tanpa sebab.
+- [ ] Status hidup, mati, hilang, atau belum diketahui dinyatakan secara konsisten dan tidak dinaikkan menjadi kepastian tanpa bukti.
+- [ ] Pengetahuan setiap tokoh masuk akal: siapa melihat, mendengar, diberi tahu, menduga, atau belum mengetahui sesuatu.
+- [ ] Fakta, kesaksian, ingatan, dugaan tokoh, dan kebenaran penulis tidak tercampur. Petunjuk yang belum terhubung tidak dipaksakan menjadi satu konspirasi.
+- [ ] Sebab-akibat, motivasi, keputusan, janji, dan konsekuensi tidak berubah hanya demi memudahkan plot.
+- [ ] Skala kekuatan dan kemampuan teknik konsisten; luka/kelelahan memengaruhi pertarungan berikutnya; kemenangan atas lawan kuat punya alasan yang terlihat.
+- [ ] Tidak ada adegan, perkenalan, dialog, atau aksi yang terulang sehingga seolah terjadi dua kali.
+- [ ] Pertanyaan yang belum dijawab dicatat sebagai misteri terbuka, bukan diisi dengan asumsi.
+- [ ] Setelah revisi, baca bab sebelum dan sesudahnya serta perbarui catatan kesinambungan bila canon berubah.
