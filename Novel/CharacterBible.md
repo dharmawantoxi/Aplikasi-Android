@@ -1,6 +1,12 @@
 # Character Bible — Takhta di Atas Tulang Belulang
 
-Dokumen ini adalah acuan karakter resmi untuk seluruh naskah reboot. Isinya hanya memuat fakta yang sudah ditetapkan oleh bab ACC dan keputusan penulis. Detail yang belum diketahui ditandai **Belum ditetapkan**; penulis tidak boleh mengarangnya diam-diam atau memperlakukannya sebagai canon. Setiap perubahan besar harus diperbarui di sini dan di Kesinambungan.md.
+## Status setelah reset cerita
+
+Bab 1–6 versi terdahulu telah dibatalkan. Dokumen ini dipertahankan sebagai **fondasi konsep karakter dan arah perkembangan**, bukan bukti bahwa peristiwa dalam naskah lama masih berlaku. Identitas inti, hubungan dasar, watak, motivasi jangka panjang, dan arah karakter dapat digunakan sebagai bahan penulisan ulang. Namun, kondisi tubuh, lokasi, status hidup/mati, pengalaman, pengetahuan, hubungan yang berubah karena peristiwa lama, petunjuk, dan urutan kejadian wajib ditetapkan kembali dalam cerita baru. Jangan memindahkan adegan atau plot lama secara otomatis.
+
+Tidak ada bab yang saat ini berstatus ACC. Detail baru menjadi canon cerita setelah muncul dalam bab yang disetujui. Jika draf baru membutuhkan perubahan karakter, ajukan melalui adegan yang meyakinkan dan perbarui Bible setelah ACC. Detail yang belum diketahui tetap ditandai **Belum ditetapkan**; jangan mengarangnya diam-diam atau memperlakukannya sebagai fakta.
+
+## Prinsip penggunaan
 
 ## Prinsip penggunaan
 
