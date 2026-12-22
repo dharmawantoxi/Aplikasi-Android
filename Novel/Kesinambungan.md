@@ -16,7 +16,7 @@ Acuan resmi dimulai dari [Bab 1](001.md) versi reboot. Naskah lama yang masih te
 - Shen Yue melawan penyerbu di ruang bawah tanah dan menahan pintu/jalur agar anak-anak lain dapat melarikan diri. Ia menyerahkan jepit rambut perak kepada Tian sebelum mengorbankan diri. Wen Shou kemudian menyampaikan kepada Tian bahwa ibunya telah meninggal.
 - Lin Zhentian bertahan di gerbang. Tian dan Wen Shou menyaksikan Lin Zhentian jatuh dalam pertempuran. Jangan ubah status kedua orang tua menjadi sekadar hilang atau belum diketahui tanpa keputusan cerita baru.
 - Wen Shou menyelamatkan Lin Tian, A-Shun, dan Lin Mei dari kediaman yang diserang. Mereka meninggalkan lokasi bersama Wen Shou menuju Sekte Pedang Awan Biru.
-- Wen Shou memperlihatkan reaksi pengenalan terhadap tanda logam berupa dua garis bersilang. Ia pernah melihat tanda itu dalam catatan arsip sekte yang menurutnya telah dimusnahkan. Arti tanda, pemiliknya, dan kaitannya dengan penyerangan belum diketahui.
+- Wen Shou memperlihatkan reaksi pengenalan terhadap tanda logam berupa tiga garis bersilang. Ia pernah melihat tanda itu dalam catatan arsip sekte yang menurutnya telah dimusnahkan. Arti tanda, pemiliknya, dan kaitannya dengan penyerangan belum diketahui.
 - Cangshan belum ditemukan pada akhir bab. Jangan menyatakan ia tewas atau selamat tanpa adegan/bukti baru.
 - Nasib Paman He, pengasuh, dan anggota keluarga/pelayan lain yang tidak diperlihatkan secara pasti masih belum diketahui. Jangan mengarang kepastian tentang mereka.
 - Cincin emas, kitab hitam, Zhao Wuhen, dan alur pengejaran/pertukaran dari versi lama tidak muncul sebagai fakta dalam bab reboot ini. Jangan menganggap benda atau rangkaian peristiwa itu masih ada dalam canon.
@@ -24,7 +24,7 @@ Acuan resmi dimulai dari [Bab 1](001.md) versi reboot. Naskah lama yang masih te
 ### Batas pengetahuan tokoh
 
 - Tian mengetahui serangan, kematian yang disaksikannya, dan bahwa para penyerbu menginginkannya hidup-hidup. Ia belum mengetahui siapa dalang serangan atau alasan dirinya menjadi sasaran.
-- Wen Shou mengetahui Tian harus diselamatkan dan mengenali tanda dua garis bersilang dari arsip sekte. Ia belum menjelaskan arti tanda itu kepada Tian.
+- Wen Shou mengetahui Tian harus diselamatkan dan mengenali tanda tiga garis bersilang dari arsip sekte. Ia belum menjelaskan arti tanda itu kepada Tian.
 - Tian belum mengetahui isi catatan arsip, sejarah tanda, atau alasan Wen Shou mengenalinya.
 - Jangan memberikan pengetahuan kepada A-Shun atau Lin Mei yang tidak mereka saksikan atau dengar sendiri.
 
@@ -69,3 +69,36 @@ Acuan resmi dimulai dari [Bab 1](001.md) versi reboot. Naskah lama yang masih te
 - Belum ada kabar tentang Lin Cangshan. Jangan menyatakan ia selamat atau tewas tanpa perkembangan cerita yang sah.
 - Persetujuan tinggal ketiga anak bersifat sementara; pemeriksaan ulang Balai Tetua dijadwalkan setelah tiga hari.
 - Jangan mengubah kondisi cedera Tian, A-Shun, atau Lin Mei tanpa perkembangan pemulihan yang masuk akal.
+
+
+## Bab 3 — Nama yang Tidak Ada dalam Daftar (ACC, 6.853 kata isi cerita)
+
+### Fakta dan perkembangan baru
+
+- Pada hari ketiga sejak izin tinggal sementara diberikan, lonceng kecil di pagar utara ditemukan tidak berbunyi karena tali penariknya dipotong rapi. Jejak seseorang terlihat di bawah pagar dan mengarah ke lereng; pelaku belum teridentifikasi.
+- Wen Shou dan Han Yu memperketat pemeriksaan jalur masuk. Anak-anak diminta tetap di dalam sampai situasi diperiksa.
+- Balai Tetua meninjau izin tinggal ketiga anak dan memperpanjangnya tujuh hari. Lin Tian, A-Shun, dan Lin Mei tetap bersama di Puncak Seribu Jalan di bawah perlindungan Wen Shou. Mereka tidak boleh meninggalkan puncak tanpa Wen Shou atau Han Yu.
+- Seseorang mengirim surat palsu yang memerintahkan Lin Tian dipindahkan ke Balai Catatan. Surat itu menggunakan cap yang meniru cap lama Balai Catatan sebelum kebakaran gudang enam tahun sebelumnya. Tetua Pei Rong memastikan surat itu bukan tulisannya; Tetua Luo mengenali ketidaksesuaian cap.
+- Duan, pelayan catatan yang mengantar surat, mengaku menerimanya dari lelaki berjubah abu-abu di kedai dekat jembatan batu. Lelaki itu menanyakan nama Lin Tian dan berkata nama tersebut akan segera masuk ke dalam daftar. Duan belum terbukti terlibat dalam pemalsuan.
+- Tetua Luo memperlihatkan daftar barang yang diselamatkan dari gudang setelah kebakaran. Ada catatan tidak lengkap tentang sebuah peti, daftar nama, dan ruang bawah. Keberadaan peti serta daftar tersebut sekarang tidak diketahui. Penjaga arsip lama yang memegang kunci cadangan meninggal pada malam kebakaran.
+- Nama Lin Tian tidak muncul dalam daftar keluarga Lin yang pernah dikirim ke sekte enam tahun sebelumnya, meskipun menurut usianya Tian sudah lahir dan berusia sekitar satu tahun saat itu. Daftar tersebut memuat Lin Zhentian, Shen Yue, dan Lin Cangshan. Alasan nama Tian tidak tercantum belum diketahui; kemungkinan daftar tidak lengkap atau sengaja diubah belum dapat dibedakan.
+- Tian memberi keterangan bahwa ia pernah melihat tanda hitam pada tangan Paman He ketika kain pembalutnya bergeser. Tian hanya melihatnya sekilas dan tidak dapat memastikan bentuknya sama persis dengan tanda tiga garis bersilang pada logam. Paman He pernah mengatakan tangannya tergores pagar.
+- Seorang penyusup yang kemudian mengaku bernama Qiu San mencoba membuka pintu belakang ruang obat. Ia membawa denah sederhana Puncak Seribu Jalan yang menandai bangunan anak-anak, ruang obat, kolam, dan pagar timur. Ia tertangkap sebelum masuk ke ruang obat.
+- Qiu San mengaku dibayar oleh lelaki berjubah abu-abu untuk membawa Lin Tian hidup-hidup ke gerbang bawah, tempat dua orang lain diduga menunggu di dekat jalan sungai. Ia tidak mengetahui nama asli pemberi tugas maupun tujuan akhir penculikan.
+- Qiu San mengatakan pemberi tugas memerintahkan agar “tanda” pada tubuh Tian tidak hilang atau rusak. Tidak ada tanda pada tubuh Tian yang telah ditemukan atau diverifikasi dalam bab ini. Jangan menyatakan tanda itu benar-benar ada, menentukan letaknya, atau menganggap Tian telah mengetahuinya. Wen Shou sengaja belum menyampaikan keterangan ini kepada Tian agar tidak membuatnya takut sebelum ada bukti.
+- Qiu San mencoba menelan kapsul keramik berisi cairan yang tidak dikenal untuk menghindari pemeriksaan. Wen Shou mencegahnya. Kapsul dan cairan tidak boleh dianggap racun tertentu sebelum diperiksa.
+- Goresan tiga garis pada salah satu koin yang dibawa Duan tidak identik atau terbukti berasal dari sumber yang sama dengan lambang pada potongan logam. Jangan menyamakan semua goresan tiga garis sebagai satu organisasi atau pihak.
+- Wen Shou memindahkan anak-anak ke ruang dalam yang lebih dekat dengan penjaga. Han Yu menjaga mereka. Tian diberi petunjuk bahwa jika terpisah dalam keadaan darurat, ia harus mencari ruang obat atau tempat aman dan menunggu penjaga, bukan mengejar penyusup.
+- Lutut Tian masih dalam pemulihan. Tabib Qiu mengizinkannya berjalan sebentar di jalur datar, tetapi ia belum boleh berlari, naik turun tangga tanpa bantuan, atau menjalani latihan berat. Lin Mei sudah tidak demam tetapi masih harus diawasi; luka pipi A-Shun tetap perlu dibersihkan.
+- Tian mulai membantu penyelidikan dengan mengingat nama, tanda, dan peristiwa yang ia saksikan. Ia masih belum mengetahui siapa dalang serangan keluarga Lin, alasan dirinya diburu, atau makna lambang tiga garis.
+- Lin Cangshan tetap belum ditemukan. Nasibnya tidak berubah dan belum dapat dipastikan.
+
+### Batas pengetahuan tokoh setelah Bab 3
+
+- Tian mengetahui bahwa ada orang yang mencoba menculiknya dari Puncak Seribu Jalan dan bahwa penyusup tertangkap. Ia tahu penyusup mengaku ingin membawanya, tetapi belum mengetahui rincian perintah tentang tanda pada tubuhnya.
+- Tian tahu namanya tidak ada dalam daftar keluarga Lin yang pernah dikirim ke sekte. Ia belum tahu apakah ayahnya sengaja menyembunyikan namanya atau daftar itu tidak lengkap.
+- Tian mengingat tanda pada tangan Paman He, tetapi tidak yakin apakah bentuknya sama dengan lambang pada potongan logam.
+- Wen Shou mengetahui isi pengakuan Qiu San, termasuk perintah menjaga suatu tanda pada tubuh Tian. Ia belum memiliki bukti bahwa tanda tersebut benar-benar ada atau mengetahui maknanya.
+- Tetua Luo mengetahui adanya catatan inventaris yang tidak lengkap dari gudang arsip yang terbakar. Ia belum mengetahui keberadaan peti atau daftar nama yang disebut dalam catatan.
+- Identitas lelaki berjubah abu-abu, dua orang yang diduga menunggu di jalan sungai, dan hubungan mereka dengan penyerangan keluarga Lin belum diketahui.
+- Jangan menganggap lelaki berjubah abu-abu sama dengan lelaki bertopi lebar dan membawa tongkat yang bertanya tentang Tian pada Bab 2. Belum ada bukti yang menyamakan keduanya.
