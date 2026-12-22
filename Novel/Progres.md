@@ -1,6 +1,6 @@
 # Progres — Takhta di Atas Tulang Belulang
 
-**4 dari 3.000 bab disetujui · 24990 kata isi cerita.**
+**5 dari 3.000 bab disetujui · 30091 kata isi cerita.**
 
 [Bab 1 — Lentera Terakhir Keluarga Lin](001.md) · ACC · 6.641 kata isi cerita (reboot).
 
@@ -8,7 +8,7 @@
 
 [Bab 3 — Nama yang Tidak Ada dalam Daftar](003.md) · ACC · 6.853 kata isi cerita (reboot).
 
-[Bab 4 — Jejak di Jalan Sungai](004.md) · ACC · 6.362 kata isi cerita (reboot).
+[Bab 4 — Jejak di Jalan Sungai](004.md) · ACC · 6.362 kata isi cerita (reboot).\n\n[Bab 5 — Perahu yang Kembali](005.md) · ACC · 5.101 kata isi cerita (reboot).
 
 ## Ringkasan fondasi cerita
 
@@ -28,3 +28,9 @@ Seorang penyusup berhasil mendekati ruang obat di Puncak Seribu Jalan dengan mem
 - Status: ACC dan masuk ke Novel/004.md.
 - Panjang isi cerita: 6.362 kata.
 - Ringkasan: Qiu San mengungkap ciri terbatas pemberi tugas dan menyebut dua orang yang menunggu di jalan sungai. Han Zhen menemukan jejak perahu sewaan, tetapi identitas mereka belum diketahui. Pemeriksaan arsip Tetua Luo memperjelas bahwa peti, daftar nama, dan ruang bawah pascakebakaran masih belum terjelaskan; cap lama yang tidak tercatat dimusnahkan belum tentu masih ada. Lin Tian meminta pemeriksaan tubuh dan tidak ditemukan tanda yang terlihat. Ia bersama A-Shun membuat denah berdasarkan ingatan, dengan bagian yang tidak diketahui tetap ditandai sebagai belum diketahui. Qiu San tetap ditahan; gudang garam lama disebut sebagai petunjuk baru tetapi belum diperiksa. Dua huruf tergores pada papan perahu ditemukan di akhir, belum dikenali dan tidak boleh dihubungkan dengan lambang tiga garis tanpa bukti.
+
+
+## Bab 5 — Perahu yang Kembali
+- Status: ACC dan masuk ke Novel/005.md.
+- Panjang isi cerita: 5.101 kata.
+- Ringkasan: Penyelidikan perahu menemukan bahwa dua huruf pada papan adalah tanda tukang lama, bukan pesan penyewa. Pemilik perahu, Luo Da, tidak terbukti mengetahui rencana penculikan. Han Zhen menemukan Liu An, warga yang dibayar dua keping perak untuk mengikat perahu di tepi sungai; ia tidak mengenali dua penyewa dan mengaku diperintah orang tak dikenal. Di pondok pembakar arang ditemukan api kecil dan kertas yang sebagian terbakar, tetapi isi dan hubungannya belum dipastikan. Jejak menuju jalur timur masih tidak cukup untuk mengidentifikasi siapa pun. Tian mengoreksi catatannya: Qiu San tidak menyaksikan sendiri dua orang di jalan sungai. Penyelidikan tetap terbuka; seorang sosok tak dikenal terlihat menuju gerbang bawah pada akhir bab.
