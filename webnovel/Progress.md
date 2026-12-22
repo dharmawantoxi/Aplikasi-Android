@@ -46,9 +46,9 @@ Source: [Bab 5 — Janji Sebelum Fajar](../Novel/005.md), translated from the ap
 
 | Chapter | Source lines | Story words |
 |---|---|---:|
-| [15. The Men Who Knew His Face](015.md) | 1–349 | 1,971 |
-| [16. The Answer Beneath the Broken Mask](016.md) | 350–680 | 2,450 |
-| [17. Before the First Light](017.md) | 681–1,010 | 1,257 |
-| [18. The Fallen Trunk](018.md) | 1,011–1,357 | 2,230 |
+| [15. The Men Who Knew His Face](015.md) | 1–349 | 1,962 |
+| [16. The Answer Beneath the Broken Mask](016.md) | 350–680 | 2,441 |
+| [17. Before the First Light](017.md) | 681–1,010 | 1,250 |
+| [18. The Fallen Trunk](018.md) | 1,011–1,357 | 2,224 |
 
-Bab 5: **7,908 words**. Total: **39,011 words**. Next: Chapter 19 after the next approved Indonesian chapter.
+Bab 5: **7,877 words**. Total: **38,980 words**. Next: Chapter 19 after the next approved Indonesian chapter.
