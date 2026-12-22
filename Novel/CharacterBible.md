@@ -210,3 +210,70 @@ Setiap karakter bernama yang berulang atau memengaruhi konflik wajib mendapat en
 - Pengetahuan yang dimiliki, informasi yang belum diketahui, dan kesalahpahaman.
 - Perkembangan yang sudah terjadi, arah perubahan, serta status terakhir.
 
+
+
+## Profil sementara dari Draft Bab 1 — belum canon
+
+Bagian ini dibuat agar karakter baru tidak ditulis tanpa rancangan. Semua detail berikut adalah **usulan yang sedang diajukan melalui Draft/001.md**. Jika bab belum ACC, detail ini dapat diubah. Setelah ACC, pindahkan fakta yang disetujui ke profil utama dan hapus label sementara.
+
+### Lin Tian
+- **Usia dalam draf:** 16 tahun.
+- **Penampilan dalam draf:** Rambut hitam diikat sederhana di belakang kepala; tubuh ramping; mata gelap yang tajam mengamati gerak lawan.
+- **Posisi:** Murid Puncak Seribu Jalan; telah berlatih di bawah bimbingan Wen Shou selama empat tahun.
+- **Watak yang tampak:** Observan, hemat bicara, menghitung akibat sebelum bertindak, tidak mudah terpancing oleh penghinaan. Bukan petarung terkuat; mengandalkan pembacaan gerak, jarak, dan kelemahan teknik.
+- **Tujuan yang perlu dikembangkan:** Mendapat pengakuan sebagai murid yang layak dan membangun kemampuan sendiri. Tujuan ini belum dinyatakan langsung dalam draf.
+- **Teknik:** **Pedang Membalik Arus** — menggeser jalur serangan lawan dan mengembalikan sisa momentumnya ke celah pertahanan. Bergantung pada pembacaan arah dan waktu; kurang efektif bila lawan menarik senjata, menyerang dari banyak sudut, atau memaksa pertarungan jarak rapat tanpa ruang putar.
+- **Kekuatan:** Belum diberi ranah resmi. Tenaga dalam masih terbatas; belum mampu menandingi pendekar yang lebih kuat secara langsung.
+- **Gaya bicara:** Langsung, singkat, kadang tajam; bertanya hanya untuk memperoleh informasi atau menguji kesimpulan.
+- **Status di draf:** Ditahan dan status muridnya dibekukan sementara; belum canon.
+
+### Wen Shou
+- **Penampilan dalam draf:** Jubah hijau gelap dan pedang bersarung hitam.
+- **Posisi:** Guru Lin Tian dan pengajar di Puncak Seribu Jalan. Jabatan formal serta usia belum ditetapkan ulang dalam cerita baru.
+- **Watak yang tampak:** Tenang, tegas, hemat gerak dan kata; menilai keputusan berdasarkan akibat, bukan keberanian yang dipamerkan.
+- **Teknik:** **Satu Garis Menutup Muara** — menutup jalur serangan dan mengalihkan beberapa lintasan ke satu garis pertahanan. Mengutamakan posisi, waktu, dan kendali ruang, bukan ledakan tenaga.
+- **Kekuatan:** Jauh melampaui murid biasa berdasarkan demonstrasi, tetapi ranah resmi belum ditetapkan.
+- **Gaya bicara:** Ringkas, tidak memberi penjelasan panjang, tidak menjanjikan sesuatu yang belum dapat ia pastikan.
+- **Pertanyaan terbuka:** Alasan ia tiba di lokasi setelah suar dinyalakan, isi tabung tulang, dan sikap sebenarnya terhadap penahanan Tian.
+
+### Chen Yu
+- **Usia dalam draf:** 18 tahun, dua tahun lebih tua daripada Lin Tian.
+- **Penampilan:** Lebih tinggi dan berbahu lebar; rambut diikat tinggi; wajah tegas; buku-buku jari menunjukkan bekas latihan.
+- **Posisi:** Murid senior yang memimpin misi Menara Sungai Mati.
+- **Watak yang tampak:** Ambisius, menjaga wibawa, tidak suka dikoreksi di depan orang lain. Mampu bertarung dengan disiplin, tetapi membiarkan harga diri memengaruhi keputusan.
+- **Teknik:** **Tujuh Tebasan Hujan** — rangkaian tujuh tebasan yang menutup ruang lawan secara bertahap. Celah yang terlihat: sisi kanan terbuka setelah rangkaian ketujuh; teknik memerlukan ruang untuk diselesaikan.
+- **Kekuatan:** Tenaga dalam dan pengalaman bertarung lebih tinggi daripada Tian pada draf ini; ranah resmi belum ditetapkan.
+- **Gaya bicara:** Tegas, kompetitif, cenderung memerintah dan membela keputusan sendiri.
+- **Rahasia dalam draf:** Mengaku telah mengambil pecahan logam sebelum rombongan berangkat; membawa jarum beracun. Motif, pihak yang menyuruh, dan tingkat keterlibatannya belum diketahui.
+- **Status di draf:** Meninggal setelah terkena jarum beracun dan kemudian dihantam Tian saat berusaha menyerangnya. Belum canon.
+
+### Qiao Ling
+- **Usia dalam draf:** Sekitar 17 tahun.
+- **Penampilan:** Rambut hitam dikepang rapat; membawa tas obat kecil di pinggang.
+- **Posisi:** Anggota rombongan yang memeriksa tanda dan kondisi benda.
+- **Watak yang tampak:** Praktis, mandiri, cepat mengambil keputusan dalam keadaan genting. Tidak selalu menunggu perintah; bersedia mengambil risiko untuk mencegah musuh memperoleh benda berbahaya.
+- **Kemampuan:** Pengetahuan obat dan penggunaan jarum; membawa serbuk yang mengganggu penglihatan. Batas, asal ilmu, dan tingkat kemampuannya belum ditetapkan.
+- **Gaya bicara:** Langsung, tidak mudah tunduk pada tekanan, tidak memberi penghiburan kosong.
+- **Motivasi dan latar:** Belum ditetapkan. Jangan mengarangnya sebagai fakta sebelum cerita memperkenalkannya.
+- **Status di draf:** Selamat dari penyergapan; membuang pecahan logam ke jurang.
+
+### Han Yu
+- **Penampilan yang muncul kembali dalam draf:** Wajah bulat, rambut diikat rapi, pedang kayu di pinggang.
+- **Posisi:** Anggota rombongan dan murid Puncak Seribu Jalan.
+- **Watak yang tampak:** Bertanggung jawab, praktis, bersedia menentang keputusan yang membahayakan kelompok. Tidak sekadar mengikuti perintah Chen Yu.
+- **Kemampuan:** Dasar pedang dan penjagaan; mampu bertarung dalam jarak dekat. Ranah, usia, dan teknik khas belum ditetapkan ulang.
+- **Gaya bicara:** Sopan tetapi dapat tegas ketika keselamatan kelompok dipertaruhkan.
+- **Status di draf:** Selamat, mengalami luka panah pada lengan kiri.
+
+### Tetua Luo
+- **Penampilan dalam draf:** Jubah putih dengan lambang Balai Catatan.
+- **Posisi:** Tetua yang berhubungan dengan Balai Catatan dan surat perintah misi.
+- **Watak/agenda:** Belum dapat dipastikan. Tindakannya menangguhkan status Tian dan menuduhnya membunuh saksi terakhir, tetapi motifnya belum diketahui.
+- **Kemampuan dan ranah:** Belum ditetapkan.
+- **Gaya bicara:** Formal, dingin, dan menahan informasi.
+- **Batas kesimpulan:** Jangan langsung menetapkannya sebagai dalang sebelum ada bukti.
+
+### Teknik dan tanda baru yang muncul dalam draf
+- **Jaring Tiga Kait:** Teknik rantai yang membagi satu lintasan menjadi tiga sudut serangan yang saling menutup. Pengguna, asal aliran, biaya, dan kelemahannya belum diketahui.
+- **Lambang matahari terbelah:** Terlihat pada pecahan logam dan guratan baru di batu penanda. Hubungannya dengan lambang mata tertutup yang ditemukan di bawah guratan belum diketahui.
+- **Tabung tulang:** Ditemukan di dalam batu penanda; berisi pesan “Bawa anak yang membaca tanda.” Pengirim dan maksudnya belum diketahui.
