@@ -243,3 +243,16 @@ Sebelum menyerahkan bab, lakukan pembacaan khusus hanya untuk kontradiksi: susun
 Buat lembar karakter yang memuat suara dialog khas, cara berpikir, tujuan, batas moral, pengalaman, kebiasaan bertarung, senjata, keunggulan, kelemahan, dan batas kemampuan. Untuk Lin Zhentian, Lin Cangshan, Shen Yue, Wen Shou, A-Shun, Lin Mei, Han Yu, dan tokoh antagonis berulang, pertahankan ciri yang sudah ditampilkan; jangan menjadikan semua tokoh berbicara seperti narator yang sama. Profil boleh berkembang, tetapi perubahan harus ditunjukkan melalui pengalaman dan peristiwa.
 
 Bangun skala bela diri secara bertahap dan konsisten. Jangan memasukkan daftar ranah atau istilah kultivasi hanya sebagai hiasan. Tetapkan tingkatan, tanda pembeda, batas, biaya, dan hubungan antar tingkat sebelum menjadikan perbedaan itu penentu hasil konflik. Pada bab pembuka, kekuatan dapat diperlihatkan melalui teknik pedang, tenaga internal, pijakan, kendali napas, kecepatan, tekanan, dan taktik tanpa harus mengungkap seluruh sistem ranah.
+
+
+## Pembagian bab terjemahan untuk platform WebNovel — aturan wajib
+
+- Naskah Indonesia yang telah ACC adalah sumber utama. Satu bab Indonesia dapat dan umumnya perlu dipecah menjadi beberapa bab publikasi bahasa Inggris; jangan memaksakan satu bab Indonesia menjadi satu bab WebNovel.
+- Setiap bab WebNovel menargetkan **2.500 kata cerita**, dengan rentang kerja **2.300–2.700 kata**. Hitung kata berdasarkan pemisahan spasi, tidak termasuk judul, heading, pemisah adegan, dan penanda kutipan.
+- Tentukan batas pecahan berdasarkan akhir adegan, perubahan tempat/waktu/sudut pandang, penyelesaian konflik kecil, atau titik balik yang alami. Jangan memutus dialog, aksi, pengungkapan, atau akibat penting hanya untuk mengejar angka.
+- Jika satu adegan utuh membuat jumlah kata sedikit di luar rentang, utamakan keutuhan adegan dan catat alasannya dalam progres. Jangan mengisi atau memangkas cerita demi angka.
+- Terjemahkan seluruh isi sumber secara berurutan. Tidak boleh ada peristiwa, informasi, reaksi, dialog penting, atau konsekuensi yang hilang, ditambah, dipindah tanpa alasan struktur yang jelas, atau diubah maknanya.
+- Nomor bab WebNovel berjalan terus lintas bab sumber. Judul tiap bab harus sesuai isi pecahan dan tidak membocorkan kejadian yang belum terjadi.
+- Simpan setiap pecahan sebagai file bernomor tersendiri di `webnovel/NNN.md`. Perbarui `webnovel/Progress.md` dengan pemetaan bab sumber ke rentang bab WebNovel, judul, jumlah kata, dan status lengkap. Perbarui `webnovel/Glossary.md` bila ada istilah baru atau keputusan istilah.
+- Setelah ACC, selesaikan semua pecahan dari bab sumber tersebut dalam satu rangkaian kerja. Tidak perlu meminta ACC terpisah untuk setiap pecahan. Verifikasi tidak ada celah, pengulangan, tumpang tindih, atau bagian sumber yang diterjemahkan dua kali.
+- Jika sumber Indonesia direvisi, petakan ulang seluruh rentang bab WebNovel yang terdampak. Perbaiki, gabungkan, pecah ulang, atau hapus file pecahan usang; perbarui semua tautan, nomor, progres, dan glosarium yang terdampak. Jangan meninggalkan dua versi yang sama-sama dianggap berlaku.
