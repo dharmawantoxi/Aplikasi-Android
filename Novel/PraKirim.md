@@ -62,3 +62,20 @@ Baca ulang utuh tanpa mengandalkan catatan. Di mana pembaca kehilangan arah, per
 - Variasikan respons: tindakan, diam, jeda, pengalihan, penolakan, salah paham, selaan, atau pengungkapan spontan. Jangan menempelkan gestur atau keterangan nada pada setiap giliran. Jangan membuat semua jawaban terdengar bijak, lengkap, dan tepat.
 - Jangan memakai dialog untuk menyampaikan informasi yang sudah diketahui kedua tokoh hanya demi pembaca. Pastikan usia, pengalaman, keadaan fisik dan emosi memengaruhi cara tokoh berbicara. Anak kecil tidak boleh terdengar seperti orang dewasa.
 - Baca percakapan bersama narasi di sekitarnya dengan suara keras. Jika terdengar seperti latihan peran, tanya-jawab formal, atau setiap tokoh sekadar menunggu giliran mengucapkan kalimat, tulis ulang adegan itu. Lakukan audit ulang setelah revisi.
+
+
+## 8. Audit suara dan identitas dialog setiap tokoh
+- [ ] Tokoh utama dan tokoh berulang memiliki profil suara internal: usia, pengalaman, kedudukan, temperamen, tujuan, pilihan kata, ritme, keterusterangan, dan respons saat tertekan.
+- [ ] Dialog tiap tokoh tidak terdengar saling tertukar. Lakukan uji baca dengan menyembunyikan nama penutur; jika suara tokoh tidak dapat dibedakan, revisi.
+- [ ] Anak, murid muda, pendekar senior, tetua, tabib, pedagang, dan antagonis tidak memakai tingkat bahasa atau pola berpikir yang sama.
+- [ ] Tidak semua tokoh menjawab langsung, memberi petuah, bersikap bijak, atau menjelaskan informasi kepada pembaca. Reaksi dan strategi bicara sesuai kepentingan serta watak.
+- [ ] Perubahan cara bicara memiliki sebab yang tampak dalam perkembangan karakter.
+
+## 9. Audit identitas martial arts dan keterlihatan kekuatan
+- [ ] Bab terasa sebagai bagian dari novel martial arts/xianxia, bukan drama sehari-hari yang hanya memiliki konflik keluarga.
+- [ ] Dunia persilatan memengaruhi kehidupan, aturan, status, sumber daya, hubungan, ancaman, dan keputusan tokoh.
+- [ ] Kekuatan karakter diperlihatkan lewat tindakan, teknik, kontrol tubuh/tenaga, taktik, hasil, dan batas kemampuan; bukan hanya disebutkan lewat gelar atau narasi.
+- [ ] Perbedaan tingkat kemampuan terasa dan konsisten. Kesenjangan kekuatan memiliki dampak nyata; kemenangan tidak diberikan tanpa alasan dan biaya.
+- [ ] Adegan bela diri jelas secara posisi, tujuan, serangan, respons, dampak, biaya, dan akibat. Istilah teknik diperkenalkan melalui konteks yang bisa dibayangkan.
+- [ ] Walau tanpa duel besar, bab tetap membawa denyut genre melalui latihan, senjata, perguruan, aliran, penilaian kekuatan, reputasi, atau konsekuensi kultivasi.
+- [ ] Adegan tenang tidak tenggelam menjadi basa-basi domestik; ia tetap menggerakkan latihan, tujuan, konflik, persaingan, atau hubungan guru-murid dalam dunia persilatan.
