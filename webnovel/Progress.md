@@ -41,3 +41,14 @@ Source: [Bab 4 — Pertukaran di Ujung Panah](../Novel/004.md), translated from 
 | [14. The Questions He Would Ask](014.md) | 951–1,296 | 2,471 |
 
 Bab 4: **9,725 words**. Total: **31,103 words**. Next: Chapter 15 upon approval of Bab 5.
+
+Source: [Bab 5 — Janji Sebelum Fajar](../Novel/005.md), translated from the approved Indonesian manuscript. Complete. The source is divided into four English chapters at scene and turning-point boundaries.
+
+| Chapter | Source lines | Story words |
+|---|---|---:|
+| [15. The Men Who Knew His Face](015.md) | 1–349 | 1,971 |
+| [16. The Answer Beneath the Broken Mask](016.md) | 350–680 | 2,450 |
+| [17. Before the First Light](017.md) | 681–1,010 | 1,257 |
+| [18. The Fallen Trunk](018.md) | 1,011–1,357 | 2,230 |
+
+Bab 5: **7,908 words**. Total: **39,011 words**. Next: Chapter 19 after the next approved Indonesian chapter.
