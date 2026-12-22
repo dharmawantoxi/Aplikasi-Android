@@ -1,12 +1,14 @@
 # Progres — Takhta di Atas Tulang Belulang
 
-**3 dari 3.000 bab disetujui · 18628 kata isi cerita.**
+**4 dari 3.000 bab disetujui · 24990 kata isi cerita.**
 
 [Bab 1 — Lentera Terakhir Keluarga Lin](001.md) · ACC · 6.641 kata isi cerita (reboot).
 
 [Bab 2 — Tiga Anak di Puncak Seribu Jalan](002.md) · ACC · 5.134 kata isi cerita (reboot).
 
 [Bab 3 — Nama yang Tidak Ada dalam Daftar](003.md) · ACC · 6.853 kata isi cerita (reboot).
+
+[Bab 4 — Jejak di Jalan Sungai](004.md) · ACC · 6.362 kata isi cerita (reboot).
 
 ## Ringkasan fondasi cerita
 
