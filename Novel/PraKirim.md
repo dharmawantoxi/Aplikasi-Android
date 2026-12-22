@@ -95,3 +95,14 @@ Baca ulang utuh tanpa mengandalkan catatan. Di mana pembaca kehilangan arah, per
 - [ ] Tidak ada adegan, perkenalan, dialog, atau aksi yang terulang sehingga seolah terjadi dua kali.
 - [ ] Pertanyaan yang belum dijawab dicatat sebagai misteri terbuka, bukan diisi dengan asumsi.
 - [ ] Setelah revisi, baca bab sebelum dan sesudahnya serta perbarui catatan kesinambungan bila canon berubah.
+
+
+## 11. Audit pemecahan dan kesiapan unggah WebNovel
+- [ ] Satu bab Indonesia yang ACC telah diterjemahkan lengkap; jumlah bab Inggris ditentukan oleh panjang dan struktur sumber, bukan dipatok satu banding satu.
+- [ ] Setiap bab Inggris menargetkan 2.500 kata cerita (rentang 2.300–2.700); pengecualian hanya bila menjaga satu adegan utuh, dan alasannya dicatat.
+- [ ] Batas tiap bab berada pada titik alami: akhir adegan, perubahan situasi, penyelesaian konflik kecil, atau titik balik. Tidak ada dialog, aksi, atau pengungkapan yang terpotong.
+- [ ] Semua isi sumber tercakup tepat satu kali secara berurutan. Tidak ada bagian terlewat, tumpang tindih, pengulangan, tambahan plot, atau perubahan makna.
+- [ ] Nomor bab Inggris berlanjut tanpa bentrok; judul sesuai isi pecahan dan tidak membocorkan kejadian berikutnya.
+- [ ] Setiap pecahan disimpan sebagai `webnovel/NNN.md`; `Progress.md` memetakan bab sumber, rentang/pecahan Inggris, judul, jumlah kata, dan status.
+- [ ] Istilah konsisten dengan `Glossary.md`; pembagian tidak merusak sudut pandang, kronologi, karakter, atau kesinambungan antarpecahan.
+- [ ] Jika sumber berubah, seluruh pecahan terdampak diperiksa ulang dan file usang/duplikat dibersihkan; tautan dan progres diperbarui.
