@@ -222,3 +222,24 @@ Setiap bab tidak wajib memiliki duel besar, tetapi harus menjaga denyut genre. H
 ## Pemeriksaan adegan bela diri
 
 Sebelum menyelesaikan adegan aksi, pastikan pembaca dapat memahami siapa berada di mana, apa yang hendak dicapai, teknik atau cara apa yang digunakan, mengapa serangan berhasil/gagal, bagaimana tingkat kemampuan memengaruhi hasil, cedera atau tenaga apa yang terkuras, dan apa akibatnya setelah pertarungan. Hindari gerakan kabur seperti “beradu jurus beberapa kali” bila momen itu menentukan hasil. Jangan menjelaskan setiap gerakan kecil secara mekanis; pilih gerakan yang mengubah taktik atau taruhan.
+
+
+## Audit kontradiksi dan kesinambungan — aturan mutlak
+
+Setiap bab dan revisi wajib diperiksa terhadap seluruh fakta canon yang sudah ditetapkan, bukan hanya paragraf terdekat. Buat atau perbarui ledger kesinambungan sebelum menulis: kronologi dan durasi perjalanan; waktu, cuaca, lokasi, arah, jarak, dan akses antar tempat; posisi serta perpindahan setiap tokoh; usia, rupa, pakaian, luka, senjata, barang yang dibawa dan siapa yang memilikinya; kondisi fisik, kemampuan, tingkat latihan, teknik yang telah dipelajari; hubungan, gelar, jabatan, nama, dan cara panggilan; siapa mengetahui informasi apa dan dari siapa; status hidup/mati/hilang; janji, keputusan, serta sebab-akibat; petunjuk, lambang, dan tingkat kepastian setiap dugaan.
+
+Bedakan secara tegas fakta yang disaksikan langsung, kabar dari orang lain, ingatan yang mungkin keliru, dugaan tokoh, dan kebenaran yang diketahui penulis. Jangan menaikkan dugaan menjadi fakta hanya demi memudahkan adegan. Jangan membuat tokoh mengetahui informasi yang belum pernah disampaikan atau disaksikannya. Jangan membuat tokoh lupa pada fakta penting yang sudah ia ketahui tanpa alasan naratif. Bila informasi sengaja dirahasiakan, pastikan narasi, dialog, dan tindakan tidak membocorkannya secara tidak sengaja.
+
+Periksa kronologi adegan demi adegan. Jam keberangkatan dan kedatangan, lama perjalanan, urutan luka, perpindahan barang, pergantian pakaian, penggunaan senjata, pintu yang dibuka/ditutup, serta keadaan tempat harus mungkin terjadi. Benda yang telah ditinggalkan tidak boleh tiba-tiba masih dibawa; luka yang sudah dibalut tidak boleh kembali terbuka tanpa sebab; tokoh yang sedang berada di tempat lain tidak boleh muncul tanpa perpindahan; orang yang telah dipastikan meninggal tidak boleh bertindak lagi. Jika status sengaja belum pasti, pertahankan ketidakpastian itu secara konsisten.
+
+Jaga konsistensi skala kekuatan. Teknik, kecepatan, daya tahan, jangkauan, dan efek tenaga seorang tokoh tidak boleh berubah sesuai kebutuhan plot. Kemenangan atas lawan yang lebih kuat harus memiliki sebab yang terlihat—strategi, medan, bantuan, kelemahan, kejutan, atau pengorbanan—dan tidak boleh meniadakan kesenjangan kemampuan yang sudah dibangun. Cedera dan kelelahan harus memengaruhi adegan berikutnya.
+
+Audit kontradiksi eksplisit dan implisit: fakta yang saling meniadakan, pengulangan peristiwa seolah terjadi dua kali, tokoh diperkenalkan ulang secara tidak perlu, dialog/aksi berulang, nama atau gelar berubah, urutan sebab-akibat terbalik, serta deskripsi yang bertentangan dengan tindakan. Jangan sekadar menambal kalimat; perbaiki sumber kontradiksi agar keseluruhan adegan tetap logis. Bila canon memang belum menentukan jawaban, jangan mengarang kepastian; tulis sebagai belum diketahui dan catat sebagai pertanyaan terbuka.
+
+Sebelum menyerahkan bab, lakukan pembacaan khusus hanya untuk kontradiksi: susun garis waktu, daftar lokasi dan posisi, inventaris benda/luka, matriks pengetahuan tokoh, dan urutan sebab-akibat. Periksa juga bab sebelumnya serta catatan kesinambungan. Revisi sampai tidak ada kontradiksi yang belum disengaja dan tidak ada pengulangan yang membuat pembaca mengira satu kejadian berlangsung dua kali.
+
+## Peta suara tokoh dan skala kekuatan
+
+Buat lembar karakter yang memuat suara dialog khas, cara berpikir, tujuan, batas moral, pengalaman, kebiasaan bertarung, senjata, keunggulan, kelemahan, dan batas kemampuan. Untuk Lin Zhentian, Lin Cangshan, Shen Yue, Wen Shou, A-Shun, Lin Mei, Han Yu, dan tokoh antagonis berulang, pertahankan ciri yang sudah ditampilkan; jangan menjadikan semua tokoh berbicara seperti narator yang sama. Profil boleh berkembang, tetapi perubahan harus ditunjukkan melalui pengalaman dan peristiwa.
+
+Bangun skala bela diri secara bertahap dan konsisten. Jangan memasukkan daftar ranah atau istilah kultivasi hanya sebagai hiasan. Tetapkan tingkatan, tanda pembeda, batas, biaya, dan hubungan antar tingkat sebelum menjadikan perbedaan itu penentu hasil konflik. Pada bab pembuka, kekuatan dapat diperlihatkan melalui teknik pedang, tenaga internal, pijakan, kendali napas, kecepatan, tekanan, dan taktik tanpa harus mengungkap seluruh sistem ranah.
