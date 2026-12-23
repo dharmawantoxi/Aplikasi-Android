@@ -6,7 +6,7 @@
 
 Bab 1–6 versi terdahulu telah dibatalkan. Semua urutan kejadian, petunjuk, konflik, lokasi, cedera, status tokoh, informasi yang diketahui tokoh, dan hubungan sebab-akibat yang hanya berasal dari bab-bab tersebut **tidak boleh diperlakukan sebagai canon** dalam penulisan ulang.
 
-Tidak ada bab yang saat ini berstatus ACC. `Draft/001.md` sudah tersedia untuk diperiksa, tetapi seluruh kejadian dan detail yang diajukan di dalamnya tetap berstatus draf. Kesinambungan baru akan dikunci dan diperbarui hanya setelah pengguna menyetujui bab tersebut.
+Tidak ada bab yang saat ini berstatus ACC. `Draft/001.md`, `Draft/002.md`, dan `Draft/003.md` tersedia sebagai rangkaian draf reboot sementara. Seluruh kejadian dan detail yang diajukan di ketiganya tetap berstatus draf. Kesinambungan baru akan dikunci dan diperbarui hanya setelah pengguna menyetujui bab tersebut.
 
 ## Acuan yang tetap berlaku
 
@@ -28,3 +28,13 @@ Untuk setiap bab yang disetujui, catat:
 7. Garis waktu, perpindahan tempat, inventaris benda, luka, dan konsekuensi yang harus dibawa ke bab berikutnya.
 
 Jangan memasukkan isi draf yang belum ACC ke catatan canon. Jika pengguna mengubah keputusan cerita, perbarui catatan ini agar hanya ada satu versi kesinambungan yang berlaku.
+
+
+## Catatan sementara Draft/001–003 (bukan canon)
+
+Bagian ini hanya pengingat kerja untuk menyambungkan revisi; jangan gunakan sebagai fakta canon sebelum ACC:
+- Lin Tian berusia tujuh tahun pada malam serangan. Lutut kanannya terluka ketika menghantam bibir batu saluran air saat melarikan diri; rasa sakit berlanjut pada perjalanan menuju puncak dan awal Bab 3.
+- Luka bahu A-Shun berasal dari serangan Bab 1 dan terbuka kembali ketika ia memaksa lengan kiri dalam penyergapan Bab 3.
+- Shen Yue mengirim tanda ke pos barat sebelum serangan mencapai halaman dalam. Tanda itu menjadi sebab Wen Shou menuju jembatan.
+- Surat rombongan Balai Dalam meminta Tian dibawa dan barang miliknya diperiksa, tetapi tidak menyebut keping logam. Gambar dan catatan pada penyusup merupakan bukti terpisah bahwa setidaknya pihak pengirim penyusup mengetahui keping tersebut.
+- Hubungan rombongan surat dengan penyusup rumah belum terbukti. Jangan menetapkan dalang atau afiliasi mereka berdasarkan dugaan saja.
