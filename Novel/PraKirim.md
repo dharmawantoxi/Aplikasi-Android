@@ -15,8 +15,8 @@ Berlaku untuk setiap bab baru **dan setiap revisi**, termasuk revisi kecil. Edit
 
 ## 1. Tetapkan sumber dan arah
 
-- Baca README, Pedoman, Kesinambungan, Progres, Rancangan, naskah ACC terakhir dan adegan sumber terkait. Untuk bab pengganti, mulai dari akhir bab ACC **sebelumnya**. Pisahkan peristiwa versi yang diganti, draf, rencana rahasia dan fakta resmi. Jangan menggabungkannya. Bila ada konflik kanon yang hanya dapat diputuskan editor, hentikan dan tanyakan hal spesifik itu saja.
-- Kerjakan satu bab Indonesia per giliran. Tentukan tujuan mendesak Lin Tian, tindakan lawan selama waktu yang sama, keputusan yang mengubah keadaan, akibat serta janji cerita yang dibayar. Jangan melompat ke kehidupan sekte sebelum konflik danau beserta akibat langsungnya tertangani. Konflik boleh melintasi bab; jangan meninggalkannya demi subplot atau misteri pengganti.
+- Baca README, Pedoman, Kesinambungan, Progres, Rancangan, Character Bible, naskah ACC terakhir, dan draf sumber yang relevan. Jika belum ada bab ACC dalam reboot tetapi penulis secara eksplisit meminta kelanjutan berurutan, lanjutkan dari draf terbaru bab sebelumnya dan tandai bab baru sebagai draf sementara yang bergantung pada draf sebelumnya; jangan menyebutnya canon atau memindahkannya ke Novel/ sebelum ACC. Jangan menyambung ke bab lama yang telah dibatalkan.
+- Kerjakan satu bab Indonesia per giliran. Tentukan tujuan mendesak Lin Tian, tindakan lawan selama waktu yang sama, keputusan yang mengubah keadaan, akibat serta janji cerita yang dibayar. Tuntaskan konflik yang benar-benar telah dibangun dalam versi reboot beserta akibatnya. Jangan menghidupkan kembali konflik danau atau alur lain dari versi lama yang telah dibatalkan. Konflik baru boleh melintasi beberapa bab jika setiap bab tetap mengubah keadaan.
 - Susun catatan kerja per adegan di luar naskah: waktu dan durasi, tempat, sudut pandang, orang yang hadir, tujuan, pengetahuan beserta sumbernya, kondisi masuk → tindakan → kondisi keluar. Gunakan catatan untuk memeriksa cerita, bukan sebagai paparan bagi pembaca.
 
 ## 2. Tulis untuk pembaca yang cepat kehilangan minat
