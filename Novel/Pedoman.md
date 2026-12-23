@@ -368,3 +368,8 @@ Jangan menunggu penulis meminta aturan itu ditambahkan. Jangan hanya mengakui ko
 ## Kejelasan dialog dan atribusi ujaran — keputusan editorial
 
 Dialog harus terdengar seperti ujaran yang benar-benar mungkin diucapkan dalam situasi tersebut. Jangan memakai konstruksi janggal seperti “kata tokoh kepada dirinya sendiri” untuk menjelaskan gumaman atau pikiran. Jika tokoh berbicara pelan tanpa lawan bicara, gunakan atribusi yang wajar seperti “gumamnya” atau “bisiknya” hanya bila ujaran itu memang terdengar oleh tokoh fokus. Jika kalimat merupakan pikiran, jangan tampilkan sebagai dialog lisan. Pastikan kalimat perintah lengkap secara tata bahasa dan tidak mengulang informasi dengan susunan yang rusak. Dalam POV terbatas, ujaran tokoh lain hanya boleh masuk narasi jika tokoh fokus secara masuk akal dapat mendengar atau mengetahuinya.
+
+
+## Dialog tidak boleh mengulang hal yang sudah ditunjukkan — aturan wajib
+
+Jangan membuat tokoh mengucapkan informasi, niat, ancaman, atau keadaan yang sudah jelas terlihat dari tindakan dan konteks adegan, kecuali ucapan itu memiliki fungsi tambahan yang nyata—misalnya mengubah keputusan, memberi informasi baru yang memang belum diketahui, memengaruhi lawan, memperlihatkan watak, atau meningkatkan konflik. Jika tindakan sudah menyampaikan maksud dengan lebih kuat dan jelas, biarkan tindakan itu berdiri sendiri. Hapus dialog yang hanya menerjemahkan gerakan menjadi kata-kata, mengulang perintah atau fakta yang baru saja disampaikan, atau memastikan sesuatu yang tidak perlu dipastikan. Jangan mengganti dialog berlebihan dengan narasi penjelas yang mengulang makna sama; cukup pertahankan tindakan dan akibatnya. Terapkan prinsip ini pada semua tokoh dan semua bab.
