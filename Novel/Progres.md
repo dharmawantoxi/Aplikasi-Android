@@ -112,3 +112,6 @@ Atas instruksi pengguna, temuan audit diperiksa kembali terhadap teks terbaru se
 
 
 **Hitungan teknis setelah revisi 24 Desember 2026** (pemisahan spasi pada seluruh isi berkas, termasuk judul): Draft/001.md 6.158 kata; Draft/002.md 6.554 kata; Draft/003.md 5.568 kata. Ketiganya masih melampaui batas minimal 5.001 kata dan tetap berstatus draf, belum ACC.
+
+
+- **Pemeriksaan akhir Bab 3 setelah pembacaan ulang adegan pascapertarungan:** pengulangan uraian luka bahu A-Shun pada pemeriksaan Tabib Qiu dihapus; perintah Wen Shou menambah dua penjaga yang sebelumnya diulang juga dipadatkan. Hitungan kata diperbarui setelah perubahan ini: Bab 1 6.158; Bab 2 6.554; Bab 3 5.537. Ketiganya tetap draf dan belum ACC.
