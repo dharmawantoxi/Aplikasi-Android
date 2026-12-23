@@ -495,3 +495,23 @@ Audit kesinambungan wajib mencakup sekurang-kurangnya:
 - Setelah pertarungan, lacak keadaan setiap lawan: terluka, tewas, pingsan, melarikan diri, ditahan, dilucuti, atau masih mampu menyerang. Jangan menutup adegan dengan lawan yang status dan ancamannya tidak jelas.
 - Saat tokoh ditanya tentang kondisi fisiknya, jawaban harus mencakup cedera lama yang masih relevan dan membedakannya dari luka baru; jangan menghapus luka yang sudah dibangun.
 - Audit pengulangan: tindakan, dialog, pemeriksaan, dan informasi yang sama tidak boleh disampaikan dua kali berdekatan tanpa perkembangan atau sudut pandang baru.
+
+## Aturan wajib — audit semua Draft sebagai satu rangkaian cerita
+
+Setiap Draft bab harus direncanakan, ditulis, dan diaudit sebagai bagian dari satu rangkaian cerita yang saling terhubung. Dilarang memeriksa bab baru hanya berdasarkan konsistensi internal bab itu sendiri atau hanya membandingkannya dengan bab tepat sebelumnya.
+
+**Sebelum menulis bab berikutnya:**
+- Ambil versi terbaru seluruh Draft terdahulu yang termasuk dalam rangkaian reboot aktif, bukan hanya bab terakhir. Baca semuanya bersama Pedoman, PraKirim, Kesinambungan, CharacterBible, Rancangan, Progres, glosarium, serta dokumen acuan relevan.
+- Susun dan periksa keadaan cerita terkini berdasarkan keseluruhan Draft: kronologi dan usia; lokasi, jarak dan perpindahan; identitas, penampilan, watak, motivasi dan hubungan; pengetahuan, ingatan, rahasia dan sumber informasi setiap tokoh; luka, kondisi fisik, kemampuan dan batas kekuatan; benda, kepemilikan dan rantai bukti; aturan dunia, jabatan dan kewenangan; sebab-akibat, keputusan, konsekuensi, serta semua persoalan yang belum selesai.
+- Bedakan fakta yang sudah terjadi di Draft, fakta canon dari bab ACC, dugaan tokoh, rahasia penulis, dan hal yang belum ditetapkan. Draf belum ACC tidak boleh disebut canon, tetapi tetap wajib dijadikan konteks sementara untuk kelanjutan yang diminta.
+- Periksa bukan hanya bab terakhir, tetapi juga bab-bab lebih awal yang mungkin menjadi sumber, petunjuk, janji cerita, atau batas bagi adegan baru.
+
+**Sesudah menulis atau merevisi satu Draft:**
+- Audit ulang seluruh Draft aktif sebagai satu rangkaian, dari bab pertama sampai bab terbaru. Jangan berhenti pada pemeriksaan bab yang baru ditulis.
+- Telusuri setiap fakta dan perubahan keadaan yang diperkenalkan bab baru ke semua bab terdahulu. Periksa apakah ia bertentangan, mengubah makna, mengabaikan, atau membutuhkan penjelasan atas fakta sebelumnya.
+- Periksa juga dampak ke belakang: jika revisi bab baru mengubah fakta, periksa bab terdahulu dan dokumen kesinambungan yang bergantung padanya. Jangan diam-diam mengubah fakta lama tanpa menandai dan memperbaiki semua lokasi terdampak.
+- Periksa rantai pengetahuan setiap tokoh, urutan kejadian, waktu tempuh, kondisi dan pemulihan luka, posisi dan status benda, status setiap lawan setelah konflik, serta konsekuensi yang masih terbuka.
+- Perbarui Kesinambungan, CharacterBible bila relevan, PraKirim dan Progres. Catat temuan yang belum terselesaikan secara eksplisit; jangan menutupinya dengan asumsi.
+- Jangan menyerahkan Draft jika masih ada kontradiksi yang diketahui atau hubungan sebab-akibat yang tidak dapat dijelaskan. Jika ada fakta yang belum bisa dipastikan, hentikan bagian yang bergantung padanya dan minta keputusan penulis atau pertahankan sebagai ketidakpastian yang dinyatakan jelas.
+
+Aturan ini berlaku untuk setiap bab berikutnya, revisi, penyuntingan, dan terjemahan. Audit per bab tetap dilakukan, tetapi tidak pernah menggantikan audit lintas seluruh rangkaian Draft.
