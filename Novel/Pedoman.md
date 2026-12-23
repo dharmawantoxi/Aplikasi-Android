@@ -349,3 +349,17 @@ Gunakan **orang ketiga terbatas** dan pertahankan satu tokoh fokus dalam satu ad
 - Saat menyunting, tandai setiap kalimat yang menyebut hubungan, pikiran, perasaan, pengetahuan, atau persepsi tokoh. Tanyakan: “Siapa yang sedang menjadi pusat kesadaran kalimat ini, dan bagaimana ia mengetahui hal tersebut?” Jika jawabannya berbeda dari tokoh fokus adegan, tulis ulang atau pindahkan ke adegan baru.
 
 Aturan ini berlaku untuk seluruh narasi, termasuk adegan aksi, dialog, kilas balik, dan terjemahan bahasa Inggris. Konsistensi POV lebih penting daripada variasi penyebutan nama atau penghindaran repetisi.
+
+
+## Prinsip permanen: setiap koreksi menjadi aturan
+
+Setiap koreksi, keberatan, atau perbaikan yang disampaikan dan disepakati penulis selama proses penulisan maupun penyuntingan **wajib dievaluasi sebagai aturan umum**, bukan dianggap selesai setelah satu kalimat atau adegan diperbaiki.
+
+1. Perbaiki masalah pada naskah yang sedang dikerjakan.
+2. Rumuskan prinsip umum yang mencegah masalah serupa terulang, tanpa memperluas maksud penulis secara berlebihan.
+3. Masukkan prinsip tersebut ke bagian Pedoman.md yang paling relevan. Jika menyangkut proses pemeriksaan, tambahkan pula butir audit/checklist ke PraKirim.md.
+4. Catat perubahan penting di Progres.md agar keputusan dapat dilacak lintas sesi.
+5. Terapkan aturan baru secara konsisten pada seluruh bab, revisi, dan terjemahan berikutnya; periksa juga bagian lain yang berpotensi memiliki kesalahan sejenis.
+6. Jika koreksi hanya berlaku untuk konteks tertentu atau penulis menyatakan pengecualian, catat batas penerapannya dengan jelas.
+
+Jangan menunggu penulis meminta aturan itu ditambahkan. Jangan hanya mengakui koreksi di percakapan, menyimpannya dalam ingatan, atau memperbaiki contoh yang ditunjuk. Bila ada koreksi baru, lakukan pembaruan dokumen repo yang relevan dan verifikasi hasilnya sebelum menyatakan pekerjaan selesai.
