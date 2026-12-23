@@ -1,37 +1,39 @@
 # Progres — Takhta di Atas Tulang Belulang
 
-**0 dari 3.000 bab disetujui · 0 kata isi cerita resmi.**
+**1 dari 3.000 bab disetujui · 6,560 kata isi cerita resmi.**
 
 ## Status saat ini
 
-- Penulisan dimulai kembali dari lembar kosong pada Bab 1.
-- Tidak ada draf aktif yang menjadi sambungan cerita.
-- Tidak ada bab yang berstatus ACC.
-- Tidak ada bab baru yang boleh dianggap canon sebelum mendapat persetujuan eksplisit dari penulis.
-- Belum ada terjemahan bab aktif karena belum ada naskah Indonesia yang disetujui.
-## Langkah kerja berikutnya
+- Bab 1 mendapat **ACC penuh pada 24 Desember 2026**.
+- Naskah canon: [Novel/001.md](001.md). Salinan draf sumber tetap tersimpan di [Draft/001.md](../Draft/001.md).
+- Bab 1 — **Malam Ketika Pedang Padam** — 6,560 kata isi cerita, dihitung tanpa judul, pemisah adegan, dan penanda kutipan.
+- Lin Tian berusia tujuh tahun pada malam kehancuran keluarga Lin.
+- Bab 2 belum ditulis dan tidak boleh dimulai sebelum diminta penulis.
+- Terjemahan Inggris Bab 1 belum dibuat; wajib diselesaikan dari naskah canon ini, dibagi pada titik adegan alami, lalu dicatat.
 
-1. Baca seluruh `Novel/Pedoman.md` terlebih dahulu.
-2. Baca `Novel/PraKirim.md` dan dokumen acuan lain yang relevan.
-3. Rancang dan tulis ulang Bab 1 dari awal sesuai visi penulis.
-4. Simpan naskah baru sebagai `Draft/001.md`.
-5. Audit naskah dan verifikasi berkas remote sebelum menyerahkannya.
-6. Setelah penulis memberi **ACC**, pindahkan versi yang disetujui ke `Novel/001.md`, perbarui CharacterBible dan Kesinambungan, lalu jalankan proses terjemahan sesuai Pedoman.
+## Ringkasan canon Bab 1
 
-## Catatan persetujuan
+Keluarga Lin diserang kelompok bertopeng yang mencari seorang anak dan sebuah benda yang disembunyikan Lin Zhen. Lin Yue melarikan diri bersama anak-anak dan berusaha melindungi mereka. Lin Zhen bertahan di kediaman keluarga dan dibunuh setelah menolak mengungkap tempat benda itu disembunyikan. A-Lan membantu Lin Yue menghadapi pengejar, lalu tewas akibat luka tusuk. Lin Yue juga tewas setelah terluka parah dalam pertarungan. Lin Tian dan lima anak lainnya bersembunyi dan kemudian ditemukan Wen Shou dari Sekte Pedang Awan Biru. Wen Shou mengalahkan dua pengejar, membawa anak-anak ke pos penjagaan, dan berjanji mencari kabar orang tua Lin Tian.
 
-Belum ada bab baru yang diajukan atau disetujui.
+## Keadaan akhir dan konsekuensi terbuka
 
-## Draf aktif
+- Lin Tian dan lima anak lain berada di pos penjagaan tua Sekte Pedang Awan Biru.
+- Wen Shou meninggalkan pos untuk mencari keluarga Lin dan menelusuri penyerang.
+- Kedua orang tua Lin Tian dan A-Lan telah meninggal.
+- Kediaman keluarga Lin terbakar dan tampak hancur.
+- Para penyerang mencari Lin Tian hidup-hidup serta sebuah benda yang lokasinya tidak diketahui.
+- Identitas, organisasi, tujuan lengkap para penyerang, dan benda yang dicari belum diketahui Lin Tian.
+- Nasib lima anak yang selamat setelah tiba di pos belum dikembangkan.
+- Bab 2 belum dimulai.
 
-- **Bab 1 — Malam Ketika Pedang Padam:** tersedia di [Draft/001.md](../Draft/001.md).
-- **Jumlah kata:** 6.577 kata isi draf (lebih dari batas minimum 5.001 kata).
-- **Status:** draf untuk ditinjau; belum ACC dan belum menjadi canon.
-- **Titik cerita:** Lin Tian berusia tujuh tahun pada malam keluarganya dimusnahkan. Kedua orang tua kandungnya meninggal. Lin Tian dan lima anak lain selamat dari serangan, lalu ditemukan Wen Shou dari Sekte Pedang Awan Biru.
-- **Catatan revisi 24 Desember 2026:** seluruh adegan kekerasan Bab 1 telah diaudit dan diperjelas. Akibat luka dan kematian dinyatakan langsung; adegan pelarian, pertempuran Lin Yue bersama A-Lan, kematian keduanya, serta persembunyian anak-anak disusun ulang agar tidak ada pertarungan Lin Yue yang terulang. Hasil revisi tetap draf dan belum menjadi canon.
+## Catatan editorial
 
-## Koreksi gaya — ketegasan adegan kekerasan
+- Revisi 24 Desember 2026 memperjelas koreografi, luka, dan kematian. Pertarungan Lin Yue yang sebelumnya berulang disusun ulang.
+- Standar kekerasan eksplisit tercatat dalam Pedoman.md dan checklist PraKirim.md.
+- ACC menetapkan Novel/001.md sebagai sumber canon. Jika ada perbedaan, naskah Novel yang disetujui menjadi acuan.
 
-- Penulis menetapkan bahwa adegan kekerasan tidak boleh diperhalus atau disamarkan. Akibat fisik harus disebut secara tepat dan eksplisit (misalnya leher terputus, tubuh tertembus, anggota tubuh terputus, atau tokoh tewas), bukan diganti frasa kabur seperti “berhenti melawan”.
-- Aturan permanen telah ditambahkan ke `Novel/Pedoman.md` dan checklist wajib telah ditambahkan ke `Novel/PraKirim.md`.
-- Bab 1 telah direvisi pada 24 Desember 2026 untuk menerapkan standar tersebut ke seluruh pertarungan. Revisi masih menunggu penilaian dan ACC penulis.
+## Catatan terjemahan
+
+- Sumber: Novel/001.md.
+- Status: belum diterjemahkan.
+- Target: pecah menjadi bab Inggris sekitar 2.300–2.700 kata pada akhir adegan alami; seluruh isi sumber diterjemahkan tepat satu kali.
