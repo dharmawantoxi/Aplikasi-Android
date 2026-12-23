@@ -21,3 +21,11 @@
 ## Catatan persetujuan
 
 Belum ada bab baru yang diajukan atau disetujui.
+
+## Draf aktif
+
+- **Bab 1 — Malam Ketika Pedang Padam:** tersedia di [Draft/001.md](../Draft/001.md).
+- **Jumlah kata:** 6.863 kata isi draf (lebih dari batas minimum 5.001 kata).
+- **Status:** draf untuk ditinjau; belum ACC dan belum menjadi canon.
+- **Titik cerita:** Lin Tian berusia tujuh tahun pada malam keluarganya dimusnahkan. Kedua orang tua kandungnya meninggal. Lin Tian dan lima anak lain selamat dari serangan, lalu ditemukan Wen Shou dari Sekte Pedang Awan Biru.
+- **Catatan:** rincian sementara Bab 1 hanya berlaku sebagai draf sampai disetujui. Jangan gunakan sebagai canon atau melanjutkan Bab 2 sebelum ACC.
