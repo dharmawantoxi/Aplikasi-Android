@@ -38,3 +38,10 @@ Bagian ini hanya pengingat kerja untuk menyambungkan revisi; jangan gunakan seba
 - Shen Yue mengirim pesan ke pos barat bahwa anak-anak menuju jembatan sebelum serangan mencapai halaman dalam. Pesan itu menjadi sebab Wen Shou menuju jembatan.
 - Surat rombongan Balai Dalam meminta Tian dibawa dan barang miliknya diperiksa, tetapi tidak menyebut keping logam. Gambar dan catatan pada penyusup merupakan bukti terpisah bahwa setidaknya pihak pengirim penyusup mengetahui keping tersebut.
 - Hubungan rombongan surat dengan penyusup rumah belum terbukti. Jangan menetapkan dalang atau afiliasi mereka berdasarkan dugaan saja.
+
+## Draf Bab 3 — koreksi alur informasi keping logam
+
+- Dalam adegan setelah serangan di rumah sisi timur, Tian mengeluarkan keping logam dan memperlihatkannya kepada Luo Jian setelah Luo Jian menemukan gambar lambangnya pada penyerang. Luo Jian melihat keping tersebut tetapi tidak menyentuhnya.
+- Karena itu, ketika Wen Shou kemudian bertanya siapa yang telah melihat keping sejak mereka tiba di puncak, Tian harus menyebut Luo Jian. Jangan menulis jawaban bahwa tidak seorang pun telah melihatnya.
+- A-Shun dan Lin Mei telah melihat keping itu di rumah keluarga Lin sebelum tiba di puncak. Jangan menyamakan pengetahuan mereka sebelum kedatangan dengan orang yang melihatnya setelah tiba di puncak.
+- Wen Shou telah melihat lambang keping sebelumnya. Melihat lambang tidak otomatis berarti mengetahui makna atau asal-usul keping.
