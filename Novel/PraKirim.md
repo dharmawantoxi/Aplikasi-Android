@@ -116,3 +116,12 @@ Baca ulang utuh tanpa mengandalkan catatan. Di mana pembaca kehilangan arah, per
 - [ ] Dalam adegan aksi, pertahankan sudut pandang yang sama sepanjang rangkaian gerak dan akibat; jangan bergeser hanya untuk satu kalimat.
 - [ ] Jika POV berubah, tandai pergantian adegan dan tetapkan kembali tempat, waktu, serta tokoh fokus.
 - [ ] Lakukan pemeriksaan khusus pada kata ganti, nama, sebutan kekerabatan, dan kalimat yang menjelaskan reaksi tokoh lain.
+
+
+## Audit penerapan koreksi menjadi aturan
+- [ ] Tinjau semua koreksi/keberatan penulis dalam pekerjaan ini dan identifikasi prinsip umum yang terkandung di dalamnya.
+- [ ] Pastikan setiap koreksi yang bersifat umum sudah dimasukkan ke bagian relevan di Pedoman.md.
+- [ ] Jika koreksi menyangkut proses atau pemeriksaan mutu, tambahkan checklist yang dapat diuji ke PraKirim.md.
+- [ ] Catat perubahan aturan penting di Progres.md.
+- [ ] Terapkan aturan baru ke seluruh naskah terkait, bukan hanya kalimat yang ditunjuk; periksa bagian lain yang memiliki pola masalah sama.
+- [ ] Verifikasi dokumen repo setelah pembaruan. Jangan mengklaim aturan sudah tercatat sebelum memastikan isi remote.
