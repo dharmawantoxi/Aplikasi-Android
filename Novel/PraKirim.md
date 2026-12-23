@@ -285,3 +285,16 @@ Baca ulang utuh tanpa mengandalkan catatan. Di mana pembaca kehilangan arah, per
 5. Periksa ulang semua bagian terdampak setelah memperbaiki satu masalah. Satu perbaikan tidak boleh menciptakan masalah baru.
 6. Perbarui CharacterBible, Kesinambungan, glosarium, atau dokumen terkait bila fakta atau aturan berubah. Catat pekerjaan di Progres.
 7. Jangan menyerahkan bab jika masih ada kontradiksi yang diketahui, fakta yang saling bertentangan, atau celah logika yang belum diselesaikan. Jika sumber acuan sendiri bertentangan, hentikan asumsi dan tandai konflik untuk diselesaikan terlebih dahulu.
+
+
+## Checklist tambahan — rantai informasi dan konsekuensi adegan
+
+- [ ] Setiap pengetahuan tokoh memiliki sumber yang sudah terjadi dan dapat ditunjuk dalam naskah.
+- [ ] Isi surat, catatan, gambar, barang bukti, dan laporan hanya diketahui tokoh setelah dibaca, diperlihatkan, atau disampaikan secara jelas.
+- [ ] Bedakan pihak yang mengetahui informasi dari pihak yang terbukti bekerja sama; jangan mengubah kesamaan pengetahuan menjadi kesimpulan tentang dalang.
+- [ ] Periksa perbedaan antara perintah lisan, surat resmi, tanda tangan, segel, nomor registrasi, dan pencatatan. Kesimpulan tentang pemalsuan harus sesuai bukti.
+- [ ] Semua pengunci, pintu, jendela, palang, jebakan, dan sistem keamanan yang telah diperkenalkan tetap berfungsi sesuai kondisi terakhir; jika ditembus, mekanismenya dijelaskan.
+- [ ] Setelah pertarungan, status setiap lawan dan senjatanya jelas. Tidak ada penyerang yang hilang dari alur tanpa penjelasan.
+- [ ] Cedera lama yang masih berlangsung tidak dihapus oleh jawaban atau pemeriksaan luka baru.
+- [ ] Hapus pengulangan tindakan, dialog, pemeriksaan, atau informasi yang tidak menambah makna.
+- [ ] Periksa ulang temuan audit sebelumnya terhadap naskah aktual; jangan memperbaiki dugaan editor yang ternyata tidak didukung teks.
