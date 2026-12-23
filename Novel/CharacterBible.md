@@ -135,3 +135,13 @@ Setiap tokoh bernama yang berulang atau memengaruhi konflik harus memiliki:
 Character Bible adalah sumber acuan lintas bab untuk seluruh fakta karakter yang sudah ditetapkan. Setiap profil harus konsisten dengan status canon/draf dan membedakan fakta, dugaan, rahasia, serta hal yang belum diketahui. Profil wajib diperiksa silang terhadap adegan terbaru dan catatan Kesinambungan.
 
 Untuk setiap karakter, lacak jika sudah ditetapkan: nama dan alias, usia menurut kronologi, penampilan, watak, pola bicara, motivasi, tujuan, ketakutan, hubungan, jabatan/gelar, kemampuan dan batasnya, ranah kekuatan, kondisi fisik/luka, benda penting yang dimiliki, pengetahuan dan rahasia yang diketahui, serta perubahan yang terjadi sepanjang cerita. Jangan mengisi kekosongan dengan rekaan. Jika cerita mengubah fakta karakter secara sah, perubahan harus tampak dalam alur dan diperbarui di profil serta dokumen kesinambungan. Jangan biarkan profil memuat dua fakta yang saling bertentangan tanpa penanda dan penyelesaian.
+
+
+## Tokoh sementara yang muncul dalam Draft/004.md (belum canon)
+
+### Pelatih halaman latihan Puncak Seribu Jalan — identitas belum ditetapkan
+- **Status:** tokoh pendukung tanpa nama dalam draf; jangan menciptakan nama, usia, jabatan formal, riwayat, atau ranah kekuatan sebelum ada dasar/keputusan.
+- **Penampilan yang tampak:** lelaki bertubuh kekar, rambut pendek, satu alis terbelah bekas luka lama, tangan dengan kapalan tebal dan bekas luka di punggung tangan.
+- **Watak/perilaku yang tampak:** keras, langsung, menuntut murid memahami jarak dan gerak lawan; tidak menyukai kelalaian dalam latihan.
+- **Kemampuan yang diperlihatkan:** menghindari tebasan dengan perubahan langkah, mengendalikan pergelangan, menjatuhkan murid tanpa senjata, menggunakan pedang kayu untuk menahan dan menjatuhkan lawan, serta bertahan melawan penyerang bertangan kosong. Ia terluka ketika menghadapi pemimpin berjubah biru. Tingkat kekuatan formal belum diketahui.
+- **Batas pengetahuan:** belum diketahui apakah ia mengenal kelompok penyerang atau mengetahui urusan Lin Tian.
