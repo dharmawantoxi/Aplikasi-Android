@@ -21,7 +21,7 @@ Berlaku untuk setiap bab baru **dan setiap revisi**, termasuk revisi kecil. Edit
 
 ## 2. Tulis untuk pembaca yang cepat kehilangan minat
 
-**Novel/001.md versi ACC adalah sumber fakta dan kesinambungan, bukan acuan gaya.** Mulai dari tekanan emosional penutup sebelumnya. Tulis prosa Indonesia modern yang akrab, sinematik, orisinal dan sesuai dunia persilatan. Narasi dominan. Pakai orang ketiga terbatas, pindah fokus saat berganti adegan dengan penanda tempat, waktu atau hubungan sebab yang jelas.
+**Jika belum ada bab reboot yang ACC, jangan menyebut draf sebagai canon.** Bila penulis meminta kelanjutan berurutan, gunakan draf reboot terbaru sebagai sambungan sementara. Jika sudah ada bab ACC, gunakan naskah ACC terbaru sebagai sumber fakta dan kesinambungan. Mulai dari tekanan emosional penutup sebelumnya. Tulis prosa Indonesia modern yang akrab, sinematik, orisinal dan sesuai dunia persilatan. Narasi dominan. Pakai orang ketiga terbatas, pindah fokus saat berganti adegan dengan penanda tempat, waktu atau hubungan sebab yang jelas.
 
 - Pangkas kejadian yang tidak mengubah pilihan, risiko, hubungan, pengetahuan atau emosi. Jangan memangkas gerakan penghubung hingga adegan terasa seperti gambar terputus. Ikuti perhatian tokoh: pemicu, gerak, reaksi, benturan dan akibat. Variasikan panjang kalimat dan paragraf; hindari laporan kegiatan, pengulangan subjek dan satu paragraf untuk setiap gerakan.
 - Kenalkan tokoh, istilah dan kemampuan lewat tindakan yang mudah dibayangkan. Gunakan nama bila rujukan kabur. Hindari tokoh sampingan berlebihan, daftar logistik, sejarah panjang, perjalanan dan latihan rutin tanpa perkembangan. Ringkas perpindahan yang aman; perlambat momen penting agar akibatnya terasa.
@@ -232,7 +232,7 @@ Baca ulang utuh tanpa mengandalkan catatan. Di mana pembaca kehilangan arah, per
 - [ ] Pastikan tindakan yang menjadi atribusi benar-benar dilakukan oleh penutur yang disebut dan tidak mengaburkan siapa yang berbicara.
 - [ ] Baca dialog tanpa melihat paragraf sebelumnya: setiap baris harus tetap dapat dipetakan kepada penutur yang benar. Jika tidak, tambahkan atribusi secukupnya tanpa menempelkan tag mekanis pada semua baris.
 
-## 8. Audit atribusi dialog untuk semua bab
+## Audit atribusi dialog untuk semua bab
 
 - [ ] Periksa seluruh dialog dari awal sampai akhir, termasuk percakapan pendek, adegan dengan tiga tokoh atau lebih, dan dialog saat aksi berlangsung.
 - [ ] Setiap pergantian penutur dapat dikenali tanpa menebak dari pola tanya-jawab. Tambahkan nama, tindakan, atau atribusi singkat pada titik yang berpotensi ambigu.
@@ -241,3 +241,14 @@ Baca ulang utuh tanpa mengandalkan catatan. Di mana pembaca kehilangan arah, per
 - [ ] Periksa sasaran setiap panggilan dan perintah, terutama jika ada beberapa tokoh yang bisa menjadi penerima.
 - [ ] Jangan menempelkan tag secara mekanis pada semua baris yang sudah jelas. Tambahkan penanda secukupnya agar prosa tetap alami.
 - [ ] Setelah perbaikan, baca ulang seluruh adegan dan pastikan tidak ada dialog yang masih membuat pembaca menebak siapa penuturnya.
+
+
+## Audit khusus kesinambungan reboot Bab 1–3
+- [ ] Cedera lutut kanan Tian berasal dari benturan pada bibir batu saluran air di Bab 1; nyeri berlanjut secara wajar pada Bab 2–3.
+- [ ] Luka bahu A-Shun berasal dari serangan Bab 1 dan terbuka kembali saat ia memaksa lengan kiri pada Bab 3.
+- [ ] Kedatangan Wen Shou di jembatan memiliki sebab yang sudah ditanam: Shen Yue mengirim tanda ke pos barat sebelum serangan mencapai halaman dalam.
+- [ ] Surat rombongan Balai Dalam hanya meminta Tian dibawa dan barangnya diperiksa; surat tidak menyebut keping logam. Bukti pengetahuan tentang keping berasal dari gambar/catatan pada penyusup.
+- [ ] Dugaan koordinasi antara rombongan surat dan penyusup dinyatakan sebagai dugaan sampai ada bukti.
+- [ ] Lin Tian tetap berbicara dan mengambil kesimpulan sesuai usia tujuh tahun; kecerdasannya tidak boleh berubah menjadi suara penyelidik dewasa.
+- [ ] Periksa sapaan Wen Shou: Luo Jian memakai “Guru” secara pribadi dan “Pemimpin Puncak” secara resmi; Tian belum resmi menjadi muridnya dalam draf 1–3.
+- [ ] CharacterBible hanya memuat tokoh dan fakta reboot yang relevan. Tokoh lama yang tidak muncul tidak boleh tercampur dengan tokoh reboot.
