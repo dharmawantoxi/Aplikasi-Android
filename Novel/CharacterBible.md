@@ -1,6 +1,6 @@
 # Character Bible — Takhta di Atas Tulang Belulang
 
-**Status: lembar kerja kosong.** Belum ada profil karakter yang ditetapkan berdasarkan naskah baru. Tidak ada karakter, hubungan, usia, penampilan, kemampuan, luka, atau riwayat dari draf Bab 1–4 sebelumnya yang boleh dianggap berlaku.
+**Status: lembar kerja kosong.** Belum ada profil karakter yang ditetapkan berdasarkan naskah baru. Semua profil akan dibangun dari awal berdasarkan Pedoman dan naskah yang berlaku.
 
 ## Aturan penggunaan
 
@@ -49,4 +49,4 @@ Salin bagian ini hanya ketika karakter baru perlu dicatat.
 - **Rujukan adegan/bab:**
 
 ## Catatan
-Belum ada karakter dari naskah baru yang dicatat. Jangan mengisi template dengan detail yang hanya berasal dari draf Bab 1–4 yang telah dibatalkan.
+Belum ada karakter dari naskah baru yang dicatat. Jangan mengisi template dengan detail yang belum ditetapkan.
