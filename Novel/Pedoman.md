@@ -88,6 +88,17 @@ Bedakan informasi pembaca, narator, dan masing-masing tokoh. Sebelum memakai fak
 
 Tokoh tidak harus bercerita atau menjelaskan diri. Pertimbangkan kepentingan, kepercayaan dan risiko sebelum membuatnya bicara. Biarkan tindakan, reaksi atau peristiwa berikutnya mengungkap hubungan dan rencana bila lebih alami. Jangan mengganti penjelasan berlebihan dengan dialog yang sengaja samar. Jangan menulis pertanyaan yang jawabannya sudah jelas dari situasi, yang tidak mungkin dijawab secara wajar oleh lawan, atau yang hanya menjadi alasan bagi narasi untuk menulis bahwa tokoh tidak menjawab. Jangan pula menambahkan balasan pendek yang tidak mengubah tindakan, informasi, hubungan, emosi, atau risiko. Dalam adegan berbahaya, biarkan posisi, sasaran, gerak dan keputusan memperlihatkan maksud para tokoh; gunakan dialog hanya bila benar-benar mengubah keadaan. Contoh: Su mengenal Wen tetapi belum tahu riwayatnya dengan Zhao; Wen tidak perlu menceritakan masa lalu mereka hanya karena pembaca sudah mengetahuinya.
 
+## Atribusi dialog — wajib untuk seluruh bab
+
+Setiap giliran dialog harus dapat dipetakan kepada penutur yang benar tanpa pembaca menebak. Ketentuan ini berlaku untuk seluruh bab, revisi, adegan, dan terjemahan.
+
+- Saat dua tokoh atau lebih hadir, tandai pergantian penutur dengan nama, tindakan, atau atribusi singkat yang tepat. Jangan mengandalkan pola tanya-jawab saja jika percakapan panjang, ada tokoh ketiga, atau beberapa orang dapat menjawab.
+- Perjelas sumber suara dari luar adegan, teriakan saat pertarungan, ucapan dari balik pintu, serta dialog yang terjadi ketika tokoh bergerak atau berpencar. Jika identitas penutur memang belum diketahui oleh POV, nyatakan bahwa suaranya belum dikenali; jangan membuat pembaca bingung karena atribusi terlewat.
+- Pastikan atribusi melekat pada orang yang benar-benar mengucapkan kalimat itu. Jangan menempelkan tindakan satu tokoh pada dialog tokoh lain.
+- Perjelas sasaran perintah dan panggilan. Jika ucapan ditujukan kepada satu orang di tengah kelompok, tunjukkan nama atau arah pandangan/tindakan yang mengarah kepadanya.
+- Tidak perlu menambahkan tag mekanis pada setiap baris jika penuturnya tetap jelas dari tindakan yang sedang berlangsung. Namun, ketika ada kemungkinan lebih dari satu penutur, ulangi nama atau beri penanda yang cukup.
+- Uji dengan membaca percakapan beserta konteks adegannya: pembaca harus selalu tahu siapa berbicara, kepada siapa, dan kapan penutur berganti.
+
 ## Catatan editorial versi cerita lama — tidak berlaku otomatis
 
 Bagian-bagian keputusan editorial khusus Bab 3 dan Bab 4 serta catatan internal karakter yang pernah mengikuti bagian ini berasal dari versi cerita sebelum reboot. Peristiwa, hubungan, tokoh, petunjuk, lokasi, dan keputusan khusus versi tersebut telah dibatalkan bersama bab lama. Jangan memperlakukannya sebagai canon, jangan memasukkannya kembali ke reboot, dan jangan menggunakannya untuk mengarahkan bab baru kecuali penulis menetapkan ulang secara eksplisit dalam naskah reboot yang disetujui.
