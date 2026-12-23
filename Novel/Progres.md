@@ -14,6 +14,9 @@
 
 ## Catatan revisi terbaru
 
+- **Revisi POV adegan kematian Shen Yue di Draft/001.md:** fokus Tian diputus setelah ia menoleh; adegan pertarungan berikutnya dipisahkan dan mengikuti Shen Yue, sehingga penyebutan “Ibunya” di tengah POV Shen Yue dihapus. Setelah pertarungan, fokus kembali ke Tian melalui pemisah adegan yang jelas. Pedoman.md dan PraKirim.md diperkuat agar setiap adegan menetapkan tokoh fokus, sebutan kekerabatan mengikuti POV aktif, dan narasi tidak berlanjut dari kesadaran tokoh setelah kematian. Draf tetap belum ACC/canon.
+
+
 - **Dialog adegan penyusupan di ruang timur dipangkas.** Pertanyaan “Anaknya di sini?” dan keterangan bahwa Shen Yue tidak menjawab dihapus; maksud penyerang kini terbaca dari arah tombak yang mengincar celah di samping rak buku dan respons taktis Shen Yue. Pedoman dialog juga diperjelas agar pertanyaan yang tidak membutuhkan atau tidak mungkin memperoleh jawaban tidak dimasukkan.
 
 ## Prinsip pencatatan
