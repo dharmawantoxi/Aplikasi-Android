@@ -106,3 +106,13 @@ Baca ulang utuh tanpa mengandalkan catatan. Di mana pembaca kehilangan arah, per
 - [ ] Setiap pecahan disimpan sebagai `webnovel/NNN.md`; `Progress.md` memetakan bab sumber, rentang/pecahan Inggris, judul, jumlah kata, dan status.
 - [ ] Istilah konsisten dengan `Glossary.md`; pembagian tidak merusak sudut pandang, kronologi, karakter, atau kesinambungan antarpecahan.
 - [ ] Jika sumber berubah, seluruh pecahan terdampak diperiksa ulang dan file usang/duplikat dibersihkan; tautan dan progres diperbarui.
+
+
+## Audit konsistensi sudut pandang
+- [ ] Tetapkan satu tokoh fokus untuk setiap adegan; perpindahan fokus hanya terjadi pada pergantian adegan yang jelas.
+- [ ] Periksa setiap kalimat: apakah informasi, persepsi, pikiran, ingatan, dan penilaian berasal dari tokoh fokus atau hal yang dapat ia amati/simpulkan?
+- [ ] Pastikan sebutan hubungan seperti “ibunya”, “ayahnya”, “anaknya”, dan “gurunya” sesuai dengan tokoh fokus. Jangan menyebut tokoh dengan hubungan keluarga dari sudut pandang tokoh lain di tengah adegan.
+- [ ] Pastikan narasi tidak menyelipkan pengetahuan atau keadaan batin tokoh lain yang tidak mungkin diketahui tokoh fokus.
+- [ ] Dalam adegan aksi, pertahankan sudut pandang yang sama sepanjang rangkaian gerak dan akibat; jangan bergeser hanya untuk satu kalimat.
+- [ ] Jika POV berubah, tandai pergantian adegan dan tetapkan kembali tempat, waktu, serta tokoh fokus.
+- [ ] Lakukan pemeriksaan khusus pada kata ganti, nama, sebutan kekerabatan, dan kalimat yang menjelaskan reaksi tokoh lain.
