@@ -351,6 +351,14 @@ Gunakan **orang ketiga terbatas** dan pertahankan satu tokoh fokus dalam satu ad
 Aturan ini berlaku untuk seluruh narasi, termasuk adegan aksi, dialog, kilas balik, dan terjemahan bahasa Inggris. Konsistensi POV lebih penting daripada variasi penyebutan nama atau penghindaran repetisi.
 
 
+## Penetapan fokus sebelum pergantian sudut pandang — aturan wajib
+
+Setiap adegan harus memiliki satu tokoh fokus yang dapat dikenali sejak awal. Jika perhatian narasi berpindah dari tokoh yang sedang diikuti ke tokoh lain yang kemudian menjadi pusat pengalaman adegan, buat pergantian adegan yang jelas dan tetapkan kembali fokus tersebut. Jangan menganggap perpindahan perhatian kamera atau pergantian nama tokoh otomatis sebagai pergantian POV.
+
+Dalam adegan yang mengikuti Shen Yue, gunakan nama “Shen Yue” atau kata ganti yang jelas; jangan menyebutnya “ibunya” karena sebutan itu berasal dari hubungan Lin Tian. Sebaliknya, dalam adegan yang mengikuti Lin Tian, “ibunya” dapat digunakan bila hubungan itu memang menjadi bagian dari persepsi atau pikirannya. Namun, bila fokus adegan belum tegas atau penyebutan kekerabatan berisiko menimbulkan kesan POV bergeser, utamakan nama tokoh.
+
+Saat mengubah POV di tengah rangkaian peristiwa, letakkan pemisah adegan pada titik yang alami. Setelah pergantian, jangan membawa pikiran, sensasi, atau pengetahuan dari POV sebelumnya. Jika tokoh fokus meninggal, jangan melanjutkan narasi dari kesadaran tokoh tersebut setelah kematian; pindahkan fokus melalui pergantian adegan yang jelas bila akibatnya masih perlu ditampilkan.
+
 ## Prinsip permanen: setiap koreksi menjadi aturan
 
 Setiap koreksi, keberatan, atau perbaikan yang disampaikan dan disepakati penulis selama proses penulisan maupun penyuntingan **wajib dievaluasi sebagai aturan umum**, bukan dianggap selesai setelah satu kalimat atau adegan diperbaiki.
