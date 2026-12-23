@@ -43,3 +43,6 @@ Hanya bab yang secara eksplisit disetujui pengguna yang boleh dihitung sebagai b
 
 
 - **Kesinambungan kematian Lin Zhentian diperjelas dalam Draft/001.md.** Versi sebelumnya menyebut lelaki bertopeng perak “menarik pedang” lalu Zhentian roboh, padahal urutan itu tidak menjelaskan apakah ada serangan baru atau ia tumbang akibat luka-luka sebelumnya. Revisi mengaitkan robohnya Zhentian dengan luka tusuk di perut dan punggung yang sudah ditampilkan. Aturan sebab-akibat gerak, luka, dan kematian ditambahkan ke Pedoman.md serta checklist audit ke PraKirim.md.
+
+
+- **Audit POV menyeluruh Draft/001.md:** selain memperbaiki penyebutan Shen Yue dalam adegan yang mengikuti dirinya, pemeriksaan kalimat demi kalimat menemukan beberapa klaim batin tokoh selain POV aktif. Klaim tentang pemahaman Shen Yue, pengetahuan A-Shun, kesiapan anak-anak menurut Tabib Qiu, serta reaksi batin Wen Shou dihapus atau diubah menjadi hal yang dapat diamati Lin Tian. Pedoman.md kini mewajibkan audit sumber kesadaran setiap kalimat; PraKirim.md mendapat checklist khusus. Draf tetap belum ACC.
