@@ -92,3 +92,5 @@ Catatan berikut hanya berlaku sebagai kesinambungan sementara draf dan belum men
 - Tiga penyerang di jembatan diikat pada pagar; tindak lanjut penjemputan atau pemeriksaan mereka belum diceritakan dan tidak boleh dilupakan jika alur kembali ke lokasi tersebut.
 - Keping logam berada pada Tian dalam kantong kain yang robek; Tian perlu membuat atau memperoleh kantong pengganti. Jangan menganggap keping sudah aman tersembunyi tanpa adegan atau alasan.
 - Satu orang yang memegang kuda dalam rombongan Balai Dalam melarikan diri; identitas dan informasi yang mungkin dibawanya masih belum diketahui.
+
+- **Pemeriksaan pascapertarungan Bab 3:** Tabib Qiu menjelaskan luka lama A-Shun terbuka akibat tarikan, tanpa mengulang diagnosis yang sama pada kalimat berikutnya. Perintah Wen Shou menempatkan dua penjaga tambahan di rumah sisi timur hanya dinyatakan sekali; peningkatan penjagaan menjelang senja merupakan pelaksanaan perintah tersebut, bukan perintah baru.
