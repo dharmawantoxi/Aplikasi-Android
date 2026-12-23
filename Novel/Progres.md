@@ -12,6 +12,10 @@
 - Tidak ada bab yang berstatus ACC saat ini.
 - Setelah setiap bab disetujui dengan perintah **ACC**, salin versi yang disetujui ke `Novel/`, perbarui dokumen kesinambungan dan Character Bible, lalu kerjakan terjemahan bahasa Inggris sesuai aturan pemecahan bab di `Novel/Pedoman.md`.
 
+## Catatan revisi terbaru
+
+- **Dialog adegan penyusupan di ruang timur dipangkas.** Pertanyaan “Anaknya di sini?” dan keterangan bahwa Shen Yue tidak menjawab dihapus; maksud penyerang kini terbaca dari arah tombak yang mengincar celah di samping rak buku dan respons taktis Shen Yue. Pedoman dialog juga diperjelas agar pertanyaan yang tidak membutuhkan atau tidak mungkin memperoleh jawaban tidak dimasukkan.
+
 ## Prinsip pencatatan
 
 Hanya bab yang secara eksplisit disetujui pengguna yang boleh dihitung sebagai bab resmi. Draf yang sedang diperiksa, ide dari `Rancangan.md`, dan detail dari versi cerita yang telah dibatalkan tidak dihitung sebagai canon.
