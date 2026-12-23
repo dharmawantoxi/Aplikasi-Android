@@ -8,7 +8,7 @@
 
 ## Status clean sheet
 
-Penulisan dimulai kembali dari Bab 1. Draf Bab 1–4 sebelumnya telah dibatalkan dan dihapus. Tidak ada peristiwa, karakter tambahan, hubungan, lokasi, luka, benda, petunjuk, teknik, atau urutan kejadian dari draf tersebut yang boleh dipakai sebagai sambungan. Jika suatu detail memang ingin dipertahankan, detail itu harus ditetapkan kembali berdasarkan Pedoman atau keputusan penulis yang baru.
+Penulisan dimulai dari Bab 1. Belum ada naskah bab aktif. Semua keputusan cerita harus bersumber dari Pedoman dan arahan penulis yang masih berlaku; detail cerita yang belum ditetapkan harus dirancang dari awal.
 
 - **Pedoman.md** — visi cerita dan aturan utama; wajib dibaca pertama.
 - **PraKirim.md** — prosedur wajib sebelum menyerahkan bab atau revisi.
@@ -35,4 +35,4 @@ Lanjutkan novel *Takhta di Atas Tulang Belulang* dari Bab 1. Langkah pertama waj
 
 - Belum ada bab baru yang berstatus ACC.
 - Bab 1 akan ditulis ulang dari awal.
-- Tidak ada manuskrip Bab 1–4 lama yang menjadi sumber aktif.
+- Belum ada manuskrip bab yang menjadi sumber aktif.
