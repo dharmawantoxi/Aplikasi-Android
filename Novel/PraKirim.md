@@ -317,3 +317,17 @@ Baca ulang utuh tanpa mengandalkan catatan. Di mana pembaca kehilangan arah, per
 - [ ] Pastikan tidak ada kontradiksi yang diketahui, celah sebab-akibat yang tidak disengaja, atau fakta tanpa sumber. Jika belum dapat dipastikan, catat sebagai ketidakpastian dan jangan mengarang penyelesaiannya.
 - [ ] Perbarui Kesinambungan, CharacterBible bila relevan, dan Progres setelah audit; verifikasi ulang semua berkas remote.
 - [ ] Nyatakan status draf/canon dengan benar. Lulus pemeriksaan internal tidak sama dengan ACC.
+
+
+## Checklist wajib — identitas genre martial arts
+
+- [ ] Konflik bab digerakkan oleh dunia persilatan, bukan didominasi prosedur penyelidikan atau administrasi.
+- [ ] Martial arts hadir nyata di adegan: senjata/tangan kosong, kuda-kuda, langkah, jarak, timing, teknik, taktik, kendali tubuh/tenaga, kelemahan, dan akibat.
+- [ ] Jika ada pertarungan, tujuan, taruhan, posisi, kemampuan, keputusan taktis, sebab hasil, luka/biaya, dan status semua lawan jelas.
+- [ ] Kesenjangan kekuatan terasa dan sesuai kemampuan yang sudah ditetapkan; tidak ada jurus, ranah, atau kemampuan mendadak tanpa dasar.
+- [ ] Latihan memiliki sasaran, tekanan, risiko, kegagalan atau perubahan terukur; bukan rutinitas atau ceramah teori.
+- [ ] Perkembangan Lin Tian sesuai usia, kondisi tubuh, pengalaman, dan keterbatasannya. Ia tidak mendadak setara pendekar dewasa.
+- [ ] Intrik/penyelidikan berfungsi sebagai pemicu atau akibat konflik persilatan; tidak mengambil alih cerita dengan tanya-jawab, surat, dan pemeriksaan pasif.
+- [ ] Komposisi keseluruhan mendekati 70% aksi/konflik persilatan dan 30% unsur pendukung yang tetap menggerakkan cerita; tidak ada aksi acak demi mengejar persentase.
+- [ ] Jika bab tanpa duel, denyut genre tetap hadir melalui ancaman, latihan, persaingan, demonstrasi teknik, reputasi, atau konsekuensi dunia bela diri.
+- [ ] Baca bab sebagai novel martial arts: jika dapat dibaca seperti novel detektif tanpa kehilangan sebagian besar isinya, struktur bab harus dirombak.
