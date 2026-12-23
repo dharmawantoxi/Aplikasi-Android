@@ -35,6 +35,6 @@ Jangan memasukkan isi draf yang belum ACC ke catatan canon. Jika pengguna mengub
 Bagian ini hanya pengingat kerja untuk menyambungkan revisi; jangan gunakan sebagai fakta canon sebelum ACC:
 - Lin Tian berusia tujuh tahun pada malam serangan. Lutut kanannya terluka ketika menghantam bibir batu saluran air saat melarikan diri; rasa sakit berlanjut pada perjalanan menuju puncak dan awal Bab 3.
 - Luka bahu A-Shun berasal dari serangan Bab 1 dan terbuka kembali ketika ia memaksa lengan kiri dalam penyergapan Bab 3.
-- Shen Yue mengirim tanda ke pos barat sebelum serangan mencapai halaman dalam. Tanda itu menjadi sebab Wen Shou menuju jembatan.
+- Shen Yue mengirim pesan ke pos barat bahwa anak-anak menuju jembatan sebelum serangan mencapai halaman dalam. Pesan itu menjadi sebab Wen Shou menuju jembatan.
 - Surat rombongan Balai Dalam meminta Tian dibawa dan barang miliknya diperiksa, tetapi tidak menyebut keping logam. Gambar dan catatan pada penyusup merupakan bukti terpisah bahwa setidaknya pihak pengirim penyusup mengetahui keping tersebut.
 - Hubungan rombongan surat dengan penyusup rumah belum terbukti. Jangan menetapkan dalang atau afiliasi mereka berdasarkan dugaan saja.
