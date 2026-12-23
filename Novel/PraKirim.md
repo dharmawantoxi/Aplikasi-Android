@@ -108,6 +108,13 @@ Baca ulang utuh tanpa mengandalkan catatan. Di mana pembaca kehilangan arah, per
 - [ ] Jika sumber berubah, seluruh pecahan terdampak diperiksa ulang dan file usang/duplikat dibersihkan; tautan dan progres diperbarui.
 
 
+## Audit penetapan fokus dan perpindahan POV
+- [ ] Nyatakan secara internal siapa tokoh fokus pada awal setiap adegan.
+- [ ] Jika perhatian berpindah ke tokoh lain yang menjadi pusat pengalaman, tandai pergantian adegan dan tetapkan POV baru secara jelas.
+- [ ] Periksa sebutan kekerabatan berdasarkan POV yang sedang aktif; jangan menyebut Shen Yue sebagai “ibunya” dalam adegan yang mengikuti Shen Yue.
+- [ ] Jangan menyamakan perubahan nama tokoh atau fokus kamera dengan perpindahan POV.
+- [ ] Jika tokoh fokus meninggal, jangan menyampaikan kejadian setelah kematiannya dari kesadaran tokoh tersebut; pindahkan POV secara jelas jika perlu.
+
 ## Audit konsistensi sudut pandang
 - [ ] Tetapkan satu tokoh fokus untuk setiap adegan; perpindahan fokus hanya terjadi pada pergantian adegan yang jelas.
 - [ ] Periksa setiap kalimat: apakah informasi, persepsi, pikiran, ingatan, dan penilaian berasal dari tokoh fokus atau hal yang dapat ia amati/simpulkan?
