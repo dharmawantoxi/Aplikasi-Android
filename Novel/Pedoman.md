@@ -515,3 +515,19 @@ Setiap Draft bab harus direncanakan, ditulis, dan diaudit sebagai bagian dari sa
 - Jangan menyerahkan Draft jika masih ada kontradiksi yang diketahui atau hubungan sebab-akibat yang tidak dapat dijelaskan. Jika ada fakta yang belum bisa dipastikan, hentikan bagian yang bergantung padanya dan minta keputusan penulis atau pertahankan sebagai ketidakpastian yang dinyatakan jelas.
 
 Aturan ini berlaku untuk setiap bab berikutnya, revisi, penyuntingan, dan terjemahan. Audit per bab tetap dilakukan, tetapi tidak pernah menggantikan audit lintas seluruh rangkaian Draft.
+
+
+## Aturan wajib — martial arts sebagai mesin utama cerita
+
+Genre utama novel ini adalah **martial arts/wuxia yang berkembang menuju xianxia**. Unsur penyelidikan, politik, misteri, keluarga, dan intrik boleh memperkaya cerita, tetapi tidak boleh menggantikan denyut persilatan atau membuat novel terasa seperti cerita detektif yang kebetulan memakai pendekar.
+
+- Konflik utama harus lahir dan bergerak melalui dunia persilatan: bentrokan perguruan, perebutan sumber daya/warisan, dendam, tantangan, pemburuan, pengkhianatan, perebutan kedudukan, latihan berisiko, duel, penyergapan, perang, atau pertarungan kepentingan antarpendekar.
+- **Martial arts harus tampak di halaman, bukan hanya menjadi latar.** Tampilkan penggunaan senjata dan tangan kosong, kuda-kuda, langkah, jarak, timing, serangan, tangkisan, pengalihan tenaga, kendali tubuh, tenaga dalam/qi jika sistemnya sudah ditetapkan, teknik, taktik, kelemahan, serta akibat fisik dan mental.
+- Adegan pertarungan harus memiliki tujuan dan perubahan keadaan. Setiap bentrokan penting harus jelas: siapa melawan siapa, apa yang dipertaruhkan, posisi dan medan, kemampuan yang diperlihatkan, keputusan taktis, sebab kemenangan/kekalahan, luka/biaya, serta konsekuensi sesudahnya. Hindari rangkaian gerakan indah tanpa taruhan atau hasil.
+- Perbedaan kekuatan harus terasa melalui hasil tindakan dan batas kemampuan. Jangan memberi teknik, ranah, nama jurus, atau kemampuan baru tanpa dasar dan tanpa memperbarui dokumen sistem kekuatan. Penguasaan teknik tidak otomatis sama dengan ranah kultivasi.
+- Latihan harus dramatis dan punya sasaran: memperbaiki kelemahan, menguji batas, memperebutkan sesuatu, menghadapi lawan, menanggung risiko, atau menghasilkan perubahan yang terlihat. Hindari latihan teori panjang dan rutinitas tanpa konflik.
+- Tokoh utama berkembang melalui pengalaman persilatan yang nyata: pengamatan gerak, latihan, kegagalan, rasa sakit, keputusan, adaptasi, kemenangan yang diperoleh, dan kekalahan yang meninggalkan akibat. Jangan membuat Lin Tian yang masih anak tujuh tahun tiba-tiba mampu bertarung setara pendekar dewasa.
+- Intrik dan penyelidikan harus menjadi pemicu, tekanan, atau akibat konflik persilatan. Petunjuk sebaiknya ditemukan atau diperebutkan melalui peristiwa aktif, bukan deretan pemeriksaan surat, laporan, dan tanya-jawab yang mendominasi bab.
+- Sebagai sasaran editorial, pertahankan sekitar 70% isi cerita pada aksi dan konflik persilatan (pertarungan, pengejaran, penyergapan, duel, latihan berisiko, taktik, bentrokan antarperguruan); sisanya untuk intrik, penyelidikan, karakter, hubungan, dan transisi yang tetap mendorong konflik. Persentase bukan alasan menambahkan pertarungan acak.
+- Setiap bab wajib menjalani pemeriksaan genre: apakah pembaca benar-benar menyaksikan kehidupan dunia persilatan dan kemampuan bela diri bekerja? Jika bab lebih banyak berisi investigasi pasif, administrasi, atau percakapan daripada aksi/tekanan persilatan, rombak struktur sebelum diserahkan.
+- Jangan memaksakan duel besar di setiap bab. Namun, bab tanpa pertarungan tetap harus memiliki denyut persilatan yang kuat melalui ancaman, latihan, persaingan, demonstrasi teknik, penilaian kemampuan, konsekuensi kultivasi, atau keputusan yang berakar pada dunia bela diri.
