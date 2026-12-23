@@ -123,7 +123,7 @@ Untuk tiap tokoh penting catat secara internal ranah (jika sudah pasti), pemband
 
 - Saat tokoh menguasai lawan, periksa apa yang diketahui lawan dan risiko jika ia kembali ke pihaknya. Keputusan menahan, melepaskan atau menghabisinya harus masuk akal bagi tokoh saat itu, bukan demi kebutuhan alur atau kesan baik hati. Telusuri akibatnya sampai ke adegan berikutnya.
 
-If suatu tokoh memiliki hubungan masa lalu dengan keluarga atau organisasi lain, hubungan itu hanya boleh dinyatakan setelah dibangun dan dibuktikan dalam naskah yang berlaku. Jangan mengisi hubungan yang belum ditetapkan.
+Jika suatu tokoh memiliki hubungan masa lalu dengan keluarga atau organisasi lain, hubungan itu hanya boleh dinyatakan setelah dibangun dan dibuktikan dalam naskah yang berlaku. Jangan mengisi hubungan yang belum ditetapkan.
 
 Dalam dialog, bedakan kewibawaan pemimpin, sikap bawahan terlatih, keakraban sahabat dan keberanian lawan. Biarkan bawahan mengambil inisiatif tanpa menanyakan langkah rutin. Tampilkan pertanyaan bila jawabannya memengaruhi keputusan, hubungan atau ketegangan. Ringkas laporan dan perintah teknis lewat tindakan atau narasi; jangan menggantinya dengan rentetan jawaban hormat yang seragam. Periksa seluruh bab, termasuk dialog tokoh utama.
 
