@@ -45,3 +45,29 @@ Bagian ini hanya pengingat kerja untuk menyambungkan revisi; jangan gunakan seba
 - Karena itu, ketika Wen Shou kemudian bertanya siapa yang telah melihat keping sejak mereka tiba di puncak, Tian harus menyebut Luo Jian. Jangan menulis jawaban bahwa tidak seorang pun telah melihatnya.
 - A-Shun dan Lin Mei telah melihat keping itu di rumah keluarga Lin sebelum tiba di puncak. Jangan menyamakan pengetahuan mereka sebelum kedatangan dengan orang yang melihatnya setelah tiba di puncak.
 - Wen Shou telah melihat lambang keping sebelumnya. Melihat lambang tidak otomatis berarti mengetahui makna atau asal-usul keping.
+
+## Protokol kesinambungan menyeluruh
+
+Kesinambungan bukan hanya daftar benda dan petunjuk. Semua fakta cerita harus dapat dilacak lintas adegan dan bab. Untuk setiap bab, catat atau periksa:
+
+- **Kronologi:** kapan setiap peristiwa terjadi, urutannya, durasi, jeda, usia tokoh, dan waktu yang dibutuhkan untuk perjalanan, latihan, luka, serta pemulihan.
+- **Lokasi dan pergerakan:** posisi awal/akhir tokoh, rute, arah, jarak, tata ruang, akses, serta siapa yang hadir atau dapat melihat dan mendengar.
+- **Pengetahuan karakter:** apa yang diketahui, tidak diketahui, diduga, disaksikan, didengar, diberitahukan, dipercaya, dan dirahasiakan oleh tiap tokoh; sumber serta waktu informasi diterima.
+- **Kondisi dan kemampuan:** luka, stamina, racun, pemulihan, perlengkapan, ranah, teknik, batas kekuatan, dan konsekuensi penggunaannya.
+- **Identitas dan relasi:** usia, penampilan, watak, motivasi, suara, gelar, sapaan, hubungan, jabatan, kewenangan, kesetiaan, dan perubahan status.
+- **Benda dan bukti:** pemilik, lokasi, kondisi, ciri, perpindahan, saksi, serta tingkat pengetahuan tiap tokoh tentangnya.
+- **Dunia dan sebab-akibat:** aturan, sejarah, organisasi, geografi, sistem kekuatan, sumber informasi, alasan keputusan, dan konsekuensi tindakan.
+- **Sudut pandang dan bahasa:** batas POV, kehadiran tokoh, atribusi dialog, kata ganti, istilah, serta konsistensi terjemahan.
+
+### Status fakta
+
+Setiap catatan harus dibedakan sebagai **canon (bab ACC)**, **draf/provisional (belum ACC)**, **dugaan karakter**, **informasi yang belum diketahui**, atau **rahasia pembaca**. Draf tidak boleh dinaikkan menjadi canon sebelum ACC. Dugaan tidak boleh dicatat sebagai fakta. Pengetahuan pembaca tidak otomatis diketahui semua karakter.
+
+### Penyelesaian konflik antarcatatan
+
+Jika dua bab atau dokumen berbeda:
+1. Identifikasi tepat fakta yang bertentangan dan semua bagian yang terdampak.
+2. Periksa status persetujuan dan sumber yang menjadi acuan paling berwenang.
+3. Jangan memilih salah satu secara diam-diam atau menambal dengan fakta baru tanpa dasar.
+4. Selesaikan melalui revisi yang konsisten pada semua bagian terdampak, lalu perbarui catatan ini dan Progres.
+5. Jika keputusan belum dapat ditentukan, tandai sebagai konflik terbuka dan jangan lanjutkan adegan yang bergantung padanya.
