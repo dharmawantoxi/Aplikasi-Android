@@ -18,3 +18,5 @@ Hanya bab yang secara eksplisit disetujui pengguna yang boleh dihitung sebagai b
 
 - **Aturan baru ditambahkan ke `Novel/Pedoman.md`:** setiap kalimat wajib jelas pada pembacaan pertama dan tidak boleh memiliki makna ganda yang tidak disengaja. Aturan ini mencakup pilihan kata, kata ganti, tata letak, gerakan, sebab-akibat, serta kejelasan luka dan kematian. Berlaku untuk seluruh bab dan terjemahan.
 - **Draft/001.md telah diperbaiki berdasarkan aturan tersebut.** Revisi mencakup istilah tempat yang tidak tepat, instruksi dan jalur pelarian, urutan tindakan saat A-Shun masuk ke dapur, deskripsi minyak lentera yang terbakar, kematian penjaga dan kedua orang tua Tian, serta beberapa kalimat penutup yang sebelumnya terlalu kiasan. Bab tetap berstatus draf dan belum ACC.
+
+- **Draft/001.md diperbaiki kembali untuk memenuhi aturan pengenalan karakter.** Shen Yue, A-Shun, Lin Mei, Wen Shou, Tabib Qiu, para penyerang utama, dan utusan sekte kini memiliki ciri fisik, kebiasaan, sikap, atau cara bicara yang lebih mudah dibedakan melalui adegan. Penambahan ini masih berstatus usulan draf; Character Bible canon diperbarui setelah bab disetujui.
