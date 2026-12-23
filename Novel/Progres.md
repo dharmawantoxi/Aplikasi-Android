@@ -46,3 +46,7 @@ Hanya bab yang secara eksplisit disetujui pengguna yang boleh dihitung sebagai b
 
 
 - **Audit POV menyeluruh Draft/001.md:** selain memperbaiki penyebutan Shen Yue dalam adegan yang mengikuti dirinya, pemeriksaan kalimat demi kalimat menemukan beberapa klaim batin tokoh selain POV aktif. Klaim tentang pemahaman Shen Yue, pengetahuan A-Shun, kesiapan anak-anak menurut Tabib Qiu, serta reaksi batin Wen Shou dihapus atau diubah menjadi hal yang dapat diamati Lin Tian. Pedoman.md kini mewajibkan audit sumber kesadaran setiap kalimat; PraKirim.md mendapat checklist khusus. Draf tetap belum ACC.
+
+
+- **Revisi bahasa Draft/001.md:** pilihan kata dan dialog diperiksa ulang agar lebih alami, sederhana, tepat makna, dan sesuai usia tokoh. Ungkapan janggal seperti “mencari anak yang hidup” diganti menjadi “menangkapku hidup-hidup”; kalimat kaku tentang kesaksian dan dialog dengan Wen Shou ditulis ulang. Penyebutan “Guru” dihapus karena Lin Tian belum menjadi murid Wen Shou pada adegan tersebut. Revisi juga memperbaiki pengulangan deskripsi, frasa yang tidak alami, dan beberapa dialog yang terdengar seperti petuah. Draf tetap belum ACC dan belum menjadi canon.
+- **Aturan pilihan kata dan kealamian bahasa** ditambahkan ke Pedoman.md serta checklist auditnya ditambahkan ke PraKirim.md. Aturan berlaku untuk seluruh bab, revisi, narasi, dialog, monolog batin, deskripsi, dan terjemahan.
