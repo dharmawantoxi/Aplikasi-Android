@@ -71,3 +71,24 @@ Jika dua bab atau dokumen berbeda:
 3. Jangan memilih salah satu secara diam-diam atau menambal dengan fakta baru tanpa dasar.
 4. Selesaikan melalui revisi yang konsisten pada semua bagian terdampak, lalu perbarui catatan ini dan Progres.
 5. Jika keputusan belum dapat ditentukan, tandai sebagai konflik terbuka dan jangan lanjutkan adegan yang bergantung padanya.
+
+
+## Hasil perbaikan audit draf 1–3 — 24 Desember 2026 (tetap bukan canon)
+
+Catatan berikut hanya berlaku sebagai kesinambungan sementara draf dan belum menjadi canon sebelum ACC:
+
+- **Bab 1 — jembatan:** tiga penyerang yang menghadang anak-anak dilumpuhkan Wen Shou. Setelah itu ia menyingkirkan senjata mereka dan mengikat tangan ketiganya pada pagar jembatan dengan ikat pinggang mereka sendiri sebelum memeriksa anak-anak. Status mereka tidak lagi dibiarkan menggantung.
+- **Bab 2 — perjalanan:** A-Shun tetap berjalan di sisi kuda karena menolak naik meski bahunya terluka; pengulangan penjelasan penolakannya dihapus. Dialog Luo Jian tentang kait yang telah diperbaiki dan rumah yang lama tidak dipakai digabung agar tidak berulang.
+- **Bab 3 — pengetahuan keping:** pemimpin rombongan telah menyebut bentuk keping secara spesifik sebelum penyusupan. Kertas yang ditemukan pada penyusup kini dibuka oleh Luo Jian setelah penyerang dilucuti dan ditahan; isinya berupa gambar keping yang sama. Tian kemudian memperlihatkan keping kepada Luo Jian. Fakta bahwa dua pihak mengetahui bentuknya tidak membuktikan mereka berkoordinasi.
+- **Bab 3 — surat:** isi surat tetap dibedakan dari ucapan pembawanya. Surat meminta pemeriksaan saksi/barang, tidak menyebut keping. Segel yang tampak sah tetapi tidak memiliki nomor pencatatan dan tanda pengesahan pribadi Pei Rong belum cukup untuk memastikan surat palsu; kemungkinan surat tidak dicatat tetap terbuka.
+- **Bab 3 — jendela:** penyusup mencongkel kait dari luar dengan alat tipis hingga kayu tua di sekitar pengunci retak. Ini menjelaskan bagaimana pengunci yang diperbaiki pada Bab 2 dapat ditembus.
+- **Bab 3 — cedera:** jawaban Tian kepada Wen Shou kini menyebut goresan baru di leher dan tangan sekaligus nyeri lutut kanan yang masih berlanjut dari Bab 1.
+- **Bab 3 — pengulangan:** tindakan Tian mengeluarkan keping, pemeriksaan segel surat, serta beberapa penjelasan berulang dipadatkan.
+- **Batas kesimpulan:** tidak ada bukti langsung dalam Bab 1 bahwa Pei Rong sendiri mengucapkan perintah “serahkan anak itu”. Ucapan itu berasal dari lelaki bertopeng perak yang memimpin serangan. Penunggang kemudian menyebut Pei Rong akan tiba. Karena itu, temuan audit sebelumnya yang menyebut ucapan tersebut sebagai perintah Pei Rong adalah keliru dan tidak boleh dijadikan dasar revisi. Hubungan Pei Rong dengan penyerang tetap belum terbukti.
+
+## Konsekuensi yang tetap perlu dipantau pada bab berikutnya
+
+- Pedang pendek Shen Yue disimpan Wen Shou setelah pertempuran jembatan; lokasi dan status kepemilikannya perlu dilacak sampai dikembalikan atau diputuskan nasibnya.
+- Tiga penyerang di jembatan diikat pada pagar; tindak lanjut penjemputan atau pemeriksaan mereka belum diceritakan dan tidak boleh dilupakan jika alur kembali ke lokasi tersebut.
+- Keping logam berada pada Tian dalam kantong kain yang robek; Tian perlu membuat atau memperoleh kantong pengganti. Jangan menganggap keping sudah aman tersembunyi tanpa adegan atau alasan.
+- Satu orang yang memegang kuda dalam rombongan Balai Dalam melarikan diri; identitas dan informasi yang mungkin dibawanya masih belum diketahui.
