@@ -138,3 +138,10 @@ Baca ulang utuh tanpa mengandalkan catatan. Di mana pembaca kehilangan arah, per
 - [ ] Tidak ada dialog yang hanya menyuarakan niat, keadaan, ancaman, atau informasi yang sudah jelas dari tindakan dan konteks adegan.
 - [ ] Setiap dialog yang menyampaikan hal yang tampak harus memiliki fungsi tambahan yang nyata; jika tidak, hapus dan biarkan tindakan berbicara.
 - [ ] Setelah menghapus dialog berulang, pastikan narasi tidak mengulang makna yang sama dengan kalimat penjelas.
+
+
+## Audit sebab-akibat adegan aksi dan kematian
+- [ ] Setiap perubahan posisi dan kondisi fisik tokoh memiliki pemicu yang jelas; tidak ada yang tiba-tiba roboh, terluka, kehilangan senjata, atau tewas tanpa rangkaian sebab-akibat.
+- [ ] Serangan yang mengenai sasaran, luka yang dihasilkan, dampak luka pada gerak, dan serangan penentu dibedakan dengan jelas.
+- [ ] Jika kematian disebabkan akumulasi luka sebelumnya, narasi menunjukkan kondisi luka dan melemahnya tubuh; jika disebabkan serangan terakhir, gerak, sasaran, dan akibat serangan ditulis eksplisit.
+- [ ] Tidak ada frasa gerak senjata yang ambigu (misalnya “menarik pedang”) pada titik penting yang membuat pembaca menebak apakah senjata dicabut, ditarik dari sasaran, atau digunakan menyerang.
