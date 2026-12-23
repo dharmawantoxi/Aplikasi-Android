@@ -67,3 +67,6 @@ Hanya bab yang secara eksplisit disetujui pengguna yang boleh dihitung sebagai b
 
 
 - **Koreksi kesinambungan pengetahuan tokoh pada Draft/003.md:** dialog “Apakah ini Puncak Seribu Jalan?” dihapus karena utusan Balai Dalam dari sekte yang sama secara wajar mengetahui lokasi yang didatanginya. Adegan kini langsung beralih pada penyerahan urusan kepada Luo Jian sebagai penjaga puncak sementara. Pedoman.md ditambah aturan untuk membedakan pengetahuan umum anggota organisasi dari pengenalan pribadi, dan PraKirim.md mendapat audit khusus. Prinsip ini berlaku untuk semua tokoh dan semua bab. Draft/003.md tetap draf sementara, belum ACC dan bukan canon.
+
+
+- **Koreksi sapaan Luo Jian terhadap Wen Shou:** audit menemukan tiga dialog dalam draf reboot yang membuat Luo Jian menyebut nama pribadi gurunya: satu di Draft/002.md dan dua di Draft/003.md. Ketiganya diperbaiki sesuai konteks: “Guru” dalam percakapan pribadi dengan Tian, dan “Pemimpin Puncak” saat Luo Jian berbicara kepada utusan luar. Pedoman.md dan PraKirim.md kini mengatur hierarki sapaan serta audit lintas bab. CharacterBible.md ditambah profil sementara Luo Jian dengan batas fakta sesuai draf. Kedua bab tetap draf, belum ACC, dan bukan canon.
