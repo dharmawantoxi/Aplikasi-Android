@@ -246,7 +246,7 @@ Baca ulang utuh tanpa mengandalkan catatan. Di mana pembaca kehilangan arah, per
 ## Audit khusus kesinambungan reboot Bab 1–3
 - [ ] Cedera lutut kanan Tian berasal dari benturan pada bibir batu saluran air di Bab 1; nyeri berlanjut secara wajar pada Bab 2–3.
 - [ ] Luka bahu A-Shun berasal dari serangan Bab 1 dan terbuka kembali saat ia memaksa lengan kiri pada Bab 3.
-- [ ] Kedatangan Wen Shou di jembatan memiliki sebab yang sudah ditanam: Shen Yue mengirim tanda ke pos barat sebelum serangan mencapai halaman dalam.
+- [ ] Kedatangan Wen Shou di jembatan memiliki sebab yang sudah ditanam: Shen Yue mengirim pesan ke pos barat bahwa anak-anak menuju jembatan sebelum serangan mencapai halaman dalam.
 - [ ] Surat rombongan Balai Dalam hanya meminta Tian dibawa dan barangnya diperiksa; surat tidak menyebut keping logam. Bukti pengetahuan tentang keping berasal dari gambar/catatan pada penyusup.
 - [ ] Dugaan koordinasi antara rombongan surat dan penyusup dinyatakan sebagai dugaan sampai ada bukti.
 - [ ] Lin Tian tetap berbicara dan mengambil kesimpulan sesuai usia tujuh tahun; kecerdasannya tidak boleh berubah menjadi suara penyelidik dewasa.
