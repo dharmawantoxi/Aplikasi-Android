@@ -53,3 +53,5 @@ Hanya bab yang secara eksplisit disetujui pengguna yang boleh dihitung sebagai b
 
 
 - **Draft/002.md — “Puncak Seribu Jalan” dibuat sebagai kelanjutan sementara Draft/001.md.** Bab ini mengikuti perjalanan Tian, A-Shun, Lin Mei, dan Wen Shou menuju Puncak Seribu Jalan; memperlihatkan upaya dua murid membawa anak-anak ke Balai Dalam tanpa surat perintah, bentrokan singkat yang dihentikan Wen Shou tanpa membunuh, keadaan Puncak Seribu Jalan, serta latihan awal Tian tentang sikap berdiri, keseimbangan, dan pemindahan berat badan. Luo Jian diperkenalkan sebagai murid yang mengurus puncak. Bab berakhir ketika Balai Dalam memanggil Wen Shou untuk pemeriksaan. **Status: draf, belum ACC, bukan canon.** Karena Draft/001.md juga belum ACC, semua kejadian Bab 2 bergantung pada persetujuan atau revisi Bab 1; jangan pindahkan ke Novel/ atau memperbarui kesinambungan canon sebelum ACC.
+
+- Penyuntingan Bab 2: memperjelas bahwa perintah perlindungan Wen Shou ditujukan kepada Tian, A-Shun, dan Lin Mei, dengan tindakan yang harus mereka ambil jika ada orang datang mencari Tian. Aturan kejelasan sasaran dialog ditambahkan ke Pedoman dan PraKirim.
