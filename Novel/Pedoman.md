@@ -400,6 +400,21 @@ Pemeriksaan POV tidak boleh berhenti pada kata ganti atau sebutan kekerabatan. S
 
 
 
+## Audit fungsi setiap kalimat dan larangan narasi pengisi — aturan wajib
+
+Aturan ini berlaku sampai tingkat kalimat, bukan hanya tingkat adegan. Adegan yang penting tetap dapat berisi kalimat yang tidak berguna. Karena itu, jangan menganggap sebuah kalimat layak dipertahankan hanya karena berada di dalam adegan yang diperlukan.
+
+- Setiap kalimat narasi harus menjalankan fungsi yang dapat dikenali: menyampaikan informasi baru yang diperlukan, memperjelas ruang atau gerak, menunjukkan pengalaman POV aktif, membangun suasana yang relevan, memperlihatkan karakter, menaikkan atau melepaskan ketegangan, menghubungkan sebab-akibat, atau menunjukkan konsekuensi.
+- **Hapus kalimat yang hanya melaporkan kegiatan mental atau fisik tanpa tujuan cerita.** Contohnya: tokoh mengingat letak tikungan, pintu, dan jarak antarbangunan; melihat sekeliling; memperhatikan benda; duduk atau berdiri; mengikuti jalan; atau mengamati ruangan, apabila tidak ada keputusan, ancaman, penemuan, perubahan, atau akibat yang bergantung pada tindakan itu.
+- Jangan menulis bahwa tokoh mengingat, memperhatikan, mengamati, menyadari, atau memikirkan sesuatu hanya untuk memberi kesan bahwa ia sedang aktif. Tunjukkan isi ingatan atau pengamatan hanya jika isinya mengubah keputusan, membantu tindakan berikutnya, mengungkap informasi, atau memengaruhi emosi dan risiko. Jika tidak, hapus.
+- Jangan mengganti kalimat pengisi dengan kalimat pengisi lain yang maknanya sama. Jika informasi tidak diperlukan, hilangkan seluruhnya; jangan memaksakan pengganti.
+- Bedakan detail konkret yang membantu pembaca membayangkan adegan dari inventaris benda atau tata letak yang tidak dipakai. Detail lokasi hanya dipertahankan jika berpengaruh pada arah gerak, jalan keluar, penyergapan, strategi, ingatan yang relevan, atau kesinambungan tempat.
+- Hindari narasi laporan yang menyusun kegiatan kecil satu demi satu tanpa konflik atau perubahan. Gabungkan atau lewati rutinitas yang tidak mengubah keadaan; pertahankan gerakan penghubung yang diperlukan agar aksi tetap mudah dibayangkan.
+- Jangan mengulang informasi yang baru saja disampaikan melalui dialog atau tindakan dengan kalimat narasi penjelas. Biarkan tindakan berbicara jika maknanya sudah jelas.
+- Saat menyunting, uji setiap kalimat secara terpisah: “Informasi atau pengalaman apa yang diberikan kalimat ini? Mengapa pembaca perlu mengetahuinya sekarang? Apa yang hilang jika kalimat ini dihapus?” Jika tidak ada jawaban konkret, hapus atau tulis ulang.
+- Setelah audit per kalimat, baca kembali paragraf dan adegan secara utuh. Pastikan penghapusan tidak membuat urutan gerak, ruang, sebab-akibat, POV, atau emosi menjadi terputus. Tujuannya bukan membuat prosa sesingkat mungkin, melainkan mempertahankan hanya detail yang bekerja untuk cerita.
+- Jangan mengejar jumlah kata dengan menambahkan pengamatan, ingatan, rutinitas, atau gerakan tanpa fungsi. Target panjang bab dipenuhi melalui konflik, tindakan, konsekuensi, perkembangan karakter, dan informasi yang benar-benar dibutuhkan.
+
 ## Pilihan kata dan kealamian bahasa — aturan wajib
 
 1. Gunakan bahasa Indonesia yang alami, jelas, dan lazim dipakai. Utamakan kata yang langsung dipahami pembaca pada pembacaan pertama.
