@@ -298,3 +298,22 @@ Baca ulang utuh tanpa mengandalkan catatan. Di mana pembaca kehilangan arah, per
 - [ ] Cedera lama yang masih berlangsung tidak dihapus oleh jawaban atau pemeriksaan luka baru.
 - [ ] Hapus pengulangan tindakan, dialog, pemeriksaan, atau informasi yang tidak menambah makna.
 - [ ] Periksa ulang temuan audit sebelumnya terhadap naskah aktual; jangan memperbaiki dugaan editor yang ternyata tidak didukung teks.
+
+## Checklist wajib — audit seluruh Draft sebagai satu rangkaian cerita
+
+- [ ] Sebelum menulis, ambil dan baca versi terbaru **seluruh Draft terdahulu** dalam rangkaian reboot aktif, bukan hanya bab sebelumnya.
+- [ ] Baca Pedoman, Kesinambungan, CharacterBible, Rancangan, Progres, glosarium, dan semua dokumen acuan yang relevan.
+- [ ] Cocokkan bab baru dengan seluruh bab terdahulu: fakta, petunjuk, janji cerita, keputusan, konsekuensi, dan persoalan yang belum selesai.
+- [ ] Periksa kronologi, tanggal/waktu, durasi perjalanan, usia, lokasi, geografi, jarak, serta urutan kehadiran tokoh.
+- [ ] Periksa identitas, penampilan, watak, motivasi, hubungan, jabatan, sapaan, dan kewenangan seluruh tokoh.
+- [ ] Periksa pengetahuan, ingatan, rahasia, dugaan, sumber informasi, dan apa yang pernah dilihat/didengar/dibaca setiap tokoh.
+- [ ] Periksa luka, penyakit, kelelahan, pemulihan, kemampuan, teknik, tingkat kekuatan, batas, dan biaya setiap tindakan.
+- [ ] Periksa benda, kepemilikan, lokasi, perpindahan, kondisi, bukti, dokumen, segel, senjata, serta rantai penguasaan barang bukti.
+- [ ] Periksa aturan dunia, organisasi, sejarah, sistem kultivasi, dan batas kemampuan yang sudah ditetapkan.
+- [ ] Periksa sebab-akibat, motivasi, keputusan, konsekuensi, status lawan setelah konflik, serta semua janji atau masalah yang belum dibayar.
+- [ ] Periksa POV, kehadiran tokoh, atribusi dialog, sasaran ucapan, dan informasi yang dapat diakses POV.
+- [ ] Setelah Draft baru selesai, baca ulang seluruh rangkaian Draft dari Bab 1 sampai bab terbaru dan lakukan audit lintas bab; jangan hanya mengoreksi bab terbaru.
+- [ ] Jika perubahan satu bab memengaruhi bab lain, telusuri dan perbaiki semua bagian terdampak serta catat alasannya di Kesinambungan.
+- [ ] Pastikan tidak ada kontradiksi yang diketahui, celah sebab-akibat yang tidak disengaja, atau fakta tanpa sumber. Jika belum dapat dipastikan, catat sebagai ketidakpastian dan jangan mengarang penyelesaiannya.
+- [ ] Perbarui Kesinambungan, CharacterBible bila relevan, dan Progres setelah audit; verifikasi ulang semua berkas remote.
+- [ ] Nyatakan status draf/canon dengan benar. Lulus pemeriksaan internal tidak sama dengan ACC.
