@@ -29,3 +29,9 @@ Belum ada bab baru yang diajukan atau disetujui.
 - **Status:** draf untuk ditinjau; belum ACC dan belum menjadi canon.
 - **Titik cerita:** Lin Tian berusia tujuh tahun pada malam keluarganya dimusnahkan. Kedua orang tua kandungnya meninggal. Lin Tian dan lima anak lain selamat dari serangan, lalu ditemukan Wen Shou dari Sekte Pedang Awan Biru.
 - **Catatan:** rincian sementara Bab 1 hanya berlaku sebagai draf sampai disetujui. Jangan gunakan sebagai canon atau melanjutkan Bab 2 sebelum ACC.
+
+## Koreksi gaya — ketegasan adegan kekerasan
+
+- Penulis menetapkan bahwa adegan kekerasan tidak boleh diperhalus atau disamarkan. Akibat fisik harus disebut secara tepat dan eksplisit (misalnya leher terputus, tubuh tertembus, anggota tubuh terputus, atau tokoh tewas), bukan diganti frasa kabur seperti “berhenti melawan”.
+- Aturan permanen telah ditambahkan ke `Novel/Pedoman.md` dan checklist wajib telah ditambahkan ke `Novel/PraKirim.md`.
+- Bab 1 masih berstatus draf. Audit dan revisi seluruh adegan pertarungan Bab 1 dengan standar baru ini masih perlu dilakukan sebelum draf diajukan kembali.
