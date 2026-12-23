@@ -93,3 +93,5 @@ Atas permintaan penulis, temuan audit Bab 1–3 diperbaiki langsung pada naskah 
 - **Novel/Kesinambungan.md dan Novel/README.md:** status tiga draf reboot diselaraskan; tidak ada bab ACC dan tidak ada fakta draf yang boleh diperlakukan sebagai canon.
 
 Audit ulang panjang dilakukan setelah revisi: ketiga draf masih di atas 5.000 kata. Jumlah kata dihitung dengan pemisahan spasi pada isi berkas, sehingga angka ini merupakan hitungan teknis dan bukan penilaian mutu. Pemeriksaan final terhadap seluruh percakapan dan setiap kalimat tetap perlu dilakukan sebelum penyerahan ACC; temuan yang sudah diketahui dari audit sebelumnya telah diperbaiki.
+
+- **23 Desember 2026 — Koreksi kesinambungan Draft/003:** memperbaiki dialog pemeriksaan Wen Shou agar Tian menyebut Luo Jian sebagai orang yang baru saja melihat keping setelah Tian memperlihatkannya seusai serangan. Memperjelas bahwa A-Shun dan Lin Mei pernah melihatnya sebelum tiba di puncak. Menambahkan aturan pelacakan pengetahuan benda/petunjuk ke Pedoman, PraKirim, dan Kesinambungan. Status bab tetap draf, belum ACC.
