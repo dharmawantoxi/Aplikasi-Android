@@ -412,3 +412,13 @@ Aturan ini berlaku sampai tingkat kalimat, bukan hanya tingkat adegan. Adegan ya
 - Jangan menjadikan dialog sebagai alat memperkenalkan informasi kepada pembaca jika tokoh yang berbicara tidak punya alasan alami untuk mengatakannya. Sampaikan informasi yang memang sudah diketahui melalui narasi singkat, tindakan, atau konteks.
 - Sebelum adegan ditulis, buat pemeriksaan singkat: apa yang diketahui tokoh A, bagaimana ia mengetahuinya, apa yang belum ia ketahui, dan apakah pertanyaan/reaksinya konsisten dengan pengalaman tersebut. Terapkan kepada semua tokoh, bukan hanya Lin Tian atau Wen Shou.
 - Jika draf lama memuat pertanyaan atau penjelasan yang bertentangan dengan pengetahuan tokoh, perbaiki pada tingkat adegan dan periksa dialog lain di bab yang sama. Jangan hanya mengganti satu kalimat bila sebab masalahnya ada pada konstruksi adegan.
+
+
+## Sapaan dan penyebutan atasan oleh bawahan
+
+- Bentuk penyebutan seseorang harus mengikuti hubungan, kedudukan, situasi, dan lawan bicara. Jangan memakai nama pribadi atasan begitu saja ketika tokoh bawahan sedang berbicara tentang atasannya, terutama di hadapan orang lain.
+- Murid yang membicarakan gurunya dalam percakapan pribadi atau dengan orang yang sudah memahami hubungan perguruan sebaiknya memakai “Guru” atau sapaan hormat yang telah terbentuk. Dalam urusan resmi, di hadapan orang luar, atau saat menegaskan kewenangan jabatan, gunakan gelar yang sesuai seperti “Pemimpin Puncak”.
+- Bedakan cara tokoh menyapa seseorang secara langsung dengan cara ia menyebut orang tersebut kepada pihak ketiga. Jangan menyamakan nama naratif dengan sapaan dalam dialog.
+- Tetapkan pola sapaan tiap tokoh penting di CharacterBible: kepada siapa ia berbicara, hubungan mereka, tingkat formalitas, dan bentuk penyebutan yang digunakan. Pertahankan pola itu di seluruh bab kecuali ada perubahan hubungan atau situasi yang jelas.
+- Saat mengaudit dialog, telusuri bukan hanya satu kalimat yang dikoreksi, tetapi seluruh dialog tokoh tersebut di bab terkait dan bab sebelumnya. Cari penyebutan nama atasan, guru, tetua, pemimpin, dan anggota keluarga; pastikan setiap bentuk panggilan sesuai konteks.
+- Jangan mengganti semua nama dengan gelar secara mekanis. Nama pribadi tetap wajar untuk narasi, pikiran tokoh yang memang akrab, atau dialog antarorang setara bila konteks hubungan membenarkannya.
