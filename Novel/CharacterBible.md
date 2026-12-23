@@ -113,7 +113,7 @@
 - **Lelaki berjubah kelabu bergagang pedang putih:** Menemukan Tian dan A-Shun di saluran air; menyatakan diperintahkan membawa Tian hidup-hidup. Identitas dan hubungannya dengan pemimpin bertopeng perak belum diketahui.
 - **Tiga penyerang di jembatan:** Satu pemanah dan dua pengguna pedang. Wen Shou melumpuhkan mereka; nasib dan identitas mereka belum dipastikan lebih jauh.
 - **Rombongan pembawa surat di Bab 3:** Seorang pemimpin rombongan dan beberapa pengikut mengaku membawa perintah Balai Dalam untuk membawa Tian serta memeriksa barang miliknya. Keabsahan surat dan keterlibatan mereka dalam penyusupan belum dipastikan.
-- **Penyusup rumah sisi timur:** Lelaki bertopeng yang masuk melalui jendela dan mencoba mengambil Tian/keping. Namanya belum diketahui; jangan menyebutnya Qiu San atau menyamakannya dengan tokoh lama.
+- **Penyusup rumah sisi timur:** Lelaki bertopeng yang masuk melalui jendela dan mencoba mengambil Tian/keping. Namanya belum diketahui; jangan memberinya identitas dari versi cerita lama.
 - **Penjaga dan murid tanpa nama:** Tokoh fungsional dalam adegan. Jangan memberi nama, identitas, atau riwayat baru kecuali mereka benar-benar menjadi tokoh berulang.
 
 ## Standar penambahan profil
