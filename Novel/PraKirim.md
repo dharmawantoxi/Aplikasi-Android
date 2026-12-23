@@ -125,3 +125,10 @@ Baca ulang utuh tanpa mengandalkan catatan. Di mana pembaca kehilangan arah, per
 - [ ] Catat perubahan aturan penting di Progres.md.
 - [ ] Terapkan aturan baru ke seluruh naskah terkait, bukan hanya kalimat yang ditunjuk; periksa bagian lain yang memiliki pola masalah sama.
 - [ ] Verifikasi dokumen repo setelah pembaruan. Jangan mengklaim aturan sudah tercatat sebelum memastikan isi remote.
+
+
+## Audit kewajaran dialog dan atribusi ujaran
+- [ ] Setiap dialog terdengar wajar untuk situasi, tujuan, dan lawan bicara; tidak ada ujaran yang janggal hanya untuk menyampaikan informasi kepada pembaca.
+- [ ] Bedakan dialog lisan, gumaman yang terdengar, bisikan, dan pikiran batin; jangan menarasikan pikiran sebagai ucapan atau sebaliknya.
+- [ ] Hindari frasa seperti “berkata kepada dirinya sendiri” jika atribusi sederhana seperti “bergumam” lebih alami; pastikan tokoh fokus memang dapat mendengar ujaran tersebut.
+- [ ] Periksa kelengkapan tata bahasa, makna, dan pengulangan dalam setiap dialog, terutama kalimat perintah atau informasi penting.
