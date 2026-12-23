@@ -322,3 +322,11 @@ Baca ulang utuh tanpa mengandalkan catatan. Di mana pembaca kehilangan arah, per
 - [ ] Komposisi keseluruhan mendekati 70% aksi/konflik persilatan dan 30% unsur pendukung yang tetap menggerakkan cerita; tidak ada aksi acak demi mengejar persentase.
 - [ ] Jika bab tanpa duel, denyut genre tetap hadir melalui ancaman, latihan, persaingan, demonstrasi teknik, reputasi, atau konsekuensi dunia bela diri.
 - [ ] Baca bab sebagai novel martial arts: jika dapat dibaca seperti novel detektif tanpa kehilangan sebagian besar isinya, struktur bab harus dirombak.
+
+## Audit ketegasan adegan kekerasan — wajib
+- [ ] Tidak ada eufemisme atau ungkapan lunak yang menyamarkan luka, mutilasi, atau kematian yang benar-benar terjadi.
+- [ ] Sebutkan secara tepat bagian tubuh yang terkena dan akibat serangan; jangan mengganti luka fatal dengan “berhenti melawan” atau frasa kabur lain.
+- [ ] Jika anggota tubuh terputus, kepala terpenggal, leher terputus, tubuh tertembus, tulang patah, atau tokoh tewas, nyatakan akibat tersebut secara eksplisit sesuai kejadian.
+- [ ] Bedakan luka ringan, luka berat, luka fatal, dan kematian; jangan membuat pembaca menebak tingkat akibatnya.
+- [ ] Pastikan detail kekerasan relevan dengan koreografi, rasa sakit, kemampuan bertarung, sebab-akibat, dan konsekuensi; hindari gore dekoratif yang tidak menambah pemahaman.
+- [ ] Terapkan pemeriksaan yang sama kepada seluruh tokoh dan seluruh adegan, bukan hanya contoh kalimat yang dikoreksi penulis.
