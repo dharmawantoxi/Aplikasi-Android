@@ -102,6 +102,16 @@ Tidak ada bab yang saat ini berstatus ACC. Detail baru menjadi canon cerita sete
 - **Gaya bicara:** Sopan dan formal kepada Wen Shou; kepada anak-anak lebih sederhana dan sabar. Jangan membuatnya selalu menjadi corong penjelasan.
 - **Fungsi naratif:** Memiliki tugas dan perkembangan sendiri di puncak. Jangan hanya hadir untuk mengantar tabib, makanan, atau menyampaikan kabar.
 
+### Luo Jian
+- **Status:** Tokoh dalam draf reboot; detail di bawah masih sementara sampai bab terkait disetujui.
+- **Usia:** Belum ditetapkan.
+- **Penampilan yang sudah tampak dalam draf:** Pemuda berjubah abu-abu, bertubuh tinggi dan kurus, rambut diikat dengan pita kain, memiliki bekas luka tipis di dagu.
+- **Posisi dan hubungan:** Murid di Puncak Seribu Jalan yang membantu mengurus puncak ketika Wen Shou tidak berada di tempat; menyebut Wen Shou sebagai “Guru” dalam percakapan pribadi. Wen Shou adalah Pemimpin Puncak.
+- **Watak yang tampak:** Bertanggung jawab, berhati-hati dalam menggunakan kewenangan, berpegang pada perintah dan bukti, serta tidak mudah menyerahkan orang yang berada di bawah perlindungan puncak.
+- **Kemampuan:** Belum ditetapkan. Jangan memberinya tingkat kultivasi atau teknik yang belum diperlihatkan.
+- **Gaya bicara dan sapaan:** Ringkas, tegas, dan praktis. Dalam percakapan pribadi, menyebut Wen Shou sebagai “Guru”; ketika berbicara kepada orang luar atau dalam urusan resmi, gunakan “Pemimpin Puncak”. Jangan menyebut nama pribadi Wen Shou begitu saja saat berbicara sebagai bawahan tentang atasannya.
+- **Batas pengetahuan:** Hanya mengetahui hal yang ia saksikan, periksa, atau diberitahukan secara sah. Jangan membuatnya mengetahui isi rapat atau keputusan Balai Dalam tanpa sumber.
+
 ### Tabib Qiu
 - **Usia:** Lelaki tua; angka usia belum ditetapkan.
 - **Penampilan canon:** Rambut memutih di pelipis, jubah abu-abu, tas obat di pinggang.
