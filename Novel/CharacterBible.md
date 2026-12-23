@@ -1,52 +1,61 @@
 # Character Bible — Takhta di Atas Tulang Belulang
 
-**Status: lembar kerja kosong.** Belum ada profil karakter yang ditetapkan berdasarkan naskah baru. Semua profil akan dibangun dari awal berdasarkan Pedoman dan naskah yang berlaku.
+**Status: profil canon pertama ditetapkan berdasarkan Bab 1 yang mendapat ACC pada 24 Desember 2026.**
 
-## Aturan penggunaan
+## Aturan
+Bedakan fakta canon, dugaan tokoh, rahasia penulis, dan hal yang belum ditentukan. Jangan mengisi kekosongan dengan rekaan. Perbarui usia, kondisi, kemampuan, pengetahuan, hubungan, dan inventaris setelah setiap bab ACC.
 
-1. Baca seluruh `Novel/Pedoman.md` sebelum membuat atau mengubah profil.
-2. Buat profil hanya ketika karakter benar-benar ditetapkan atau muncul dalam naskah baru.
-3. Pisahkan fakta yang sudah disetujui, fakta sementara dalam draf aktif, dugaan tokoh, rahasia penulis, dan hal yang belum ditentukan.
-4. Jangan mengisi kekosongan dengan rekaan. Gunakan “belum ditetapkan” bila belum ada dasar.
-5. Setelah bab mendapat ACC, pindahkan hanya fakta yang disetujui ke bagian fakta/canon.
-6. Setiap profil karakter penting sekurang-kurangnya melacak:
-   - Nama, alias, usia/perkiraan usia jika diketahui.
-   - Penampilan dan ciri pembeda.
-   - Asal, keluarga, afiliasi, kedudukan, serta hubungan.
-   - Watak, nilai, batas moral, kelemahan, ketakutan, dan motivasi.
-   - Tujuan langsung dan jangka panjang.
-   - Cara berpikir, suara dialog, pilihan kata, dan kebiasaan.
-   - Kemampuan, ranah, teknik, senjata, gaya bertarung, batas, dan biaya.
-   - Pengetahuan, sumber informasi, rahasia, dugaan, serta hal yang belum diketahui.
-   - Kondisi fisik, luka, inventaris, lokasi, dan perubahan terakhir.
-7. Perubahan karakter harus ditunjukkan melalui pengalaman dan peristiwa dalam cerita, bukan hanya diumumkan dalam profil.
-8. Pastikan profil tidak bertentangan dengan Pedoman, naskah yang sudah ACC, dan catatan kesinambungan.
+## Lin Tian
+- **Status:** Canon; usia 7 tahun pada Bab 1.
+- **Asal/keluarga:** Anak Lin Zhen dan Lin Yue; keduanya meninggal pada Bab 1.
+- **Watak yang tampak:** Berani saat terdesak, protektif terhadap anak-anak lain, berusaha mengambil keputusan praktis ketika keselamatan kelompok terancam.
+- **Tujuan saat ini:** Menunggu kabar orang tua dan ingin belajar pedang agar dapat melindungi orang.
+- **Kemampuan:** Pernah berlatih pedang bersama ayahnya; belum memiliki kemampuan bertarung mapan. Telapak tangan lecet.
+- **Pengetahuan:** Mengetahui keluarganya diserang, rumah terbakar, dan Wen Shou mengenal ayahnya. Tidak mengetahui identitas penyerang, benda yang dicari, atau seluruh keadaan kematian orang tuanya.
+- **Kondisi akhir:** Selamat di pos penjagaan tua bersama lima anak lain.
 
-## Template profil karakter
+## Lin Zhen
+- **Status:** Canon; meninggal pada Bab 1.
+- **Hubungan:** Ayah Lin Tian, suami Lin Yue.
+- **Tindakan:** Melindungi keluarga dan menolak memberi tahu penyerang lokasi benda yang disembunyikannya.
+- **Kemampuan:** Pendekar yang mampu bertahan melawan beberapa penyerang; tingkat dan teknik belum ditetapkan.
+- **Kondisi akhir:** Tenggorokan dibelah oleh pemimpin penyerang; meninggal di halaman kediaman keluarga Lin.
+- **Rahasia:** Mengetahui benda yang dicari dan lokasi persembunyiannya; belum diketahui siapa lagi yang mengetahuinya.
 
-Salin bagian ini hanya ketika karakter baru perlu dicatat.
+## Lin Yue
+- **Status:** Canon; meninggal pada Bab 1.
+- **Hubungan:** Ibu Lin Tian, istri Lin Zhen.
+- **Tindakan/watak:** Melindungi anak-anak, mengambil keputusan cepat, dan bertarung untuk membuka jalan pelarian.
+- **Kemampuan:** Terampil menggunakan pisau dan pedang yang direbut dari lawan; tingkat/aliran bela diri belum ditetapkan.
+- **Kondisi akhir:** Luka panah bahu kiri, luka tembus sisi tubuh/perut, luka berat bahu/lengan kiri, dan tebasan leher yang memutus pembuluh besar. Meninggal di jalur batu.
 
-### [Nama karakter]
-- **Status:** belum ditetapkan / sementara dalam draf / canon setelah ACC.
-- **Usia:**
-- **Penampilan:**
-- **Asal dan afiliasi:**
-- **Kedudukan/peran:**
-- **Hubungan:**
-- **Watak dan nilai:**
-- **Tujuan dan motivasi:**
-- **Kelemahan/ketakutan:**
-- **Cara berpikir dan mengambil keputusan:**
-- **Gaya bicara:**
-- **Kemampuan dan pengalaman:**
-- **Ranah/teknik/senjata:**
-- **Batas dan biaya kemampuan:**
-- **Pengetahuan dan sumber informasi:**
-- **Rahasia/dugaan/hal yang belum diketahui:**
-- **Kondisi fisik dan luka:**
-- **Benda/inventaris:**
-- **Perkembangan terakhir:**
-- **Rujukan adegan/bab:**
+## A-Lan
+- **Status:** Canon; meninggal pada Bab 1.
+- **Peran:** Perempuan tua yang membantu keluarga Lin; hubungan kerja/keluarga belum dijelaskan lebih jauh.
+- **Tindakan:** Mengganggu pengejar dan melindungi anak-anak.
+- **Kondisi akhir:** Perut tertusuk pisau; meninggal akibat luka dan kehilangan darah.
 
-## Catatan
-Belum ada karakter dari naskah baru yang dicatat. Jangan mengisi template dengan detail yang belum ditetapkan.
+## Wen Shou
+- **Status:** Canon; usia belum ditetapkan (tampak sekitar tiga puluh tahun).
+- **Penampilan:** Jubah biru tua, rambut diikat sederhana, wajah tirus, mata tenang, bekas luka kecil dekat alis kanan, pedang panjang.
+- **Afiliasi/kedudukan:** Pendekar Sekte Pedang Awan Biru; pemimpin Puncak Seribu Jalan menurut Pedoman.
+- **Hubungan:** Mengenal Lin Zhen. Hubungan guru-murid dengan Lin Tian belum terbentuk secara formal pada akhir Bab 1.
+- **Watak:** Tenang, tidak memaksa kepercayaan, jujur tentang hal yang belum diketahuinya, mengutamakan keselamatan anak-anak.
+- **Kemampuan:** Jauh lebih unggul daripada dua pengejar; menggunakan pedang dengan gerakan cepat dan terukur. Teknik “Garis Biru Memutus Arus” disebut dalam naskah; batas dan sistem teknik belum ditetapkan.
+- **Kondisi:** Luka panjang di lengan kiri sebelum bertemu Lin Tian; asal dan tingkat keparahannya belum diketahui.
+- **Tujuan langsung:** Mencari kabar orang tua Lin Tian dan mengirim orang jika ia tidak dapat kembali.
+
+## Lin Bo
+- **Status:** Canon sebagai salah satu anak yang selamat.
+- **Usia/relasi:** Belum ditetapkan.
+- **Kondisi Bab 1:** Pergelangan kaki cedera karena terjatuh; tidak patah dan telah dibalut.
+- **Kepribadian:** Belum cukup bukti.
+
+## Empat anak lain yang selamat
+- Identitas, usia, hubungan, watak, dan kondisi rinci belum ditetapkan.
+
+## Belum ditetapkan
+- Identitas/pemimpin kelompok penyerang.
+- Hubungan rinci Wen Shou dengan Lin Zhen.
+- Usia dan profil lengkap anak-anak selain Lin Tian.
+- Tingkat kultivasi, peringkat kekuatan, dan asal luka Wen Shou.
