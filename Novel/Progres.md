@@ -109,3 +109,6 @@ Atas instruksi pengguna, temuan audit diperiksa kembali terhadap teks terbaru se
 - **Pedoman.md dan PraKirim.md:** ditambah pemeriksaan rantai sumber informasi, status barang bukti, perbedaan pengetahuan dan koordinasi, mekanisme keamanan, status lawan setelah pertarungan, kesinambungan cedera, serta pengulangan adegan.
 - **Kesinambungan.md:** dicatat fakta sementara hasil revisi, konsekuensi yang masih harus dipantau, dan koreksi atas temuan audit sebelumnya yang keliru: teks Bab 1 tidak menyatakan Pei Rong sendiri mengucapkan “serahkan anak itu”; ucapan tersebut berasal dari lelaki bertopeng perak. Tidak ada dasar untuk mengubahnya menjadi kontradiksi langsung Pei Rong.
 - Semua bab tetap draf reboot, belum ACC dan bukan canon. Tidak ada bab yang dipindahkan ke `Novel/` atau diterjemahkan.
+
+
+**Hitungan teknis setelah revisi 24 Desember 2026** (pemisahan spasi pada seluruh isi berkas, termasuk judul): Draft/001.md 6.158 kata; Draft/002.md 6.554 kata; Draft/003.md 5.568 kata. Ketiganya masih melampaui batas minimal 5.001 kata dan tetap berstatus draf, belum ACC.
