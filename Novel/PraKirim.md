@@ -173,3 +173,5 @@ Baca ulang utuh tanpa mengandalkan catatan. Di mana pembaca kehilangan arah, per
 - [ ] Apakah ada pengulangan kata, informasi, atau deskripsi yang tidak diperlukan?
 - [ ] Apakah sebutan hubungan dan gelar sudah benar-benar terbentuk dalam cerita?
 - [ ] Setelah perbaikan bahasa, apakah seluruh bab dibaca ulang untuk memastikan alur, POV, dan kesinambungan tidak rusak?
+
+- [ ] Sasaran setiap dialog dan perintah jelas: siapa yang diajak bicara, siapa yang harus bertindak, dan apakah ucapan ditujukan kepada satu tokoh atau seluruh kelompok.
