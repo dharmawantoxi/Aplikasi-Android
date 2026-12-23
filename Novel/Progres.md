@@ -97,3 +97,15 @@ Audit ulang panjang dilakukan setelah revisi: ketiga draf masih di atas 5.000 ka
 - **23 Desember 2026 — Koreksi kesinambungan Draft/003:** memperbaiki dialog pemeriksaan Wen Shou agar Tian menyebut Luo Jian sebagai orang yang baru saja melihat keping setelah Tian memperlihatkannya seusai serangan. Memperjelas bahwa A-Shun dan Lin Mei pernah melihatnya sebelum tiba di puncak. Menambahkan aturan pelacakan pengetahuan benda/petunjuk ke Pedoman, PraKirim, dan Kesinambungan. Status bab tetap draf, belum ACC.
 
 - **23 Desember 2026 — Standar kesinambungan menyeluruh diperluas:** pengguna menegaskan bahwa semua jenis kontradiksi harus dicegah, bukan hanya kontradiksi tentang benda/petunjuk. Pedoman dan PraKirim kini mewajibkan audit lintas kategori: identitas/karakter, pengetahuan tiap tokoh, kronologi/usia, lokasi/geografi, kondisi fisik, kemampuan/kekuatan, benda/bukti, hubungan/status/kewenangan, aturan dunia, sebab-akibat/logika, POV/adegan, dan terjemahan. Kesinambungan diperluas menjadi catatan fakta lintas bab dengan status canon/draf/dugaan/rahasia. CharacterBible diperbarui untuk menjadi acuan karakter yang dapat dilacak. Aturan ini berlaku untuk semua bab dan revisi berikutnya. Tidak ada klaim bahwa seluruh draf 1–3 telah diaudit ulang melalui perubahan dokumentasi ini.
+
+
+## Audit dan perbaikan lanjutan Draft Bab 1–3 — 24 Desember 2026
+
+Atas instruksi pengguna, temuan audit diperiksa kembali terhadap teks terbaru sebelum perubahan dilakukan. Temuan yang tidak didukung naskah tidak dipaksakan menjadi revisi.
+
+- **Draft/001.md:** status tiga penyerang di jembatan diperjelas. Setelah dilumpuhkan Wen Shou, senjata mereka disingkirkan dan tangan mereka diikat pada pagar jembatan menggunakan ikat pinggang sendiri.
+- **Draft/002.md:** pengulangan tentang A-Shun yang menolak naik kuda dihapus. Dua kalimat Luo Jian yang mengulang informasi kait dan kondisi rumah digabung.
+- **Draft/003.md:** kertas yang ditemukan pada penyusup kini dibuka secara eksplisit setelah ia dilucuti dan ditahan; gambar keping dijelaskan. Dialog Luo Jian kini mengakui bahwa pemimpin rombongan telah menyebut bentuk keping sebelum penyusupan, lalu membedakan fakta tersebut dari dugaan koordinasi. Mekanisme pembobolan kait jendela dijelaskan melalui alat tipis yang mencongkel kayu tua. Pengeluaran keping dan pemeriksaan segel yang berulang dipadatkan. Jawaban Tian kepada Wen Shou kini mengakui nyeri lutut yang masih berlangsung.
+- **Pedoman.md dan PraKirim.md:** ditambah pemeriksaan rantai sumber informasi, status barang bukti, perbedaan pengetahuan dan koordinasi, mekanisme keamanan, status lawan setelah pertarungan, kesinambungan cedera, serta pengulangan adegan.
+- **Kesinambungan.md:** dicatat fakta sementara hasil revisi, konsekuensi yang masih harus dipantau, dan koreksi atas temuan audit sebelumnya yang keliru: teks Bab 1 tidak menyatakan Pei Rong sendiri mengucapkan “serahkan anak itu”; ucapan tersebut berasal dari lelaki bertopeng perak. Tidak ada dasar untuk mengubahnya menjadi kontradiksi langsung Pei Rong.
+- Semua bab tetap draf reboot, belum ACC dan bukan canon. Tidak ada bab yang dipindahkan ke `Novel/` atau diterjemahkan.
