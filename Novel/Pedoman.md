@@ -88,44 +88,11 @@ Bedakan informasi pembaca, narator, dan masing-masing tokoh. Sebelum memakai fak
 
 Tokoh tidak harus bercerita atau menjelaskan diri. Pertimbangkan kepentingan, kepercayaan dan risiko sebelum membuatnya bicara. Biarkan tindakan, reaksi atau peristiwa berikutnya mengungkap hubungan dan rencana bila lebih alami. Jangan mengganti penjelasan berlebihan dengan dialog yang sengaja samar. Jangan menulis pertanyaan yang jawabannya sudah jelas dari situasi, yang tidak mungkin dijawab secara wajar oleh lawan, atau yang hanya menjadi alasan bagi narasi untuk menulis bahwa tokoh tidak menjawab. Jangan pula menambahkan balasan pendek yang tidak mengubah tindakan, informasi, hubungan, emosi, atau risiko. Dalam adegan berbahaya, biarkan posisi, sasaran, gerak dan keputusan memperlihatkan maksud para tokoh; gunakan dialog hanya bila benar-benar mengubah keadaan. Contoh: Su mengenal Wen tetapi belum tahu riwayatnya dengan Zhao; Wen tidak perlu menceritakan masa lalu mereka hanya karena pembaca sudah mengetahuinya.
 
-## Kesinambungan alur — keputusan editorial Bab 3
+## Catatan editorial versi cerita lama — tidak berlaku otomatis
 
-Tuntaskan konflik yang sedang berlangsung beserta akibatnya sebelum beralih ke plot baru. Satu konflik boleh melintasi beberapa bab. Jangan memotong momen penting demi kejutan, tokoh atau misteri baru. Misteri jangka panjang boleh menunggu. Perpindahan adegan harus mengikuti sebab dan akibat.
+Bagian-bagian keputusan editorial khusus Bab 3 dan Bab 4 serta catatan internal karakter yang pernah mengikuti bagian ini berasal dari versi cerita sebelum reboot. Peristiwa, hubungan, tokoh, petunjuk, lokasi, dan keputusan khusus versi tersebut telah dibatalkan bersama bab lama. Jangan memperlakukannya sebagai canon, jangan memasukkannya kembali ke reboot, dan jangan menggunakannya untuk mengarahkan bab baru kecuali penulis menetapkan ulang secara eksplisit dalam naskah reboot yang disetujui.
 
-Cek naskah sebelumnya sebelum menambahkan informasi. Tanda naga terkait garis keluarga Lin, bukan milik Zhao Wuhen. Keberadaannya terdeteksi sejak dalam kandungan setelah jeda tujuh ratus tahun; tandanya terlihat di telapak kiri Tian setelah cincin menghilang di makam. Tidak ada surat Zhentian. Pastikan apa yang Wen saksikan atau periksa dari versi aktif; jangan mengulang penemuan pertama. Jangan menjadikan Tian syarat mutlak membuka makam yang sudah dimasuki sebelum kelahirannya. Bedakan dari tanda hitam para utusan.
-
-## Pertemuan dan hubungan tokoh — keputusan editorial Bab 4
-
-Bedakan pernah mendengar nama, mengetahui reputasi, mengenali wajah, pernah bertemu, berteman, dan memiliki hubungan pribadi. Tokoh terkenal pun bisa menjadi orang asing. Periksa kapan, di mana, dan lewat siapa hubungan lama terbentuk. Jangan menambahkan kenalan lama demi kejutan atau untuk memudahkan penyelesaian konflik. Beri tokoh lain kehidupan dan kepentingan yang tidak bergantung pada Lin Tian atau Wen Shou. Biarkan hubungan baru berkembang melalui pengalaman bersama.
-
-Han Tong dan Wen Shou belum pernah bertemu sebelum kedatangan di kediaman keluarga Chen. Han Tong bukan mantan pasien Wen dan tidak berutang budi kepadanya. Ia tidak otomatis mengenali wajah Wen atau mengetahui arti penting kitab hitam.
-
-## Watak dan suara tokoh — keputusan editorial Bab 4
-
-Bedakan pilihan, kelemahan, kepentingan dan cara bicara tokoh menurut kedudukan, pendidikan dan pengalaman mereka. Tunjukkan watak lewat perbuatan dan akibatnya bagi korban. Jangan membuat semua orang lembut, gemar menasihati atau otomatis menyukai Tian dan Wen. Sisi baik dan buruk bisa berdampingan. Perubahan watak perlu sebab yang kuat. Antagonis boleh cerdas dan kejam tanpa trauma, keterpaksaan, penyesalan atau penebusan. Jangan membodohkan lawan agar protagonis tampak pintar.
-
-- Wen sabar pada murid, tegas menghadapi ancaman. Zhao dingin dan pragmatis; rasa bersalah terhadap keluarga Lin tidak berarti ia menyesali semua kejahatannya. Su bisa mengorbankan orang asing demi Ling meski merasa bersalah.
-- Han Tong angkuh, menikmati kuasa atas sandera dan memanfaatkan kelemahan Su. Ia patuh karena takut dan diuntungkan, bukan karena keluarganya disandera. Tak perlu berteriak, menghormati jabatan Wen atau menghibur anak yang ketakutan.
-- Tian baru tujuh tahun. Bangun kewaspadaan, ingatan atas perlakuan buruk dan dendam lewat pengalaman nyata, bukan pemikiran orang dewasa yang muncul mendadak.
-
-## Kejelasan akibat kekerasan — keputusan penulis Bab 4
-
-Jangan menyamarkan luka, darah, tulang patah, kehilangan anggota tubuh, atau kematian. Nyatakan dengan jelas apa yang terjadi pada korban dan pertahankan akibatnya dalam adegan berikutnya. Jika tokoh tewas, jangan hanya menulis bahwa ia jatuh atau terdiam. Jangan menambahkan cedera yang tidak terjadi. Hindari dialog yang semata-mata membenarkan keputusan tokoh secara moral.
-
-## Catatan internal watak — penyuntingan ulang Bab 1, jangan tampilkan kepada pembaca
-
-Penulis membaca sebagai editor sekaligus pembaca. Jangan mendahului cerita dengan daftar tokoh, bocoran motif, atau ulasan watak. Sebelum tokoh baru bertindak, tetapkan secara internal keinginan, batas, kelemahan, cara bicara dan responsnya saat terdesak. Perbarui bila pengalaman mengubahnya; catat pemicu dan akibat, bukan perubahan demi alur. Bedakan dugaan, pengakuan dan perbuatan yang disaksikan. Naskah revisi tetap draf sampai ACC. Narasi lebih dominan; hindari sentimentalitas, pidato dan dialog tanya jawab rutin.
-
-- Tian kecil ingin ikut menentukan nasib orang dekat, cepat meniru, mudah percaya tawaran konkret saat panik. Ingat perlakuan orang lebih kuat daripada penjelasan mereka. Dendam bisa berdampingan dengan takut dan rindu rumah. Belajar menahan reaksi lewat kegagalan, bukan langsung licik.
-- Yue praktis, berani mengambil risiko pada tubuh sendiri, cenderung menyembunyikan kenyataan dari anak sampai terlambat. Saat terdesak memberi instruksi pendek; tidak berhenti demi perpisahan.
-- Zhentian berani melawan adat demi anak, tetapi terbiasa mempercayakan tugas pada kerabat berkedudukan. Bertanggung jawab atas keputusan buruk; berikan perintah jelas, jangan jadikan mahatahu.
-- Cangshan teliti, keras, percaya penilaian sendiri, lambat mencurigai keluarga tanpa bukti tetapi kejam setelah yakin. Meminta fakta yang bisa dipakai; tidak gemar menggurui.
-- Fu setia dan keras kepala, mengutamakan tugas daripada keselamatan diri. Akrab dalam keseharian, hemat kata saat bahaya.
-- Changfeng merasa berhak memiliki yang ia kelola. Mengandalkan jabatan dan bawahan, cepat mengorbankan kaki tangan saat terancam. Jangan anggap keterangannya otomatis benar.
-- Zhao mengutamakan kebebasan dan keselamatannya sendiri. Memakai kedekatan lama untuk membaca kelemahan orang, menawar saat unggul, memberi kebenaran separuh saat terdesak. Meremehkan ingatan dan perlawanan anak. Pertemuan lama tidak memulihkan kesetiaan; bantuan perlu keuntungan konkret. Jangan anggap penyesalan pasti ada. Tian tidak mendadak akrab dengannya.
-- Wen telaten, mandiri, terlalu terbiasa menanggung keputusan sendiri. Memeriksa bukti sebelum bertindak; bisa menyayangi sahabat lama tanpa mempercayainya. Perhatian tampak lewat kebiasaan, bukan petuah.
-- Su Qingxue disiplin, cepat memilih kepentingan orang dekat di atas orang asing. Menutup informasi bila membuka kelemahan, memberi perintah langsung. Ling berhak memiliki sikap sendiri.
-- Han Tong memakai wewenang untuk keuntungan dan kesenangan pribadi, suka mempermalukan yang lemah di depan saksi, berhitung bila terancam kehilangan kedudukan.
+Aturan umum yang juga tercantum di bagian lain Pedoman tetap berlaku jika selaras dengan reboot. Untuk fakta cerita, utamakan draf reboot terbaru sebagai bahan sementara dan bab reboot yang sudah ACC sebagai canon. Konflik danau yang disebut dalam catatan lama bukan bagian dari alur aktif dan tidak boleh dijadikan prasyarat penulisan bab berikutnya.
 
 ## Pemeriksaan wajib setiap bab dan revisi
 
