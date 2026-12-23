@@ -28,3 +28,6 @@ Hanya bab yang secara eksplisit disetujui pengguna yang boleh dihitung sebagai b
 
 
 - **Aturan baru ditambahkan ke Pedoman.md dan PraKirim.md:** konsistensi sudut pandang orang ketiga terbatas wajib dijaga dalam satu adegan. POV hanya boleh berganti pada pergantian adegan yang jelas. Sebutan hubungan seperti “ibunya” harus sesuai dengan tokoh fokus; narasi tidak boleh mendadak memakai sudut pandang tokoh lain, bahkan untuk satu kalimat. Aturan berlaku untuk semua bab, revisi, dan terjemahan.
+
+
+- **Prinsip kerja baru ditambahkan:** setiap koreksi atau perbaikan yang disepakati penulis wajib dievaluasi dan, bila bersifat umum, diubah menjadi aturan tertulis dalam Pedoman.md; aturan pemeriksaan ditambahkan ke PraKirim.md; perubahan penting dicatat di Progres.md. Aturan baru harus diterapkan pada seluruh bab, revisi, dan terjemahan berikutnya, serta diverifikasi di repo. Penulis tidak perlu meminta hal ini berulang kali.
