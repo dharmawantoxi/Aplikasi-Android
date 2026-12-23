@@ -27,12 +27,17 @@ Simpan bab baru sebagai Markdown bernomor tiga digit minimum.
 
 **Wajib:** [Prosedur prapenyerahan](PraKirim.md). Jalankan otomatis, termasuk audit ulang setelah perbaikan.
 
-## Urutan acuan
+## Urutan acuan dan status reboot
 
-1. [Pedoman](Pedoman.md) — keputusan penulis. Ubah hanya atas arahan penulis.
-2. [Bab 1 — Malam Terakhir Keluarga Lin](001.md), [Bab 2 — Suara dari Seberang Danau](002.md), [Bab 3 — Di Antara Kedua Alis](003.md) dan [Bab 4 — Pertukaran di Ujung Panah](004.md) — ACC. Baca [catatan kesinambungan](Kesinambungan.md).
-3. [Progres](Progres.md) — posisi terakhir, tokoh, waktu, benda dan pertanyaan terbuka. Periksa terhadap naskah.
-4. [Rancangan](Rancangan.md) — bank ide dan kerangka 30 volume, **spoiler**, belum mengikat.
+1. [Pedoman](Pedoman.md) — keputusan penulis dan aturan penulisan yang berlaku.
+2. [PraKirim](PraKirim.md) — prosedur wajib untuk setiap bab dan revisi.
+3. [Progres](Progres.md) — status draf, ACC, pekerjaan aktif, dan catatan perubahan.
+4. [Kesinambungan](Kesinambungan.md) — hanya memuat canon yang sudah disetujui.
+5. [Draft/001.md](../Draft/001.md) dan [Draft/002.md](../Draft/002.md) — draf reboot, belum ACC, bukan canon. Gunakan sebagai sambungan sementara hanya jika penulis meminta kelanjutan berurutan.
+6. [Character Bible](CharacterBible.md) — fondasi konsep karakter; fakta yang bergantung pada kejadian bab harus menunggu ACC.
+7. [Rancangan](Rancangan.md) — bank ide dan spoiler jangka panjang, bukan daftar kejadian wajib.
+
+**Status saat pembaruan:** belum ada bab reboot yang berstatus ACC. Bab lama 1–6 telah dibatalkan. Judul bab lama, termasuk alur danau, tidak menjadi acuan untuk reboot.
 
 Setelah ACC keseluruhan bab, periksa jumlah kata sesuai PraKirim.md, waktu tempuh, umur, luka, uang, barang, kemampuan dan siapa mengetahui apa. Catat ringkasan baru, perubahan hubungan, petunjuk yang terbayar dan janji yang belum ditunaikan. Pertahankan riwayat bab lama. Simpan naskah dan catatan dalam satu commit. Dorong ke remote agar sesi baru bisa mengambilnya; gunakan branch yang memuat pembaruan sampai bergabung ke main.
 
