@@ -401,3 +401,14 @@ Aturan ini berlaku sampai tingkat kalimat, bukan hanya tingkat adegan. Adegan ya
 7. Periksa narasi, dialog, monolog batin, deskripsi, dan terjemahan. Baca setiap kalimat seolah-olah diucapkan atau dipikirkan manusia sungguhan. Jika terdengar aneh, sulit diucapkan, atau membuat pembaca harus menafsirkan ulang maksudnya, tulis ulang.
 8. Periksa kata yang berulang, susunan kalimat yang berbelit, pengulangan informasi, dan ungkapan yang tidak sesuai dengan latar dunia persilatan.
 9. Jangan menyebut hubungan atau gelar yang belum terbentuk. Tokoh yang baru bertemu tidak otomatis disebut guru, murid, sahabat, atau keluarga.
+
+
+## Kesinambungan pengetahuan, keakraban, dan pengenalan tempat
+
+- Sebelum menulis dialog atau tindakan yang menunjukkan pengenalan, ketidaktahuan, atau keterkejutan, periksa hubungan tokoh dengan tempat, organisasi, orang, jabatan, aturan, dan peristiwa yang dibahas.
+- Jangan membuat anggota organisasi bertanya apakah mereka sudah tiba di tempat atau wilayah organisasinya sendiri, atau meminta penjelasan tentang hal yang sewajarnya telah mereka ketahui. Hal yang sama berlaku untuk anggota keluarga, kelompok, pasukan, perguruan, dan lingkungan yang sudah lama mereka kenal.
+- Jangan menganggap semua anggota organisasi otomatis saling mengenal secara pribadi. Bedakan pengetahuan umum tentang lokasi/struktur dengan pengenalan pribadi terhadap penjaga, pejabat, atau murid tertentu. Jika identitas seseorang belum diketahui, gunakan sapaan atau pertanyaan yang wajar tanpa menyangkal pengetahuan umum yang sudah dimiliki.
+- Untuk pendatang dari bagian lain organisasi, pastikan alasan kedatangan, kewenangan, dan tingkat keakraban mereka masuk akal. Mereka boleh meminta bertemu penanggung jawab atau memastikan identitas petugas, tetapi jangan menanyakan hal yang sudah jelas dari gerbang, lambang, papan nama, atau konteks perjalanan.
+- Jangan menjadikan dialog sebagai alat memperkenalkan informasi kepada pembaca jika tokoh yang berbicara tidak punya alasan alami untuk mengatakannya. Sampaikan informasi yang memang sudah diketahui melalui narasi singkat, tindakan, atau konteks.
+- Sebelum adegan ditulis, buat pemeriksaan singkat: apa yang diketahui tokoh A, bagaimana ia mengetahuinya, apa yang belum ia ketahui, dan apakah pertanyaan/reaksinya konsisten dengan pengalaman tersebut. Terapkan kepada semua tokoh, bukan hanya Lin Tian atau Wen Shou.
+- Jika draf lama memuat pertanyaan atau penjelasan yang bertentangan dengan pengetahuan tokoh, perbaiki pada tingkat adegan dan periksa dialog lain di bab yang sama. Jangan hanya mengganti satu kalimat bila sebab masalahnya ada pada konstruksi adegan.
