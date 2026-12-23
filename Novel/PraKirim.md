@@ -196,3 +196,12 @@ Baca ulang utuh tanpa mengandalkan catatan. Di mana pembaca kehilangan arah, per
 - [ ] Setelah perbaikan bahasa, apakah seluruh bab dibaca ulang untuk memastikan alur, POV, dan kesinambungan tidak rusak?
 
 - [ ] Sasaran setiap dialog dan perintah jelas: siapa yang diajak bicara, siapa yang harus bertindak, dan apakah ucapan ditujukan kepada satu tokoh atau seluruh kelompok.
+
+
+## Audit kesinambungan pengetahuan dan keakraban tokoh
+- [ ] Untuk setiap adegan, periksa hubungan tiap tokoh dengan lokasi, organisasi, jabatan, orang, aturan, dan peristiwa yang disebut.
+- [ ] Pastikan pertanyaan tidak meminta informasi yang sudah sewajarnya diketahui penanya dari pengalaman atau kedudukannya.
+- [ ] Bedakan pengetahuan umum tentang tempat/organisasi dari pengenalan pribadi terhadap orang yang bertugas di sana.
+- [ ] Pastikan pendatang dari bagian lain organisasi punya alasan wajar untuk bertanya, memperkenalkan diri, atau meminta bertemu penanggung jawab.
+- [ ] Hapus dialog yang hanya mengulang informasi yang sudah jelas dari lokasi, lambang, papan nama, atau konteks.
+- [ ] Audit seluruh adegan dan bab untuk pola serupa setelah menemukan satu kesalahan; jangan berhenti pada kalimat yang ditunjuk.
