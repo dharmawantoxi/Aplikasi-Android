@@ -76,3 +76,5 @@ Hanya bab yang secara eksplisit disetujui pengguna yang boleh dihitung sebagai b
 
 
 - **Audit lanjutan sapaan dalam Draft/003.md:** seluruh dialog yang menyebut Wen Shou diperiksa berdasarkan siapa penutur dan lawan bicaranya. Luo Jian kini memakai “Guru” dalam percakapan pribadi dan “Pemimpin Puncak” saat berbicara kepada utusan atau mengirim pesan resmi. Tian memakai “Pemimpin Puncak” ketika membicarakannya kepada Luo Jian, karena hubungan guru-murid mereka belum resmi terbentuk. Penyebutan nama Wen Shou dalam narasi dan sapaan langsung kepadanya tetap dipertahankan bila sesuai konteks. Versi remote Draft/003.md telah diambil ulang untuk verifikasi.
+
+- **Audit atribusi dialog menyeluruh untuk Draft/001.md–Draft/003.md:** seluruh tiga draf reboot diperiksa dan diperbaiki pada bagian percakapan yang penuturnya berpotensi ambigu, termasuk dialog multi-tokoh, pergantian penutur, suara dari luar adegan, dan perintah saat pertarungan. Aturan atribusi dialog kini ditetapkan di Pedoman.md dan menjadi checklist wajib di PraKirim.md untuk semua bab, revisi, dan terjemahan. Ketiga bab tetap berstatus draf sementara, belum ACC, dan bukan canon.
