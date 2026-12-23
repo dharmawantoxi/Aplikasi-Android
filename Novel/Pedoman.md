@@ -422,3 +422,10 @@ Aturan ini berlaku sampai tingkat kalimat, bukan hanya tingkat adegan. Adegan ya
 - Tetapkan pola sapaan tiap tokoh penting di CharacterBible: kepada siapa ia berbicara, hubungan mereka, tingkat formalitas, dan bentuk penyebutan yang digunakan. Pertahankan pola itu di seluruh bab kecuali ada perubahan hubungan atau situasi yang jelas.
 - Saat mengaudit dialog, telusuri bukan hanya satu kalimat yang dikoreksi, tetapi seluruh dialog tokoh tersebut di bab terkait dan bab sebelumnya. Cari penyebutan nama atasan, guru, tetua, pemimpin, dan anggota keluarga; pastikan setiap bentuk panggilan sesuai konteks.
 - Jangan mengganti semua nama dengan gelar secara mekanis. Nama pribadi tetap wajar untuk narasi, pikiran tokoh yang memang akrab, atau dialog antarorang setara bila konteks hubungan membenarkannya.
+
+
+## Penalaran bukti dan sapaan pada tahap hubungan — aturan wajib
+
+Jangan mengubah kecurigaan tokoh menjadi fakta melalui dialog. Bedakan dengan jelas apa yang benar-benar diminta atau dilakukan pihak lain, apa yang diamati tokoh, dan apa yang hanya disimpulkan. Permintaan untuk membawa seseorang atau memeriksa barang-barangnya tidak otomatis membuktikan bahwa pihak tersebut mengetahui atau mengincar benda tertentu. Jika tokoh menduga ada sasaran tersembunyi, tunjukkan dasar dugaan itu atau biarkan ia menyatakannya sebagai kemungkinan. Tokoh lain tidak boleh menjawab dugaan seolah-olah telah terbukti.
+
+Sapaan harus mengikuti hubungan yang sudah terbentuk pada titik waktu adegan, bukan hubungan yang baru akan terjadi kelak. Sebelum Tian resmi menjadi murid Wen Shou, jangan otomatis membuat Tian memanggilnya “Guru”; dalam percakapan dengan murid Puncak Seribu Jalan, gunakan jabatan “Pemimpin Puncak” jika konteksnya menuntut penyebutan hormat. Luo Jian, sebagai murid Wen Shou, menyebutnya “Guru” dalam percakapan pribadi dan “Pemimpin Puncak” dalam urusan resmi atau di hadapan pihak luar. Jangan memakai nama pribadi atasan sebagai pengganti sapaan tanpa alasan yang telah dibangun.
