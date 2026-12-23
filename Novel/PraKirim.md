@@ -213,3 +213,14 @@ Baca ulang utuh tanpa mengandalkan catatan. Di mana pembaca kehilangan arah, per
 - [ ] Pastikan bawahan tidak menyebut nama pribadi atasannya tanpa alasan relasional atau situasional yang jelas.
 - [ ] Cocokkan bentuk sapaan dengan CharacterBible dan pertahankan konsistensinya di semua bab.
 - [ ] Setelah satu kesalahan ditemukan, cari semua dialog tokoh yang sama di bab terkait dan bab sebelumnya; jangan hanya memperbaiki kalimat yang ditunjuk.
+
+
+## Audit dugaan, bukti, dan sapaan sesuai tahap hubungan
+
+- [ ] Pisahkan fakta yang benar-benar diucapkan/dilakukan pihak lain dari tafsiran tokoh POV.
+- [ ] Pastikan permintaan umum (misalnya membawa saksi atau memeriksa barang) tidak otomatis diperlakukan sebagai bukti bahwa pihak itu mengetahui benda rahasia tertentu.
+- [ ] Jika tokoh menduga motif tersembunyi, periksa dasar pengamatannya dan tandai sebagai dugaan, bukan kepastian.
+- [ ] Periksa apakah jawaban tokoh lain benar-benar menjawab pertanyaan dan sesuai dengan hal yang ia ketahui.
+- [ ] Cocokkan sapaan dengan hubungan yang sudah resmi terbentuk pada waktu adegan; jangan memakai status hubungan dari masa depan.
+- [ ] Audit penyebutan Wen Shou oleh Luo Jian: “Guru” dalam percakapan pribadi, “Pemimpin Puncak” dalam urusan resmi/di hadapan pihak luar; jangan menyebut nama pribadi tanpa alasan.
+- [ ] Audit cara Tian menyebut Wen Shou sebelum ia resmi menjadi muridnya; gunakan “Pemimpin Puncak” dalam percakapan dengan murid lain, kecuali naskah telah membangun sapaan lain secara eksplisit.
