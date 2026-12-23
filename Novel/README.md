@@ -33,7 +33,7 @@ Simpan bab baru sebagai Markdown bernomor tiga digit minimum.
 2. [PraKirim](PraKirim.md) — prosedur wajib untuk setiap bab dan revisi.
 3. [Progres](Progres.md) — status draf, ACC, pekerjaan aktif, dan catatan perubahan.
 4. [Kesinambungan](Kesinambungan.md) — hanya memuat canon yang sudah disetujui.
-5. [Draft/001.md](../Draft/001.md) dan [Draft/002.md](../Draft/002.md) — draf reboot, belum ACC, bukan canon. Gunakan sebagai sambungan sementara hanya jika penulis meminta kelanjutan berurutan.
+5. [Draft/001.md](../Draft/001.md), [Draft/002.md](../Draft/002.md), dan [Draft/003.md](../Draft/003.md) — rangkaian draf reboot, belum ACC, bukan canon. Gunakan sebagai sambungan sementara hanya jika penulis meminta kelanjutan berurutan.
 6. [Character Bible](CharacterBible.md) — fondasi konsep karakter; fakta yang bergantung pada kejadian bab harus menunggu ACC.
 7. [Rancangan](Rancangan.md) — bank ide dan spoiler jangka panjang, bukan daftar kejadian wajib.
 
