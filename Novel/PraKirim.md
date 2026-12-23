@@ -224,3 +224,10 @@ Baca ulang utuh tanpa mengandalkan catatan. Di mana pembaca kehilangan arah, per
 - [ ] Cocokkan sapaan dengan hubungan yang sudah resmi terbentuk pada waktu adegan; jangan memakai status hubungan dari masa depan.
 - [ ] Audit penyebutan Wen Shou oleh Luo Jian: “Guru” dalam percakapan pribadi, “Pemimpin Puncak” dalam urusan resmi/di hadapan pihak luar; jangan menyebut nama pribadi tanpa alasan.
 - [ ] Audit cara Tian menyebut Wen Shou sebelum ia resmi menjadi muridnya; gunakan “Pemimpin Puncak” dalam percakapan dengan murid lain, kecuali naskah telah membangun sapaan lain secara eksplisit.
+
+
+## Audit atribusi dialog per giliran — wajib
+- [ ] Dalam percakapan dua tokoh atau lebih, pastikan penutur setiap giliran dapat dikenali tanpa pembaca harus menebak dari isi kalimat.
+- [ ] Setelah pergantian penutur yang berpotensi ambigu, gunakan nama tokoh, tindakan yang jelas, atau atribusi singkat. Jangan mengandalkan pola tanya-jawab saja jika ada lebih dari dua tokoh atau konteks panjang.
+- [ ] Pastikan tindakan yang menjadi atribusi benar-benar dilakukan oleh penutur yang disebut dan tidak mengaburkan siapa yang berbicara.
+- [ ] Baca dialog tanpa melihat paragraf sebelumnya: setiap baris harus tetap dapat dipetakan kepada penutur yang benar. Jika tidak, tambahkan atribusi secukupnya tanpa menempelkan tag mekanis pada semua baris.
