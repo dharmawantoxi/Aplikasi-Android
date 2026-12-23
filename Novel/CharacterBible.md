@@ -129,3 +129,9 @@ Setiap tokoh bernama yang berulang atau memengaruhi konflik harus memiliki:
 - Hubungan dan persepsi terhadap tokoh lain.
 - Pengetahuan yang dimiliki, sumber informasi, hal yang belum diketahui, dan kesalahpahaman.
 - Luka, inventaris, lokasi, status hidup, serta perkembangan terakhir.
+
+## Aturan kesinambungan Character Bible
+
+Character Bible adalah sumber acuan lintas bab untuk seluruh fakta karakter yang sudah ditetapkan. Setiap profil harus konsisten dengan status canon/draf dan membedakan fakta, dugaan, rahasia, serta hal yang belum diketahui. Profil wajib diperiksa silang terhadap adegan terbaru dan catatan Kesinambungan.
+
+Untuk setiap karakter, lacak jika sudah ditetapkan: nama dan alias, usia menurut kronologi, penampilan, watak, pola bicara, motivasi, tujuan, ketakutan, hubungan, jabatan/gelar, kemampuan dan batasnya, ranah kekuatan, kondisi fisik/luka, benda penting yang dimiliki, pengetahuan dan rahasia yang diketahui, serta perubahan yang terjadi sepanjang cerita. Jangan mengisi kekosongan dengan rekaan. Jika cerita mengubah fakta karakter secara sah, perubahan harus tampak dalam alur dan diperbarui di profil serta dokumen kesinambungan. Jangan biarkan profil memuat dua fakta yang saling bertentangan tanpa penanda dan penyelesaian.
