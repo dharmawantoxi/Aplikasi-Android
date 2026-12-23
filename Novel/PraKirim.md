@@ -252,3 +252,9 @@ Baca ulang utuh tanpa mengandalkan catatan. Di mana pembaca kehilangan arah, per
 - [ ] Lin Tian tetap berbicara dan mengambil kesimpulan sesuai usia tujuh tahun; kecerdasannya tidak boleh berubah menjadi suara penyelidik dewasa.
 - [ ] Periksa sapaan Wen Shou: Luo Jian memakai “Guru” secara pribadi dan “Pemimpin Puncak” secara resmi; Tian belum resmi menjadi muridnya dalam draf 1–3.
 - [ ] CharacterBible hanya memuat tokoh dan fakta reboot yang relevan. Tokoh lama yang tidak muncul tidak boleh tercampur dengan tokoh reboot.
+
+## Audit pengetahuan dan informasi benda
+
+- Lacak siapa yang telah melihat, memegang, mengetahui keberadaan, atau mengetahui makna setiap benda/petunjuk penting pada seluruh adegan sebelumnya.
+- Pastikan pertanyaan dan reaksi tokoh konsisten dengan informasi yang sudah mereka terima. Jangan menanyakan ulang hal yang baru saja disaksikan atau dilaporkan kepada mereka.
+- Periksa khusus adegan yang berurutan: penulis tidak boleh membuat tokoh lupa pada tindakan yang terjadi tepat sebelum dialog berikutnya.
