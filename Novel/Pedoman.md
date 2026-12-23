@@ -99,27 +99,21 @@ Setiap giliran dialog harus dapat dipetakan kepada penutur yang benar tanpa pemb
 - Tidak perlu menambahkan tag mekanis pada setiap baris jika penuturnya tetap jelas dari tindakan yang sedang berlangsung. Namun, ketika ada kemungkinan lebih dari satu penutur, ulangi nama atau beri penanda yang cukup.
 - Uji dengan membaca percakapan beserta konteks adegannya: pembaca harus selalu tahu siapa berbicara, kepada siapa, dan kapan penutur berganti.
 
-## Catatan editorial versi cerita lama — tidak berlaku otomatis
 
-Bagian-bagian keputusan editorial khusus Bab 3 dan Bab 4 serta catatan internal karakter yang pernah mengikuti bagian ini berasal dari versi cerita sebelum reboot. Peristiwa, hubungan, tokoh, petunjuk, lokasi, dan keputusan khusus versi tersebut telah dibatalkan bersama bab lama. Jangan memperlakukannya sebagai canon, jangan memasukkannya kembali ke reboot, dan jangan menggunakannya untuk mengarahkan bab baru kecuali penulis menetapkan ulang secara eksplisit dalam naskah reboot yang disetujui.
-
-Aturan umum yang juga tercantum di bagian lain Pedoman tetap berlaku jika selaras dengan reboot. Untuk fakta cerita, utamakan draf reboot terbaru sebagai bahan sementara dan bab reboot yang sudah ACC sebagai canon. Konflik danau yang disebut dalam catatan lama bukan bagian dari alur aktif dan tidak boleh dijadikan prasyarat penulisan bab berikutnya.
 
 ## Pemeriksaan wajib setiap bab dan revisi
 
-Ikuti [PraKirim.md](PraKirim.md) secara otomatis dari perencanaan sampai verifikasi. Tidak ada penyerahan per 1.000 kata. Tidak ada bab reboot yang sudah ACC saat ini. Gunakan draf reboot terbaru hanya sebagai sambungan sementara jika penulis meminta kelanjutan; fakta di dalamnya belum canon sampai ACC. Aturan editorial berlaku bersama, bukan saling menggantikan. Ketentuan spesifik tokoh berlaku bila tokoh itu hadir; judul catatan bab terdahulu bukan perintah mengulang plot yang telah ditinggalkan.
+Ikuti [PraKirim.md](PraKirim.md) secara otomatis dari perencanaan sampai verifikasi. Kerjakan satu bab penuh per giliran. Sebelum ada bab yang disetujui, jangan menyebut draf sebagai canon. Untuk awal penulisan, mulai dari Bab 1 berdasarkan Pedoman dan keputusan penulis yang masih berlaku. Untuk kelanjutan berurutan, gunakan hanya naskah canon dan draf aktif yang secara eksplisit masih berlaku; jangan mengambil fakta dari naskah yang telah dibatalkan. Setelah perubahan, periksa seluruh bagian yang terdampak dan verifikasi berkas remote.
 
 ## Penyebutan tokoh — arahan terbaru
 
 Hindari sebutan umum seperti “perempuan itu”, “lelaki itu”, “anak itu”, “orang itu”, atau “sosok itu” ketika tokohnya sudah bernama. Sebut nama tokoh agar rujukan jelas, terutama bila beberapa orang hadir dalam adegan. Gunakan sebutan umum hanya jika identitas memang belum diketahui tokoh sudut pandang atau pembaca; ganti dengan nama segera setelah identitas diketahui. Periksa narasi dan dialog atribusi agar kata ganti atau sebutan tidak membuat pembaca menebak.
 
-## Revisi sinematik seluruh bab — arahan terbaru
+## Prosa dan revisi sinematik seluruh bab
 
-Tulis ulang berurutan dari Bab 1, satu bab utuh per giliran. Pertahankan inti peristiwa dan kepribadian, bukan susunan paragraf. Naskah ACC tetap sumber fakta dan kesinambungan sampai penggantinya disetujui; jangan gunakan prosa, susunan paragraf, atau ritmenya sebagai acuan gaya. Setiap revisi harus punya suara dan pengolahan adegan tersendiri, dengan bahasa Indonesia alami, ritme luwes, serta narasi yang matang. Jangan gunakan draf ringkas lama sebagai sasaran panjang atau ritme.
+Tulis satu bab utuh per giliran. Bangun adegan berdasarkan visi cerita dan sebab-akibat yang kuat; jangan menganggap susunan atau peristiwa dari naskah yang dibatalkan sebagai acuan. Naskah yang sudah ACC menjadi sumber fakta sampai penggantinya disetujui. Setiap revisi harus memiliki pengolahan adegan tersendiri, bahasa Indonesia alami, ritme luwes, serta narasi matang.
 
-Untuk reboot, `Novel/001.md` dan `Novel/002.md` versi lama bukan sumber fakta atau canon. Gunakan Draft/001.md, Draft/002.md, dan Draft/003.md terbaru hanya sebagai draf sementara; jangan menganggap isinya disetujui.
-
-Narator bukan anggota keluarga tokoh. Di luar ucapan langsung, gunakan nama atau hubungan yang memang telah ditetapkan dalam reboot. Jangan memakai hubungan keluarga atau panggilan yang berasal dari versi lama. Biarkan sapaan alami dalam dialog. Pertahankan orang ketiga terbatas dengan pergantian fokus antaradegan. Perlihatkan kejadian langsung tanpa terus mengantarkannya dengan “Lin Tian melihat/mendengar”. Bangun ruang lewat pergerakan, bukan inventaris. Tuntun perhatian pembaca dari pemicu ke reaksi dan akibat dengan gerakan utuh, tempo bervariasi dan jeda emosional. Simpan perhitungan teknis di catatan kerja. Uji lagi sebutan narator, kejernihan ruang, urutan tindakan, pengulangan dan kelancaran setiap sambungan pada versi final.
+Narator bukan anggota keluarga tokoh. Di luar ucapan langsung, gunakan nama atau hubungan yang memang telah ditetapkan dalam cerita yang berlaku. Pertahankan orang ketiga terbatas dengan pergantian fokus antaradegan yang jelas. Perlihatkan kejadian langsung tanpa terus mengantarkannya dengan “tokoh melihat/mendengar”. Bangun ruang lewat pergerakan, bukan inventaris. Tuntun perhatian pembaca dari pemicu ke reaksi dan akibat dengan gerakan utuh, tempo bervariasi, serta jeda emosional. Simpan perhitungan teknis di catatan kerja. Uji sebutan narator, kejernihan ruang, urutan tindakan, pengulangan, dan kelancaran setiap sambungan pada versi final.
 
 ## Hierarki kekuatan — berlaku untuk semua pihak
 
@@ -129,7 +123,7 @@ Untuk tiap tokoh penting catat secara internal ranah (jika sudah pasti), pemband
 
 - Saat tokoh menguasai lawan, periksa apa yang diketahui lawan dan risiko jika ia kembali ke pihaknya. Keputusan menahan, melepaskan atau menghabisinya harus masuk akal bagi tokoh saat itu, bukan demi kebutuhan alur atau kesan baik hati. Telusuri akibatnya sampai ke adegan berikutnya.
 
-Wen Shou adalah Pemimpin Puncak Seribu Jalan. Hubungan masa lalunya dengan Lin Zhentian atau anggota keluarga Lin hanya boleh dinyatakan jika dibangun dan dibuktikan dalam naskah reboot yang berlaku. Jangan membawa hubungan dari versi lama.
+If suatu tokoh memiliki hubungan masa lalu dengan keluarga atau organisasi lain, hubungan itu hanya boleh dinyatakan setelah dibangun dan dibuktikan dalam naskah yang berlaku. Jangan mengisi hubungan yang belum ditetapkan.
 
 Dalam dialog, bedakan kewibawaan pemimpin, sikap bawahan terlatih, keakraban sahabat dan keberanian lawan. Biarkan bawahan mengambil inisiatif tanpa menanyakan langkah rutin. Tampilkan pertanyaan bila jawabannya memengaruhi keputusan, hubungan atau ketegangan. Ringkas laporan dan perintah teknis lewat tindakan atau narasi; jangan menggantinya dengan rentetan jawaban hormat yang seragam. Periksa seluruh bab, termasuk dialog tokoh utama.
 
@@ -137,24 +131,22 @@ Dialog Bab 1 dan seterusnya: pembaca perlu bisa membayangkan suara dan gerak tok
 
 Bahasa sederhana, tanpa perlu berpikir dua kali. Setiap kalimat harus langsung dimengerti saat dibaca. Pilih kata harian dan susunan yang lurus; hindari kiasan, permainan kata, sindiran kabur, dan ungkapan terjemahan yang kaku. Ketajaman dialog berasal dari maksud dan pilihan tokoh, bukan kalimat yang sulit diuraikan. Bacakan kalimat dengan suara keras; jika maknanya tidak langsung jelas, tulis ulang.
 
-Pertanyaan penggerak reboot harus berasal dari benda, peristiwa, dan petunjuk yang benar-benar muncul dalam draf reboot terbaru. Untuk saat ini, pertanyaan terbuka meliputi siapa yang menyerang keluarga Lin, mengapa Tian harus ditangkap hidup-hidup, apa arti keping logam tiga garis, serta siapa yang mengetahui keberadaan benda itu. Jangan memaksakan jawaban atau petunjuk dari versi lama. Majukan misteri melalui tindakan dan konsekuensi; jangan mengubah setiap pertanyaan menjadi dialog tanya-jawab.
+Pertanyaan penggerak dan misteri harus berasal dari peristiwa, pilihan, serta petunjuk yang benar-benar muncul dalam naskah yang berlaku. Jangan memaksakan petunjuk atau jawaban dari versi yang telah dibatalkan. Majukan misteri melalui tindakan dan konsekuensi; jangan mengubah setiap pertanyaan menjadi dialog tanya-jawab.
 
-Peta suara reboot: Wen Shou tenang, singkat, tegas, dan tidak menjanjikan hal yang belum pasti; Luo Jian praktis, terukur, berpegang pada bukti; Tabib Qiu klinis dan ringkas; A-Shun sederhana, protektif, kadang menyalahkan diri sendiri tetapi tidak selalu setuju; Lin Mei berbicara dengan kalimat sangat pendek sesuai usia lima tahun; Lin Tian berbicara langsung dan konkret sesuai usia tujuh tahun. Profil ini bersifat sementara sampai draf terkait disetujui. Jangan meniru suara tokoh versi lama.
+Bangun suara setiap tokoh berdasarkan usia, pengalaman, watak, kedudukan, tujuan, dan tekanan adegan. Jangan membuat semua tokoh memiliki pola kalimat atau cara berpikir yang sama. Catat pola suara dalam CharacterBible setelah tokoh benar-benar ditetapkan; jangan membawa profil dari naskah yang telah dibatalkan.
 
 Ketegangan dan aksi di setiap bab. Tiap bab dibuka dengan tekanan yang sudah berjalan, memuncak pada pertemuan, pertarungan, kejaran atau pilihan yang berisiko, lalu ditutup dengan konsekuensi atau ancaman berikutnya. Buang atau rangkum habis materi yang tidak berpengaruh pada pertanyaan penggerak, tokoh utama, atau konsekuensi bab berikutnya — memori tanpa bayaran, uraian asal-usul, prosedur berulang, dialog yang hanya bertukar informasi. Bila sebuah adegan bisa dihapus tanpa cerita berubah, jangan tulis.
 
 
-## Reboot menyeluruh — keputusan penulis 22 Desember 2026
+## Titik awal dan keputusan cerita yang tetap berlaku
 
-Penulis telah menetapkan reboot menyeluruh. Bab lama 1–6 dibatalkan sebagai sumber cerita aktif. Jangan membawa tokoh, benda, konflik, hubungan, lokasi, petunjuk, atau urutan kejadian dari versi lama kecuali penulis menetapkannya kembali secara eksplisit dalam dokumen reboot. Peristiwa Draft/001–003 tetap sementara dan belum canon sampai ACC.
+Penulisan dimulai dari Bab 1 dengan lembar cerita bersih. Jangan membawa peristiwa, tokoh tambahan, benda, konflik, hubungan, lokasi, petunjuk, luka, teknik, atau urutan kejadian dari naskah yang telah dibatalkan, kecuali penulis menetapkannya kembali secara eksplisit.
 
-- Naskah ACC lama tetap disimpan utuh sampai penggantinya mendapat ACC. Untuk reboot, naskah lama hanya bahan referensi; jangan menyalin prosa, ritme, susunan adegan, atau menganggap seluruh detailnya sebagai kanon baru.
-- Rancang ulang sebab-akibat, konflik, karakter dan misteri dari fondasi. Jangan mengganti benda ajaib lama dengan benda ajaib baru tanpa fungsi dramatik yang kuat. Setiap rahasia harus memengaruhi pilihan tokoh dan dibayar pada waktu yang tepat.
-- Pertahankan identitas dan keputusan jangka panjang yang belum diganti penulis: judul, dunia persilatan Tiongkok fiktif yang berkembang dari wuxia ke xianxia, Lin Tian berusia tujuh tahun pada tragedi pembuka, tumbuh di Sekte Pedang Awan Biru, kehidupan perguruan dan konspirasi dibangun bertahap selama kira-kira 50 bab pertama, serta hubungan guru-murid Wen Shou–Lin Tian yang tulus sebelum pengkhianatan terpaksa di kemudian hari. Rincian peristiwa, cara tragedi terjadi, siapa yang selamat, dan bagaimana Lin Tian sampai ke sekte boleh dirancang ulang.
-- Kasih sayang Wen Shou kepada Lin Tian harus sungguh-sungguh. Pengkhianatan kelak bukan demi ambisi atau kepentingan pribadi; ia dipaksa oleh ancaman nyata terhadap banyak nyawa dan berusaha mencari jalan lain terlebih dahulu. Jangan membocorkan rahasia itu dalam narasi awal.
-- Kerjakan satu bab penuh per giliran. Simpan pengganti Bab 1 di Draft/001.md. Jangan mengubah Novel/001.md atau bab ACC lain, Progres.md, Kesinambungan.md, maupun terjemahan sebelum bab pengganti disetujui. Setelah ACC, pindahkan naskah persis ke Novel/ dan perbarui semua catatan serta terjemahan yang terdampak.
-- Karena reboot berjalan berurutan, jangan menulis Bab 7 atau melanjutkan titik sambung lama. Ganti bab dari awal secara berurutan; setiap bab baru harus menyambung ke versi reboot yang telah disetujui, bukan ke bab lama yang belum diganti.
+Keputusan jangka panjang yang tetap berlaku: judul *Takhta di Atas Tulang Belulang*; dunia persilatan Tiongkok fiktif yang berkembang dari wuxia menuju xianxia; Lin Tian berusia tujuh tahun pada tragedi pembuka; ia tumbuh di Sekte Pedang Awan Biru; kehidupan perguruan, hubungan, persaingan, dan konspirasi dibangun bertahap selama kira-kira 50 bab pertama; hubungan guru-murid antara Lin Tian dan Wen Shou tulus sebelum pengkhianatan terpaksa di kemudian hari. Rincian peristiwa pembuka, cara tragedi terjadi, siapa yang hadir atau selamat, karakter pendukung, petunjuk, dan bagaimana Lin Tian sampai ke sekte boleh dirancang ulang dari awal.
 
+Kasih sayang Wen Shou kepada Lin Tian harus sungguh-sungguh. Pengkhianatan kelak bukan demi ambisi atau kepentingan pribadi; ia dipaksa oleh ancaman nyata terhadap banyak nyawa dan berusaha mencari jalan lain terlebih dahulu. Jangan membocorkan rahasia itu dalam narasi awal.
+
+Kerjakan satu bab penuh per giliran. Simpan draf Bab 1 yang baru sebagai `Draft/001.md`. Jangan menganggap draf sebagai canon sebelum ACC. Setelah ACC, pindahkan naskah yang disetujui ke `Novel/` dan perbarui catatan kesinambungan, CharacterBible, progres, serta terjemahan yang terdampak. Bab berikutnya harus menyambung ke cerita baru yang berlaku, bukan ke naskah yang telah dibatalkan.
 
 ## Pengenalan karakter dan pengenalan ulang — aturan wajib untuk semua bab
 
@@ -328,7 +320,7 @@ Bangun skala bela diri secara bertahap dan konsisten. Jangan memasukkan daftar r
 
 Gunakan **orang ketiga terbatas** dan pertahankan satu tokoh fokus dalam satu adegan. Narasi hanya boleh menyampaikan apa yang dapat diamati, dirasakan, diingat, dipikirkan, atau disimpulkan secara masuk akal oleh tokoh fokus tersebut. Jangan berpindah ke sudut pandang tokoh lain di tengah adegan, bahkan hanya untuk satu kalimat atau satu penyebutan.
 
-- Sebutan kekerabatan seperti “ibunya”, “ayahnya”, “anaknya”, atau “gurunya” harus sesuai dengan sudut pandang yang sedang digunakan. Jika adegan mengikuti Shen Yue, jangan tiba-tiba menyebut Shen Yue sebagai “ibunya” dari sudut pandang Lin Tian. Gunakan nama atau sebutan yang wajar bagi tokoh fokus.
+- Sebutan kekerabatan seperti “ibunya”, “ayahnya”, “anaknya”, atau “gurunya” harus sesuai dengan sudut pandang yang sedang digunakan. Jangan menyebut tokoh dengan hubungan keluarga dari sudut pandang tokoh lain di tengah adegan.
 - Jangan menyisipkan pikiran, pengetahuan, penilaian, atau informasi batin tokoh lain ke dalam narasi selama adegan masih mengikuti tokoh fokus. Tokoh lain boleh digambarkan melalui ucapan, gerakan, ekspresi, dan hal yang dapat diamati.
 - Perpindahan fokus hanya boleh terjadi pada pergantian adegan yang jelas. Tandai dengan pemisah adegan dan/atau pembuka yang menetapkan tempat, waktu, serta tokoh fokus baru. Jangan melakukan perpindahan POV terselubung di dalam paragraf atau rangkaian aksi.
 - Dalam adegan pertarungan, pertahankan persepsi tokoh fokus: apa yang dilihatnya, arah ancaman yang dapat dikenali, rasa sakit, keterbatasan pandangan, dan kesimpulan yang sempat dibuat. Jangan mendadak berpindah ke tubuh atau pengalaman lawan/sekutu hanya demi menyebut hubungan mereka dengan tokoh utama.
@@ -341,7 +333,7 @@ Aturan ini berlaku untuk seluruh narasi, termasuk adegan aksi, dialog, kilas bal
 
 Setiap adegan harus memiliki satu tokoh fokus yang dapat dikenali sejak awal. Jika perhatian narasi berpindah dari tokoh yang sedang diikuti ke tokoh lain yang kemudian menjadi pusat pengalaman adegan, buat pergantian adegan yang jelas dan tetapkan kembali fokus tersebut. Jangan menganggap perpindahan perhatian kamera atau pergantian nama tokoh otomatis sebagai pergantian POV.
 
-Dalam adegan yang mengikuti Shen Yue, gunakan nama “Shen Yue” atau kata ganti yang jelas; jangan menyebutnya “ibunya” karena sebutan itu berasal dari hubungan Lin Tian. Sebaliknya, dalam adegan yang mengikuti Lin Tian, “ibunya” dapat digunakan bila hubungan itu memang menjadi bagian dari persepsi atau pikirannya. Namun, bila fokus adegan belum tegas atau penyebutan kekerabatan berisiko menimbulkan kesan POV bergeser, utamakan nama tokoh.
+Gunakan nama tokoh atau kata ganti yang jelas sesuai tokoh fokus. Sebutan kekerabatan hanya digunakan jika hubungan itu memang menjadi bagian dari persepsi atau pikiran tokoh fokus. Bila fokus adegan belum tegas atau penyebutan kekerabatan berisiko menimbulkan kesan POV bergeser, utamakan nama tokoh.
 
 Saat mengubah POV di tengah rangkaian peristiwa, letakkan pemisah adegan pada titik yang alami. Setelah pergantian, jangan membawa pikiran, sensasi, atau pengetahuan dari POV sebelumnya. Jika tokoh fokus meninggal, jangan melanjutkan narasi dari kesadaran tokoh tersebut setelah kematian; pindahkan fokus melalui pergantian adegan yang jelas bila akibatnya masih perlu ditampilkan.
 
@@ -435,25 +427,11 @@ Aturan ini berlaku sampai tingkat kalimat, bukan hanya tingkat adegan. Adegan ya
 - Jangan mengganti semua nama dengan gelar secara mekanis. Nama pribadi tetap wajar untuk narasi, pikiran tokoh yang memang akrab, atau dialog antarorang setara bila konteks hubungan membenarkannya.
 
 
-## Penalaran bukti dan sapaan pada tahap hubungan — aturan wajib
+## Penalaran bukti dan sapaan sesuai tahap hubungan — aturan wajib
 
-Jangan mengubah kecurigaan tokoh menjadi fakta melalui dialog. Bedakan dengan jelas apa yang benar-benar diminta atau dilakukan pihak lain, apa yang diamati tokoh, dan apa yang hanya disimpulkan. Permintaan untuk membawa seseorang atau memeriksa barang-barangnya tidak otomatis membuktikan bahwa pihak tersebut mengetahui atau mengincar benda tertentu. Jika tokoh menduga ada sasaran tersembunyi, tunjukkan dasar dugaan itu atau biarkan ia menyatakannya sebagai kemungkinan. Tokoh lain tidak boleh menjawab dugaan seolah-olah telah terbukti.
+Jangan mengubah kecurigaan tokoh menjadi fakta melalui dialog. Bedakan dengan jelas apa yang benar-benar diminta atau dilakukan pihak lain, apa yang diamati tokoh, dan apa yang hanya disimpulkan. Jika tokoh menduga motif tersembunyi, tunjukkan dasar dugaan itu atau biarkan ia menyatakannya sebagai kemungkinan. Tokoh lain tidak boleh menjawab dugaan seolah-olah telah terbukti.
 
-Sapaan harus mengikuti hubungan yang sudah terbentuk pada titik waktu adegan, bukan hubungan yang baru akan terjadi kelak. Sebelum Tian resmi menjadi murid Wen Shou, jangan otomatis membuat Tian memanggilnya “Guru”; dalam percakapan dengan murid Puncak Seribu Jalan, gunakan jabatan “Pemimpin Puncak” jika konteksnya menuntut penyebutan hormat. Luo Jian, sebagai murid Wen Shou, menyebutnya “Guru” dalam percakapan pribadi dan “Pemimpin Puncak” dalam urusan resmi atau di hadapan pihak luar. Jangan memakai nama pribadi atasan sebagai pengganti sapaan tanpa alasan yang telah dibangun.
-
-
-## Penguncian kontinuitas reboot Bab 1–3 — aturan wajib
-
-- Semua profil dan fakta dalam Draft/001.md, Draft/002.md, dan Draft/003.md masih sementara sampai ACC. Jangan menyebutnya canon dalam narasi, catatan, atau keputusan penulisan.
-- Luka lutut kanan Tian berasal dari benturan pada bibir batu saluran air ketika ia melarikan diri dalam Bab 1. Nyeri itu masih ada pada perjalanan Bab 2 dan awal Bab 3; jangan mengubah penyebab atau membuatnya pulih tanpa waktu/perawatan yang memadai.
-- Luka bahu A-Shun berasal dari serangan Bab 1 dan terbuka kembali ketika ia memaksakan lengan kirinya dalam Bab 3. Ia harus tetap dibatasi dari penggunaan lengan itu sampai pemulihan masuk akal.
-- Shen Yue telah mengirim pesan ke pos barat sebelum penyerang mencapai halaman dalam. Penjaga di sana akan menyampaikan kepada Wen Shou bahwa anak-anak menuju jembatan; pesan ini menjadi dasar kedatangannya. Jangan menggambarkan kedatangannya sebagai kebetulan tanpa sebab.
-- Surat rombongan Balai Dalam meminta Tian dibawa dan barang miliknya diperiksa. Surat itu **tidak menyebut keping logam**. Pengetahuan tentang keping dibuktikan oleh gambar dan catatan yang ditemukan pada penyusup, bukan oleh isi surat. Jangan menyatukan dua bukti tersebut.
-- Jumlah dan status orang yang ditahan atau melarikan diri harus mengikuti adegan Bab 3. Jangan mengubah jumlah rombongan, penyerang di dalam rumah, atau pelarian pembawa kuda tanpa revisi seluruh rangkaian sebab-akibat.
-- Sebutan untuk Wen Shou harus mengikuti penutur dan situasi: Luo Jian memakai “Guru” secara pribadi dan “Pemimpin Puncak” dalam urusan resmi/di hadapan pihak luar. Tian belum resmi menjadi muridnya dalam draf 1–3; ketika membicarakannya kepada Luo Jian, gunakan “Pemimpin Puncak”. Narasi boleh menyebut nama “Wen Shou”.
-- Setelah perbaikan, jangan mengganti adegan pengisi dengan uraian pengisi lain. Setiap kalimat tentang melihat, menatap, mengingat, duduk, berdiri, berjalan, mengangguk, atau rutinitas harus memiliki fungsi yang nyata.
-
-- **Audit pengetahuan tentang benda/petunjuk:** sebelum tokoh bertanya siapa yang pernah melihat, mengetahui, atau menerima informasi tentang suatu benda, cocokkan pertanyaan itu dengan semua adegan sebelumnya. Jangan membuat tokoh mengabaikan informasi yang baru saja disampaikan atau diperlihatkan kepadanya. Catat secara tepat siapa yang melihat benda itu, kapan, dalam keadaan apa, dan siapa yang sudah diberi tahu. Bedakan “melihat”, “memegang”, “mengetahui keberadaan”, dan “mengetahui maknanya”; semuanya bukan hal yang sama.
+Sapaan harus mengikuti hubungan, kedudukan, dan situasi yang sudah terbentuk pada titik waktu adegan, bukan hubungan yang baru akan terjadi kelak. Bedakan sapaan langsung, penyebutan kepada pihak ketiga, percakapan pribadi, dan urusan resmi. Jangan memakai nama pribadi atasan sebagai pengganti sapaan yang wajar tanpa alasan relasional atau situasional yang jelas. Tetapkan pola sapaan karakter dalam CharacterBible setelah hubungan mereka dibangun dalam naskah.
 
 ## Standar mutlak kesinambungan dan larangan kontradiksi
 
