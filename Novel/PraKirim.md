@@ -205,3 +205,11 @@ Baca ulang utuh tanpa mengandalkan catatan. Di mana pembaca kehilangan arah, per
 - [ ] Pastikan pendatang dari bagian lain organisasi punya alasan wajar untuk bertanya, memperkenalkan diri, atau meminta bertemu penanggung jawab.
 - [ ] Hapus dialog yang hanya mengulang informasi yang sudah jelas dari lokasi, lambang, papan nama, atau konteks.
 - [ ] Audit seluruh adegan dan bab untuk pola serupa setelah menemukan satu kesalahan; jangan berhenti pada kalimat yang ditunjuk.
+
+
+## Audit hierarki dan sapaan tokoh
+- [ ] Periksa cara setiap tokoh menyebut guru, atasan, pemimpin, tetua, orang tua, dan pihak yang lebih tinggi kedudukannya.
+- [ ] Bedakan sapaan langsung, penyebutan kepada pihak ketiga, percakapan pribadi, dan percakapan resmi di hadapan orang luar.
+- [ ] Pastikan bawahan tidak menyebut nama pribadi atasannya tanpa alasan relasional atau situasional yang jelas.
+- [ ] Cocokkan bentuk sapaan dengan CharacterBible dan pertahankan konsistensinya di semua bab.
+- [ ] Setelah satu kesalahan ditemukan, cari semua dialog tokoh yang sama di bab terkait dan bab sebelumnya; jangan hanya memperbaiki kalimat yang ditunjuk.
