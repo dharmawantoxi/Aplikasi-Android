@@ -161,3 +161,15 @@ Baca ulang utuh tanpa mengandalkan catatan. Di mana pembaca kehilangan arah, per
 - [ ] Hapus atau tulis ulang klaim tentang pikiran, niat, pengetahuan, ingatan, perasaan, sensasi, dan keputusan batin tokoh selain POV aktif.
 - [ ] Ubah penjelasan batin tokoh lain menjadi tindakan, ekspresi, ucapan, atau akibat lahiriah yang dapat ditangkap POV aktif; jangan menebak isi pikirannya.
 - [ ] Periksa kembali seluruh adegan setelah revisi. Pencarian kata kunci saja tidak cukup untuk meluluskan audit POV.
+
+
+## Audit pilihan kata dan kealamian bahasa
+- [ ] Apakah setiap kalimat langsung dipahami pada pembacaan pertama?
+- [ ] Apakah ada kata atau ungkapan yang terasa janggal, kaku, terlalu formal, atau seperti terjemahan langsung?
+- [ ] Apakah kata yang dipilih menyampaikan maksud yang tepat, bukan sekadar mirip artinya?
+- [ ] Apakah dialog terdengar wajar jika benar-benar diucapkan oleh tokoh tersebut?
+- [ ] Apakah pilihan kata, panjang kalimat, dan cara berpikir sesuai usia, pengalaman, watak, serta situasi tokoh?
+- [ ] Apakah ada kalimat yang sengaja dibuat puitis atau bijaksana tetapi justru mengaburkan maksud?
+- [ ] Apakah ada pengulangan kata, informasi, atau deskripsi yang tidak diperlukan?
+- [ ] Apakah sebutan hubungan dan gelar sudah benar-benar terbentuk dalam cerita?
+- [ ] Setelah perbaikan bahasa, apakah seluruh bab dibaca ulang untuk memastikan alur, POV, dan kesinambungan tidak rusak?
