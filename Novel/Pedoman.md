@@ -484,3 +484,14 @@ Audit kesinambungan wajib mencakup sekurang-kurangnya:
 - Setelah perbaikan, ulangi audit pada bagian yang diubah dan semua bagian lain yang terdampak. Pastikan perbaikan tidak menimbulkan kontradiksi baru.
 - Jika sebuah fakta berubah secara sah, tampilkan perubahan dan akibatnya secara eksplisit dalam cerita, lalu perbarui dokumen acuan. Jangan mengubah fakta lama secara diam-diam.
 - Jangan menyatakan naskah “bebas kontradiksi” hanya berdasarkan pemeriksaan sepintas. Serahkan hanya setelah seluruh kategori yang relevan diperiksa dan setiap masalah yang ditemukan diselesaikan atau secara terbuka ditandai untuk keputusan editor.
+
+
+## Audit rantai informasi, bukti, dan pengamanan lokasi
+
+- Setiap informasi yang diketahui tokoh harus memiliki sumber yang tampak atau tercatat: melihat langsung, mendengar ucapan, membaca dokumen, menerima laporan, atau menyimpulkan dari bukti. Jangan menulis tokoh mengetahui isi barang bukti yang belum dibuka atau informasi yang belum disampaikan kepadanya.
+- Jika dua pihak mengetahui ciri benda/petunjuk yang sama, narasi harus membedakan fakta pengetahuan tersebut dari dugaan bahwa kedua pihak bekerja sama. Kesamaan informasi bukan bukti koordinasi.
+- Bedakan isi dokumen, ucapan pembawanya, keaslian segel, kewenangan penandatangan, dan pencatatan resmi. Jangan menyimpulkan dokumen palsu hanya karena tidak tercatat; nyatakan sebagai kemungkinan sampai ada bukti.
+- Setiap mekanisme pengamanan yang baru diperbaiki atau dijelaskan harus dihormati pada adegan berikutnya. Jika berhasil dibobol, tunjukkan cara yang masuk akal, kerusakan, alat, atau kelemahannya. Jangan membuat kait terkunci dari dalam terbuka tanpa sebab.
+- Setelah pertarungan, lacak keadaan setiap lawan: terluka, tewas, pingsan, melarikan diri, ditahan, dilucuti, atau masih mampu menyerang. Jangan menutup adegan dengan lawan yang status dan ancamannya tidak jelas.
+- Saat tokoh ditanya tentang kondisi fisiknya, jawaban harus mencakup cedera lama yang masih relevan dan membedakannya dari luka baru; jangan menghapus luka yang sudah dibangun.
+- Audit pengulangan: tindakan, dialog, pemeriksaan, dan informasi yang sama tidak boleh disampaikan dua kali berdekatan tanpa perkembangan atau sudut pandang baru.
