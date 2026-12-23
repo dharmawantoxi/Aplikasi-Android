@@ -94,3 +94,14 @@ Catatan berikut hanya berlaku sebagai kesinambungan sementara draf dan belum men
 - Satu orang yang memegang kuda dalam rombongan Balai Dalam melarikan diri; identitas dan informasi yang mungkin dibawanya masih belum diketahui.
 
 - **Pemeriksaan pascapertarungan Bab 3:** Tabib Qiu menjelaskan luka lama A-Shun terbuka akibat tarikan, tanpa mengulang diagnosis yang sama pada kalimat berikutnya. Perintah Wen Shou menempatkan dua penjaga tambahan di rumah sisi timur hanya dinyatakan sekali; peningkatan penjagaan menjelang senja merupakan pelaksanaan perintah tersebut, bukan perintah baru.
+
+
+## Protokol kesinambungan wajib untuk semua bab berikutnya
+
+Semua Draft reboot harus diperlakukan sebagai satu rangkaian cerita kumulatif. Sebelum bab baru ditulis, seluruh Draft terdahulu dibaca ulang dan fakta-faktanya dicocokkan. Sesudah bab baru selesai, seluruh rangkaian Draft dibaca dan diaudit kembali dari awal sampai bab terbaru.
+
+Audit lintas rangkaian wajib melacak: kronologi dan usia; lokasi dan perpindahan; karakter, watak, motivasi dan hubungan; pengetahuan/ingatan/rahasia setiap tokoh beserta sumbernya; luka dan pemulihan; kemampuan dan batas kekuatan; benda, kepemilikan dan rantai bukti; aturan dunia dan kewenangan; POV; sebab-akibat; status tokoh/lawan; serta konsekuensi dan petunjuk yang belum terbayar.
+
+Status informasi harus dibedakan dengan jelas: **canon (ACC)**, **fakta sementara Draft (belum ACC)**, **dugaan tokoh**, **rahasia penulis**, atau **belum ditetapkan**. Fakta Draft yang belum ACC bukan canon, tetapi menjadi konteks wajib untuk kelanjutan sementara. Jangan mengubah dugaan menjadi fakta atau menghapus ketidakpastian tanpa bukti/keputusan penulis.
+
+Jika bab baru atau revisi mengubah fakta terdahulu, catat semua bab dan dokumen yang terdampak, periksa ulang hubungan sebab-akibatnya, lalu perbarui catatan ini. Tidak boleh menyerahkan bab dengan kontradiksi yang diketahui. Audit satu bab saja tidak memenuhi protokol ini.
