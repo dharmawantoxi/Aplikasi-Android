@@ -336,3 +336,16 @@ Bangun skala bela diri secara bertahap dan konsisten. Jangan memasukkan daftar r
 - Lakukan penyuntingan khusus makna ganda setelah draf selesai. Baca setiap kalimat tanpa mengandalkan maksud yang ada di kepala penulis. Tanyakan: apakah pembaca bisa memahami kalimat ini dengan satu arti yang wajar? Apakah ada kata yang salah konteks? Apakah kata ganti punya lebih dari satu rujukan? Apakah gerakan dan posisi bisa dibayangkan? Jika ada kemungkinan salah tafsir, tulis ulang dengan kata yang lebih umum dan penjelasan yang lebih konkret.
 - Jika satu kalimat masih dapat dipahami dengan dua cara yang berbeda, jangan mempertahankannya hanya karena terdengar indah, ringkas, atau puitis. Pilih versi yang paling tepat dan paling mudah dipahami.
 - Aturan ini berlaku untuk seluruh naskah Indonesia, dialog, catatan cerita, judul, serta terjemahan. Dalam bahasa Inggris, gunakan padanan yang sama jelasnya; jangan menerjemahkan ungkapan ambigu secara harfiah.
+
+
+## Konsistensi sudut pandang — keputusan editorial
+
+Gunakan **orang ketiga terbatas** dan pertahankan satu tokoh fokus dalam satu adegan. Narasi hanya boleh menyampaikan apa yang dapat diamati, dirasakan, diingat, dipikirkan, atau disimpulkan secara masuk akal oleh tokoh fokus tersebut. Jangan berpindah ke sudut pandang tokoh lain di tengah adegan, bahkan hanya untuk satu kalimat atau satu penyebutan.
+
+- Sebutan kekerabatan seperti “ibunya”, “ayahnya”, “anaknya”, atau “gurunya” harus sesuai dengan sudut pandang yang sedang digunakan. Jika adegan mengikuti Shen Yue, jangan tiba-tiba menyebut Shen Yue sebagai “ibunya” dari sudut pandang Lin Tian. Gunakan nama atau sebutan yang wajar bagi tokoh fokus.
+- Jangan menyisipkan pikiran, pengetahuan, penilaian, atau informasi batin tokoh lain ke dalam narasi selama adegan masih mengikuti tokoh fokus. Tokoh lain boleh digambarkan melalui ucapan, gerakan, ekspresi, dan hal yang dapat diamati.
+- Perpindahan fokus hanya boleh terjadi pada pergantian adegan yang jelas. Tandai dengan pemisah adegan dan/atau pembuka yang menetapkan tempat, waktu, serta tokoh fokus baru. Jangan melakukan perpindahan POV terselubung di dalam paragraf atau rangkaian aksi.
+- Dalam adegan pertarungan, pertahankan persepsi tokoh fokus: apa yang dilihatnya, arah ancaman yang dapat dikenali, rasa sakit, keterbatasan pandangan, dan kesimpulan yang sempat dibuat. Jangan mendadak berpindah ke tubuh atau pengalaman lawan/sekutu hanya demi menyebut hubungan mereka dengan tokoh utama.
+- Saat menyunting, tandai setiap kalimat yang menyebut hubungan, pikiran, perasaan, pengetahuan, atau persepsi tokoh. Tanyakan: “Siapa yang sedang menjadi pusat kesadaran kalimat ini, dan bagaimana ia mengetahui hal tersebut?” Jika jawabannya berbeda dari tokoh fokus adegan, tulis ulang atau pindahkan ke adegan baru.
+
+Aturan ini berlaku untuk seluruh narasi, termasuk adegan aksi, dialog, kilas balik, dan terjemahan bahasa Inggris. Konsistensi POV lebih penting daripada variasi penyebutan nama atau penghindaran repetisi.
