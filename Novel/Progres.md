@@ -37,3 +37,6 @@ Hanya bab yang secara eksplisit disetujui pengguna yang boleh dihitung sebagai b
 
 
 - **Aturan dialog diperjelas:** tokoh tidak boleh mengucapkan hal yang sudah jelas ditunjukkan oleh tindakan atau konteks, kecuali ucapan tersebut memiliki fungsi tambahan yang nyata. Jika tindakan sudah menyampaikan maksud, biarkan tindakan berdiri sendiri; jangan mengganti dialog yang dihapus dengan narasi yang mengulang makna sama. Aturan dimasukkan ke Pedoman.md dan checklist audit ke PraKirim.md. Pada Draft/001.md, gumaman “Anak ini harus tetap hidup” dihapus karena hanya mengulang bahwa penyerang sedang mempertahankan Lin Tian hidup-hidup.
+
+
+- **Kesinambungan kematian Lin Zhentian diperjelas dalam Draft/001.md.** Versi sebelumnya menyebut lelaki bertopeng perak “menarik pedang” lalu Zhentian roboh, padahal urutan itu tidak menjelaskan apakah ada serangan baru atau ia tumbang akibat luka-luka sebelumnya. Revisi mengaitkan robohnya Zhentian dengan luka tusuk di perut dan punggung yang sudah ditampilkan. Aturan sebab-akibat gerak, luka, dan kematian ditambahkan ke Pedoman.md serta checklist audit ke PraKirim.md.
