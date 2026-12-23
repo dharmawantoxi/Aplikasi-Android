@@ -454,3 +454,33 @@ Sapaan harus mengikuti hubungan yang sudah terbentuk pada titik waktu adegan, bu
 - Setelah perbaikan, jangan mengganti adegan pengisi dengan uraian pengisi lain. Setiap kalimat tentang melihat, menatap, mengingat, duduk, berdiri, berjalan, mengangguk, atau rutinitas harus memiliki fungsi yang nyata.
 
 - **Audit pengetahuan tentang benda/petunjuk:** sebelum tokoh bertanya siapa yang pernah melihat, mengetahui, atau menerima informasi tentang suatu benda, cocokkan pertanyaan itu dengan semua adegan sebelumnya. Jangan membuat tokoh mengabaikan informasi yang baru saja disampaikan atau diperlihatkan kepadanya. Catat secara tepat siapa yang melihat benda itu, kapan, dalam keadaan apa, dan siapa yang sudah diberi tahu. Bedakan “melihat”, “memegang”, “mengetahui keberadaan”, dan “mengetahui maknanya”; semuanya bukan hal yang sama.
+
+## Standar mutlak kesinambungan dan larangan kontradiksi
+
+**Tidak boleh ada kontradiksi dalam naskah.** Ketentuan ini berlaku untuk seluruh jenis fakta dan seluruh bab, bukan hanya benda atau petunjuk. Setiap bab baru, revisi, dan terjemahan wajib diperiksa silang dengan seluruh sumber acuan dan bagian cerita yang terdampak. Kelancaran gaya atau target jumlah kata tidak boleh mengalahkan konsistensi cerita.
+
+Audit kesinambungan wajib mencakup sekurang-kurangnya:
+
+1. **Identitas dan karakter:** nama, alias, gelar, sapaan, usia, penampilan, jenis kelamin bila telah ditetapkan, watak, kebiasaan, cara bicara, motivasi, tujuan, ketakutan, hubungan, kesetiaan, dan perubahan karakter.
+2. **Pengetahuan dan ingatan:** apa yang diketahui, tidak diketahui, diduga, disaksikan, didengar, diberitahukan, dipercaya, atau dirahasiakan oleh setiap tokoh; siapa sumber informasinya; kapan informasi diterima; apakah tokoh punya alasan untuk mengingat atau melupakannya. Pengetahuan pembaca tidak otomatis menjadi pengetahuan karakter.
+3. **Kronologi dan usia:** urutan kejadian, tanggal/waktu, durasi perjalanan atau latihan, jeda antarbab, usia pada setiap peristiwa, serta konsistensi sebab dan akibat dari waktu ke waktu.
+4. **Tempat dan pergerakan:** nama dan posisi lokasi, arah, jarak, rute, tata ruang, pintu/jendela/jalur masuk, kondisi medan, waktu tempuh, posisi setiap tokoh, dan perpindahan antarlokasi.
+5. **Kondisi fisik:** luka, penyakit, kelelahan, racun, pemulihan, keterbatasan tubuh, pakaian, perlengkapan, serta dampak yang masih berlangsung. Luka tidak boleh hilang atau berpindah tanpa sebab dan waktu pemulihan yang masuk akal.
+6. **Kemampuan dan kekuatan:** ranah, tingkat, teknik, batas kemampuan, pengalaman, stamina, kecepatan, kekuatan, alat, sumber daya, dan hasil pertarungan. Tokoh tidak boleh tiba-tiba mampu melakukan sesuatu yang belum dipelajari atau melampaui batas yang sudah ditetapkan tanpa perkembangan yang diperlihatkan.
+7. **Benda dan bukti:** kepemilikan, lokasi penyimpanan, kondisi, ciri, perpindahan tangan, siapa yang melihat atau memegang, serta perbedaan antara mengetahui keberadaan, bentuk, fungsi, asal-usul, dan maknanya.
+8. **Hubungan dan status sosial:** hubungan keluarga, guru-murid, atasan-bawahan, jabatan, gelar, kewenangan, status perguruan, janji, perjanjian, utang, konflik, dan perubahan hubungan.
+9. **Aturan dunia dan sistem:** hukum sosial, adat, organisasi, hierarki, politik, ekonomi, geografi, sejarah, sistem kultivasi, teknik, artefak, obat, racun, formasi, dan seluruh batasan dunia yang telah ditetapkan.
+10. **Sebab-akibat dan logika adegan:** alasan setiap tindakan, siapa memerintahkan atau mengetahui sesuatu, bagaimana informasi menyebar, mengapa tokoh mengambil keputusan, konsekuensi tindakan, peluang yang tersedia, serta apakah hasil adegan benar-benar mengikuti peristiwa sebelumnya.
+11. **Sudut pandang dan penyajian:** batas informasi dalam POV, perpindahan POV, siapa yang hadir dan dapat mendengar, atribusi dialog, rujukan kata ganti, serta konsistensi istilah dan penyebutan.
+12. **Naskah lintas bahasa:** terjemahan harus setia pada fakta, urutan, relasi, tingkat kepastian, istilah, dan suara karakter dari naskah Indonesia yang telah disetujui. Terjemahan tidak boleh menciptakan atau menghapus fakta.
+
+### Prosedur audit kontradiksi
+
+- Bangun atau perbarui catatan fakta sebelum menulis: fakta tetap, fakta sementara, hal yang belum diketahui, dan hal yang sengaja dirahasiakan. Tandai status canon/draf dengan jelas.
+- Baca bab sebelumnya dan sesudahnya yang relevan, Pedoman, PraKirim, CharacterBible, Kesinambungan, Progres, glosarium, rancangan, serta sumber repo lain yang terkait. Jangan mengandalkan ingatan atau ringkasan percakapan.
+- Buat pemeriksaan kronologis dan pemeriksaan per tokoh: apa yang terjadi, di mana, kapan, siapa hadir, apa yang diketahui masing-masing, kondisi mereka, benda yang dibawa, kemampuan yang tersedia, dan akibat yang belum selesai.
+- Periksa bukan hanya kontradiksi langsung, tetapi juga kontradiksi tersirat, ketidakmungkinan kronologis, perubahan tanpa sebab, informasi yang muncul tanpa sumber, tokoh yang lupa, pengetahuan yang bocor, dan detail yang saling meniadakan.
+- Jika ada dua sumber bertentangan, jangan memilih berdasarkan kemudahan. Tentukan sumber yang berwenang menurut status canon dan urutan persetujuan. Jika belum jelas, tandai sebagai masalah dan selesaikan sebelum naskah diserahkan; jangan diam-diam mengarang penyelesaian.
+- Setelah perbaikan, ulangi audit pada bagian yang diubah dan semua bagian lain yang terdampak. Pastikan perbaikan tidak menimbulkan kontradiksi baru.
+- Jika sebuah fakta berubah secara sah, tampilkan perubahan dan akibatnya secara eksplisit dalam cerita, lalu perbarui dokumen acuan. Jangan mengubah fakta lama secara diam-diam.
+- Jangan menyatakan naskah “bebas kontradiksi” hanya berdasarkan pemeriksaan sepintas. Serahkan hanya setelah seluruh kategori yang relevan diperiksa dan setiap masalah yang ditemukan diselesaikan atau secara terbuka ditandai untuk keputusan editor.
