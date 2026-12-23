@@ -363,3 +363,8 @@ Setiap koreksi, keberatan, atau perbaikan yang disampaikan dan disepakati penuli
 6. Jika koreksi hanya berlaku untuk konteks tertentu atau penulis menyatakan pengecualian, catat batas penerapannya dengan jelas.
 
 Jangan menunggu penulis meminta aturan itu ditambahkan. Jangan hanya mengakui koreksi di percakapan, menyimpannya dalam ingatan, atau memperbaiki contoh yang ditunjuk. Bila ada koreksi baru, lakukan pembaruan dokumen repo yang relevan dan verifikasi hasilnya sebelum menyatakan pekerjaan selesai.
+
+
+## Kejelasan dialog dan atribusi ujaran — keputusan editorial
+
+Dialog harus terdengar seperti ujaran yang benar-benar mungkin diucapkan dalam situasi tersebut. Jangan memakai konstruksi janggal seperti “kata tokoh kepada dirinya sendiri” untuk menjelaskan gumaman atau pikiran. Jika tokoh berbicara pelan tanpa lawan bicara, gunakan atribusi yang wajar seperti “gumamnya” atau “bisiknya” hanya bila ujaran itu memang terdengar oleh tokoh fokus. Jika kalimat merupakan pikiran, jangan tampilkan sebagai dialog lisan. Pastikan kalimat perintah lengkap secara tata bahasa dan tidak mengulang informasi dengan susunan yang rusak. Dalam POV terbatas, ujaran tokoh lain hanya boleh masuk narasi jika tokoh fokus secara masuk akal dapat mendengar atau mengetahuinya.
