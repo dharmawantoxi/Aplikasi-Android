@@ -5,12 +5,10 @@
 ## Status saat ini
 
 - Penulisan dimulai kembali dari lembar kosong pada Bab 1.
-- Draf Bab 1–4 sebelumnya dibatalkan dan dihapus dari repositori.
 - Tidak ada draf aktif yang menjadi sambungan cerita.
 - Tidak ada bab yang berstatus ACC.
 - Tidak ada bab baru yang boleh dianggap canon sebelum mendapat persetujuan eksplisit dari penulis.
-- Tidak ada terjemahan bab aktif yang bersumber dari draf Bab 1–4 sebelumnya.
-
+- Belum ada terjemahan bab aktif karena belum ada naskah Indonesia yang disetujui.
 ## Langkah kerja berikutnya
 
 1. Baca seluruh `Novel/Pedoman.md` terlebih dahulu.
