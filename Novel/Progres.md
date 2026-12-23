@@ -25,3 +25,6 @@ Hanya bab yang secara eksplisit disetujui pengguna yang boleh dihitung sebagai b
 
 - **Draft/001.md diperbaiki kembali untuk memenuhi aturan pengenalan karakter.** Shen Yue, A-Shun, Lin Mei, Wen Shou, Tabib Qiu, para penyerang utama, dan utusan sekte kini memiliki ciri fisik, kebiasaan, sikap, atau cara bicara yang lebih mudah dibedakan melalui adegan. Penambahan ini masih berstatus usulan draf; Character Bible canon diperbarui setelah bab disetujui.
 - **Pengenalan Lin Tian di paragraf pembuka diperbaiki lagi.** Deskripsi kini mencakup usia, bentuk tubuh, pakaian yang kebesaran, rambut, wajah, noda arang, serta perilaku yang menunjukkan ketekunan dan sikapnya saat menghadapi kesulitan. Detail fisik baru ini masih berupa usulan draf dan belum menjadi canon sebelum ACC.
+
+
+- **Aturan baru ditambahkan ke Pedoman.md dan PraKirim.md:** konsistensi sudut pandang orang ketiga terbatas wajib dijaga dalam satu adegan. POV hanya boleh berganti pada pergantian adegan yang jelas. Sebutan hubungan seperti “ibunya” harus sesuai dengan tokoh fokus; narasi tidak boleh mendadak memakai sudut pandang tokoh lain, bahkan untuk satu kalimat. Aturan berlaku untuk semua bab, revisi, dan terjemahan.
