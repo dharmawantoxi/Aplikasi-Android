@@ -25,13 +25,13 @@ Belum ada bab baru yang diajukan atau disetujui.
 ## Draf aktif
 
 - **Bab 1 — Malam Ketika Pedang Padam:** tersedia di [Draft/001.md](../Draft/001.md).
-- **Jumlah kata:** 6.863 kata isi draf (lebih dari batas minimum 5.001 kata).
+- **Jumlah kata:** 6.517 kata isi draf (lebih dari batas minimum 5.001 kata).
 - **Status:** draf untuk ditinjau; belum ACC dan belum menjadi canon.
 - **Titik cerita:** Lin Tian berusia tujuh tahun pada malam keluarganya dimusnahkan. Kedua orang tua kandungnya meninggal. Lin Tian dan lima anak lain selamat dari serangan, lalu ditemukan Wen Shou dari Sekte Pedang Awan Biru.
-- **Catatan:** rincian sementara Bab 1 hanya berlaku sebagai draf sampai disetujui. Jangan gunakan sebagai canon atau melanjutkan Bab 2 sebelum ACC.
+- **Catatan revisi 24 Desember 2026:** seluruh adegan kekerasan Bab 1 telah diaudit dan diperjelas. Akibat luka dan kematian dinyatakan langsung; adegan pelarian, pertempuran Lin Yue bersama A-Lan, kematian keduanya, serta persembunyian anak-anak disusun ulang agar tidak ada pertarungan Lin Yue yang terulang. Hasil revisi tetap draf dan belum menjadi canon.
 
 ## Koreksi gaya — ketegasan adegan kekerasan
 
 - Penulis menetapkan bahwa adegan kekerasan tidak boleh diperhalus atau disamarkan. Akibat fisik harus disebut secara tepat dan eksplisit (misalnya leher terputus, tubuh tertembus, anggota tubuh terputus, atau tokoh tewas), bukan diganti frasa kabur seperti “berhenti melawan”.
 - Aturan permanen telah ditambahkan ke `Novel/Pedoman.md` dan checklist wajib telah ditambahkan ke `Novel/PraKirim.md`.
-- Bab 1 masih berstatus draf. Audit dan revisi seluruh adegan pertarungan Bab 1 dengan standar baru ini masih perlu dilakukan sebelum draf diajukan kembali.
+- Bab 1 telah direvisi pada 24 Desember 2026 untuk menerapkan standar tersebut ke seluruh pertarungan. Revisi masih menunggu penilaian dan ACC penulis.
