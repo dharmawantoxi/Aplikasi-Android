@@ -4,6 +4,15 @@ Berlaku untuk setiap bab baru **dan setiap revisi**, termasuk revisi kecil. Edit
 
 **Rencanakan → tulis utuh → audit kontradiksi → perbaiki → audit ulang → baca sebagai pembaca → verifikasi dan serahkan.** Jika ada masalah, kembali ke perbaikan. Jangan mengirim versi antara untuk menguji gaya, memberi nilai sendiri, atau meminta editor mencari kesalahan. Permintaan audit saja bukan izin menulis ulang.
 
+## Kewajiban membaca repositori sebelum bekerja
+
+- **Sebelum menulis, melanjutkan, merevisi, menerjemahkan, atau mengubah naskah, buka repositori GitHub dan ambil versi terbaru dari branch kerja.** Jangan mengandalkan ingatan, ringkasan percakapan, salinan lama, atau aturan yang tersimpan di konteks.
+- Baca README utama, README Novel, Pedoman.md, PraKirim.md, Kesinambungan.md, Rancangan.md, Progres.md, CharacterBible.md, glosarium/aturan terkait, serta naskah sumber dan bab yang bersambung. Baca dokumen lain yang dirujuk oleh aturan atau dibutuhkan oleh adegan.
+- Jika pekerjaan hanya menyentuh satu bagian, tetap periksa dokumen aturan dan kesinambungan yang relevan serta versi terbaru berkas yang akan diubah. Jangan menganggap isi berkas masih sama dengan pembacaan sesi sebelumnya.
+- Pastikan status ACC/draf, sumber kanon, nomor bab, usia tokoh, waktu, lokasi, luka, hubungan, dan konsekuensi terbuka dari repositori sebelum menyusun kalimat pertama.
+- Jika repositori tidak dapat diakses atau berkas penting gagal diambil, jangan berpura-pura sudah memeriksanya dan jangan menulis berdasarkan tebakan. Jelaskan berkas atau akses yang belum tersedia, lalu minta izin/masukan yang diperlukan.
+- Setelah perubahan, verifikasi kembali isi remote dan tautan berkas. Jangan menyatakan perubahan tersimpan sebelum hasil pembaruan berhasil dan versi terbaru sudah diambil ulang.
+
 ## 1. Tetapkan sumber dan arah
 
 - Baca README, Pedoman, Kesinambungan, Progres, Rancangan, naskah ACC terakhir dan adegan sumber terkait. Untuk bab pengganti, mulai dari akhir bab ACC **sebelumnya**. Pisahkan peristiwa versi yang diganti, draf, rencana rahasia dan fakta resmi. Jangan menggabungkannya. Bila ada konflik kanon yang hanya dapat diputuskan editor, hentikan dan tanyakan hal spesifik itu saja.
@@ -162,6 +171,18 @@ Baca ulang utuh tanpa mengandalkan catatan. Di mana pembaca kehilangan arah, per
 - [ ] Ubah penjelasan batin tokoh lain menjadi tindakan, ekspresi, ucapan, atau akibat lahiriah yang dapat ditangkap POV aktif; jangan menebak isi pikirannya.
 - [ ] Periksa kembali seluruh adegan setelah revisi. Pencarian kata kunci saja tidak cukup untuk meluluskan audit POV.
 
+
+## Audit fungsi setiap kalimat dan narasi pengisi — wajib untuk seluruh naskah
+
+- [ ] Baca seluruh naskah kalimat demi kalimat; jangan hanya menilai fungsi adegan atau mencari kata kunci.
+- [ ] Untuk setiap kalimat, tentukan informasi, pengalaman POV, suasana, karakter, gerak, sebab-akibat, ketegangan, atau konsekuensi yang diberikannya.
+- [ ] Tanyakan: mengapa pembaca perlu mengetahui hal ini sekarang, dan apa yang hilang jika kalimat ini dihapus? Jika tidak ada jawaban konkret, hapus.
+- [ ] Tandai laporan kegiatan tanpa tujuan, termasuk tokoh sekadar mengingat, mengamati, memperhatikan, melihat sekeliling, berjalan, duduk, berdiri, atau mencatat detail tempat tanpa dampak pada keputusan atau kejadian.
+- [ ] Pastikan detail lokasi dan benda benar-benar dipakai untuk memahami gerak, arah, strategi, ancaman, penemuan, atau kesinambungan; jangan membuat daftar tata letak yang tidak digunakan.
+- [ ] Hapus pengulangan informasi yang sudah jelas dari tindakan atau dialog. Jangan menggantinya dengan kalimat penjelas yang mengulang makna sama.
+- [ ] Jika kalimat pengisi dihapus, pastikan tidak ada gerakan, perubahan posisi, waktu, sebab-akibat, atau emosi yang menjadi terputus.
+- [ ] Jangan menambah pengamatan, ingatan, rutinitas, atau gerakan hanya untuk mengejar jumlah kata.
+- [ ] Setelah audit kalimat, baca ulang paragraf dan adegan secara utuh untuk memastikan prosa tetap alami, lancar, konkret, dan tidak terasa seperti laporan.
 
 ## Audit pilihan kata dan kealamian bahasa
 - [ ] Apakah setiap kalimat langsung dipahami pada pembacaan pertama?
