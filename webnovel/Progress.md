@@ -1,9 +1,11 @@
 # Throne of Bones — Translation Progress
 
-**0 approved English chapters · no active translation source.**
+**0 approved English chapters · 1 approved Indonesian source awaiting translation.**
 
-No Indonesian chapter has been approved for translation yet. Begin translation only after the corresponding Indonesian manuscript receives the user's explicit **ACC**. Translate that exact approved version, split it into platform-ready English chapters according to `Novel/Pedoman.md` and `README.md`, and update this file and the glossary only after the approved source exists.
+Source of truth: Novel/001.md (Chapter 1, approved 24 December 2026). Translate only this exact approved text. The previous translation set remains cancelled.
 
 | Indonesian source chapter | English chapters | Status |
 |---|---:|---|
-| Chapter 1 | — | Waiting for Indonesian manuscript and approval |
+| Chapter 1 — Malam Ketika Pedang Padam | — | Approved source; translation pending |
+
+Translate every source passage once, preserving scene order, viewpoint, dialogue, injuries, deaths, character knowledge and uncertainty. Split into sequential NNN.md files at natural scene endings, aiming for 2,300–2,700 story words each. Update this table and Glossary.md after verifying complete coverage and word counts.
