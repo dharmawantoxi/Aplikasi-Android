@@ -115,3 +115,8 @@ Atas instruksi pengguna, temuan audit diperiksa kembali terhadap teks terbaru se
 
 
 - **Pemeriksaan akhir Bab 3 setelah pembacaan ulang adegan pascapertarungan:** pengulangan uraian luka bahu A-Shun pada pemeriksaan Tabib Qiu dihapus; perintah Wen Shou menambah dua penjaga yang sebelumnya diulang juga dipadatkan. Hitungan kata diperbarui setelah perubahan ini: Bab 1 6.158; Bab 2 6.554; Bab 3 5.537. Ketiganya tetap draf dan belum ACC.
+
+
+## Aturan kerja permanen — audit Draft sebagai satu rangkaian cerita
+
+Pada 24 Desember 2026, pengguna menetapkan bahwa setiap Draft bab wajib diaudit sebagai satu rangkaian cerita, bukan secara terpisah. Sebelum menulis bab berikutnya, penulis wajib membaca seluruh Draft terdahulu dan dokumen acuan terbaru. Setelah menulis atau merevisi, penulis wajib mengaudit ulang seluruh rangkaian Draft dari Bab 1 hingga bab terbaru, memeriksa seluruh kategori kesinambungan dan dampak perubahan lintas bab. Aturan ini dimasukkan ke Pedoman.md, PraKirim.md, dan Kesinambungan.md serta berlaku untuk semua bab, revisi, dan terjemahan berikutnya. Tidak cukup memeriksa bab terbaru atau bab sebelumnya saja. Draf yang belum ACC tetap bukan canon, tetapi wajib menjadi konteks sementara untuk kelanjutan. Setiap temuan dan perubahan harus dicatat, dan bab tidak diserahkan jika masih ada kontradiksi yang diketahui.
