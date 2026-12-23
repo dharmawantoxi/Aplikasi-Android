@@ -386,3 +386,15 @@ Jangan membuat tokoh mengucapkan informasi, niat, ancaman, atau keadaan yang sud
 ## Sebab-akibat dan kesinambungan gerak dalam adegan — aturan wajib
 
 Setiap perubahan keadaan fisik harus memiliki sebab yang terlihat atau sudah jelas dibangun sebelumnya. Jangan menulis tokoh tiba-tiba roboh, terluka, kehilangan senjata, berpindah posisi, atau tewas setelah tindakan yang hubungannya tidak diterangkan. Dalam adegan pertarungan, pastikan pembaca dapat membedakan serangan yang mengenai sasaran, luka yang ditimbulkan, dampak luka terhadap gerak, dan tindakan yang mengakhiri perlawanan. Jika tokoh sudah menerima luka mematikan dan akhirnya tumbang karenanya, tunjukkan hubungan itu melalui kondisi luka dan melemahnya tubuh; jangan menyisipkan gerakan senjata yang ambigu sehingga tampak seperti serangan pembunuh baru. Jika serangan terakhir memang menjadi penyebab kematian, tuliskan gerak, sasaran, dan akibatnya secara eksplisit. Jangan biarkan pembaca menebak penyebab jatuh atau kematian.
+
+
+## Audit POV berbasis sumber kesadaran — aturan wajib
+
+Pemeriksaan POV tidak boleh berhenti pada kata ganti atau sebutan kekerabatan. Setiap kalimat harus diuji berdasarkan sumber informasi dan kesadaran: apakah kalimat itu menyampaikan pikiran, niat, pemahaman, pengetahuan, ingatan, perasaan, sensasi, keputusan, atau penilaian batin tokoh yang bukan fokus adegan? Jika ya, kalimat tersebut tidak boleh berada dalam narasi orang ketiga terbatas, kecuali informasi itu memang dapat diamati secara langsung dan ditulis sebagai tindakan atau tanda lahiriah.
+
+- Dalam adegan yang berfokus pada Lin Tian, jangan menulis bahwa Shen Yue memahami, mendengar, mengetahui, menginginkan, mengingat, atau merasakan sesuatu sebagai fakta batin. Tampilkan gerak, ekspresi, ucapan, dan akibat yang benar-benar dapat ditangkap Tian. Prinsip yang sama berlaku untuk setiap tokoh fokus dan semua tokoh lain.
+- Jangan menyamarkan akses ke pikiran tokoh lain dengan kata kerja seperti “tahu”, “memahami”, “menyadari”, “merasa”, “berharap”, “berniat”, “mendengar”, atau “mengingat”. Kata-kata itu harus diperiksa konteksnya: apakah pengalaman tersebut milik tokoh fokus atau hanya disimpulkan penulis tentang tokoh lain?
+- Bila tindakan tokoh lain sudah cukup menyampaikan maksud, tulis tindakannya saja. Jangan menambahkan penjelasan tentang apa yang dipahami atau diniatkan tokoh itu.
+- Catat satu POV aktif untuk setiap adegan sebelum penyuntingan. Audit semua kalimat dari awal sampai akhir adegan, termasuk kalimat transisi, deskripsi aksi, atribusi dialog, dan penutup. Perubahan fokus hanya sah setelah pemisah adegan yang jelas.
+- Pemeriksaan kata kunci hanyalah alat bantu, bukan bukti bahwa POV sudah benar. Lakukan pembacaan kalimat demi kalimat dengan pertanyaan: “Siapa yang bisa mengetahui hal ini di dalam adegan, dan melalui apa?” Jika jawabannya hanya penulis atau tokoh lain, tulis ulang dari hal yang dapat diamati tokoh fokus atau pindahkan ke adegan baru.
+
