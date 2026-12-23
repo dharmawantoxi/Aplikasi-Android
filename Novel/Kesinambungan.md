@@ -4,7 +4,7 @@
 
 ## Titik awal
 
-Penulisan cerita dimulai kembali dari Bab 1. Draf Bab 1–4 sebelumnya telah dibatalkan dan tidak menjadi sumber cerita, bahan sambungan, atau canon.
+Penulisan cerita dimulai dari Bab 1. Belum ada fakta dari naskah bab yang dicatat sebagai canon.
 
 Tidak ada peristiwa, karakter tambahan, hubungan, lokasi, luka, benda, petunjuk, teknik, kemampuan, urutan kejadian, atau informasi tokoh dari draf tersebut yang boleh dibawa ke naskah baru kecuali penulis menetapkannya kembali secara eksplisit.
 
@@ -37,4 +37,4 @@ Catat hanya fakta yang benar-benar muncul dan telah memiliki status yang jelas. 
 | 1 | Belum ditulis ulang | Titik awal baru |
 | 2 dan seterusnya | Belum ditulis | Menunggu perkembangan cerita |
 
-**Peringatan:** jangan mengisi catatan ini dengan mengingat kembali draf Bab 1–4 yang dibatalkan. Semua fakta cerita harus berasal dari keputusan penulis yang masih berlaku atau naskah baru.
+**Peringatan:** jangan mengisi catatan ini berdasarkan ingatan atau asumsi. Semua fakta cerita harus berasal dari keputusan penulis yang masih berlaku atau naskah baru.
