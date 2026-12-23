@@ -231,3 +231,13 @@ Baca ulang utuh tanpa mengandalkan catatan. Di mana pembaca kehilangan arah, per
 - [ ] Setelah pergantian penutur yang berpotensi ambigu, gunakan nama tokoh, tindakan yang jelas, atau atribusi singkat. Jangan mengandalkan pola tanya-jawab saja jika ada lebih dari dua tokoh atau konteks panjang.
 - [ ] Pastikan tindakan yang menjadi atribusi benar-benar dilakukan oleh penutur yang disebut dan tidak mengaburkan siapa yang berbicara.
 - [ ] Baca dialog tanpa melihat paragraf sebelumnya: setiap baris harus tetap dapat dipetakan kepada penutur yang benar. Jika tidak, tambahkan atribusi secukupnya tanpa menempelkan tag mekanis pada semua baris.
+
+## 8. Audit atribusi dialog untuk semua bab
+
+- [ ] Periksa seluruh dialog dari awal sampai akhir, termasuk percakapan pendek, adegan dengan tiga tokoh atau lebih, dan dialog saat aksi berlangsung.
+- [ ] Setiap pergantian penutur dapat dikenali tanpa menebak dari pola tanya-jawab. Tambahkan nama, tindakan, atau atribusi singkat pada titik yang berpotensi ambigu.
+- [ ] Pastikan suara dari luar adegan, teriakan, ucapan dari balik pintu, dan dialog di tengah keributan memiliki sumber yang jelas. Jika identitas memang belum diketahui POV, nyatakan bahwa penuturnya belum dikenali.
+- [ ] Pastikan atribusi benar-benar cocok dengan tokoh yang berbicara; periksa agar tindakan naratif tidak membuat pembaca salah mengira penuturnya.
+- [ ] Periksa sasaran setiap panggilan dan perintah, terutama jika ada beberapa tokoh yang bisa menjadi penerima.
+- [ ] Jangan menempelkan tag secara mekanis pada semua baris yang sudah jelas. Tambahkan penanda secukupnya agar prosa tetap alami.
+- [ ] Setelah perbaikan, baca ulang seluruh adegan dan pastikan tidak ada dialog yang masih membuat pembaca menebak siapa penuturnya.
