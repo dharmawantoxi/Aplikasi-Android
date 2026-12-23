@@ -34,3 +34,6 @@ Hanya bab yang secara eksplisit disetujui pengguna yang boleh dihitung sebagai b
 
 
 - **Revisi dialog Bab 1:** kalimat “Jangan rusak anak itu ... Perintahnya hidup-hidup” diganti karena atribusinya janggal dan kalimat kedua tidak lengkap secara tata bahasa. Menjadi: “Lelaki itu mengendurkan cengkeramannya sedikit. ‘Anak ini harus tetap hidup,’ gumamnya.” Prinsip kewajaran dialog dan pembedaan ucapan/pikiran ditambahkan ke Pedoman serta PraKirim.
+
+
+- **Aturan dialog diperjelas:** tokoh tidak boleh mengucapkan hal yang sudah jelas ditunjukkan oleh tindakan atau konteks, kecuali ucapan tersebut memiliki fungsi tambahan yang nyata. Jika tindakan sudah menyampaikan maksud, biarkan tindakan berdiri sendiri; jangan mengganti dialog yang dihapus dengan narasi yang mengulang makna sama. Aturan dimasukkan ke Pedoman.md dan checklist audit ke PraKirim.md. Pada Draft/001.md, gumaman “Anak ini harus tetap hidup” dihapus karena hanya mengulang bahwa penyerang sedang mempertahankan Lin Tian hidup-hidup.
