@@ -398,3 +398,16 @@ Pemeriksaan POV tidak boleh berhenti pada kata ganti atau sebutan kekerabatan. S
 - Catat satu POV aktif untuk setiap adegan sebelum penyuntingan. Audit semua kalimat dari awal sampai akhir adegan, termasuk kalimat transisi, deskripsi aksi, atribusi dialog, dan penutup. Perubahan fokus hanya sah setelah pemisah adegan yang jelas.
 - Pemeriksaan kata kunci hanyalah alat bantu, bukan bukti bahwa POV sudah benar. Lakukan pembacaan kalimat demi kalimat dengan pertanyaan: “Siapa yang bisa mengetahui hal ini di dalam adegan, dan melalui apa?” Jika jawabannya hanya penulis atau tokoh lain, tulis ulang dari hal yang dapat diamati tokoh fokus atau pindahkan ke adegan baru.
 
+
+
+## Pilihan kata dan kealamian bahasa — aturan wajib
+
+1. Gunakan bahasa Indonesia yang alami, jelas, dan lazim dipakai. Utamakan kata yang langsung dipahami pembaca pada pembacaan pertama.
+2. Jangan memakai ungkapan yang secara tata bahasa mungkin benar, tetapi terasa janggal, kaku, atau seperti terjemahan langsung dari bahasa asing.
+3. Pilih kata berdasarkan maksud sebenarnya. Jika maksudnya menangkap seseorang tanpa membunuhnya, tulis “menangkap hidup-hidup”, bukan ungkapan kabur seperti “mencari anak yang hidup”.
+4. Hindari kalimat dialog yang terlalu formal, berbunga-bunga, dibuat-buat, atau terdengar seperti petuah jika situasinya tidak menuntutnya.
+5. Sesuaikan pilihan kata, panjang kalimat, dan cara berpikir dengan usia, pengalaman, watak, kedudukan, serta keadaan tokoh. Anak tujuh tahun tidak berbicara seperti orang dewasa yang sedang menyampaikan nasihat.
+6. Jangan memaksakan kalimat agar terdengar bijaksana atau dramatis. Kejelasan dan kewajaran lebih penting daripada kesan puitis.
+7. Periksa narasi, dialog, monolog batin, deskripsi, dan terjemahan. Baca setiap kalimat seolah-olah diucapkan atau dipikirkan manusia sungguhan. Jika terdengar aneh, sulit diucapkan, atau membuat pembaca harus menafsirkan ulang maksudnya, tulis ulang.
+8. Periksa kata yang berulang, susunan kalimat yang berbelit, pengulangan informasi, dan ungkapan yang tidak sesuai dengan latar dunia persilatan.
+9. Jangan menyebut hubungan atau gelar yang belum terbentuk. Tokoh yang baru bertemu tidak otomatis disebut guru, murid, sahabat, atau keluarga.
