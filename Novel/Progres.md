@@ -31,3 +31,6 @@ Hanya bab yang secara eksplisit disetujui pengguna yang boleh dihitung sebagai b
 
 
 - **Prinsip kerja baru ditambahkan:** setiap koreksi atau perbaikan yang disepakati penulis wajib dievaluasi dan, bila bersifat umum, diubah menjadi aturan tertulis dalam Pedoman.md; aturan pemeriksaan ditambahkan ke PraKirim.md; perubahan penting dicatat di Progres.md. Aturan baru harus diterapkan pada seluruh bab, revisi, dan terjemahan berikutnya, serta diverifikasi di repo. Penulis tidak perlu meminta hal ini berulang kali.
+
+
+- **Revisi dialog Bab 1:** kalimat “Jangan rusak anak itu ... Perintahnya hidup-hidup” diganti karena atribusinya janggal dan kalimat kedua tidak lengkap secara tata bahasa. Menjadi: “Lelaki itu mengendurkan cengkeramannya sedikit. ‘Anak ini harus tetap hidup,’ gumamnya.” Prinsip kewajaran dialog dan pembedaan ucapan/pikiran ditambahkan ke Pedoman serta PraKirim.
