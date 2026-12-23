@@ -21,7 +21,7 @@ Berlaku untuk setiap bab baru **dan setiap revisi**, termasuk revisi kecil. Edit
 
 ## 2. Tulis untuk pembaca yang cepat kehilangan minat
 
-**Jika belum ada bab reboot yang ACC, jangan menyebut draf sebagai canon.** Bila penulis meminta kelanjutan berurutan, gunakan draf reboot terbaru sebagai sambungan sementara. Jika sudah ada bab ACC, gunakan naskah ACC terbaru sebagai sumber fakta dan kesinambungan. Mulai dari tekanan emosional penutup sebelumnya. Tulis prosa Indonesia modern yang akrab, sinematik, orisinal dan sesuai dunia persilatan. Narasi dominan. Pakai orang ketiga terbatas, pindah fokus saat berganti adegan dengan penanda tempat, waktu atau hubungan sebab yang jelas.
+**Jika belum ada bab yang ACC, jangan menyebut draf sebagai canon.** Untuk awal proyek atau saat penulis meminta mulai ulang, tulis Bab 1 dari awal berdasarkan Pedoman dan keputusan penulis yang masih berlaku. Untuk kelanjutan berurutan yang diminta penulis, gunakan naskah canon dan draf aktif yang belum dibatalkan sebagai konteks sementara. Mulai dari keadaan dan tekanan terakhir yang benar-benar berlaku. Tulis prosa Indonesia modern yang akrab, sinematik, orisinal dan sesuai dunia persilatan. Narasi dominan. Pakai orang ketiga terbatas, pindah fokus saat berganti adegan dengan penanda tempat, waktu atau hubungan sebab yang jelas.
 
 - Pangkas kejadian yang tidak mengubah pilihan, risiko, hubungan, pengetahuan atau emosi. Jangan memangkas gerakan penghubung hingga adegan terasa seperti gambar terputus. Ikuti perhatian tokoh: pemicu, gerak, reaksi, benturan dan akibat. Variasikan panjang kalimat dan paragraf; hindari laporan kegiatan, pengulangan subjek dan satu paragraf untuk setiap gerakan.
 - Kenalkan tokoh, istilah dan kemampuan lewat tindakan yang mudah dibayangkan. Gunakan nama bila rujukan kabur. Hindari tokoh sampingan berlebihan, daftar logistik, sejarah panjang, perjalanan dan latihan rutin tanpa perkembangan. Ringkas perpindahan yang aman; perlambat momen penting agar akibatnya terasa.
@@ -120,7 +120,7 @@ Baca ulang utuh tanpa mengandalkan catatan. Di mana pembaca kehilangan arah, per
 ## Audit penetapan fokus dan perpindahan POV
 - [ ] Nyatakan secara internal siapa tokoh fokus pada awal setiap adegan.
 - [ ] Jika perhatian berpindah ke tokoh lain yang menjadi pusat pengalaman, tandai pergantian adegan dan tetapkan POV baru secara jelas.
-- [ ] Periksa sebutan kekerabatan berdasarkan POV yang sedang aktif; jangan menyebut Shen Yue sebagai “ibunya” dalam adegan yang mengikuti Shen Yue.
+- [ ] Periksa sebutan kekerabatan berdasarkan POV yang sedang aktif; jangan memakai sebutan keluarga dari sudut pandang tokoh lain.
 - [ ] Jangan menyamakan perubahan nama tokoh atau fokus kamera dengan perpindahan POV.
 - [ ] Jika tokoh fokus meninggal, jangan menyampaikan kejadian setelah kematiannya dari kesadaran tokoh tersebut; pindahkan POV secara jelas jika perlu.
 
@@ -222,8 +222,7 @@ Baca ulang utuh tanpa mengandalkan catatan. Di mana pembaca kehilangan arah, per
 - [ ] Jika tokoh menduga motif tersembunyi, periksa dasar pengamatannya dan tandai sebagai dugaan, bukan kepastian.
 - [ ] Periksa apakah jawaban tokoh lain benar-benar menjawab pertanyaan dan sesuai dengan hal yang ia ketahui.
 - [ ] Cocokkan sapaan dengan hubungan yang sudah resmi terbentuk pada waktu adegan; jangan memakai status hubungan dari masa depan.
-- [ ] Audit penyebutan Wen Shou oleh Luo Jian: “Guru” dalam percakapan pribadi, “Pemimpin Puncak” dalam urusan resmi/di hadapan pihak luar; jangan menyebut nama pribadi tanpa alasan.
-- [ ] Audit cara Tian menyebut Wen Shou sebelum ia resmi menjadi muridnya; gunakan “Pemimpin Puncak” dalam percakapan dengan murid lain, kecuali naskah telah membangun sapaan lain secara eksplisit.
+- [ ] Audit cara tokoh menyebut guru, atasan, pemimpin, tetua, dan pihak yang lebih tinggi sesuai hubungan serta situasi yang sudah dibangun dalam naskah.
 
 
 ## Audit atribusi dialog per giliran — wajib
@@ -243,15 +242,7 @@ Baca ulang utuh tanpa mengandalkan catatan. Di mana pembaca kehilangan arah, per
 - [ ] Setelah perbaikan, baca ulang seluruh adegan dan pastikan tidak ada dialog yang masih membuat pembaca menebak siapa penuturnya.
 
 
-## Audit khusus kesinambungan reboot Bab 1–3
-- [ ] Cedera lutut kanan Tian berasal dari benturan pada bibir batu saluran air di Bab 1; nyeri berlanjut secara wajar pada Bab 2–3.
-- [ ] Luka bahu A-Shun berasal dari serangan Bab 1 dan terbuka kembali saat ia memaksa lengan kiri pada Bab 3.
-- [ ] Kedatangan Wen Shou di jembatan memiliki sebab yang sudah ditanam: Shen Yue mengirim pesan ke pos barat bahwa anak-anak menuju jembatan sebelum serangan mencapai halaman dalam.
-- [ ] Surat rombongan Balai Dalam hanya meminta Tian dibawa dan barangnya diperiksa; surat tidak menyebut keping logam. Bukti pengetahuan tentang keping berasal dari gambar/catatan pada penyusup.
-- [ ] Dugaan koordinasi antara rombongan surat dan penyusup dinyatakan sebagai dugaan sampai ada bukti.
-- [ ] Lin Tian tetap berbicara dan mengambil kesimpulan sesuai usia tujuh tahun; kecerdasannya tidak boleh berubah menjadi suara penyelidik dewasa.
-- [ ] Periksa sapaan Wen Shou: Luo Jian memakai “Guru” secara pribadi dan “Pemimpin Puncak” secara resmi; Tian belum resmi menjadi muridnya dalam draf 1–3.
-- [ ] CharacterBible hanya memuat tokoh dan fakta reboot yang relevan. Tokoh lama yang tidak muncul tidak boleh tercampur dengan tokoh reboot.
+
 
 ## Audit pengetahuan dan informasi benda
 
