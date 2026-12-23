@@ -132,3 +132,9 @@ Baca ulang utuh tanpa mengandalkan catatan. Di mana pembaca kehilangan arah, per
 - [ ] Bedakan dialog lisan, gumaman yang terdengar, bisikan, dan pikiran batin; jangan menarasikan pikiran sebagai ucapan atau sebaliknya.
 - [ ] Hindari frasa seperti “berkata kepada dirinya sendiri” jika atribusi sederhana seperti “bergumam” lebih alami; pastikan tokoh fokus memang dapat mendengar ujaran tersebut.
 - [ ] Periksa kelengkapan tata bahasa, makna, dan pengulangan dalam setiap dialog, terutama kalimat perintah atau informasi penting.
+
+
+## Audit dialog yang mengulang tindakan atau konteks
+- [ ] Tidak ada dialog yang hanya menyuarakan niat, keadaan, ancaman, atau informasi yang sudah jelas dari tindakan dan konteks adegan.
+- [ ] Setiap dialog yang menyampaikan hal yang tampak harus memiliki fungsi tambahan yang nyata; jika tidak, hapus dan biarkan tindakan berbicara.
+- [ ] Setelah menghapus dialog berulang, pastikan narasi tidak mengulang makna yang sama dengan kalimat penjelas.
