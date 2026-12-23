@@ -258,3 +258,30 @@ Baca ulang utuh tanpa mengandalkan catatan. Di mana pembaca kehilangan arah, per
 - Lacak siapa yang telah melihat, memegang, mengetahui keberadaan, atau mengetahui makna setiap benda/petunjuk penting pada seluruh adegan sebelumnya.
 - Pastikan pertanyaan dan reaksi tokoh konsisten dengan informasi yang sudah mereka terima. Jangan menanyakan ulang hal yang baru saja disaksikan atau dilaporkan kepada mereka.
 - Periksa khusus adegan yang berurutan: penulis tidak boleh membuat tokoh lupa pada tindakan yang terjadi tepat sebelum dialog berikutnya.
+
+## Audit kesinambungan menyeluruh — wajib, tanpa pengecualian
+
+**Tidak boleh ada kontradiksi jenis apa pun.** Daftar berikut wajib diperiksa pada setiap bab baru, revisi, penyuntingan, dan terjemahan. Audit bukan tugas editor; penulis wajib menemukan dan memperbaiki masalah sendiri sebelum menyerahkan naskah.
+
+- [ ] **Identitas/karakter:** nama, alias, gelar, sapaan, usia, penampilan, watak, suara, motivasi, tujuan, hubungan, kesetiaan, dan status.
+- [ ] **Pengetahuan tiap tokoh:** apa yang diketahui, tidak diketahui, diduga, dilihat, didengar, diberitahukan, dipercaya, dan dirahasiakan; sumber dan waktu informasi diterima; siapa yang hadir ketika informasi disampaikan.
+- [ ] **Kronologi:** urutan peristiwa, waktu, tanggal, durasi, jeda, usia, perjalanan, latihan, pemulihan, dan konsistensi urutan antarbab.
+- [ ] **Lokasi/geografi:** posisi, arah, jarak, rute, tata ruang, akses masuk/keluar, waktu tempuh, medan, dan posisi tokoh dalam adegan.
+- [ ] **Kondisi fisik:** luka, bekas luka, penyakit, racun, kelelahan, stamina, pemulihan, keterbatasan, pakaian, dan perlengkapan.
+- [ ] **Kemampuan/kekuatan:** ranah, tingkat, teknik, pengalaman, batas, biaya penggunaan, sumber daya, dan hasil pertarungan.
+- [ ] **Benda/bukti:** kepemilikan, lokasi, kondisi, ciri, perpindahan tangan, siapa yang melihat/memegang, serta apa yang diketahui tentang fungsi dan maknanya.
+- [ ] **Hubungan/status/kewenangan:** keluarga, guru-murid, jabatan, gelar, hierarki, wewenang, perjanjian, janji, utang, konflik, dan perubahan relasi.
+- [ ] **Aturan dunia:** hukum, adat, organisasi, politik, ekonomi, sejarah, geografi, sistem kultivasi, teknik, artefak, obat, racun, dan batasan yang telah ditetapkan.
+- [ ] **Sebab-akibat/logika:** alasan tindakan, sumber informasi, keputusan, konsekuensi, akses, peluang, dan hasil yang harus masuk akal berdasarkan kejadian sebelumnya.
+- [ ] **POV dan adegan:** batas pengetahuan POV, perpindahan POV, siapa hadir/dapat mendengar, atribusi dialog, kata ganti, dan konsistensi istilah.
+- [ ] **Terjemahan:** fakta, urutan, hubungan, tingkat kepastian, istilah, dan suara karakter sama dengan naskah sumber yang disetujui.
+
+### Cara menjalankan audit
+
+1. Baca dokumen acuan dan seluruh bab yang terkait dari versi repo terbaru.
+2. Susun urutan kejadian dan catatan per tokoh sebelum menyimpulkan suatu detail benar atau salah.
+3. Bandingkan setiap fakta baru dengan fakta terdahulu; periksa kontradiksi eksplisit maupun tersirat, bukan hanya pencarian kata yang sama.
+4. Periksa setiap adegan untuk memastikan siapa hadir, siapa melihat/mendengar, apa yang diketahui, benda dan luka yang dibawa, kemampuan yang tersedia, serta perubahan posisi dan waktu.
+5. Periksa ulang semua bagian terdampak setelah memperbaiki satu masalah. Satu perbaikan tidak boleh menciptakan masalah baru.
+6. Perbarui CharacterBible, Kesinambungan, glosarium, atau dokumen terkait bila fakta atau aturan berubah. Catat pekerjaan di Progres.
+7. Jangan menyerahkan bab jika masih ada kontradiksi yang diketahui, fakta yang saling bertentangan, atau celah logika yang belum diselesaikan. Jika sumber acuan sendiri bertentangan, hentikan asumsi dan tandai konflik untuk diselesaikan terlebih dahulu.
