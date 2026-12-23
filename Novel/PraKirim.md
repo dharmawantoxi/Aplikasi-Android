@@ -152,3 +152,12 @@ Baca ulang utuh tanpa mengandalkan catatan. Di mana pembaca kehilangan arah, per
 - [ ] Serangan yang mengenai sasaran, luka yang dihasilkan, dampak luka pada gerak, dan serangan penentu dibedakan dengan jelas.
 - [ ] Jika kematian disebabkan akumulasi luka sebelumnya, narasi menunjukkan kondisi luka dan melemahnya tubuh; jika disebabkan serangan terakhir, gerak, sasaran, dan akibat serangan ditulis eksplisit.
 - [ ] Tidak ada frasa gerak senjata yang ambigu (misalnya “menarik pedang”) pada titik penting yang membuat pembaca menebak apakah senjata dicabut, ditarik dari sasaran, atau digunakan menyerang.
+
+
+## Audit sumber kesadaran POV — wajib untuk setiap adegan
+- [ ] Catat satu tokoh fokus untuk setiap adegan sebelum mengaudit naskah.
+- [ ] Baca setiap kalimat, bukan hanya mencari kata “ibunya”, “ayahnya”, atau kata ganti.
+- [ ] Tandai setiap kata kerja batin/persepsi: tahu, memahami, menyadari, merasa, ingin, berharap, berniat, mengingat, mendengar, melihat, mengenali, mengira, dan bentuk sejenis. Pastikan pengalaman itu milik POV aktif atau benar-benar dapat diamati.
+- [ ] Hapus atau tulis ulang klaim tentang pikiran, niat, pengetahuan, ingatan, perasaan, sensasi, dan keputusan batin tokoh selain POV aktif.
+- [ ] Ubah penjelasan batin tokoh lain menjadi tindakan, ekspresi, ucapan, atau akibat lahiriah yang dapat ditangkap POV aktif; jangan menebak isi pikirannya.
+- [ ] Periksa kembali seluruh adegan setelah revisi. Pencarian kata kunci saja tidak cukup untuk meluluskan audit POV.
