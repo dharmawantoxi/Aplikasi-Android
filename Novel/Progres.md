@@ -1,16 +1,20 @@
 # Progres — Takhta di Atas Tulang Belulang
 
-**3 dari 3.000 bab disetujui · Bab 3 menjadi canon pada 24 Desember 2026.**
+**3 dari 3.000 bab disetujui · ACC penuh Bab 1–3 dikonfirmasi editor pada 24 Desember 2026, mencakup seluruh perubahan terakhir pada naskah resmi.**
 
 ## Status saat ini
 
-- Bab 1 mendapat **ACC penuh pada 24 Desember 2026** dan menjadi canon melalui [Novel/001.md](001.md).
-- Bab 1 — **Malam Ketika Pedang Padam** — jumlah kata yang tercatat sebelumnya: 6.560.
+- Bab 1 mendapat **ACC penuh pada 24 Desember 2026**, dikonfirmasi ulang setelah perubahan terakhir, dan menjadi canon melalui [Novel/001.md](001.md).
+- Bab 1 — **Malam Ketika Pedang Padam** — naskah revisi mendapat ACC penuh pada 24 Desember 2026; jumlah kata isi cerita kini **7.931** (sebelumnya 6.560). Salinan sumber: [Draft/001.md](../Draft/001.md).
 - Lin Tian berusia tujuh tahun pada malam kehancuran keluarga Lin.
 - Bab 2 — **Jejak yang Belum Padam** — mendapat **ACC penuh pada 24 Desember 2026** dan menjadi canon melalui [Novel/002.md](002.md). Sumber draf yang disetujui: [Draft/002.md](../Draft/002.md).
-- Jumlah Bab 2: **5.214 kata isi cerita**, dihitung berdasarkan pemisahan spasi, tanpa judul, pemisah adegan, atau penanda kutipan.
-- Bab 3 — **Gerbang di Ujung Aliran** — mendapat **ACC penuh pada 24 Desember 2026** dan menjadi canon melalui [Novel/003.md](003.md). Sumber yang disetujui: [Draft/003.md](../Draft/003.md). Jumlah: **5.143 kata isi cerita**, dihitung berdasarkan pemisahan spasi tanpa judul, pemisah adegan, atau penanda kutipan.
-- Terjemahan Inggris Bab 1 dan Bab 2 masih tertunda. Bab 3 juga menunggu giliran; penomoran WebNovel harus tetap berurutan dari sumber canon Bab 1.
+- Jumlah Bab 2 kini **5.990 kata isi cerita** (sebelumnya 5.214), dihitung berdasarkan pemisahan spasi, tanpa judul, pemisah adegan, atau penanda kutipan.
+- Bab 3 — **Gerbang di Ujung Aliran** — naskah revisi mendapat **ACC penuh pada 24 Desember 2026** dan menjadi canon melalui [Novel/003.md](003.md). Sumber yang disetujui: [Draft/003.md](../Draft/003.md). Jumlah kini **5.906 kata isi cerita** (sebelumnya 5.143), dihitung berdasarkan pemisahan spasi tanpa judul, pemisah adegan, atau penanda kutipan.
+- **Terjemahan Inggris Bab 1, Bab 2, dan Bab 3 ditunda atas perintah editor** (“untuk terjemahan tunggu perintah saya”, 24 Desember 2026). Naskah canon ketiganya sudah siap diterjemahkan, tetapi jangan menerjemahkan dan jangan menyentuh `webnovel/` sebelum editor memberi perintahnya. Bila perintah itu datang, penomoran WebNovel harus tetap berurutan dari sumber canon Bab 1.
+- Panjang bab: sejak 24 Desember 2026 minimal **2.500 kata isi cerita** per bab, target biasa 2.500–4.000. Batas sebelumnya 5.000 kata; Bab 1–3 tetap berlaku tanpa perubahan.
+- Revisi draf Bab 1–3 (permintaan penulis, 24 Desember 2026): temuan audit diperbaiki di [Draft/001.md](../Draft/001.md) (7.931 kata isi cerita), [Draft/002.md](../Draft/002.md) (5.990), dan [Draft/003.md](../Draft/003.md) (5.906). Revisi itu kini sudah mendapat ACC. Pemeriksaan wajib dijalankan **dua putaran** pada hari yang sama; putaran kedua membaca ulang seluruh naskah dari awal sampai akhir dan hasilnya ada di bagian “Pemeriksaan ulang menyeluruh putaran kedua”. **Belum ACC.** Naskah resmi `Novel/001.md`–`003.md`, status ACC, dan terjemahan Inggris tidak berubah sampai editor memberi ACC atas revisi. Rincian perubahan ada di bagian “Revisi draf Bab 1–3” pada “Catatan editorial”.
+- Pemeriksaan wajib: sejak 24 Desember 2026 setiap bab baru dan setiap revisi wajib melewati seluruh daftar periksa di [PraKirim.md](PraKirim.md), termasuk “Daftar periksa wajib tiap bab (A–H)” di akhir dokumen; hasilnya dicatat dalam daftar temuan internal. Daftar itu dipakai pula untuk menilai Bab 1–3 di bawah ini.
+- Cara memeriksa draf revisi: naskah dibaca ulang paragraf demi paragraf, setiap dialog diuji penutur dan lawan bicaranya, luka dan benda setiap tokoh ditelusuri dari awal sampai akhir bab, keadaan keluar tiap bab dicocokkan dengan masuk bab berikutnya, lalu dijalankan pemeriksaan mekanis (jumlah kata, keseimbangan tanda kutip, spasi, baris kosong, kalimat terulang). Hasil akhirnya ada pada butir “Hasil pemeriksaan terakhir” dan pada “Pemeriksaan ulang menyeluruh putaran kedua” di akhir bagian ini.
 
 ## Ringkasan canon Bab 1
 
@@ -46,8 +50,8 @@ Fakta berikut ditetapkan oleh naskah Bab 2 yang telah mendapat ACC:
 ## Catatan terjemahan
 
 - Sumber canon: Novel/001.md, Novel/002.md, dan Novel/003.md.
-- Status: terjemahan Bab 1 dan Bab 2 belum dimulai; Bab 3 menunggu giliran setelah keduanya agar nomor WebNovel berurutan.
-- Ikuti webnovel/README.md: pecah di akhir adegan alami, target 2.300–2.700 kata isi cerita per bab Inggris, dan pastikan seluruh sumber diterjemahkan tepat satu kali.
+- Status: **belum dimulai dan sengaja ditahan.** Pada ACC Bab 1–3, 24 Desember 2026, editor memerintahkan “untuk terjemahan tunggu perintah saya”. Jangan menerjemahkan dan jangan mengubah `webnovel/` sebelum perintah itu diberikan. Bila sudah diperintahkan, kerjakan berurutan mulai Bab 1 agar nomor WebNovel berurutan.
+- Ikuti webnovel/README.md: pecah di akhir adegan alami bila bab jauh lebih panjang daripada target, target 2.300–2.700 kata isi cerita per bab Inggris, dan pastikan seluruh sumber diterjemahkan tepat satu kali.
 
 
 - 24 Desember 2026 — PraKirim.md diperkuat dengan protokol operasional wajib Gerbang A–F: kunci acuan sebelum menulis, rancang fungsi adegan, uji kebutuhan setiap dialog, tulis dalam batas fakta yang ditetapkan, lakukan dua putaran audit, lalu audit ulang dan hentikan penyerahan jika masih ada temuan. Penekanan khusus: jangan membangun rentetan tanya-jawab untuk menjelaskan keadaan kepada pembaca; utamakan tindakan/narasi bila lebih alami. Ini memperjelas pelaksanaan Pedoman yang sudah ada, bukan mengubah canon atau status Bab 2.
@@ -73,3 +77,420 @@ Lin Tian, Sun Ke, Gu Yan, dan lima anak lainnya melanjutkan perjalanan melalui a
 - 24 Desember 2026 — Setelah evaluasi bahwa adegan pertarungan di aliran masih mengulang pola Bab 2, konflik utama Draft/003.md dibangun ulang sebagai penyelamatan saat luapan sungai mendadak. Struktur penyergapan, duel penjaga, lawan tewas, dan tawanan yang ditinggalkan dihapus. Konsekuensi baru: Lin Bo hampir hanyut, kantong obat dan kain pembalut hilang, luka Lin Tian terbuka lagi, dan kondisi Sun Ke memburuk. Bab 3 kemudian mendapat ACC penuh pada 24 Desember 2026 dan menjadi canon.
 - 24 Desember 2026 — Pola sapaan Lin Tian kepada Wen Shou ditetapkan menjadi “Paman Wen Shou” dalam dialog, baik saat menyapa langsung maupun saat menyebutnya kepada pihak ketiga. Pedoman dan CharacterBible diperbarui; dua dialog terkait pada Draft/003.md diperbaiki. Nama Wen Shou tetap digunakan dalam narasi dan gelar tokoh lain tetap mengikuti kedudukan serta situasi.
 - 24 Desember 2026 — Bab 3 mendapat ACC penuh. Draft/003.md disalin tanpa perubahan prosa ke Novel/003.md. Fakta mengenai luapan sungai, penyelamatan Lin Bo, kehilangan kantong obat dan kain pembalut, perawatan di Pos Patroli Timur, masuknya rombongan ke Sekte Pedang Awan Biru, serta kemunculan Zhou Kai dan Han Yu menjadi canon.
+
+## ACC Bab 1–3 dikonfirmasi ulang — 24 Desember 2026
+
+Editor kembali memberi ACC untuk Bab 1, Bab 2, dan Bab 3 setelah dua perubahan terakhir dikerjakan. ACC ini menegaskan bahwa **teks naskah resmi yang berlaku sekarang sudah disetujui seluruhnya**, termasuk dua perubahan yang diperintahkan editor sesudah ACC pertama:
+
+1. Nama teknik ditulis di dalam tanda petik — Teknik “Halilintar Pemutus Nadi”, Ilmu Pedang “Naga Tidur”.
+2. Kata “jurus” diganti menjadi “teknik” di seluruh naskah dan dialog.
+
+**Tidak ada yang perlu disalin ulang.** `Novel/001.md`, `Novel/002.md`, dan `Novel/003.md` sudah identik byte demi byte dengan salinan sumbernya di `Draft/001.md`, `Draft/002.md`, dan `Draft/003.md`; keadaan itu diperiksa lagi pada ACC ini dan tetap berlaku. Jadi tidak ada perubahan naskah yang menyertai ACC ini.
+
+**Keadaan canon yang disetujui.** Bab 1 **7.931** kata isi cerita, Bab 2 **5.990**, Bab 3 **5.906**, seluruhnya **19.827**. Tanda petik berimbang 225/225, 66/66, dan 113/113; tidak ada tanda petik lurus; tidak ada spasi ganda atau baris kosong berturut-turut. Kata “jurus” tidak muncul lagi di ketiga bab; nama teknik ditulis dengan tanda petik sesuai Pedoman.
+
+**Terjemahan Inggris tetap ditahan.** Perintah editor “untuk terjemahan tunggu perintah saya” belum dicabut, dan ACC kali ini tidak menyebut terjemahan. Karena itu `webnovel/` tidak disentuh dan tidak ada bab yang diterjemahkan. Penerjemahan baru dimulai bila editor memerintahkannya secara tersendiri.
+
+## ACC naskah revisi Bab 1–3 — 24 Desember 2026
+
+Editor memberi ACC untuk Bab 1, Bab 2, dan Bab 3 pada 24 Desember 2026, dengan satu perintah tambahan: **terjemahan Inggris menunggu perintah berikutnya.** Perintah itu dicatat di sini dan di `README.md` agar tidak ada giliran kerja yang menerjemahkan lebih dulu.
+
+**Yang dikerjakan pada ACC ini.**
+
+1. Naskah yang disetujui disalin **tanpa diubah sedikit pun** dari `Draft/001.md`, `Draft/002.md`, dan `Draft/003.md` ke `Novel/001.md`, `Novel/002.md`, dan `Novel/003.md`. Ketiga berkas kini identik byte demi byte dengan salinan sumbernya. Naskah ACC yang lama tetap utuh di riwayat Git, commit `41e3e2d`.
+2. `Progres.md`, `Kesinambungan.md`, `CharacterBible.md`, `Teknik.md`, dan tabel status `README.md` diperbarui; seluruh butir yang dahulu bertanda usulan sementara atau menunggu ACC kini berstatus **canon** dan mengikat Bab 4 dan seterusnya.
+3. `webnovel/` **tidak disentuh**. Butir 4 “Setelah bab mendapat ACC” pada `README.md` — menerjemahkan pada giliran yang sama — ditunda sampai editor memberi perintahnya. Ini pengecualian yang diperintahkan editor, bukan kelalaian.
+
+**Akibat ACC ini bagi isi naskah resmi.** Karena naskah resmi kini sama dengan naskah revisi, seluruh perbaikan yang diminta editor selama 24 Desember 2026 berlaku di teks canon, termasuk:
+
+| Perbaikan | Keadaan di naskah resmi sekarang |
+| --- | --- |
+| Nama jurus | “Jurus Garis Biru Memutus Arus” di `Novel/001.md:825` sudah menjadi **“Jurus Halilintar Pemutus Nadi”**. Nama lama tidak dipakai lagi. Jurus dan aliran lain yang kini canon: Ilmu Pedang Naga Tidur, Jurus Naga Menyembah, Jurus Pisau Pencabut Nyawa, Jurus Pedang Dua Bayangan. |
+| Jumlah jurus bernama | Empat jurus bernama dan satu nama ilmu dalam tiga bab; gerakan lain dijelaskan tanpa nama; Bab 3 tanpa jurus bernama. |
+| Kalimat yang ditunjuk editor | `Novel/001.md:801` kini berbunyi “Kalau mereka masih hidup, mereka akan mencari kami.” |
+| Kaidah bahasa Indonesia | 29 perbaikan kaidah masuk naskah resmi: 25 “tetapi” dan 2 “dan” di awal kalimat sudah dibetulkan, satu “yang” ditambahkan, satu rujukan jurus dibetulkan. Naskah ACC lama memuat 7 konjungsi di awal kalimat; naskah sekarang tidak memuat satu pun. |
+| Pilihan kata dan kejelasan | Seluruh perbaikan kosakata sehari-hari, kalimat lengkap, dan kejelasan rujukan ikut menjadi canon. |
+
+**Keadaan canon sesudah ACC.** Jumlah kata isi cerita: Bab 1 **7.931**, Bab 2 **5.990**, Bab 3 **5.906**, seluruhnya **19.827**. Pemisah adegan 9, 5, dan 3. Tanda petik berimbang 221/221, 65/65, dan 113/113.
+
+**Yang belum dikerjakan dan menunggu perintah editor.** (a) Terjemahan Inggris Bab 1–3. (b) Penulisan Bab 4. Keduanya menunggu perintah editor; jangan dimulai sendiri.
+
+## Kata “jurus” diganti menjadi “teknik” — 24 Desember 2026
+
+Editor memerintahkan kata “jurus” diganti menjadi “teknik”. Perintah itu dikerjakan di seluruh naskah resmi Bab 1–3, salinan sumbernya di `Draft/`, dan seluruh dokumen acuan yang masih berlaku. Ejaan yang dipakai adalah **teknik** sesuai KBBI, bukan “tehnik”, sejalan dengan ketetapan editor bahwa seluruh novel memakai kaidah bahasa Indonesia yang benar.
+
+**Tempat yang berubah di naskah (7 tempat).**
+
+| Tempat | Bunyi sekarang |
+| --- | --- |
+| `Novel/001.md:341` | Itulah pembukaan Teknik “Naga Menyembah” dari Ilmu Pedang “Naga Tidur”… |
+| `Novel/001.md:343` | “Naga Menyembah,” katanya datar. “Teknik yang dulu dipakai keluarga Lin untuk menyambut tamu, bukan untuk melawan.” |
+| `Novel/001.md:551` | Di rumah keluarga Lin, gerakan itu disebut Teknik “Pisau Pencabut Nyawa”. … Teknik itulah yang ia larang dicoba putranya… |
+| `Novel/001.md:825` | Teknik “Halilintar Pemutus Nadi” menyapu batang tombak ke samping. … teknik ini tidak sempat dibuka. |
+| `Novel/002.md:377` | Lawan memutar pergelangan dan melepaskan Teknik “Pedang Dua Bayangan”: … |
+
+**Yang sengaja tidak ikut berubah.** Nama yang dikutip dari cerita silat lain dan nama keputusan lama tetap ditulis apa adanya, karena mengutipnya dengan ejaan baru justru mengubah kutipan: “Jurus Garis Biru Memutus Arus”, “Jurus Selipan Tangan”, “Jurus Bambu Rebahan”, “Jurus Sembilan Salam”, “Jurus Cakar Bayangan”, “Jurus Awan Terbelah”, “Jurus Dua Lintasan”, “Jurus Salam Terakhir”, “Jurus Tanpa Suara”, “Jurus Garis Ajal”, “Jurus Niat Kedua”, serta nama dari novel lain seperti “Tiga Belas Jurus Pedang Perenggut Nyawa” dan “Jurus Orang Gila Mengebut Lalat”.
+
+**Berkas yang disamakan.** `Pedoman.md`, `PraKirim.md`, `Teknik.md`, `CharacterBible.md`, `Kesinambungan.md`, dan `README.md`. Judul `Teknik.md` disesuaikan menjadi “Teknik dan istilah latihan”, dan bagian “Porsi aksi, kekerasan, dan identitas jurus” di `Pedoman.md` kini bernama “Porsi aksi, kekerasan, dan identitas teknik”.
+
+**Catatan tentang riwayat di dokumen ini.** Catatan lama di `Progres.md` sengaja dibiarkan memakai kata “jurus”, termasuk judul bagiannya, karena catatan itu merekam keputusan pada saat kata itu masih dipakai. Mulai bagian ini, seluruh catatan baru memakai kata “teknik”.
+
+**Keadaan naskah tidak berubah selain kata itu.** Jumlah kata isi cerita tetap Bab 1 7.931, Bab 2 5.990, Bab 3 5.906, seluruhnya 19.827. Tanda petik tetap berimbang 225/225, 66/66, dan 113/113. Salinan sumber `Draft/` identik dengan naskah resmi. Terjemahan Inggris tetap ditunda atas perintah editor, dan `webnovel/` tidak disentuh.
+
+## Penulisan nama teknik diberi tanda petik — 24 Desember 2026
+
+Editor menambahkan satu ketentuan penulisan setelah ACC: saat jurus digunakan, namanya ditulis di dalam tanda petik dengan kata “Jurus” tetap ditulis, contohnya Jurus “Halilintar Pemutus Nadi”. Editor juga menetapkan bahwa uraian cara kerja dan batas jurus tetap ditulis di dalam adegan, jadi uraian itu tidak dihapus atau diringkas.
+
+**Yang dikerjakan.** Lima tempat di naskah resmi diperbaiki dan salinan sumbernya di `Draft/` disamakan, sehingga kedua berkas tetap identik:
+
+| Tempat | Bunyi sekarang |
+| --- | --- |
+| `Novel/001.md:341` | Itulah pembukaan Jurus “Naga Menyembah” dari Ilmu Pedang “Naga Tidur”, ilmu yang hanya diwariskan kepada kepala keluarga Lin… |
+| `Novel/001.md:551` | Di rumah keluarga Lin, gerakan itu disebut Jurus “Pisau Pencabut Nyawa”. |
+| `Novel/001.md:825` | Jurus “Halilintar Pemutus Nadi” menyapu batang tombak ke samping. |
+| `Novel/002.md:377` | Lawan memutar pergelangan dan melepaskan Jurus “Pedang Dua Bayangan”: tebasan lurus yang di tengah jalan dibelokkan… |
+| `Novel/001.md:343` | Dibiarkan: “Naga Menyembah,” katanya datar. Nama itu sudah berada di dalam tanda petik ujaran, jadi tidak diberi tanda petik tambahan. |
+
+**Yang ikut ditetapkan.** Nama ilmu memakai bentuk yang sama, Ilmu Pedang “Naga Tidur”, agar satu naskah tidak memakai dua cara. Kata “jurus” sebagai sebutan biasa — “jurus itu”, “jurus yang dulu dipakai keluarga Lin”, “jurus ini tidak sempat dibuka” — tetap ditulis kecil tanpa tanda petik, dan begitu pula “Jurus itulah yang ia larang dicoba putranya”.
+
+**Aturan ini masuk `Pedoman.md`** (“Porsi aksi, kekerasan, dan identitas teknik”), **masuk `PraKirim.md`** sebagai satu butir periksa baru pada blok F, dan **masuk `Teknik.md`** sebagai cara menulis nama teknik di naskah. Berkas acuan lain disamakan: `CharacterBible.md` dan `Kesinambungan.md`.
+
+**Keadaan naskah tidak berubah selain tanda petik itu.** Jumlah kata isi cerita tetap Bab 1 7.931, Bab 2 5.990, Bab 3 5.906, seluruhnya 19.827. Tanda petik tetap berimbang 225/225, 66/66, dan 113/113. Terjemahan Inggris tetap ditunda atas perintah editor.
+
+## Revisi draf Bab 1–3 — riwayat sebelum ACC (24 Desember 2026)
+
+Naskah yang direvisi adalah `Draft/001.md`, `Draft/002.md`, dan `Draft/003.md`. Ringkasan canon di atas tetap berlaku untuk `Novel/001.md`–`003.md` sampai editor memberi ACC. Bila revisi disetujui, ringkasan canon, `Kesinambungan.md`, `CharacterBible.md`, dan `Teknik.md` diperbarui dalam giliran yang sama.
+
+**Bab 1 — yang diubah dalam draf**
+- Lin Yue diperkenalkan dengan namanya pada kemunculan pertama di serambi (sebelumnya hanya “seorang perempuan”). Lin Zhen disebut kepala keluarga Lin.
+- Perintah Lin Zhen agar lorong diperiksa lagi ditutup: Lin Qiao mengirim seorang pendekar muda dengan dua penjaga untuk memeriksa sampai ke ujung lorong kedua dan menyampaikan kepada Lin Shun bahwa lorong itu akan dipakai; sampai serangan dimulai, ia belum kembali. Keterangan bahwa pintu kedua “tembus ke luar tembok selatan” diberikan pada pembicaraan itu.
+- Penutur dan lawan bicara diberi nama pada dialog yang sebelumnya dapat tertukar; jawaban pendek kini menjawab pertanyaan yang tertulis.
+- Lin Yue disebut sebagai ibunya pada kemunculan pertamanya. Pedang kayu Lin Tian diambil A-Lan sebelum mereka keluar. Dua perempuan tua yang mengiring anak-anak ditelusuri: satu memanjat kembali tangga lorong menuju pintu rumah obat, satu berlari bersama anak-anak; nasib keduanya tidak diperlihatkan. A-Lan disebut sebagai bibi Lin Tian dari pihak ibunya (usulan; naskah ACC hanya menyebutnya “pelayan tua”).
+- Lorong kedua keluar di balik tembok selatan, sisi yang berlawanan dengan serangan dari hutan timur; kalimat “jangan lewat halaman timur” diganti keterangan Lin Zhen yang cocok dengan serangan itu.
+- Luka Lin Qiao di belakang kepala diberi sebab dalam adegan halaman utama. Status Lin Qiao, Lin He, dan Lin Shun pada akhir malam dinyatakan terbuka. Lin Tian kini ikut menyebut telapak tangannya yang lecet saat ditanya Wen Shou “Adakah yang terluka?”.
+- Jurus bernama dengan cara kerja dan batas: Jurus Daun Menutup (Lin Zhen), Jurus Selipan Tangan dan Jurus Bambu Rebahan (Lin Yue); batas Jurus Garis Biru Memutus Arus (Wen Shou) diperlihatkan. Semuanya usulan sementara, tercatat di `Teknik.md`. **Nama-nama ini diganti pada 24 Desember 2026; lihat bagian “Nama jurus diganti”.**
+- Perahu di jembatan: dikatakan terang-terangan bahwa orang berjubah kelabu telah memutus talinya.
+- Wen Shou menyerahkan anak-anak di pos penjagaan tua menjelang subuh. Pos dijaga seorang penjaga tua dan dua murid muda yang berangkat ke puncak utama untuk membawa kabar dan meminta penjaga pengganti. Tidak ada kalimat yang meramalkan bab berikutnya.
+
+**Bab 2 — yang diubah dalam draf**
+- Pembuka disambung ke akhir Bab 1: Wen Shou sudah lama pergi ketika matahari naik; Sun Ke dan Gu Yan datang siangnya sebagai penjaga pengganti.
+- Sun Ke menjelaskan siapa yang mengutusnya (“Pemimpin Puncak kami, orang yang membawa kalian ke pos ini subuh tadi”) dan bahwa Wen Shou pergi mencari keluarga Lin. Nama “Puncak Seribu Jalan” tidak lagi disebut di Bab 2 agar tetap menjadi pengetahuan baru bagi Lin Tian di Bab 3, sesuai naskah canon.
+- Aturan pintu tidak lagi bertabrakan dengan bunyi dari timur: tanda pintu dibuka dipertahankan, bunyi penyergap ditulis sebagai langkah tertahan. Pertanyaan anak perempuan kecil dijawab Sun Ke dengan satu jawaban. “Pemimpin Puncak kami” kini dirujukkan kepada orang yang membawa anak-anak ke pos pada subuh tadi, yaitu Wen Shou, tanpa menyebut nama puncak.
+- Luka Sun Ke disatukan: lengan atas kanan tergores anak panah di lereng; lengan kanan disayat pedang di pondok; bahu kiri ditembus tebasan. Luka Gu Yan: lengan kiri dan paha kanan; “kaki kembali terlipat” diperbaiki menjadi paha yang lemas. Tongkat Gu Yan berasal dari pintu samping pos; patah di tengah saat serangan di pondok sehingga tinggal separuh, dan tetap dipakainya sampai tiba di Sekte Pedang Awan Biru (memperbaiki naskah ACC: tongkat yang dilempar di lereng, patah “tinggal sejengkal” di draf lama, tetapi dipakai bertongkat di Bab 3). Pedang Sun Ke yang terlepas di pondok kini dijelaskan jatuh ke bawah rak dan diraih kembali sebelum ia menebas pelita.
+- Kendi air tidak lagi dibawa lari dari pos; yang dibawa hanya kantong obat dan kain pembalut, sesuai Bab 3. Kain untuk bibir anak perempuan kecil kini kain yang sama dari luka sampai Bab 3. Kantong obat di Bab 2 adalah kantong pos; di lereng Gu Yan mengambil kantong dari penyerang yang diikat, dan isinya (perban dan botol obat) menjadi persediaan yang dipakai di Bab 3.
+- Sebab jejak sepatu basah di belakang pos dihubungkan dengan pintu belakang yang dijebol; hidung penombak patah karena hantaman gagang pedang yang diperlihatkan.
+- Jurus bernama: “pintu menyempit” dan “berjalan di antara dua pintu” (Sun Ke), Jurus Cabang Patah (penyerang berjubah biru). Nama Sun Ke dan Gu Yan diperkenalkan dalam dialog; penutur dialog yang kabur diberi nama. **Nama-nama ini diganti pada 24 Desember 2026; lihat bagian “Nama jurus diganti”.**
+- Tempat “Balai Luar” dijelaskan oleh Sun Ke melalui tanda tugas palsu. Pintu belakang pondok diperlihatkan ditemukan dan diperiksa sebelum dipakai untuk melarikan diri. Dua baris kosong beruntun di tengah bab dihapus.
+
+**Bab 3 — yang diubah dalam draf**
+- Kendi dan barang lain dinyatakan tertinggal di pondok (kendi pos sudah pecah di Bab 2). Asal perban dan botol obat disebut: berasal dari kantong penyerang yang diambil Gu Yan di lereng.
+- Lin Tian masuk ke air dan bertahan dengan memegang akar serta batu; pernyataan “Lin Bo tidak bisa berenang” ditempatkan pada Lin Tian dan tetap benar.
+- Sun Ke dan Gu Yan dijelaskan pernah bertugas di regu patroli jalur timur; peluit adalah isyarat regu patroli.
+- Dua anggota patroli yang kembali dari menyisir aliran menjelaskan bahwa luapan menghapus jejak; perintah menyisir sampai ke kebun batu dan memeriksa pondok disebut.
+- Tongkat Gu Yan disebut tongkat patah sampai di pos patroli dan di bangunan perawatan. Bahu kiri Sun Ke disebut tempat tebasan di pondok; Gu Yan menopangnya pada bahu kiri dan bahu kanan Sun Ke, bukan bahu kirinya, yang menjadi tumpuan. Kantong obat hanyut bersama arus bersama pedang dan sisa kain pembalut; pedang itu masih tertancap di lereng ketika mereka pergi.
+- Nama dan jabatan: “Wen Shou. Beliau Pemimpin Puncak Seribu Jalan.” (sesuai Pedoman, “Sapaan dan penyebutan atasan oleh bawahan”); Lin Tian baru mengetahui nama puncak itu dari Gu Yan. “Balai Pengobatan” dijelaskan oleh penjaga gerbang.
+- Dialog yang mengulang tindakan dihapus; penutur dialog yang kabur diberi nama. Murid yang hampir melukai rekannya saat latihan disebut lebih dulu “latihan berpasangan”, dan pelatihnya “seorang laki-laki berjubah biru” sebelum disebut pelatih. Kalimat “Gu Yan ada di bangku sebelah” menggantikan “di bangku” agar cocok dengan ruang perawatan yang ditempati Lin Tian. Dua baris kosong beruntun sebelum pemisah adegan dihapus.
+- Denyut persilatan diperkuat pada peristiwa yang sudah ada: latihan berpasangan di lapangan bawah hampir berubah menjadi perkelahian dan dihentikan pelatih dengan Jurus Awan Menahan; bunyi latihan dan penilaian Lin Tian atas “tahan, bukan dorong”. **Nama jurus ini diganti pada 24 Desember 2026; lihat bagian “Nama jurus diganti”.** Tidak ada pertarungan baru.
+
+**Keputusan yang ditetapkan penulis naskah atas pelimpahan editor (24 Desember 2026)**
+
+Editor melimpahkan keputusan yang tersisa kepada penulis naskah (“kamu sendiri yang memutuskan selama itu sesuai pedoman maka lakukan”). Keenam butir di bawah ditetapkan dengan dasar Pedoman.md; semuanya berlaku di draf revisi dan baru menjadi canon bila editor memberi ACC atas naskahnya.
+
+- **Nama jurus baru** (Daun Menutup, Selipan Tangan, Bambu Rebahan, Cabang Patah, Awan Menahan) dan istilah latihan Sun Ke (“pintu menyempit”, “berjalan di antara dua pintu”) **dipakai sebagai usulan sementara; seluruhnya sudah diganti atas keberatan editor, lihat bagian “Nama jurus diganti”** dan dicatat di `Teknik.md` beserta cara kerja dan batasnya, sesuai Pedoman “Porsi aksi, kekerasan, dan identitas jurus”. Statusnya tidak dinaikkan menjadi canon tanpa ACC.
+- **Lorong kedua di Bab 1 berujung di luar tembok selatan**, bukan tembok timur seperti tertulis di naskah ACC. Dasarnya Pedoman “Titik awal dan keputusan cerita yang tetap berlaku”: rincian peristiwa pembuka dan cara tragedi terjadi boleh dirancang ulang dari awal, dan naskah ACC menjadi acuan fakta serta kesinambungan, bukan gaya. Arah serangan dari hutan timur di naskah ACC sendiri membuat jalan keluar ke timur tidak masuk akal.
+- **Rantai penjagaan pos ditetapkan sebagai berikut:** menjelang subuh Bab 1 Wen Shou menyerahkan anak-anak kepada penjaga tua dan dua murid muda; kedua murid berangkat ke puncak utama membawa kabar dan meminta penjaga pengganti; penjaga tua menjaga pos sampai Sun Ke dan Gu Yan tiba siang harinya, lalu menyerahkan palang dan giliran jaga dan menyusul kedua murid itu untuk melapor. Dengan begitu perintah Wen Shou “jangan tinggalkan pintu tanpa penjaga” tidak pernah dilanggar dan penjaga tua tidak lenyap tanpa keterangan. Ini sekaligus menutup satu butir terbuka lama.
+- **Dua perempuan tua di rumah obat Bab 1:** satu memanjat kembali tangga lorong menuju pintu rumah obat, satu berlari bersama anak-anak; nasib keduanya tidak diperlihatkan karena dinyatakan belum diketahui oleh Lin Tian, sesuai Pedoman “Pengenalan karakter dan pengenalan ulang” (rincian yang belum diputuskan dibiarkan terbuka).
+- **Luka lengan kiri Wen Shou** tetap diperlihatkan membatasi gerak kirinya (tangan kiri tidak sanggup mengangkat gagang sarung dan tidak dipakai memeriksa luka); asalnya tetap belum diketahui dan tidak dikarang, sesuai Pedoman “Jangan mengarang rincian yang belum diputuskan sebagai fakta permanen”.
+- **Hubungan A-Lan dengan keluarga Lin: bibi Lin Tian dari pihak ibu.** Ditetapkan sebagai fakta draf revisi karena Pedoman mengizinkan perancangan ulang peristiwa pembuka; ia disebut dalam naradegan pengenalan A-Lan di Bab 1, bukan sebagai paragraf biodata.
+
+**Hasil pemeriksaan terakhir atas draf revisi (24 Desember 2026)**
+- Jumlah kata isi cerita (cara Pedoman): Bab 1 7.931 (naskah ACC 6.560), Bab 2 5.990 (5.214), Bab 3 5.906 (5.143); total 19.827. Ketiganya di atas batas minimal 2.500 dan di bawah batas atas lama 7.000; Bab 1 tidak dipangkas (Pedoman, “Panjang bab dan cara menghitung”).
+- Judul tunggal, pemisah adegan (Bab 1 sembilan, Bab 2 lima, Bab 3 tiga), tanda kutip lengkung seimbang, nol tanda kutip lurus, nol spasi ganda atau di akhir baris, nol baris kosong beruntun, nol nama terpotong, nol kalimat panjang yang terulang, nol kata beruntun yang terulang.
+- Setiap baris dialog pada ketiga bab telah diuji penutur dan lawan bicaranya. Dialog yang tetap tanpa penanda berada dalam percakapan dua orang atau tiga orang dengan urutan giliran yang jelas.
+- Keadaan keluar → masuk: akhir Bab 1 (subuh, pos penjagaan tua, enam anak, penjaga tua masih di pos, Wen Shou dan dua murid sudah pergi) → awal Bab 2 (siang harinya, pos yang sama, penjaga tua menyerahkan pos lalu menyusul dua murid); akhir Bab 2 (malam, aliran air di dasar celah, pondok terbakar, Sun Ke tertembus bahu kiri dan rusuk, Gu Yan bertongkat separuh) → awal Bab 3 (malam yang sama, aliran yang sama).
+- Masih terbuka, bukan cacat naskah: keadaan Lin Qiao, Lin He, Lin Shun, dan kedua perempuan tua di rumah obat; nasib laki-laki berjubah biru dan dua rekannya di pondok; asal dan keparahan luka lengan kiri Wen Shou. Ketiganya dinyatakan belum diketahui di dalam naskah dan tercatat di `Kesinambungan.md`. Butir “keberadaan penjaga tua” sudah ditutup pada putaran kedua.
+
+## Pemeriksaan ulang menyeluruh putaran kedua — 24 Desember 2026
+
+Dijalankan atas pelimpahan editor (“kamu sendiri yang memutuskan selama itu sesuai pedoman maka lakukan”). Ketiga draf dibaca ulang dari baris pertama sampai terakhir, paragraf demi paragraf, dengan seluruh butir “Daftar periksa wajib tiap bab (A–H)”. **71 perbaikan kalimat** diterapkan pada 64 paragraf (`Draft/001.md` 24 perbaikan pada 22 paragraf, `Draft/002.md` 22 pada 21 paragraf, `Draft/003.md` 25 pada 21 paragraf). Setiap perbaikan diuji dengan memastikan teks lama muncul tepat satu kali, lalu paragraf hasil suntingan dibaca ulang sebagai pembaca. Naskah ACC `Novel/001.md`–`003.md`, status ACC, dan `webnovel/` tidak disentuh.
+
+**Temuan yang diperbaiki — Bab 1**
+- Pengetahuan lebih dahulu: kalimat yang menyebut hutan timur sebagai tempat Lin Zhen menyebut penyerang datang dihapus, karena Lin Tian tidak berada di aula leluhur saat hal itu dibicarakan.
+- Sudut pandang: satu kalimat yang memuat pertimbangan batin Lin Yue di tengah adegan berfokus Lin Zhen ditulis ulang dari kesadaran Lin Zhen; satu kalimat yang memuat pengetahuan Lin Tian tentang jurus ibunya di tengah adegan berfokus Lin Yue ditulis ulang dari kesadaran Lin Yue; satu kalimat tentang perubahan air muka Lin Zhen ditulis ulang agar berada dalam kesadarannya. Sepuluh adegan Bab 1 kini masing-masing satu tokoh fokus, dan setiap perpindahan fokus jatuh tepat pada pemisah adegan.
+- Sebab luka dan benda: golok penyerang ketiga kini diperlihatkan mematahkan tongkat besi Lin Qiao dan menghantam belakang kepalanya, sehingga luka menganga di belakang kepala dan tongkat patah pada adegan berikutnya punya sebab; tangan kanan Lin Qiao disebut memegang tongkat karena tangan kirinya bergetar; keterangan Lin Shun menyebut bahwa belum ada orang yang datang memeriksa lorong sejak hujan turun, sehingga perintah Lin Qiao dijelaskan gagal dilaksanakan.
+- Benda: pedang Wen Shou tidak lagi disebut sudah tergeletak sebelum ia meletakkannya; kain putih untuk tanda diminta dari kantong yang sudah berada di dekat Lin Tian, bukan diambil langsung oleh Wen Shou.
+- Sebutan tokoh: “perempuan itu” diganti “Lin Yue”; tujuh sebutan “anak itu” dan “lelaki itu” yang merujuk tokoh bernama diganti nama. Sebutan untuk tokoh yang belum bernama dibiarkan.
+- Kalimat: “dengan gerak yang sama” pada tebasan Lin Yue dihapus karena bertentangan dengan prinsip jurus yang baru dijelaskan; “dua perempuan tua itu menghitungnya lagi” diperjelas.
+
+**Temuan yang diperbaiki — Bab 2**
+- Sambungan antarbab: kalimat “Penjaga tua dan dua murid muda berangkat pagi-pagi” bertentangan dengan akhir Bab 1, tempat penjaga tua tinggal menjaga pos. Diganti: penjaga tua menyerahkan palang dan giliran jaga kepada Sun Ke dan Gu Yan, lalu menyusul kedua murid ke puncak utama.
+- Pengungkapan yang bertabrakan: “Pemimpin Puncak kami di Puncak Seribu Jalan” dikembalikan menjadi “Pemimpin Puncak kami”, agar nama puncak tetap menjadi pengetahuan baru Lin Tian di Bab 3, sesuai naskah canon `Novel/002.md:11` dan `Novel/003.md`.
+- Dua adegan memakai kejadian yang sama: “Pintu ruang bawah tanah dipaksa dari luar, lalu pecah” di adegan ruang utama diubah menjadi suara hantaman, karena pintu itu baru jebol pada adegan berikutnya dari sudut pandang Lin Tian.
+- Luka: “Ia membalut sendiri lengan kirinya” diganti goresan anak panah di lengan atas kanan, karena lengan kiri Sun Ke belum terluka pada titik itu; “balutan di bahunya” diperjelas menjadi bahu kiri Sun Ke, bukan bahu Gu Yan.
+- Benda dan tempat: “kedua kantong” menjadi satu kantong yang memang diperlihatkan diambil Gu Yan; keping logam tidak lagi diputar Sun Ke setelah ia mendorongnya kembali ke luar; lambang pada jubah penyamar tidak lagi disebut sekaligus di dada dan dekat pinggang, melainkan terpasang terlalu rendah; ukiran keping diperiksa dengan berjongkok, bukan dari tempat berdiri; “tangga” di pondok dihapus dan diganti rak miring yang memang ada; pedang Sun Ke yang terlepas tidak lagi disebut terselip di ikat pinggang padahal sudah dikeluarkan.
+- Kalimat kembar: “Punggung Lin Tian membentur kayu. Punggungnya membentur kayu.” diperbaiki menjadi satu kalimat. Kalimat pendek kembar ini lolos dari pemeriksaan mekanis putaran pertama karena hanya tiga kata; pemeriksaan kini memakai ambang tiga kata.
+- Sebutan tokoh: “Anak itu”, “anak perempuan itu”, dan “bocah itu” yang merujuk tokoh bernama diganti nama atau “anak perempuan kecil”.
+
+**Temuan yang diperbaiki — Bab 3**
+- Benda yang bertentangan: “Kendi yang pecah di pondok, bubur, dan barang lain tertinggal di belakang” dihapus kata “bubur”, karena tidak ada bubur yang dibawa dari pos.
+- Rantai kantong obat diseragamkan dari awal sampai hanyut: diikat Lin Tian di depan dada sejak keluar pondok, dilepasnya untuk dipegangkan Gu Yan saat merawat Sun Ke, dikembalikan kepadanya, lalu dilepas dari depan dada sebelum ia menerjang ke air. Sebelumnya kantong itu disebut berpindah dari bahu Gu Yan padahal baru saja diikat di dada Lin Tian.
+- Luka: luka paha kanan Gu Yan tidak lagi disebut “kaki kanannya menyeret” sebagai lokasi luka; “memulihkan kaki dan lengannya” menjadi “memulihkan paha dan lengannya”; peringatan Gu Yan disebut tegas “lengan kiri”, bukan “tangan itu”.
+- Isyarat peluit diseragamkan: dua kali pendek, jeda, dua kali pendek, sesuai penjelasan Gu Yan; tiupan Zhou Kai memakai pola yang sama; jawaban pos disebut tiga tiupan pendek. Kalimat yang mencampur bunyi dan jawaban ditulis ulang.
+- Riwayat tokoh: “meski mereka belum pernah bekerja dalam satu regu” dijelaskan menjadi Sun Ke pernah melihat Zhou Kai memimpin regu lain di jalur timur, cocok dengan keterangan bahwa keduanya pernah bertugas di regu patroli jalur timur.
+- Dialog: jawaban Sun Ke atas pertanyaan Zhou Kai kini dimulai dengan “Tidak.”; penutur “Kau Lin Tian?” ditegaskan sebagai murid yang baru masuk, bukan “seorang pemuda di ambang pintu” yang terbaca sebagai orang kedua.
+- Tempat dan benda: “pintu ruang perawatan” di pos patroli menjadi “pintu ruang dalam” seperti di seluruh adegan itu; “Roti kukus tadi masih tertinggal di meja, belum satu pun ia sentuh” diganti menjadi bagian roti yang ia sisihkan untuk dirinya, karena pada paragraf sebelumnya ia sudah mengambil dan membagi satu roti.
+- Sebutan tokoh: “bocah itu” dan “lelaki itu” yang merujuk Lin Bo dan Zhou Kai diganti nama atau kata ganti.
+
+**Catatan dokumen yang keliru dan sudah dicabut**
+- `Kesinambungan.md` menyebut naskah canon tidak memuat tebasan yang membelah tenggorokan pada kematian Lin Zhen. Setelah dibaca ulang, `Novel/001.md:547` memuat kalimat yang sama dengan draf revisi. Catatan itu dicabut.
+- `CharacterBible.md` menyebut A-Lan gugur di rumah obat menurut naskah canon. Setelah dibaca ulang, `Novel/001.md:567` juga menempatkan kematian A-Lan di jalur batu. Catatan itu dicabut.
+- `CharacterBible.md` menyebut “tangan kirinya tidak mampu mengangkat gagang sarung pedang” sebagai ciri Sun Ke. Kalimat itu adalah ciri Wen Shou di Bab 1. Catatan itu dicabut.
+
+**Hasil daftar periksa A–H atas draf akhir**
+- **A. Sambungan antarbab.** Lulus. Keluar Bab 1 cocok dengan masuk Bab 2; keluar Bab 2 cocok dengan masuk Bab 3; penjaga tua diperhitungkan; tidak ada tokoh lenyap.
+- **B. Waktu, medan, sebab-akibat.** Lulus setelah perbaikan pintu ruang bawah tanah, lambang penyamar, tangga di pondok, keping logam, kantong obat, peluit, dan keterangan “baru saja”.
+- **C. Tokoh, tubuh, inventaris.** Lulus setelah perbaikan luka lengan kiri Sun Ke, bahu kiri Sun Ke, paha kanan Gu Yan, tongkat besi dan luka kepala Lin Qiao, pedang Sun Ke, dan jumlah kantong.
+- **D. Sudut pandang dan pengetahuan.** Lulus. Sepuluh adegan Bab 1, enam adegan Bab 2, dan empat adegan Bab 3 masing-masing satu tokoh fokus; tidak ada pengetahuan lebih dahulu.
+- **E. Dialog.** Lulus. Setiap pertanyaan dijawab, penutur dapat ditunjuk, sapaan “Paman Wen Shou” dan jabatan “Pemimpin Puncak Seribu Jalan” diperkenalkan sekali pada tempatnya.
+- **F. Genre dan persilatan.** Lulus. Enam jurus bernama dan dua istilah latihan tercatat di `Teknik.md` dengan cara kerja dan batas; tidak ada pertarungan baru yang ditambahkan di luar naskah.
+- **G. Pemeriksaan mekanis.** Lulus. Bab 1: 7.822 kata isi cerita, sembilan pemisah adegan, 221 pasang tanda kutip. Bab 2: 5.881 kata, lima pemisah, 66 pasang. Bab 3: 5.774 kata, tiga pemisah, 113 pasang. Nol tanda kutip lurus, nol spasi ganda, nol spasi di akhir baris, nol baris kosong beruntun, satu judul per bab, nol kalimat kembar tiga kata atau lebih. Kalimat yang tercetak dua kali di Bab 1 (“Lin Tian menahan napas.” dan “Lin Tian tidak bergerak.”) dipertahankan sebagai ulangan yang disengaja, masing-masing dua kali dan berjauhan.
+- **H. Lintas bab dan berkas acuan.** Lulus setelah `Kesinambungan.md`, `CharacterBible.md`, `Teknik.md`, `README.md`, `Pedoman.md`, dan `PraKirim.md` diselaraskan dengan naskah. Satu tautan rusak `Kekuatan.md` di `Pedoman.md` yang sudah ada sebelum pekerjaan ini diperbaiki.
+
+## Koreksi pilihan kata dan kejelasan kalimat — 24 Desember 2026
+
+Editor menilai pilihan kata bahasa Indonesia pada draf revisi buruk, dengan dua contoh dari Bab 2: “Jangan paksa.” yang seharusnya “Jangan memaksakan diri.”, dan “Kalau kau jatuh, kita semua berhenti.” yang memaksa pembaca berpikir untuk menebak maksudnya. Editor menyatakan hal semacam itu masih banyak di dalam bab.
+
+**Tindak lanjut.** Seluruh dialog dan narasi ketiga bab dibaca ulang dengan dua uji: (a) adakah kata yang terpotong, tidak baku, atau janggal diucapkan; (b) dapatkah kalimat dipahami dengan satu arti tanpa dibaca ulang. **171 perbaikan kalimat** diterapkan pada 182 baris (Bab 1 41 kalimat pada 43 baris, Bab 2 37 pada 38 baris, Bab 3 93 pada 101 baris). Bentuk “Jangan paksa”, “Jangan lihat”, “Jangan dipaksa”, “Lingkarkan!”, “Tidak parah.”, dan “kita semua berhenti” sudah tidak ada lagi dalam naskah.
+
+**Contoh perbaikan yang mewakili jenis koreksinya**
+- Kata kerja terpotong dilengkapi: “Jangan paksa.” menjadi “Jangan memaksakan diri.”; “Jangan paksa dirimu,” menjadi “Jangan memaksakan dirimu,”; “Jangan lihat!” menjadi “Jangan melihat!”; “Lingkarkan!” menjadi “Lingkarkan ke pinggangmu!”; “Bungkus telapakmu.” menjadi “Balut telapak tanganmu.”; “Jangan pakai tangan kanan…” menjadi “Jangan gunakan tangan kananmu…”.
+- Kalimat yang maknanya menggantung dilengkapi: “Kalau kau jatuh, kita semua berhenti.” menjadi “Kalau kau jatuh, kita semua terpaksa berhenti di tengah jalan.”; “Pergelanganmu terbuka…” menjadi “Pergelangan tanganmu masih terbuka sebelum langkah kakimu selesai,”; “Turun.” menjadi “Turun ke ruang bawah.”; “Ke bawah.” menjadi “Kita ikuti sungai ini ke hilir.”; “Cari rumah pembakar arang.” menjadi “Cari di rumah pembakar arang.”; “Tidak sejauh tadi,” menjadi “Tidak sejauh yang sudah kita tempuh,”.
+- Kalimat yang dapat ditafsirkan dua arah diperjelas: “Kau tidak akan berjalan sendiri.” (larangan atau tawaran bantuan?) menjadi “Kau tidak perlu berjalan sendiri. Kami akan menopangmu.”; “menahan bahunya” menjadi “menahan bahu Gu Yan agar ia tetap duduk”; “balutan di bahunya” menjadi “balutan di bahu kiri Sun Ke”.
+- Kalimat narasi yang berbelit ditulis ulang: “Air di depan mereka berubah lebih dulu daripada suara yang menyusul.” menjadi “Air berubah lebih dulu, dan suara gemuruhnya menyusul sesudah itu.”; “Itulah yang tidak pernah ia lihat sempat terjadi di halaman rumahnya sendiri.” menjadi “Hal seperti itu tidak pernah ia lihat terjadi di halaman rumahnya sendiri.”
+- Kata yang janggal diganti kata yang lazim: “mengempit” menjadi “mendekapkan”; “melesek” menjadi “remuk”; “mengeratkan genggaman” menjadi “mempererat genggamannya”; “menelan pertanyaan” menjadi “menahan pertanyaan”; “Air terus mengamuk” menjadi “Air terus mengalir deras”.
+
+**Koreksi ini sudah menjadi aturan umum**, sesuai Pedoman “Prinsip permanen: setiap koreksi menjadi aturan”: `Pedoman.md` bagian “Pilihan kata dan kealamian bahasa” kini memuat butir 10, 11, dan 12 tentang kata kerja terpotong, kalimat yang tidak utuh maknanya, dan dua uji wajib tiap kalimat; `PraKirim.md` “Daftar periksa wajib tiap bab (A–H)” bertambah empat butir pada kelompok E dan G. Kedua uji itu wajib dijalankan pada setiap bab baru dan setiap revisi berikutnya.
+
+## Koreksi kosakata: bahasa sehari-hari — 24 Desember 2026
+
+Editor menegaskan bahwa draf memakai bahasa Indonesia yang tidak pernah dipakai dalam kehidupan sehari-hari, dengan contoh “Dari serambi”. Contoh itu ada di narasi pembuka Bab 1, dan kata yang sama terdapat pula pada naskah ACC `Novel/001.md`. Keluhan ini berlaku untuk seluruh pilihan kata, bukan satu kalimat.
+
+**Tindak lanjut.** Seluruh narasi dan dialog ketiga bab dibaca ulang kata demi kata. Daftar 1.931 kata unik dikeluarkan, lalu setiap kata diuji dengan satu pertanyaan: “Apakah kata ini diucapkan orang dalam percakapan sehari-hari?” Hasilnya **435 baris diubah** pada putaran ini (Bab 1 189, Bab 2 126, Bab 3 120), di samping 182 baris pada putaran kalimat sebelumnya.
+
+**Kata yang diganti pada revisi ini beserta gantinya** (catatan revisi, bukan aturan)
+
+| Kata yang dipakai sebelumnya | Menjadi | Jumlah |
+| --- | --- | --- |
+| serambi | teras | 2 |
+| lelaki, pria | laki-laki | 72 |
+| telah | sudah | 40 |
+| namun | tetapi | 21 |
+| hingga | sampai | 10 |
+| jika, bila | kalau | 18 |
+| melalui | lewat | 14 |
+| dapat (untuk kemampuan) | bisa, sanggup | 27 |
+| menyahut, sahut, ujar, seru | menjawab, jawab, kata, teriak | 15 |
+| bilah (untuk pedang) | pedang, mata pedang | 24 |
+| menghunus, terhunus, menyarungkan | mencabut, sudah dicabut, memasukkan ke sarung | 7 |
+| pembaringan | tempat tidur | 2 |
+| pelita | lampu minyak | 3 |
+| koridor | lorong | 3 |
+| ventilasi | lubang angin | 7 |
+| kusen | bingkai pintu | 1 |
+| tengkuk | belakang leher | 1 |
+| nyeri | sakit | 3 |
+| pembuluh, organ, rongga | urat, bagian dalam tubuh, dalam perut | 4 |
+| bocah | anak | 3 |
+| nyonya | Lin Yue (nama tokohnya) | 1 |
+| porsi | bagian | 1 |
+| jadwal, instruksi, stabil, prinsip, dicatat | giliran, perintah, goyah, cara, diterima | 5 |
+| mematung | berdiri diam | 1 |
+| terkulai, tertekuk, terpelintir, tercecer, terpelanting | lemas, menekuk, diputar paksa, berserakan, jatuh | 10 |
+| meringis, mengatupkan rahang, mendekapkan, beringsut, merogoh, memapah | menahan sakit, menutup mulut rapat-rapat, menempelkan ke dada, bergerak, memasukkan tangan, membantu berjalan | 12 |
+| sejenak, seketika, terdiam | sebentar, langsung, diam | 5 |
+| tersebut, terdapat, demikian, adalah, hendak, enggan, barangkali, adakah | itu, ada, begitu, dihapus, mau, berat hati, mungkin, ada | 27 |
+| persoalan, kesungguhan, ketidakpastian, ketidaktahuan, tewas | masalah, tekad, tidak tahu apa yang akan terjadi, tidak tahu nasib mereka, mati | 9 |
+
+Preposisi “pada” juga ditelusuri satu per satu: dari 59 pemakaian tinggal 1, dan sisanya sudah diganti “di” atau “ke”.
+
+**Contoh kalimat sebelum dan sesudah**
+- “Dari serambi, ibunya datang membawa nampan kecil berisi dua cangkir teh.” menjadi “Dari teras rumah, ibunya datang membawa nampan kecil berisi dua cangkir teh.”
+- “Lelaki berjubah biru bernama Lin Zhen, ayahnya, menurunkan ranting.” menjadi “Laki-laki berjubah biru itu bernama Lin Zhen, ayahnya, menurunkan ranting.”
+- “Mereka telah tiba di kaki bukit,” ujar Lin Qiao. menjadi “Mereka sudah tiba di kaki bukit,” kata Lin Qiao.
+- “Di balik pintu berdiri seorang lelaki berjubah biru tua.” menjadi “Di balik pintu berdiri seorang laki-laki berjubah biru tua.”
+- “Bunyi bilah beradu terdengar berulang kali, diselingi langkah kaki dan instruksi singkat seorang pelatih” menjadi “Bunyi pedang beradu terdengar berulang kali, diselingi langkah kaki dan suara singkat seorang pelatih”
+- “Sun Ke menyahut dari pembaringannya, ‘Jangan pisahkan mereka.’” menjadi “Sun Ke berkata dari tempat tidurnya, ‘Jangan pisahkan mereka.’”
+- “Ia menunggu sejenak, lalu meniup dua kali pendek lagi” menjadi “Ia menunggu sebentar, lalu meniup dua kali pendek lagi”
+- “Seseorang telah memaksa pintu sempit di sisi belakang pos.” menjadi “Seseorang sudah memaksa pintu sempit di sisi belakang pos.”
+
+**Yang sengaja dipertahankan.** Kata ganti “ia” tetap dipakai dalam narasi karena “ia” dipakai dalam bahasa Indonesia tulis sehari-hari dan sudah dipakai di seluruh naskah ACC; “aku”, “kau”, “kami”, “kalian” tetap dipakai dalam dialog; sapaan “Beliau” dipakai Gu Yan karena ia sedang menyebut atasannya; benda khas latar seperti “kendi air”, “tempayan”, “tungku”, “dupa”, “tikar” dipertahankan karena nama benda itu memang demikian dan bendanya diperlihatkan lewat pemakaian, bukan dijelaskan.
+
+**Koreksi ini sudah menjadi aturan umum, dan bentuk aturannya ditetapkan editor.** Atas permintaan editor (“tidak usah ada kata terlarang, cukup pilih kosakata yang biasa digunakan sehari hari saja”), aturan ditulis positif dan sederhana: `Pedoman.md` “Pilihan kata untuk semua bab” kini hanya berisi satu perintah — pilih kosakata yang biasa dipakai dalam kehidupan sehari-hari — beserta lima cara memilihnya, dan bagian itu menyatakan dengan jelas bahwa tidak ada daftar kata terlarang; penilaian dilakukan dengan membaca. Butir 13 dan 14 pada “Pilihan kata dan kealamian bahasa — aturan wajib” serta dua butir pada `PraKirim.md` disesuaikan dengan bentuk itu. Bentuk aturan lama yang berupa tabel kata terlarang sudah dihapus.
+
+## Nama jurus diganti — 24 Desember 2026
+
+Editor menilai nama jurus dalam draf jelek dan terkesan murahan. Yang dipakai sebelumnya memang berupa terjemahan harfiah gerakan (“Selipan Tangan”, “Bambu Rebahan”, “Cabang Patah”) dan nama panjang yang berbelit (“Garis Biru Memutus Arus”).
+
+**Nama lama dan nama baru**
+
+| Nama lama | Nama baru | Pemilik |
+| --- | --- | --- |
+| Jurus Daun Menutup | Jurus Tarikan Busur | Lin Zhen, kepala keluarga Lin (Bab 1) |
+| Jurus Selipan Tangan | Jurus Sela Napas | Lin Yue (Bab 1) |
+| Jurus Bambu Rebahan | Jurus Tebang | Lin Yue (Bab 1) |
+| Jurus Garis Biru Memutus Arus | Jurus Satu Garis | Wen Shou (Bab 1) |
+| “pintu menyempit” | “ruang sempit” | Sun Ke, istilah latihan untuk anak-anak (Bab 2) |
+| “berjalan di antara dua pintu” | “langkah sisi” | Sun Ke, istilah latihan untuk anak-anak (Bab 2) |
+| Jurus Cabang Patah | Jurus Patah Arah | penyerang berjubah biru (Bab 2) |
+| Jurus Awan Menahan | Jurus Tahan Jarak | laki-laki berjubah biru, murid Sekte Pedang Awan Biru (Bab 3) |
+
+Sepuluh kalimat di `Draft/001.md`–`003.md` diubah; kalimat di sekitarnya disesuaikan agar nama dan penjelasannya tidak mengulang kata yang sama.
+
+**Dasar penamaan yang baru, kini tertulis di `Pedoman.md`.** Nama jurus pendek, satu atau dua kata; diambil dari benda atau pekerjaan yang benar-benar ada di dunia cerita, bukan dari gambaran harfiah gerakannya; enak diucapkan dan wajar disebut tokoh dalam dialog; tidak memakai kata bombastis seperti “naga”, “seribu”, “memutus”, “menghancurkan”; dan tidak dipakai untuk gerak kecil. Dengan dasar itu keluarga Lin menamai jurusnya dengan kata kerja pekerjaan sehari-hari (menarik busur, menebang), Sekte Pedang Awan Biru menamai dengan bentuk dan garis (satu garis, tahan jarak), dan Sun Ke memakai istilah latihan yang lugas karena ia sedang mengajar anak-anak.
+
+**Satu hal yang menunggu ACC.** “Jurus Garis Biru Memutus Arus” masih tertulis di naskah ACC `Novel/001.md`. Sesuai aturan, naskah resmi tidak diubah karena revisi draf, jadi nama di `Novel/001.md` dibiarkan; draf memakai “Jurus Satu Garis”, dan nama resmi berubah hanya bila editor memberi ACC atas draf Bab 1. Hal yang sama berlaku untuk `webnovel/Glossary.md` bila kelak memuat nama jurus.
+
+## Nama jurus diganti lagi dan jumlahnya dikurangi — 24 Desember 2026
+
+Editor menilai nama pengganti sebelumnya masih jelek, menunjuk nama jurus dalam novel persilatan yang semuanya terdengar keren, dan menetapkan dua hal: nama jurus harus keren, dan tidak semua gerakan atau jurus perlu bernama — hanya gerakan atau jurus tertentu saja yang bernama. Penamaan sebelumnya memang keliru: saya justru melarang kata bernuansa persilatan dan menamai jurus dengan kata kerja pekerjaan sehari-hari.
+
+**Nama yang dipakai sekarang**
+
+| Nama | Pemilik | Bab |
+| --- | --- | --- |
+| Ilmu Pedang Penjaga Pusaka | keluarga Lin, ilmu warisan kepala keluarga | Bab 1 |
+| Jurus Sembilan Salam | Lin Zhen, pembukaan ilmu keluarga Lin | Bab 1 |
+| Jurus Cakar Bayangan | Lin Yue, jurus yang ia larang dicoba putranya | Bab 1 |
+| Jurus Awan Terbelah | Wen Shou | Bab 1 |
+| Jurus Dua Lintasan | laki-laki berjubah biru di pondok kebun batu | Bab 2 |
+
+**Nama yang dihapus karena gerakannya tidak perlu bernama**
+
+| Nama sebelumnya | Kejadiannya di naskah sekarang |
+| --- | --- |
+| Jurus Tebang (Lin Yue, Bab 1) | “tebasan berat yang biasa dipakai orang di rumah keluarga Lin untuk merobohkan bambu muda” |
+| “ruang sempit” (Sun Ke, Bab 2) | “Ia merendahkan bahu dan masuk ke jarak rapat: kedua kaki rapat, pedang hanya bergerak sejengkal…” |
+| “langkah sisi” (Sun Ke, Bab 2) | “langkah menyilang yang pendek” dan perkataan Sun Ke, “Jangan pernah membelakangi lawan” |
+| Jurus Tahan Jarak (pelatih sekte, Bab 3) | teriakan “Tahan jarak!” dan penjelasan “Menahan berarti menjaga pedang lawan tetap di luar jarak tubuh, bukan membuangnya.” |
+
+Akibatnya **Bab 3 tidak lagi memuat jurus bernama sama sekali**, sesuai naskah ACC `Novel/003.md` yang juga tidak memuat satu pun. Seluruh naskah kini memuat empat jurus bernama dan satu nama ilmu.
+
+**Aturan penamaan di `Pedoman.md` diperbaiki** sesuai penetapan editor: nama jurus harus terdengar keren seperti nama jurus dalam novel persilatan, dibangun dari gambaran yang kuat (awan, bayangan, angka, nama aliran); larangan lama terhadap kata seperti “naga” dan “seribu” dicabut; dan ditetapkan bahwa hanya jurus yang pantas menyandang nama yang diberi nama — jurus warisan, jurus andalan tokoh penting, jurus khas aliran, jurus pamungkas — sedangkan ayunan, tangkisan, langkah, dan gerak biasa dijelaskan tanpa nama, dengan patokan dua sampai empat jurus bernama per bab.
+
+**Perbedaan dengan naskah ACC yang tetap menunggu ACC editor.** “Jurus Garis Biru Memutus Arus” pada `Novel/001.md:825` kini ditulis “Jurus Awan Terbelah” di draf. Naskah resmi tidak diubah karena revisi draf.
+
+## Nama jurus diganti untuk ketiga kalinya — 24 Desember 2026
+
+Editor menilai nama-nama pengganti sebelumnya tetap tidak terasa auranya, “seperti nama yang dibuat anak-anak ketika sedang bermain”. Penyebabnya kata yang dipilih terlalu lembut dan terlalu akrab: “cakar” itu cakar kucing, “salam” yang berdiri sendiri terdengar seperti sapaan sopan, “lintasan” itu kata jalan raya, “penjaga” terdengar seperti jabatan. Ketiganya persis kata yang dipakai anak-anak saat bermain jurus.
+
+**Nama yang dipakai sekarang**
+
+| Nama | Pemilik | Bab |
+| --- | --- | --- |
+| Ilmu Pedang Wasiat | keluarga Lin, ilmu yang hanya diwariskan kepada kepala keluarga | Bab 1 |
+| Jurus Salam Terakhir | Lin Zhen, pembukaan ilmu keluarga Lin | Bab 1 |
+| Jurus Tanpa Suara | Lin Yue, jurus yang ia larang dicoba putranya | Bab 1 |
+| Jurus Garis Ajal | Wen Shou | Bab 1 |
+| Jurus Niat Kedua | laki-laki berjubah biru di pondok kebun batu | Bab 2 |
+
+Kata yang dipakai kini kata yang berbobot dan gelap: wasiat, terakhir, sunyi, ajal, niat. “Jurus Salam Terakhir” juga menautkan nama jurus dengan kematian keluarga Lin pada malam itu.
+
+**Nama yang ditolak editor dan sudah diganti:** Jurus Sembilan Salam, Jurus Cakar Bayangan, Jurus Awan Terbelah, Jurus Dua Lintasan, Ilmu Pedang Penjaga Pusaka. Bersama penolakan sebelumnya (Jurus Tarikan Busur, Jurus Sela Napas, Jurus Tebang, Jurus Patah Arah, Jurus Tahan Jarak, Jurus Satu Garis), kedelapan nama itu kini tercatat sebagai nama terlarang di `Pedoman.md`.
+
+**Aturan di `Pedoman.md` dan `PraKirim.md` diperbaiki:** nama jurus harus berbobot dan berbahaya, katanya diambil dari hal yang berat — nyawa, ajal, maut, wasiat, sumpah, sunyi, nama leluhur — bukan kata lembut dan akrab; ujiannya diucapkan keras-keras sebagai kalimat tokoh, dan bila terdengar seperti teriakan anak-anak yang sedang bermain jurus, nama itu ditolak. Ketetapan bahwa hanya jurus tertentu yang bernama tetap berlaku: empat jurus bernama dan satu nama ilmu dalam tiga bab, dan Bab 3 tanpa jurus bernama.
+
+**Perbedaan dengan naskah ACC yang tetap menunggu ACC editor.** “Jurus Garis Biru Memutus Arus” pada `Novel/001.md:825` kini ditulis “Jurus Garis Ajal” di draf. Naskah resmi tidak diubah karena revisi draf.
+
+## Nama jurus diganti untuk keempat kalinya, kali ini setelah dibandingkan dengan novel persilatan lain — 24 Desember 2026
+
+Editor menilai rangkaian nama sebelumnya jelek dan meminta nama jurus dibandingkan dengan nama jurus di novel martial art lain. Perbandingan itu dilakukan dan hasilnya menjelaskan kegagalan sebelumnya.
+
+**Nama jurus yang dianggap keren di cerita silat Indonesia:** “18 Tapak Penakluk Naga” dan “Ilmu Sembilan Rembulan” serta “Tongkat Pemukul Anjing” (Jin Yong), “Tiga Belas Jurus Pedang Perenggut Nyawa” (Gu Long), “9 Pedang Dugu”, “7 Pukulan Mematikan” dan “Tapak Merak Mengepak” (Kongtong), “Jurus Cemara Hijau Menyambut Tamu” (Linghu Chong, Jin Yong), “Jurus Dibalik Gunung Memukul Halilintar” dan “Ilmu Membelah Bumi Menyedot Arwah”. Polanya selalu sama: angka atau benda dahsyat — naga, langit, bumi, rembulan, halilintar, nyawa — digabung dengan kata kerja yang keras: menaklukkan, merenggut, mencabut, memukul, membelah, menyedot. Panjangnya tiga sampai lima kata.
+
+**Nama jurus yang dianggap konyol di cerita silat Indonesia:** “Pukulan Kunyuk Melempar Buah”, “Jurus Orang Gila Mengebut Lalat”, “Ilmu Silat Orang Gila”, “Jurus Kincir Padi Berputar”. Sebuah ulasan bahkan menyebutnya “nama konyol jurus Wiro Sableng” dan menambahkan bahwa jurus-jurus itulah yang “pasti sering meragakan anak 90-an” — persis keberatan editor bahwa nama jurus terasa seperti dibuat anak-anak ketika sedang bermain. Nama-nama saya yang ditolak (“Cakar Bayangan”, “Awan Terbelah”, “Sembilan Salam”, “Tanpa Suara”, “Garis Ajal”) jatuh tepat di kelompok kedua: lembut, pendek, dan hanya menirukan gerakan.
+
+**Nama yang dipakai sekarang**
+
+| Nama | Pemilik | Bab |
+| --- | --- | --- |
+| Ilmu Pedang Naga Tidur | keluarga Lin, ilmu yang hanya diwariskan kepada kepala keluarga | Bab 1 |
+| Jurus Naga Menyembah | Lin Zhen, pembukaan ilmu keluarga Lin | Bab 1 |
+| Jurus Pisau Pencabut Nyawa | Lin Yue, jurus yang ia larang dicoba putranya | Bab 1 |
+| Jurus Halilintar Pemutus Nadi | Wen Shou | Bab 1 |
+| Jurus Pedang Dua Bayangan | laki-laki berjubah biru di pondok kebun batu | Bab 2 |
+
+“Jurus Naga Menyembah” dipilih karena menjaga satu hal yang sudah ada di naskah: musuh Lin Zhen mengenali jurus itu dan berkata bahwa jurus itu dulu dipakai keluarga Lin untuk menyambut tamu, bukan untuk melawan. “Ilmu Pedang Naga Tidur” menautkan nama ilmu dengan keadaan keluarga Lin — ilmu yang tidak pernah dibangunkan, dan malam itu keluarga itu musnah.
+
+**Nama yang ditolak editor dan sudah diganti pada putaran ini:** Ilmu Pedang Wasiat, Jurus Salam Terakhir, Jurus Tanpa Suara, Jurus Garis Ajal, Jurus Niat Kedua.
+
+**Aturan di `Pedoman.md` dan `PraKirim.md` ditulis ulang berdasarkan perbandingan itu**, lengkap dengan contoh nama jurus yang dianggap keren di cerita silat, contoh nama jurus lelucon yang harus dihindari, dan daftar tiga belas nama yang sudah ditolak editor. Ditambahkan pula satu batas: kata dewa, iblis, setan, malaikat, siluman, dan arwah belum dipakai pada bab awal karena kosmologi cerita belum dibuka.
+
+**Perbedaan dengan naskah ACC yang tetap menunggu ACC editor.** “Jurus Garis Biru Memutus Arus” pada `Novel/001.md:825` kini ditulis “Jurus Halilintar Pemutus Nadi” di draf. Naskah resmi tidak diubah karena revisi draf.
+
+## Kalimat dilengkapi sesuai kaidah bahasa Indonesia — 24 Desember 2026
+
+Editor menjelaskan bahwa kalimat dalam naskah terasa tidak lengkap dan tidak jelas, dengan contoh: “Kalau mereka masih hidup, mereka mencari kami.” seharusnya “Kalau mereka masih hidup, mereka akan mencari kami.” Contoh itu ada di `Draft/001.md` dan juga di naskah ACC `Novel/001.md:801`.
+
+**Sebabnya.** Bahasa Indonesia tidak menandai waktu pada bentuk kata kerja; penanda waktunya kata tugas seperti “akan”, “sudah”, “sedang”, “masih”, “harus”, “bisa”, “mungkin”, dan “pasti”. Gaya kalimat pendek dan cepat yang dipakai selama ini membuang kata-kata itu, sehingga pembaca kehilangan kapan sesuatu terjadi dan harus menebak. Pada kalimat bersyarat, akibat yang belum terjadi tanpa “akan” terbaca sebagai kebiasaan atau pernyataan umum, bukan sebagai ramalan.
+
+**Perbaikan yang sudah dikerjakan di draf Bab 1–3 (20 kalimat).**
+
+| Sebelum | Sesudah |
+| --- | --- |
+| “Kalau mereka masih hidup, mereka mencari kami.” | “Kalau mereka masih hidup, mereka akan mencari kami.” |
+| “Aku pergi mencari keluargamu,” | “Aku akan pergi mencari keluargamu,” |
+| “Kau dan anak-anak lain tinggal di sini.” | “Kau dan anak-anak lain akan tinggal di sini.” |
+| “Kalau kau tidak menjawab, kami tetap pergi.” | “Kalau kau tidak menjawab, kami akan tetap pergi.” |
+| “Kalau kau jatuh, kita semua terpaksa berhenti di tengah jalan.” | “Kalau kau jatuh, kita semua akan terpaksa berhenti di tengah jalan.” |
+| “Kalau kau jatuh, kami tidak bisa membawamu,” | “Kalau kau jatuh, kami tidak akan bisa membawamu,” |
+| “Kalau kita tetap di sini dan mereka masuk, tidak ada yang bisa menolong anak-anak ini.” | “…tidak akan ada yang bisa menolong anak-anak ini.” |
+| “Para anggota keluarga … dipindahkan … Anak-anak dibawa …” | “…akan dipindahkan … Anak-anak akan dibawa …” |
+| “A-Lan berjalan di belakang barisan.” | “A-Lan harus berjalan di belakang barisan.” |
+| “Kalian semua tetap berada di belakangku,” | “Kalian semua harus tetap berada di belakangku,” |
+| “Wen Shou sendiri pergi mencari keluargamu.” | “Wen Shou sendiri sudah pergi mencari keluargamu.” |
+| “Satu datang lewat jalan utama.” | “Satu kelompok sedang datang lewat jalan utama.” |
+| “Kalau mendengar sesuatu di luar, beri tahu kami.” | “Kalau kalian mendengar sesuatu di luar, beri tahu kami.” |
+| “Kalau terus berjalan, kau bisa mati sebelum mereka datang.” | “Kalau kau terus berjalan, kau bisa mati sebelum mereka datang.” |
+| “Kalau kau tumbang karena lapar, aku harus menjaga mereka sendirian,” | “Kalau kau tumbang karena lapar, aku yang akan menjaga mereka sendirian,” |
+| “Kalau murid … menemukan tanda itu, mereka bisa memeriksa tawanan itu.” | “…mereka akan menemukan tawanan itu dan bisa memeriksanya.” |
+| “Kalau ada urusan keluarga, aku juga keluarga.” | “Kalau ini urusan keluarga, aku juga bagian dari keluarga.” |
+| “Apa pun yang kau dengar dari luar.” | “Apa pun yang akan kau dengar dari luar, jangan keluar.” |
+| “Yang lain tidak.” | “Yang lain tidak terluka.” |
+| “Bagian belakangnya kosong,” | “Sisi belakang tanda tugas itu kosong,” … “Tidak ada tanda apa pun di sana.” |
+
+**Yang sengaja tidak diubah.** Kalimat perintah seperti “Bawa pedangmu”, “Jangan keluar”, “Duduk”, dan “Tahan jarak!” memang benar tanpa subjek dan tanpa “akan”. Pernyataan umum seperti “Mereka membunuh siapa pun yang menghalangi” juga benar tanpa “akan”, karena memang menyatakan kebiasaan. Bentuk narasi lampau seperti “Ia mengenakan pakaian hijau pucat” sudah jelas dan tidak memerlukan penanda tambahan.
+
+**Aturan baru di `Pedoman.md` dan `PraKirim.md`:** kalimat harus lengkap menurut kaidah bahasa Indonesia; kata tugas penanda waktu tidak dibuang untuk memendekkan kalimat; kalimat bersyarat memakai “akan” bila akibatnya belum terjadi; subjek kalimat bersyarat disebut bila pembaca bisa salah menebak; dan tidak boleh ada kalimat menggantung.
+
+**Satu hal yang menunggu keputusan editor.** Kalimat “Kalau mereka masih hidup, mereka mencari kami.” juga tertulis di naskah ACC `Novel/001.md:801`. Naskah resmi tidak diubah karena revisi draf, jadi perbaikan di atas baru berlaku untuk draf. Bila editor menghendaki, perbaikan yang sama dapat diterapkan pada `Novel/001.md` bersama ACC draf ini.
+
+## Seluruh naskah diperiksa terhadap kaidah bahasa Indonesia — 24 Desember 2026
+
+Editor meminta seluruh novel ditulis dengan kaidah bahasa Indonesia yang benar, bukan hanya soal kata pelengkap seperti “akan”, melainkan seluruhnya. Permintaan itu ditetapkan berlaku untuk seluruh naskah, dari Bab 1 sampai bab terakhir, bukan hanya untuk tiga bab yang sedang direvisi.
+
+**Kaidah yang dipakai sebagai pegangan.** Ejaan Bahasa Indonesia yang Disempurnakan Edisi V — Keputusan Kepala Badan Pengembangan dan Pembinaan Bahasa Kementerian Pendidikan, Kebudayaan, Riset, dan Teknologi Nomor 0424/I/BS.00.01/2022, ditetapkan 16 Agustus 2022, yang mencabut Pedoman Umum Ejaan Bahasa Indonesia — untuk ejaan; Kamus Besar Bahasa Indonesia untuk kebakuan kata; serta kaidah kalimat baku dan kalimat efektif untuk susunan kalimat.
+
+**Hasil pemeriksaan menyeluruh draf Bab 1–3.**
+
+| Kaidah | Jumlah temuan |
+| --- | --- |
+| Konjungsi “tetapi” di awal kalimat | 25 |
+| Konjungsi “dan” di awal kalimat | 2 |
+| Kalimat kehilangan “yang” sesudah “ada” | 1 |
+| Rujukan “nama jurus itu” yang jurusnya sudah dihapus | 1 |
+| Ejaan kata depan, partikel “pun”, kata tidak baku, kata gaul, pleonasme, jamak ganda, tanda baca dialog, kata ulang | 0 |
+
+**Perbaikan yang dikerjakan (29 kalimat).** “Tetapi” di awal kalimat digabungkan dengan tanda koma ke kalimat sebelumnya, sesuai kaidah bahwa “tetapi” adalah kata hubung di dalam kalimat, misalnya “Ia tidak suka diperlakukan seolah tidak mengerti, tetapi ia juga tahu ibunya jarang memakai suara seperti itu.” Bila kalimatnya berdiri sendiri sebagai paragraf tersendiri, dipakai “Namun,” karena “namun” memang kata hubung antarkalimat. “Dan di tangannya, salep buatan ibunya masih meninggalkan bau daun yang pahit.” menjadi “Di tangannya, salep buatan ibunya masih meninggalkan bau daun yang pahit.” “Dan kali ini, mereka tidak memiliki tempat untuk menunggu.” menjadi “Kali ini, mereka tidak memiliki tempat untuk menunggu.” “Tidak ada suara keluar dari mulutnya.” menjadi “Tidak ada suara yang keluar dari mulutnya.” “Lin Tian mengulang nama jurus itu dalam hati.” menjadi “Lin Tian mengulang kata-kata pelatih itu dalam hati.”, karena jurus yang dimaksud sudah tidak bernama.
+
+**Yang diperiksa dan ternyata sudah benar, jadi tidak diubah.** Kata depan “di” dan “ke” sudah ditulis terpisah dan imbuhan “di-” sudah serangkai di seluruh naskah. Partikel “pun” sudah benar. Tidak ada kata tidak baku, kata gaul, pleonasme, jamak ganda, tanda petik lurus, atau kesalahan tanda baca kalimat langsung. “Walaupun begitu, matanya tetap tajam.” dibiarkan karena “walaupun begitu” memang kata hubung antarkalimat. Jawaban “Karena malam ini aku harus berada di aula leluhur.” atas pertanyaan “Kenapa?” dibiarkan karena jawaban singkat dalam percakapan memang begitu bentuknya. “Karena itu kita harus meninggalkan tanda.” dibiarkan karena “karena itu” kata hubung antarkalimat. “Lebih lambat dari biasanya.” dibiarkan karena “lebih … dari” dan “lebih … daripada” keduanya bentuk perbandingan yang benar. Kalimat perintah seperti “Bawa pedangmu” dan “Jangan keluar” dibiarkan karena perintah memang boleh tanpa subjek.
+
+**Aturan baru yang mengikat seluruh novel.** `Pedoman.md` kini memuat bagian “Kaidah bahasa Indonesia untuk seluruh novel — aturan wajib” yang merinci kaidah ejaan, kebakuan kata, dan susunan kalimat beserta contoh benarnya. `PraKirim.md` kini memuat blok I “Kaidah bahasa Indonesia — ejaan, diksi, dan kalimat efektif” berisi tiga belas butir periksa yang wajib dijalankan pada setiap bab baru, setiap revisi, dan setiap terjemahan.
+
+**Pertentangan antara ketetapan lama dan naskah ACC, beserta keputusannya**
+- Sudut pandang per adegan: Pedoman meminta satu tokoh fokus per adegan, sedangkan naskah ACC Bab 1 berpindah fokus di tengah adegan. Diputuskan mengikuti Pedoman; setiap pergantian fokus di draf jatuh pada pemisah adegan. Aturan ini kini tertulis di `Pedoman.md` bagian “Konsistensi sudut pandang”.
+- “Lin Tian tumbuh di Sekte Pedang Awan Biru” tidak lagi dianggap bertentangan dengan adegan masuk gerbang pertama kali di Bab 3: kalimat Pedoman itu menyebut tempat ia dibesarkan, dan bagian yang sama membolehkan perancangan ulang “bagaimana Lin Tian sampai ke sekte”.
+- Panjang Bab 1 7.822 kata memang di atas rentang 4.000–6.000 untuk bab penting, tetapi Pedoman “Panjang bab dan cara menghitung” melarang memangkas naskah yang sudah ACC. Bab 1 tidak dipangkas.
+- “Permintaan audit saja bukan izin menulis ulang” tidak berlaku, karena editor secara eksplisit meminta semua bab diperbaiki.
+- `Draft/NNN.md` berisi draf revisi, bukan salinan sumber yang disetujui. Ketetapan ini mengikuti Pedoman “Proses editorial yang disepakati” dan sudah dijelaskan di `README.md`.
+
+- 24 Desember 2026 — Batas minimal panjang bab diturunkan dari 5.000 kata (tertulis 5.001) menjadi 2.500 kata isi cerita. Pedoman.md (pembuka, keputusan penulis, pedoman editorial, bagian “Panjang bab dan cara menghitung”, aturan WebNovel) dan PraKirim.md (syarat penyerahan, daftar audit terjemahan) diperbarui; README diselaraskan. Bab 1–3 tetap canon dan tidak dipangkas karena sudah melebihi batas baru.

@@ -1,0 +1,41 @@
+# Teknik dan istilah latihan — Takhta di Atas Tulang Belulang
+
+**Status dokumen: daftar teknik dan aliran.** Dibuat 24 Desember 2026 bersamaan dengan revisi draf Bab 1–3 dan diperbarui setelah Bab 1–3 mendapat ACC pada 24 Desember 2026. Butir bertanda **canon** sudah mengikat bab berikutnya; butir bertanda **usulan sementara** belum boleh dipakai sebagai fakta mapan. Sesuai Pedoman (“Porsi aksi, kekerasan, dan identitas teknik” dan “Saat memperkenalkan hal baru”), nama teknik dan istilah teknik hanya menjadi fakta cerita setelah dibangun dalam naskah dan disetujui editor. Jangan memakai butir berstatus **usulan sementara** sebagai fakta mapan di bab berikutnya sebelum ada ACC. Seluruh teknik dan aliran yang muncul di Bab 1–3 kini berstatus **canon**.
+
+**Aturan penamaan (ditetapkan editor 24 Desember 2026, lihat Pedoman “Porsi aksi, kekerasan, dan identitas teknik”).** Nama teknik mengikuti pola nama dalam cerita silat yang dikenal pembaca Indonesia: angka atau benda dahsyat (naga, langit, bumi, rembulan, halilintar, nyawa) digabung dengan kata kerja yang keras (menaklukkan, merenggut, mencabut, memutus, membelah), panjang tiga sampai lima kata. Nama yang terdengar seperti lelucon atau seperti buatan anak-anak sedang bermain ditolak. Hanya teknik yang pantas menyandang nama yang diberi nama; ayunan, tangkisan, dan langkah biasa dijelaskan tanpa nama. Dalam Bab 1–3 terdapat empat teknik bernama dan satu nama ilmu.
+
+**Cara menulis namanya di naskah.** Kata “Teknik” atau “Ilmu Pedang” tetap ditulis, lalu namanya diapit tanda petik: Teknik “Halilintar Pemutus Nadi” menyapu batang tombak ke samping. Uraian cara kerja dan batasnya tetap ditulis di dalam adegan seperti biasa. Bila kata “teknik” dipakai sebagai sebutan biasa, tulis kecil tanpa tanda petik.
+
+**Cara memakai.** Sebelum menulis adegan bela diri, baca daftar ini. Setelah menulis atau merevisi bab yang memakai teknik, perbarui kolom bab, pemilik, dan status. Teknik baru ditambahkan di sini sebagai usulan sementara saat pertama dipakai dalam draf; statusnya naik menjadi **canon** hanya setelah editor memberi ACC. ACC Bab 1–3 pada 24 Desember 2026 menaikkan seluruh isi daftar di bawah menjadi canon.
+
+## Aliran dan ilmu bernama
+
+| Nama | Pemilik | Tampak di | Keterangan | Status |
+|---|---|---|---|---|
+| Sekte Pedang Awan Biru | perguruan Lin Tian kelak | Bab 1–3 | Pedang biru di atas awan putih sebagai lambang; murid dan penjaganya berjubah biru tua. | Canon |
+| Ilmu Pedang “Naga Tidur” | keluarga Lin | Bab 1 | Ilmu keluarga yang hanya diwariskan kepada kepala keluarga Lin dan tidak pernah dipakai untuk menyakiti orang. Pembukaannya Teknik “Naga Menyembah”. | **Canon (ACC 24 Desember 2026)** |
+
+## Teknik yang bernama
+
+| Nama | Pemilik | Tampak di | Cara kerja dan batas (seperti tertulis di draf) | Status |
+|---|---|---|---|---|
+| Teknik “Naga Menyembah” | kepala keluarga Lin (Lin Zhen) | Bab 1 | Pembukaan ilmu keluarga Lin. Pedang tidak didorong ke depan, melainkan ditarik lebih dulu agar lawan kehilangan jarak, baru dilepas dalam satu garis lurus. Lin Zhen baru menguasai bagian pembukaannya; tarikannya masih lebih lambat daripada ayahnya. Dahulu dipakai keluarga Lin untuk menyambut tamu. | **Canon (ACC 24 Desember 2026)** |
+| Teknik “Pisau Pencabut Nyawa” | Lin Yue | Bab 1 | Pisau pendek tidak diayunkan, melainkan diselipkan melewati ketiak lawan sebelum lengan lawan sempat turun, lalu masuk sampai pangkal ke bawah tulang rusuk. Dilarang Lin Yue dicoba putranya karena tangan anak itu belum cukup kuat memegang pisau pendek. | **Canon (ACC 24 Desember 2026)** |
+| Teknik “Halilintar Pemutus Nadi” | Wen Shou | Bab 1 | Pedang masuk ke sisi dalam senjata lawan yang sudah terulur terlalu jauh, lalu menyapu batang senjata itu ke samping dalam satu garis menyamping. Hanya berhasil kalau lawan sudah mengulurkan senjatanya terlalu jauh; tidak sempat dibuka pada jarak rapat. | **Canon (ACC 24 Desember 2026).** Nama lama “Jurus Garis Biru Memutus Arus” sudah diganti dengan Teknik “Halilintar Pemutus Nadi” di naskah resmi `Novel/001.md:825` pada ACC ini; kata “Jurus” ikut diganti menjadi “Teknik” atas perintah editor pada 24 Desember 2026. |
+| Teknik “Pedang Dua Bayangan” | laki-laki berjubah biru di pondok kebun batu | Bab 2 | Tebasan lurus yang di tengah jalan dibelokkan ke sasaran lain begitu lawan terlanjur menangkis arah pertama. | **Canon (ACC 24 Desember 2026)** |
+
+## Gerakan yang sengaja tidak dinamai
+
+Pedoman menamai hanya teknik yang pantas menyandang nama, jadi gerakan berikut dijelaskan apa adanya di dalam naskah dan tidak masuk daftar teknik:
+
+- Tebasan berat Lin Yue yang dijatuhkan tegak lurus ke bawah, biasa dipakai di rumah keluarga Lin untuk merobohkan bambu muda (Bab 1).
+- Cara Sun Ke masuk ke jarak rapat dengan kedua kaki rapat dan pedang hanya bergerak sejengkal (Bab 2).
+- Langkah menyilang pendek Sun Ke untuk berpindah sambil terus menghadap lawan (Bab 2).
+- Tarikan pendek yang dipakai pelatih Sekte Pedang Awan Biru untuk menahan pedang lawan tetap di luar jarak tubuh (Bab 3). Prinsipnya tetap diucapkan: “Menahan berarti menjaga pedang lawan tetap di luar jarak tubuh, bukan membuangnya.”
+
+## Belum ditetapkan
+- Tingkatan, ranah kultivasi, dan sistem penamaan teknik dunia cerita ini.
+- Asal-usul, jumlah, dan tata cara pewarisan teknik keluarga Lin.
+- Nama teknik untuk gerak Sun Ke dalam perkelahian (menangkis dengan kaki kiri tetap di belakang) dan untuk tombak pendek Gu Yan; keduanya sudah bergerak jelas di naskah, tetapi belum bernama.
+- Nama dan asal laki-laki berjubah biru yang memakai Teknik Pedang Dua Bayangan.
+- Tingkat keparahan dan asal luka lengan kiri Wen Shou, serta akibatnya pada gerak kirinya (di draf revisi ditampakkan: tangan kiri tidak bisa mengangkat gagang sarung pedang dan tidak dipakai memeriksa luka).

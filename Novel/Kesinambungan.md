@@ -2,13 +2,17 @@
 
 **Status: Bab 1, Bab 2, dan Bab 3 canon setelah ACC pada 24 Desember 2026.**
 
-## Kronologi
+Bagian awal dokumen ini mencatat keadaan setelah Bab 1. Keadaan terkini dan kondisi akhir yang berlaku untuk bab berikutnya ada di bagian Bab 3 pada akhir dokumen. Catatan “koreksi dan status draf revisi Bab 1–3” berada paling akhir. Sejak ACC 24 Desember 2026, seluruh butir di dalamnya sudah menjadi canon dan mengikat bab berikutnya.
+
+## Bab 1 — Malam Ketika Pedang Padam (canon setelah ACC 24 Desember 2026)
+
+### Kronologi
 - Bab berlangsung sejak hujan sebelum matahari tenggelam hingga pagi setelah kediaman keluarga Lin diserang.
 - Lin Tian berusia **7 tahun** sepanjang peristiwa.
 - Kelompok bertopeng mencari seorang anak dan sebuah benda yang disembunyikan Lin Zhen.
 - Kediaman keluarga Lin terbakar dan tampak hancur saat Lin Tian melihat asap dari kejauhan.
 
-## Karakter dan keadaan canon
+### Karakter dan keadaan canon (akhir Bab 1)
 
 ### Lin Tian
 - Anak Lin Zhen dan Lin Yue; berusia tujuh tahun.
@@ -45,7 +49,7 @@
 - Lin Bo salah satu dari lima anak lain yang selamat. Pergelangan kakinya cedera tetapi tidak patah; telah dibalut Wen Shou.
 - Identitas dan rincian empat anak lainnya belum ditetapkan dalam catatan ini.
 
-## Lokasi dan perpindahan
+### Lokasi dan perpindahan
 1. Halaman/kediaman keluarga Lin.
 2. Jalur pelarian bawah tanah dan jalur batu dekat rumpun bambu.
 3. Celah persembunyian di bawah tebing dekat sungai.
@@ -53,7 +57,7 @@
 5. Jalur sungai tempat Wen Shou menghadapi dua pengejar.
 6. Pos penjagaan tua Sekte Pedang Awan Biru.
 
-## Pengetahuan dan misteri terbuka
+### Pengetahuan dan misteri terbuka
 - Penyerang menyatakan anak yang dicari harus ditemukan hidup-hidup.
 - Mereka mencari benda yang disembunyikan Lin Zhen; lokasi dan sifatnya belum diungkap.
 - Lin Tian tidak mengetahui identitas/organisasi penyerang, alasan lengkap serangan, atau benda yang dicari.
@@ -61,7 +65,7 @@
 - Jangan menganggap Wen Shou telah menemukan jawaban tentang orang tua Lin Tian ketika ia meninggalkan pos.
 - Hubungan rinci Wen Shou dengan Lin Zhen belum ditetapkan.
 
-## Kondisi akhir dan konsekuensi
+### Kondisi akhir dan konsekuensi
 - Lin Tian: selamat, kelelahan, pakaian basah/kotor, telapak tangan lecet; membawa ingatan dan bau salep ibunya.
 - Lin Bo: pergelangan kaki cedera, tidak patah, sudah dibalut.
 - Wen Shou: luka panjang pada lengan kiri; kondisi setelah pertarungan perlu dilacak.
@@ -71,6 +75,9 @@
 - Ancaman terhadap Lin Tian belum diketahui telah berakhir.
 
 ## Status bab
+
+Sejak 24 Desember 2026 bab baru minimal 2.500 kata isi cerita. Bab 1–3 tetap canon dengan panjang aslinya.
+
 | Bab | Status | Sumber |
 |---|---|---|
 | 1 — Malam Ketika Pedang Padam | ACC / canon | Novel/001.md |
@@ -149,4 +156,16 @@ Bab 2 telah ACC dan menjadi canon melalui Novel/002.md. Fakta dalam bagian ini m
 - Rombongan belum dibawa ke Puncak Seribu Jalan. Mereka akan dipindahkan ke tempat lebih aman setelah tabib mengizinkan.
 
 ### Status
-Bab 3 telah mendapat ACC penuh dan menjadi canon melalui Novel/003.md. Draft/003.md tetap dipertahankan sebagai salinan sumber yang disetujui. Fakta dan kondisi di atas mengikat bab berikutnya.
+Bab 3 telah mendapat ACC penuh dan menjadi canon melalui Novel/003.md. Fakta dan kondisi di atas mengikat bab berikutnya. Sejak revisi draf 24 Desember 2026, Draft/003.md berisi naskah revisi yang belum ACC, bukan lagi salinan sumber yang disetujui; naskah ACC tetap utuh di Novel/003.md.
+## Catatan koreksi Bab 1–3 — berlaku sejak ACC 24 Desember 2026
+
+**Cara membaca.** Naskah resmi `Novel/001.md`–`003.md` sejak ACC 24 Desember 2026 sama persis dengan `Draft/001.md`–`003.md`. Seluruh butir di bawah ini kini **canon** dan mengikat bab berikutnya. Tanda **(draf revisi)** dipertahankan hanya untuk menunjukkan asal perbaikannya, bukan untuk menunjukkan statusnya.
+
+- **Bab 1 (draf revisi).** Lorong kedua di rumah obat berujung di luar tembok **selatan**, menghadap hutan bambu (naskah ACC lama: tembok timur; sudah diganti). Wen Shou menyerahkan anak-anak di pos menjelang **subuh** kepada seorang penjaga tua dan dua murid muda. Atas perintah Wen Shou, kedua murid berangkat ke puncak utama membawa kabar keluarga Lin dan meminta penjaga pengganti; penjaga tua **tetap di pos** sampai pengganti datang (naskah ACC lama `Novel/001.md:861`: “dua murid yang dapat mengantar mereka ke puncak utama”; sudah diganti). Luka di belakang kepala Lin Qiao disebabkan dalam adegan halaman utama. Perintah Lin Zhen agar lorong diperiksa lagi ditutup: pendekar muda yang dikirim Lin Qiao belum kembali dan Lin Zhen belum mendengar kabar dari rumah obat. Lin Qiao, Lin He, dan Lin Shun: status terbuka pada akhir malam. Pedang kayu Lin Tian diambil A-Lan dan tertinggal di rumah keluarga Lin. Dua perempuan tua yang mengiring anak-anak: satu memanjat kembali tangga lorong menuju pintu rumah obat, satu ikut bersama anak-anak. A-Lan gugur di jalur batu di atas celah tempat anak-anak bersembunyi; **naskah canon dan draf revisi sama pada hal ini** (`Novel/001.md:567`). Anak perempuan kecil adalah yang paling kecil di antara enam anak. A-Lan adalah bibi Lin Tian dari pihak ibunya (usulan; belum ada di naskah ACC).
+- **Bab 1 (canon, diperiksa ulang 24 Desember 2026).** Catatan sebelumnya yang menyebut naskah canon tidak memuat tebasan membelah tenggorokan **keliru dan sudah dicabut**: `Novel/001.md:547` memuat kalimat yang sama dengan draf revisi, jadi tidak ada perbedaan pada kematian Lin Zhen. “Anak-anak menunggu di pos” berlaku sejak subuh hari sesudah serangan.
+- **Bab 2 (draf revisi).** Bab 2 berlangsung **siang hari** sesudah subuh itu. Sun Ke dan Gu Yan tiba sebagai penjaga pengganti; **penjaga tua menyerahkan palang dan giliran jaga kepada mereka, lalu berangkat menyusul dua murid muda ke puncak utama untuk melaporkan keadaan pos.** Dengan demikian pos tidak pernah tanpa penjaga dan penjaga tua tidak muncul lagi sesudahnya. Keduanya mengatakan diutus “Pemimpin Puncak kami, orang yang membawa kalian ke pos ini subuh tadi” **tanpa menyebut nama puncak**; nama “Puncak Seribu Jalan” baru disebut Gu Yan di Bab 3, sesuai naskah canon. Sun Ke: goresan anak panah pada **lengan atas kanan**; sayatan pedang pada lengan kanan; tebasan pada **bahu kiri** dan sisi bawah tulang rusuk. Gu Yan: lengan kiri dan **paha kanan**; tongkat berasal dari pintu samping pos, patah di tengah saat serangan di pondok sehingga **tinggal separuh**, dan tetap dibawanya. Rombongan membawa kantong obat dan kain pembalut, **tanpa kendi air**: kantong pertama dari pos; di lereng Gu Yan mengambil kantong dari penyerang yang diikat, dan perban serta botol obat dari sana yang dibawa sampai Bab 3. Pedang Sun Ke terlepas di pondok, jatuh ke bawah rak, dan diraih kembali. Pengutus Sun Ke dan Gu Yan disebut “Pemimpin Puncak kami, orang yang membawa kalian ke pos ini subuh tadi”, yaitu Wen Shou; Wen Shou sendiri pergi mencari keluarga Lin. Keberadaan penjaga tua sesudah itu tidak disebut (terbuka).
+- **Bab 2 (canon, sudah diluruskan pada ACC 24 Desember 2026).** Butir “Rombongan membawa kantong obat, kendi air, dan kain pembalut dari pos” cocok dengan naskah canon `Novel/002.md` tetapi bertentangan dengan `Novel/003.md`, yang menyatakan kedua kendi tertinggal di pondok. Butir “goresan anak panah pada bahu” dan “Kaki kanan sulit menopang tubuh” tidak sama dengan rincian luka di `Novel/002.md` (goresan pada bahu; yang terluka pada Gu Yan adalah paha kanan, kakinya yang lain tidak disebut). Ketiganya diselesaikan oleh draf revisi di atas.
+- **Bab 3 (draf revisi).** Tongkat Gu Yan disebut **tongkat patah** (yang tinggal separuh) sampai di bangunan perawatan. Kantong obat hanyut bersama arus; pedang Sun Ke tertancap di lereng tempat sabuk dipakai dan tidak dibawa ke pos patroli. Sabuk Sun Ke ditarik kembali olehnya dan ikut terbawa. Peluit logam Sun Ke adalah isyarat regu patroli: **dua kali pendek, jeda, dua kali pendek**; jawaban dari pos adalah tiga tiupan pendek. Zhou Kai meniup isyarat yang sama untuk memberi tahu pos bahwa rombongan naik. Sun Ke dan Gu Yan pernah bertugas tiga bulan di regu patroli jalur timur; Zhou Kai memimpin regu lain di jalur yang sama, jadi mereka saling kenal tanpa pernah berada dalam satu regu. Tabib tua di Pos Patroli Timur tidak bernama dan **bukan Lin Shun**, tabib keluarga Lin di Bab 1. Zhou Kai menyatakan regunya menyisir aliran sampai ke kebun batu. Wen Shou disebut dengan jabatan lengkap “Pemimpin Puncak Seribu Jalan”; Lin Tian baru mengetahui nama puncak itu dari Gu Yan. Akhir bab: Wen Shou belum kembali (utas terbuka utama).
+- **Kelompok enam anak (ditetapkan dari naskah canon).** Lin Tian, Lin Bo, satu anak perempuan kecil, dan tiga anak lain; tidak ada nama lain yang ditetapkan. Anak perempuan kecil lebih kecil daripada Lin Bo. **Kaki Lin Bo yang terkilir adalah kaki kanan** (disebut begitu di Bab 3; Bab 1 dan Bab 2 hanya menyebut “pergelangan kaki”). Lin Tian membagi makanan sesuai jumlah orang yang hadir: tujuh bagian di pos pada akhir Bab 1 (enam anak dan penjaga tua), enam bagian di rumah pembakar arang pada pagi harinya.
+- **Masih terbuka setelah draf revisi (dinyatakan belum diketahui di dalam naskah).** Lin Qiao, Lin He, Lin Shun, dan dua perempuan tua di rumah obat; laki-laki berjubah biru beserta dua rekannya di pondok kebun batu; asal dan keparahan luka lengan kiri Wen Shou. **Butir “keberadaan penjaga tua” sudah ditutup pada pemeriksaan ulang 24 Desember 2026:** ia menyerahkan pos kepada Sun Ke dan Gu Yan, lalu menyusul dua murid muda ke puncak utama.
+- **Teknik bernama (canon sejak ACC 24 Desember 2026).** Lihat [Teknik.md](Teknik.md): Ilmu Pedang “Naga Tidur” beserta Teknik “Naga Menyembah” (Lin Zhen) dan Teknik “Pisau Pencabut Nyawa” (Lin Yue) di Bab 1, Teknik “Halilintar Pemutus Nadi” (Wen Shou) di Bab 1, dan Teknik “Pedang Dua Bayangan” (laki-laki berjubah biru) di Bab 2. Nama-nama itu ditulis di dalam tanda petik dengan kata “Teknik” tetap di luarnya, sesuai Pedoman. Hanya teknik itu yang bernama; gerakan lain dijelaskan tanpa nama, dan Bab 3 tidak memuat teknik bernama. Nama lama Wen Shou, “Jurus Garis Biru Memutus Arus”, sudah diganti dengan Teknik “Halilintar Pemutus Nadi” di naskah resmi Bab 1 pada ACC 24 Desember 2026, sehingga nama itu tidak boleh dipakai lagi.
