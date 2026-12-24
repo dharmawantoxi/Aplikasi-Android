@@ -318,6 +318,13 @@ Baca ulang utuh tanpa mengandalkan catatan. Di mana pembaca kehilangan arah, per
 - Pastikan pertanyaan dan reaksi tokoh konsisten dengan informasi yang sudah mereka terima. Jangan menanyakan ulang hal yang baru saja disaksikan atau dilaporkan kepada mereka.
 - Periksa khusus adegan yang berurutan: penulis tidak boleh membuat tokoh lupa pada tindakan yang terjadi tepat sebelum dialog berikutnya.
 
+## Audit penamaan organisasi dan wilayah — wajib
+
+- [ ] Periksa seluruh penyebutan wilayah, kawasan, markas, gerbang, pos, puncak, jalur, dan tujuan perjalanan yang terkait organisasi.
+- [ ] Jika nama organisasi belum jelas dari konteks atau ada kemungkinan tafsir ganda, tuliskan nama lengkap organisasi; jangan biarkan frasa seperti “wilayah sekte”, “jalur sekte”, “kembali ke sekte”, atau “markas mereka” berdiri sendiri.
+- [ ] Bedakan wilayah organisasi, bangunan miliknya, dan jalur yang hanya mengarah ke wilayah tersebut. Jangan menyatakan suatu tempat berada di dalam wilayah organisasi jika naskah belum menetapkannya.
+- [ ] Setelah memperjelas satu penyebutan, cari dan periksa seluruh bab serta ringkasan Progres agar istilah yang sama konsisten.
+
 ## Audit kesinambungan menyeluruh — wajib, tanpa pengecualian
 
 **Tidak boleh ada kontradiksi jenis apa pun.** Daftar berikut wajib diperiksa pada setiap bab baru, revisi, penyuntingan, dan terjemahan. Audit bukan tugas editor; penulis wajib menemukan dan memperbaiki masalah sendiri sebelum menyerahkan naskah.
