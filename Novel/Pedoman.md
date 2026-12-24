@@ -105,6 +105,12 @@ Setiap giliran dialog harus dapat dipetakan kepada penutur yang benar tanpa pemb
 
 Ikuti [PraKirim.md](PraKirim.md) secara otomatis dari perencanaan sampai verifikasi. Kerjakan satu bab penuh per giliran. Sebelum ada bab yang disetujui, jangan menyebut draf sebagai canon. Untuk awal penulisan, mulai dari Bab 1 berdasarkan Pedoman dan keputusan penulis yang masih berlaku. Untuk kelanjutan berurutan, gunakan hanya naskah canon dan draf aktif yang secara eksplisit masih berlaku; jangan mengambil fakta dari naskah yang telah dibatalkan. Setelah perubahan, periksa seluruh bagian yang terdampak dan verifikasi berkas remote.
 
+
+
+## Penyebutan nama organisasi dan wilayah — wajib
+
+Saat menyebut wilayah, markas, gerbang, jalur, atau kawasan milik organisasi persilatan, tuliskan nama organisasi secara lengkap jika rujukannya berpotensi ambigu. Jangan memakai frasa umum seperti “wilayah sekte”, “daerah perguruan”, atau “markas mereka” ketika ada lebih dari satu organisasi atau pembaca belum mendapat rujukan yang tegas. Gunakan nama **Sekte Pedang Awan Biru** untuk sekte yang telah ditetapkan dalam cerita. Setelah rujukan jelas dalam konteks yang sama, bentuk singkat boleh digunakan selama tidak menimbulkan tafsir ganda. Periksa semua penyebutan lokasi organisasi di seluruh bab.
+
 ## Penyebutan tokoh — arahan terbaru
 
 Hindari sebutan umum seperti “perempuan itu”, “lelaki itu”, “anak itu”, “orang itu”, atau “sosok itu” ketika tokohnya sudah bernama. Sebut nama tokoh agar rujukan jelas, terutama bila beberapa orang hadir dalam adegan. Gunakan sebutan umum hanya jika identitas memang belum diketahui tokoh sudut pandang atau pembaca; ganti dengan nama segera setelah identitas diketahui. Periksa narasi dan dialog atribusi agar kata ganti atau sebutan tidak membuat pembaca menebak.
