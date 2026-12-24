@@ -8,7 +8,7 @@
 - Bab 1 — **Malam Ketika Pedang Padam** — jumlah kata yang tercatat sebelumnya: 6.560.
 - Lin Tian berusia tujuh tahun pada malam kehancuran keluarga Lin.
 - Bab 2 — **Jejak yang Belum Padam** — telah ditulis dan disimpan sebagai [Draft/002.md](../Draft/002.md) pada 24 Desember 2026.
-- Jumlah Bab 2: **7.462 kata isi cerita**, dihitung berdasarkan pemisahan spasi, tanpa judul, pemisah adegan, atau penanda kutipan.
+- Jumlah Bab 2: **7.475 kata isi cerita**, dihitung berdasarkan pemisahan spasi, tanpa judul, pemisah adegan, atau penanda kutipan.
 - Status Bab 2: **draf, belum ACC, bukan canon**. Jangan pindahkan ke Novel/ atau memperbarui fakta canon sebelum persetujuan penulis.
 - Terjemahan Inggris Bab 1 masih tertunda. Setelah pekerjaan Bab 2 diselesaikan sesuai arahan penulis, terjemahan harus dibuat dari sumber canon Bab 1 dan dicatat di webnovel/.
 
@@ -36,7 +36,7 @@ Catatan berikut hanya berlaku jika Bab 2 mendapat ACC:
 
 ## Catatan editorial
 
-- Draf Bab 2 diperbarui pada 24 Desember 2026 untuk memperjelas atribusi setiap giliran dialog, memperbaiki penyebutan Wen Shou oleh Sun Ke dan Gu Yan sesuai kedudukan, serta membetulkan rujukan hubungan Sun Ke–Gu Yan. Status tetap draf, belum ACC.
+- Audit lanjutan pada 24 Desember 2026 menemukan dua kelalaian yang masih tertinggal: jawaban “Benar” setelah pernyataan Lin Tian keliru diatribusikan kepada Lin Tian sendiri, dan kalimat “Jangan tinggalkan siapa pun” tercetak dua kali. Keduanya diperbaiki. Atribusi pada jawaban penjaga dan pertanyaan Lin Tian di adegan ruang bawah tanah juga diperjelas. Ini revisi editorial; status Bab 2 tetap draf, belum ACC.
 
 - README diperbarui untuk mencerminkan Bab 1 ACC dan Bab 2 sebagai draf aktif.
 - Bab 2 dirancang menyambung langsung dari akhir Bab 1, tanpa lompatan waktu.
