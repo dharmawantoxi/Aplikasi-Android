@@ -1,6 +1,6 @@
 # Catatan Kesinambungan — Takhta di Atas Tulang Belulang
 
-**Status: Bab 1 dan Bab 2 canon setelah ACC pada 24 Desember 2026.**
+**Status: Bab 1, Bab 2, dan Bab 3 canon setelah ACC pada 24 Desember 2026.**
 
 ## Kronologi
 - Bab berlangsung sejak hujan sebelum matahari tenggelam hingga pagi setelah kediaman keluarga Lin diserang.
@@ -75,7 +75,7 @@
 |---|---|---|
 | 1 — Malam Ketika Pedang Padam | ACC / canon | Novel/001.md |
 | 2 — Jejak yang Belum Padam | ACC / canon | Novel/002.md |
-| 3 — Gerbang di Ujung Aliran | Draf aktif, belum ACC / bukan canon | Draft/003.md |
+| 3 — Gerbang di Ujung Aliran | ACC / canon | Novel/003.md |
 | 4 dan seterusnya | Belum ditulis | — |
 
 
@@ -115,3 +115,38 @@
 
 ### Status
 Bab 2 telah ACC dan menjadi canon melalui Novel/002.md. Fakta dalam bagian ini mengikat bab berikutnya; hal yang dinyatakan belum diketahui harus tetap belum pasti sampai ada bukti dalam cerita.
+
+
+## Bab 3 — Gerbang di Ujung Aliran (canon setelah ACC 24 Desember 2026)
+
+### Kronologi dan perpindahan
+- Bab 3 berlanjut langsung dari akhir Bab 2. Rombongan bergerak pada malam hari melalui aliran air; luapan mendadak memaksa mereka keluar dari dasar aliran. Mereka kemudian mencapai penanda batas Sekte Pedang Awan Biru dan ditemukan regu patroli jalur timur.
+- Setelah menerima perawatan awal di Pos Patroli Timur Sekte Pedang Awan Biru, rombongan melanjutkan perjalanan pada pagi hari menuju gerbang utama.
+- Akhir bab: Lin Tian dan lima anak lain berada di ruang istirahat bangunan perawatan di dalam gerbang utama Sekte Pedang Awan Biru. Sun Ke masih hidup dan dirawat; Gu Yan juga dirawat. Wen Shou belum kembali. Han Yu menyampaikan bahwa orang akan dikirim menyusuri jalur yang dilewati Pemimpin Puncak.
+
+### Tokoh dan kondisi akhir
+- **Lin Tian:** tetap berusia tujuh tahun. Pergelangan tangan kanan masih terkilir; luka lama di lengan kiri terbuka lebih lebar ketika bergesekan dengan akar saat menyelamatkan Lin Bo. Telapak tangan kiri tergores akar. Luka dibersihkan dan dibalut ulang di Pos Patroli Timur; pergelangan diperiksa dan dinyatakan terkilir, belum tampak patah. Ia tidak boleh mengangkat beban dengan tangan kanan. Mengetahui bahwa Puncak Seribu Jalan dipimpin Wen Shou dan terletak di sebelah timur; ia belum mengetahui kapan Wen Shou kembali.
+- **Lin Bo:** cedera pergelangan kaki dari bab sebelumnya bertambah bengkak setelah terseret arus dan terbentur. Tidak tampak berubah bentuk dan tabib tidak menemukan tanda patah. Diperintahkan tidak berjalan tanpa bantuan.
+- **Anak perempuan kecil:** luka bibir dari Bab 2 mulai mengering tetapi bagian dalam masih bengkak; mendapat pembalut bersih.
+- **Sun Ke:** seluruh luka Bab 2 masih ada. Luka di bawah tulang rusuk kembali berdarah; kehilangan darah semakin banyak ketika menahan Gu Yan dengan sabuk saat luapan menerjang. Ia masih hidup pada akhir bab, tetapi terlalu lemah untuk berjalan dan dibawa dengan tandu dari Pos Patroli Timur menuju gerbang utama. Tabib menyatakan lukanya berat dan ia harus beristirahat.
+- **Gu Yan:** luka lengan kiri dan paha kanan dari Bab 2 masih ada. Kaki kanan semakin sakit setelah menahan diri di arus dan membantu menyelamatkan Lin Bo; tidak ada luka baru yang dipastikan. Tongkat patahnya berhasil diambil dari celah batu. Di Sekte Pedang Awan Biru ia berjalan dengan tongkat baru yang dipinjamkan tabib.
+- **Zhou Kai:** pemimpin regu patroli jalur timur Sekte Pedang Awan Biru. Memimpin lima anggota yang ditemukan rombongan di jalur batas; mengenali Sun Ke dan Gu Yan. Mengutamakan membawa anak-anak dan orang terluka ke pos sebelum menyisir jalur.
+- **Han Yu:** murid Puncak Seribu Jalan. Rambut diikat rendah, bekas luka bakar kecil di punggung tangan kiri, membawa pedang pendek. Datang setelah menerima kabar dari gerbang dan menyatakan akan mengirim orang menyusuri jalur yang dilewati Pemimpin Puncak. Belum mengetahui kapan Wen Shou kembali.
+- **Tiga anak lain:** tetap bersama Lin Tian, Lin Bo, dan anak perempuan kecil; identitas serta usia belum ditetapkan.
+
+### Peristiwa, lokasi, dan benda
+- Luapan mendadak dari hulu memenuhi celah aliran. Lin Bo tergelincir dan terseret arus; Lin Tian masuk ke air dan menahannya, Gu Yan meraih serta mengangkatnya, sementara Sun Ke menambatkan sabuk pada akar dan menarik Gu Yan ke tepian.
+- Kantong obat dan sisa kain pembalut hanyut. Sabuk Sun Ke tertinggal terikat longgar pada akar di tepi aliran. Tongkat patah Gu Yan berhasil diambil kembali.
+- Penanda batas Sekte Pedang Awan Biru berupa batu tegak dengan lambang pedang biru di atas awan putih dan nama sekte terukir di bawahnya.
+- Zhou Kai menerima sebuah keping logam dengan lambang pedang dan awan tetapi tanpa guratan penerima di bagian belakang. Sun Ke mengenalinya sebagai tanda palsu yang sama dengan tanda yang dipakai para penyamar di pondok.
+- Rombongan dibawa ke Pos Patroli Timur Sekte Pedang Awan Biru. Lin Tian, Lin Bo, dan anak perempuan kecil diperiksa tabib; Sun Ke dan Gu Yan mendapat perawatan. Sun Ke kemudian dibawa dengan tandu menuju bangunan perawatan di dalam gerbang utama.
+
+### Pengetahuan dan misteri terbuka
+- Lin Tian tidak mengetahui identitas atau pemimpin pengejar, alasan lengkap mereka menginginkannya hidup-hidup, atau keberadaan orang tuanya.
+- Zhou Kai mengetahui rombongan dikejar orang berpakaian kelabu dan bahwa sebagian menyamar sebagai utusan sekte. Ia belum mengetahui siapa yang mengatur mereka.
+- Keping logam yang ditemukan dekat penanda batas memiliki tanda palsu yang sama dengan keping dari penyamar di pondok; asal dan pihak yang mengedarkannya belum diketahui.
+- Wen Shou belum kembali. Han Yu berjanji kabar kedatangan rombongan akan diteruskan dan orang akan dikirim menyusuri jalur yang dilewati Pemimpin Puncak.
+- Rombongan belum dibawa ke Puncak Seribu Jalan. Mereka akan dipindahkan ke tempat lebih aman setelah tabib mengizinkan.
+
+### Status
+Bab 3 telah mendapat ACC penuh dan menjadi canon melalui Novel/003.md. Draft/003.md tetap dipertahankan sebagai salinan sumber yang disetujui. Fakta dan kondisi di atas mengikat bab berikutnya.
