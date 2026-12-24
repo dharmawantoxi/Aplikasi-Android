@@ -166,7 +166,9 @@ Baca ulang utuh tanpa mengandalkan catatan. Di mana pembaca kehilangan arah, per
 - [ ] Kekuatan karakter diperlihatkan lewat tindakan, teknik, kontrol tubuh/tenaga, taktik, hasil, dan batas kemampuan; bukan hanya disebutkan lewat gelar atau narasi.
 - [ ] Perbedaan tingkat kemampuan terasa dan konsisten. Kesenjangan kekuatan memiliki dampak nyata; kemenangan tidak diberikan tanpa alasan dan biaya.
 - [ ] Adegan bela diri jelas secara posisi, tujuan, serangan, respons, dampak, biaya, dan akibat. Istilah teknik diperkenalkan melalui konteks yang bisa dibayangkan.
-- [ ] Setiap jurus yang dipakai disebut dengan nama, cara kerja, dan batas yang tampak dalam adegan, bukan hanya namanya. Jurus baru dicatat di `Teknik.md` sebagai usulan sementara.
+- [ ] Setiap jurus yang dipakai disebut dengan nama, cara kerja, dan batas yang tampak dalam adegan, bukan hanya namanya.
+- [ ] Nama jurus pendek (satu atau dua kata), diambil dari benda atau pekerjaan yang ada di dunia cerita, enak diucapkan, tidak bombastis, dan tidak terdengar murahan atau seperti lelucon. Nama diucapkan sebagai kalimat tokoh untuk mengujinya.
+- [ ] Nama jurus satu keluarga atau satu perguruan mengikuti pola yang sama, dan jurus baru tetap dicatat di `Teknik.md` dengan nama yang persis sama seperti di naskah. Jurus baru dicatat di `Teknik.md` sebagai usulan sementara.
 - [ ] Walau tanpa duel besar, bab tetap membawa denyut genre melalui latihan, senjata, perguruan, aliran, penilaian kekuatan, reputasi, atau konsekuensi kultivasi.
 - [ ] Adegan tenang tidak tenggelam menjadi basa-basi domestik; ia tetap menggerakkan latihan, tujuan, konflik, persaingan, atau hubungan guru-murid dalam dunia persilatan.
 
