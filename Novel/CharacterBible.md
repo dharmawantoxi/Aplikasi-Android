@@ -10,6 +10,7 @@ Bedakan fakta canon, dugaan tokoh, rahasia penulis, dan hal yang belum ditentuka
 - **Asal/keluarga:** Anak Lin Zhen dan Lin Yue; keduanya meninggal pada Bab 1.
 - **Watak yang tampak:** Berani saat terdesak, protektif terhadap anak-anak lain, berusaha mengambil keputusan praktis ketika keselamatan kelompok terancam.
 - **Tujuan saat ini:** Menunggu kabar orang tua dan ingin belajar pedang agar dapat melindungi orang.
+- **Sapaan kepada Wen Shou:** Menggunakan “Paman Wen Shou” saat menyapa langsung maupun menyebutnya kepada orang lain. Ini bentuk hormat Lin Tian; jangan disingkat menjadi “Wen Shou” dalam dialognya.
 - **Kemampuan:** Pernah berlatih pedang bersama ayahnya; belum memiliki kemampuan bertarung mapan. Telapak tangan lecet.
 - **Pengetahuan:** Mengetahui keluarganya diserang, rumah terbakar, dan Wen Shou mengenal ayahnya. Tidak mengetahui identitas penyerang, benda yang dicari, atau seluruh keadaan kematian orang tuanya.
 - **Kondisi akhir Bab 2:** Pergelangan tangan kanan terkilir setelah diputar paksa saat melawan penyerang; goresan di lengan kiri dibersihkan dan dibalut. Mengalami benturan/tendangan dalam dua serangan, tetapi tidak ada cedera lain yang dipastikan menetap. Tetap bersama lima anak lain, Sun Ke, dan Gu Yan; bergerak menuju wilayah Sekte Pedang Awan Biru.
