@@ -6,21 +6,24 @@
 >
 > Setelah Pedoman dibaca utuh, baca `PraKirim.md` dan semua dokumen serta naskah lain yang diwajibkan atau relevan. README ini hanya petunjuk navigasi dan prosedur; tidak menggantikan, membatasi, atau mengesampingkan Pedoman.
 
-## Status clean sheet
+## Status proyek
 
-Penulisan dimulai dari Bab 1. Belum ada naskah bab aktif. Semua keputusan cerita harus bersumber dari Pedoman dan arahan penulis yang masih berlaku; detail cerita yang belum ditetapkan harus dirancang dari awal.
+Penulisan ulang telah dimulai. **Bab 1 — Malam Ketika Pedang Padam — mendapat ACC penuh pada 24 Desember 2026** dan menjadi canon melalui `Novel/001.md`. Salinan sumbernya tetap berada di `Draft/001.md`.
+
+Bab 2 telah diminta oleh penulis dan harus disusun sebagai kelanjutan langsung dari akhir Bab 1. Bab 2 belum berstatus canon sebelum mendapat ACC dan harus disimpan sebagai `Draft/002.md` setelah memenuhi seluruh syarat Pedoman dan PraKirim.
 
 - **Pedoman.md** — visi cerita dan aturan utama; wajib dibaca pertama.
 - **PraKirim.md** — prosedur wajib sebelum menyerahkan bab atau revisi.
 - **Progres.md** — status penulisan dan ACC.
 - **Kesinambungan.md** — catatan canon setelah bab disetujui.
-- **CharacterBible.md** — profil karakter berdasarkan naskah baru.
+- **CharacterBible.md** — profil karakter berdasarkan naskah yang berlaku.
 - **Rancangan.md** — bank gagasan dan spoiler jangka panjang, bukan canon otomatis.
-- **Draft/001.md** — tempat menyimpan draf Bab 1 yang benar-benar baru.
+- **Draft/001.md** — salinan sumber Bab 1 yang telah disetujui.
+- **Novel/001.md** — naskah canon Bab 1.
 
 ## Instruksi melanjutkan proyek
 
-Lanjutkan novel *Takhta di Atas Tulang Belulang* dari Bab 1. Langkah pertama wajib membaca seluruh `Novel/Pedoman.md`, lalu membaca PraKirim dan dokumen acuan terkait. Jangan membaca atau menggunakan draf lama yang telah dibatalkan. Rancang dan tulis satu bab penuh per giliran, simpan draf di `Draft/`, lakukan audit menyeluruh, lalu serahkan tautan dan status. Jangan melanjutkan ke bab berikutnya sebelum arahan penulis. Setelah ACC, pindahkan naskah yang disetujui ke `Novel/` dan perbarui catatan serta terjemahan sesuai Pedoman.
+Untuk setiap pekerjaan, baca seluruh Pedoman terlebih dahulu, lalu PraKirim dan dokumen acuan terkait. Lanjutkan dari naskah canon dan draf aktif yang belum dibatalkan. Jangan membaca atau menggunakan draf lama yang telah dibatalkan. Rancang dan tulis satu bab penuh per giliran, simpan draf di `Draft/`, lakukan audit menyeluruh, lalu serahkan tautan, jumlah kata, dan status. Jangan memindahkan draf ke `Novel/` sebelum ACC. Setelah ACC, pindahkan naskah yang disetujui tanpa mengubah prosa dan perbarui catatan serta terjemahan sesuai Pedoman.
 
 ## Urutan acuan
 
@@ -33,6 +36,6 @@ Lanjutkan novel *Takhta di Atas Tulang Belulang* dari Bab 1. Langkah pertama waj
 
 ## Status naskah
 
-- Belum ada bab baru yang berstatus ACC.
-- Bab 1 akan ditulis ulang dari awal.
-- Belum ada manuskrip bab yang menjadi sumber aktif.
+- Bab 1: ACC / canon.
+- Bab 2: diminta penulis; draf belum diserahkan dan belum canon.
+- Terjemahan Inggris Bab 1: masih tertunda.
