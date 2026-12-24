@@ -66,7 +66,7 @@ Lin Tian, Sun Ke, Gu Yan, dan lima anak lainnya melanjutkan perjalanan melalui a
 - Sun Ke masih mengalami seluruh luka dari Bab 2. Ia kehilangan lebih banyak darah saat menahan Gu Yan dengan sabuk ketika luapan menerjang, lalu harus dibawa dengan tandu. Ia masih hidup pada akhir draf.
 - Gu Yan masih mengalami luka pada lengan kiri dan paha kanan. Ia memperberat rasa sakit pada kaki kanan saat menyelamatkan Lin Bo dari arus, tanpa luka baru yang dipastikan. Tongkat patahnya berhasil diambil kembali; ia kemudian berjalan dengan tongkat baru yang dipinjamkan tabib.
 - Di aliran, luapan mendadak menyeret kantong obat dan sisa kain pembalut. Lin Tian, Gu Yan, dan Sun Ke menyelamatkan Lin Bo dari arus. Tidak ada bentrokan dengan pengejar di aliran dan tidak ada tawanan yang ditinggalkan.
-- Dua kendi air dari pos ditinggalkan di pondok saat rombongan melarikan diri dari kebakaran. Kantong obat dan sisa kain pembalut tetap dibawa.
+- Dua kendi air dari pos ditinggalkan di pondok saat rombongan melarikan diri dari kebakaran. Kantong obat dan sisa kain pembalut yang sempat dibawa kemudian hanyut saat luapan sungai; sabuk Sun Ke tertinggal terikat pada akar di tepi aliran.
 - Zhou Kai diperkenalkan sebagai pemimpin regu patroli jalur timur. Han Yu diperkenalkan sebagai murid Puncak Seribu Jalan. Keduanya masih berstatus tokoh draf sampai Bab 3 mendapat ACC.
 - Akhir draf: rombongan sudah melewati gerbang utama Sekte Pedang Awan Biru, tetapi belum dibawa ke Puncak Seribu Jalan. Wen Shou belum kembali.
 
