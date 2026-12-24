@@ -23,13 +23,13 @@ Lin Tian dan lima anak lain berada di pos penjagaan tua setelah Wen Shou pergi. 
 ## Catatan kesinambungan sementara untuk draf (belum canon)
 
 Catatan berikut hanya berlaku jika Bab 2 mendapat ACC:
-- Lin Tian tetap berusia tujuh tahun. Pergelangan tangan kanan terkilir/membengkak akibat tendangan; goresan ringan pada lengan kiri telah dibersihkan dan dibalut.
+- Lin Tian tetap berusia tujuh tahun. Pergelangan tangan kanan terkilir setelah diputar paksa saat bergulat dengan penyerang di ruang bawah tanah; goresan pada lengan kiri dibersihkan dan dibalut.
 - Lin Bo tetap mengalami cedera pergelangan kaki yang tidak patah; ia berjalan dengan lambat.
 - Anak perempuan kecil mengalami bibir pecah setelah terlempar saat penyergapan.
 - Sun Ke mengalami luka pada sisi tubuh, lengan kanan, bahu kiri, dan sisi bawah tulang rusuk; ia masih mampu berjalan dengan susah payah.
 - Gu Yan mengalami luka pada lengan kiri dan paha kanan; geraknya terbatas.
 - Di pos penjagaan: satu penyerang tewas, satu penyerang pingsan, dua penyerang melarikan diri.
-- Di jalur lereng: satu penyerang mengalami luka berat pada lengan bawah dan kerusakan lutut, lalu ditinggalkan dalam keadaan terikat; pemanah yang terluka mundur ke semak.
+- Di jalur lereng: satu penyerang mengalami luka berat pada lengan bawah dan kerusakan lutut, lalu ditinggalkan dalam keadaan terikat; pemanah mundur ke semak, kondisi lukanya belum diketahui.
 - Di pondok penyimpanan: penyerang menyamar dengan lambang sekte palsu; status akhir semua penyerang belum dipastikan karena kelompok melarikan diri ketika bangunan terbakar.
 - Sun Ke dan Gu Yan masih bersama Lin Tian serta lima anak lainnya saat akhir draf.
 - Wen Shou belum kembali dan belum diketahui apakah ia menerima kabar tentang serangan terhadap pos.
