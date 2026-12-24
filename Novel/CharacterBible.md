@@ -42,7 +42,7 @@ Bedakan fakta canon, dugaan tokoh, rahasia penulis, dan hal yang belum ditentuka
 - **Afiliasi/kedudukan:** Pendekar Sekte Pedang Awan Biru; pemimpin Puncak Seribu Jalan menurut Pedoman.
 - **Hubungan:** Mengenal Lin Zhen. Hubungan guru-murid dengan Lin Tian belum terbentuk secara formal pada akhir Bab 1.
 - **Watak:** Tenang, tidak memaksa kepercayaan, jujur tentang hal yang belum diketahuinya, mengutamakan keselamatan anak-anak.
-- **Kemampuan:** Jauh lebih unggul daripada dua pengejar; menggunakan pedang dengan gerakan cepat dan terukur. Teknik “Garis Biru Memutus Arus” disebut dalam naskah; batas dan sistem teknik belum ditetapkan.
+- **Kemampuan:** Jauh lebih unggul daripada dua pengejar; menggunakan pedang dengan gerakan cepat dan terukur. Teknik “Jurus Satu Garis” disebut dalam draf revisi; nama lamanya “Garis Biru Memutus Arus” masih tertulis di naskah ACC Bab 1. Batas dan sistem teknik belum ditetapkan.
 - **Kondisi:** Luka panjang di lengan kiri sebelum bertemu Lin Tian; asal dan tingkat keparahannya belum diketahui.
 - **Tujuan langsung:** Mencari kabar orang tua Lin Tian dan mengirim orang jika ia tidak dapat kembali.
 
