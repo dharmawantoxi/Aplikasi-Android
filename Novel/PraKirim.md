@@ -1,6 +1,6 @@
 # Prosedur wajib sebelum menyerahkan bab
 
-Berlaku untuk setiap bab baru **dan setiap revisi**, termasuk revisi kecil. Editor menentukan selera dan kanon; pemeriksaan teknis dan perbaikan adalah tugas penulis naskah, tanpa permintaan kedua. Koreksi terdahulu tetap berlaku kecuali secara eksplisit diganti. Catat keputusan baru di pedoman yang relevan agar tidak bergantung pada riwayat chat.
+Berlaku untuk setiap bab baru **dan setiap revisi**, termasuk revisi kecil. Editor menentukan selera dan kanon; pemeriksaan teknis dan perbaikan adalah tugas penulis naskah, tanpa permintaan kedua. **Semua daftar periksa dalam dokumen ini wajib dan kumulatif**: bagian 0 sampai 10, semua audit bernama, dan “Daftar periksa wajib tiap bab (A–H)” di akhir dokumen. Tidak ada pemeriksaan yang boleh dilewat karena babnya pendek, karena revisinya kecil, atau karena editor tidak memintanya; editor tidak perlu meminta. Koreksi terdahulu tetap berlaku kecuali secara eksplisit diganti. Catat keputusan baru di pedoman yang relevan agar tidak bergantung pada riwayat chat.
 
 **Rencanakan → tulis utuh → audit kontradiksi → perbaiki → audit ulang → baca sebagai pembaca → verifikasi dan serahkan.** Jika ada masalah, kembali ke perbaikan. Jangan mengirim versi antara untuk menguji gaya, memberi nilai sendiri, atau meminta editor mencari kesalahan. Permintaan audit saja bukan izin menulis ulang.
 
@@ -10,7 +10,10 @@ Bagian ini mengatur **cara kerja saat menulis**, bukan sekadar pemeriksaan setel
 
 ### Gerbang A — kunci acuan sebelum menulis
 - Ambil versi terbaru dari repositori dan baca dokumen yang diwajibkan di atas. Catat secara internal versi/commit atau SHA yang benar-benar dibaca.
+- Baca juga `Teknik.md` bila ada: daftar jurus, istilah latihan, dan pemiliknya. Nama jurus yang tidak tercatat di sana adalah usulan sementara.
 - Buat lembar acuan ringkas: fakta canon, fakta draf aktif, keputusan penulis, hal yang dibatalkan, hal yang belum ditentukan, serta sumber tiap fakta. Jangan mencampur usulan dalam Rancangan dengan canon.
+- Salin ke lembar acuan **keadaan akhir bab terdahulu** apa adanya dari `Kesinambungan.md`: waktu (pagi, siang, malam, hari ke berapa), tempat, kondisi dan luka tiap tokoh, benda yang dibawa, janji dan larangan yang berlaku, serta status yang masih terbuka. Pembukaan bab baru harus berangkat dari keadaan itu.
+- Untuk jurus, nama teknik, dan latar belakang hubungan yang belum dibangun di naskah: boleh dipakai hanya bila sudah muncul di bab canon atau ditandai usulan sementara dalam catatan kerja dan `Teknik.md`. Jangan menulisnya sebagai fakta mapan sebelum disetujui.
 - Untuk setiap tokoh yang akan muncul, pastikan usia, kondisi, kemampuan, tujuan, hubungan, sapaan, pengetahuan, dan cara menyebut tokoh lain pada waktu adegan.
 - Jika dua dokumen atau dua fakta bertentangan, jangan memilih sendiri berdasarkan dugaan. Hentikan bagian yang bergantung pada konflik itu dan minta keputusan penulis atau tandai ketidakpastian secara jujur.
 - **Tidak boleh mulai menulis prosa sebelum Gerbang A selesai.**
@@ -22,6 +25,7 @@ Sebelum menulis satu adegan, buat catatan kerja singkat yang memuat:
 3. Hambatan/ancaman yang benar-benar ada, termasuk tindakan pihak lawan.
 4. Pilihan atau tindakan yang mengubah keadaan.
 5. Akibat yang harus terlihat pada akhir adegan.
+6. Unsur persilatan yang tampak atau berguna dalam adegan itu, walau tidak ada pertarungan: senjata, latihan, istilah jurus, penilaian kemampuan, kesiagaan penjagaan, luka yang membatasi gerak, atau reputasi. Adegan tenang tanpa unsur ini wajib ditambah dasarnya pada peristiwa yang sudah ada, bukan dengan menyisipkan pertarungan baru.
 6. Informasi baru yang perlu diterima pembaca, siapa yang mengetahuinya, dan sumber pengetahuannya.
 7. Fakta kesinambungan yang membatasi adegan: luka, posisi, benda, kemampuan, hubungan, janji, dan waktu.
 
@@ -51,7 +55,9 @@ Lakukan dua putaran terpisah; jangan menganggap satu kali membaca sudah cukup.
 **Putaran 1: audit struktur dan fakta**
 - Cocokkan setiap adegan dengan rancangan Gerbang B: tujuan, hambatan, perubahan, dan akibat benar-benar hadir.
 - Telusuri semua fakta baru ke sumbernya. Cocokkan dengan canon, draf aktif, Pedoman, CharacterBible, Kesinambungan, dan keputusan penulis.
-- Audit kronologi, POV, pengetahuan, lokasi, gerak, luka, kemampuan, benda, jumlah tokoh, hubungan, sapaan, serta sebab-akibat dari awal sampai akhir.
+- Audit kronologi, POV, pengetahuan, lokasi, gerak, luka, kemampuan, benda, jumlah tokoh, hubungan, sapaan, serta sebab-akibat dari awal sampai akhir. Kerjakan **tujuh lajur tabel di bagian 3 satu per satu** dan catat hasil tiap lajur (lulus atau temuan beserta lokasi) dalam daftar temuan internal; “sudah diperiksa” tanpa hasil per lajur tidak sah.
+- Susun buku besar (ledger) dari teks, bukan dari ingatan, untuk setiap tokoh yang cedera atau membawa barang: satu baris per kemunculan, memuat waktu, posisi, luka per bagian tubuh, benda yang dipegang, dan penopang. Dua baris yang bertentangan adalah temuan.
+- Hitung porsi aksi/konflik persilatan terhadap seluruh bab dan catat hasilnya. Angka adalah alat pantau sasaran 70% untuk seluruh cerita, bukan alasan menambah pertarungan; bab tanpa duel tetap harus menunjukkan denyut persilatan pada lajur “Genre dan persilatan”.
 - Cari fakta, reaksi, keputusan, atau kemampuan yang muncul tanpa persiapan atau sumber. Hapus atau bangun dasar yang sah; jangan menambal dengan penjelasan dadakan.
 
 **Putaran 2: audit pengalaman pembaca dan gaya**
@@ -61,11 +67,16 @@ Lakukan dua putaran terpisah; jangan menganggap satu kali membaca sudah cukup.
 - Periksa apakah informasi yang sama disampaikan dua kali melalui dialog dan narasi; sisakan bentuk yang paling alami.
 - Periksa apakah adegan bergerak melalui tindakan dan konsekuensi, bukan percakapan yang hanya membicarakan kemungkinan.
 - Periksa setiap kalimat untuk fungsi dan kealamian. Hapus kalimat pengisi, pengulangan, penjelasan yang menggurui, serta ungkapan kaku. Jangan memangkas detail yang diperlukan untuk memahami ruang, aksi, emosi, atau sebab-akibat.
+- Untuk setiap baris dialog, tutup kalimatnya dan uji apakah penutur dan lawan bicaranya dapat ditunjuk dari baris itu, dua baris sebelumnya, atau tindakan yang menyertainya. Bila ada lebih dari satu kemungkinan penutur atau sasaran, beri nama atau tindakan yang mengarah kepadanya. Hitung juga porsi kata dalam dialog; di bawah 10% adalah tanda bab terlalu jarang membiarkan tokoh berbicara dan wajib ditinjau.
+- Hapus dialog yang hanya mengulang hal yang baru saja ditunjukkan tindakan atau narasi. Untuk setiap jawaban “ya”, “tidak”, “baik”, atau anggukan, pastikan pertanyaannya benar-benar ditanyakan dalam adegan yang sama.
 - Baca dialog dengan suara keras dan baca adegan utuh tanpa melihat rancangan. Jika ritmenya masih terasa seperti naskah drama, laporan, atau wawancara, tulis ulang adegan, bukan hanya mengganti beberapa kata.
 
 ### Gerbang F — audit ulang dan keputusan berhenti
 - Setelah revisi apa pun, ulangi audit yang terdampak dan baca kembali keseluruhan bab. Untuk revisi bab, audit seluruh bab dan semua bab terkait yang mungkin terdampak, bukan hanya paragraf yang ditunjuk.
+- Jalankan pemeriksaan mekanis pada berkas naskah hasil (daftar periksa wajib tiap bab butir G “Pemeriksaan mekanis pada berkas naskah”) dan catat hasilnya: jumlah kata, keseimbangan tanda petik lurus melengkung, ketiadaan tanda petik lurus ASCII, spasi ganda dan spasi akhir baris, baris kosong berturut-turut, judul tunggal, jumlah pemisah adegan, kalimat panjang yang tercetak dua kali, nama tokoh yang terpotong atau salah ketik, dan sebutan umum “… itu” untuk tokoh yang sudah bernama. Pemeriksaan mekanis tidak menggantikan membaca.
+- Untuk setiap perbaikan, baca ulang seluruh paragraf dan adegan yang memuatnya sebagai pembaca, lalu telusuri akibatnya ke adegan sebelum dan sesudahnya, termasuk ke bab lain. Satu perbaikan wajib diuji agar tidak menciptakan kontradiksi baru.
 - Buat daftar temuan internal: lokasi, bukti teks, aturan yang dilanggar, perubahan, dan hasil verifikasi. Temuan hanya boleh ditutup setelah teks hasil revisi diperiksa langsung.
+- Untuk bab pertama hingga bab terakhir yang sudah ada, tulis satu baris keadaan masuk dan keadaan keluar tiap bab, lalu cocokkan keluar bab n dengan masuk bab n+1. Hasilnya dicatat dalam daftar temuan, termasuk yang lulus.
 - Jika masih ada temuan terbuka, kontradiksi, sumber fakta yang tidak jelas, dialog pengisi, atribusi/sapaan meragukan, atau bagian yang belum benar-benar diperiksa, **jangan menyatakan bab lolos dan jangan menyerahkannya sebagai hasil final**.
 - Jangan mengklaim “sudah diaudit seluruhnya”, “bersih”, atau “tidak ada kesalahan” kecuali setiap tahap yang relevan benar-benar dijalankan. Jika waktu atau akses tidak cukup, nyatakan cakupan yang belum selesai secara spesifik.
 - Hanya setelah Gerbang A–F selesai, lanjutkan ke syarat penyerahan yang sudah ditetapkan dalam bagian lain PraKirim.md.
@@ -119,7 +130,7 @@ Baca ulang utuh tanpa mengandalkan catatan. Di mana pembaca kehilangan arah, per
 
 ## 5. Syarat penyerahan dan ACC
 
-- Sebelum mengirim, pastikan tidak ada temuan terbuka yang diketahui. Verifikasi judul, nama, istilah, tanda petik, pemisah adegan, paragraf ganda/terpotong dan **minimal 2.500 kata isi cerita** (sejak 24 Desember 2026; sebelumnya lebih dari 5.000). Hitung berdasarkan spasi pada naskah tanpa baris judul, tanpa pemisah adegan, dan tanpa baris yang diawali penanda kutipan `>`; nama tokoh dan dialog ikut dihitung. Sebutkan hasil hitungan saat menyerahkan. Panjang bukan target pemangkasan. Jangan tambahkan pengisi.
+- Sebelum mengirim, pastikan “Daftar periksa wajib tiap bab (A–H)” di akhir dokumen sudah dikerjakan seluruhnya dan tidak ada temuan terbuka yang diketahui. Verifikasi judul, nama, istilah, tanda petik, pemisah adegan, paragraf ganda/terpotong dan **minimal 2.500 kata isi cerita** (sejak 24 Desember 2026; sebelumnya lebih dari 5.000). Hitung berdasarkan spasi pada naskah tanpa baris judul, tanpa pemisah adegan, dan tanpa baris yang diawali penanda kutipan `>`; nama tokoh dan dialog ikut dihitung. Sebutkan hasil hitungan saat menyerahkan. Panjang bukan target pemangkasan. Jangan tambahkan pengisi.
 - Periksa perubahan Git, jalankan `git diff --cached --check` setelah memilih berkas, pastikan hanya berkas yang dimaksud berubah. Simpan draf utuh di `Draft/`, bukan folder sementara. Commit dan push ke branch kerja; pastikan tautan menunjuk berkas yang benar di remote. Bila gagal, laporkan apa adanya. Jangan membuka atau menggabungkan PR tanpa permintaan.
 - Kirim hanya tautan GitHub, jumlah kata dan status singkat tanpa naskah, spoiler, rencana rahasia atau laporan audit kecuali diminta. Jangan otomatis maju ke bab berikutnya.
 - Setelah **ACC penuh** pindahkan versi yang disetujui ke `Novel/NNN.md` tanpa perubahan prosa. Pertahankan pemisah adegan, tanpa label bagian atau catatan editorial. Perbarui Progres dan Kesinambungan, termasuk konsekuensi terbuka, serta petakan dampak penggantian sumber ke progres terjemahan. Ganti rentang terjemahan lama sesuai sumber baru; periksa penomoran dan hapus pecahan usang.
@@ -155,6 +166,7 @@ Baca ulang utuh tanpa mengandalkan catatan. Di mana pembaca kehilangan arah, per
 - [ ] Kekuatan karakter diperlihatkan lewat tindakan, teknik, kontrol tubuh/tenaga, taktik, hasil, dan batas kemampuan; bukan hanya disebutkan lewat gelar atau narasi.
 - [ ] Perbedaan tingkat kemampuan terasa dan konsisten. Kesenjangan kekuatan memiliki dampak nyata; kemenangan tidak diberikan tanpa alasan dan biaya.
 - [ ] Adegan bela diri jelas secara posisi, tujuan, serangan, respons, dampak, biaya, dan akibat. Istilah teknik diperkenalkan melalui konteks yang bisa dibayangkan.
+- [ ] Setiap jurus yang dipakai disebut dengan nama, cara kerja, dan batas yang tampak dalam adegan, bukan hanya namanya. Jurus baru dicatat di `Teknik.md` sebagai usulan sementara.
 - [ ] Walau tanpa duel besar, bab tetap membawa denyut genre melalui latihan, senjata, perguruan, aliran, penilaian kekuatan, reputasi, atau konsekuensi kultivasi.
 - [ ] Adegan tenang tidak tenggelam menjadi basa-basi domestik; ia tetap menggerakkan latihan, tujuan, konflik, persaingan, atau hubungan guru-murid dalam dunia persilatan.
 
@@ -350,6 +362,7 @@ Baca ulang utuh tanpa mengandalkan catatan. Di mana pembaca kehilangan arah, per
 3. Bandingkan setiap fakta baru dengan fakta terdahulu; periksa kontradiksi eksplisit maupun tersirat, bukan hanya pencarian kata yang sama.
 4. Periksa setiap adegan untuk memastikan siapa hadir, siapa melihat/mendengar, apa yang diketahui, benda dan luka yang dibawa, kemampuan yang tersedia, serta perubahan posisi dan waktu.
 5. Periksa ulang semua bagian terdampak setelah memperbaiki satu masalah. Satu perbaikan tidak boleh menciptakan masalah baru.
+5a. Untuk audit yang diminta editor atas bab yang sudah ACC, hasilnya adalah laporan temuan tanpa mengubah berkas. Perbaikan hanya ditulis bila editor memintanya; setelah diminta, revisi draf disimpan di `Draft/NNN.md` dan tidak pernah mengubah `Novel/NNN.md`, progres ACC, atau `webnovel/` sebelum ACC baru (Pedoman, “Proses editorial yang disepakati”).
 6. Perbarui CharacterBible, Kesinambungan, glosarium, atau dokumen terkait bila fakta atau aturan berubah. Catat pekerjaan di Progres.
 7. Jangan menyerahkan bab jika masih ada kontradiksi yang diketahui, fakta yang saling bertentangan, atau celah logika yang belum diselesaikan. Jika sumber acuan sendiri bertentangan, hentikan asumsi dan tandai konflik untuk diselesaikan terlebih dahulu.
 
@@ -398,6 +411,77 @@ Baca ulang utuh tanpa mengandalkan catatan. Di mana pembaca kehilangan arah, per
 - [ ] Komposisi keseluruhan mendekati 70% aksi/konflik persilatan dan 30% unsur pendukung yang tetap menggerakkan cerita; tidak ada aksi acak demi mengejar persentase.
 - [ ] Jika bab tanpa duel, denyut genre tetap hadir melalui ancaman, latihan, persaingan, demonstrasi teknik, reputasi, atau konsekuensi dunia bela diri.
 - [ ] Baca bab sebagai novel martial arts: jika dapat dibaca seperti novel detektif tanpa kehilangan sebagian besar isinya, struktur bab harus dirombak.
+
+
+## Daftar periksa wajib tiap bab (A–H) — berlaku mulai Bab 4 untuk setiap bab baru, revisi, dan terjemahan
+
+Daftar ini merangkum pemeriksaan yang dijalankan pada audit dan revisi draf Bab 1–3 (24 Desember 2026, termasuk pemeriksaan ulang menyeluruh putaran kedua) dan wajib dikerjakan serta dicatat hasilnya di luar naskah sebelum bab atau revisi diserahkan. Setiap temuan kedua putaran itu sudah menjadi butir di bawah ini; menambah butir baru tidak menggantikan butir lama. Semua butir wajib; menandai tanpa membaca teks tidak sah. Bila satu butir tidak dapat dikerjakan, sebutkan butir dan alasannya saat menyerahkan.
+
+**A. Sambungan antarbab**
+- [ ] Keadaan akhir bab sebelumnya disalin dari `Kesinambungan.md` dan pembukaan bab ini berangkat darinya: waktu hari, hari ke berapa, tempat, siapa yang hadir, luka per bagian tubuh, benda yang dibawa, janji, larangan, dan perintah yang berlaku.
+- [ ] Keberangkatan dan ketidakhadiran tokoh dijelaskan oleh sebab yang tertulis di naskah, bukan oleh asumsi. Tokoh yang pergi membawa atau meninggalkan apa, ke mana, dan atas perintah siapa.
+- [ ] Setiap orang yang disebut pergi, dikirim, atau ditunggu pada bab sebelumnya diperhitungkan keberadaannya di bab ini.
+- [ ] Tokoh yang masih berada di tempat pada akhir bab sebelumnya diperhitungkan pada awal bab ini: diserahkan tugasnya, pergi, tidur, menunggu, atau disebut keberadaannya. Tidak ada tokoh yang lenyap begitu saja tanpa satu kalimat pun.
+- [ ] Nama tempat, jabatan, dan organisasi yang belum diperkenalkan kepada tokoh fokus diperkenalkan lewat orang yang mengetahuinya, bukan lewat narator.
+- [ ] Akhir bab menyediakan keadaan awal yang mungkin dan tertulis bagi bab berikutnya.
+
+**B. Waktu, medan, dan sebab-akibat**
+- [ ] Urutan waktu jelas dalam tiap bab dan antarbab; tidak ada dua adegan yang memakai waktu yang sama untuk kejadian berurutan.
+- [ ] Arah mata angin, gerbang, pintu, tembok, dan jalur masuk konsisten; rute pelarian tidak berakhir di sisi yang sedang dikuasai lawan tanpa penjelasan.
+- [ ] Setiap perintah yang diberikan tokoh diperlihatkan dilaksanakan atau dijelaskan gagal dilaksanakan, termasuk pemeriksaan ulang dan pengiriman orang.
+- [ ] Setiap barang yang disebut dibawa, diambil, dilempar, dipatahkan, hilang, atau tertinggal ditelusuri sampai keadaan akhirnya dalam bab dan di bab berikutnya.
+- [ ] Aturan tanda, isyarat, dan sandi yang diperkenalkan dipatuhi sendiri oleh tokoh; satu isyarat tidak dipakai sekaligus sebagai tanda aman dan tanda bahaya.
+- [ ] Pola isyarat, tanda, dan sandi sama di setiap pemakaian, termasuk jawaban atasnya: jumlah ketukan atau tiupan yang dilakukan tokoh sama dengan yang dijelaskan kepadanya.
+- [ ] Setiap benda yang disebut berada di ruang yang benar: tidak ada tangga di ruangan tanpa tangga, tidak ada ciri pakaian yang disebut berada di dua tempat sekaligus.
+- [ ] Barang yang berpindah tangan atau tempat (kantong, pedang, kain, tongkat, peluit, keping tanda) ditelusuri dari tangan ke tangan dan dari adegan ke adegan; jumlahnya sama di setiap penyebutan.
+- [ ] Keterangan waktu di dalam kalimat (“baru saja”, “sejak tadi”, “tadi”) cocok dengan urutan waktu adegan.
+
+**C. Tokoh, tubuh, dan inventaris**
+- [ ] Buku besar luka tiap tokoh konsisten per bagian tubuh dari kalimat ke kalimat dan antarbab: luka baru, luka lama yang terbuka, bagian yang tidak terluka. Luka pada paha tidak ditulis sebagai luka kaki, goresan tidak menjadi tembus.
+- [ ] Setiap tokoh cedera atau cacat bergerak sesuai lukanya; tidak berlari, berenang, memapah, atau mengangkat beban tanpa cara yang diperlihatkan. Tokoh yang dinyatakan tidak mampu melakukan sesuatu tidak kemudian melakukannya tanpa penjelasan.
+- [ ] Hitungan orang (anak, penjaga, penyerang, tawanan) sama di setiap kemunculan dan jumlahnya disebut sekali dengan jelas.
+- [ ] Kemampuan yang pernah diperlihatkan dipakai kembali bila relevan, dan tidak ada kemampuan baru yang muncul tanpa dasar.
+- [ ] Setiap luka yang dibalut, disebut, atau membatasi gerak punya sebab yang diperlihatkan di dalam naskah, pada bagian tubuh yang sama di setiap penyebutan. Luka lama dan cacat lama konsisten: bila tokoh bertangan luka memakai tangan itu, ada alasannya.
+- [ ] Status setiap lawan dan setiap tokoh yang tidak sedang disorot dinyatakan terbuka, tertutup, atau belum diketahui pada akhir adegan dan bab.
+
+**D. Sudut pandang dan pengetahuan**
+- [ ] Setiap adegan punya satu tokoh fokus yang ditetapkan dengan kalimat posisi, bukan dengan pikiran tokoh lain. Adegan yang berpindah fokus diawali pemisah adegan dan kalimat penetap fokus.
+- [ ] Narator bukan anggota keluarga tokoh; sebutan hubungan hanya dari kesadaran tokoh fokus atau dari dialog.
+- [ ] Tidak ada pengetahuan lebih dahulu: tokoh hanya tahu hal yang telah ia lihat, dengar, atau diberi tahu. Tidak ada kalimat yang meramalkan isi bab berikutnya.
+- [ ] Informasi yang hanya muncul di adegan yang tidak dihadiri tokoh fokus tidak dipakai sebagai pengetahuannya.
+- [ ] Sapaan, jabatan, dan nama tempat diperkenalkan sekali; pengungkapan berikutnya tidak ditulis sebagai “baru tahu” bila keterangan itu sudah diberikan kepada tokoh pada bab sebelumnya.
+- [ ] Motif dan keputusan batin tokoh selain tokoh fokus tidak dinyatakan sebagai fakta narator; jadikan dugaan tokoh fokus, ucapan, atau tindakan.
+- [ ] Sebutan umum “perempuan itu”, “lelaki itu”, “bocah itu”, “anak itu” hanya untuk tokoh yang belum dikenal; setelah namanya diketahui, pakai nama.
+
+**E. Dialog**
+- [ ] Untuk setiap baris dialog, penutur dan lawan bicara dapat ditunjuk dari baris itu, dua baris sebelumnya, atau tindakan yang menyertainya. Tidak ada pertanyaan yang dijawab oleh orang yang tidak ditanya.
+- [ ] Setiap jawaban pendek (“ya”, “tidak”, “baik”, anggukan) menjawab pertanyaan yang benar-benar diucapkan.
+- [ ] Pertanyaan dijawab lebih dulu, bukan didahului keterangan yang tidak ditanyakan.
+- [ ] Akhiran “-nya” dan sebutan penunjuk (“tangan itu”, “lengan itu”, “pedangnya”) merujuk pada satu tokoh yang jelas; bila ada dua kemungkinan, nama tokoh ditulis.
+- [ ] Tidak ada dialog yang hanya mengulang tindakan atau narasi yang baru saja tertulis.
+- [ ] Setiap tokoh bersuara beda dan sesuai kedudukannya; tidak ada rentetan tanya-jawab seragam yang menjelaskan keadaan kepada pembaca.
+- [ ] Sapaan dan gelar konsisten dengan tahap hubungan dan sudah diperkenalkan.
+
+**F. Genre dan persilatan**
+- [ ] Setiap jurus yang dipakai punya nama, prinsip, dan batas yang tampak dalam adegan. Nama jurus baru ditandai usulan sementara di `Teknik.md` sampai disetujui.
+- [ ] Tiap adegan bela diri jelas posisi, tujuan, serangan, tanggapan, akibat, dan biayanya; tidak ada tokoh kuat yang roboh tanpa sebab yang diperlihatkan.
+- [ ] Bab tanpa pertarungan tetap menunjukkan denyut persilatan melalui peristiwa yang sudah ada di dalamnya, tanpa menyisipkan pertarungan baru yang tidak diminta.
+- [ ] Porsi aksi/konflik persilatan dihitung dan dicatat sebagai alat pantau sasaran 70% seluruh cerita.
+
+**G. Pemeriksaan mekanis pada berkas naskah**
+- [ ] Satu baris judul `# Bab N — Judul` di awal berkas, tanpa label bagian atau catatan editorial.
+- [ ] Tanda petik “ dan ” berjumlah sama; tidak ada tanda petik lurus ASCII; tidak ada spasi ganda, spasi di akhir baris, atau baris kosong berturut-turut.
+- [ ] Jumlah pemisah adegan `***` dicatat; setiap pemisah benar-benar menandai pergantian adegan.
+- [ ] Tidak ada kalimat panjang yang tercetak dua kali, kata yang terulang beruntun, nama tokoh terpotong atau salah ketik, dan kata asing atau singkatan yang tidak pada tempatnya.
+- [ ] Naskah diuji dengan pencarian kalimat kembar tiga kata atau lebih, bukan hanya dengan dibaca; kalimat pendek yang tercetak dua kali berturut-turut ikut dihapus.
+- [ ] Sebutan umum “anak itu”, “bocah itu”, “perempuan itu”, “lelaki itu” dipakai hanya untuk tokoh yang belum bernama atau belum dikenali; untuk tokoh bernama, namanya yang ditulis.
+- [ ] Jumlah kata isi cerita dihitung dengan cara Pedoman (“Panjang bab dan cara menghitung”) dan minimal 2.500.
+
+**H. Lintas bab dan berkas acuan**
+- [ ] Satu baris keadaan masuk dan keluar ditulis untuk setiap bab dari Bab 1 sampai bab ini; keluar bab n cocok dengan masuk bab n+1.
+- [ ] `Kesinambungan.md`, `CharacterBible.md`, `Progres.md`, dan `Teknik.md` dibaca ulang setelah revisi; catatan yang bertentangan dengan naskah ditandai untuk editor, bukan diubah diam-diam.
+- [ ] Konflik antara aturan lama dan naskah ACC ditandai untuk editor (Pedoman, “Proses editorial yang disepakati”); penulis naskah tidak memilih sendiri di antara keduanya.
+- [ ] Hasil seluruh butir dicatat dalam daftar temuan internal: lulus, temuan beserta lokasi, perbaikan, dan hasil uji ulang. Status “lulus pemeriksaan” tidak sama dengan ACC.
 
 ## Audit ketegasan adegan kekerasan — wajib
 - [ ] Tidak ada eufemisme atau ungkapan lunak yang menyamarkan luka, mutilasi, atau kematian yang benar-benar terjadi.

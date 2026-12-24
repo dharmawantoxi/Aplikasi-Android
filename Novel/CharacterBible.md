@@ -1,6 +1,6 @@
 # Character Bible — Takhta di Atas Tulang Belulang
 
-**Status: profil canon diperbarui berdasarkan Bab 1–3 yang mendapat ACC pada 24 Desember 2026.**
+**Status: profil canon diperbarui berdasarkan Bab 1–3 yang mendapat ACC pada 24 Desember 2026.** Butir canon di bawah tidak diubah. Catatan usulan dari draf revisi Bab 1–3 dikumpulkan di bagian akhir dan belum menjadi canon; rincian jurus ada di [Teknik.md](Teknik.md).
 
 ## Aturan
 Bedakan fakta canon, dugaan tokoh, rahasia penulis, dan hal yang belum ditentukan. Jangan mengisi kekosongan dengan rekaan. Perbarui usia, kondisi, kemampuan, pengetahuan, hubungan, dan inventaris setelah setiap bab ACC.
@@ -97,8 +97,20 @@ Bedakan fakta canon, dugaan tokoh, rahasia penulis, dan hal yang belum ditentuka
 - **Kedudukan:** Murid Puncak Seribu Jalan.
 - **Penampilan:** Rambut diikat rendah, bekas luka bakar kecil di punggung tangan kiri, membawa pedang pendek.
 - **Tindakan/pengetahuan:** Datang setelah menerima kabar dari gerbang. Menyampaikan bahwa orang akan dikirim menyusuri jalur yang dilewati Pemimpin Puncak. Tidak mengetahui kapan Wen Shou kembali.
+## Catatan usulan dari draf revisi Bab 1–3 — belum canon (24 Desember 2026)
+
+Butir di bawah hanya ada di `Draft/001.md`–`003.md` dan berlaku setelah editor memberi ACC. Sumber rincian jurus: [Teknik.md](Teknik.md).
+
+- **Wen Shou — Kondisi:** luka lengan kiri membatasi gerak kirinya (tangan kiri tidak sanggup mengangkat gagang sarung pedang dan tidak dipakai memeriksa luka); asalnya tetap belum diketahui. **Tindakan:** menyerahkan anak-anak di pos penjagaan tua menjelang subuh dan berangkat mencari kabar keluarga Lin, dengan janji kembali membawa kabar; dua murid berangkat ke puncak utama atas perintahnya untuk membawa kabar dan meminta penjaga pengganti. **Jurus:** Garis Biru Memutus Arus (canon Bab 1; batasnya diperlihatkan di draf revisi).
+- **Lin Zhen (usulan babak akhir):** kepala keluarga Lin; memakai pembukaan Jurus Daun Menutup. **Lin Yue:** memakai Jurus Selipan Tangan dan Jurus Bambu Rebahan.
+- **Sun Ke — Asal tugas:** dikirim Pemimpin Puncak Puncak Seribu Jalan, yaitu Wen Shou, bersama Gu Yan untuk menjaga anak-anak di pos penjagaan tua. **Luka (draf revisi):** goresan anak panah pada lengan atas kanan (lereng, tidak dalam), sayatan pedang pada lengan kanan (pondok), tebasan pada bahu kiri dan sisi bawah tulang rusuk (pondok). Bertarung dan menggenggam pedang dengan tangan kiri karena lengan atas kanannya tergores anak panah; dalam Bab 3 berjalan bertongkat tangan kiri. Catatan sebelumnya yang menyebut tangan kirinya tidak mampu mengangkat gagang sarung pedang **keliru dan sudah dicabut**: itu ciri Wen Shou di Bab 1, bukan ciri Sun Ke. Pedangnya, yang ditancapkan ke celah tanah di tepi lereng aliran untuk menambatkan sabuk, ditariknya kembali sebelum melanjutkan jalan, tetapi kemudian tertinggal bersama kantong obat dan kain pembalut yang hanyut. **Jurus/istilah:** “pintu menyempit”, “berjalan di antara dua pintu” (usulan).
+- **Gu Yan — Asal tugas:** sama dengan Sun Ke; pernah bertugas tiga bulan di regu patroli jalur timur sebelum dipindahkan ke pos penjagaan (draf revisi Bab 3). **Tongkat:** berasal dari pintu samping pos yang ia patah; patah di tengah saat serangan di pondok dan sejak itu tinggal separuh. Dipakannya dari pondok, di aliran (sebagai tumpuan menyelamatkan Lin Bo), sampai tiba di Sekte Pedang Awan Biru, tempat ia memakai tongkat pinjaman tabib. **Jurus:** belum ditetapkan. **Barang lain:** tombak pendek di pos dilempar ke penyerang berperisai dan tertinggal; di lereng ia mengambil sebuah kantong dari punggung penyerang yang diikat (isi tidak disebut di tempat); perban dan botol obat yang dipakai di Bab 3 berasal dari kantong itu.
+- **A-Lan (belum punya lembar di bible ini):** pelayan tua keluarga Lin yang menggiring Lin Tian keluar. Ia gugur di jalur batu di atas celah tempat anak-anak bersembunyi; naskah canon (`Novel/001.md:567`) dan draf revisi sama pada hal ini. Usulan draf revisi: ia bibi Lin Tian dari pihak ibunya. Lin Tian hanya mendengar teriakannya dan tidak mengetahui nasibnya.
+- **Lin Qiao, Lin He, Lin Shun (diperkenalkan bernama di naskah canon Bab 1, belum punya lembar di bible ini):** Lin Qiao — tetua tertua keluarga Lin, bertongkat besi dengan tangan kanan karena tangan kirinya bergetar akibat luka lama; pada malam serangan tongkatnya dipatahkan golok penyerang ketiga dan golok yang sama menghantam belakang kepalanya, sehingga ia terbaring dengan luka menganga di sana dan statusnya terbuka. Lin He — tetua berjubah cokelat, status terbuka. Lin Shun — penjaga pintu rumah obat sekaligus tabib keluarga, status terbuka setelah pintu dibuka penyerang. Usulan penambahan lembar penuh; belum canon.
+- **Anak perempuan kecil:** yang paling kecil di antara enam anak; bibir pecah pada malam serangan, dibalut Lin Tian sejak di rumah pembakar arang dan tetap memakai kain penutup bibir sampai tiba di Sekte Pedang Awan Biru (draf revisi Bab 1–3). Belum bernama.
+
 
 ## Kondisi akhir anak-anak setelah Bab 3
-- **Lin Bo:** Pergelangan kaki semakin bengkak setelah terseret arus; tabib tidak menemukan tanda patah dan melarangnya berjalan tanpa bantuan.
+- **Lin Bo:** Pergelangan kaki **kanan** semakin bengkak setelah terseret arus; tabib tidak menemukan tanda patah dan melarangnya berjalan tanpa bantuan. Ia tidak bisa berenang.
 - **Anak perempuan kecil:** Luka bibir mulai mengering, tetapi bagian dalam masih bengkak; mendapat pembalut bersih.
 - **Tiga anak lain:** Tetap bersama Lin Tian; identitas, usia, dan watak belum ditetapkan.
