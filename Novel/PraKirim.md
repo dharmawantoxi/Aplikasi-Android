@@ -467,6 +467,10 @@ Daftar ini merangkum pemeriksaan yang dijalankan pada audit dan revisi draf Bab 
 - [ ] Tidak ada kata kerja yang terpotong atau tidak baku dalam dialog: tulis “Jangan memaksakan diri”, bukan “Jangan paksa”; “Jangan melihat”, bukan “Jangan lihat”; “Lingkarkan ke pinggangmu”, bukan “Lingkarkan”.
 - [ ] Setiap kalimat dialog utuh maknanya: objek dan keterangan tidak dihilangkan sampai pembaca harus menebak maksudnya.
 - [ ] Setiap baris dialog dibaca tanpa konteks adegan; bila ada baris yang harus dibaca dua kali untuk dipahami, baris itu ditulis ulang.
+- [ ] **Kalimat lengkap menurut kaidah bahasa Indonesia.** Kata tugas penanda waktu dan aspek tidak dibuang untuk memendekkan kalimat: “akan”, “sudah”, “sedang”, “masih”, “harus”, “bisa”, “mungkin”, dan “pasti” tetap ditulis bila maknanya memerlukannya. Bentuk kata kerja bahasa Indonesia tidak berubah untuk menandai waktu, jadi kata-kata itulah yang membawa informasinya.
+- [ ] **Kalimat bersyarat memakai “akan” bila akibatnya belum terjadi.** “Kalau mereka masih hidup, mereka mencari kami” terbaca sebagai kebiasaan; tulis “Kalau mereka masih hidup, mereka akan mencari kami”. “Akan” tidak dipakai bila akibatnya perintah (“Kalau mereka masuk, jangan berdiri di depan pintu”) atau pernyataan umum yang selalu benar.
+- [ ] Subjek kalimat bersyarat disebutkan bila pembaca bisa salah menebak siapa yang berbuat; kalimat perintah memang boleh tanpa subjek.
+- [ ] Tidak ada kalimat yang menggantung atau jawaban pendek yang tidak selesai; setiap kalimat berdiri sendiri dan selesai pada bacaan pertama.
 
 **F. Genre dan persilatan**
 - [ ] Setiap jurus yang dipakai punya nama, prinsip, dan batas yang tampak dalam adegan. Nama jurus baru ditandai usulan sementara di `Teknik.md` sampai disetujui.
