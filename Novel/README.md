@@ -10,7 +10,7 @@
 
 Penulisan ulang telah dimulai. **Bab 1 — Malam Ketika Pedang Padam — mendapat ACC penuh pada 24 Desember 2026** dan menjadi canon melalui `Novel/001.md`. Salinan sumbernya tetap berada di `Draft/001.md`.
 
-**Bab 2 — Jejak yang Belum Padam — telah disimpan sebagai draf di `Draft/002.md` dan belum mendapat ACC.** Draf menyambung langsung dari akhir Bab 1. Jangan menganggap peristiwa, luka, karakter baru, atau keadaan akhir Bab 2 sebagai canon sebelum penulis menyetujuinya.
+**Bab 2 — Jejak yang Belum Padam — mendapat ACC pada 24 Desember 2026 dan menjadi canon di `Novel/002.md`.** Sumber draf yang disetujui tetap berada di `Draft/002.md`.
 
 - **Pedoman.md** — visi cerita dan aturan utama; wajib dibaca pertama.
 - **PraKirim.md** — prosedur wajib sebelum menyerahkan bab atau revisi.
@@ -38,5 +38,5 @@ Untuk setiap pekerjaan, baca seluruh Pedoman terlebih dahulu, lalu PraKirim dan 
 ## Status naskah
 
 - Bab 1: ACC / canon.
-- Bab 2: draf tersimpan di Draft/002.md; belum ACC dan belum canon.
+- Bab 2: ACC / canon di Novel/002.md.
 - Terjemahan Inggris Bab 1: masih tertunda.
