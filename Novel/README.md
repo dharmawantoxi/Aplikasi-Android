@@ -20,7 +20,8 @@ Penulisan ulang telah dimulai. **Bab 1 — Malam Ketika Pedang Padam — mendapa
 - **Rancangan.md** — bank gagasan dan spoiler jangka panjang, bukan canon otomatis.
 - **Draft/001.md** — salinan sumber Bab 1 yang telah disetujui.
 - **Novel/001.md** — naskah canon Bab 1.
-- **Draft/002.md** — draf Bab 2 yang menunggu penilaian penulis.
+- **Draft/002.md** — salinan sumber Bab 2 yang telah mendapat ACC.
+- **Draft/003.md** — draf aktif Bab 3, belum ACC dan bukan canon.
 
 ## Instruksi melanjutkan proyek
 
@@ -39,4 +40,5 @@ Untuk setiap pekerjaan, baca seluruh Pedoman terlebih dahulu, lalu PraKirim dan 
 
 - Bab 1: ACC / canon.
 - Bab 2: ACC / canon di Novel/002.md.
-- Terjemahan Inggris Bab 1: masih tertunda.
+- Bab 3: draf aktif di Draft/003.md; belum ACC dan bukan canon.
+- Terjemahan Inggris Bab 1 dan Bab 2: masih tertunda.
