@@ -480,9 +480,8 @@ Daftar ini merangkum pemeriksaan yang dijalankan pada audit dan revisi draf Bab 
 - [ ] Sebutan umum “anak itu”, “bocah itu”, “perempuan itu”, “lelaki itu” dipakai hanya untuk tokoh yang belum bernama atau belum dikenali; untuk tokoh bernama, namanya yang ditulis.
 - [ ] Jumlah kata isi cerita dihitung dengan cara Pedoman (“Panjang bab dan cara menghitung”) dan minimal 2.500.
 - [ ] Kalimat narasi pendek diuji dengan cara yang sama seperti dialog: tidak ada kalimat yang berakhir pada kata kerja tanpa objek atau keterangan sehingga maknanya menggantung.
-- [ ] Setiap kata sudah diuji dengan pertanyaan “Apakah kata ini dipakai orang dalam percakapan sehari-hari?”; kata yang tidak pernah diucapkan sudah diganti, termasuk di dalam narasi.
-- [ ] Naskah sudah ditelusuri dengan pencarian untuk kata terlarang: serambi, lelaki, pria, telah, namun, hingga, meski, bila, jika, melalui, menggunakan, terdapat, tersebut, demikian, adalah, hendak, enggan, barangkali, adakah, menyahut, sahut, ujar, seru, bilah, menghunus, terhunus, menyarungkan, pembaringan, pelita, koridor, ventilasi, kusen, tengkuk, nyeri, pembuluh, rongga, bocah, nyonya, porsi, jadwal, instruksi, stabil, prinsip, dicatat, mematung, terkulai, tertekuk, tercecer, terpelanting, meringis, mengatupkan, mendekapkan, beringsut, merogoh, memapah, sejenak, seketika, persoalan, tewas. Semuanya bernilai nol.
-- [ ] Preposisi “pada” sudah diperiksa satu per satu dan diganti “di” atau “ke” di tempat yang lebih wajar diucapkan.
+- [ ] Kosakata seluruh bab memakai kata yang biasa dipakai dalam kehidupan sehari-hari, di narasi maupun di dialog. Baca kata demi kata; bila ada kata yang terasa asing di telinga pembaca sehari-hari, ganti.
+- [ ] Preposisi “pada” sudah diperiksa dan diganti “di” atau “ke” di tempat yang lebih wajar diucapkan.
 
 **H. Lintas bab dan berkas acuan**
 - [ ] Satu baris keadaan masuk dan keluar ditulis untuk setiap bab dari Bab 1 sampai bab ini; keluar bab n cocok dengan masuk bab n+1.

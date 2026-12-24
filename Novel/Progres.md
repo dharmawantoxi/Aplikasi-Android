@@ -198,9 +198,9 @@ Editor menegaskan bahwa draf memakai bahasa Indonesia yang tidak pernah dipakai 
 
 **Tindak lanjut.** Seluruh narasi dan dialog ketiga bab dibaca ulang kata demi kata. Daftar 1.931 kata unik dikeluarkan, lalu setiap kata diuji dengan satu pertanyaan: “Apakah kata ini diucapkan orang dalam percakapan sehari-hari?” Hasilnya **435 baris diubah** pada putaran ini (Bab 1 189, Bab 2 126, Bab 3 120), di samping 182 baris pada putaran kalimat sebelumnya.
 
-**Kata yang dihapus dari naskah beserta gantinya**
+**Kata yang diganti pada revisi ini beserta gantinya** (catatan revisi, bukan aturan)
 
-| Dihapus | Menjadi | Jumlah sebelum diperbaiki |
+| Kata yang dipakai sebelumnya | Menjadi | Jumlah |
 | --- | --- | --- |
 | serambi | teras | 2 |
 | lelaki, pria | laki-laki | 72 |
@@ -246,7 +246,7 @@ Preposisi “pada” juga ditelusuri satu per satu: dari 59 pemakaian tinggal 1,
 
 **Yang sengaja dipertahankan.** Kata ganti “ia” tetap dipakai dalam narasi karena “ia” dipakai dalam bahasa Indonesia tulis sehari-hari dan sudah dipakai di seluruh naskah ACC; “aku”, “kau”, “kami”, “kalian” tetap dipakai dalam dialog; sapaan “Beliau” dipakai Gu Yan karena ia sedang menyebut atasannya; benda khas latar seperti “kendi air”, “tempayan”, “tungku”, “dupa”, “tikar” dipertahankan karena nama benda itu memang demikian dan bendanya diperlihatkan lewat pemakaian, bukan dijelaskan.
 
-**Koreksi ini sudah menjadi aturan umum.** `Pedoman.md` “Pilihan kata untuk semua bab” kini memuat daftar kata terlarang beserta gantinya, dan “Pilihan kata dan kealamian bahasa — aturan wajib” bertambah butir 13 (uji tiap kata: apakah kata ini dipakai orang dalam percakapan sehari-hari) dan butir 14 (larangan memakai kata sastra untuk membangun suasana). `PraKirim.md` “Daftar periksa wajib tiap bab (A–H)” bertambah tiga butir pada kelompok E dan G, termasuk penelusuran seluruh kata terlarang dengan pencarian. Kedua pemeriksaan itu wajib dijalankan pada setiap bab baru.
+**Koreksi ini sudah menjadi aturan umum, dan bentuk aturannya ditetapkan editor.** Atas permintaan editor (“tidak usah ada kata terlarang, cukup pilih kosakata yang biasa digunakan sehari hari saja”), aturan ditulis positif dan sederhana: `Pedoman.md` “Pilihan kata untuk semua bab” kini hanya berisi satu perintah — pilih kosakata yang biasa dipakai dalam kehidupan sehari-hari — beserta lima cara memilihnya, dan bagian itu menyatakan dengan jelas bahwa tidak ada daftar kata terlarang; penilaian dilakukan dengan membaca. Butir 13 dan 14 pada “Pilihan kata dan kealamian bahasa — aturan wajib” serta dua butir pada `PraKirim.md` disesuaikan dengan bentuk itu. Bentuk aturan lama yang berupa tabel kata terlarang sudah dihapus.
 
 **Pertentangan antara ketetapan lama dan naskah ACC, beserta keputusannya**
 - Sudut pandang per adegan: Pedoman meminta satu tokoh fokus per adegan, sedangkan naskah ACC Bab 1 berpindah fokus di tengah adegan. Diputuskan mengikuti Pedoman; setiap pergantian fokus di draf jatuh pada pemisah adegan. Aturan ini kini tertulis di `Pedoman.md` bagian “Konsistensi sudut pandang”.

@@ -62,59 +62,17 @@ Tanam sejak awal kebiasaan guru memeriksa sendiri keselamatan setiap murid dan a
 
 ## Pilihan kata untuk semua bab
 
-**Bahasa naskah adalah bahasa Indonesia yang dipakai orang sehari-hari, bukan bahasa buku.** Setiap kata dalam narasi, dialog, dan monolog batin harus kata yang benar-benar diucapkan dan ditulis orang Indonesia sekarang. Kalimat pendek bukan berarti kalimat terpotong: tulis bentuk kata yang lengkap dan kalimat yang utuh. Pilih kata yang akrab, misalnya “lonceng besar”, “perban”, “teras”, “laki-laki”, “sudah”, “tetapi”, “lewat”. Hindari kata langka, kata sastra yang sudah mati dalam percakapan, ungkapan terjemahan yang kaku, dan perumpamaan yang membuat pembaca harus menebak maksudnya.
-**Daftar kata yang dilarang beserta gantinya.** Kata di kolom kiri tidak pernah dipakai dalam percakapan sehari-hari; selalu tulis gantinya.
+**Pilih kosakata yang biasa dipakai dalam kehidupan sehari-hari.** Itu satu-satunya aturan pilihan kata. Setiap kata dalam narasi, dialog, dan monolog batin harus kata yang memang diucapkan dan ditulis orang Indonesia sekarang, sehingga kalimatnya langsung dipahami pada pembacaan pertama.
 
-| Jangan tulis | Tulis |
-| --- | --- |
-| serambi | teras |
-| lelaki, pria | laki-laki |
-| telah | sudah |
-| namun | tetapi |
-| hingga | sampai |
-| meski | walaupun |
-| bila, jika (dalam dialog) | kalau |
-| melalui | lewat |
-| menggunakan | memakai |
-| terdapat | ada |
-| tersebut | itu |
-| demikian | begitu |
-| adalah (sebelum kata tugas dan keterangan) | hapus, atau tulis ulang |
-| hendak | mau |
-| enggan | berat hati, tidak mau |
-| barangkali | mungkin |
-| adakah | apakah ada, ada |
-| menyahut, sahut | menjawab, jawab |
-| ujar | kata |
-| seru (kata kerja penyerta dialog) | teriak |
-| bilah (untuk pedang) | pedang, mata pedang |
-| menghunus, terhunus | mencabut, sudah dicabut |
-| menyarungkan | memasukkan ke sarung |
-| pembaringan | tempat tidur |
-| pelita | lampu minyak |
-| koridor | lorong |
-| ventilasi | lubang angin |
-| kusen | bingkai pintu |
-| tengkuk | belakang leher |
-| nyeri | sakit |
-| pembuluh, organ, rongga | urat, bagian dalam tubuh, dalam perut |
-| terdapat, kediaman (untuk rumah) | ada, rumah, kompleks rumah |
-| bocah | anak |
-| nyonya | ibu, sebutan jabatan yang sudah diperkenalkan |
-| porsi, jatah (untuk pembagian makan) | bagian |
-| jadwal, instruksi, stabil, prinsip, dicatat | giliran, perintah, goyah, cara, diterima |
-| mematung, terpaku | berdiri diam |
-| terkulai | lemas |
-| tertekuk, terpelintir | menekuk, terlipat, diputar paksa |
-| tercecer, terpelanting | berserakan, jatuh, terlepas |
-| meringis, mengatupkan rahang | menahan sakit, menutup mulut rapat-rapat |
-| mendekapkan, mengempit | menempelkan ke dada |
-| beringsut, merogoh, memapah | bergerak, memasukkan tangan, membantu berjalan |
-| sejenak, seketika | sebentar, langsung |
-| sesungguhnya, kesungguhan, ketidakpastian, ketidaktahuan, persoalan | sungguh-sungguh, tekad, tidak tahu, masalah |
-| nyonya besar, bawahan | anak buah |
+Cara memilih katanya:
 
-Daftar ini bertambah setiap kali penulis menunjuk kata lain yang janggal. Kata yang bentuknya benar menurut tata bahasa tetap ditolak bila tidak pernah dipakai dalam percakapan sehari-hari. Jika istilah dunia persilatan perlu dipakai, tunjukkan artinya lewat kejadian sederhana saat pertama muncul.
+1. Baca kalimat itu, lalu tanyakan: “Apakah kata ini biasa dipakai orang sehari-hari?” Bila tidak, ganti dengan kata sehari-hari yang artinya sama, walaupun kata asalnya benar secara tata bahasa dan lazim dalam novel terbitan.
+2. Bila dua kata sama-sama benar, pilih yang lebih sering diucapkan orang. Tulis “teras”, “laki-laki”, “sudah”, “tetapi”, “sampai”, “kalau”, “lewat”, “memakai”, “ada”, “itu”, “mau”, “jawab”, “kata”, “teriak”, “pedang”, “tempat tidur”, “lampu minyak”, “lorong”, “lubang angin”, “belakang leher”, “sakit”, “anak”, “bagian”, “mati”.
+3. Kalimat pendek bukan berarti kalimat terpotong: tulis bentuk kata yang lengkap dan kalimat yang utuh.
+4. Bangun suasana kuno lewat benda, kebiasaan, dan tata tempat — tikar, tungku, lampu minyak, jubah, pos penjagaan — bukan lewat kata kuno. Benda khas latar tetap disebut dengan namanya dan diperlihatkan lewat pemakaian.
+5. Hindari ungkapan terjemahan yang kaku dan perumpamaan yang membuat pembaca harus menebak maksudnya.
+
+Tidak ada daftar kata terlarang. Penilaian dilakukan dengan membaca: bila sebuah kata terasa asing di telinga pembaca sehari-hari, kata itu diganti.
 
 ## Pengenalan tokoh
 
@@ -378,8 +336,8 @@ Bangun skala bela diri secara bertahap dan konsisten. Jangan memasukkan daftar r
 - **Bedakan misteri cerita dari kalimat yang membingungkan.** Identitas pelaku, motif, rahasia, dan jawaban boleh dirahasiakan untuk kebutuhan alur. Namun, tindakan yang sedang berlangsung, lokasi tokoh, benda yang digunakan, akibat serangan, dan informasi yang diketahui tokoh harus tetap jelas.
 - Lakukan penyuntingan khusus makna ganda setelah draf selesai. Baca setiap kalimat tanpa mengandalkan maksud yang ada di kepala penulis. Tanyakan: apakah pembaca bisa memahami kalimat ini dengan satu arti yang wajar? Apakah ada kata yang salah konteks? Apakah kata ganti punya lebih dari satu rujukan? Apakah gerakan dan posisi bisa dibayangkan? Jika ada kemungkinan salah tafsir, tulis ulang dengan kata yang lebih umum dan penjelasan yang lebih konkret.
 - Jika satu kalimat masih dapat dipahami dengan dua cara yang berbeda, jangan mempertahankannya hanya karena terdengar indah, ringkas, atau puitis. Pilih versi yang paling tepat dan paling mudah dipahami.
-- **Setiap kata harus kata yang hidup dalam percakapan sehari-hari.** Uji tiap kata: “Apakah kata ini pernah diucapkan orang dalam percakapan biasa?” Bila tidak, ganti dengan kata yang biasa diucapkan, walaupun kata asalnya benar secara tata bahasa. Contoh yang ditulis “teras”, bukan “serambi”; “laki-laki”, bukan “lelaki” atau “pria”; “sudah”, bukan “telah”; “tetapi”, bukan “namun”; “lewat”, bukan “melalui”.
-- **Bahasa tokoh dan bahasa narator sama-sama memakai bahasa sehari-hari.** Larangan kata sastra berlaku juga untuk narasi, bukan hanya dialog. Jangan menghidupkan suasana kuno dengan kata kuno; suasana dibangun lewat benda, kebiasaan, dan tata tempat.
+- **Pilih kosakata yang biasa dipakai sehari-hari, di narasi maupun di dialog.** Uji tiap kata: “Apakah kata ini biasa diucapkan orang sehari-hari?” Bila tidak, ganti dengan kata yang biasa diucapkan. Tulis “teras”, “laki-laki”, “sudah”, “tetapi”, “lewat”.
+- **Bangun suasana kuno lewat benda, kebiasaan, dan tata tempat,** bukan lewat kata kuno.
 - Aturan ini berlaku untuk seluruh naskah Indonesia, dialog, catatan cerita, judul, serta terjemahan. Dalam bahasa Inggris, gunakan padanan yang sama jelasnya; jangan menerjemahkan ungkapan ambigu secara harfiah.
 
 
@@ -481,8 +439,8 @@ Aturan ini berlaku sampai tingkat kalimat, bukan hanya tingkat adegan. Adegan ya
 10. **Jangan memotong kata kerja sehingga kalimat terdengar terputus.** Tulis bentuk yang lengkap dan lazim diucapkan: “Jangan memaksakan diri”, bukan “Jangan paksa”; “Jangan melihat”, bukan “Jangan lihat”; “Lingkarkan ke pinggangmu”, bukan “Lingkarkan”. Bentuk pendek hanya dipakai bila memang bentuk baku dan wajar diucapkan tokoh dalam situasi itu.
 11. **Setiap kalimat harus utuh maknanya pada pembacaan pertama.** Jangan hilangkan objek atau keterangan sampai pembaca bertanya “…apa?”, “…ke mana?”, atau “lalu kenapa?”. Contoh: “Kalau kau jatuh, kita semua berhenti” memaksa pembaca menebak; tulis “Kalau kau jatuh, kita semua terpaksa berhenti di tengah jalan”.
 12. **Uji setiap kalimat dengan dua pertanyaan.** (a) Adakah kata yang terpotong, tidak baku, atau janggal diucapkan? (b) Dapatkah kalimat ini dipahami dengan satu arti tanpa dibaca ulang? Bila salah satu jawabannya tidak, tulis ulang kalimat itu. Uji ini berlaku untuk narasi, dialog, monolog batin, dan terjemahan.
-13. **Uji setiap kata dengan satu pertanyaan: “Apakah kata ini dipakai orang dalam percakapan sehari-hari?”** Bila jawabannya tidak, ganti dengan kata sehari-hari yang artinya sama, walau kata asalnya benar secara tata bahasa dan lazim dalam novel terbitan. Tulis “teras”, bukan “serambi”; “laki-laki”, bukan “lelaki” atau “pria”; “sudah”, bukan “telah”; “tetapi”, bukan “namun”; “sampai”, bukan “hingga”; “lewat”, bukan “melalui”; “ada”, bukan “terdapat”. Daftar larangan lengkap ada di “Pilihan kata untuk semua bab”.
-14. **Jangan memakai kata sastra untuk membuat suasana.** Memakai “pembaringan”, “pelita”, “bilah”, “menyahut”, “terkulai”, “meringis”, “mematung”, “sejenak” membuat naskah terdengar seperti terjemahan lama. Keadaan kuno cukup dibangun lewat benda dan kebiasaan: tikar, tungku, lampu minyak, jubah, pos penjagaan.
+13. **Pilih kosakata yang biasa dipakai sehari-hari.** Uji tiap kata dengan satu pertanyaan: “Apakah kata ini biasa diucapkan orang sehari-hari?” Bila tidak, ganti dengan kata sehari-hari yang artinya sama. Tidak diperlukan daftar kata terlarang; cukup baca dan ganti kata yang terasa asing di telinga pembaca.
+14. **Bangun suasana lewat benda dan kebiasaan, bukan lewat kata kuno.** Tikar, tungku, lampu minyak, jubah, dan pos penjagaan sudah cukup membawa pembaca ke latar persilatan.
 
 
 ## Kesinambungan pengetahuan, keakraban, dan pengenalan tempat
