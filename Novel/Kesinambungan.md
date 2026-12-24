@@ -83,7 +83,8 @@ Sejak 24 Desember 2026 bab baru minimal 2.500 kata isi cerita. Bab 1–3 tetap c
 | 1 — Malam Ketika Pedang Padam | ACC / canon | Novel/001.md |
 | 2 — Jejak yang Belum Padam | ACC / canon | Novel/002.md |
 | 3 — Gerbang di Ujung Aliran | ACC / canon | Novel/003.md |
-| 4 dan seterusnya | Belum ditulis | — |
+| 4 — Keping yang Tidak Bertuan | **Draf, belum ACC** | Draft/004.md |
+| 5 dan seterusnya | Belum ditulis | — |
 
 
 ## Bab 2 — Jejak yang Belum Padam (canon setelah ACC 24 Desember 2026)

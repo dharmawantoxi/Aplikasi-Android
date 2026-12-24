@@ -12,9 +12,56 @@
 - Bab 3 — **Gerbang di Ujung Aliran** — naskah revisi mendapat **ACC penuh pada 24 Desember 2026** dan menjadi canon melalui [Novel/003.md](003.md). Sumber yang disetujui: [Draft/003.md](../Draft/003.md). Jumlah kini **5.906 kata isi cerita** (sebelumnya 5.143), dihitung berdasarkan pemisahan spasi tanpa judul, pemisah adegan, atau penanda kutipan.
 - **Terjemahan Inggris Bab 1, Bab 2, dan Bab 3 ditunda atas perintah editor** (“untuk terjemahan tunggu perintah saya”, 24 Desember 2026). Naskah canon ketiganya sudah siap diterjemahkan, tetapi jangan menerjemahkan dan jangan menyentuh `webnovel/` sebelum editor memberi perintahnya. Bila perintah itu datang, penomoran WebNovel harus tetap berurutan dari sumber canon Bab 1.
 - Panjang bab: sejak 24 Desember 2026 minimal **2.500 kata isi cerita** per bab, target biasa 2.500–4.000. Batas sebelumnya 5.000 kata; Bab 1–3 tetap berlaku tanpa perubahan.
+- **Bab 4 — Keping yang Tidak Bertuan** — draf aktif di [Draft/004.md](../Draft/004.md), ditulis 24 Desember 2026 atas perintah editor “tulis bab 4”. Panjang **3.175 kata isi cerita**. **Belum ACC dan belum canon**; belum ada `Novel/004.md`. Rincian dan hasil pemeriksaannya ada di bagian “Draf Bab 4 ditulis — 24 Desember 2026” di bawah.
 - Revisi draf Bab 1–3 (permintaan penulis, 24 Desember 2026): temuan audit diperbaiki di [Draft/001.md](../Draft/001.md) (7.931 kata isi cerita), [Draft/002.md](../Draft/002.md) (5.990), dan [Draft/003.md](../Draft/003.md) (5.906). Revisi itu kini sudah mendapat ACC. Pemeriksaan wajib dijalankan **dua putaran** pada hari yang sama; putaran kedua membaca ulang seluruh naskah dari awal sampai akhir dan hasilnya ada di bagian “Pemeriksaan ulang menyeluruh putaran kedua”. **Belum ACC.** Naskah resmi `Novel/001.md`–`003.md`, status ACC, dan terjemahan Inggris tidak berubah sampai editor memberi ACC atas revisi. Rincian perubahan ada di bagian “Revisi draf Bab 1–3” pada “Catatan editorial”.
 - Pemeriksaan wajib: sejak 24 Desember 2026 setiap bab baru dan setiap revisi wajib melewati seluruh daftar periksa di [PraKirim.md](PraKirim.md), termasuk “Daftar periksa wajib tiap bab (A–H)” di akhir dokumen; hasilnya dicatat dalam daftar temuan internal. Daftar itu dipakai pula untuk menilai Bab 1–3 di bawah ini.
 - Cara memeriksa draf revisi: naskah dibaca ulang paragraf demi paragraf, setiap dialog diuji penutur dan lawan bicaranya, luka dan benda setiap tokoh ditelusuri dari awal sampai akhir bab, keadaan keluar tiap bab dicocokkan dengan masuk bab berikutnya, lalu dijalankan pemeriksaan mekanis (jumlah kata, keseimbangan tanda kutip, spasi, baris kosong, kalimat terulang). Hasil akhirnya ada pada butir “Hasil pemeriksaan terakhir” dan pada “Pemeriksaan ulang menyeluruh putaran kedua” di akhir bagian ini.
+
+## Draf Bab 4 ditulis — 24 Desember 2026
+
+Editor memerintahkan “tulis bab 4”. Bab 4 ditulis utuh sebagai satu bab penuh dan disimpan di `Draft/004.md`. **Naskah resmi, progres ACC Bab 1–3, `CharacterBible.md`, dan `webnovel/` tidak diubah**, karena menurut Pedoman dan `AGENTS.md` ketiganya hanya berubah setelah editor memberi ACC. Belum ada `Novel/004.md`.
+
+**Judul dan panjang.** Bab 4 — Keping yang Tidak Bertuan. **3.175 kata isi cerita**, dihitung berdasarkan pemisahan spasi tanpa baris judul, pemisah adegan, dan penanda kutipan. Batas minimal 2.500 terpenuhi dan berada dalam rentang target 2.500–4.000.
+
+**Bentuk konflik (agar tidak mengulang bab sebelumnya).** Bab 2 memakai penyergapan dari dua arah dan penyamaran utusan; Bab 3 memakai bencana alam dan penyelamatan. Bab 4 memakai bentuk lain sesuai kewajiban variasi di Pedoman: **negosiasi berisiko dan pertentangan kewenangan di dalam Sekte Pedang Awan Biru**, tanpa penyergapan dan tanpa bencana. Tekanan datang dari empat pihak yang sama-sama berwenang — Balai Luar, Puncak Seribu Jalan, Balai Pengobatan, dan regu patroli — atas satu anak saksi.
+
+**Ringkasan draf.** Lin Tian berjaga di bangunan perawatan. Anggota patroli perempuan dipanggil kembali ke regunya sehingga keenam anak tidak lagi dijaga orang bersenjata. Luo Cheng, petugas Balai Luar yang menyimpan catatan tanda tugas penjaga, datang menuntut agar Sun Ke segera ditanya dan keenam anak dipindahkan ke sisi luar gerbang hari itu juga. Han Yu dari Puncak Seribu Jalan dan tabib Shen Qing menolak. Gu Yan menahan pintu dan menjatuhkan anak buah Luo Cheng dengan tongkat, Teknik “Awan Rendah Memutus Langkah”, tetapi luka paha kanannya terbuka lagi. Sun Ke mencoba bangkit dan dua jahitan lukanya lepas; tabib menyatakan ia akan mati sebelum senja bila dipindahkan atau dipaksa bicara. Lin Tian kemudian menawar: ia memberikan keterangan yang hanya ia miliki — ciri penyerang yang ia gigit dan lukai, serta kata-kata yang diucapkan para pengejar — dengan syarat kelima anak lain tidak dipisahkan, tabib yang menentukan kapan Sun Ke boleh bicara, dan catatannya ditulis dua kali. Luo Cheng setuju. Anak-anak tetap tinggal, tetapi kini seluruh bangunan tahu bahwa Lin Tian anak yang dicari.
+
+**Tokoh baru (belum canon, belum masuk CharacterBible sampai ACC).** Luo Cheng, petugas Balai Luar sekitar empat puluh tahun, bertubuh pendek tegap, membawa papan kayu dan kuas, bicara tepat tanpa menaikkan suara. Shen Qing, tabib tua Balai Pengobatan, rambut putih, terus terang tentang risiko luka. Keduanya diperkenalkan lewat ciri fisik, peran, kebiasaan, dan cara bicara sesuai Pedoman.
+
+**Teknik baru (usulan sementara, dicatat di `Teknik.md`).** Teknik “Awan Rendah Memutus Langkah”, milik Gu Yan. Prinsip dan batasnya diperlihatkan di dalam adegan.
+
+**Hasil pemeriksaan PraKirim untuk draf ini.**
+
+| Butir | Hasil |
+| --- | --- |
+| Panjang minimal 2.500 kata isi cerita | Lulus, 3.175 kata |
+| Judul tunggal, tanpa label bagian atau catatan editorial | Lulus |
+| Tanda petik melengkung berimbang | Lulus, 88/88 |
+| Tanda petik lurus ASCII, spasi ganda, spasi akhir baris, baris kosong berturut-turut | Lulus, semuanya 0 |
+| Pemisah adegan `***` | 4, masing-masing menandai pergantian adegan yang nyata |
+| Kalimat atau frasa panjang yang tercetak dua kali | Lulus, 0 |
+| Konjungsi “tetapi”, “dan”, “serta”, “sedangkan”, “melainkan” di awal kalimat | Lulus, 0 |
+| Kata “jurus” | Lulus, 0 |
+| Kata tidak baku dan kata gaul | Lulus, 0 |
+| Pleonasme dan kata mubazir | Lulus, 0 |
+| Tanda baca kalimat langsung | Lulus, tidak ada tanda baca di luar tanda petik |
+| Ejaan kata depan dan partikel, kata ulang, huruf kapital | Lulus |
+| Sebutan umum “… itu” untuk tokoh bernama | Diperiksa satu per satu; yang tersisa hanya untuk tokoh yang memang belum bernama |
+| Preposisi “pada” | Lulus, 0 |
+| Porsi kata dalam dialog | 1.044 dari 3.175 kata, **32,9%**, 88 giliran; di atas batas 10% |
+| Porsi aksi dan konflik persilatan | **65,7%** dari kata isi cerita, dicatat sebagai alat pantau sasaran 70% seluruh cerita; tidak ada pertarungan tambahan yang disisipkan demi angka |
+| Teknik bernama dalam bab | 1, di bawah patokan longgar dua sampai empat; Bab 3 canon juga tanpa teknik bernama |
+| Sudut pandang | Satu tokoh fokus, Lin Tian, pada kelima adegan |
+| Kekerasan dinyatakan tanpa pengaburan | Lulus: luka di atas alis, tulang kering terhantam, dua jahitan lepas, luka paha terbuka lagi |
+
+**Temuan yang ditemukan sendiri dan sudah diperbaiki sebelum diserahkan.** Tiga putaran perbaikan: 15 temuan, lalu 7, lalu 7, ditambah satu tambahan adegan latihan pada penutup. Antara lain: konjungsi “Dan” di awal kalimat langsung (2 tempat); satu kalimat yang menyatakan pengetahuan Gu Yan sebagai fakta narator, yang melanggar sudut pandang; keterangan waktu “semalam” yang keliru untuk peristiwa pagi hari yang sama; sebutan umum “laki-laki itu” untuk tokoh yang sudah bernama Luo Cheng (2 tempat); rujukan “wajahnya” dan “anak yang paling dekat dengan pintu” yang bermakna ganda; letak jatuhnya orang yang dipukul tidak mungkin terjadi tanpa diubah; tongkat Gu Yan disebut sudah dipegang sejak di pos penjagaan padahal tongkat itu tongkat pinjaman tabib; kalimat “hampir mati karena berdiri” yang bertentangan dengan adegan Sun Ke duduk; serta pintu yang berubah keadaan tanpa tindakan penghubung.
+
+**Keadaan masuk dan keluar bab.** Masuk: akhir Bab 3, Lin Tian berbaring dekat pintu bangunan perawatan setelah lonceng latihan pagi. Keluar: sore hari ke-3, keenam anak masih di ruangan yang sama, Sun Ke lebih buruk daripada pagi tadi, Gu Yan tidak bisa berdiri, Han Yu menunggu di lorong, catatan keterangan Lin Tian dibawa Luo Cheng ke puncak utama, Wen Shou belum kembali. Keadaan keluar ini tertulis dan mungkin menjadi awal Bab 5.
+
+**Yang masih terbuka setelah draf ini.** Pemanggilan Lin Tian ke puncak utama; pemindahan anak-anak “besok” yang dijanjikan tabib dan kini dibutuhkan Luo Cheng; pertanyaan apakah ada tanda asli Balai Luar yang hilang dari catatan (dugaan Lin Tian, dinyatakan sebagai dugaan); kembalinya Wen Shou; nasib Lin Qiao, Lin He, Lin Shun, dan dua perempuan tua di rumah obat; identitas tiga anak lain.
+
+**Yang tidak dikerjakan.** Terjemahan tetap ditahan sesuai perintah editor “untuk terjemahan tunggu perintah saya”, dan `webnovel/` tidak disentuh. `CharacterBible.md` belum diperbarui karena Pedoman menetapkan pembaruannya setelah bab mendapat ACC.
 
 ## Ringkasan canon Bab 1
 

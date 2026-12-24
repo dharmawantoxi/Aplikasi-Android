@@ -23,6 +23,7 @@
 | Teknik “Pisau Pencabut Nyawa” | Lin Yue | Bab 1 | Pisau pendek tidak diayunkan, melainkan diselipkan melewati ketiak lawan sebelum lengan lawan sempat turun, lalu masuk sampai pangkal ke bawah tulang rusuk. Dilarang Lin Yue dicoba putranya karena tangan anak itu belum cukup kuat memegang pisau pendek. | **Canon (ACC 24 Desember 2026)** |
 | Teknik “Halilintar Pemutus Nadi” | Wen Shou | Bab 1 | Pedang masuk ke sisi dalam senjata lawan yang sudah terulur terlalu jauh, lalu menyapu batang senjata itu ke samping dalam satu garis menyamping. Hanya berhasil kalau lawan sudah mengulurkan senjatanya terlalu jauh; tidak sempat dibuka pada jarak rapat. | **Canon (ACC 24 Desember 2026).** Nama lama “Jurus Garis Biru Memutus Arus” sudah diganti dengan Teknik “Halilintar Pemutus Nadi” di naskah resmi `Novel/001.md:825` pada ACC ini; kata “Jurus” ikut diganti menjadi “Teknik” atas perintah editor pada 24 Desember 2026. |
 | Teknik “Pedang Dua Bayangan” | laki-laki berjubah biru di pondok kebun batu | Bab 2 | Tebasan lurus yang di tengah jalan dibelokkan ke sasaran lain begitu lawan terlanjur menangkis arah pertama. | **Canon (ACC 24 Desember 2026)** |
+| Teknik “Awan Rendah Memutus Langkah” | Gu Yan, murid Puncak Seribu Jalan | Bab 4 (draf) | Tongkat digeser rendah setinggi tulang kering, mendatar dari kiri ke kanan, tepat ketika berat tubuh lawan sedang berpindah ke kaki yang melangkah masuk. Tidak diayunkan. Hanya berhasil di tempat sempit dan melawan orang yang sedang melangkah masuk; di tempat terbuka, dengan lawan yang menjaga jarak, pengguna yang kaki kanannya terluka tidak sempat mengangkat tongkatnya. | **Usulan sementara** — baru muncul di `Draft/004.md`, belum ACC. Jangan dipakai sebagai fakta mapan sebelum editor memberi ACC. |
 
 ## Gerakan yang sengaja tidak dinamai
 
@@ -34,6 +35,7 @@ Pedoman menamai hanya teknik yang pantas menyandang nama, jadi gerakan berikut d
 - Tarikan pendek yang dipakai pelatih Sekte Pedang Awan Biru untuk menahan pedang lawan tetap di luar jarak tubuh (Bab 3). Prinsipnya tetap diucapkan: “Menahan berarti menjaga pedang lawan tetap di luar jarak tubuh, bukan membuangnya.”
 
 ## Belum ditetapkan
+- Nama dan tingkat ilmu Sekte Pedang Awan Biru secara keseluruhan. Teknik “Awan Rendah Memutus Langkah” baru satu teknik khas aliran yang muncul; belum diketahui apakah teknik itu milik Puncak Seribu Jalan saja atau milik sekte seluruhnya.
 - Tingkatan, ranah kultivasi, dan sistem penamaan teknik dunia cerita ini.
 - Asal-usul, jumlah, dan tata cara pewarisan teknik keluarga Lin.
 - Nama teknik untuk gerak Sun Ke dalam perkelahian (menangkis dengan kaki kiri tetap di belakang) dan untuk tombak pendek Gu Yan; keduanya sudah bergerak jelas di naskah, tetapi belum bernama.
