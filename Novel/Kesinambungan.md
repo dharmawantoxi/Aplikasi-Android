@@ -75,7 +75,8 @@
 |---|---|---|
 | 1 — Malam Ketika Pedang Padam | ACC / canon | Novel/001.md |
 | 2 — Jejak yang Belum Padam | ACC / canon | Novel/002.md |
-| 3 dan seterusnya | Belum ditulis | — |
+| 3 — Gerbang di Ujung Aliran | Draf aktif, belum ACC / bukan canon | Draft/003.md |
+| 4 dan seterusnya | Belum ditulis | — |
 
 
 ## Bab 2 — Jejak yang Belum Padam (canon setelah ACC 24 Desember 2026)
