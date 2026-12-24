@@ -12,7 +12,7 @@
 - Bab 3 — **Gerbang di Ujung Aliran** — mendapat **ACC penuh pada 24 Desember 2026** dan menjadi canon melalui [Novel/003.md](003.md). Sumber yang disetujui: [Draft/003.md](../Draft/003.md). Jumlah: **5.143 kata isi cerita**, dihitung berdasarkan pemisahan spasi tanpa judul, pemisah adegan, atau penanda kutipan.
 - Terjemahan Inggris Bab 1 dan Bab 2 masih tertunda. Bab 3 juga menunggu giliran; penomoran WebNovel harus tetap berurutan dari sumber canon Bab 1.
 - Panjang bab: sejak 24 Desember 2026 minimal **2.500 kata isi cerita** per bab, target biasa 2.500–4.000. Batas sebelumnya 5.000 kata; Bab 1–3 tetap berlaku tanpa perubahan.
-- Revisi draf Bab 1–3 (permintaan penulis, 24 Desember 2026): temuan audit diperbaiki di [Draft/001.md](../Draft/001.md) (7.881 kata isi cerita), [Draft/002.md](../Draft/002.md) (5.940), dan [Draft/003.md](../Draft/003.md) (5.869). Pemeriksaan wajib dijalankan **dua putaran** pada hari yang sama; putaran kedua membaca ulang seluruh naskah dari awal sampai akhir dan hasilnya ada di bagian “Pemeriksaan ulang menyeluruh putaran kedua”. **Belum ACC.** Naskah resmi `Novel/001.md`–`003.md`, status ACC, dan terjemahan Inggris tidak berubah sampai editor memberi ACC atas revisi. Rincian perubahan ada di bagian “Revisi draf Bab 1–3” pada “Catatan editorial”.
+- Revisi draf Bab 1–3 (permintaan penulis, 24 Desember 2026): temuan audit diperbaiki di [Draft/001.md](../Draft/001.md) (7.912 kata isi cerita), [Draft/002.md](../Draft/002.md) (5.983), dan [Draft/003.md](../Draft/003.md) (5.904). Pemeriksaan wajib dijalankan **dua putaran** pada hari yang sama; putaran kedua membaca ulang seluruh naskah dari awal sampai akhir dan hasilnya ada di bagian “Pemeriksaan ulang menyeluruh putaran kedua”. **Belum ACC.** Naskah resmi `Novel/001.md`–`003.md`, status ACC, dan terjemahan Inggris tidak berubah sampai editor memberi ACC atas revisi. Rincian perubahan ada di bagian “Revisi draf Bab 1–3” pada “Catatan editorial”.
 - Pemeriksaan wajib: sejak 24 Desember 2026 setiap bab baru dan setiap revisi wajib melewati seluruh daftar periksa di [PraKirim.md](PraKirim.md), termasuk “Daftar periksa wajib tiap bab (A–H)” di akhir dokumen; hasilnya dicatat dalam daftar temuan internal. Daftar itu dipakai pula untuk menilai Bab 1–3 di bawah ini.
 - Cara memeriksa draf revisi: naskah dibaca ulang paragraf demi paragraf, setiap dialog diuji penutur dan lawan bicaranya, luka dan benda setiap tokoh ditelusuri dari awal sampai akhir bab, keadaan keluar tiap bab dicocokkan dengan masuk bab berikutnya, lalu dijalankan pemeriksaan mekanis (jumlah kata, keseimbangan tanda kutip, spasi, baris kosong, kalimat terulang). Hasil akhirnya ada pada butir “Hasil pemeriksaan terakhir” dan pada “Pemeriksaan ulang menyeluruh putaran kedua” di akhir bagian ini.
 
@@ -125,7 +125,7 @@ Editor melimpahkan keputusan yang tersisa kepada penulis naskah (“kamu sendiri
 - **Hubungan A-Lan dengan keluarga Lin: bibi Lin Tian dari pihak ibu.** Ditetapkan sebagai fakta draf revisi karena Pedoman mengizinkan perancangan ulang peristiwa pembuka; ia disebut dalam naradegan pengenalan A-Lan di Bab 1, bukan sebagai paragraf biodata.
 
 **Hasil pemeriksaan terakhir atas draf revisi (24 Desember 2026)**
-- Jumlah kata isi cerita (cara Pedoman): Bab 1 7.881 (naskah ACC 6.560), Bab 2 5.940 (5.214), Bab 3 5.869 (5.143); total 19.690. Ketiganya di atas batas minimal 2.500 dan di bawah batas atas lama 7.000; Bab 1 tidak dipangkas (Pedoman, “Panjang bab dan cara menghitung”).
+- Jumlah kata isi cerita (cara Pedoman): Bab 1 7.912 (naskah ACC 6.560), Bab 2 5.983 (5.214), Bab 3 5.904 (5.143); total 19.799. Ketiganya di atas batas minimal 2.500 dan di bawah batas atas lama 7.000; Bab 1 tidak dipangkas (Pedoman, “Panjang bab dan cara menghitung”).
 - Judul tunggal, pemisah adegan (Bab 1 sembilan, Bab 2 lima, Bab 3 tiga), tanda kutip lengkung seimbang, nol tanda kutip lurus, nol spasi ganda atau di akhir baris, nol baris kosong beruntun, nol nama terpotong, nol kalimat panjang yang terulang, nol kata beruntun yang terulang.
 - Setiap baris dialog pada ketiga bab telah diuji penutur dan lawan bicaranya. Dialog yang tetap tanpa penanda berada dalam percakapan dua orang atau tiga orang dengan urutan giliran yang jelas.
 - Keadaan keluar → masuk: akhir Bab 1 (subuh, pos penjagaan tua, enam anak, penjaga tua masih di pos, Wen Shou dan dua murid sudah pergi) → awal Bab 2 (siang harinya, pos yang sama, penjaga tua menyerahkan pos lalu menyusul dua murid); akhir Bab 2 (malam, aliran air di dasar celah, pondok terbakar, Sun Ke tertembus bahu kiri dan rusuk, Gu Yan bertongkat separuh) → awal Bab 3 (malam yang sama, aliran yang sama).
@@ -191,6 +191,62 @@ Editor menilai pilihan kata bahasa Indonesia pada draf revisi buruk, dengan dua 
 - Kata yang janggal diganti kata yang lazim: “mengempit” menjadi “mendekapkan”; “melesek” menjadi “remuk”; “mengeratkan genggaman” menjadi “mempererat genggamannya”; “menelan pertanyaan” menjadi “menahan pertanyaan”; “Air terus mengamuk” menjadi “Air terus mengalir deras”.
 
 **Koreksi ini sudah menjadi aturan umum**, sesuai Pedoman “Prinsip permanen: setiap koreksi menjadi aturan”: `Pedoman.md` bagian “Pilihan kata dan kealamian bahasa” kini memuat butir 10, 11, dan 12 tentang kata kerja terpotong, kalimat yang tidak utuh maknanya, dan dua uji wajib tiap kalimat; `PraKirim.md` “Daftar periksa wajib tiap bab (A–H)” bertambah empat butir pada kelompok E dan G. Kedua uji itu wajib dijalankan pada setiap bab baru dan setiap revisi berikutnya.
+
+## Koreksi kosakata: bahasa sehari-hari — 24 Desember 2026
+
+Editor menegaskan bahwa draf memakai bahasa Indonesia yang tidak pernah dipakai dalam kehidupan sehari-hari, dengan contoh “Dari serambi”. Contoh itu ada di narasi pembuka Bab 1, dan kata yang sama terdapat pula pada naskah ACC `Novel/001.md`. Keluhan ini berlaku untuk seluruh pilihan kata, bukan satu kalimat.
+
+**Tindak lanjut.** Seluruh narasi dan dialog ketiga bab dibaca ulang kata demi kata. Daftar 1.931 kata unik dikeluarkan, lalu setiap kata diuji dengan satu pertanyaan: “Apakah kata ini diucapkan orang dalam percakapan sehari-hari?” Hasilnya **435 baris diubah** pada putaran ini (Bab 1 189, Bab 2 126, Bab 3 120), di samping 182 baris pada putaran kalimat sebelumnya.
+
+**Kata yang dihapus dari naskah beserta gantinya**
+
+| Dihapus | Menjadi | Jumlah sebelum diperbaiki |
+| --- | --- | --- |
+| serambi | teras | 2 |
+| lelaki, pria | laki-laki | 72 |
+| telah | sudah | 40 |
+| namun | tetapi | 21 |
+| hingga | sampai | 13 |
+| jika, bila | kalau | 21 |
+| melalui | lewat | 16 |
+| dapat (untuk kemampuan) | bisa, sanggup | 27 |
+| menyahut, sahut, ujar, seru | menjawab, jawab, kata, teriak | 15 |
+| bilah (untuk pedang) | pedang, mata pedang | 27 |
+| menghunus, terhunus, menyarungkan | mencabut, sudah dicabut, memasukkan ke sarung | 7 |
+| pembaringan | tempat tidur | 2 |
+| pelita | lampu minyak | 3 |
+| koridor | lorong | 4 |
+| ventilasi | lubang angin | 8 |
+| kusen | bingkai pintu | 1 |
+| tengkuk | belakang leher | 1 |
+| nyeri | sakit | 3 |
+| pembuluh, organ, rongga | urat, bagian dalam tubuh, dalam perut | 4 |
+| bocah | anak | 3 |
+| nyonya | Lin Yue (nama tokohnya) | 1 |
+| porsi | bagian | 1 |
+| jadwal, instruksi, stabil, prinsip, dicatat | giliran, perintah, goyah, cara, diterima | 5 |
+| mematung | berdiri diam | 1 |
+| terkulai, tertekuk, terpelintir, tercecer, terpelanting | lemas, menekuk, diputar paksa, berserakan, jatuh | 10 |
+| meringis, mengatupkan rahang, mendekapkan, beringsut, merogoh, memapah | menahan sakit, menutup mulut rapat-rapat, menempelkan ke dada, bergerak, memasukkan tangan, membantu berjalan | 11 |
+| sejenak, seketika, terdiam | sebentar, langsung, diam | 5 |
+| tersebut, terdapat, demikian, adalah, hendak, enggan, barangkali, adakah | itu, ada, begitu, dihapus, mau, berat hati, mungkin, ada | 26 |
+| persoalan, kesungguhan, ketidakpastian, ketidaktahuan, tewas | masalah, tekad, tidak tahu apa yang akan terjadi, tidak tahu nasib mereka, mati | 9 |
+
+Preposisi “pada” juga ditelusuri satu per satu: dari 59 pemakaian tinggal 1, dan sisanya sudah diganti “di” atau “ke”.
+
+**Contoh kalimat sebelum dan sesudah**
+- “Dari serambi, ibunya datang membawa nampan kecil berisi dua cangkir teh.” menjadi “Dari teras rumah, ibunya datang membawa nampan kecil berisi dua cangkir teh.”
+- “Lelaki berjubah biru bernama Lin Zhen, ayahnya, menurunkan ranting.” menjadi “Laki-laki berjubah biru itu bernama Lin Zhen, ayahnya, menurunkan ranting.”
+- “Mereka telah tiba di kaki bukit,” ujar Lin Qiao. menjadi “Mereka sudah tiba di kaki bukit,” kata Lin Qiao.
+- “Di balik pintu berdiri seorang lelaki berjubah biru tua.” menjadi “Di balik pintu berdiri seorang laki-laki berjubah biru tua.”
+- “Bunyi bilah beradu terdengar berulang kali, diselingi langkah kaki dan instruksi singkat seorang pelatih” menjadi “Bunyi pedang beradu terdengar berulang kali, diselingi langkah kaki dan suara singkat seorang pelatih”
+- “Sun Ke menyahut dari pembaringannya, ‘Jangan pisahkan mereka.’” menjadi “Sun Ke berkata dari tempat tidurnya, ‘Jangan pisahkan mereka.’”
+- “Ia menunggu sejenak, lalu meniup dua kali pendek lagi” menjadi “Ia menunggu sebentar, lalu meniup dua kali pendek lagi”
+- “Seseorang telah memaksa pintu sempit di sisi belakang pos.” menjadi “Seseorang sudah memaksa pintu sempit di sisi belakang pos.”
+
+**Yang sengaja dipertahankan.** Kata ganti “ia” tetap dipakai dalam narasi karena “ia” dipakai dalam bahasa Indonesia tulis sehari-hari dan sudah dipakai di seluruh naskah ACC; “aku”, “kau”, “kami”, “kalian” tetap dipakai dalam dialog; sapaan “Beliau” dipakai Gu Yan karena ia sedang menyebut atasannya; benda khas latar seperti “kendi air”, “tempayan”, “tungku”, “dupa”, “tikar” dipertahankan karena nama benda itu memang demikian dan bendanya diperlihatkan lewat pemakaian, bukan dijelaskan.
+
+**Koreksi ini sudah menjadi aturan umum.** `Pedoman.md` “Pilihan kata untuk semua bab” kini memuat daftar kata terlarang beserta gantinya, dan “Pilihan kata dan kealamian bahasa — aturan wajib” bertambah butir 13 (uji tiap kata: apakah kata ini dipakai orang dalam percakapan sehari-hari) dan butir 14 (larangan memakai kata sastra untuk membangun suasana). `PraKirim.md` “Daftar periksa wajib tiap bab (A–H)” bertambah tiga butir pada kelompok E dan G, termasuk penelusuran seluruh kata terlarang dengan pencarian. Kedua pemeriksaan itu wajib dijalankan pada setiap bab baru.
 
 **Pertentangan antara ketetapan lama dan naskah ACC, beserta keputusannya**
 - Sudut pandang per adegan: Pedoman meminta satu tokoh fokus per adegan, sedangkan naskah ACC Bab 1 berpindah fokus di tengah adegan. Diputuskan mengikuti Pedoman; setiap pergantian fokus di draf jatuh pada pemisah adegan. Aturan ini kini tertulis di `Pedoman.md` bagian “Konsistensi sudut pandang”.
