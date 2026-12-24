@@ -8,7 +8,7 @@
 - Bab 1 — **Malam Ketika Pedang Padam** — jumlah kata yang tercatat sebelumnya: 6.560.
 - Lin Tian berusia tujuh tahun pada malam kehancuran keluarga Lin.
 - Bab 2 — **Jejak yang Belum Padam** — telah ditulis dan disimpan sebagai [Draft/002.md](../Draft/002.md) pada 24 Desember 2026.
-- Jumlah Bab 2: **7.462 kata isi cerita**, dihitung berdasarkan pemisahan spasi, tanpa judul, pemisah adegan, atau penanda kutipan.
+- Jumlah Bab 2: **7.468 kata isi cerita**, dihitung berdasarkan pemisahan spasi, tanpa judul, pemisah adegan, atau penanda kutipan.
 - Status Bab 2: **draf, belum ACC, bukan canon**. Jangan pindahkan ke Novel/ atau memperbarui fakta canon sebelum persetujuan penulis.
 - Terjemahan Inggris Bab 1 masih tertunda. Setelah pekerjaan Bab 2 diselesaikan sesuai arahan penulis, terjemahan harus dibuat dari sumber canon Bab 1 dan dicatat di webnovel/.
 
