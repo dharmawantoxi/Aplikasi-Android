@@ -8,7 +8,7 @@
 - Bab 1 — **Malam Ketika Pedang Padam** — jumlah kata yang tercatat sebelumnya: 6.560.
 - Lin Tian berusia tujuh tahun pada malam kehancuran keluarga Lin.
 - Bab 2 — **Jejak yang Belum Padam** — telah ditulis dan disimpan sebagai [Draft/002.md](../Draft/002.md) pada 24 Desember 2026.
-- Jumlah Bab 2: **7.475 kata isi cerita**, dihitung berdasarkan pemisahan spasi, tanpa judul, pemisah adegan, atau penanda kutipan.
+- Jumlah Bab 2: **5.178 kata isi cerita**, dihitung berdasarkan pemisahan spasi, tanpa judul, pemisah adegan, atau penanda kutipan.
 - Status Bab 2: **draf, belum ACC, bukan canon**. Jangan pindahkan ke Novel/ atau memperbarui fakta canon sebelum persetujuan penulis.
 - Terjemahan Inggris Bab 1 masih tertunda. Setelah pekerjaan Bab 2 diselesaikan sesuai arahan penulis, terjemahan harus dibuat dari sumber canon Bab 1 dan dicatat di webnovel/.
 
@@ -18,7 +18,7 @@ Keluarga Lin diserang kelompok bertopeng yang mencari seorang anak dan sebuah be
 
 ## Ringkasan draf Bab 2 — belum canon
 
-Lin Tian dan lima anak lain masih berada di pos penjagaan tua setelah Wen Shou pergi. Dua murid penjaga, Sun Ke dan Gu Yan, berusaha melindungi mereka. Sekelompok penyerang menemukan pos itu; Sun Ke dan Gu Yan melawan, sementara Lin Tian membantu anak-anak berlindung. Mereka meninggalkan pos setelah serangan dan bergerak menuju pondok penyimpanan di kebun batu. Pengejar kembali menyergap mereka. Lin Tian tetap tidak mampu mengalahkan orang dewasa, tetapi membantu menghalangi penyerang agar anak-anak lain tidak tertangkap. Di pondok, sebuah kelompok lain menyamar sebagai utusan sekte dan menyerang. Sun Ke dan Gu Yan terluka; kelompok anak-anak terpaksa melarikan diri melalui jalur belakang. Bab berakhir ketika mereka menuju jalur sekte tanpa tempat berlindung, sementara Wen Shou belum kembali.
+Lin Tian dan lima anak lain berada di pos penjagaan tua setelah Wen Shou pergi. Sun Ke dan Gu Yan menjaga mereka. Penyerang menyerbu pos dari depan dan belakang; satu tewas, satu pingsan, dan dua melarikan diri. Kelompok meninggalkan pos melalui lereng utara. Dalam penyergapan berikutnya, Lin Tian dan anak perempuan kecil membantu menghambat seorang penyerang; Sun Ke melumpuhkan dan mengikatnya, sementara pemanah mundur. Mereka berlindung di pondok penyimpanan kebun batu. Pada malam hari, orang-orang yang menyamar sebagai utusan sekte mencoba mengambil Lin Tian. Sun Ke menolak membuka pintu setelah menemukan tanda tugas palsu. Serangan berakhir dengan kebakaran pondok dan pelarian melalui celah belakang. Kelompok bergerak melalui aliran air untuk menghindari pencarian dan menuju jalur sekte. Wen Shou belum kembali.
 
 ## Catatan kesinambungan sementara untuk draf (belum canon)
 
@@ -51,3 +51,6 @@ Catatan berikut hanya berlaku jika Bab 2 mendapat ACC:
 
 
 - 24 Desember 2026 — PraKirim.md diperkuat dengan protokol operasional wajib Gerbang A–F: kunci acuan sebelum menulis, rancang fungsi adegan, uji kebutuhan setiap dialog, tulis dalam batas fakta yang ditetapkan, lakukan dua putaran audit, lalu audit ulang dan hentikan penyerahan jika masih ada temuan. Penekanan khusus: jangan membangun rentetan tanya-jawab untuk menjelaskan keadaan kepada pembaca; utamakan tindakan/narasi bila lebih alami. Ini memperjelas pelaksanaan Pedoman yang sudah ada, bukan mengubah canon atau status Bab 2.
+
+
+- 24 Desember 2026 — Bab 2 ditulis ulang utuh sesuai arahan penulis dan protokol Gerbang A–F. Dialog tanya-jawab berulang dipangkas; konflik disusun melalui tiga tekanan berurutan: serangan ke pos, penyergapan di lereng, dan penyamaran utusan di pondok. Status luka, posisi, pengetahuan, jumlah anak, dan hasil tiap bentrokan diselaraskan dalam draf. Status tetap draf, belum ACC.
