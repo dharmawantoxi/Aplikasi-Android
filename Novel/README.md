@@ -34,7 +34,7 @@ Jumlah kata dihitung berdasarkan pemisahan spasi, tanpa judul, pemisah adegan, a
 | [Kesinambungan.md](Kesinambungan.md) | Catatan canon setelah bab disetujui. |
 | [CharacterBible.md](CharacterBible.md) | Profil karakter berdasarkan naskah yang berlaku. |
 | [Rancangan.md](Rancangan.md) | Bank gagasan dan spoiler jangka panjang, bukan canon otomatis. |
-| [Teknik.md](Teknik.md) | Daftar jurus dan aliran beserta pemilik, cara kerja, dan status canonnya. |
+| [Teknik.md](Teknik.md) | Daftar teknik dan aliran beserta pemilik, cara kerja, dan status canonnya. |
 
 ### Naskah canon
 

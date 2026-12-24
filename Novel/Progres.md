@@ -102,7 +102,29 @@ Editor memberi ACC untuk Bab 1, Bab 2, dan Bab 3 pada 24 Desember 2026, dengan s
 
 **Yang belum dikerjakan dan menunggu perintah editor.** (a) Terjemahan Inggris Bab 1–3. (b) Penulisan Bab 4. Keduanya menunggu perintah editor; jangan dimulai sendiri.
 
-## Penulisan nama jurus diberi tanda petik — 24 Desember 2026
+## Kata “jurus” diganti menjadi “teknik” — 24 Desember 2026
+
+Editor memerintahkan kata “jurus” diganti menjadi “teknik”. Perintah itu dikerjakan di seluruh naskah resmi Bab 1–3, salinan sumbernya di `Draft/`, dan seluruh dokumen acuan yang masih berlaku. Ejaan yang dipakai adalah **teknik** sesuai KBBI, bukan “tehnik”, sejalan dengan ketetapan editor bahwa seluruh novel memakai kaidah bahasa Indonesia yang benar.
+
+**Tempat yang berubah di naskah (7 tempat).**
+
+| Tempat | Bunyi sekarang |
+| --- | --- |
+| `Novel/001.md:341` | Itulah pembukaan Teknik “Naga Menyembah” dari Ilmu Pedang “Naga Tidur”… |
+| `Novel/001.md:343` | “Naga Menyembah,” katanya datar. “Teknik yang dulu dipakai keluarga Lin untuk menyambut tamu, bukan untuk melawan.” |
+| `Novel/001.md:551` | Di rumah keluarga Lin, gerakan itu disebut Teknik “Pisau Pencabut Nyawa”. … Teknik itulah yang ia larang dicoba putranya… |
+| `Novel/001.md:825` | Teknik “Halilintar Pemutus Nadi” menyapu batang tombak ke samping. … teknik ini tidak sempat dibuka. |
+| `Novel/002.md:377` | Lawan memutar pergelangan dan melepaskan Teknik “Pedang Dua Bayangan”: … |
+
+**Yang sengaja tidak ikut berubah.** Nama yang dikutip dari cerita silat lain dan nama keputusan lama tetap ditulis apa adanya, karena mengutipnya dengan ejaan baru justru mengubah kutipan: “Jurus Garis Biru Memutus Arus”, “Jurus Selipan Tangan”, “Jurus Bambu Rebahan”, “Jurus Sembilan Salam”, “Jurus Cakar Bayangan”, “Jurus Awan Terbelah”, “Jurus Dua Lintasan”, “Jurus Salam Terakhir”, “Jurus Tanpa Suara”, “Jurus Garis Ajal”, “Jurus Niat Kedua”, serta nama dari novel lain seperti “Tiga Belas Jurus Pedang Perenggut Nyawa” dan “Jurus Orang Gila Mengebut Lalat”.
+
+**Berkas yang disamakan.** `Pedoman.md`, `PraKirim.md`, `Teknik.md`, `CharacterBible.md`, `Kesinambungan.md`, dan `README.md`. Judul `Teknik.md` disesuaikan menjadi “Teknik dan istilah latihan”, dan bagian “Porsi aksi, kekerasan, dan identitas jurus” di `Pedoman.md` kini bernama “Porsi aksi, kekerasan, dan identitas teknik”.
+
+**Catatan tentang riwayat di dokumen ini.** Catatan lama di `Progres.md` sengaja dibiarkan memakai kata “jurus”, termasuk judul bagiannya, karena catatan itu merekam keputusan pada saat kata itu masih dipakai. Mulai bagian ini, seluruh catatan baru memakai kata “teknik”.
+
+**Keadaan naskah tidak berubah selain kata itu.** Jumlah kata isi cerita tetap Bab 1 7.931, Bab 2 5.990, Bab 3 5.906, seluruhnya 19.827. Tanda petik tetap berimbang 225/225, 66/66, dan 113/113. Salinan sumber `Draft/` identik dengan naskah resmi. Terjemahan Inggris tetap ditunda atas perintah editor, dan `webnovel/` tidak disentuh.
+
+## Penulisan nama teknik diberi tanda petik — 24 Desember 2026
 
 Editor menambahkan satu ketentuan penulisan setelah ACC: saat jurus digunakan, namanya ditulis di dalam tanda petik dengan kata “Jurus” tetap ditulis, contohnya Jurus “Halilintar Pemutus Nadi”. Editor juga menetapkan bahwa uraian cara kerja dan batas jurus tetap ditulis di dalam adegan, jadi uraian itu tidak dihapus atau diringkas.
 
@@ -118,7 +140,7 @@ Editor menambahkan satu ketentuan penulisan setelah ACC: saat jurus digunakan, n
 
 **Yang ikut ditetapkan.** Nama ilmu memakai bentuk yang sama, Ilmu Pedang “Naga Tidur”, agar satu naskah tidak memakai dua cara. Kata “jurus” sebagai sebutan biasa — “jurus itu”, “jurus yang dulu dipakai keluarga Lin”, “jurus ini tidak sempat dibuka” — tetap ditulis kecil tanpa tanda petik, dan begitu pula “Jurus itulah yang ia larang dicoba putranya”.
 
-**Aturan ini masuk `Pedoman.md`** (“Porsi aksi, kekerasan, dan identitas jurus”), **masuk `PraKirim.md`** sebagai satu butir periksa baru pada blok F, dan **masuk `Teknik.md`** sebagai cara menulis nama jurus di naskah. Berkas acuan lain disamakan: `CharacterBible.md` dan `Kesinambungan.md`.
+**Aturan ini masuk `Pedoman.md`** (“Porsi aksi, kekerasan, dan identitas teknik”), **masuk `PraKirim.md`** sebagai satu butir periksa baru pada blok F, dan **masuk `Teknik.md`** sebagai cara menulis nama teknik di naskah. Berkas acuan lain disamakan: `CharacterBible.md` dan `Kesinambungan.md`.
 
 **Keadaan naskah tidak berubah selain tanda petik itu.** Jumlah kata isi cerita tetap Bab 1 7.931, Bab 2 5.990, Bab 3 5.906, seluruhnya 19.827. Tanda petik tetap berimbang 225/225, 66/66, dan 113/113. Terjemahan Inggris tetap ditunda atas perintah editor.
 

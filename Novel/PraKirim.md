@@ -10,10 +10,10 @@ Bagian ini mengatur **cara kerja saat menulis**, bukan sekadar pemeriksaan setel
 
 ### Gerbang A — kunci acuan sebelum menulis
 - Ambil versi terbaru dari repositori dan baca dokumen yang diwajibkan di atas. Catat secara internal versi/commit atau SHA yang benar-benar dibaca.
-- Baca juga `Teknik.md` bila ada: daftar jurus, istilah latihan, dan pemiliknya. Nama jurus yang tidak tercatat di sana adalah usulan sementara.
+- Baca juga `Teknik.md` bila ada: daftar teknik, istilah latihan, dan pemiliknya. Nama teknik yang tidak tercatat di sana adalah usulan sementara.
 - Buat lembar acuan ringkas: fakta canon, fakta draf aktif, keputusan penulis, hal yang dibatalkan, hal yang belum ditentukan, serta sumber tiap fakta. Jangan mencampur usulan dalam Rancangan dengan canon.
 - Salin ke lembar acuan **keadaan akhir bab terdahulu** apa adanya dari `Kesinambungan.md`: waktu (pagi, siang, malam, hari ke berapa), tempat, kondisi dan luka tiap tokoh, benda yang dibawa, janji dan larangan yang berlaku, serta status yang masih terbuka. Pembukaan bab baru harus berangkat dari keadaan itu.
-- Untuk jurus, nama teknik, dan latar belakang hubungan yang belum dibangun di naskah: boleh dipakai hanya bila sudah muncul di bab canon atau ditandai usulan sementara dalam catatan kerja dan `Teknik.md`. Jangan menulisnya sebagai fakta mapan sebelum disetujui.
+- Untuk teknik, nama teknik, dan latar belakang hubungan yang belum dibangun di naskah: boleh dipakai hanya bila sudah muncul di bab canon atau ditandai usulan sementara dalam catatan kerja dan `Teknik.md`. Jangan menulisnya sebagai fakta mapan sebelum disetujui.
 - Untuk setiap tokoh yang akan muncul, pastikan usia, kondisi, kemampuan, tujuan, hubungan, sapaan, pengetahuan, dan cara menyebut tokoh lain pada waktu adegan.
 - Jika dua dokumen atau dua fakta bertentangan, jangan memilih sendiri berdasarkan dugaan. Hentikan bagian yang bergantung pada konflik itu dan minta keputusan penulis atau tandai ketidakpastian secara jujur.
 - **Tidak boleh mulai menulis prosa sebelum Gerbang A selesai.**
@@ -25,7 +25,7 @@ Sebelum menulis satu adegan, buat catatan kerja singkat yang memuat:
 3. Hambatan/ancaman yang benar-benar ada, termasuk tindakan pihak lawan.
 4. Pilihan atau tindakan yang mengubah keadaan.
 5. Akibat yang harus terlihat pada akhir adegan.
-6. Unsur persilatan yang tampak atau berguna dalam adegan itu, walau tidak ada pertarungan: senjata, latihan, istilah jurus, penilaian kemampuan, kesiagaan penjagaan, luka yang membatasi gerak, atau reputasi. Adegan tenang tanpa unsur ini wajib ditambah dasarnya pada peristiwa yang sudah ada, bukan dengan menyisipkan pertarungan baru.
+6. Unsur persilatan yang tampak atau berguna dalam adegan itu, walau tidak ada pertarungan: senjata, latihan, istilah teknik, penilaian kemampuan, kesiagaan penjagaan, luka yang membatasi gerak, atau reputasi. Adegan tenang tanpa unsur ini wajib ditambah dasarnya pada peristiwa yang sudah ada, bukan dengan menyisipkan pertarungan baru.
 6. Informasi baru yang perlu diterima pembaca, siapa yang mengetahuinya, dan sumber pengetahuannya.
 7. Fakta kesinambungan yang membatasi adegan: luka, posisi, benda, kemampuan, hubungan, janji, dan waktu.
 
@@ -118,7 +118,7 @@ Untuk setiap jawaban, cari bukti di teks. **Maju:** apakah setiap sebab menimbul
 | Pengetahuan | Siapa menyaksikan, mendengar, mengenali atau hanya menduga? Kapan dan lewat siapa informasi tiba? Bedakan kesaksian, kebohongan, fakta narator dan pengetahuan pembaca. Jangan menyamakan mengenal nama, wajah, suara dan hubungan pribadi. |
 | Waktu dan medan | Gambar urutan posisi, arah, jarak pandang, jangkauan suara/serangan, rute, lama perjalanan dan kegiatan simultan. Siapa tiba dulu? Benarkah ada waktu untuk mengobati, mengubur atau melarikan diri? |
 | Lawan | Uji dari sisi musuh: mengapa tidak memblokir jalan, menggeledah, mengikat, mengejar atau memanfaatkan sandera? Siapa berwenang memberi perintah? Apakah tembakan, sasaran dan risiko sejalan dengan tujuan menangkap hidup-hidup? |
-| Tubuh dan aksi | Telusuri tiap anggota tubuh, ikatan, posisi tangan, pegangan, arah serangan dan respons. Uji batas tenaga, biaya jurus, luka kumulatif, darah, rasa sakit, daya angkut dan pemulihan. Tunjukkan cara tokoh selamat; jangan pindahkan orang seketika. |
+| Tubuh dan aksi | Telusuri tiap anggota tubuh, ikatan, posisi tangan, pegangan, arah serangan dan respons. Uji batas tenaga, biaya teknik, luka kumulatif, darah, rasa sakit, daya angkut dan pemulihan. Tunjukkan cara tokoh selamat; jangan pindahkan orang seketika. |
 | Inventaris dan saksi | Cocokkan jumlah orang, kendaraan, korban, saksi, barang, uang, pakaian, obat, senjata dan amunisi. Telusuri pemilik, perpindahan, barang rusak/hilang, jejak serta kemungkinan lokasi atau identitas terbongkar. |
 | Karakter | Apakah pilihan masuk akal dengan informasi saat itu, ketakutan, kebiasaan, kepentingan dan alternatif yang tersedia? Siapa membayar harga kemenangan? Adakah kebetulan atau kebodohan yang memudahkan plot? |
 
@@ -166,10 +166,10 @@ Baca ulang utuh tanpa mengandalkan catatan. Di mana pembaca kehilangan arah, per
 - [ ] Kekuatan karakter diperlihatkan lewat tindakan, teknik, kontrol tubuh/tenaga, taktik, hasil, dan batas kemampuan; bukan hanya disebutkan lewat gelar atau narasi.
 - [ ] Perbedaan tingkat kemampuan terasa dan konsisten. Kesenjangan kekuatan memiliki dampak nyata; kemenangan tidak diberikan tanpa alasan dan biaya.
 - [ ] Adegan bela diri jelas secara posisi, tujuan, serangan, respons, dampak, biaya, dan akibat. Istilah teknik diperkenalkan melalui konteks yang bisa dibayangkan.
-- [ ] Setiap jurus yang dipakai disebut dengan nama, cara kerja, dan batas yang tampak dalam adegan, bukan hanya namanya.
-- [ ] Nama jurus mengikuti pola nama jurus cerita silat yang dikenal pembaca Indonesia: angka atau benda dahsyat (naga, langit, bumi, rembulan, halilintar, nyawa) digabung dengan kata kerja yang keras (menaklukkan, merenggut, mencabut, memutus, membelah). Panjang tiga sampai lima kata. Nama dibaca sebagai kalimat tokoh: bila terdengar seperti lelucon atau seperti nama buatan anak-anak sedang bermain, nama itu diganti. Daftar nama yang sudah ditolak editor ada di `Pedoman.md`.
-- [ ] Hanya jurus yang pantas menyandang nama yang diberi nama — jurus warisan, jurus andalan tokoh penting, jurus khas aliran, jurus pamungkas. Ayunan, tangkisan, langkah, dan gerak biasa dijelaskan tanpa nama. Jurus bernama dalam satu bab berjumlah kira-kira dua sampai empat.
-- [ ] Jurus bernama dan nama aliran dicatat di `Teknik.md` dengan nama yang persis sama seperti di naskah. Jurus baru dicatat di `Teknik.md` sebagai usulan sementara.
+- [ ] Setiap teknik yang dipakai disebut dengan nama, cara kerja, dan batas yang tampak dalam adegan, bukan hanya namanya.
+- [ ] Nama teknik mengikuti pola nama dalam cerita silat yang dikenal pembaca Indonesia: angka atau benda dahsyat (naga, langit, bumi, rembulan, halilintar, nyawa) digabung dengan kata kerja yang keras (menaklukkan, merenggut, mencabut, memutus, membelah). Panjang tiga sampai lima kata. Nama dibaca sebagai kalimat tokoh: bila terdengar seperti lelucon atau seperti nama buatan anak-anak sedang bermain, nama itu diganti. Daftar nama yang sudah ditolak editor ada di `Pedoman.md`.
+- [ ] Hanya teknik yang pantas menyandang nama yang diberi nama — teknik warisan, teknik andalan tokoh penting, teknik khas aliran, teknik pamungkas. Ayunan, tangkisan, langkah, dan gerak biasa dijelaskan tanpa nama. Teknik bernama dalam satu bab berjumlah kira-kira dua sampai empat.
+- [ ] Teknik bernama dan nama aliran dicatat di `Teknik.md` dengan nama yang persis sama seperti di naskah. Teknik baru dicatat di `Teknik.md` sebagai usulan sementara.
 - [ ] Walau tanpa duel besar, bab tetap membawa denyut genre melalui latihan, senjata, perguruan, aliran, penilaian kekuatan, reputasi, atau konsekuensi kultivasi.
 - [ ] Adegan tenang tidak tenggelam menjadi basa-basi domestik; ia tetap menggerakkan latihan, tujuan, konflik, persaingan, atau hubungan guru-murid dalam dunia persilatan.
 
@@ -407,7 +407,7 @@ Baca ulang utuh tanpa mengandalkan catatan. Di mana pembaca kehilangan arah, per
 - [ ] Konflik bab digerakkan oleh dunia persilatan, bukan didominasi prosedur penyelidikan atau administrasi.
 - [ ] Martial arts hadir nyata di adegan: senjata/tangan kosong, kuda-kuda, langkah, jarak, timing, teknik, taktik, kendali tubuh/tenaga, kelemahan, dan akibat.
 - [ ] Jika ada pertarungan, tujuan, taruhan, posisi, kemampuan, keputusan taktis, sebab hasil, luka/biaya, dan status semua lawan jelas.
-- [ ] Kesenjangan kekuatan terasa dan sesuai kemampuan yang sudah ditetapkan; tidak ada jurus, ranah, atau kemampuan mendadak tanpa dasar.
+- [ ] Kesenjangan kekuatan terasa dan sesuai kemampuan yang sudah ditetapkan; tidak ada teknik, ranah, atau kemampuan mendadak tanpa dasar.
 - [ ] Latihan memiliki sasaran, tekanan, risiko, kegagalan atau perubahan terukur; bukan rutinitas atau ceramah teori.
 - [ ] Perkembangan Lin Tian sesuai usia, kondisi tubuh, pengalaman, dan keterbatasannya. Ia tidak mendadak setara pendekar dewasa.
 - [ ] Intrik/penyelidikan berfungsi sebagai pemicu atau akibat konflik persilatan; tidak mengambil alih cerita dengan tanya-jawab, surat, dan pemeriksaan pasif.
@@ -473,8 +473,9 @@ Daftar ini merangkum pemeriksaan yang dijalankan pada audit dan revisi draf Bab 
 - [ ] Tidak ada kalimat yang menggantung atau jawaban pendek yang tidak selesai; setiap kalimat berdiri sendiri dan selesai pada bacaan pertama.
 
 **F. Genre dan persilatan**
-- [ ] Setiap jurus yang dipakai punya nama, prinsip, dan batas yang tampak dalam adegan. Nama jurus baru ditandai usulan sementara di `Teknik.md` sampai disetujui.
-- [ ] Nama jurus dan nama ilmu ditulis di dalam tanda petik dengan kata “Jurus” atau “Ilmu Pedang” tetap di luar tanda petik — Jurus “Halilintar Pemutus Nadi”, Ilmu Pedang “Naga Tidur”. Kata “jurus” sebagai sebutan biasa ditulis kecil tanpa tanda petik. Di dalam kalimat langsung, nama jurus tidak diberi tanda petik tambahan.
+- [ ] Setiap teknik yang dipakai punya nama, prinsip, dan batas yang tampak dalam adegan. Nama teknik baru ditandai usulan sementara di `Teknik.md` sampai disetujui.
+- [ ] Kata “jurus” tidak dipakai di naskah maupun dialog; yang dipakai “teknik”, dengan ejaan baku KBBI, bukan “tehnik”. Kata “jurus” hanya boleh ada di dalam nama yang dikutip dari cerita silat lain atau dari riwayat keputusan lama.
+- [ ] Nama teknik dan nama ilmu ditulis di dalam tanda petik dengan kata “Teknik” atau “Ilmu Pedang” tetap di luar tanda petik — Teknik “Halilintar Pemutus Nadi”, Ilmu Pedang “Naga Tidur”. Kata “teknik” sebagai sebutan biasa ditulis kecil tanpa tanda petik. Di dalam kalimat langsung, nama teknik tidak diberi tanda petik tambahan.
 - [ ] Tiap adegan bela diri jelas posisi, tujuan, serangan, tanggapan, akibat, dan biayanya; tidak ada tokoh kuat yang roboh tanpa sebab yang diperlihatkan.
 - [ ] Bab tanpa pertarungan tetap menunjukkan denyut persilatan melalui peristiwa yang sudah ada di dalamnya, tanpa menyisipkan pertarungan baru yang tidak diminta.
 - [ ] Porsi aksi/konflik persilatan dihitung dan dicatat sebagai alat pantau sasaran 70% seluruh cerita.
