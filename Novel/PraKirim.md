@@ -461,6 +461,9 @@ Daftar ini merangkum pemeriksaan yang dijalankan pada audit dan revisi draf Bab 
 - [ ] Tidak ada dialog yang hanya mengulang tindakan atau narasi yang baru saja tertulis.
 - [ ] Setiap tokoh bersuara beda dan sesuai kedudukannya; tidak ada rentetan tanya-jawab seragam yang menjelaskan keadaan kepada pembaca.
 - [ ] Sapaan dan gelar konsisten dengan tahap hubungan dan sudah diperkenalkan.
+- [ ] Tidak ada kata kerja yang terpotong atau tidak baku dalam dialog: tulis “Jangan memaksakan diri”, bukan “Jangan paksa”; “Jangan melihat”, bukan “Jangan lihat”; “Lingkarkan ke pinggangmu”, bukan “Lingkarkan”.
+- [ ] Setiap kalimat dialog utuh maknanya: objek dan keterangan tidak dihilangkan sampai pembaca harus menebak maksudnya.
+- [ ] Setiap baris dialog dibaca tanpa konteks adegan; bila ada baris yang harus dibaca dua kali untuk dipahami, baris itu ditulis ulang.
 
 **F. Genre dan persilatan**
 - [ ] Setiap jurus yang dipakai punya nama, prinsip, dan batas yang tampak dalam adegan. Nama jurus baru ditandai usulan sementara di `Teknik.md` sampai disetujui.
@@ -476,6 +479,7 @@ Daftar ini merangkum pemeriksaan yang dijalankan pada audit dan revisi draf Bab 
 - [ ] Naskah diuji dengan pencarian kalimat kembar tiga kata atau lebih, bukan hanya dengan dibaca; kalimat pendek yang tercetak dua kali berturut-turut ikut dihapus.
 - [ ] Sebutan umum “anak itu”, “bocah itu”, “perempuan itu”, “lelaki itu” dipakai hanya untuk tokoh yang belum bernama atau belum dikenali; untuk tokoh bernama, namanya yang ditulis.
 - [ ] Jumlah kata isi cerita dihitung dengan cara Pedoman (“Panjang bab dan cara menghitung”) dan minimal 2.500.
+- [ ] Kalimat narasi pendek diuji dengan cara yang sama seperti dialog: tidak ada kalimat yang berakhir pada kata kerja tanpa objek atau keterangan sehingga maknanya menggantung.
 
 **H. Lintas bab dan berkas acuan**
 - [ ] Satu baris keadaan masuk dan keluar ditulis untuk setiap bab dari Bab 1 sampai bab ini; keluar bab n cocok dengan masuk bab n+1.

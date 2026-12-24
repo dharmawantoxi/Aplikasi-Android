@@ -62,7 +62,7 @@ Tanam sejak awal kebiasaan guru memeriksa sendiri keselamatan setiap murid dan a
 
 ## Pilihan kata untuk semua bab
 
-Utamakan bahasa Indonesia sehari-hari yang mudah dipahami saat pertama dibaca. Pilih kata yang akrab, misalnya “lonceng besar” dan “perban”. Hindari kata langka, ungkapan terjemahan yang kaku, dan perumpamaan yang membuat pembaca harus menebak maksudnya. Jika istilah dunia persilatan perlu dipakai, tunjukkan artinya lewat kejadian sederhana saat pertama muncul.
+Utamakan bahasa Indonesia sehari-hari yang mudah dipahami saat pertama dibaca. Kalimat pendek bukan berarti kalimat terpotong: tulis bentuk kata yang lengkap dan kalimat yang utuh. Pilih kata yang akrab, misalnya “lonceng besar” dan “perban”. Hindari kata langka, ungkapan terjemahan yang kaku, dan perumpamaan yang membuat pembaca harus menebak maksudnya. Jika istilah dunia persilatan perlu dipakai, tunjukkan artinya lewat kejadian sederhana saat pertama muncul.
 
 ## Pengenalan tokoh
 
@@ -424,6 +424,9 @@ Aturan ini berlaku sampai tingkat kalimat, bukan hanya tingkat adegan. Adegan ya
 7. Periksa narasi, dialog, monolog batin, deskripsi, dan terjemahan. Baca setiap kalimat seolah-olah diucapkan atau dipikirkan manusia sungguhan. Jika terdengar aneh, sulit diucapkan, atau membuat pembaca harus menafsirkan ulang maksudnya, tulis ulang.
 8. Periksa kata yang berulang, susunan kalimat yang berbelit, pengulangan informasi, dan ungkapan yang tidak sesuai dengan latar dunia persilatan.
 9. Jangan menyebut hubungan atau gelar yang belum terbentuk. Tokoh yang baru bertemu tidak otomatis disebut guru, murid, sahabat, atau keluarga.
+10. **Jangan memotong kata kerja sehingga kalimat terdengar terputus.** Tulis bentuk yang lengkap dan lazim diucapkan: “Jangan memaksakan diri”, bukan “Jangan paksa”; “Jangan melihat”, bukan “Jangan lihat”; “Lingkarkan ke pinggangmu”, bukan “Lingkarkan”. Bentuk pendek hanya dipakai bila memang bentuk baku dan wajar diucapkan tokoh dalam situasi itu.
+11. **Setiap kalimat harus utuh maknanya pada pembacaan pertama.** Jangan hilangkan objek atau keterangan sampai pembaca bertanya “…apa?”, “…ke mana?”, atau “lalu kenapa?”. Contoh: “Kalau kau jatuh, kita semua berhenti” memaksa pembaca menebak; tulis “Kalau kau jatuh, kita semua terpaksa berhenti di tengah jalan”.
+12. **Uji setiap kalimat dengan dua pertanyaan.** (a) Adakah kata yang terpotong, tidak baku, atau janggal diucapkan? (b) Dapatkah kalimat ini dipahami dengan satu arti tanpa dibaca ulang? Bila salah satu jawabannya tidak, tulis ulang kalimat itu. Uji ini berlaku untuk narasi, dialog, monolog batin, dan terjemahan.
 
 
 ## Kesinambungan pengetahuan, keakraban, dan pengenalan tempat
