@@ -1,6 +1,6 @@
 # Takhta di Atas Tulang Belulang — pedoman penulis
 
-Kerjakan satu bab per permintaan. Target 3.000 bab, masing-masing lebih dari 5.000 kata, bahasa Indonesia modern dan sinematik. Wuxia berkembang menjadi Xianxia, sekitar sepuluh ranah utama. Dunia manusia luas, berbatasan dengan wilayah terlarang yang belum dijelajahi. Kelak ada perjalanan antardimensi, dewa dan iblis.
+Kerjakan satu bab per permintaan. Target 3.000 bab, masing-masing minimal 2.500 kata isi cerita, bahasa Indonesia modern dan sinematik. Wuxia berkembang menjadi Xianxia, sekitar sepuluh ranah utama. Dunia manusia luas, berbatasan dengan wilayah terlarang yang belum dijelajahi. Kelak ada perjalanan antardimensi, dewa dan iblis.
 
 Lin Tian, tujuh tahun saat tragedi pembuka, yatim piatu, anak terakhir klan kuno yang dimusnahkan. Dingin, kejam, penuh perhitungan, tetapi berprinsip. Bangun kehidupan perguruan dan konspirasi selama 50 bab pertama sebelum pengkhianatan. Motif berlapis: kitab terlarang, darah kuno, kecemburuan, politik keluarga dan rencana pengorbanan sejak kecil. Tubuh spiritual legendaris.
 
@@ -12,7 +12,7 @@ Ia mempelajari berbagai aliran sebelum menciptakan aliran sendiri. Profesi berke
 - Lin Tian (林天) berusia **7 tahun pada malam kehancuran keluarga**. Usia 13 tahun dicapai setelah enam tahun berlalu, bukan langsung pada bab berikutnya. Kedua orang tua kandung benar-benar meninggal. Ia anak terakhir klan yang dimusnahkan; jangan menganggapnya sudah mengetahui asal-usulnya. Sangat kejam dengan prinsip pribadi, bukan penjahat tanpa batas sejak kecil.
 - Bab 1–50: perdalam kehidupan sehari-hari, hubungan dan intrik. Pengkhianatan besar sesudah fase ini; tanggal pastinya belum dipilih. Motif mencakup perebutan kitab dan darah, iri pada bakat, politik keluarga di sekte serta rencana membesarkannya untuk dikorbankan. Tiga keistimewaan berbeda (kitab, darah, tubuh), bukan sistem hadiah atau dunia kecil pribadi.
 - Belajar banyak disiplin lalu menciptakan jalan sendiri. Kelima profesi dipelajari bertahap. Sistem sederhana sekitar **10 ranah total**, bukan daftar lama 13 ranah fana atau puluhan ranah. Jumlah benua belum ditentukan. Tragedi cinta saling berkaitan; bentuk spesifik belum dipilih. Ending gelap, bukan sekadar sedih karena kehilangan cinta.
-- Satu bab per permintaan, minimal **5.001 kata**; bukan menulis semua volume sekaligus. Revisi bab yang diminta tanpa otomatis maju. Target keseluruhan lebih dari 15 juta kata.
+- Satu bab per permintaan, minimal **2.500 kata isi cerita**; bukan menulis semua volume sekaligus. Revisi bab yang diminta tanpa otomatis maju. Target keseluruhan 3.000 bab × 2.500 kata, yaitu 7,5 juta kata atau lebih. (Sampai 24 Desember 2026 batasnya 5.000 kata dan target keseluruhan lebih dari 15 juta kata.)
 
 ## Kewajiban membaca repositori sebelum setiap pekerjaan — aturan wajib
 
@@ -24,7 +24,7 @@ Untuk revisi yang tampak kecil sekalipun, ambil versi terbaru berkas yang akan d
 
 ## Pedoman editorial kerja
 
-Orang ketiga terbatas, ganti sudut pandang hanya saat berganti adegan. Gunakan bahasa Indonesia yang lugas dan alami. Bila ada beberapa tokoh, sebut nama pelaku saat kata “dia” atau akhiran “-nya” bisa merujuk pada lebih dari satu orang. Jelaskan gerakan dan akibatnya sesuai urutan kejadian. Kenalkan istilah lewat contoh yang bisa dibayangkan. Baca ulang dialog untuk memeriksa apakah kalimatnya terasa wajar saat diucapkan. Pastikan sasaran setiap ucapan jelas: jika tokoh berbicara kepada kelompok, tunjukkan siapa saja yang termasuk; jika perintah ditujukan kepada satu orang di tengah kelompok, sebut nama atau arahkan tindakan/pandangannya kepadanya. Jangan biarkan kata “kalian”, “kau”, atau perintah tanpa subjek membuat pembaca menebak siapa yang harus bertindak. Dialog alami, detail indrawi relevan, kehangatan keluarga melalui tindakan dan detail yang benar-benar hadir dalam naskah. Target biasa 5.500–7.000 kata; bab penting 7.000–10.000, klimaks boleh lebih. Contoh ritme fleksibel untuk 6.000 kata: pembukaan 600, situasi 1.000, interaksi 1.200, konflik 1.500, akibat 1.000, penutup 700. Jangan mengisi panjang dengan pengulangan.
+Orang ketiga terbatas, ganti sudut pandang hanya saat berganti adegan. Gunakan bahasa Indonesia yang lugas dan alami. Bila ada beberapa tokoh, sebut nama pelaku saat kata “dia” atau akhiran “-nya” bisa merujuk pada lebih dari satu orang. Jelaskan gerakan dan akibatnya sesuai urutan kejadian. Kenalkan istilah lewat contoh yang bisa dibayangkan. Baca ulang dialog untuk memeriksa apakah kalimatnya terasa wajar saat diucapkan. Pastikan sasaran setiap ucapan jelas: jika tokoh berbicara kepada kelompok, tunjukkan siapa saja yang termasuk; jika perintah ditujukan kepada satu orang di tengah kelompok, sebut nama atau arahkan tindakan/pandangannya kepadanya. Jangan biarkan kata “kalian”, “kau”, atau perintah tanpa subjek membuat pembaca menebak siapa yang harus bertindak. Dialog alami, detail indrawi relevan, kehangatan keluarga melalui tindakan dan detail yang benar-benar hadir dalam naskah. Target biasa 2.500–4.000 kata isi cerita; bab penting 4.000–6.000, klimaks boleh lebih. Contoh ritme fleksibel untuk 3.000 kata: pembukaan 300, situasi 500, interaksi 600, konflik 800, akibat 500, penutup 300. Jangan mengisi panjang dengan pengulangan.
 
 Pertahankan sebab akibat, biaya kemenangan, musuh cerdas, karakter sampingan berambisi sendiri dan dunia yang bergerak di luar pandangan Lin Tian. Ia bisa kalah, salah menilai dan tertipu. Hindari penyelamat mendadak, lonjakan kekuatan gratis, semua orang jatuh cinta, konflik tuan muda berulang, dialog paparan dan pergantian sifat tanpa proses. Tanam petunjuk sebelum pengungkapan.
 
@@ -121,7 +121,7 @@ Hindari sebutan umum seperti “perempuan itu”, “lelaki itu”, “anak itu�
 
 Tulis satu bab utuh per giliran. Bangun adegan berdasarkan visi cerita dan sebab-akibat yang kuat; jangan menganggap susunan atau peristiwa dari naskah yang dibatalkan sebagai acuan. Naskah yang sudah ACC menjadi sumber fakta sampai penggantinya disetujui. Setiap revisi harus memiliki pengolahan adegan tersendiri, bahasa Indonesia alami, ritme luwes, serta narasi matang.
 
-Narator bukan anggota keluarga tokoh. Di luar ucapan langsung, gunakan nama atau hubungan yang memang telah ditetapkan dalam cerita yang berlaku. Pertahankan orang ketiga terbatas dengan pergantian fokus antaradegan yang jelas. Perlihatkan kejadian langsung tanpa terus mengantarkannya dengan “tokoh melihat/mendengar”. Bangun ruang lewat pergerakan, bukan inventaris. Tuntun perhatian pembaca dari pemicu ke reaksi dan akibat dengan gerakan utuh, tempo bervariasi, serta jeda emosional. Simpan perhitungan teknis di catatan kerja. Uji sebutan narator, kejernihan ruang, urutan tindakan, pengulangan, dan kelancaran setiap sambungan pada versi final.
+Narator bukan anggota keluarga tokoh. Di luar ucapan langsung, gunakan nama atau hubungan yang memang telah ditetapkan dalam cerita yang berlaku. Pertahankan orang ketiga terbatas dengan pergantian fokus antaradegan yang jelas. Perlihatkan kejadian langsung tanpa terus mengantarkannya dengan “tokoh melihat/mendengar”. Bangun ruang lewat pergerakan, bukan inventaris. Tuntun perhatian pembaca dari pemicu ke reaksi dan akibat dengan gerakan utuh, tempo bervariasi, serta jeda emosional. Simpan perhitungan teknis di catatan kerja. Pangkas adegan dan kalimat pengisi sebelum memangkas detail penting bagi ruang, aksi, luka, dan sebab-akibat. Uji sebutan narator, kejernihan ruang, urutan tindakan, pengulangan, dan kelancaran setiap sambungan pada versi final.
 
 ## Hierarki kekuatan — berlaku untuk semua pihak
 
@@ -233,8 +233,8 @@ Bangun skala bela diri secara bertahap dan konsisten. Jangan memasukkan daftar r
 
 ## Pembagian bab terjemahan untuk platform WebNovel — aturan wajib
 
-- Naskah Indonesia yang telah ACC adalah sumber utama. Satu bab Indonesia dapat dan umumnya perlu dipecah menjadi beberapa bab publikasi bahasa Inggris; jangan memaksakan satu bab Indonesia menjadi satu bab WebNovel.
-- Setiap bab WebNovel menargetkan **2.500 kata cerita**, dengan rentang kerja **2.300–2.700 kata**. Hitung kata berdasarkan pemisahan spasi, tidak termasuk judul, heading, pemisah adegan, dan penanda kutipan.
+- Naskah Indonesia yang telah ACC adalah sumber utama. Bab yang panjangnya jauh di atas target bab Inggris umumnya perlu dipecah menjadi beberapa bab publikasi bahasa Inggris; jangan memaksakan satu bab Indonesia menjadi satu bab WebNovel dan jangan memecah bab yang sudah muat sebagai satu bab Inggris.
+- Setiap bab WebNovel menargetkan **2.500 kata cerita**, dengan rentang kerja **2.300–2.700 kata**. Hitung kata berdasarkan pemisahan spasi, tidak termasuk judul, heading, pemisah adegan, dan penanda kutipan. Untuk bab yang mulai berlaku 24 Desember 2026, batas minimal bab Indonesia sama dengan target ini; bila satu bab Indonesia tidak dapat dibagi dengan wajar, terbitkan sebagai satu bab Inggris walaupun jumlahnya sedikit di bawah 2.300, dan catat alasannya di progres.
 - Tentukan batas pecahan berdasarkan akhir adegan, perubahan tempat/waktu/sudut pandang, penyelesaian konflik kecil, atau titik balik yang alami. Jangan memutus dialog, aksi, pengungkapan, atau akibat penting hanya untuk mengejar angka.
 - Jika satu adegan utuh membuat jumlah kata sedikit di luar rentang, utamakan keutuhan adegan dan catat alasannya dalam progres. Jangan mengisi atau memangkas cerita demi angka.
 - Terjemahkan seluruh isi sumber secara berurutan. Tidak boleh ada peristiwa, informasi, reaksi, dialog penting, atau konsekuensi yang hilang, ditambah, dipindah tanpa alasan struktur yang jelas, atau diubah maknanya.
@@ -518,6 +518,13 @@ Genre utama novel ini adalah **martial arts/wuxia yang berkembang menuju xianxia
 - Sebagai sasaran editorial, pertahankan sekitar 70% isi cerita pada aksi dan konflik persilatan (pertarungan, pengejaran, penyergapan, duel, latihan berisiko, taktik, bentrokan antarperguruan); sisanya untuk intrik, penyelidikan, karakter, hubungan, dan transisi yang tetap mendorong konflik. Persentase bukan alasan menambahkan pertarungan acak.
 - Setiap bab wajib menjalani pemeriksaan genre: apakah pembaca benar-benar menyaksikan kehidupan dunia persilatan dan kemampuan bela diri bekerja? Jika bab lebih banyak berisi investigasi pasif, administrasi, atau percakapan daripada aksi/tekanan persilatan, rombak struktur sebelum diserahkan.
 - Jangan memaksakan duel besar di setiap bab. Namun, bab tanpa pertarungan tetap harus memiliki denyut persilatan yang kuat melalui ancaman, latihan, persaingan, demonstrasi teknik, penilaian kemampuan, konsekuensi kultivasi, atau keputusan yang berakar pada dunia bela diri.
+
+## Panjang bab dan cara menghitung — keputusan penulis (24 Desember 2026)
+
+- Setiap bab Indonesia baru, termasuk penulisan ulang dan revisi penuh, harus berisi **minimal 2.500 kata isi cerita**; target biasa 2.500–4.000 kata. Sebelum tanggal ini batasnya 5.000 kata; ketentuan 5.000 kata dan lebih di seluruh dokumen hanya berlaku untuk bab yang ditulis sebelum tanggal itu.
+- Satu bab tetap utuh: dibuka dengan tekanan yang sudah berjalan, memuncak pada pilihan atau bentrokan yang berisiko, lalu ditutup dengan konsekuensi atau ancaman berikutnya. Batas minimal dicapai melalui konflik, tindakan, konsekuensi, dan informasi yang benar-benar dibutuhkan, bukan pengisi. Tidak ada batas atas kaku.
+- Hitung berdasarkan pemisahan spasi pada naskah tanpa baris judul, tanpa pemisah adegan, dan tanpa baris yang diawali penanda kutipan `>`. Nama tokoh, dialog, dan kalimat narasi ikut dihitung. Sebutkan hasilnya saat menyerahkan bab.
+- Batas minimal bukan target pemangkasan: jangan memendekkan naskah yang sudah ACC hanya karena melebihi target. Batas atas 5.000–7.000 kata pada naskah yang sudah ada (Bab 1–3) tidak dibatalkan oleh keputusan ini.
 
 ## Ketegasan penggambaran kekerasan — keputusan penulis
 

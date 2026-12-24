@@ -2,13 +2,17 @@
 
 **Status: Bab 1, Bab 2, dan Bab 3 canon setelah ACC pada 24 Desember 2026.**
 
-## Kronologi
+Bagian awal dokumen ini mencatat keadaan setelah Bab 1. Keadaan terkini dan kondisi akhir yang berlaku untuk bab berikutnya ada di bagian Bab 3 pada akhir dokumen.
+
+## Bab 1 — Malam Ketika Pedang Padam (canon setelah ACC 24 Desember 2026)
+
+### Kronologi
 - Bab berlangsung sejak hujan sebelum matahari tenggelam hingga pagi setelah kediaman keluarga Lin diserang.
 - Lin Tian berusia **7 tahun** sepanjang peristiwa.
 - Kelompok bertopeng mencari seorang anak dan sebuah benda yang disembunyikan Lin Zhen.
 - Kediaman keluarga Lin terbakar dan tampak hancur saat Lin Tian melihat asap dari kejauhan.
 
-## Karakter dan keadaan canon
+### Karakter dan keadaan canon (akhir Bab 1)
 
 ### Lin Tian
 - Anak Lin Zhen dan Lin Yue; berusia tujuh tahun.
@@ -45,7 +49,7 @@
 - Lin Bo salah satu dari lima anak lain yang selamat. Pergelangan kakinya cedera tetapi tidak patah; telah dibalut Wen Shou.
 - Identitas dan rincian empat anak lainnya belum ditetapkan dalam catatan ini.
 
-## Lokasi dan perpindahan
+### Lokasi dan perpindahan
 1. Halaman/kediaman keluarga Lin.
 2. Jalur pelarian bawah tanah dan jalur batu dekat rumpun bambu.
 3. Celah persembunyian di bawah tebing dekat sungai.
@@ -53,7 +57,7 @@
 5. Jalur sungai tempat Wen Shou menghadapi dua pengejar.
 6. Pos penjagaan tua Sekte Pedang Awan Biru.
 
-## Pengetahuan dan misteri terbuka
+### Pengetahuan dan misteri terbuka
 - Penyerang menyatakan anak yang dicari harus ditemukan hidup-hidup.
 - Mereka mencari benda yang disembunyikan Lin Zhen; lokasi dan sifatnya belum diungkap.
 - Lin Tian tidak mengetahui identitas/organisasi penyerang, alasan lengkap serangan, atau benda yang dicari.
@@ -61,7 +65,7 @@
 - Jangan menganggap Wen Shou telah menemukan jawaban tentang orang tua Lin Tian ketika ia meninggalkan pos.
 - Hubungan rinci Wen Shou dengan Lin Zhen belum ditetapkan.
 
-## Kondisi akhir dan konsekuensi
+### Kondisi akhir dan konsekuensi
 - Lin Tian: selamat, kelelahan, pakaian basah/kotor, telapak tangan lecet; membawa ingatan dan bau salep ibunya.
 - Lin Bo: pergelangan kaki cedera, tidak patah, sudah dibalut.
 - Wen Shou: luka panjang pada lengan kiri; kondisi setelah pertarungan perlu dilacak.
@@ -71,6 +75,9 @@
 - Ancaman terhadap Lin Tian belum diketahui telah berakhir.
 
 ## Status bab
+
+Sejak 24 Desember 2026 bab baru minimal 2.500 kata isi cerita. Bab 1–3 tetap canon dengan panjang aslinya.
+
 | Bab | Status | Sumber |
 |---|---|---|
 | 1 — Malam Ketika Pedang Padam | ACC / canon | Novel/001.md |

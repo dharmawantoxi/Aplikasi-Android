@@ -11,6 +11,7 @@
 - Jumlah Bab 2: **5.214 kata isi cerita**, dihitung berdasarkan pemisahan spasi, tanpa judul, pemisah adegan, atau penanda kutipan.
 - Bab 3 — **Gerbang di Ujung Aliran** — mendapat **ACC penuh pada 24 Desember 2026** dan menjadi canon melalui [Novel/003.md](003.md). Sumber yang disetujui: [Draft/003.md](../Draft/003.md). Jumlah: **5.143 kata isi cerita**, dihitung berdasarkan pemisahan spasi tanpa judul, pemisah adegan, atau penanda kutipan.
 - Terjemahan Inggris Bab 1 dan Bab 2 masih tertunda. Bab 3 juga menunggu giliran; penomoran WebNovel harus tetap berurutan dari sumber canon Bab 1.
+- Panjang bab: sejak 24 Desember 2026 minimal **2.500 kata isi cerita** per bab, target biasa 2.500–4.000. Batas sebelumnya 5.000 kata; Bab 1–3 tetap berlaku tanpa perubahan.
 
 ## Ringkasan canon Bab 1
 
@@ -47,7 +48,7 @@ Fakta berikut ditetapkan oleh naskah Bab 2 yang telah mendapat ACC:
 
 - Sumber canon: Novel/001.md, Novel/002.md, dan Novel/003.md.
 - Status: terjemahan Bab 1 dan Bab 2 belum dimulai; Bab 3 menunggu giliran setelah keduanya agar nomor WebNovel berurutan.
-- Ikuti webnovel/README.md: pecah di akhir adegan alami, target 2.300–2.700 kata isi cerita per bab Inggris, dan pastikan seluruh sumber diterjemahkan tepat satu kali.
+- Ikuti webnovel/README.md: pecah di akhir adegan alami bila bab jauh lebih panjang daripada target, target 2.300–2.700 kata isi cerita per bab Inggris, dan pastikan seluruh sumber diterjemahkan tepat satu kali.
 
 
 - 24 Desember 2026 — PraKirim.md diperkuat dengan protokol operasional wajib Gerbang A–F: kunci acuan sebelum menulis, rancang fungsi adegan, uji kebutuhan setiap dialog, tulis dalam batas fakta yang ditetapkan, lakukan dua putaran audit, lalu audit ulang dan hentikan penyerahan jika masih ada temuan. Penekanan khusus: jangan membangun rentetan tanya-jawab untuk menjelaskan keadaan kepada pembaca; utamakan tindakan/narasi bila lebih alami. Ini memperjelas pelaksanaan Pedoman yang sudah ada, bukan mengubah canon atau status Bab 2.
@@ -73,3 +74,5 @@ Lin Tian, Sun Ke, Gu Yan, dan lima anak lainnya melanjutkan perjalanan melalui a
 - 24 Desember 2026 — Setelah evaluasi bahwa adegan pertarungan di aliran masih mengulang pola Bab 2, konflik utama Draft/003.md dibangun ulang sebagai penyelamatan saat luapan sungai mendadak. Struktur penyergapan, duel penjaga, lawan tewas, dan tawanan yang ditinggalkan dihapus. Konsekuensi baru: Lin Bo hampir hanyut, kantong obat dan kain pembalut hilang, luka Lin Tian terbuka lagi, dan kondisi Sun Ke memburuk. Bab 3 kemudian mendapat ACC penuh pada 24 Desember 2026 dan menjadi canon.
 - 24 Desember 2026 — Pola sapaan Lin Tian kepada Wen Shou ditetapkan menjadi “Paman Wen Shou” dalam dialog, baik saat menyapa langsung maupun saat menyebutnya kepada pihak ketiga. Pedoman dan CharacterBible diperbarui; dua dialog terkait pada Draft/003.md diperbaiki. Nama Wen Shou tetap digunakan dalam narasi dan gelar tokoh lain tetap mengikuti kedudukan serta situasi.
 - 24 Desember 2026 — Bab 3 mendapat ACC penuh. Draft/003.md disalin tanpa perubahan prosa ke Novel/003.md. Fakta mengenai luapan sungai, penyelamatan Lin Bo, kehilangan kantong obat dan kain pembalut, perawatan di Pos Patroli Timur, masuknya rombongan ke Sekte Pedang Awan Biru, serta kemunculan Zhou Kai dan Han Yu menjadi canon.
+
+- 24 Desember 2026 — Batas minimal panjang bab diturunkan dari 5.000 kata (tertulis 5.001) menjadi 2.500 kata isi cerita. Pedoman.md (pembuka, keputusan penulis, pedoman editorial, bagian “Panjang bab dan cara menghitung”, aturan WebNovel) dan PraKirim.md (syarat penyerahan, daftar audit terjemahan) diperbarui; README diselaraskan. Bab 1–3 tetap canon dan tidak dipangkas karena sudah melebihi batas baru.

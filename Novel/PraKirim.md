@@ -119,7 +119,7 @@ Baca ulang utuh tanpa mengandalkan catatan. Di mana pembaca kehilangan arah, per
 
 ## 5. Syarat penyerahan dan ACC
 
-- Sebelum mengirim, pastikan tidak ada temuan terbuka yang diketahui. Verifikasi judul, nama, istilah, tanda petik, pemisah adegan, paragraf ganda/terpotong dan **lebih dari 5.000 kata isi cerita**. Hitung berdasarkan spasi, kecualikan judul, pemisah dan penanda kutipan `>`. Panjang bukan target pemangkasan. Jangan tambahkan pengisi.
+- Sebelum mengirim, pastikan tidak ada temuan terbuka yang diketahui. Verifikasi judul, nama, istilah, tanda petik, pemisah adegan, paragraf ganda/terpotong dan **minimal 2.500 kata isi cerita** (sejak 24 Desember 2026; sebelumnya lebih dari 5.000). Hitung berdasarkan spasi pada naskah tanpa baris judul, tanpa pemisah adegan, dan tanpa baris yang diawali penanda kutipan `>`; nama tokoh dan dialog ikut dihitung. Sebutkan hasil hitungan saat menyerahkan. Panjang bukan target pemangkasan. Jangan tambahkan pengisi.
 - Periksa perubahan Git, jalankan `git diff --cached --check` setelah memilih berkas, pastikan hanya berkas yang dimaksud berubah. Simpan draf utuh di `Draft/`, bukan folder sementara. Commit dan push ke branch kerja; pastikan tautan menunjuk berkas yang benar di remote. Bila gagal, laporkan apa adanya. Jangan membuka atau menggabungkan PR tanpa permintaan.
 - Kirim hanya tautan GitHub, jumlah kata dan status singkat tanpa naskah, spoiler, rencana rahasia atau laporan audit kecuali diminta. Jangan otomatis maju ke bab berikutnya.
 - Setelah **ACC penuh** pindahkan versi yang disetujui ke `Novel/NNN.md` tanpa perubahan prosa. Pertahankan pemisah adegan, tanpa label bagian atau catatan editorial. Perbarui Progres dan Kesinambungan, termasuk konsekuensi terbuka, serta petakan dampak penggantian sumber ke progres terjemahan. Ganti rentang terjemahan lama sesuai sumber baru; periksa penomoran dan hapus pecahan usang.
@@ -176,8 +176,8 @@ Baca ulang utuh tanpa mengandalkan catatan. Di mana pembaca kehilangan arah, per
 
 
 ## 11. Audit pemecahan dan kesiapan unggah WebNovel
-- [ ] Satu bab Indonesia yang ACC telah diterjemahkan lengkap; jumlah bab Inggris ditentukan oleh panjang dan struktur sumber, bukan dipatok satu banding satu.
-- [ ] Setiap bab Inggris menargetkan 2.500 kata cerita (rentang 2.300–2.700); pengecualian hanya bila menjaga satu adegan utuh, dan alasannya dicatat.
+- [ ] Satu bab Indonesia yang ACC telah diterjemahkan lengkap; jumlah bab Inggris ditentukan oleh panjang dan struktur sumber. Bab yang jauh lebih panjang daripada target dipecah pada batas adegan; bab yang sudah muat sebagai satu bab Inggris diterbitkan utuh.
+- [ ] Setiap bab Inggris menargetkan 2.500 kata cerita (rentang 2.300–2.700); pengecualian hanya bila menjaga satu adegan utuh atau bila satu bab Indonesia tidak dapat dibagi dengan wajar, dan alasannya dicatat.
 - [ ] Batas tiap bab berada pada titik alami: akhir adegan, perubahan situasi, penyelesaian konflik kecil, atau titik balik. Tidak ada dialog, aksi, atau pengungkapan yang terpotong.
 - [ ] Semua isi sumber tercakup tepat satu kali secara berurutan. Tidak ada bagian terlewat, tumpang tindih, pengulangan, tambahan plot, atau perubahan makna.
 - [ ] Nomor bab Inggris berlanjut tanpa bentrok; judul sesuai isi pecahan dan tidak membocorkan kejadian berikutnya.
@@ -250,7 +250,7 @@ Baca ulang utuh tanpa mengandalkan catatan. Di mana pembaca kehilangan arah, per
 - [ ] Pastikan detail lokasi dan benda benar-benar dipakai untuk memahami gerak, arah, strategi, ancaman, penemuan, atau kesinambungan; jangan membuat daftar tata letak yang tidak digunakan.
 - [ ] Hapus pengulangan informasi yang sudah jelas dari tindakan atau dialog. Jangan menggantinya dengan kalimat penjelas yang mengulang makna sama.
 - [ ] Jika kalimat pengisi dihapus, pastikan tidak ada gerakan, perubahan posisi, waktu, sebab-akibat, atau emosi yang menjadi terputus.
-- [ ] Jangan menambah pengamatan, ingatan, rutinitas, atau gerakan hanya untuk mengejar jumlah kata.
+- [ ] Jangan menambah pengamatan, ingatan, rutinitas, atau gerakan hanya untuk mengejar jumlah kata; jangan pula memangkas adegan penting hanya agar bab singkat.
 - [ ] Setelah audit kalimat, baca ulang paragraf dan adegan secara utuh untuk memastikan prosa tetap alami, lancar, konkret, dan tidak terasa seperti laporan.
 
 ## Audit pilihan kata dan kealamian bahasa

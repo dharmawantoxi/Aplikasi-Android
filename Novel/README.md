@@ -16,7 +16,7 @@ Penulisan ulang telah dimulai. **3 dari 3.000 bab telah mendapat ACC penuh pada 
 | 2 | Jejak yang Belum Padam | ACC penuh, 24 Desember 2026 | [Novel/002.md](002.md) | [Draft/002.md](../Draft/002.md) | 5.214 |
 | 3 | Gerbang di Ujung Aliran | ACC penuh, 24 Desember 2026 | [Novel/003.md](003.md) | [Draft/003.md](../Draft/003.md) | 5.143 |
 
-Jumlah kata dihitung berdasarkan pemisahan spasi, tanpa judul, pemisah adegan, atau penanda kutipan. Ringkasan dan catatan kesinambungan tiap bab ada di [Progres.md](Progres.md) dan [Kesinambungan.md](Kesinambungan.md).
+Jumlah kata dihitung berdasarkan pemisahan spasi, tanpa judul, pemisah adegan, atau penanda kutipan. Sejak 24 Desember 2026 setiap bab baru minimal **2.500 kata isi cerita** (target biasa 2.500–4.000); Bab 1–3 ditulis ketika batasnya 5.000 kata dan tetap berlaku apa adanya. Ringkasan dan catatan kesinambungan tiap bab ada di [Progres.md](Progres.md) dan [Kesinambungan.md](Kesinambungan.md).
 
 **Draf aktif:** belum ada. Bab 4 belum ditulis dan baru dimulai atas permintaan penulis.
 
@@ -49,14 +49,14 @@ Jumlah kata dihitung berdasarkan pemisahan spasi, tanpa judul, pemisah adegan, a
 
 ## Instruksi melanjutkan proyek
 
-Untuk setiap pekerjaan, baca seluruh Pedoman terlebih dahulu, lalu PraKirim dan dokumen acuan terkait. Lanjutkan dari naskah canon dan draf aktif yang belum dibatalkan. Jangan menentukan versi aktif dari nomor berkas tertinggi. Jangan membaca atau menggunakan draf lama yang telah dibatalkan. Tulis satu bab penuh per giliran, simpan draf di `Draft/`, lakukan audit menyeluruh, lalu serahkan tautan, jumlah kata, dan status. Jangan memindahkan draf ke `Novel/` sebelum ACC. Setelah ACC, pindahkan naskah yang disetujui tanpa mengubah prosa dan perbarui catatan serta terjemahan sesuai Pedoman.
+Untuk setiap pekerjaan, baca seluruh Pedoman terlebih dahulu, lalu PraKirim dan dokumen acuan terkait. Lanjutkan dari naskah canon dan draf aktif yang belum dibatalkan. Jangan menentukan versi aktif dari nomor berkas tertinggi. Jangan membaca atau menggunakan draf lama yang telah dibatalkan. Tulis satu bab penuh per giliran (minimal 2.500 kata isi cerita), simpan draf di `Draft/`, lakukan audit menyeluruh, lalu serahkan tautan, jumlah kata, dan status. Jangan memindahkan draf ke `Novel/` sebelum ACC. Setelah ACC, pindahkan naskah yang disetujui tanpa mengubah prosa dan perbarui catatan serta terjemahan sesuai Pedoman.
 
 ## Setelah bab mendapat ACC
 
 1. Salin naskah yang disetujui ke `Novel/NNN.md` tanpa mengubah prosa; pertahankan pemisah adegan, tanpa label bagian atau catatan editorial. Salinan sumbernya tetap di `Draft/NNN.md`.
 2. Perbarui `Progres.md`, `Kesinambungan.md`, dan `CharacterBible.md` sesuai fakta baru. Perbarui tabel status di README ini.
 3. Jika nama, gelar, atau aturan berubah, perbarui `Pedoman.md` dan `webnovel/Glossary.md`.
-4. Dalam giliran yang sama, terjemahkan bab ACC ke `webnovel/` sesuai [panduan terjemahan](../webnovel/README.md): pecah pada akhir adegan alami, target 2.300–2.700 kata isi cerita per bab Inggris, dan terjemahkan seluruh sumber tepat satu kali. Perbarui `webnovel/Progress.md` dan `webnovel/Glossary.md`.
+4. Dalam giliran yang sama, terjemahkan bab ACC ke `webnovel/` sesuai [panduan terjemahan](../webnovel/README.md): pecah pada akhir adegan alami bila bab jauh lebih panjang daripada target, target 2.300–2.700 kata isi cerita per bab Inggris, dan terjemahkan seluruh sumber tepat satu kali. Perbarui `webnovel/Progress.md` dan `webnovel/Glossary.md`.
 5. Naskah resmi, progres ACC, dan edisi Inggris tidak diubah karena revisi draf. Jangan membocorkan isi kepada pembaca.
 
 ## Urutan acuan
