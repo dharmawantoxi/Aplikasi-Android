@@ -490,6 +490,21 @@ Daftar ini merangkum pemeriksaan yang dijalankan pada audit dan revisi draf Bab 
 - [ ] Kosakata seluruh bab memakai kata yang biasa dipakai dalam kehidupan sehari-hari, di narasi maupun di dialog. Baca kata demi kata; bila ada kata yang terasa asing di telinga pembaca sehari-hari, ganti.
 - [ ] Preposisi “pada” sudah diperiksa dan diganti “di” atau “ke” di tempat yang lebih wajar diucapkan.
 
+**I. Kaidah bahasa Indonesia — ejaan, diksi, dan kalimat efektif**
+- [ ] Ejaan sesuai EYD Edisi V (Keputusan Kepala Badan Bahasa Nomor 0424/I/BS.00.01/2022): kata depan “di”, “ke”, “dari” terpisah dari kata yang mengikutinya, kecuali “kepada” dan “daripada”; imbuhan “di-” dan “ke-” serangkai.
+- [ ] Partikel “pun” ditulis terpisah (“apa pun”, “siapa pun”, “di mana pun”), sedangkan kata hubung tetap ditulis serangkai (“meskipun”, “walaupun”, “adapun”, “maupun”). Partikel “per” ditulis terpisah (“satu per satu”); “-lah”, “-kah”, “-tah” serangkai.
+- [ ] Kata ulang memakai tanda hubung, dan tidak didahului “para”, “beberapa”, “semua”, atau “seluruh”.
+- [ ] Tanda baca kalimat langsung benar: koma atau titik di dalam tanda petik, kata pengiring berhuruf kecil (“Jangan keluar,” kata A-Lan.), dan tidak ada tanda petik lurus ASCII.
+- [ ] Huruf kapital benar pada nama orang, tempat, lembaga, gelar, dan kata sapaan yang dipakai sebagai nama diri; “kau”, “aku”, “kamu” tetap kecil di tengah kalimat.
+- [ ] Semua kata baku menurut KBBI, di narasi maupun di dialog; tidak ada bentuk tidak baku seperti “nampak”, “silahkan”, “ijin”, “nasehat”, “praktek”, “resiko”, “merubah”, “jaman”, “sekedar”, “komplek”, “nomer”, “respon”, “obyek”, dan tidak ada kata gaul seperti “kalo”, “gak”, “aja”, “udah”, “banget”, “cuma”, “kayak”, “bikin”.
+- [ ] Tidak ada konjungsi “tetapi”, “dan”, “serta”, “sedangkan”, atau “melainkan” di awal kalimat, termasuk di awal kalimat langsung. Gabungkan dengan tanda koma, atau pakai “Namun,” bila kalimatnya harus berdiri sendiri.
+- [ ] “Daripada” hanya dipakai untuk perbandingan; untuk kepemilikan atau asal dipakai “dari”.
+- [ ] Tidak ada pleonasme atau kata mubazir (“adalah merupakan”, “agar supaya”, “demi untuk”, “mundur ke belakang”, “naik ke atas”, “kembali lagi”, “sejak dari”, “sangat … sekali”).
+- [ ] Setiap kalimat punya subjek dan predikat yang jelas; subjek tidak didahului kata depan “bagi”, “untuk”, “dalam”, atau “di” sampai kalimatnya kehilangan subjek; unsur yang sederajat sejajar bentuknya.
+- [ ] Tidak ada interferensi susunan bahasa Inggris: “di mana” hanya untuk tempat dan pertanyaan, bukan penghubung waktu atau hal abstrak; sesudah “ada” yang diikuti kata kerja ada “yang”.
+- [ ] Kalimat perintah tanpa subjek dan jawaban pendek berupa satu kalimat alasan (“Karena malam ini aku harus berada di aula leluhur.”) diperiksa dan dibiarkan bila memang benar.
+- [ ] Naskah dibaca ulang kalimat demi kalimat khusus untuk kaidah bahasa Indonesia, bukan hanya dialiri isinya. Setiap kalimat yang gagal salah satu butir di atas ditulis ulang, lalu diperiksa kembali.
+
 **H. Lintas bab dan berkas acuan**
 - [ ] Satu baris keadaan masuk dan keluar ditulis untuk setiap bab dari Bab 1 sampai bab ini; keluar bab n cocok dengan masuk bab n+1.
 - [ ] `Kesinambungan.md`, `CharacterBible.md`, `Progres.md`, dan `Teknik.md` dibaca ulang setelah revisi; catatan yang bertentangan dengan naskah ditandai untuk editor, bukan diubah diam-diam.

@@ -564,6 +564,40 @@ Genre utama novel ini adalah **martial arts/wuxia yang berkembang menuju xianxia
 - Hitung berdasarkan pemisahan spasi pada naskah tanpa baris judul, tanpa pemisah adegan, dan tanpa baris yang diawali penanda kutipan `>`. Nama tokoh, dialog, dan kalimat narasi ikut dihitung. Sebutkan hasilnya saat menyerahkan bab.
 - Batas minimal bukan target pemangkasan: jangan memendekkan naskah yang sudah ACC hanya karena melebihi target. Batas atas 5.000–7.000 kata pada naskah yang sudah ada (Bab 1–3) tidak dibatalkan oleh keputusan ini.
 
+## Kaidah bahasa Indonesia untuk seluruh novel — aturan wajib
+
+Seluruh novel, dari Bab 1 sampai bab terakhir, ditulis menurut kaidah bahasa Indonesia yang benar. Yang menjadi pegangan adalah **Ejaan Bahasa Indonesia yang Disempurnakan Edisi V** (Keputusan Kepala Badan Pengembangan dan Pembinaan Bahasa Kementerian Pendidikan, Kebudayaan, Riset, dan Teknologi Nomor 0424/I/BS.00.01/2022, ditetapkan 16 Agustus 2022, mencabut Pedoman Umum Ejaan Bahasa Indonesia) untuk ejaan, **Kamus Besar Bahasa Indonesia** untuk kebakuan kata, serta kaidah **kalimat baku dan kalimat efektif** untuk susunan kalimat. Aturan ini berlaku untuk narasi, dialog, monolog batin, judul bab, dan catatan cerita, dan berlaku juga untuk seluruh bab yang akan datang.
+
+**Ejaan.**
+
+- Kata depan *di*, *ke*, dan *dari* ditulis terpisah dari kata yang mengikutinya: “di rumah”, “di dalam”, “di atas”, “di luar”, “di antara”, “di mana”, “ke halaman”, “ke samping”, “dari rumah”. Yang serangkai hanya gabungan yang sudah dianggap satu kata, seperti *kepada* dan *daripada*. Sebaliknya, imbuhan *di-* dan *ke-* ditulis serangkai dengan kata yang mengikutinya: “dibawa”, “dibuka”, “diketahui”, “kehendak”.
+- Partikel *pun* yang berarti “juga” atau “saja” ditulis terpisah: “apa pun”, “siapa pun”, “kapan pun”, “di mana pun”. Yang serangkai hanya kata hubung tetap: *adapun, andaipun, ataupun, bagaimanapun, biarpun, jikapun, kalaupun, kendatipun, lagipun, maupun, meskipun, sekalipun, sementangpun, sungguhpun, walaupun*. Jadi “meskipun” dan “walaupun” serangkai, sedangkan “apa pun” terpisah.
+- Partikel *per* yang berarti “tiap”, “demi”, “mulai”, atau “melalui” ditulis terpisah: “satu per satu”.
+- Partikel *-lah*, *-kah*, dan *-tah* ditulis serangkai: “masuklah”, “apakah”.
+- Gabungan kata yang mendapat awalan dan akhiran sekaligus ditulis serangkai, sedangkan yang hanya mendapat salah satunya tetap terpisah: “kerja sama” tetapi “bekerja sama”; “tanggung jawab” tetapi “pertanggungjawaban”.
+- Kata ulang ditulis dengan tanda hubung: “anak-anak”, “satu per satu” bukan “satu satu”. Jangan memakai “para”, “beberapa”, “semua”, atau “seluruh” bersama kata ulang, karena bentuknya sudah jamak.
+- Huruf kapital dipakai pada awal kalimat, nama orang, nama tempat, nama lembaga, gelar yang diikuti nama, dan kata sapaan yang dipakai sebagai nama diri seperti “Ibu”, “Ayah”, dan “Paman Wen Shou”. Kata “kau”, “aku”, dan “kamu” tetap huruf kecil di tengah kalimat.
+- Tanda baca dalam kalimat langsung: tanda koma dan tanda titik ditulis di dalam tanda petik, dan kata pengiringnya ditulis dengan huruf kecil — “Jangan keluar,” kata A-Lan. Bila kalimat langsung berakhir dengan tanda tanya atau tanda seru, tanda itu tetap di dalam tanda petik. Kalimat langsung yang terbagi dua ditulis “Kau harus tahu tempat ini,” katanya, “supaya bisa membawa yang lain turun.” Tanda petik lurus tidak dipakai.
+- Tanda koma dipakai sebelum kata hubung “tetapi”, “melainkan”, “sedangkan”, dan “namun” yang menghubungkan dua klausa, dan dipakai di antara unsur perincian.
+
+**Kata baku.**
+
+- Pakai kata baku menurut KBBI, bukan bentuk tidak baku: *tampak* bukan “nampak”, *silakan* bukan “silahkan”, *izin* bukan “ijin”, *nasihat* bukan “nasehat”, *risiko* bukan “resiko”, *praktik* bukan “praktek”, *mengubah* bukan “merubah”, *roboh* bukan “rubuh”, *zaman* bukan “jaman”, *sekadar* bukan “sekedar”, *kompleks* bukan “komplek”, *nomor* bukan “nomer”, *respons* bukan “respon”, *objek* bukan “obyek”.
+- Dialog tetap memakai bahasa Indonesia yang benar. Kata seperti “kalo”, “gak”, “aja”, “udah”, “banget”, “cuma”, “doang”, “kayak”, “bikin”, dan “ngomong” tidak dipakai, karena yang diminta adalah bahasa Indonesia yang benar dan tetap terasa sehari-hari.
+
+**Susunan kalimat.**
+
+- Kalimat baku memenuhi lima syarat: subjek dan predikatnya jelas, hemat kata, masuk akal, sejajar bentuknya, dan tidak bermakna ganda.
+- **Konjungsi “tetapi”, “dan”, “serta”, “sedangkan”, dan “melainkan” tidak boleh diletakkan di awal kalimat.** Ketiganya menghubungkan klausa di dalam satu kalimat, bukan menghubungkan dua kalimat. Gabungkan dengan tanda koma — “Ia tidak suka diperlakukan seolah tidak mengerti, tetapi ia juga tahu ibunya jarang memakai suara seperti itu.” Bila kalimatnya harus berdiri sendiri, pakai “Namun,” karena “namun” memang kata hubung antarkalimat. “Walaupun begitu,” “Meskipun begitu,” “Selain itu,” dan “Karena itu” boleh memulai kalimat.
+- **Kata “daripada” hanya untuk perbandingan**: “lebih tua daripada rumah-rumah lain”. Untuk kepemilikan atau asal, pakai “dari”: “hasil rapat”, bukan “hasil daripada rapat”. Bentuk perbandingan “lebih … dari” dan “lebih … daripada” keduanya benar.
+- Jangan memakai kata mubazir atau pleonasme: “adalah merupakan”, “agar supaya”, “demi untuk”, “karena sebab”, “mundur ke belakang”, “naik ke atas”, “turun ke bawah”, “kembali lagi”, “sejak dari”, “dalam rangka untuk”, “sangat … sekali”, “para anak-anak”.
+- Subjek tidak boleh didahului kata depan seperti “bagi”, “untuk”, “dalam”, atau “di” sampai kalimatnya kehilangan subjek.
+- Unsur yang sederajat ditulis sejajar bentuknya. Bila unsur pertama berupa kata kerja berimbuhan *me-*, unsur berikutnya juga kata kerja berimbuhan *me-*.
+- Jangan meniru susunan kalimat bahasa Inggris. “Di mana” hanya untuk tempat dan pertanyaan, bukan penghubung untuk waktu atau hal abstrak; tulis “malam ketika hujan turun”, bukan “malam di mana hujan turun”. Sesudah “ada” yang diikuti kata kerja, beri “yang”: “tidak ada suara yang keluar dari mulutnya”, bukan “tidak ada suara keluar dari mulutnya”.
+- Kalimat perintah dalam dialog memang boleh berdiri tanpa subjek, dan jawaban pendek atas pertanyaan memang boleh berupa satu kalimat alasan seperti “Karena malam ini aku harus berada di aula leluhur.” Keduanya benar dan tidak perlu diubah.
+- Periksa setiap kalimat dengan pertanyaan: apakah subjek dan predikatnya jelas, apakah ada kata yang mubazir, apakah bentuknya sejajar, dan apakah kalimatnya bisa ditafsirkan dengan dua cara. Bila ada satu saja yang gagal, kalimat itu ditulis ulang.
+
+
 ## Ketegasan penggambaran kekerasan — keputusan penulis
 
 Adegan kekerasan harus digambarkan secara langsung, konkret, dan sesuai akibat fisiknya. Jangan memperhalus, menyamarkan, atau mengecilkan kekerasan melalui eufemisme dan ungkapan lunak. Jika tebasan memutus leher, tuliskan leher terputus; jika senjata menembus tubuh, sebutkan bagian yang tertembus dan akibatnya; jika kepala terpenggal, tuliskan kepala terpenggal; jika tokoh tewas, nyatakan kematiannya dengan jelas. Jangan mengganti akibat yang nyata dengan frasa kabur seperti “berhenti melawan”, “tubuhnya terkulai”, atau “serangan itu mengakhiri segalanya” ketika pembaca perlu mengetahui luka atau kematian yang sebenarnya terjadi.
