@@ -14,7 +14,7 @@
 
 ## Ringkasan canon Bab 1
 
-Keluarga Lin diserang kelompok bertopeng yang mencari seorang anak dan sebuah benda yang disembunyikan Lin Zhen. Lin Yue melarikan diri bersama anak-anak dan berusaha melindungi mereka. Lin Zhen bertahan di kediaman keluarga dan dibunuh setelah menolak mengungkap tempat benda itu disembunyikan. A-Lan membantu Lin Yue menghadapi pengejar, lalu tewas akibat luka tusuk. Lin Yue juga tewas setelah terluka parah dalam pertarungan. Lin Tian dan lima anak lainnya bersembunyi dan kemudian ditemukan Wen Shou dari Sekte Pedang Awan Biru. Wen Shou mengalahkan dua pengejar, membawa anak-anak ke pos penjagaan, dan berjanji mencari kabar orang tua Lin Tian.
+Keluarga Lin diserang kelompok bertopeng yang mencari seorang anak dan sebuah benda yang disembunyikan Lin Zhen. Lin Yue melarikan diri bersama anak-anak dan berusaha melindungi mereka. Lin Zhen bertahan di kediaman keluarga dan dibunuh setelah menolak mengungkap tempat benda itu disembunyikan. A-Lan membantu Lin Yue menghadapi pengejar, lalu tewas akibat luka tusuk. Lin Yue juga tewas setelah terluka parah dalam pertarungan. Lin Tian dan lima anak lainnya bersembunyi dan kemudian ditemukan Wen Shou dari Sekte Pedang Awan Biru. Wen Shou mengalahkan dua pengejar, membawa anak-anak ke pos penjagaan tua milik Sekte Pedang Awan Biru, dan berjanji mencari kabar orang tua Lin Tian.
 
 ## Ringkasan draf Bab 2 — belum canon
 
@@ -30,7 +30,7 @@ Catatan berikut hanya berlaku jika Bab 2 mendapat ACC:
 - Gu Yan mengalami luka pada lengan kiri dan paha kanan; geraknya terbatas.
 - Di pos penjagaan: satu penyerang tewas, satu penyerang pingsan, dua penyerang melarikan diri.
 - Di jalur lereng: satu penyerang mengalami luka berat pada lengan bawah dan kerusakan lutut, lalu ditinggalkan dalam keadaan terikat; pemanah mundur ke semak, kondisi lukanya belum diketahui.
-- Di pondok penyimpanan: penyerang menyamar dengan lambang sekte palsu; status akhir semua penyerang belum dipastikan karena kelompok melarikan diri ketika bangunan terbakar.
+- Di pondok penyimpanan: penyerang menyamar dengan lambang Sekte Pedang Awan Biru palsu; status akhir semua penyerang belum dipastikan karena kelompok melarikan diri ketika bangunan terbakar.
 - Sun Ke dan Gu Yan masih bersama Lin Tian serta lima anak lainnya saat akhir draf.
 - Wen Shou belum kembali dan belum diketahui apakah ia menerima kabar tentang serangan terhadap pos.
 
