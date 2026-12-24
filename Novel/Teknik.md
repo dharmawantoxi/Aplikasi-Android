@@ -4,6 +4,8 @@
 
 **Aturan penamaan (ditetapkan editor 24 Desember 2026, lihat Pedoman “Porsi aksi, kekerasan, dan identitas jurus”).** Nama jurus mengikuti pola nama jurus cerita silat yang dikenal pembaca Indonesia: angka atau benda dahsyat (naga, langit, bumi, rembulan, halilintar, nyawa) digabung dengan kata kerja yang keras (menaklukkan, merenggut, mencabut, memutus, membelah), panjang tiga sampai lima kata. Nama yang terdengar seperti lelucon atau seperti buatan anak-anak sedang bermain ditolak. Hanya jurus yang pantas menyandang nama yang diberi nama; ayunan, tangkisan, dan langkah biasa dijelaskan tanpa nama. Dalam Bab 1–3 terdapat empat jurus bernama dan satu nama ilmu.
 
+**Cara menulis namanya di naskah.** Kata “Jurus” atau “Ilmu Pedang” tetap ditulis, lalu namanya diapit tanda petik: Jurus “Halilintar Pemutus Nadi” menyapu batang tombak ke samping. Uraian cara kerja dan batasnya tetap ditulis di dalam adegan seperti biasa. Bila kata “jurus” dipakai sebagai sebutan biasa, tulis kecil tanpa tanda petik.
+
 **Cara memakai.** Sebelum menulis adegan bela diri, baca daftar ini. Setelah menulis atau merevisi bab yang memakai jurus, perbarui kolom bab, pemilik, dan status. Jurus baru ditambahkan di sini sebagai usulan sementara saat pertama dipakai dalam draf; statusnya naik menjadi **canon** hanya setelah editor memberi ACC. ACC Bab 1–3 pada 24 Desember 2026 menaikkan seluruh isi daftar di bawah menjadi canon.
 
 ## Aliran dan ilmu bernama
@@ -11,16 +13,16 @@
 | Nama | Pemilik | Tampak di | Keterangan | Status |
 |---|---|---|---|---|
 | Sekte Pedang Awan Biru | perguruan Lin Tian kelak | Bab 1–3 | Pedang biru di atas awan putih sebagai lambang; murid dan penjaganya berjubah biru tua. | Canon |
-| Ilmu Pedang Naga Tidur | keluarga Lin | Bab 1 | Ilmu keluarga yang hanya diwariskan kepada kepala keluarga Lin dan tidak pernah dipakai untuk menyakiti orang. Pembukaannya Jurus Naga Menyembah. | **Canon (ACC 24 Desember 2026)** |
+| Ilmu Pedang “Naga Tidur” | keluarga Lin | Bab 1 | Ilmu keluarga yang hanya diwariskan kepada kepala keluarga Lin dan tidak pernah dipakai untuk menyakiti orang. Pembukaannya Jurus “Naga Menyembah”. | **Canon (ACC 24 Desember 2026)** |
 
 ## Jurus bernama
 
 | Nama | Pemilik | Tampak di | Cara kerja dan batas (seperti tertulis di draf) | Status |
 |---|---|---|---|---|
-| Jurus Naga Menyembah | kepala keluarga Lin (Lin Zhen) | Bab 1 | Pembukaan ilmu keluarga Lin. Pedang tidak didorong ke depan, melainkan ditarik lebih dulu agar lawan kehilangan jarak, baru dilepas dalam satu garis lurus. Lin Zhen baru menguasai bagian pembukaannya; tarikannya masih lebih lambat daripada ayahnya. Dahulu dipakai keluarga Lin untuk menyambut tamu. | **Canon (ACC 24 Desember 2026)** |
-| Jurus Pisau Pencabut Nyawa | Lin Yue | Bab 1 | Pisau pendek tidak diayunkan, melainkan diselipkan melewati ketiak lawan sebelum lengan lawan sempat turun, lalu masuk sampai pangkal ke bawah tulang rusuk. Dilarang Lin Yue dicoba putranya karena tangan anak itu belum cukup kuat memegang pisau pendek. | **Canon (ACC 24 Desember 2026)** |
-| Jurus Halilintar Pemutus Nadi | Wen Shou | Bab 1 | Pedang masuk ke sisi dalam senjata lawan yang sudah terulur terlalu jauh, lalu menyapu batang senjata itu ke samping dalam satu garis menyamping. Hanya berhasil kalau lawan sudah mengulurkan senjatanya terlalu jauh; tidak sempat dibuka pada jarak rapat. | **Canon (ACC 24 Desember 2026).** Nama lama “Jurus Garis Biru Memutus Arus” sudah diganti dengan “Jurus Halilintar Pemutus Nadi” di naskah resmi `Novel/001.md:825` pada ACC ini. |
-| Jurus Pedang Dua Bayangan | laki-laki berjubah biru di pondok kebun batu | Bab 2 | Tebasan lurus yang di tengah jalan dibelokkan ke sasaran lain begitu lawan terlanjur menangkis arah pertama. | **Canon (ACC 24 Desember 2026)** |
+| Jurus “Naga Menyembah” | kepala keluarga Lin (Lin Zhen) | Bab 1 | Pembukaan ilmu keluarga Lin. Pedang tidak didorong ke depan, melainkan ditarik lebih dulu agar lawan kehilangan jarak, baru dilepas dalam satu garis lurus. Lin Zhen baru menguasai bagian pembukaannya; tarikannya masih lebih lambat daripada ayahnya. Dahulu dipakai keluarga Lin untuk menyambut tamu. | **Canon (ACC 24 Desember 2026)** |
+| Jurus “Pisau Pencabut Nyawa” | Lin Yue | Bab 1 | Pisau pendek tidak diayunkan, melainkan diselipkan melewati ketiak lawan sebelum lengan lawan sempat turun, lalu masuk sampai pangkal ke bawah tulang rusuk. Dilarang Lin Yue dicoba putranya karena tangan anak itu belum cukup kuat memegang pisau pendek. | **Canon (ACC 24 Desember 2026)** |
+| Jurus “Halilintar Pemutus Nadi” | Wen Shou | Bab 1 | Pedang masuk ke sisi dalam senjata lawan yang sudah terulur terlalu jauh, lalu menyapu batang senjata itu ke samping dalam satu garis menyamping. Hanya berhasil kalau lawan sudah mengulurkan senjatanya terlalu jauh; tidak sempat dibuka pada jarak rapat. | **Canon (ACC 24 Desember 2026).** Nama lama “Jurus Garis Biru Memutus Arus” sudah diganti dengan “Jurus Halilintar Pemutus Nadi” di naskah resmi `Novel/001.md:825` pada ACC ini. |
+| Jurus “Pedang Dua Bayangan” | laki-laki berjubah biru di pondok kebun batu | Bab 2 | Tebasan lurus yang di tengah jalan dibelokkan ke sasaran lain begitu lawan terlanjur menangkis arah pertama. | **Canon (ACC 24 Desember 2026)** |
 
 ## Gerakan yang sengaja tidak dinamai
 

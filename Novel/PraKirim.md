@@ -474,6 +474,7 @@ Daftar ini merangkum pemeriksaan yang dijalankan pada audit dan revisi draf Bab 
 
 **F. Genre dan persilatan**
 - [ ] Setiap jurus yang dipakai punya nama, prinsip, dan batas yang tampak dalam adegan. Nama jurus baru ditandai usulan sementara di `Teknik.md` sampai disetujui.
+- [ ] Nama jurus dan nama ilmu ditulis di dalam tanda petik dengan kata “Jurus” atau “Ilmu Pedang” tetap di luar tanda petik — Jurus “Halilintar Pemutus Nadi”, Ilmu Pedang “Naga Tidur”. Kata “jurus” sebagai sebutan biasa ditulis kecil tanpa tanda petik. Di dalam kalimat langsung, nama jurus tidak diberi tanda petik tambahan.
 - [ ] Tiap adegan bela diri jelas posisi, tujuan, serangan, tanggapan, akibat, dan biayanya; tidak ada tokoh kuat yang roboh tanpa sebab yang diperlihatkan.
 - [ ] Bab tanpa pertarungan tetap menunjukkan denyut persilatan melalui peristiwa yang sudah ada di dalamnya, tanpa menyisipkan pertarungan baru yang tidak diminta.
 - [ ] Porsi aksi/konflik persilatan dihitung dan dicatat sebagai alat pantau sasaran 70% seluruh cerita.

@@ -102,6 +102,26 @@ Editor memberi ACC untuk Bab 1, Bab 2, dan Bab 3 pada 24 Desember 2026, dengan s
 
 **Yang belum dikerjakan dan menunggu perintah editor.** (a) Terjemahan Inggris Bab 1–3. (b) Penulisan Bab 4. Keduanya menunggu perintah editor; jangan dimulai sendiri.
 
+## Penulisan nama jurus diberi tanda petik — 24 Desember 2026
+
+Editor menambahkan satu ketentuan penulisan setelah ACC: saat jurus digunakan, namanya ditulis di dalam tanda petik dengan kata “Jurus” tetap ditulis, contohnya Jurus “Halilintar Pemutus Nadi”. Editor juga menetapkan bahwa uraian cara kerja dan batas jurus tetap ditulis di dalam adegan, jadi uraian itu tidak dihapus atau diringkas.
+
+**Yang dikerjakan.** Lima tempat di naskah resmi diperbaiki dan salinan sumbernya di `Draft/` disamakan, sehingga kedua berkas tetap identik:
+
+| Tempat | Bunyi sekarang |
+| --- | --- |
+| `Novel/001.md:341` | Itulah pembukaan Jurus “Naga Menyembah” dari Ilmu Pedang “Naga Tidur”, ilmu yang hanya diwariskan kepada kepala keluarga Lin… |
+| `Novel/001.md:551` | Di rumah keluarga Lin, gerakan itu disebut Jurus “Pisau Pencabut Nyawa”. |
+| `Novel/001.md:825` | Jurus “Halilintar Pemutus Nadi” menyapu batang tombak ke samping. |
+| `Novel/002.md:377` | Lawan memutar pergelangan dan melepaskan Jurus “Pedang Dua Bayangan”: tebasan lurus yang di tengah jalan dibelokkan… |
+| `Novel/001.md:343` | Dibiarkan: “Naga Menyembah,” katanya datar. Nama itu sudah berada di dalam tanda petik ujaran, jadi tidak diberi tanda petik tambahan. |
+
+**Yang ikut ditetapkan.** Nama ilmu memakai bentuk yang sama, Ilmu Pedang “Naga Tidur”, agar satu naskah tidak memakai dua cara. Kata “jurus” sebagai sebutan biasa — “jurus itu”, “jurus yang dulu dipakai keluarga Lin”, “jurus ini tidak sempat dibuka” — tetap ditulis kecil tanpa tanda petik, dan begitu pula “Jurus itulah yang ia larang dicoba putranya”.
+
+**Aturan ini masuk `Pedoman.md`** (“Porsi aksi, kekerasan, dan identitas jurus”), **masuk `PraKirim.md`** sebagai satu butir periksa baru pada blok F, dan **masuk `Teknik.md`** sebagai cara menulis nama jurus di naskah. Berkas acuan lain disamakan: `CharacterBible.md` dan `Kesinambungan.md`.
+
+**Keadaan naskah tidak berubah selain tanda petik itu.** Jumlah kata isi cerita tetap Bab 1 7.931, Bab 2 5.990, Bab 3 5.906, seluruhnya 19.827. Tanda petik tetap berimbang 225/225, 66/66, dan 113/113. Terjemahan Inggris tetap ditunda atas perintah editor.
+
 ## Revisi draf Bab 1–3 — riwayat sebelum ACC (24 Desember 2026)
 
 Naskah yang direvisi adalah `Draft/001.md`, `Draft/002.md`, dan `Draft/003.md`. Ringkasan canon di atas tetap berlaku untuk `Novel/001.md`–`003.md` sampai editor memberi ACC. Bila revisi disetujui, ringkasan canon, `Kesinambungan.md`, `CharacterBible.md`, dan `Teknik.md` diperbarui dalam giliran yang sama.
