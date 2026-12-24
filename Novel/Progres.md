@@ -9,6 +9,7 @@
 - Lin Tian berusia tujuh tahun pada malam kehancuran keluarga Lin.
 - Bab 2 — **Jejak yang Belum Padam** — mendapat **ACC penuh pada 24 Desember 2026** dan menjadi canon melalui [Novel/002.md](002.md). Sumber draf yang disetujui: [Draft/002.md](../Draft/002.md).
 - Jumlah Bab 2: **5.214 kata isi cerita**, dihitung berdasarkan pemisahan spasi, tanpa judul, pemisah adegan, atau penanda kutipan.
+- Bab 3 — **Gerbang di Ujung Aliran** — draf aktif tersimpan di [Draft/003.md](../Draft/003.md), berjumlah **5.509 kata isi cerita**. Status: **belum ACC, bukan canon**.
 - Terjemahan Inggris Bab 1 dan Bab 2 harus dibuat dari masing-masing sumber canon dan dicatat di webnovel/. Bab 1 harus diterjemahkan lebih dahulu agar penomoran publikasi berurutan.
 
 ## Ringkasan canon Bab 1
@@ -35,12 +36,12 @@ Fakta berikut ditetapkan oleh naskah Bab 2 yang telah mendapat ACC:
 
 ## Catatan editorial
 
-- Audit lanjutan pada 24 Desember 2026 menemukan dua kelalaian yang masih tertinggal: jawaban “Benar” setelah pernyataan Lin Tian keliru diatribusikan kepada Lin Tian sendiri, dan kalimat “Jangan tinggalkan siapa pun” tercetak dua kali. Keduanya diperbaiki. Atribusi pada jawaban penjaga dan pertanyaan Lin Tian di adegan ruang bawah tanah juga diperjelas. Ini revisi editorial; status Bab 2 tetap draf, belum ACC.
+- Audit lanjutan pada 24 Desember 2026 menemukan dua kelalaian yang masih tertinggal: jawaban “Benar” setelah pernyataan Lin Tian keliru diatribusikan kepada Lin Tian sendiri, dan kalimat “Jangan tinggalkan siapa pun” tercetak dua kali. Keduanya diperbaiki. Atribusi pada jawaban penjaga dan pertanyaan Lin Tian di adegan ruang bawah tanah juga diperjelas. Ini revisi editorial; status Bab 2 pada saat audit tersebut masih draf; naskah itu kemudian mendapat ACC penuh pada 24 Desember 2026.
 
-- README diperbarui untuk mencerminkan Bab 1 ACC dan Bab 2 sebagai draf aktif.
+- README diperbarui untuk mencerminkan Bab 1 dan Bab 2 sebagai canon serta Draft/003.md sebagai draf aktif.
 - Bab 2 dirancang menyambung langsung dari akhir Bab 1, tanpa lompatan waktu.
 - Draf memakai pergantian POV yang ditandai pada adegan pertarungan ketika fokus berpindah dari Lin Tian ke Sun Ke, lalu kembali.
-- CharacterBible dan Kesinambungan canon belum diubah karena Bab 2 belum ACC.
+- Setelah Bab 2 mendapat ACC, CharacterBible dan Kesinambungan diperbarui berdasarkan naskah canon.
 
 ## Catatan terjemahan
 
@@ -52,4 +53,19 @@ Fakta berikut ditetapkan oleh naskah Bab 2 yang telah mendapat ACC:
 - 24 Desember 2026 — PraKirim.md diperkuat dengan protokol operasional wajib Gerbang A–F: kunci acuan sebelum menulis, rancang fungsi adegan, uji kebutuhan setiap dialog, tulis dalam batas fakta yang ditetapkan, lakukan dua putaran audit, lalu audit ulang dan hentikan penyerahan jika masih ada temuan. Penekanan khusus: jangan membangun rentetan tanya-jawab untuk menjelaskan keadaan kepada pembaca; utamakan tindakan/narasi bila lebih alami. Ini memperjelas pelaksanaan Pedoman yang sudah ada, bukan mengubah canon atau status Bab 2.
 
 
-- 24 Desember 2026 — Bab 2 ditulis ulang utuh sesuai arahan penulis dan protokol Gerbang A–F. Dialog tanya-jawab berulang dipangkas; konflik disusun melalui tiga tekanan berurutan: serangan ke pos, penyergapan di lereng, dan penyamaran utusan di pondok. Status luka, posisi, pengetahuan, jumlah anak, dan hasil tiap bentrokan diselaraskan dalam draf. Status tetap draf, belum ACC.
+- 24 Desember 2026 — Bab 2 ditulis ulang utuh sesuai arahan penulis dan protokol Gerbang A–F. Dialog tanya-jawab berulang dipangkas; konflik disusun melalui tiga tekanan berurutan: serangan ke pos, penyergapan di lereng, dan penyamaran utusan di pondok. Status luka, posisi, pengetahuan, jumlah anak, dan hasil tiap bentrokan diselaraskan dalam draf. Status pada saat penulisan ulang masih draf; Bab 2 kemudian mendapat ACC penuh pada 24 Desember 2026.
+
+
+## Ringkasan sementara draf Bab 3 — belum canon
+
+Lin Tian, Sun Ke, Gu Yan, dan lima anak lainnya melanjutkan perjalanan melalui aliran air setelah melarikan diri dari pondok yang terbakar. Sun Ke semakin lemah akibat luka dan kehilangan darah. Dua pengejar menyergap rombongan di aliran; penombak tewas setelah kepalanya membentur batu, sedangkan pemanah terluka dan ditinggalkan dalam keadaan terikat pada akar. Lin Tian membantu menghambat pemanah dengan melempar batu, tetapi luka di lengan kirinya kembali terbuka. Rombongan mencapai penanda batas Sekte Pedang Awan Biru dan ditemukan regu patroli yang dipimpin Zhou Kai. Setelah mendapat perawatan di Pos Patroli Timur, mereka dibawa melewati gerbang utama Sekte Pedang Awan Biru. Sun Ke masih hidup dan dirawat, Gu Yan juga mendapat perawatan, sedangkan Lin Tian dan lima anak lainnya ditempatkan di ruang istirahat. Wen Shou belum kembali; Han Yu, murid Puncak Seribu Jalan, menyatakan bahwa kabar kedatangan mereka akan diteruskan dan orang akan dikirim menyusuri jalur yang dilewati Pemimpin Puncak.
+
+### Catatan sementara draf Bab 3 — bukan canon
+- Lin Tian tetap berusia tujuh tahun. Pergelangan tangan kanan masih terkilir; luka di lengan kiri kembali terbuka saat ia membantu dalam bentrokan dan kemudian dibalut ulang.
+- Lin Bo masih mengalami cedera pergelangan kaki. Anak perempuan kecil masih mengalami luka pada bibir.
+- Sun Ke masih mengalami seluruh luka dari Bab 2, kehilangan banyak darah, dan harus dibawa dengan tandu. Ia masih hidup pada akhir draf.
+- Gu Yan masih mengalami luka pada lengan kiri dan paha kanan. Dalam bentrokan di aliran, ia mendapat benturan pada bahu kanan dan luka pada bibir. Ia berjalan dengan tongkat yang dipinjamkan tabib.
+- Dalam bentrokan di aliran, satu penyerang tewas dan satu pemanah ditinggalkan dalam keadaan terikat. Regu patroli menemukan lokasi tawanan dan berencana mengambilnya.
+- Dua kendi air dari pos ditinggalkan di pondok saat rombongan melarikan diri dari kebakaran. Kantong obat dan sisa kain pembalut tetap dibawa.
+- Zhou Kai diperkenalkan sebagai pemimpin regu patroli jalur timur. Han Yu diperkenalkan sebagai murid Puncak Seribu Jalan. Keduanya masih berstatus tokoh draf sampai Bab 3 mendapat ACC.
+- Akhir draf: rombongan sudah melewati gerbang utama Sekte Pedang Awan Biru, tetapi belum dibawa ke Puncak Seribu Jalan. Wen Shou belum kembali.
