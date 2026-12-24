@@ -12,7 +12,7 @@
 - Bab 3 — **Gerbang di Ujung Aliran** — mendapat **ACC penuh pada 24 Desember 2026** dan menjadi canon melalui [Novel/003.md](003.md). Sumber yang disetujui: [Draft/003.md](../Draft/003.md). Jumlah: **5.143 kata isi cerita**, dihitung berdasarkan pemisahan spasi tanpa judul, pemisah adegan, atau penanda kutipan.
 - Terjemahan Inggris Bab 1 dan Bab 2 masih tertunda. Bab 3 juga menunggu giliran; penomoran WebNovel harus tetap berurutan dari sumber canon Bab 1.
 - Panjang bab: sejak 24 Desember 2026 minimal **2.500 kata isi cerita** per bab, target biasa 2.500–4.000. Batas sebelumnya 5.000 kata; Bab 1–3 tetap berlaku tanpa perubahan.
-- Revisi draf Bab 1–3 (permintaan penulis, 24 Desember 2026): temuan audit diperbaiki di [Draft/001.md](../Draft/001.md) (7.914 kata isi cerita), [Draft/002.md](../Draft/002.md) (5.970), dan [Draft/003.md](../Draft/003.md) (5.903). Pemeriksaan wajib dijalankan **dua putaran** pada hari yang sama; putaran kedua membaca ulang seluruh naskah dari awal sampai akhir dan hasilnya ada di bagian “Pemeriksaan ulang menyeluruh putaran kedua”. **Belum ACC.** Naskah resmi `Novel/001.md`–`003.md`, status ACC, dan terjemahan Inggris tidak berubah sampai editor memberi ACC atas revisi. Rincian perubahan ada di bagian “Revisi draf Bab 1–3” pada “Catatan editorial”.
+- Revisi draf Bab 1–3 (permintaan penulis, 24 Desember 2026): temuan audit diperbaiki di [Draft/001.md](../Draft/001.md) (7.917 kata isi cerita), [Draft/002.md](../Draft/002.md) (5.970), dan [Draft/003.md](../Draft/003.md) (5.903). Pemeriksaan wajib dijalankan **dua putaran** pada hari yang sama; putaran kedua membaca ulang seluruh naskah dari awal sampai akhir dan hasilnya ada di bagian “Pemeriksaan ulang menyeluruh putaran kedua”. **Belum ACC.** Naskah resmi `Novel/001.md`–`003.md`, status ACC, dan terjemahan Inggris tidak berubah sampai editor memberi ACC atas revisi. Rincian perubahan ada di bagian “Revisi draf Bab 1–3” pada “Catatan editorial”.
 - Pemeriksaan wajib: sejak 24 Desember 2026 setiap bab baru dan setiap revisi wajib melewati seluruh daftar periksa di [PraKirim.md](PraKirim.md), termasuk “Daftar periksa wajib tiap bab (A–H)” di akhir dokumen; hasilnya dicatat dalam daftar temuan internal. Daftar itu dipakai pula untuk menilai Bab 1–3 di bawah ini.
 - Cara memeriksa draf revisi: naskah dibaca ulang paragraf demi paragraf, setiap dialog diuji penutur dan lawan bicaranya, luka dan benda setiap tokoh ditelusuri dari awal sampai akhir bab, keadaan keluar tiap bab dicocokkan dengan masuk bab berikutnya, lalu dijalankan pemeriksaan mekanis (jumlah kata, keseimbangan tanda kutip, spasi, baris kosong, kalimat terulang). Hasil akhirnya ada pada butir “Hasil pemeriksaan terakhir” dan pada “Pemeriksaan ulang menyeluruh putaran kedua” di akhir bagian ini.
 
@@ -125,7 +125,7 @@ Editor melimpahkan keputusan yang tersisa kepada penulis naskah (“kamu sendiri
 - **Hubungan A-Lan dengan keluarga Lin: bibi Lin Tian dari pihak ibu.** Ditetapkan sebagai fakta draf revisi karena Pedoman mengizinkan perancangan ulang peristiwa pembuka; ia disebut dalam naradegan pengenalan A-Lan di Bab 1, bukan sebagai paragraf biodata.
 
 **Hasil pemeriksaan terakhir atas draf revisi (24 Desember 2026)**
-- Jumlah kata isi cerita (cara Pedoman): Bab 1 7.914 (naskah ACC 6.560), Bab 2 5.970 (5.214), Bab 3 5.903 (5.143); total 19.787. Ketiganya di atas batas minimal 2.500 dan di bawah batas atas lama 7.000; Bab 1 tidak dipangkas (Pedoman, “Panjang bab dan cara menghitung”).
+- Jumlah kata isi cerita (cara Pedoman): Bab 1 7.917 (naskah ACC 6.560), Bab 2 5.971 (5.214), Bab 3 5.903 (5.143); total 19.791. Ketiganya di atas batas minimal 2.500 dan di bawah batas atas lama 7.000; Bab 1 tidak dipangkas (Pedoman, “Panjang bab dan cara menghitung”).
 - Judul tunggal, pemisah adegan (Bab 1 sembilan, Bab 2 lima, Bab 3 tiga), tanda kutip lengkung seimbang, nol tanda kutip lurus, nol spasi ganda atau di akhir baris, nol baris kosong beruntun, nol nama terpotong, nol kalimat panjang yang terulang, nol kata beruntun yang terulang.
 - Setiap baris dialog pada ketiga bab telah diuji penutur dan lawan bicaranya. Dialog yang tetap tanpa penanda berada dalam percakapan dua orang atau tiga orang dengan urutan giliran yang jelas.
 - Keadaan keluar → masuk: akhir Bab 1 (subuh, pos penjagaan tua, enam anak, penjaga tua masih di pos, Wen Shou dan dua murid sudah pergi) → awal Bab 2 (siang harinya, pos yang sama, penjaga tua menyerahkan pos lalu menyusul dua murid); akhir Bab 2 (malam, aliran air di dasar celah, pondok terbakar, Sun Ke tertembus bahu kiri dan rusuk, Gu Yan bertongkat separuh) → awal Bab 3 (malam yang sama, aliran yang sama).
@@ -321,6 +321,32 @@ Kata yang dipakai kini kata yang berbobot dan gelap: wasiat, terakhir, sunyi, aj
 **Aturan di `Pedoman.md` dan `PraKirim.md` diperbaiki:** nama jurus harus berbobot dan berbahaya, katanya diambil dari hal yang berat — nyawa, ajal, maut, wasiat, sumpah, sunyi, nama leluhur — bukan kata lembut dan akrab; ujiannya diucapkan keras-keras sebagai kalimat tokoh, dan bila terdengar seperti teriakan anak-anak yang sedang bermain jurus, nama itu ditolak. Ketetapan bahwa hanya jurus tertentu yang bernama tetap berlaku: empat jurus bernama dan satu nama ilmu dalam tiga bab, dan Bab 3 tanpa jurus bernama.
 
 **Perbedaan dengan naskah ACC yang tetap menunggu ACC editor.** “Jurus Garis Biru Memutus Arus” pada `Novel/001.md:825` kini ditulis “Jurus Garis Ajal” di draf. Naskah resmi tidak diubah karena revisi draf.
+
+## Nama jurus diganti untuk keempat kalinya, kali ini setelah dibandingkan dengan novel persilatan lain — 24 Desember 2026
+
+Editor menilai rangkaian nama sebelumnya jelek dan meminta nama jurus dibandingkan dengan nama jurus di novel martial art lain. Perbandingan itu dilakukan dan hasilnya menjelaskan kegagalan sebelumnya.
+
+**Nama jurus yang dianggap keren di cerita silat Indonesia:** “18 Tapak Penakluk Naga” dan “Ilmu Sembilan Rembulan” serta “Tongkat Pemukul Anjing” (Jin Yong), “Tiga Belas Jurus Pedang Perenggut Nyawa” (Gu Long), “9 Pedang Dugu”, “7 Pukulan Mematikan” dan “Tapak Merak Mengepak” (Kongtong), “Jurus Cemara Hijau Menyambut Tamu” (Linghu Chong, Jin Yong), “Jurus Dibalik Gunung Memukul Halilintar” dan “Ilmu Membelah Bumi Menyedot Arwah”. Polanya selalu sama: angka atau benda dahsyat — naga, langit, bumi, rembulan, halilintar, nyawa — digabung dengan kata kerja yang keras: menaklukkan, merenggut, mencabut, memukul, membelah, menyedot. Panjangnya tiga sampai lima kata.
+
+**Nama jurus yang dianggap konyol di cerita silat Indonesia:** “Pukulan Kunyuk Melempar Buah”, “Jurus Orang Gila Mengebut Lalat”, “Ilmu Silat Orang Gila”, “Jurus Kincir Padi Berputar”. Sebuah ulasan bahkan menyebutnya “nama konyol jurus Wiro Sableng” dan menambahkan bahwa jurus-jurus itulah yang “pasti sering meragakan anak 90-an” — persis keberatan editor bahwa nama jurus terasa seperti dibuat anak-anak ketika sedang bermain. Nama-nama saya yang ditolak (“Cakar Bayangan”, “Awan Terbelah”, “Sembilan Salam”, “Tanpa Suara”, “Garis Ajal”) jatuh tepat di kelompok kedua: lembut, pendek, dan hanya menirukan gerakan.
+
+**Nama yang dipakai sekarang**
+
+| Nama | Pemilik | Bab |
+| --- | --- | --- |
+| Ilmu Pedang Naga Tidur | keluarga Lin, ilmu yang hanya diwariskan kepada kepala keluarga | Bab 1 |
+| Jurus Naga Menyembah | Lin Zhen, pembukaan ilmu keluarga Lin | Bab 1 |
+| Jurus Pisau Pencabut Nyawa | Lin Yue, jurus yang ia larang dicoba putranya | Bab 1 |
+| Jurus Halilintar Pemutus Nadi | Wen Shou | Bab 1 |
+| Jurus Pedang Dua Bayangan | laki-laki berjubah biru di pondok kebun batu | Bab 2 |
+
+“Jurus Naga Menyembah” dipilih karena menjaga satu hal yang sudah ada di naskah: musuh Lin Zhen mengenali jurus itu dan berkata bahwa jurus itu dulu dipakai keluarga Lin untuk menyambut tamu, bukan untuk melawan. “Ilmu Pedang Naga Tidur” menautkan nama ilmu dengan keadaan keluarga Lin — ilmu yang tidak pernah dibangunkan, dan malam itu keluarga itu musnah.
+
+**Nama yang ditolak editor dan sudah diganti pada putaran ini:** Ilmu Pedang Wasiat, Jurus Salam Terakhir, Jurus Tanpa Suara, Jurus Garis Ajal, Jurus Niat Kedua.
+
+**Aturan di `Pedoman.md` dan `PraKirim.md` ditulis ulang berdasarkan perbandingan itu**, lengkap dengan contoh nama jurus yang dianggap keren di cerita silat, contoh nama jurus lelucon yang harus dihindari, dan daftar tiga belas nama yang sudah ditolak editor. Ditambahkan pula satu batas: kata dewa, iblis, setan, malaikat, siluman, dan arwah belum dipakai pada bab awal karena kosmologi cerita belum dibuka.
+
+**Perbedaan dengan naskah ACC yang tetap menunggu ACC editor.** “Jurus Garis Biru Memutus Arus” pada `Novel/001.md:825` kini ditulis “Jurus Halilintar Pemutus Nadi” di draf. Naskah resmi tidak diubah karena revisi draf.
 
 **Pertentangan antara ketetapan lama dan naskah ACC, beserta keputusannya**
 - Sudut pandang per adegan: Pedoman meminta satu tokoh fokus per adegan, sedangkan naskah ACC Bab 1 berpindah fokus di tengah adegan. Diputuskan mengikuti Pedoman; setiap pergantian fokus di draf jatuh pada pemisah adegan. Aturan ini kini tertulis di `Pedoman.md` bagian “Konsistensi sudut pandang”.
