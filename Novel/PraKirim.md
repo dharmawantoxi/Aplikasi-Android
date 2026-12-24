@@ -4,6 +4,74 @@ Berlaku untuk setiap bab baru **dan setiap revisi**, termasuk revisi kecil. Edit
 
 **Rencanakan → tulis utuh → audit kontradiksi → perbaiki → audit ulang → baca sebagai pembaca → verifikasi dan serahkan.** Jika ada masalah, kembali ke perbaikan. Jangan mengirim versi antara untuk menguji gaya, memberi nilai sendiri, atau meminta editor mencari kesalahan. Permintaan audit saja bukan izin menulis ulang.
 
+## 0. Protokol operasional wajib — patuhi Pedoman saat menghasilkan naskah
+
+Bagian ini mengatur **cara kerja saat menulis**, bukan sekadar pemeriksaan setelah naskah selesai. Semua tahap berlaku untuk setiap bab, adegan, revisi, dan terjemahan. Checklist lain dalam dokumen ini tetap berlaku; protokol ini tidak menggantikannya.
+
+### Gerbang A — kunci acuan sebelum menulis
+- Ambil versi terbaru dari repositori dan baca dokumen yang diwajibkan di atas. Catat secara internal versi/commit atau SHA yang benar-benar dibaca.
+- Buat lembar acuan ringkas: fakta canon, fakta draf aktif, keputusan penulis, hal yang dibatalkan, hal yang belum ditentukan, serta sumber tiap fakta. Jangan mencampur usulan dalam Rancangan dengan canon.
+- Untuk setiap tokoh yang akan muncul, pastikan usia, kondisi, kemampuan, tujuan, hubungan, sapaan, pengetahuan, dan cara menyebut tokoh lain pada waktu adegan.
+- Jika dua dokumen atau dua fakta bertentangan, jangan memilih sendiri berdasarkan dugaan. Hentikan bagian yang bergantung pada konflik itu dan minta keputusan penulis atau tandai ketidakpastian secara jujur.
+- **Tidak boleh mulai menulis prosa sebelum Gerbang A selesai.**
+
+### Gerbang B — rancang fungsi adegan, bukan dialognya
+Sebelum menulis satu adegan, buat catatan kerja singkat yang memuat:
+1. POV aktif, waktu, lokasi, dan siapa yang hadir atau dapat mendengar.
+2. Tujuan konkret tokoh fokus dan alasan mendesaknya.
+3. Hambatan/ancaman yang benar-benar ada, termasuk tindakan pihak lawan.
+4. Pilihan atau tindakan yang mengubah keadaan.
+5. Akibat yang harus terlihat pada akhir adegan.
+6. Informasi baru yang perlu diterima pembaca, siapa yang mengetahuinya, dan sumber pengetahuannya.
+7. Fakta kesinambungan yang membatasi adegan: luka, posisi, benda, kemampuan, hubungan, janji, dan waktu.
+
+Setiap adegan harus mengubah setidaknya satu hal yang bermakna: keputusan, risiko, posisi, pengetahuan, hubungan, kondisi fisik, atau arah konflik. Jika tidak ada perubahan, gabungkan atau hapus adegan. Jangan menciptakan ancaman, tuntutan, syarat, rahasia, kemampuan, atau konflik baru hanya untuk membuat adegan terasa dramatis; setiap unsur baru harus memiliki sebab, dasar, dan konsekuensi yang masuk akal.
+
+### Gerbang C — putuskan apakah dialog memang diperlukan
+- **Mulai dari tindakan dan keadaan, bukan dari pertanyaan.** Jangan otomatis mengubah setiap kekhawatiran tokoh menjadi pertanyaan lisan atau setiap jawaban menjadi dialog.
+- Sebelum menulis satu giliran dialog, jawab secara internal: mengapa tokoh ini perlu mengucapkannya sekarang, kepada siapa, apa yang ingin dicapai, dan apa yang berubah setelah ucapan itu?
+- Pertanyaan hanya dipakai jika penanya sungguh membutuhkan jawaban yang belum ia ketahui dan jawaban itu dapat memengaruhi tindakan, keputusan, pengetahuan, hubungan, emosi, atau risiko. Jangan bertanya hanya agar tokoh lain menjelaskan sesuatu kepada pembaca.
+- Jawaban harus sesuai dengan pengetahuan dan kepentingan penjawab. Jangan membuat tokoh memberi jawaban lengkap, bijak, atau informatif hanya karena narasi membutuhkan penjelasan.
+- Jika bahaya, ruang, luka, ekspresi, posisi, atau tindakan sudah menyampaikan informasi, jangan membuat tokoh mengulanginya lewat dialog. Jika narasi dapat menyampaikan informasi dengan lebih alami dan tetap berada dalam POV, gunakan narasi.
+- Jangan membangun rentetan tanya-jawab satu per satu. Jika satu pertanyaan sudah cukup untuk memicu keputusan, hentikan percakapan dan biarkan tindakan berikutnya membawa adegan maju.
+- Jangan mengganti dialog berlebihan dengan narasi yang mengulang kalimat dialog. Pilih satu cara penyampaian yang paling kuat.
+- Dialog yang dipertahankan harus memiliki fungsi spesifik: mengubah keputusan, membuka informasi yang memang belum diketahui, memperlihatkan konflik kepentingan, mengubah hubungan, menegaskan batas/ancaman yang belum tampak, atau mengungkap watak melalui pilihan kata. Jika tidak, pangkas.
+- Suara, panjang kalimat, kemampuan memahami keadaan, dan pilihan kata harus sesuai usia, pengalaman, kedudukan, watak, kondisi fisik, dan tekanan yang dialami tokoh.
+
+### Gerbang D — tulis dengan batas yang sudah dikunci
+- Tulis hanya berdasarkan lembar acuan dan rancangan adegan. Kreativitas digunakan untuk menghidupkan tindakan, suasana, detail indrawi, taktik, dan pilihan tokoh; bukan untuk mengubah fakta, hubungan, kemampuan, pengetahuan, atau keputusan penulis.
+- Setiap fakta baru yang diperlukan harus ditandai sebagai usulan sementara dalam catatan kerja sampai dasar dan akibatnya diperiksa. Jangan menyelundupkannya sebagai fakta mapan.
+- Jangan menambahkan percakapan, gerakan, deskripsi, kilas balik, atau pengamatan demi mengejar panjang. Panjang bab tidak membenarkan pengisi.
+- Jangan menulis semua tokoh sebagai corong penjelasan. Tokoh boleh diam, menolak, salah memahami, mengalihkan pembicaraan, bertindak, atau menyembunyikan informasi jika sesuai karakter dan situasi.
+- Jangan memaksa setiap adegan berakhir dengan kalimat bijak, ancaman, pertanyaan, atau cliffhanger. Akhiri sesuai akibat alami adegan.
+
+### Gerbang E — audit khusus setelah draf pertama
+Lakukan dua putaran terpisah; jangan menganggap satu kali membaca sudah cukup.
+
+**Putaran 1: audit struktur dan fakta**
+- Cocokkan setiap adegan dengan rancangan Gerbang B: tujuan, hambatan, perubahan, dan akibat benar-benar hadir.
+- Telusuri semua fakta baru ke sumbernya. Cocokkan dengan canon, draf aktif, Pedoman, CharacterBible, Kesinambungan, dan keputusan penulis.
+- Audit kronologi, POV, pengetahuan, lokasi, gerak, luka, kemampuan, benda, jumlah tokoh, hubungan, sapaan, serta sebab-akibat dari awal sampai akhir.
+- Cari fakta, reaksi, keputusan, atau kemampuan yang muncul tanpa persiapan atau sumber. Hapus atau bangun dasar yang sah; jangan menambal dengan penjelasan dadakan.
+
+**Putaran 2: audit pengalaman pembaca dan gaya**
+- Baca seluruh naskah sebagai pembaca yang tidak mengetahui catatan kerja.
+- Tandai setiap percakapan yang terasa seperti wawancara, interogasi, tanya-jawab pelajaran, atau dialog aktor yang menunggu giliran. Periksa terutama rentetan pertanyaan dari satu tokoh dan jawaban pendek/rapi dari tokoh lain.
+- Untuk setiap dialog, uji: apakah tokoh akan mengucapkannya jika tidak ada pembaca yang perlu diberi penjelasan? Jika tidak, ubah menjadi tindakan/narasi atau hapus.
+- Periksa apakah informasi yang sama disampaikan dua kali melalui dialog dan narasi; sisakan bentuk yang paling alami.
+- Periksa apakah adegan bergerak melalui tindakan dan konsekuensi, bukan percakapan yang hanya membicarakan kemungkinan.
+- Periksa setiap kalimat untuk fungsi dan kealamian. Hapus kalimat pengisi, pengulangan, penjelasan yang menggurui, serta ungkapan kaku. Jangan memangkas detail yang diperlukan untuk memahami ruang, aksi, emosi, atau sebab-akibat.
+- Baca dialog dengan suara keras dan baca adegan utuh tanpa melihat rancangan. Jika ritmenya masih terasa seperti naskah drama, laporan, atau wawancara, tulis ulang adegan, bukan hanya mengganti beberapa kata.
+
+### Gerbang F — audit ulang dan keputusan berhenti
+- Setelah revisi apa pun, ulangi audit yang terdampak dan baca kembali keseluruhan bab. Untuk revisi bab, audit seluruh bab dan semua bab terkait yang mungkin terdampak, bukan hanya paragraf yang ditunjuk.
+- Buat daftar temuan internal: lokasi, bukti teks, aturan yang dilanggar, perubahan, dan hasil verifikasi. Temuan hanya boleh ditutup setelah teks hasil revisi diperiksa langsung.
+- Jika masih ada temuan terbuka, kontradiksi, sumber fakta yang tidak jelas, dialog pengisi, atribusi/sapaan meragukan, atau bagian yang belum benar-benar diperiksa, **jangan menyatakan bab lolos dan jangan menyerahkannya sebagai hasil final**.
+- Jangan mengklaim “sudah diaudit seluruhnya”, “bersih”, atau “tidak ada kesalahan” kecuali setiap tahap yang relevan benar-benar dijalankan. Jika waktu atau akses tidak cukup, nyatakan cakupan yang belum selesai secara spesifik.
+- Hanya setelah Gerbang A–F selesai, lanjutkan ke syarat penyerahan yang sudah ditetapkan dalam bagian lain PraKirim.md.
+
+
+
 ## Kewajiban membaca repositori sebelum bekerja
 
 - **Sebelum menulis, melanjutkan, merevisi, menerjemahkan, atau mengubah naskah, buka repositori GitHub dan ambil versi terbaru dari branch kerja.** Jangan mengandalkan ingatan, ringkasan percakapan, salinan lama, atau aturan yang tersimpan di konteks.
