@@ -12,15 +12,15 @@ Penulisan ulang telah dimulai. **3 dari 3.000 bab telah mendapat ACC penuh pada 
 
 | Bab | Judul | Status | Naskah canon | Salinan sumber yang disetujui | Kata isi cerita |
 |---:|---|---|---|---|---:|
-| 1 | Malam Ketika Pedang Padam | ACC penuh, 24 Desember 2026 | [Novel/001.md](001.md) | [Draft/001.md](../Draft/001.md) | 6.560 |
-| 2 | Jejak yang Belum Padam | ACC penuh, 24 Desember 2026 | [Novel/002.md](002.md) | [Draft/002.md](../Draft/002.md) | 5.214 |
-| 3 | Gerbang di Ujung Aliran | ACC penuh, 24 Desember 2026 | [Novel/003.md](003.md) | [Draft/003.md](../Draft/003.md) | 5.143 |
+| 1 | Malam Ketika Pedang Padam | ACC penuh, 24 Desember 2026 (naskah revisi) | [Novel/001.md](001.md) | [Draft/001.md](../Draft/001.md) | 7.931 |
+| 2 | Jejak yang Belum Padam | ACC penuh, 24 Desember 2026 (naskah revisi) | [Novel/002.md](002.md) | [Draft/002.md](../Draft/002.md) | 5.990 |
+| 3 | Gerbang di Ujung Aliran | ACC penuh, 24 Desember 2026 (naskah revisi) | [Novel/003.md](003.md) | [Draft/003.md](../Draft/003.md) | 5.906 |
 
 Jumlah kata dihitung berdasarkan pemisahan spasi, tanpa judul, pemisah adegan, atau penanda kutipan. Sejak 24 Desember 2026 setiap bab baru minimal **2.500 kata isi cerita** (target biasa 2.500–4.000); Bab 1–3 ditulis ketika batasnya 5.000 kata dan tetap berlaku apa adanya. Ringkasan dan catatan kesinambungan tiap bab ada di [Progres.md](Progres.md) dan [Kesinambungan.md](Kesinambungan.md).
 
-**Draf aktif:** revisi Bab 1–3 menunggu ACC editor. Atas permintaan penulis pada 24 Desember 2026 (“perbaiki semua bab berdasarkan temuan, dan jadikan pemeriksaan wajib”), temuan audit Bab 1–3 diperbaiki dalam `Draft/001.md`, `Draft/002.md`, dan `Draft/003.md`, lalu diperiksa ulang menyeluruh dari awal sampai akhir; pilihan katanya kemudian diperbaiki dua kali atas koreksi editor (kalimat terpotong, kalimat yang harus ditebak maksudnya, dan kosakata yang tidak dipakai dalam bahasa sehari-hari, misalnya “serambi” menjadi “teras”); 71 perbaikan kalimat diterapkan pada 64 paragraf dan keputusan yang tersisa ditetapkan penulis naskah atas pelimpahan editor, selalu dengan dasar `Pedoman.md`. Pemeriksaan itu kini wajib untuk setiap bab baru dan setiap revisi: seluruh butir [PraKirim.md](PraKirim.md), termasuk “Daftar periksa wajib tiap bab (A–H)”. Naskah resmi `Novel/001.md`–`003.md`, status ACC, dan edisi Inggris tidak diubah dan tetap menjadi canon sampai editor memberi ACC atas revisi. Jumlah kata isi cerita draf revisi: Bab 1 7.931, Bab 2 5.990, Bab 3 5.906; rinciannya di [Progres.md](Progres.md). Bab 4 belum ditulis dan baru dimulai atas permintaan penulis.
+**Draf aktif:** tidak ada. Bab 1–3 sudah ACC penuh pada 24 Desember 2026 dan naskah resminya sudah diganti dengan naskah revisi, jadi `Novel/001.md`–`003.md` kini identik dengan `Draft/001.md`–`003.md`. Bab 4 belum ditulis dan baru dimulai atas permintaan penulis. **Terjemahan Inggris untuk Bab 1–3 sengaja belum dikerjakan:** editor memerintahkan agar terjemahan menunggu perintahnya, sehingga butir 4 “Setelah bab mendapat ACC” ditunda sampai ada perintah itu. Riwayat revisi Bab 1–3: atas permintaan penulis pada 24 Desember 2026 (“perbaiki semua bab berdasarkan temuan, dan jadikan pemeriksaan wajib”), temuan audit Bab 1–3 diperbaiki dalam `Draft/001.md`, `Draft/002.md`, dan `Draft/003.md`, lalu diperiksa ulang menyeluruh dari awal sampai akhir; pilihan katanya kemudian diperbaiki dua kali atas koreksi editor (kalimat terpotong, kalimat yang harus ditebak maksudnya, dan kosakata yang tidak dipakai dalam bahasa sehari-hari, misalnya “serambi” menjadi “teras”); 71 perbaikan kalimat diterapkan pada 64 paragraf dan keputusan yang tersisa ditetapkan penulis naskah atas pelimpahan editor, selalu dengan dasar `Pedoman.md`. Pemeriksaan itu kini wajib untuk setiap bab baru dan setiap revisi: seluruh butir [PraKirim.md](PraKirim.md), termasuk “Daftar periksa wajib tiap bab (A–H)” dan blok I “Kaidah bahasa Indonesia”. Jumlah kata isi cerita naskah canon: Bab 1 7.931, Bab 2 5.990, Bab 3 5.906; rinciannya di [Progres.md](Progres.md).
 
-**Edisi Inggris:** belum ada bab yang terbit. Bab 1, Bab 2, dan Bab 3 menunggu terjemahan berurutan di [webnovel/](../webnovel/README.md).
+**Edisi Inggris:** belum ada bab yang terbit. Bab 1, Bab 2, dan Bab 3 sudah berstatus ACC dan siap diterjemahkan, tetapi penerjemahannya **ditunda atas perintah editor** (“untuk terjemahan tunggu perintah saya”, 24 Desember 2026). Jangan menerjemahkan sebelum ada perintah itu; lihat [webnovel/](../webnovel/README.md).
 
 ## Isi folder
 
@@ -34,7 +34,7 @@ Jumlah kata dihitung berdasarkan pemisahan spasi, tanpa judul, pemisah adegan, a
 | [Kesinambungan.md](Kesinambungan.md) | Catatan canon setelah bab disetujui. |
 | [CharacterBible.md](CharacterBible.md) | Profil karakter berdasarkan naskah yang berlaku. |
 | [Rancangan.md](Rancangan.md) | Bank gagasan dan spoiler jangka panjang, bukan canon otomatis. |
-| [Teknik.md](Teknik.md) | Daftar jurus dan istilah latihan beserta pemilik dan statusnya; usulan sementara sampai ada ACC. |
+| [Teknik.md](Teknik.md) | Daftar jurus dan aliran beserta pemilik, cara kerja, dan status canonnya. |
 
 ### Naskah canon
 
@@ -44,7 +44,7 @@ Jumlah kata dihitung berdasarkan pemisahan spasi, tanpa judul, pemisah adegan, a
 
 ### Folder lain
 
-- `Draft/` — draf yang belum ACC dan salinan sumber bab yang sudah disetujui. Saat ini `Draft/001.md`, `Draft/002.md`, dan `Draft/003.md` berisi **revisi draf** atas naskah ACC Bab 1–3 (24 Desember 2026), bukan salinan yang identik dengan naskah canon; lihat catatan “Draf aktif” di atas. Draf baru disimpan di sini sebagai `Draft/NNN.md`.
+- `Draft/` — draf yang belum ACC dan salinan sumber bab yang sudah disetujui. Saat ini `Draft/001.md`, `Draft/002.md`, dan `Draft/003.md` adalah **salinan sumber yang identik dengan naskah canon** `Novel/001.md`–`003.md` sejak ACC 24 Desember 2026. Draf baru disimpan di sini sebagai `Draft/NNN.md`.
 - [webnovel/](../webnovel/README.md) — edisi Inggris *Throne of Bones*: [panduan](../webnovel/README.md), [progres terjemahan](../webnovel/Progress.md), dan [glosarium](../webnovel/Glossary.md). Hanya berkas bernomor `webnovel/NNN.md` yang merupakan naskah bab Inggris.
 - [AGENTS.md](../AGENTS.md) — instruksi singkat agen untuk pekerjaan di `Novel/`, `Draft/`, dan `webnovel/`.
 
@@ -54,11 +54,11 @@ Untuk setiap pekerjaan, baca seluruh Pedoman terlebih dahulu, lalu PraKirim dan 
 
 ## Setelah bab mendapat ACC
 
-1. Salin naskah yang disetujui ke `Novel/NNN.md` tanpa mengubah prosa; pertahankan pemisah adegan, tanpa label bagian atau catatan editorial. Salinan sumbernya tetap di `Draft/NNN.md`. **Pengecualian yang sedang berlaku (menunggu keputusan editor):** `Draft/001.md`–`003.md` kini berisi revisi draf atas bab yang sudah ACC, sehingga salinan sumber yang lama tidak lagi ada di `Draft/`; naskah ACC tetap utuh di `Novel/NNN.md` dan di riwayat Git (commit `41e3e2d`). Satu perbedaan nama masih menunggu ACC: nama jurus di naskah ACC Bab 1 “Jurus Garis Biru Memutus Arus” ditulis “Jurus Halilintar Pemutus Nadi” di draf revisi, karena editor menilai nama jurus yang lama terdengar murahan.
+1. Salin naskah yang disetujui ke `Novel/NNN.md` tanpa mengubah prosa; pertahankan pemisah adegan, tanpa label bagian atau catatan editorial. Salinan sumbernya tetap di `Draft/NNN.md`. Pengecualian yang dahulu berlaku untuk Bab 1–3 sudah selesai: pada ACC 24 Desember 2026 naskah resmi `Novel/001.md`–`003.md` diganti dengan naskah revisi, sehingga kini identik dengan `Draft/001.md`–`003.md`. Naskah ACC yang lama masih utuh di riwayat Git (commit `41e3e2d`).
 2. Perbarui `Progres.md`, `Kesinambungan.md`, `CharacterBible.md`, dan `Teknik.md` sesuai fakta baru. Perbarui tabel status di README ini.
 3. Jika nama, gelar, atau aturan berubah, perbarui `Pedoman.md` dan `webnovel/Glossary.md`.
-4. Dalam giliran yang sama, terjemahkan bab ACC ke `webnovel/` sesuai [panduan terjemahan](../webnovel/README.md): pecah pada akhir adegan alami bila bab jauh lebih panjang daripada target, target 2.300–2.700 kata isi cerita per bab Inggris, dan terjemahkan seluruh sumber tepat satu kali. Perbarui `webnovel/Progress.md` dan `webnovel/Glossary.md`.
-5. Naskah resmi, progres ACC, dan edisi Inggris tidak diubah karena revisi draf. Jangan membocorkan isi kepada pembaca.
+4. Dalam giliran yang sama, terjemahkan bab ACC ke `webnovel/` sesuai [panduan terjemahan](../webnovel/README.md) — **kecuali bila editor menunda atau memerintahkan lain; untuk Bab 1–3 editor menundanya pada 24 Desember 2026**: pecah pada akhir adegan alami bila bab jauh lebih panjang daripada target, target 2.300–2.700 kata isi cerita per bab Inggris, dan terjemahkan seluruh sumber tepat satu kali. Perbarui `webnovel/Progress.md` dan `webnovel/Glossary.md`.
+5. Naskah resmi, progres ACC, dan edisi Inggris tidak diubah karena revisi draf; ketiganya hanya berubah setelah editor memberi ACC. Jangan membocorkan isi kepada pembaca.
 
 ## Urutan acuan
 
@@ -75,7 +75,7 @@ Untuk setiap pekerjaan, baca seluruh Pedoman terlebih dahulu, lalu PraKirim dan 
 - Bab 1: ACC penuh / canon di [Novel/001.md](001.md).
 - Bab 2: ACC penuh / canon di [Novel/002.md](002.md).
 - Bab 3: ACC penuh / canon di [Novel/003.md](003.md).
-- Revisi draf Bab 1–3: [Draft/001.md](../Draft/001.md), [Draft/002.md](../Draft/002.md), [Draft/003.md](../Draft/003.md); belum ACC.
+- Naskah resmi Bab 1–3 sejak ACC 24 Desember 2026 identik dengan salinan sumbernya di [Draft/001.md](../Draft/001.md), [Draft/002.md](../Draft/002.md), dan [Draft/003.md](../Draft/003.md).
 - Pemeriksaan wajib: setiap bab baru dan setiap revisi wajib melewati seluruh daftar periksa di [PraKirim.md](PraKirim.md), termasuk “Daftar periksa wajib tiap bab (A–H)” di akhir dokumen.
 - Bab 4 dan seterusnya: belum ditulis.
 - Terjemahan Inggris: Bab 1 dan Bab 2 masih tertunda; Bab 3 menunggu giliran setelah sumber terdahulu diterjemahkan agar nomor publikasi berurutan.

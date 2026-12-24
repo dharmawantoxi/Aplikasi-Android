@@ -1,18 +1,18 @@
 # Progres — Takhta di Atas Tulang Belulang
 
-**3 dari 3.000 bab disetujui · Bab 3 menjadi canon pada 24 Desember 2026.**
+**3 dari 3.000 bab disetujui · Naskah revisi Bab 1–3 mendapat ACC penuh pada 24 Desember 2026.**
 
 ## Status saat ini
 
 - Bab 1 mendapat **ACC penuh pada 24 Desember 2026** dan menjadi canon melalui [Novel/001.md](001.md).
-- Bab 1 — **Malam Ketika Pedang Padam** — jumlah kata yang tercatat sebelumnya: 6.560.
+- Bab 1 — **Malam Ketika Pedang Padam** — naskah revisi mendapat ACC penuh pada 24 Desember 2026; jumlah kata isi cerita kini **7.931** (sebelumnya 6.560). Salinan sumber: [Draft/001.md](../Draft/001.md).
 - Lin Tian berusia tujuh tahun pada malam kehancuran keluarga Lin.
 - Bab 2 — **Jejak yang Belum Padam** — mendapat **ACC penuh pada 24 Desember 2026** dan menjadi canon melalui [Novel/002.md](002.md). Sumber draf yang disetujui: [Draft/002.md](../Draft/002.md).
-- Jumlah Bab 2: **5.214 kata isi cerita**, dihitung berdasarkan pemisahan spasi, tanpa judul, pemisah adegan, atau penanda kutipan.
-- Bab 3 — **Gerbang di Ujung Aliran** — mendapat **ACC penuh pada 24 Desember 2026** dan menjadi canon melalui [Novel/003.md](003.md). Sumber yang disetujui: [Draft/003.md](../Draft/003.md). Jumlah: **5.143 kata isi cerita**, dihitung berdasarkan pemisahan spasi tanpa judul, pemisah adegan, atau penanda kutipan.
-- Terjemahan Inggris Bab 1 dan Bab 2 masih tertunda. Bab 3 juga menunggu giliran; penomoran WebNovel harus tetap berurutan dari sumber canon Bab 1.
+- Jumlah Bab 2 kini **5.990 kata isi cerita** (sebelumnya 5.214), dihitung berdasarkan pemisahan spasi, tanpa judul, pemisah adegan, atau penanda kutipan.
+- Bab 3 — **Gerbang di Ujung Aliran** — naskah revisi mendapat **ACC penuh pada 24 Desember 2026** dan menjadi canon melalui [Novel/003.md](003.md). Sumber yang disetujui: [Draft/003.md](../Draft/003.md). Jumlah kini **5.906 kata isi cerita** (sebelumnya 5.143), dihitung berdasarkan pemisahan spasi tanpa judul, pemisah adegan, atau penanda kutipan.
+- **Terjemahan Inggris Bab 1, Bab 2, dan Bab 3 ditunda atas perintah editor** (“untuk terjemahan tunggu perintah saya”, 24 Desember 2026). Naskah canon ketiganya sudah siap diterjemahkan, tetapi jangan menerjemahkan dan jangan menyentuh `webnovel/` sebelum editor memberi perintahnya. Bila perintah itu datang, penomoran WebNovel harus tetap berurutan dari sumber canon Bab 1.
 - Panjang bab: sejak 24 Desember 2026 minimal **2.500 kata isi cerita** per bab, target biasa 2.500–4.000. Batas sebelumnya 5.000 kata; Bab 1–3 tetap berlaku tanpa perubahan.
-- Revisi draf Bab 1–3 (permintaan penulis, 24 Desember 2026): temuan audit diperbaiki di [Draft/001.md](../Draft/001.md) (7.931 kata isi cerita), [Draft/002.md](../Draft/002.md) (5.970), dan [Draft/003.md](../Draft/003.md) (5.903). Pemeriksaan wajib dijalankan **dua putaran** pada hari yang sama; putaran kedua membaca ulang seluruh naskah dari awal sampai akhir dan hasilnya ada di bagian “Pemeriksaan ulang menyeluruh putaran kedua”. **Belum ACC.** Naskah resmi `Novel/001.md`–`003.md`, status ACC, dan terjemahan Inggris tidak berubah sampai editor memberi ACC atas revisi. Rincian perubahan ada di bagian “Revisi draf Bab 1–3” pada “Catatan editorial”.
+- Revisi draf Bab 1–3 (permintaan penulis, 24 Desember 2026): temuan audit diperbaiki di [Draft/001.md](../Draft/001.md) (7.931 kata isi cerita), [Draft/002.md](../Draft/002.md) (5.990), dan [Draft/003.md](../Draft/003.md) (5.906). Revisi itu kini sudah mendapat ACC. Pemeriksaan wajib dijalankan **dua putaran** pada hari yang sama; putaran kedua membaca ulang seluruh naskah dari awal sampai akhir dan hasilnya ada di bagian “Pemeriksaan ulang menyeluruh putaran kedua”. **Belum ACC.** Naskah resmi `Novel/001.md`–`003.md`, status ACC, dan terjemahan Inggris tidak berubah sampai editor memberi ACC atas revisi. Rincian perubahan ada di bagian “Revisi draf Bab 1–3” pada “Catatan editorial”.
 - Pemeriksaan wajib: sejak 24 Desember 2026 setiap bab baru dan setiap revisi wajib melewati seluruh daftar periksa di [PraKirim.md](PraKirim.md), termasuk “Daftar periksa wajib tiap bab (A–H)” di akhir dokumen; hasilnya dicatat dalam daftar temuan internal. Daftar itu dipakai pula untuk menilai Bab 1–3 di bawah ini.
 - Cara memeriksa draf revisi: naskah dibaca ulang paragraf demi paragraf, setiap dialog diuji penutur dan lawan bicaranya, luka dan benda setiap tokoh ditelusuri dari awal sampai akhir bab, keadaan keluar tiap bab dicocokkan dengan masuk bab berikutnya, lalu dijalankan pemeriksaan mekanis (jumlah kata, keseimbangan tanda kutip, spasi, baris kosong, kalimat terulang). Hasil akhirnya ada pada butir “Hasil pemeriksaan terakhir” dan pada “Pemeriksaan ulang menyeluruh putaran kedua” di akhir bagian ini.
 
@@ -50,7 +50,7 @@ Fakta berikut ditetapkan oleh naskah Bab 2 yang telah mendapat ACC:
 ## Catatan terjemahan
 
 - Sumber canon: Novel/001.md, Novel/002.md, dan Novel/003.md.
-- Status: terjemahan Bab 1 dan Bab 2 belum dimulai; Bab 3 menunggu giliran setelah keduanya agar nomor WebNovel berurutan.
+- Status: **belum dimulai dan sengaja ditahan.** Pada ACC Bab 1–3, 24 Desember 2026, editor memerintahkan “untuk terjemahan tunggu perintah saya”. Jangan menerjemahkan dan jangan mengubah `webnovel/` sebelum perintah itu diberikan. Bila sudah diperintahkan, kerjakan berurutan mulai Bab 1 agar nomor WebNovel berurutan.
 - Ikuti webnovel/README.md: pecah di akhir adegan alami bila bab jauh lebih panjang daripada target, target 2.300–2.700 kata isi cerita per bab Inggris, dan pastikan seluruh sumber diterjemahkan tepat satu kali.
 
 
@@ -78,7 +78,31 @@ Lin Tian, Sun Ke, Gu Yan, dan lima anak lainnya melanjutkan perjalanan melalui a
 - 24 Desember 2026 — Pola sapaan Lin Tian kepada Wen Shou ditetapkan menjadi “Paman Wen Shou” dalam dialog, baik saat menyapa langsung maupun saat menyebutnya kepada pihak ketiga. Pedoman dan CharacterBible diperbarui; dua dialog terkait pada Draft/003.md diperbaiki. Nama Wen Shou tetap digunakan dalam narasi dan gelar tokoh lain tetap mengikuti kedudukan serta situasi.
 - 24 Desember 2026 — Bab 3 mendapat ACC penuh. Draft/003.md disalin tanpa perubahan prosa ke Novel/003.md. Fakta mengenai luapan sungai, penyelamatan Lin Bo, kehilangan kantong obat dan kain pembalut, perawatan di Pos Patroli Timur, masuknya rombongan ke Sekte Pedang Awan Biru, serta kemunculan Zhou Kai dan Han Yu menjadi canon.
 
-## Revisi draf Bab 1–3 — menunggu ACC editor (24 Desember 2026)
+## ACC naskah revisi Bab 1–3 — 24 Desember 2026
+
+Editor memberi ACC untuk Bab 1, Bab 2, dan Bab 3 pada 24 Desember 2026, dengan satu perintah tambahan: **terjemahan Inggris menunggu perintah berikutnya.** Perintah itu dicatat di sini dan di `README.md` agar tidak ada giliran kerja yang menerjemahkan lebih dulu.
+
+**Yang dikerjakan pada ACC ini.**
+
+1. Naskah yang disetujui disalin **tanpa diubah sedikit pun** dari `Draft/001.md`, `Draft/002.md`, dan `Draft/003.md` ke `Novel/001.md`, `Novel/002.md`, dan `Novel/003.md`. Ketiga berkas kini identik byte demi byte dengan salinan sumbernya. Naskah ACC yang lama tetap utuh di riwayat Git, commit `41e3e2d`.
+2. `Progres.md`, `Kesinambungan.md`, `CharacterBible.md`, `Teknik.md`, dan tabel status `README.md` diperbarui; seluruh butir yang dahulu bertanda usulan sementara atau menunggu ACC kini berstatus **canon** dan mengikat Bab 4 dan seterusnya.
+3. `webnovel/` **tidak disentuh**. Butir 4 “Setelah bab mendapat ACC” pada `README.md` — menerjemahkan pada giliran yang sama — ditunda sampai editor memberi perintahnya. Ini pengecualian yang diperintahkan editor, bukan kelalaian.
+
+**Akibat ACC ini bagi isi naskah resmi.** Karena naskah resmi kini sama dengan naskah revisi, seluruh perbaikan yang diminta editor selama 24 Desember 2026 berlaku di teks canon, termasuk:
+
+| Perbaikan | Keadaan di naskah resmi sekarang |
+| --- | --- |
+| Nama jurus | “Jurus Garis Biru Memutus Arus” di `Novel/001.md:825` sudah menjadi **“Jurus Halilintar Pemutus Nadi”**. Nama lama tidak dipakai lagi. Jurus dan aliran lain yang kini canon: Ilmu Pedang Naga Tidur, Jurus Naga Menyembah, Jurus Pisau Pencabut Nyawa, Jurus Pedang Dua Bayangan. |
+| Jumlah jurus bernama | Empat jurus bernama dan satu nama ilmu dalam tiga bab; gerakan lain dijelaskan tanpa nama; Bab 3 tanpa jurus bernama. |
+| Kalimat yang ditunjuk editor | `Novel/001.md:801` kini berbunyi “Kalau mereka masih hidup, mereka akan mencari kami.” |
+| Kaidah bahasa Indonesia | 29 perbaikan kaidah masuk naskah resmi: 25 “tetapi” dan 2 “dan” di awal kalimat sudah dibetulkan, satu “yang” ditambahkan, satu rujukan jurus dibetulkan. Naskah ACC lama memuat 7 konjungsi di awal kalimat; naskah sekarang tidak memuat satu pun. |
+| Pilihan kata dan kejelasan | Seluruh perbaikan kosakata sehari-hari, kalimat lengkap, dan kejelasan rujukan ikut menjadi canon. |
+
+**Keadaan canon sesudah ACC.** Jumlah kata isi cerita: Bab 1 **7.931**, Bab 2 **5.990**, Bab 3 **5.906**, seluruhnya **19.827**. Pemisah adegan 9, 5, dan 3. Tanda petik berimbang 221/221, 65/65, dan 113/113.
+
+**Yang belum dikerjakan dan menunggu perintah editor.** (a) Terjemahan Inggris Bab 1–3. (b) Penulisan Bab 4. Keduanya menunggu perintah editor; jangan dimulai sendiri.
+
+## Revisi draf Bab 1–3 — riwayat sebelum ACC (24 Desember 2026)
 
 Naskah yang direvisi adalah `Draft/001.md`, `Draft/002.md`, dan `Draft/003.md`. Ringkasan canon di atas tetap berlaku untuk `Novel/001.md`–`003.md` sampai editor memberi ACC. Bila revisi disetujui, ringkasan canon, `Kesinambungan.md`, `CharacterBible.md`, dan `Teknik.md` diperbarui dalam giliran yang sama.
 

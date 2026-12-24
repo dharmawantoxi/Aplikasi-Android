@@ -1,6 +1,6 @@
 # Character Bible — Takhta di Atas Tulang Belulang
 
-**Status: profil canon diperbarui berdasarkan Bab 1–3 yang mendapat ACC pada 24 Desember 2026.** Butir canon di bawah tidak diubah. Catatan usulan dari draf revisi Bab 1–3 dikumpulkan di bagian akhir dan belum menjadi canon; rincian jurus ada di [Teknik.md](Teknik.md).
+**Status: profil canon diperbarui berdasarkan Bab 1–3 yang mendapat ACC pada 24 Desember 2026.** Profil ini diperbarui pada ACC Bab 1–3, 24 Desember 2026. Catatan dari revisi Bab 1–3 dikumpulkan di bagian akhir dan sejak ACC itu sudah menjadi canon; rincian jurus ada di [Teknik.md](Teknik.md).
 
 ## Aturan
 Bedakan fakta canon, dugaan tokoh, rahasia penulis, dan hal yang belum ditentukan. Jangan mengisi kekosongan dengan rekaan. Perbarui usia, kondisi, kemampuan, pengetahuan, hubungan, dan inventaris setelah setiap bab ACC.
@@ -42,7 +42,7 @@ Bedakan fakta canon, dugaan tokoh, rahasia penulis, dan hal yang belum ditentuka
 - **Afiliasi/kedudukan:** Pendekar Sekte Pedang Awan Biru; pemimpin Puncak Seribu Jalan menurut Pedoman.
 - **Hubungan:** Mengenal Lin Zhen. Hubungan guru-murid dengan Lin Tian belum terbentuk secara formal pada akhir Bab 1.
 - **Watak:** Tenang, tidak memaksa kepercayaan, jujur tentang hal yang belum diketahuinya, mengutamakan keselamatan anak-anak.
-- **Kemampuan:** Jauh lebih unggul daripada dua pengejar; menggunakan pedang dengan gerakan cepat dan terukur. Jurusnya disebut “Jurus Halilintar Pemutus Nadi” dalam draf revisi; nama lamanya “Jurus Garis Biru Memutus Arus” masih tertulis di naskah ACC Bab 1. Batas dan sistem teknik belum ditetapkan.
+- **Kemampuan:** Jauh lebih unggul daripada dua pengejar; menggunakan pedang dengan gerakan cepat dan terukur. Jurusnya bernama “Jurus Halilintar Pemutus Nadi” (canon sejak ACC 24 Desember 2026); nama lamanya, “Jurus Garis Biru Memutus Arus”, sudah diganti di naskah resmi Bab 1 dan tidak dipakai lagi. Batas dan sistem teknik belum ditetapkan.
 - **Kondisi:** Luka panjang di lengan kiri sebelum bertemu Lin Tian; asal dan tingkat keparahannya belum diketahui.
 - **Tujuan langsung:** Mencari kabar orang tua Lin Tian dan mengirim orang jika ia tidak dapat kembali.
 
@@ -97,7 +97,7 @@ Bedakan fakta canon, dugaan tokoh, rahasia penulis, dan hal yang belum ditentuka
 - **Kedudukan:** Murid Puncak Seribu Jalan.
 - **Penampilan:** Rambut diikat rendah, bekas luka bakar kecil di punggung tangan kiri, membawa pedang pendek.
 - **Tindakan/pengetahuan:** Datang setelah menerima kabar dari gerbang. Menyampaikan bahwa orang akan dikirim menyusuri jalur yang dilewati Pemimpin Puncak. Tidak mengetahui kapan Wen Shou kembali.
-## Catatan usulan dari draf revisi Bab 1–3 — belum canon (24 Desember 2026)
+## Catatan revisi Bab 1–3 — canon sejak ACC 24 Desember 2026
 
 Butir di bawah hanya ada di `Draft/001.md`–`003.md` dan berlaku setelah editor memberi ACC. Sumber rincian jurus: [Teknik.md](Teknik.md).
 
