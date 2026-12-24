@@ -48,3 +48,6 @@ Catatan berikut hanya berlaku jika Bab 2 mendapat ACC:
 - Sumber Bab 1: Novel/001.md.
 - Status: belum diterjemahkan.
 - Target: pecah menjadi bab Inggris sekitar 2.300–2.700 kata pada akhir adegan alami; seluruh isi sumber diterjemahkan tepat satu kali.
+
+
+- 24 Desember 2026 — PraKirim.md diperkuat dengan protokol operasional wajib Gerbang A–F: kunci acuan sebelum menulis, rancang fungsi adegan, uji kebutuhan setiap dialog, tulis dalam batas fakta yang ditetapkan, lakukan dua putaran audit, lalu audit ulang dan hentikan penyerahan jika masih ada temuan. Penekanan khusus: jangan membangun rentetan tanya-jawab untuk menjelaskan keadaan kepada pembaca; utamakan tindakan/narasi bila lebih alami. Ini memperjelas pelaksanaan Pedoman yang sudah ada, bukan mengubah canon atau status Bab 2.
