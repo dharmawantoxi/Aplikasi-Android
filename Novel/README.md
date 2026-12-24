@@ -10,7 +10,7 @@
 
 Penulisan ulang telah dimulai. **Bab 1 — Malam Ketika Pedang Padam — mendapat ACC penuh pada 24 Desember 2026** dan menjadi canon melalui `Novel/001.md`. Salinan sumbernya tetap berada di `Draft/001.md`.
 
-Bab 2 telah diminta oleh penulis dan harus disusun sebagai kelanjutan langsung dari akhir Bab 1. Bab 2 belum berstatus canon sebelum mendapat ACC dan harus disimpan sebagai `Draft/002.md` setelah memenuhi seluruh syarat Pedoman dan PraKirim.
+**Bab 2 — Jejak yang Belum Padam — telah disimpan sebagai draf di `Draft/002.md` dan belum mendapat ACC.** Draf menyambung langsung dari akhir Bab 1. Jangan menganggap peristiwa, luka, karakter baru, atau keadaan akhir Bab 2 sebagai canon sebelum penulis menyetujuinya.
 
 - **Pedoman.md** — visi cerita dan aturan utama; wajib dibaca pertama.
 - **PraKirim.md** — prosedur wajib sebelum menyerahkan bab atau revisi.
@@ -20,10 +20,11 @@ Bab 2 telah diminta oleh penulis dan harus disusun sebagai kelanjutan langsung d
 - **Rancangan.md** — bank gagasan dan spoiler jangka panjang, bukan canon otomatis.
 - **Draft/001.md** — salinan sumber Bab 1 yang telah disetujui.
 - **Novel/001.md** — naskah canon Bab 1.
+- **Draft/002.md** — draf Bab 2 yang menunggu penilaian penulis.
 
 ## Instruksi melanjutkan proyek
 
-Untuk setiap pekerjaan, baca seluruh Pedoman terlebih dahulu, lalu PraKirim dan dokumen acuan terkait. Lanjutkan dari naskah canon dan draf aktif yang belum dibatalkan. Jangan membaca atau menggunakan draf lama yang telah dibatalkan. Rancang dan tulis satu bab penuh per giliran, simpan draf di `Draft/`, lakukan audit menyeluruh, lalu serahkan tautan, jumlah kata, dan status. Jangan memindahkan draf ke `Novel/` sebelum ACC. Setelah ACC, pindahkan naskah yang disetujui tanpa mengubah prosa dan perbarui catatan serta terjemahan sesuai Pedoman.
+Untuk setiap pekerjaan, baca seluruh Pedoman terlebih dahulu, lalu PraKirim dan dokumen acuan terkait. Lanjutkan dari naskah canon dan draf aktif yang belum dibatalkan. Jangan membaca atau menggunakan draf lama yang telah dibatalkan. Tulis satu bab penuh per giliran, simpan draf di `Draft/`, lakukan audit menyeluruh, lalu serahkan tautan, jumlah kata, dan status. Jangan memindahkan draf ke `Novel/` sebelum ACC. Setelah ACC, pindahkan naskah yang disetujui tanpa mengubah prosa dan perbarui catatan serta terjemahan sesuai Pedoman.
 
 ## Urutan acuan
 
@@ -37,5 +38,5 @@ Untuk setiap pekerjaan, baca seluruh Pedoman terlebih dahulu, lalu PraKirim dan 
 ## Status naskah
 
 - Bab 1: ACC / canon.
-- Bab 2: diminta penulis; draf belum diserahkan dan belum canon.
+- Bab 2: draf tersimpan di Draft/002.md; belum ACC dan belum canon.
 - Terjemahan Inggris Bab 1: masih tertunda.
