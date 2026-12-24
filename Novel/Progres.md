@@ -9,7 +9,7 @@
 - Lin Tian berusia tujuh tahun pada malam kehancuran keluarga Lin.
 - Bab 2 — **Jejak yang Belum Padam** — mendapat **ACC penuh pada 24 Desember 2026** dan menjadi canon melalui [Novel/002.md](002.md). Sumber draf yang disetujui: [Draft/002.md](../Draft/002.md).
 - Jumlah Bab 2: **5.214 kata isi cerita**, dihitung berdasarkan pemisahan spasi, tanpa judul, pemisah adegan, atau penanda kutipan.
-- Bab 3 — **Gerbang di Ujung Aliran** — draf aktif tersimpan di [Draft/003.md](../Draft/003.md), berjumlah **5.509 kata isi cerita**. Status: **belum ACC, bukan canon**.
+- Bab 3 — **Gerbang di Ujung Aliran** — draf aktif tersimpan di [Draft/003.md](../Draft/003.md), berjumlah **5.512 kata isi cerita**. Status: **belum ACC, bukan canon**.
 - Terjemahan Inggris Bab 1 dan Bab 2 harus dibuat dari masing-masing sumber canon dan dicatat di webnovel/. Bab 1 harus diterjemahkan lebih dahulu agar penomoran publikasi berurutan.
 
 ## Ringkasan canon Bab 1
