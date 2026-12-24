@@ -1,41 +1,48 @@
 # Progres — Takhta di Atas Tulang Belulang
 
-**1 dari 3.000 bab disetujui · 6,560 kata isi cerita resmi.**
+**1 dari 3.000 bab disetujui · Bab 2 sedang menunggu penilaian penulis.**
 
 ## Status saat ini
 
-- Bab 1 mendapat **ACC penuh pada 24 Desember 2026**.
-- Naskah canon: [Novel/001.md](001.md). Salinan draf sumber tetap tersimpan di [Draft/001.md](../Draft/001.md).
-- Bab 1 — **Malam Ketika Pedang Padam** — 6,560 kata isi cerita, sebagaimana catatan penghitungan sebelumnya.
+- Bab 1 mendapat **ACC penuh pada 24 Desember 2026** dan menjadi canon melalui [Novel/001.md](001.md).
+- Bab 1 — **Malam Ketika Pedang Padam** — jumlah kata yang tercatat sebelumnya: 6.560.
 - Lin Tian berusia tujuh tahun pada malam kehancuran keluarga Lin.
-- **Bab 2 telah diminta penulis pada 24 Desember 2026.** Draf Bab 2 belum dibuat/diserahkan; statusnya belum canon. Titik sambung wajib: akhir Bab 1, Lin Tian dan lima anak lain berada di pos penjagaan tua, sementara Wen Shou telah pergi mencari kabar keluarga Lin.
-- Terjemahan Inggris Bab 1 belum dibuat; wajib diselesaikan dari naskah canon ini, dibagi pada titik adegan alami, lalu dicatat.
+- Bab 2 — **Jejak yang Belum Padam** — telah ditulis dan disimpan sebagai [Draft/002.md](../Draft/002.md) pada 24 Desember 2026.
+- Jumlah Bab 2: **7.043 kata isi cerita**, dihitung berdasarkan pemisahan spasi, tanpa judul, pemisah adegan, atau penanda kutipan.
+- Status Bab 2: **draf, belum ACC, bukan canon**. Jangan pindahkan ke Novel/ atau memperbarui fakta canon sebelum persetujuan penulis.
+- Terjemahan Inggris Bab 1 masih tertunda. Setelah pekerjaan Bab 2 diselesaikan sesuai arahan penulis, terjemahan harus dibuat dari sumber canon Bab 1 dan dicatat di webnovel/.
 
 ## Ringkasan canon Bab 1
 
 Keluarga Lin diserang kelompok bertopeng yang mencari seorang anak dan sebuah benda yang disembunyikan Lin Zhen. Lin Yue melarikan diri bersama anak-anak dan berusaha melindungi mereka. Lin Zhen bertahan di kediaman keluarga dan dibunuh setelah menolak mengungkap tempat benda itu disembunyikan. A-Lan membantu Lin Yue menghadapi pengejar, lalu tewas akibat luka tusuk. Lin Yue juga tewas setelah terluka parah dalam pertarungan. Lin Tian dan lima anak lainnya bersembunyi dan kemudian ditemukan Wen Shou dari Sekte Pedang Awan Biru. Wen Shou mengalahkan dua pengejar, membawa anak-anak ke pos penjagaan, dan berjanji mencari kabar orang tua Lin Tian.
 
-## Keadaan akhir dan konsekuensi terbuka
+## Ringkasan draf Bab 2 — belum canon
 
-- Lin Tian dan lima anak lain berada di pos penjagaan tua Sekte Pedang Awan Biru.
-- Wen Shou meninggalkan pos untuk mencari keluarga Lin dan menelusuri penyerang.
-- Kedua orang tua Lin Tian dan A-Lan telah meninggal.
-- Kediaman keluarga Lin terbakar dan tampak hancur.
-- Para penyerang mencari Lin Tian hidup-hidup serta sebuah benda yang lokasinya tidak diketahui.
-- Identitas, organisasi, tujuan lengkap para penyerang, dan benda yang dicari belum diketahui Lin Tian.
-- Nasib lima anak yang selamat setelah tiba di pos belum dikembangkan.
-- Kondisi luka Wen Shou di lengan kiri masih perlu dilacak bila ia kembali muncul.
-- Dua pengejar yang dilumpuhkan Wen Shou masih hidup ketika ditinggalkan: satu kehilangan kemampuan menggenggam akibat luka lengan bawah, satu tidak dapat berdiri akibat cedera/dislokasi lutut.
+Lin Tian dan lima anak lain masih berada di pos penjagaan tua setelah Wen Shou pergi. Dua murid penjaga, Sun Ke dan Gu Yan, berusaha melindungi mereka. Sekelompok penyerang menemukan pos itu; Sun Ke dan Gu Yan melawan, sementara Lin Tian membantu anak-anak berlindung. Mereka meninggalkan pos setelah serangan dan bergerak menuju pondok penyimpanan di kebun batu. Pengejar kembali menyergap mereka. Lin Tian tetap tidak mampu mengalahkan orang dewasa, tetapi membantu menghalangi penyerang agar anak-anak lain tidak tertangkap. Di pondok, sebuah kelompok lain menyamar sebagai utusan sekte dan menyerang. Sun Ke dan Gu Yan terluka; kelompok anak-anak terpaksa melarikan diri melalui jalur belakang. Bab berakhir ketika mereka menuju jalur sekte tanpa tempat berlindung, sementara Wen Shou belum kembali.
+
+## Catatan kesinambungan sementara untuk draf (belum canon)
+
+Catatan berikut hanya berlaku jika Bab 2 mendapat ACC:
+- Lin Tian tetap berusia tujuh tahun. Pergelangan tangan kanan terkilir/membengkak akibat tendangan; goresan ringan pada lengan kiri telah dibersihkan dan dibalut.
+- Lin Bo tetap mengalami cedera pergelangan kaki yang tidak patah; ia berjalan dengan lambat.
+- Anak perempuan kecil mengalami bibir pecah setelah terlempar saat penyergapan.
+- Sun Ke mengalami luka pada sisi tubuh, lengan kanan, bahu kiri, dan sisi bawah tulang rusuk; ia masih mampu berjalan dengan susah payah.
+- Gu Yan mengalami luka pada lengan kiri dan paha kanan; geraknya terbatas.
+- Di pos penjagaan: satu penyerang tewas, satu penyerang pingsan, dua penyerang melarikan diri.
+- Di jalur lereng: satu penyerang mengalami luka berat pada lengan bawah dan kerusakan lutut, lalu ditinggalkan dalam keadaan terikat; pemanah yang terluka mundur ke semak.
+- Di pondok penyimpanan: penyerang menyamar dengan lambang sekte palsu; status akhir semua penyerang belum dipastikan karena kelompok melarikan diri ketika bangunan terbakar.
+- Sun Ke dan Gu Yan masih bersama Lin Tian serta lima anak lainnya saat akhir draf.
+- Wen Shou belum kembali dan belum diketahui apakah ia menerima kabar tentang serangan terhadap pos.
 
 ## Catatan editorial
 
-- Revisi 24 Desember 2026 memperjelas koreografi, luka, dan kematian. Pertarungan Lin Yue yang sebelumnya berulang disusun ulang.
-- Standar kekerasan eksplisit tercatat dalam Pedoman.md dan checklist PraKirim.md.
-- ACC menetapkan Novel/001.md sebagai sumber canon. Jika ada perbedaan, naskah Novel yang disetujui menjadi acuan.
-- Novel/README.md diperbarui untuk menghapus status clean sheet yang sudah tidak berlaku dan mencatat Bab 1 sebagai canon serta permintaan Bab 2 sebagai pekerjaan yang belum selesai.
+- README diperbarui untuk mencerminkan Bab 1 ACC dan Bab 2 sebagai draf aktif.
+- Bab 2 dirancang menyambung langsung dari akhir Bab 1, tanpa lompatan waktu.
+- Draf memakai pergantian POV yang ditandai pada adegan pertarungan ketika fokus berpindah dari Lin Tian ke Sun Ke, lalu kembali.
+- CharacterBible dan Kesinambungan canon belum diubah karena Bab 2 belum ACC.
 
 ## Catatan terjemahan
 
-- Sumber: Novel/001.md.
+- Sumber Bab 1: Novel/001.md.
 - Status: belum diterjemahkan.
 - Target: pecah menjadi bab Inggris sekitar 2.300–2.700 kata pada akhir adegan alami; seluruh isi sumber diterjemahkan tepat satu kali.
