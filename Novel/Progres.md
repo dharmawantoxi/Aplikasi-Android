@@ -1,6 +1,6 @@
 # Progres — Takhta di Atas Tulang Belulang
 
-**2 dari 3.000 bab disetujui · Bab 2 menjadi canon pada 24 Desember 2026.**
+**3 dari 3.000 bab disetujui · Bab 3 menjadi canon pada 24 Desember 2026.**
 
 ## Status saat ini
 
@@ -9,8 +9,8 @@
 - Lin Tian berusia tujuh tahun pada malam kehancuran keluarga Lin.
 - Bab 2 — **Jejak yang Belum Padam** — mendapat **ACC penuh pada 24 Desember 2026** dan menjadi canon melalui [Novel/002.md](002.md). Sumber draf yang disetujui: [Draft/002.md](../Draft/002.md).
 - Jumlah Bab 2: **5.214 kata isi cerita**, dihitung berdasarkan pemisahan spasi, tanpa judul, pemisah adegan, atau penanda kutipan.
-- Bab 3 — **Gerbang di Ujung Aliran** — draf aktif tersimpan di [Draft/003.md](../Draft/003.md), berjumlah **5.141 kata isi cerita**. Status: **belum ACC, bukan canon**.
-- Terjemahan Inggris Bab 1 dan Bab 2 harus dibuat dari masing-masing sumber canon dan dicatat di webnovel/. Bab 1 harus diterjemahkan lebih dahulu agar penomoran publikasi berurutan.
+- Bab 3 — **Gerbang di Ujung Aliran** — mendapat **ACC penuh pada 24 Desember 2026** dan menjadi canon melalui [Novel/003.md](003.md). Sumber yang disetujui: [Draft/003.md](../Draft/003.md). Jumlah: **5.143 kata isi cerita**, dihitung berdasarkan pemisahan spasi tanpa judul, pemisah adegan, atau penanda kutipan.
+- Terjemahan Inggris Bab 1 dan Bab 2 masih tertunda. Bab 3 juga menunggu giliran; penomoran WebNovel harus tetap berurutan dari sumber canon Bab 1.
 
 ## Ringkasan canon Bab 1
 
@@ -45,9 +45,9 @@ Fakta berikut ditetapkan oleh naskah Bab 2 yang telah mendapat ACC:
 
 ## Catatan terjemahan
 
-- Sumber Bab 1: Novel/001.md.
-- Status: belum diterjemahkan.
-- Target: pecah menjadi bab Inggris sekitar 2.300–2.700 kata pada akhir adegan alami; seluruh isi sumber diterjemahkan tepat satu kali.
+- Sumber canon: Novel/001.md, Novel/002.md, dan Novel/003.md.
+- Status: terjemahan Bab 1 dan Bab 2 belum dimulai; Bab 3 menunggu giliran setelah keduanya agar nomor WebNovel berurutan.
+- Ikuti webnovel/README.md: pecah di akhir adegan alami, target 2.300–2.700 kata isi cerita per bab Inggris, dan pastikan seluruh sumber diterjemahkan tepat satu kali.
 
 
 - 24 Desember 2026 — PraKirim.md diperkuat dengan protokol operasional wajib Gerbang A–F: kunci acuan sebelum menulis, rancang fungsi adegan, uji kebutuhan setiap dialog, tulis dalam batas fakta yang ditetapkan, lakukan dua putaran audit, lalu audit ulang dan hentikan penyerahan jika masih ada temuan. Penekanan khusus: jangan membangun rentetan tanya-jawab untuk menjelaskan keadaan kepada pembaca; utamakan tindakan/narasi bila lebih alami. Ini memperjelas pelaksanaan Pedoman yang sudah ada, bukan mengubah canon atau status Bab 2.
@@ -56,19 +56,20 @@ Fakta berikut ditetapkan oleh naskah Bab 2 yang telah mendapat ACC:
 - 24 Desember 2026 — Bab 2 ditulis ulang utuh sesuai arahan penulis dan protokol Gerbang A–F. Dialog tanya-jawab berulang dipangkas; konflik disusun melalui tiga tekanan berurutan: serangan ke pos, penyergapan di lereng, dan penyamaran utusan di pondok. Status luka, posisi, pengetahuan, jumlah anak, dan hasil tiap bentrokan diselaraskan dalam draf. Status pada saat penulisan ulang masih draf; Bab 2 kemudian mendapat ACC penuh pada 24 Desember 2026.
 
 
-## Ringkasan sementara draf Bab 3 — belum canon
+## Ringkasan canon Bab 3 — ACC 24 Desember 2026
 
 Lin Tian, Sun Ke, Gu Yan, dan lima anak lainnya melanjutkan perjalanan melalui aliran air setelah melarikan diri dari pondok yang terbakar. Luapan mendadak dari hulu memaksa mereka keluar dari dasar aliran. Lin Bo tergelincir dan terseret arus; Lin Tian dan Gu Yan menyelamatkannya dengan bantuan Sun Ke, tetapi kantong obat serta sisa kain pembalut hanyut. Lin Tian kembali membuka luka di lengan kirinya, pergelangan kaki Lin Bo semakin bengkak, Gu Yan memperberat rasa sakit pada kaki kanannya, dan kehilangan darah membuat Sun Ke semakin lemah. Mereka mencapai penanda batas Sekte Pedang Awan Biru dan ditemukan regu patroli yang dipimpin Zhou Kai. Setelah mendapat perawatan di Pos Patroli Timur, mereka dibawa melewati gerbang utama Sekte Pedang Awan Biru. Sun Ke masih hidup dan dirawat, Gu Yan juga mendapat perawatan, sedangkan Lin Tian dan lima anak lainnya ditempatkan di ruang istirahat. Wen Shou belum kembali; Han Yu, murid Puncak Seribu Jalan, menyatakan bahwa kabar kedatangan mereka akan diteruskan dan orang akan dikirim menyusuri jalur yang dilewati Pemimpin Puncak.
 
-### Catatan sementara draf Bab 3 — bukan canon
+### Catatan kesinambungan Bab 3
 - Lin Tian tetap berusia tujuh tahun. Pergelangan tangan kanan masih terkilir; luka di lengan kiri kembali terbuka dan telapak tangan kirinya tergores akar saat menyelamatkan Lin Bo dari arus.
 - Lin Bo masih mengalami cedera pergelangan kaki. Anak perempuan kecil masih mengalami luka pada bibir.
 - Sun Ke masih mengalami seluruh luka dari Bab 2. Ia kehilangan lebih banyak darah saat menahan Gu Yan dengan sabuk ketika luapan menerjang, lalu harus dibawa dengan tandu. Ia masih hidup pada akhir draf.
 - Gu Yan masih mengalami luka pada lengan kiri dan paha kanan. Ia memperberat rasa sakit pada kaki kanan saat menyelamatkan Lin Bo dari arus, tanpa luka baru yang dipastikan. Tongkat patahnya berhasil diambil kembali; ia kemudian berjalan dengan tongkat baru yang dipinjamkan tabib.
 - Di aliran, luapan mendadak menyeret kantong obat dan sisa kain pembalut. Lin Tian, Gu Yan, dan Sun Ke menyelamatkan Lin Bo dari arus. Tidak ada bentrokan dengan pengejar di aliran dan tidak ada tawanan yang ditinggalkan.
 - Dua kendi air dari pos ditinggalkan di pondok saat rombongan melarikan diri dari kebakaran. Kantong obat dan sisa kain pembalut yang sempat dibawa kemudian hanyut saat luapan sungai; sabuk Sun Ke tertinggal terikat pada akar di tepi aliran.
-- Zhou Kai diperkenalkan sebagai pemimpin regu patroli jalur timur. Han Yu diperkenalkan sebagai murid Puncak Seribu Jalan. Keduanya masih berstatus tokoh draf sampai Bab 3 mendapat ACC.
-- Akhir draf: rombongan sudah melewati gerbang utama Sekte Pedang Awan Biru, tetapi belum dibawa ke Puncak Seribu Jalan. Wen Shou belum kembali.
+- Zhou Kai diperkenalkan sebagai pemimpin regu patroli jalur timur. Han Yu diperkenalkan sebagai murid Puncak Seribu Jalan. Keduanya menjadi tokoh canon setelah Bab 3 mendapat ACC.
+- Akhir Bab 3: rombongan sudah melewati gerbang utama Sekte Pedang Awan Biru, tetapi belum dibawa ke Puncak Seribu Jalan. Wen Shou belum kembali.
 
-- 24 Desember 2026 — Setelah evaluasi bahwa adegan pertarungan di aliran masih mengulang pola Bab 2, konflik utama Draft/003.md dibangun ulang sebagai penyelamatan saat luapan sungai mendadak. Struktur penyergapan, duel penjaga, lawan tewas, dan tawanan yang ditinggalkan dihapus. Konsekuensi baru: Lin Bo hampir hanyut, kantong obat dan kain pembalut hilang, luka Lin Tian terbuka lagi, dan kondisi Sun Ke memburuk. Bab 3 tetap draf, bukan canon.
+- 24 Desember 2026 — Setelah evaluasi bahwa adegan pertarungan di aliran masih mengulang pola Bab 2, konflik utama Draft/003.md dibangun ulang sebagai penyelamatan saat luapan sungai mendadak. Struktur penyergapan, duel penjaga, lawan tewas, dan tawanan yang ditinggalkan dihapus. Konsekuensi baru: Lin Bo hampir hanyut, kantong obat dan kain pembalut hilang, luka Lin Tian terbuka lagi, dan kondisi Sun Ke memburuk. Bab 3 kemudian mendapat ACC penuh pada 24 Desember 2026 dan menjadi canon.
 - 24 Desember 2026 — Pola sapaan Lin Tian kepada Wen Shou ditetapkan menjadi “Paman Wen Shou” dalam dialog, baik saat menyapa langsung maupun saat menyebutnya kepada pihak ketiga. Pedoman dan CharacterBible diperbarui; dua dialog terkait pada Draft/003.md diperbaiki. Nama Wen Shou tetap digunakan dalam narasi dan gelar tokoh lain tetap mengikuti kedudukan serta situasi.
+- 24 Desember 2026 — Bab 3 mendapat ACC penuh. Draft/003.md disalin tanpa perubahan prosa ke Novel/003.md. Fakta mengenai luapan sungai, penyelamatan Lin Bo, kehilangan kantong obat dan kain pembalut, perawatan di Pos Patroli Timur, masuknya rombongan ke Sekte Pedang Awan Biru, serta kemunculan Zhou Kai dan Han Yu menjadi canon.
