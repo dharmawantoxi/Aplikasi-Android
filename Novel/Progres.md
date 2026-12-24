@@ -206,17 +206,17 @@ Editor menegaskan bahwa draf memakai bahasa Indonesia yang tidak pernah dipakai 
 | lelaki, pria | laki-laki | 72 |
 | telah | sudah | 40 |
 | namun | tetapi | 21 |
-| hingga | sampai | 13 |
-| jika, bila | kalau | 21 |
-| melalui | lewat | 16 |
+| hingga | sampai | 10 |
+| jika, bila | kalau | 18 |
+| melalui | lewat | 14 |
 | dapat (untuk kemampuan) | bisa, sanggup | 27 |
 | menyahut, sahut, ujar, seru | menjawab, jawab, kata, teriak | 15 |
-| bilah (untuk pedang) | pedang, mata pedang | 27 |
+| bilah (untuk pedang) | pedang, mata pedang | 24 |
 | menghunus, terhunus, menyarungkan | mencabut, sudah dicabut, memasukkan ke sarung | 7 |
 | pembaringan | tempat tidur | 2 |
 | pelita | lampu minyak | 3 |
-| koridor | lorong | 4 |
-| ventilasi | lubang angin | 8 |
+| koridor | lorong | 3 |
+| ventilasi | lubang angin | 7 |
 | kusen | bingkai pintu | 1 |
 | tengkuk | belakang leher | 1 |
 | nyeri | sakit | 3 |
@@ -227,9 +227,9 @@ Editor menegaskan bahwa draf memakai bahasa Indonesia yang tidak pernah dipakai 
 | jadwal, instruksi, stabil, prinsip, dicatat | giliran, perintah, goyah, cara, diterima | 5 |
 | mematung | berdiri diam | 1 |
 | terkulai, tertekuk, terpelintir, tercecer, terpelanting | lemas, menekuk, diputar paksa, berserakan, jatuh | 10 |
-| meringis, mengatupkan rahang, mendekapkan, beringsut, merogoh, memapah | menahan sakit, menutup mulut rapat-rapat, menempelkan ke dada, bergerak, memasukkan tangan, membantu berjalan | 11 |
+| meringis, mengatupkan rahang, mendekapkan, beringsut, merogoh, memapah | menahan sakit, menutup mulut rapat-rapat, menempelkan ke dada, bergerak, memasukkan tangan, membantu berjalan | 12 |
 | sejenak, seketika, terdiam | sebentar, langsung, diam | 5 |
-| tersebut, terdapat, demikian, adalah, hendak, enggan, barangkali, adakah | itu, ada, begitu, dihapus, mau, berat hati, mungkin, ada | 26 |
+| tersebut, terdapat, demikian, adalah, hendak, enggan, barangkali, adakah | itu, ada, begitu, dihapus, mau, berat hati, mungkin, ada | 27 |
 | persoalan, kesungguhan, ketidakpastian, ketidaktahuan, tewas | masalah, tekad, tidak tahu apa yang akan terjadi, tidak tahu nasib mereka, mati | 9 |
 
 Preposisi “pada” juga ditelusuri satu per satu: dari 59 pemakaian tinggal 1, dan sisanya sudah diganti “di” atau “ke”.
