@@ -1,10 +1,10 @@
 # Progres — Takhta di Atas Tulang Belulang
 
-**3 dari 3.000 bab disetujui · Naskah revisi Bab 1–3 mendapat ACC penuh pada 24 Desember 2026.**
+**3 dari 3.000 bab disetujui · ACC penuh Bab 1–3 dikonfirmasi editor pada 24 Desember 2026, mencakup seluruh perubahan terakhir pada naskah resmi.**
 
 ## Status saat ini
 
-- Bab 1 mendapat **ACC penuh pada 24 Desember 2026** dan menjadi canon melalui [Novel/001.md](001.md).
+- Bab 1 mendapat **ACC penuh pada 24 Desember 2026**, dikonfirmasi ulang setelah perubahan terakhir, dan menjadi canon melalui [Novel/001.md](001.md).
 - Bab 1 — **Malam Ketika Pedang Padam** — naskah revisi mendapat ACC penuh pada 24 Desember 2026; jumlah kata isi cerita kini **7.931** (sebelumnya 6.560). Salinan sumber: [Draft/001.md](../Draft/001.md).
 - Lin Tian berusia tujuh tahun pada malam kehancuran keluarga Lin.
 - Bab 2 — **Jejak yang Belum Padam** — mendapat **ACC penuh pada 24 Desember 2026** dan menjadi canon melalui [Novel/002.md](002.md). Sumber draf yang disetujui: [Draft/002.md](../Draft/002.md).
@@ -77,6 +77,19 @@ Lin Tian, Sun Ke, Gu Yan, dan lima anak lainnya melanjutkan perjalanan melalui a
 - 24 Desember 2026 — Setelah evaluasi bahwa adegan pertarungan di aliran masih mengulang pola Bab 2, konflik utama Draft/003.md dibangun ulang sebagai penyelamatan saat luapan sungai mendadak. Struktur penyergapan, duel penjaga, lawan tewas, dan tawanan yang ditinggalkan dihapus. Konsekuensi baru: Lin Bo hampir hanyut, kantong obat dan kain pembalut hilang, luka Lin Tian terbuka lagi, dan kondisi Sun Ke memburuk. Bab 3 kemudian mendapat ACC penuh pada 24 Desember 2026 dan menjadi canon.
 - 24 Desember 2026 — Pola sapaan Lin Tian kepada Wen Shou ditetapkan menjadi “Paman Wen Shou” dalam dialog, baik saat menyapa langsung maupun saat menyebutnya kepada pihak ketiga. Pedoman dan CharacterBible diperbarui; dua dialog terkait pada Draft/003.md diperbaiki. Nama Wen Shou tetap digunakan dalam narasi dan gelar tokoh lain tetap mengikuti kedudukan serta situasi.
 - 24 Desember 2026 — Bab 3 mendapat ACC penuh. Draft/003.md disalin tanpa perubahan prosa ke Novel/003.md. Fakta mengenai luapan sungai, penyelamatan Lin Bo, kehilangan kantong obat dan kain pembalut, perawatan di Pos Patroli Timur, masuknya rombongan ke Sekte Pedang Awan Biru, serta kemunculan Zhou Kai dan Han Yu menjadi canon.
+
+## ACC Bab 1–3 dikonfirmasi ulang — 24 Desember 2026
+
+Editor kembali memberi ACC untuk Bab 1, Bab 2, dan Bab 3 setelah dua perubahan terakhir dikerjakan. ACC ini menegaskan bahwa **teks naskah resmi yang berlaku sekarang sudah disetujui seluruhnya**, termasuk dua perubahan yang diperintahkan editor sesudah ACC pertama:
+
+1. Nama teknik ditulis di dalam tanda petik — Teknik “Halilintar Pemutus Nadi”, Ilmu Pedang “Naga Tidur”.
+2. Kata “jurus” diganti menjadi “teknik” di seluruh naskah dan dialog.
+
+**Tidak ada yang perlu disalin ulang.** `Novel/001.md`, `Novel/002.md`, dan `Novel/003.md` sudah identik byte demi byte dengan salinan sumbernya di `Draft/001.md`, `Draft/002.md`, dan `Draft/003.md`; keadaan itu diperiksa lagi pada ACC ini dan tetap berlaku. Jadi tidak ada perubahan naskah yang menyertai ACC ini.
+
+**Keadaan canon yang disetujui.** Bab 1 **7.931** kata isi cerita, Bab 2 **5.990**, Bab 3 **5.906**, seluruhnya **19.827**. Tanda petik berimbang 225/225, 66/66, dan 113/113; tidak ada tanda petik lurus; tidak ada spasi ganda atau baris kosong berturut-turut. Kata “jurus” tidak muncul lagi di ketiga bab; nama teknik ditulis dengan tanda petik sesuai Pedoman.
+
+**Terjemahan Inggris tetap ditahan.** Perintah editor “untuk terjemahan tunggu perintah saya” belum dicabut, dan ACC kali ini tidak menyebut terjemahan. Karena itu `webnovel/` tidak disentuh dan tidak ada bab yang diterjemahkan. Penerjemahan baru dimulai bila editor memerintahkannya secara tersendiri.
 
 ## ACC naskah revisi Bab 1–3 — 24 Desember 2026
 
