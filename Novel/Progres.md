@@ -69,3 +69,5 @@ Lin Tian, Sun Ke, Gu Yan, dan lima anak lainnya melanjutkan perjalanan melalui a
 - Dua kendi air dari pos ditinggalkan di pondok saat rombongan melarikan diri dari kebakaran. Kantong obat dan sisa kain pembalut tetap dibawa.
 - Zhou Kai diperkenalkan sebagai pemimpin regu patroli jalur timur. Han Yu diperkenalkan sebagai murid Puncak Seribu Jalan. Keduanya masih berstatus tokoh draf sampai Bab 3 mendapat ACC.
 - Akhir draf: rombongan sudah melewati gerbang utama Sekte Pedang Awan Biru, tetapi belum dibawa ke Puncak Seribu Jalan. Wen Shou belum kembali.
+
+- 24 Desember 2026 — Adegan pertarungan di aliran pada Draft/003.md dirancang ulang agar tidak mengulang pola duel Bab 2. Penyerang membagi sasaran dan memakai busur untuk menahan pergerakan; Sun Ke menghindari adu serangan panjang karena luka, Gu Yan memakai celah medan untuk menghambat tombak, dan Lin Tian memindahkan anak-anak keluar dari garis tembak. Hasil sementara tetap satu penyerang tewas dan satu pemanah terluka serta ditinggalkan terikat. Status Bab 3 tetap draf, bukan canon.
