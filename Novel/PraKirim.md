@@ -161,7 +161,11 @@ Baca ulang utuh tanpa mengandalkan catatan. Di mana pembaca kehilangan arah, per
 - [ ] Perubahan cara bicara memiliki sebab yang tampak dalam perkembangan karakter.
 
 ## 9. Audit identitas martial arts dan keterlihatan kekuatan
-- [ ] Bab terasa sebagai bagian dari novel martial arts/xianxia, bukan drama sehari-hari yang hanya memiliki konflik keluarga.
+- [ ] Bab terasa sebagai bagian dari novel martial arts/xianxia, bukan drama sehari-hari yang hanya memiliki konflik keluarga. **Diuji dengan cara yang tidak bisa ditipu: adakah satu hal dalam bab ini yang tidak bisa dilakukan manusia sungguhan?** Bila tidak ada, bab ini gagal butir ini.
+- [ ] Setiap pertarungan memuat paling sedikit satu wujud tenaga dalam yang terlihat, terdengar, atau terasa (garis tipis di udara, udara memutih, bunyi seperti tali putus, debu terangkat). Rinciannya di `Kekuatan.md`.
+- [ ] Tidak ada pertarungan yang seluruhnya bisa dilakukan orang sungguhan tanpa tenaga dalam.
+- [ ] Nama teknik tidak dipakai sebagai pengganti gerakan; gerakannya terlihat lebih dulu, namanya menyusul.
+- [ ] Fantasy tidak menghapus bahaya: besi tetap memotong, panah tetap membunuh, dan pemakaian tenaga dalam berbiaya.
 - [ ] Dunia persilatan memengaruhi kehidupan, aturan, status, sumber daya, hubungan, ancaman, dan keputusan tokoh.
 - [ ] Kekuatan karakter diperlihatkan lewat tindakan, teknik, kontrol tubuh/tenaga, taktik, hasil, dan batas kemampuan; bukan hanya disebutkan lewat gelar atau narasi.
 - [ ] Perbedaan tingkat kemampuan terasa dan konsisten. Kesenjangan kekuatan memiliki dampak nyata; kemenangan tidak diberikan tanpa alasan dan biaya.

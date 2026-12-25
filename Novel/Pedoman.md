@@ -158,6 +158,23 @@ Tulis satu bab utuh per giliran. Bangun adegan berdasarkan visi cerita dan sebab
 
 Narator bukan anggota keluarga tokoh. Di luar ucapan langsung, gunakan nama atau hubungan yang memang telah ditetapkan dalam cerita yang berlaku. Pertahankan orang ketiga terbatas dengan pergantian fokus antaradegan yang jelas. Perlihatkan kejadian langsung tanpa terus mengantarkannya dengan “tokoh melihat/mendengar”. Bangun ruang lewat pergerakan, bukan inventaris. Tuntun perhatian pembaca dari pemicu ke reaksi dan akibat dengan gerakan utuh, tempo bervariasi, serta jeda emosional. Simpan perhitungan teknis di catatan kerja. Pangkas adegan dan kalimat pengisi sebelum memangkas detail penting bagi ruang, aksi, luka, dan sebab-akibat. Uji sebutan narator, kejernihan ruang, urutan tindakan, pengulangan, dan kelancaran setiap sambungan pada versi final.
 
+## Fantasy wajib kelihatan — aturan wajib
+
+Ditetapkan editor 24 Desember 2026: **“pertarungan tehnik yang digunakan terlalu sederhana dan realistis, tidak ada fantasy martial arts nya sama sekali… ini seperti ketika kita melihat kungfu shaolin di dunia nyata, kungfu itu terlihat biasa saja… tapi saat kita membaca tehnik shaolin di novel novel sangat hebat dan megah. realisme dalam novel ini membunuh fantasy.”**
+
+Aturannya:
+
+1. **Setiap pertarungan wajib memuat paling sedikit satu hal yang tidak bisa dilakukan manusia biasa.** Kalau seluruh pertarungan bisa dilakukan orang sungguhan, pertarungan itu belum ditulis.
+2. **Tulis yang terlihat, bukan mekanikanya.** Jangan menjelaskan jangkauan, berat tubuh, dan pijakan seperti buku pedoman. Tulis apa yang tampak dan apa yang terdengar: garis tipis di udara, udara yang memutih, bunyi seperti tali putus, debu yang terangkat.
+3. **Nama teknik muncul sesudah gerakannya terlihat,** bukan sebagai pengganti gerakan.
+4. **Setiap teknik bernama memakai tenaga dalam dan meninggalkan jejak.** Teknik tanpa jejak bukan teknik bernama, melainkan gerakan biasa yang diberi nama.
+5. **Batas teknik ditunjukkan lewat kegagalan yang kelihatan,** bukan lewat penjelasan.
+6. **Fantasy menambah kehebatan, bukan menghapus bahaya.** Bilah baja tetap memotong dan panah tetap membunuh.
+
+Rincian sistemnya ada di [Kekuatan.md](Kekuatan.md).
+
+**Kegagalan yang harus diingat.** Aturan “bab terasa sebagai novel martial arts/xianxia” sudah ada di `PraKirim.md` §9 sejak awal. Saya memenuhinya secara hurufiah — memberi nama teknik dan menyebut hierarki kekuatan — sambil menulis empat bab tanpa satu pun unsur fantasy. Ini kegagalan yang sama seperti daftar kata terlarang: aturan dipenuhi di atas kertas, bukan di dalam naskah.
+
 ## Hierarki kekuatan — berlaku untuk semua pihak
 
 Nilai kemampuan dari prestasi dan kondisi nyata, bukan jabatan. Pendekar kelas atas mendominasi prajurit biasa, bahkan dalam jumlah besar. Pasukan terlatih bisa menuntut keseriusan; formasi khusus hanya mengancam bila cara kerjanya relevan dan sudah dibangun. Antarlawan sekelas, pengalaman, teknik, siasat dan kondisi menentukan. Melawan kekuatan jauh di atasnya, lolos saja bisa menjadi kemenangan. Ini pedoman relatif, bukan rumus jumlah lawan.

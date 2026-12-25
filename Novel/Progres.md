@@ -18,6 +18,40 @@
 - Pemeriksaan wajib: sejak 24 Desember 2026 setiap bab baru dan setiap revisi wajib melewati seluruh daftar periksa di [PraKirim.md](PraKirim.md), termasuk “Daftar periksa wajib tiap bab (A–H)” di akhir dokumen; hasilnya dicatat dalam daftar temuan internal. Daftar itu dipakai pula untuk menilai Bab 1–3 di bawah ini.
 - Cara memeriksa draf revisi: naskah dibaca ulang paragraf demi paragraf, setiap dialog diuji penutur dan lawan bicaranya, luka dan benda setiap tokoh ditelusuri dari awal sampai akhir bab, keadaan keluar tiap bab dicocokkan dengan masuk bab berikutnya, lalu dijalankan pemeriksaan mekanis (jumlah kata, keseimbangan tanda kutip, spasi, baris kosong, kalimat terulang). Hasil akhirnya ada pada butir “Hasil pemeriksaan terakhir” dan pada “Pemeriksaan ulang menyeluruh putaran kedua” di akhir bagian ini.
 
+## Sistem tenaga dalam dan fantasy pertarungan — 24 Desember 2026
+
+Editor membaca keempat bab lalu menilai bahwa seluruh pertarungannya gagal sebagai cerita silat: **“pertarungan tehnik yang digunakan terlalu sederhana dan realistis, tidak ada fantasy martial arts nya sama sekali, ini seperti ketika kita melihat kungfu shaolin di dunia nyata, kungfu itu terlihat biasa saja tidak ada yang hebat atau megah, tapi saat kita membaca tehnik shaolin di novel novel sangat hebat dan megah ini yang saya maksud fantasy, realisme dalam novel ini membunuh fantasy.”**
+
+**Bukti bahwa editor benar.** Keempat bab diperiksa dengan pencarian kata. Dalam **23.210 kata**, kata-kata ini tidak muncul satu kali pun: *tenaga dalam* — 0; *dantian* — 0; *aura* — 0; *sinar* — 0; *melayang* — 0. Satu-satunya kata *nadi* ada di dalam nama teknik, bukan di dalam cerita. Seluruh teknik yang bernama ternyata gerakan fisik biasa:
+
+| Teknik | Yang sebenarnya terjadi di naskah |
+| --- | --- |
+| Teknik “Halilintar Pemutus Nadi” | Pedang menyapu batang tombak ke samping, lalu mengiris urat penggerak jari. |
+| Teknik “Pedang Dua Bayangan” | Tebasan lurus yang dibelokkan ke sasaran lain. |
+| Teknik “Awan Rendah Memutus Langkah” | Tongkat menyandung kaki orang yang sedang melangkah. |
+
+**Kegagalan yang harus dicatat, dan ini kegagalan yang berulang.** Aturan “bab terasa sebagai bagian dari novel martial arts/xianxia” sudah ada di `PraKirim.md` §9 sejak awal. Saya memenuhinya secara hurufiah — memberi nama teknik, menyebut hierarki kekuatan, memastikan duel punya akibat — sambil menulis empat bab tanpa satu pun unsur fantasy. Ini penyakit yang sama seperti daftar kata terlarang: aturan dipenuhi di atas kertas, bukan di dalam naskah. Daftar periksa tidak bisa menangkap “apakah ini terasa hebat”; hanya membaca yang bisa.
+
+**Yang dibangun: `Novel/Kekuatan.md`.** Dokumen baru berisi sistem tenaga dalam untuk seluruh novel: prinsip dasar, tiga tingkat (tenaga kasar, tenaga dalam, sari puncak), nadi dan akibatnya bila putus, biaya pemakaian, batas kekuatan yang menjaga cerita tetap cerita silat dan bukan cerita dewa, wujud fantasy untuk keempat teknik yang sudah bernama, dan aturan penulisan pertarungan.
+
+**Bukti penerapan di Bab 4.** Teknik “Awan Rendah Memutus Langkah” ditulis ulang dari nol.
+
+| Sebelum | Sesudah |
+| --- | --- |
+| Gu Yan merendahkan tongkatnya sampai **rebah di lantai**, tepat di tempat kaki Ma Yao akan menapak. Kaki Ma Yao menapak di atas tongkat yang bulat, dan telapak kakinya tergelincir. | Gu Yan menggeser tongkatnya rendah, setinggi mata kaki, dan menahannya di sana. **Udara di bawah tongkat itu memutih. Garis tipis seperti kabut membentang mendatar, setinggi mata kaki, dari tongkat ke kedua sisi pintu.** |
+| Berat tubuh Ma Yao sudah berpindah ke depan, tetapi kakinya tidak lagi punya pijakan. | **Tidak ada tulang yang patah dan tidak ada darah yang keluar.** Kaki Ma Yao masih menempel di tubuhnya, tetapi **mulai dari bawah lutut tidak ada lagi yang menjawab.** |
+| — | **Lin Tian belum pernah melihat orang jatuh tanpa ada yang memukulnya.** |
+| “Aku menaruh tongkatku di tempat kakinya harus menapak…” | “**Garis yang keluar dari tongkatku memutus nadi di mata kakinya.** Kakinya tidak terluka. Ia hanya tidak lagi menjawab.” |
+| “Karena di tempat terbuka aku tidak tahu di mana kakinya akan menapak…” | “Karena garis itu hanya sepanjang tongkatku… **Tenaga di dantianku hampir habis sejak di lereng. Aku hanya kuat sekali.**” |
+
+Sekarang ada tiga hal di adegan itu yang tidak bisa dilakukan manusia sungguhan: udara yang memutih, nadi yang putus tanpa luka, dan seorang penjaga yang jatuh tanpa ada yang memukulnya.
+
+**Aturan baru yang dipasang.** `Pedoman.md` mendapat bagian **“Fantasy wajib kelihatan — aturan wajib”** berisi enam butir, termasuk ujian yang tidak bisa ditipu: *adakah satu hal dalam bab ini yang tidak bisa dilakukan manusia sungguhan?* `PraKirim.md` §9 mendapat empat butir periksa baru, sehingga daftar periksa menjadi **269 butir**. `Teknik.md` mencatat wujud tenaga untuk keempat teknik. `README.md` mendaftarkan `Kekuatan.md` sebagai dokumen canon.
+
+**Yang belum dikerjakan dan menunggu keputusan editor.** Bab 1, 2, dan 3 masih realistis sepenuhnya. Ketiga bab itu sudah ACC, sehingga mengubahnya membatalkan ACC Bab 1–3 dan ACC harus dimintakan ulang. Wujud fantasy untuk ketiga teknik di bab-bab itu sudah ditetapkan di `Kekuatan.md` dan `Teknik.md` sebagai rencana, belum masuk naskah.
+
+**Keadaan Bab 4 sekarang.** **3.338 kata isi cerita**; tanda petik melengkung 100 berimbang, tanda petik lurus ASCII 0; konjungsi terlarang di awal kalimat 0; “ambang” 0; “diayunkan” 0; “tulang kering” 0. Porsi dialog 1.163 kata atau 34,8% dalam 100 giliran. **Bab 4 tetap draf dan belum ACC.**
+
 ## Prinsip Teknik Awan Rendah Memutus Langkah diperbaiki — 24 Desember 2026
 
 Editor menilai nama tekniknya sudah bagus, tetapi eksekusinya gagal: **“bukan kah ini hanya tehnik menyandung kaki orang yang sedang berjalan, konyol sekali.”** Editor benar. Yang ditulis sebelumnya adalah tongkat yang **memukul tulang kering** orang yang sedang melangkah. Itu bukan teknik, melainkan menyandung orang, lalu diberi nama megah. Jarak antara namanya dan isinya terlalu lebar.
