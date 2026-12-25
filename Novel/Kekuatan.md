@@ -25,9 +25,13 @@ Akibatnya nama-nama itu hanya nama. Yang dibaca pembaca adalah pertarungan yang 
 5. **Setiap pemakaian berbiaya.**
 6. **Tenaga dalam tidak membuat orang kebal.** Bilah baja tetap memotong. Orang yang lebih kuat tenaganya tetap bisa mati karena panah di punggung.
 
-## Tangga kekuatan: dari wuxia ke xianxia
+## Skala kekuatan: wuxia yang berlaku sekarang, rancangan xianxia di atasnya
 
-`Pedoman.md` menetapkan bahwa novel ini **berkembang dari wuxia menuju xianxia**. Karena itu kekuatan di dunia ini bukan tiga tingkat yang berhenti di pendekar, melainkan **tangga yang terus naik**. Yang ditulis di Bab 1–4 baru anak tangga kedua dan ketiga; di atasnya masih ada langit.
+`Pedoman.md` menetapkan dua hal sekaligus. Pertama, novel ini **berkembang dari wuxia menuju xianxia**. Kedua, pada bab pembuka kekuatan diperlihatkan **tanpa mengungkap seluruh sistem ranah** (“Peta suara tokoh dan skala kekuatan”).
+
+Karena itu dokumen ini hanya menetapkan **skala wuxia yang dipakai sekarang**. Ranah kultivasi tidak dikarang di sini, karena rancangannya sudah ada di `Rancangan.md` dan namanya belum dikunci penulis.
+
+### Skala wuxia yang berlaku sekarang
 
 | # | Nama | Siapa | Yang bisa dilakukan | Yang terlihat |
 | ---: | --- | --- | --- | --- |
@@ -35,11 +39,26 @@ Akibatnya nama-nama itu hanya nama. Yang dibaca pembaca adalah pertarungan yang 
 | 2 | Tenaga dalam | murid sekte yang sudah dilatih | menyalurkan tenaga ke senjata atau ke bagian tubuh; memutus nadi dengan sentuhan; bergerak lebih cepat daripada yang bisa diikuti mata | garis tipis seperti kabut, bunyi seperti tali putus, udara bergetar, debu terangkat dari lantai |
 | 3 | Hawa keluar | pendekar tua, pemimpin puncak, pembunuh upahan kelas atas | tenaga keluar dari tubuh; melukai nadi tanpa menyentuh kulit; menjangkau beberapa tombak; melompat sejauh halaman; hujan tidak menyentuh tubuhnya | cahaya pucat di udara, hujan terbelah, hawa panas, bau besi panas, debu terangkat dalam lingkaran |
 | 4 | Badan ringan | pendekar tingkat atas | berdiri di atas ranting tanpa mematahkannya; berlari di atas air beberapa langkah; melayang jauh lebih lama daripada jatuh | air tidak memercik, ranting tidak bengkok, bayangan yang bergerak sebelum tubuhnya |
-| 5 | Inti tenaga | ambang xianxia — orang yang menembus batas tubuh manusia | tenaga berputar sendiri tanpa didorong; luka menutup tanpa dijahit; tidak perlu makan dan tidur berhari-hari; umurnya memanjang | hawa hangat yang terasa dari jauh, luka yang menutup di depan mata, orang yang tidak lagi tampak lelah |
-| 6 | Terbang di atas bilah | xianxia | terbang di udara; memanggil petir; memotong dari jarak pandang; suaranya terdengar sebelum tubuhnya tiba | langit berubah warna, angin berputar, bunyi menggelegar tanpa awan |
-| 7 | Ujian langit | puncak xianxia | menanggung ujian langit; hidup berabad-abad; membelah gunung; menahan air sungai | langit terbelah, gunung bergeser, hujan berhenti di satu wilayah |
 
-**Peta jalan.** Bab 1–4 berdiri di anak tangga 2 dan 3. Setiap bagian novel yang berikutnya naik satu atau dua anak tangga, dan kenaikan itu harus terasa di halaman, bukan hanya disebut. **Tidak ada satu bab pun yang boleh menulis atau menyiratkan bahwa anak tangga yang sedang dipakai adalah puncak dunia.** Kalau seorang tokoh menyangka demikian, itu keyakinan tokoh, bukan kebenaran cerita.
+Anak tangga 4 adalah **batas atas wilayah wuxia**. Di atasnya bukan lagi persilatan, melainkan kultivasi.
+
+### Di atas skala ini — jangan dikarang di sini
+
+Rancangan xianxia sudah tertulis di `Rancangan.md`, dan semuanya masih berstatus usulan yang belum dikunci:
+
+- **Tubuh Sembilan Meridian Primordial** — sembilan tahap, dibuka satu per satu dengan syarat dan sumber daya langka.
+- **Darah Kaisar Primordial** — sembilan tahap, dari tertidur sampai asal.
+- **Kitab Tanpa Langit** — sembilan jilid, dengan bagian yang menyesatkan.
+- **Jalan Bela Diri Tanpa Batas** — sepuluh tahap penguasaan teknik, dari Pengenalan sampai Penciptaan. **Penguasaan teknik berbeda dari ranah kultivasi.**
+- **Lapisan dunia:** Fana, Tersembunyi, Seribu Gerbang, Iblis, Dewa, Primordial, Tanpa Nama.
+
+Nama sepuluh ranah belum dikunci. Karena itu **jangan menetapkan nama ranah di dalam naskah** sebelum penulis memutuskan.
+
+### Tempo kenaikan
+
+Peta 30 volume di `Rancangan.md` sudah menjawab ini: Saga I **“Kelahiran Sang Pendekar” mencakup Bab 1–500**, dan seluruhnya masih wuxia — *Murid yang Dikorbankan*, *Rahasia Jurang Terlarang*, *Pengembara Tanpa Nama*, *Bayangan di Balik Dunia Persilatan*, *Darah dan Pengkhianatan*. Ranah kultivasi baru terbuka sesudah dantian dan meridiannya rusak di Jurang Pemakaman Iblis, ketika segel kelahiran patah dan kitab terbuka.
+
+Jadi Bab 1–4 berada di dasar tangga, dan memang harus begitu. Kenaikan besar bukan dijadwalkan pada bab-bab awal, melainkan pada pergantian saga.
 
 ## Nadi
 
@@ -59,7 +78,7 @@ Bagian ini menggantikan daftar larangan yang semula ada di sini. Bunyinya: *tida
 
 Editor benar. Aturan itu ditulis untuk menjaga realisme, dan justru itulah penyakitnya. Teknik bernama “Halilintar Pemutus Nadi” tidak boleh mengeluarkan halilintar. Orang yang tenaganya sudah sampai ke kulit tetap harus berjalan menapaki batu. Fantasy yang sudah ditetapkan di atas kertas mati di halaman. Aturan yang menggantikannya:
 
-1. **Puncak dunia ini adalah xianxia, bukan wuxia.** Aturan pertama yang semula saya tulis di sini berhenti di ukuran wuxia — *melompat sejauh halaman, berjalan di bawah hujan tanpa basah, memutus nadi di jarak beberapa tombak, bunyi seperti petir di dalam bilah* — dan menjadikannya batas tertinggi. Editor menolaknya karena novel ini berkembang menuju xianxia. Karena itu aturan itu dicabut, dan yang berlaku adalah tangga di atas: di atas pendekar masih ada orang yang membentuk inti tenaga, terbang di atas bilahnya sendiri, memanggil petir, dan menanggung ujian langit. Kalau sebuah teknik dinamai halilintar, ia boleh memanggil halilintar sungguhan — bukan hanya berbunyi seperti halilintar.
+1. **Puncak dunia ini adalah xianxia, bukan wuxia.** Aturan pertama yang semula saya tulis di sini berhenti di ukuran wuxia — *melompat sejauh halaman, berjalan di bawah hujan tanpa basah, memutus nadi di jarak beberapa tombak, bunyi seperti petir di dalam bilah* — dan diam-diam menjadikannya batas tertinggi. Editor menolaknya karena novel ini berkembang menuju xianxia. Aturan itu dicabut. Di atas wilayah persilatan masih ada kultivasi, dengan rancangan yang sudah tertulis di `Rancangan.md`, dan **nama ranahnya belum dikunci** sehingga tidak boleh dikarang di naskah. Yang wajib sekarang: kalau sebuah teknik dinamai halilintar, ia boleh memanggil halilintar sungguhan — bukan sekadar berbunyi seperti halilintar.
 2. **Bahaya dinaikkan lewat lawan, bukan lewat mengecilkan tokoh.** Jangan pernah memperkecil kekuatan seseorang supaya cerita terasa “masuk akal”. Kalau tokohnya kuat, yang datang harus lebih kuat.
 3. **Biaya tetap ada, dan biaya itulah yang menegangkan:** dantian panas, tangan gemetar, tenaga habis, dan pemakaian kedua bisa mematikan pemakainya.
 4. **Kematian tetap nyata.** Orang sakti bukan orang kebal; ia sulit dijangkau, bukan tidak bisa dilukai. Ini soal taruhan, bukan soal membatasi kehebatan.

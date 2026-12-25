@@ -18,6 +18,24 @@
 - Pemeriksaan wajib: sejak 24 Desember 2026 setiap bab baru dan setiap revisi wajib melewati seluruh daftar periksa di [PraKirim.md](PraKirim.md), termasuk “Daftar periksa wajib tiap bab (A–H)” di akhir dokumen; hasilnya dicatat dalam daftar temuan internal. Daftar itu dipakai pula untuk menilai Bab 1–3 di bawah ini.
 - Cara memeriksa draf revisi: naskah dibaca ulang paragraf demi paragraf, setiap dialog diuji penutur dan lawan bicaranya, luka dan benda setiap tokoh ditelusuri dari awal sampai akhir bab, keadaan keluar tiap bab dicocokkan dengan masuk bab berikutnya, lalu dijalankan pemeriksaan mekanis (jumlah kata, keseimbangan tanda kutip, spasi, baris kosong, kalimat terulang). Hasil akhirnya ada pada butir “Hasil pemeriksaan terakhir” dan pada “Pemeriksaan ulang menyeluruh putaran kedua” di akhir bagian ini.
 
+## Jawaban soal tempo sudah ada di repo, dan tangga karangan saya dicabut — 24 Desember 2026
+
+Saya bertanya kepada editor seberapa cepat tangga kekuatan dinaiki. Editor menjawab: **“coba kamu baca pedoman.md dan cari jawabannya disana, disitu sudah ada rancangannya.”**
+
+Editor benar, dan pertanyaan itu seharusnya tidak perlu diajukan. Jawabannya sudah tertulis di dua tempat.
+
+**Pertama, `Pedoman.md` §“Peta suara tokoh dan skala kekuatan”:** *“Pada bab pembuka, kekuatan dapat diperlihatkan melalui teknik pedang, tenaga internal, pijakan, kendali napas, kecepatan, tekanan, dan taktik tanpa harus mengungkap seluruh sistem ranah.”* Artinya bab pembuka memang tidak boleh menampakkan sistem ranah — persis yang saya langgar dengan mengarang tujuh anak tangga bernama.
+
+**Kedua, `Rancangan.md`:** Saga I *“Kelahiran Sang Pendekar”* mencakup **Bab 1–500** dan seluruhnya masih wuxia (*Murid yang Dikorbankan*, *Rahasia Jurang Terlarang*, *Pengembara Tanpa Nama*, *Bayangan di Balik Dunia Persilatan*, *Darah dan Pengkhianatan*). Ranah kultivasi baru terbuka sesudah dantian dan meridiannya rusak di Jurang Pemakaman Iblis, ketika segel kelahiran patah dan kitab terbuka — di penghujung Saga I. Rancangan juga sudah memuat tiga warisan (Tubuh Sembilan Meridian Primordial, Darah Kaisar Primordial, Kitab Tanpa Langit), sepuluh tahap penguasaan Jalan Bela Diri Tanpa Batas, dan lapisan dunia — dengan catatan tegas bahwa **nama sepuluh ranah belum dikunci**.
+
+**Yang saya perbaiki karena itu.** Tujuh anak tangga karangan saya — termasuk nama “inti tenaga”, “terbang di atas bilah”, dan “ujian langit” — **dicabut dari `Kekuatan.md`**, karena itu ranah kultivasi yang belum diputuskan penulis dan tidak boleh dikarang. Yang tinggal di dokumen itu hanya **skala wuxia yang berlaku sekarang**: tenaga kasar, tenaga dalam, hawa keluar, badan ringan, dengan catatan bahwa anak tangga keempat adalah batas atas wilayah persilatan.
+
+Di atasnya, dokumen itu sekarang hanya **menunjuk** ke rancangan yang sudah ada, bukan mengarang: tiga warisan, sepuluh tahap penguasaan teknik, lapisan dunia, dan peringatan bahwa nama ranah belum dikunci.
+
+**Jawaban atas pertanyaan saya, dinyatakan ringkas:** Lin Tian tetap di wilayah wuxia sepanjang Saga I, yaitu sekitar **500 bab**. Kenaikan besar bukan dijadwalkan pada bab-bab awal, melainkan pada pergantian saga, sesudah pembuangan ke Jurang Pemakaman Iblis.
+
+Naskah `Draft/001.md` tidak berubah pada giliran ini. Panjangnya tetap **8.724 kata isi cerita**.
+
 ## Langit-langit wuxia dicabut: novel ini menuju xianxia — 24 Desember 2026
 
 Editor 24 Desember 2026, menunjuk aturan pengganti yang baru saya tulis beberapa menit sebelumnya: **“ini juga saya tidak setuju karena novel ini seperti yang ada di pedoman akan berkembang dari wuxia jadi xianxia.”**
