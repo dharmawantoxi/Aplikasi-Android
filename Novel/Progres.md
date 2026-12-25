@@ -12,7 +12,7 @@
 - Bab 3 — **Gerbang di Ujung Aliran** — naskah revisi mendapat **ACC penuh pada 24 Desember 2026** dan menjadi canon melalui [Novel/003.md](003.md). Sumber yang disetujui: [Draft/003.md](../Draft/003.md). Jumlah kini **5.906 kata isi cerita** (sebelumnya 5.143), dihitung berdasarkan pemisahan spasi tanpa judul, pemisah adegan, atau penanda kutipan.
 - **Terjemahan Inggris Bab 1, Bab 2, dan Bab 3 ditunda atas perintah editor** (“untuk terjemahan tunggu perintah saya”, 24 Desember 2026). Naskah canon ketiganya sudah siap diterjemahkan, tetapi jangan menerjemahkan dan jangan menyentuh `webnovel/` sebelum editor memberi perintahnya. Bila perintah itu datang, penomoran WebNovel harus tetap berurutan dari sumber canon Bab 1.
 - Panjang bab: sejak 24 Desember 2026 minimal **2.500 kata isi cerita** per bab, target biasa 2.500–4.000. Batas sebelumnya 5.000 kata; Bab 1–3 tetap berlaku tanpa perubahan.
-- **Bab 4 — Keping yang Tidak Bertuan** — draf aktif di [Draft/004.md](../Draft/004.md), ditulis 24 Desember 2026 atas perintah editor “tulis bab 4”. Panjang **3.169 kata isi cerita**. Kosakatanya sudah diperiksa atas perintah editor “cek penggunaan kosakata pada bab 4”. **Belum ACC dan belum canon**; belum ada `Novel/004.md`. Rincian dan hasil pemeriksaannya ada di bagian “Draf Bab 4 ditulis — 24 Desember 2026” di bawah.
+- **Bab 4 — Keping yang Tidak Bertuan** — draf aktif di [Draft/004.md](../Draft/004.md), ditulis 24 Desember 2026 atas perintah editor “tulis bab 4”. Panjang **3.151 kata isi cerita**. Kosakata dan kalimatnya sudah dua kali diperiksa atas perintah editor. **Belum ACC dan belum canon**; belum ada `Novel/004.md`. Rincian dan hasil pemeriksaannya ada di bagian “Draf Bab 4 ditulis — 24 Desember 2026” di bawah.
 - **Bab 1–3 — ACC penuh dikonfirmasi kembali pada 24 Desember 2026 sesudah pemberian nama tokoh.** Atas pertanyaan editor, enam tokoh yang sebelumnya tidak bernama diberi nama dan nama itu dituliskan surut ke `Novel/001.md`–`003.md`; editor kemudian memberi perintah “acc bab 1-3”. Ketiga naskah kini canon penuh dan mengikat. Rinciannya di bagian “Pemberian nama tokoh yang sebelumnya tanpa nama — 24 Desember 2026” dan “ACC Bab 1–3 sesudah pemberian nama tokoh — 24 Desember 2026” di bawah.
 - Revisi draf Bab 1–3 (permintaan penulis, 24 Desember 2026): temuan audit diperbaiki di [Draft/001.md](../Draft/001.md) (7.931 kata isi cerita ketika itu), [Draft/002.md](../Draft/002.md) (5.990), dan [Draft/003.md](../Draft/003.md) (5.906). Revisi itu kini sudah mendapat ACC. Pemeriksaan wajib dijalankan **dua putaran** pada hari yang sama; putaran kedua membaca ulang seluruh naskah dari awal sampai akhir dan hasilnya ada di bagian “Pemeriksaan ulang menyeluruh putaran kedua”. **Belum ACC.** Naskah resmi `Novel/001.md`–`003.md`, status ACC, dan terjemahan Inggris tidak berubah sampai editor memberi ACC atas revisi. Rincian perubahan ada di bagian “Revisi draf Bab 1–3” pada “Catatan editorial”.
 - Pemeriksaan wajib: sejak 24 Desember 2026 setiap bab baru dan setiap revisi wajib melewati seluruh daftar periksa di [PraKirim.md](PraKirim.md), termasuk “Daftar periksa wajib tiap bab (A–H)” di akhir dokumen; hasilnya dicatat dalam daftar temuan internal. Daftar itu dipakai pula untuk menilai Bab 1–3 di bawah ini.
@@ -129,6 +129,58 @@ Editor memberi perintah “cek penggunaan kosakata pada bab 4”. Seluruh bab di
 **Kesimpulan pemeriksaan kosakata.** Sesudah 19 perbaikan itu, seluruh kata di Bab 4 adalah kosakata yang lazim dipakai sehari-hari, di narasi maupun di dalam 89 giliran dialog. Tidak ada kata yang dipertahankan hanya karena terdengar indah.
 
 **Akibat pada berkas lain.** Hanya `Draft/004.md` yang berubah. Naskah resmi `Novel/001.md`–`003.md` dan salinan sumbernya tidak disentuh, sehingga ACC Bab 1–3 tidak terpengaruh. Panjang draf Bab 4 berubah dari 3.170 menjadi **3.169 kata isi cerita**. Bab 4 **tetap draf, belum ACC**, dan tetap tidak dipindahkan ke `Novel/`. `webnovel/` tidak disentuh dan terjemahan tetap ditahan.
+
+## Perbaikan kalimat janggal dan ambigu di Bab 4 — 24 Desember 2026
+
+Editor menunjukkan tiga kalimat dan menyatakan: “kalimat aneh seperti ini yang ambigu yang tidak pernah digunakan, yang merusak novel ini.” Dua dari tiga kutipan itu memang masih ada di naskah. Kutipan ketiga, “Aku tidak meminta izinmu untuk menjaga orang lukamu, Tabib”, **sudah tidak ada lagi** — sudah diganti pada pemeriksaan kosakata sebelumnya — tetapi penggantinya, “soal orang yang kau rawat”, **masih sama berbelitnya**, sehingga keberatan editor tetap berlaku.
+
+**Yang dilakukan.** Seluruh 325 kalimat Bab 4 dikeluarkan dan dinilai satu per satu terhadap tiga ukuran yang disebut editor: janggal, ambigu, dan tidak pernah dipakai dalam bahasa Indonesia sehari-hari. **Enam puluh sembilan perbaikan** dikerjakan dalam tiga putaran, dan semuanya berhasil.
+
+**Tiga kalimat yang ditunjuk editor.**
+
+| Sebelum | Sesudah |
+| --- | --- |
+| berdiri di sisi ambang | berdiri di situ, menghadap lorong |
+| Tongkat di tangan kanannya bergerak rendah, setinggi tulang kering, menyapu mendatar dari kiri ke kanan. Teknik “Awan Rendah Memutus Langkah” tidak diayunkan. Batang tongkat itu digeser tepat ketika berat tubuh lawan sedang berpindah ke kaki yang melangkah. | Gu Yan menggeser tongkatnya rendah, setinggi tulang kering, menyamping dari kiri ke kanan, tepat ketika kaki Ma Yao yang masuk itu baru menumpu lantai. Itulah Teknik “Awan Rendah Memutus Langkah”. |
+| Aku tidak meminta izinmu soal orang yang kau rawat, Tabib. | Aku tidak meminta izinmu soal Sun Ke, Tabib. |
+
+Kata “ambang” yang dipersoalkan editor kini **berjumlah nol** di seluruh bab. Empat kemunculan kata yang tersisa berbunyi “lambang” dan “berlambang”, yaitu lencana, bukan ambang pintu.
+
+**Temuan lain dari penyisiran seluruh bab.**
+
+| Sebelum | Sesudah |
+| --- | --- |
+| di sebuah bangunan yang belum pernah mereka lihat kemarin | di sebuah bangunan yang belum pernah mereka masuki sebelumnya |
+| dua garis tipis, bekas kebiasaan menyipitkan mata | dua garis tipis karena ia sering menyipitkan mata setiap membaca |
+| seperti orang yang sedang menghitung isi sebuah daftar | seperti orang yang sedang memeriksa sebuah daftar |
+| Laki-laki itu berpaling kepadanya | Laki-laki itu menoleh kepadanya |
+| Bekas luka bakar … terlihat ketika ia mengangkat tangan untuk memberi hormat | Ketika ia mengangkat tangan untuk memberi salam, Lin Tian melihat bekas luka bakar kecil di punggung tangan kirinya |
+| Mereka enam orang yang tidak terdaftar, yang masuk … dan yang dikejar … | Mereka enam orang yang tidak terdaftar. Mereka masuk ke gerbang utama tadi pagi, dan mereka dikejar orang-orang yang sanggup membuat lambang kita sendiri. |
+| menunggu orang yang tidak ada untuk mengurus tanda tugas | menunggu orang yang tidak ada di sini, sementara tanda tugas kita dipakai orang luar untuk melukai murid kita |
+| menarik tubuhnya naik, lalu menggeser kaki kanannya … sampai berdiri tanpa membungkuk | mendorong tubuhnya naik, lalu membetulkan kaki kanannya … sampai berdiri tegak |
+| berdiri di sana dengan kedua tangan yang tidak berguna | berdiri di sana tanpa bisa berbuat apa-apa |
+| sampai buku-bukunya memutih | sampai buku-buku jarinya memutih |
+| berbicara kepada ruangan, bukan kepada satu orang | berbicara kepada semua orang di ruangan itu |
+| aku tidak mengatakan dua kali | aku tidak akan mengatakannya dua kali |
+| turun ke lantai dengan punggung menempel di tiang pintu | turun ke lantai dan duduk bersandar pada tiang pintu |
+| Luo Cheng berdiri di ambang ruang dalam | Luo Cheng berdiri di depan pintu ruang dalam |
+| Lin Tian menghitung hal itu sambil berdiri | Lin Tian menimbang hal itu sambil berdiri |
+| Apa yang aku ucapkan ditulis di sini juga | Apa yang aku ucapkan ditulis dua kali |
+| dengan tongkat pinjaman di tangan kanannya dan tongkatnya yang tinggal separuh tersandar | Tongkat pinjaman tabib ada di tangan kanannya, sedangkan tongkatnya sendiri yang tinggal separuh tersandar di dinding di belakangnya |
+| menirukan cara berdiri para murid di lapangan bawah yang dilihatnya pagi tadi | menirukan cara berdiri para murid yang ia lihat di lapangan bawah pagi tadi |
+| Pada perpindahan kelima, ia menumpu tubuhnya | Pada percobaan kelima, ia tanpa sadar menumpu tubuhnya |
+| kaki yang tidak bisa menopangnya | kaki kanannya yang tidak bisa menahan tubuhnya |
+| sebagai salah satu dari enam anak yang dibawa masuk bersama dua orang terluka | bersama lima anak lain, Sun Ke, dan Gu Yan yang terluka |
+| tanpa ada lagi yang bisa ia tawarkan sebagai ganti | padahal sekarang ia tidak punya apa-apa lagi untuk ditukar |
+| dan karena ia tidak boleh lapar | dan karena ia tidak boleh kelaparan |
+
+**Kesalahan yang saya buat sendiri dan sudah saya perbaiki.** Pada putaran kedua perbaikan, saya menulis “Dan karena itu pula, …” sehingga “Dan” berada di awal kalimat. Itu justru melanggar kaidah yang ditetapkan editor sendiri. Kesalahan itu tertangkap oleh pemeriksaan mekanis dan sudah diperbaiki menjadi “Karena itu pula, …”.
+
+**Satu temuan yang ternyata positif palsu dan sengaja tidak diubah.** Kalimat “Itulah Teknik “Awan Rendah Memutus Langkah”.” berakhir dengan tanda titik **di luar** tanda petik. Pemeriksaan mekanis menandainya sebagai tanda baca di luar petik, tetapi setelah dicocokkan dengan naskah canon, `Novel/001.md:551` memakai pola yang persis sama — “Di rumah keluarga Lin, gerakan itu disebut Teknik “Pisau Pencabut Nyawa”.” Aturan Pedoman yang menaruh tanda titik di dalam tanda petik berlaku untuk **kalimat langsung**, bukan untuk nama teknik di dalam narasi. Jadi kalimat Bab 4 itu sudah benar dan tidak diubah.
+
+**Keadaan naskah sesudah perbaikan.** 3.151 kata isi cerita; judul tunggal dan 4 pemisah adegan; tanda petik melengkung 89 berimbang, tanda petik lurus ASCII 0; spasi ganda 0, spasi akhir baris 0, baris kosong berturut-turut 0; konjungsi terlarang di awal kalimat 0; titik koma 0; kata “jurus” 0; kata tidak baku dan kata gaul 0; pleonasme 0; kalimat kembar 0; “ambang” 0; “diayunkan” 0. Porsi dialog 1.051 kata atau 33,4% dalam 89 giliran. Teknik bernama tetap satu, Teknik “Awan Rendah Memutus Langkah”.
+
+**Berkas yang berubah.** Hanya `Draft/004.md`, `Progres.md`, dan `README.md`. Naskah resmi `Novel/001.md`–`003.md` dan salinan sumbernya tidak disentuh, sehingga ACC Bab 1–3 tidak terpengaruh. `webnovel/` tidak disentuh dan terjemahan tetap ditahan. **Bab 4 tetap draf dan belum ACC.**
 
 ## Draf Bab 4 ditulis — 24 Desember 2026
 
