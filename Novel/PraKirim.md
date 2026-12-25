@@ -283,6 +283,9 @@ Baca ulang utuh tanpa mengandalkan catatan. Di mana pembaca kehilangan arah, per
 - [ ] Tidak ada kata benda yang berdiri sendiri padahal orang menyebutnya lengkap (misalnya “ambang” tanpa “pintu”).
 - [ ] Tidak ada penjelasan abstrak yang ditempelkan ke dalam adegan; prinsip gerakan terlihat sebagai gerakan, bukan sebagai keterangan atau penyangkalan.
 - [ ] Tidak ada kata ganti yang rujukannya bisa jatuh ke dua tokoh.
+- [ ] Tidak ada kata kiasan yang menggantikan fakta (“apa yang sudah dibayar” → “apa yang terjadi”; “harga” untuk “kerugian”).
+- [ ] Tidak ada kata kerja yang objeknya harus ditebak (“menanggungnya” → “menanggung akibatnya”).
+- [ ] Setiap kalimat dapat dipahami pada bacaan pertama, tanpa penafsiran dari pembaca.
 - [ ] Tidak ada kalimat padat yang memutus rantai sebabnya: setiap “karena” diikuti perbuatan yang bisa dibayangkan, bukan kata kerja telanjang (“hampir mati karena duduk”).
 - [ ] Tidak ada tiga hal yang disusun sejajar bila yang ketiga bukan jenis yang sama dengan dua yang pertama.
 - [ ] Setiap kalimat punya predikat; tidak ada pecahan yang terbaca sebagai keterangan menggantung.

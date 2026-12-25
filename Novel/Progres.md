@@ -18,6 +18,28 @@
 - Pemeriksaan wajib: sejak 24 Desember 2026 setiap bab baru dan setiap revisi wajib melewati seluruh daftar periksa di [PraKirim.md](PraKirim.md), termasuk “Daftar periksa wajib tiap bab (A–H)” di akhir dokumen; hasilnya dicatat dalam daftar temuan internal. Daftar itu dipakai pula untuk menilai Bab 1–3 di bawah ini.
 - Cara memeriksa draf revisi: naskah dibaca ulang paragraf demi paragraf, setiap dialog diuji penutur dan lawan bicaranya, luka dan benda setiap tokoh ditelusuri dari awal sampai akhir bab, keadaan keluar tiap bab dicocokkan dengan masuk bab berikutnya, lalu dijalankan pemeriksaan mekanis (jumlah kata, keseimbangan tanda kutip, spasi, baris kosong, kalimat terulang). Hasil akhirnya ada pada butir “Hasil pemeriksaan terakhir” dan pada “Pemeriksaan ulang menyeluruh putaran kedua” di akhir bagian ini.
 
+## Larangan kalimat yang butuh tafsir — 24 Desember 2026
+
+Editor mengutip dua kalimat saya lalu memerintahkan: **“berhenti menulis kalimat yang butuh tafsir untuk dimengerti.”**
+
+> Pagi tadi ia hanya mendengarnya. Sekarang ia tahu apa yang sudah dibayar di bangunan ini.
+
+Editor benar. “Apa yang sudah dibayar” adalah kiasan: pembaca harus menafsirkan bahwa “dibayar” berarti “dilukai”, dan bahwa “bangunan ini” adalah tempat tiga orang membayar dengan tubuhnya. Kalimat itu tidak menyebut apa pun secara langsung. Ia hanya terdengar dalam.
+
+**Yang diperbaiki.**
+
+| Sebelum | Sesudah | Mengapa |
+| --- | --- | --- |
+| Pagi tadi ia hanya mendengarnya. Sekarang ia tahu apa yang sudah **dibayar** di bangunan ini. | Pagi tadi ia hanya mendengar **bunyi itu**. Sekarang ia tahu apa yang **terjadi** di bangunan ini. | “Dibayar” kiasan; “terjadi” menyebut kejadiannya. “Mendengarnya” juga tidak menyebut apa yang didengar. |
+| Aku tidak mau **menanggungnya** sendiri. | Aku tidak mau menanggung **akibatnya** sendiri. | Objek “nya” harus ditebak. |
+| Kau **anak yang suka berhitung**. Sebaiknya kau juga **berhitung tentang** apa yang akan terjadi… | Kau **memikirkan akibatnya sebelum bicara**. **Sekarang pikirkan juga** apa yang akan terjadi… | “Berhitung” di sini berarti menimbang akibat, bukan menghitung angka; pembaca harus menafsirkan. |
+
+**Aturan baru yang dipasang.** `Pedoman.md` mendapat pola kegagalan bernama **“Kalimat yang butuh tafsir”**, dengan dua bentuk terlarang: kata kiasan yang menggantikan fakta, dan kata kerja yang objeknya harus ditebak. Aturannya: bila sebuah kata perlu ditafsirkan agar kalimatnya masuk akal, ganti dengan kata yang menyebut benda atau kejadiannya. `PraKirim.md` mendapat tiga butir periksa baru, sehingga daftar periksa kini **265 butir**.
+
+**Keadaan Bab 4.** **3.230 kata isi cerita**; pemeriksaan bentuk tetap bersih — tanda petik 97 berimbang, tanda petik lurus 0, konjungsi terlarang di awal kalimat 0, “ambang” 0, “diayunkan” 0. **Bab 4 tetap draf, belum ACC.**
+
+**Catatan untuk editor.** Dua kalimat di naskah resmi Bab 1 dan Bab 3 juga membutuhkan tafsir dan belum diubah, karena keduanya sudah ACC dan mengubahnya akan membatalkan ACC Bab 1–3. Keduanya dilaporkan kepada editor dan menunggu keputusan.
+
 ## Koreksi kalimat yang saya sebut terbaik di Bab 4 — 24 Desember 2026
 
 Editor menolak penilaian saya atas satu kalimat: **“saya bahkan tidak tahu apa maksud kalimat ini, karena penulisan yang ambigu dan bagaimana kosakata disusun jadi kalimat.”** Editor benar. Kalimat itu saya sebut **kalimat terbaik di seluruh bab**, dan ternyata rusak pada empat tempat sekaligus.
