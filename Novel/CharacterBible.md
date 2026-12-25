@@ -1,8 +1,8 @@
 # Character Bible — Takhta di Atas Tulang Belulang
 
-**Status: profil canon diperbarui berdasarkan Bab 1–3 yang mendapat ACC pada 24 Desember 2026.**
+**Status: profil canon diperbarui berdasarkan Bab 1–3 yang mendapat ACC penuh pada 24 Desember 2026, termasuk konfirmasi ulang sesudah pemberian nama tokoh. Seluruh entri di bawah berstatus canon, kecuali yang ditandai usulan sementara untuk draf Bab 4.**
 
-**Catatan 24 Desember 2026 — pemberian nama atas perintah editor.** Editor memerintahkan agar tokoh yang selama ini disebut “anak perempuan kecil”, “tiga anak lain”, “perempuan itu”, dan sebutan sejenisnya diberi nama, dan agar nama itu dipakai surut sampai Bab 1. Nama baru sudah ditulis ke `Novel/001.md`–`003.md` dan `Draft/004.md`. **Ketiga naskah ACC itu berubah, sehingga ACC Bab 1–3 perlu dikonfirmasi ulang oleh editor.** Entri bertanda **(baru, menunggu konfirmasi ulang ACC)** di bawah berlaku di naskah, tetapi status ACC-nya belum kembali utuh. Profil ini diperbarui pada ACC Bab 1–3, 24 Desember 2026. Catatan dari revisi Bab 1–3 dikumpulkan di bagian akhir dan sejak ACC itu sudah menjadi canon; rincian teknik ada di [Teknik.md](Teknik.md).
+**Catatan 24 Desember 2026 — pemberian nama atas perintah editor.** Editor memerintahkan agar tokoh yang selama ini disebut “anak perempuan kecil”, “tiga anak lain”, “perempuan itu”, dan sebutan sejenisnya diberi nama, dan agar nama itu dipakai surut sampai Bab 1. Nama baru sudah ditulis ke `Novel/001.md`–`003.md` dan `Draft/004.md`. **Ketiga naskah ACC itu berubah, sehingga ACC Bab 1–3 perlu dikonfirmasi ulang oleh editor.** Editor kemudian memberi perintah “acc bab 1-3”, sehingga seluruh entri di bawah **sudah canon penuh** dan tidak ada lagi yang berstatus menunggu. Profil ini diperbarui pada ACC Bab 1–3, 24 Desember 2026. Catatan dari revisi Bab 1–3 dikumpulkan di bagian akhir dan sejak ACC itu sudah menjadi canon; rincian teknik ada di [Teknik.md](Teknik.md).
 
 ## Aturan
 Bedakan fakta canon, dugaan tokoh, rahasia penulis, dan hal yang belum ditentukan. Jangan mengisi kekosongan dengan rekaan. Perbarui usia, kondisi, kemampuan, pengetahuan, hubungan, dan inventaris setelah setiap bab ACC.
@@ -55,14 +55,14 @@ Bedakan fakta canon, dugaan tokoh, rahasia penulis, dan hal yang belum ditentuka
 - **Kepribadian:** Belum cukup bukti.
 
 ## Lin Mei
-- **Status:** **(baru, menunggu konfirmasi ulang ACC)**; canon sejak nama diberikan pada 24 Desember 2026. Sebelumnya di seluruh naskah disebut “anak perempuan kecil”.
+- **Status:** Canon; nama diberikan pada 24 Desember 2026 dan sudah termasuk dalam ACC penuh. Sebelumnya di seluruh naskah disebut “anak perempuan kecil”.
 - **Keluarga:** Keluarga Lin; salah satu dari enam anak yang selamat. Lin Tian menyebutnya sebagai keluarganya di `Novel/001.md`.
 - **Usia:** Paling kecil di antara enam anak, lebih muda daripada Lin Bo. Angka pasti belum ditetapkan.
 - **Ciri yang sudah terbukti:** Berani; menggigit lengan penyerang yang menampar Lin Tian di lereng Bab 2, dan terlempar sehingga bibirnya pecah. Tidak menangis walau matanya basah. Menunjuk pintu dan bertanya tentang bahaya yang datang, jadi ia memperhatikan dan berpikir, bukan hanya mengikuti. Berbicara dengan suara kecil dan sedikit tidak jelas selama bibirnya bengkak.
 - **Kondisi akhir Bab 3:** Luka bibir mulai mengering, bagian dalam masih bengkak, mendapat pembalut bersih; dilarang menggigit atau mengelupas kulit bibirnya.
 
 ## Lin Song, Lin Rui, dan Lin Jing
-- **Status:** **(baru, menunggu konfirmasi ulang ACC)**; canon sejak nama diberikan pada 24 Desember 2026. Sebelumnya di seluruh naskah disebut “tiga anak lain” atau “tiga anak lainnya”.
+- **Status:** Canon; nama diberikan pada 24 Desember 2026 dan sudah termasuk dalam ACC penuh. Sebelumnya di seluruh naskah disebut “tiga anak lain” atau “tiga anak lainnya”.
 - **Keluarga:** Keluarga Lin; ketiganya termasuk enam anak yang selamat dan seusia Lin Bo atau lebih kecil (`Novel/001.md`).
 - **Yang sudah terbukti:** Bergerak dalam satu kelompok, mengikuti arahan Lin Tian tanpa membantah, dan sanggup berjalan sendiri. Lin Rui pernah hampir terpeleset di tangga pos penjagaan dan ditahan Lin Tian. Lin Song dan Lin Rui membantu menjaga Lin Bo agar tidak tertinggal di lereng Bab 3.
 - **Yang belum ditetapkan:** usia masing-masing, watak masing-masing, dan perbedaan rinci di antara ketiganya. Lin Jing ditetapkan anak perempuan; untuk Lin Song dan Lin Rui jenis kelamin belum dinyatakan di naskah.
@@ -111,7 +111,7 @@ Bedakan fakta canon, dugaan tokoh, rahasia penulis, dan hal yang belum ditentuka
 - **Penampilan:** Rambut diikat rendah, bekas luka bakar kecil di punggung tangan kiri, membawa pedang pendek.
 - **Tindakan/pengetahuan:** Datang setelah menerima kabar dari gerbang. Menyampaikan bahwa orang akan dikirim menyusuri jalur yang dilewati Pemimpin Puncak. Tidak mengetahui kapan Wen Shou kembali.
 ## Wei Ning
-- **Status:** **(baru, menunggu konfirmasi ulang ACC)**; canon sejak nama diberikan pada 24 Desember 2026. Sebelumnya disebut “anggota patroli perempuan” dan “perempuan itu”. Muncul pertama kali di Bab 3.
+- **Status:** Canon sejak Bab 3; nama diberikan pada 24 Desember 2026 dan sudah termasuk dalam ACC penuh. Sebelumnya disebut “anggota patroli perempuan” dan “perempuan itu”.
 - **Kedudukan:** Anggota regu patroli jalur timur Sekte Pedang Awan Biru, di bawah Zhou Kai.
 - **Penampilan:** Perempuan muda, rambut sebahu, menyandang pedang di punggung.
 - **Watak/tindakan:** Bertanggung jawab dan terus terang. Menahan bahu Gu Yan agar tetap duduk dan menegurnya, “Kalau kau ikut jatuh, siapa yang akan menjaga anak-anak?” Membagikan bubur kepada anak-anak dan tetap bersama mereka sepanjang perjalanan.
@@ -119,14 +119,14 @@ Bedakan fakta canon, dugaan tokoh, rahasia penulis, dan hal yang belum ditentuka
 - **Hubungan:** Anak buah Zhou Kai. Hubungan lain belum ditetapkan.
 
 ## Xu Feng
-- **Status:** **(baru, menunggu konfirmasi ulang ACC)**; canon sejak nama diberikan pada 24 Desember 2026. Sebelumnya disebut “pemuda berwajah bulat” dan “pemuda bertombak”. Muncul pertama kali di Bab 3, dalam kalimat yang sama dengan Wei Ning.
+- **Status:** Canon sejak Bab 3; nama diberikan pada 24 Desember 2026 dan sudah termasuk dalam ACC penuh. Sebelumnya disebut “pemuda berwajah bulat” dan “pemuda bertombak”. Muncul pertama kali di Bab 3, dalam kalimat yang sama dengan Wei Ning.
 - **Kedudukan:** Anggota regu patroli jalur timur Sekte Pedang Awan Biru, di bawah Zhou Kai.
 - **Penampilan:** Pemuda berwajah bulat, membawa tombak pendek.
 - **Tindakan:** Berjalan di sisi Sun Ke untuk menopangnya; Zhou Kai menyerahkan Sun Ke kepadanya.
 - **Watak dan kemampuan:** Belum cukup bukti.
 
 ## Ma Yao
-- **Status:** **(usulan sementara)**; hanya muncul di `Draft/004.md`, belum ada di naskah canon.
+- **Status:** **(usulan sementara, bukan canon)**; hanya muncul di `Draft/004.md`. Bab 4 belum ACC, jadi entri ini belum menjadi canon dan tidak termasuk dalam ACC Bab 1–3.
 - **Kedudukan:** Anak buah Luo Cheng dari Balai Luar.
 - **Tindakan:** Masuk ke ruangan anak-anak atas perintah Luo Cheng dan dijatuhkan Gu Yan dengan Teknik “Awan Rendah Memutus Langkah”; lukanya di atas alis dan ia dibawa pergi murid pembantu tabib.
 - **Catatan:** Dinamai karena dialah yang menanggung akibat terbesar dalam pertentangan di Bab 4. Anak buah Luo Cheng yang seorang lagi sengaja **tidak** diberi nama, karena Lin Tian tidak pernah mengetahui namanya dan Pedoman melarang menambah nama yang tidak perlu.

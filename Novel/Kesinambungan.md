@@ -1,6 +1,6 @@
 # Catatan Kesinambungan — Takhta di Atas Tulang Belulang
 
-**Status: Bab 1, Bab 2, dan Bab 3 canon setelah ACC pada 24 Desember 2026. Pada tanggal yang sama, atas perintah editor, enam tokoh yang sebelumnya tidak bernama diberi nama dan nama itu dituliskan surut ke ketiga naskah. Status ACC Bab 1–3 karena itu perlu dikonfirmasi ulang.**
+**Status: Bab 1, Bab 2, dan Bab 3 canon penuh. Pada 24 Desember 2026, atas pertanyaan editor, enam tokoh yang sebelumnya tidak bernama diberi nama dan nama itu dituliskan surut ke ketiga naskah; editor kemudian memberi perintah “acc bab 1-3”, sehingga ketiga naskah beserta perubahan nama itu kembali berstatus ACC penuh dan mengikat.**
 
 Bagian awal dokumen ini mencatat keadaan setelah Bab 1. Keadaan terkini dan kondisi akhir yang berlaku untuk bab berikutnya ada di bagian Bab 3 pada akhir dokumen. Catatan “koreksi dan status draf revisi Bab 1–3” berada paling akhir. Sejak ACC 24 Desember 2026, seluruh butir di dalamnya sudah menjadi canon dan mengikat bab berikutnya.
 
