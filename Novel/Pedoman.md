@@ -74,6 +74,18 @@ Cara memilih katanya:
 
 Tidak ada daftar kata terlarang. Penilaian dilakukan dengan membaca: bila sebuah kata terasa asing di telinga pembaca sehari-hari, kata itu diganti.
 
+### Uji terjemahan balik — wajib bila sebuah kalimat terasa janggal
+
+Ditetapkan 24 Desember 2026, sesudah editor meminta melihat versi Inggris dari kalimat yang ia rasa janggal.
+
+**Caranya.** Bila sebuah kalimat Indonesia terasa aneh dan sebabnya belum jelas, terjemahkan kalimat itu ke bahasa Inggris apa adanya — bukan versi yang diperbaiki, melainkan apa yang benar-benar tertulis. Lalu periksa tiga hal:
+
+1. **Apakah versi Inggrisnya lebih rapi daripada versi Indonesianya?** Bila ya, kalimat itu disusun dalam kerangka Inggris lalu diisi kata Indonesia. Tulis ulang dari gambarannya, bukan dari kalimat Inggris itu.
+2. **Apakah ada bangun Inggris yang tidak berbahasa Indonesia?** Yang paling sering: titik dua yang membagikan definisi (*“ia tahu apa artinya: …”*), keterangan yang ditaruh di belakang sebagai pengganti akibat, dan kalimat yang menerangkan mekanisme padahal adegannya hanya perlu menunjukkan akibat.
+3. **Apakah versi Inggris itu menyembunyikan cacat?** Ini yang paling berbahaya. *“Hawa panas terasa sampai ke wajahnya”* terdengar wajar dalam bahasa Inggris sebagai *“heat reached his face”*, tetapi dalam bahasa Indonesia *hawa panas* adalah kata cuaca. Kalimat yang tampak benar dalam terjemahan balik belum tentu benar di halaman.
+
+**Contoh yang sudah terjadi.** Editor menolak *“Kulit laki-laki itu sudah berlapis hawa yang tidak terlihat”* dan *“tenaganya sudah sampai ke kulit”*. Versi Inggris keduanya terlihat mulus, dan justru itu tandanya: yang salah bukan katanya, melainkan kerangkanya.
+
 ### Uji “enak dibaca” — wajib untuk setiap bab dan setiap revisi
 
 Ditetapkan editor pada 24 Desember 2026: “terkait cek apakah kalimat yang ditulis enak dibaca, saya sangat setuju dengan pemeriksaan ini.” Pemeriksaan ini **wajib** dan berdiri sendiri; tidak boleh digantikan oleh pemeriksaan lain.

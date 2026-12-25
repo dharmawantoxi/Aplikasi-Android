@@ -33,7 +33,15 @@ Di situ *hawa* diberi penjelas (*panas*), dan yang menutupi kulit disebut apa ad
 
 **Aturan yang dicatat di `Pedoman.md`:** *hawa* tidak boleh muncul tanpa penjelas; *berlapis* tidak boleh dipakai dengan kata abstrak; dan untuk hal yang tidak bisa ditunjuk, tulis akibat yang bisa dilihat atau dirasakan, lalu sebut sebabnya dengan kata yang paling sederhana.
 
-Panjang Bab 1 sekarang **8.760 kata isi cerita**. Kalimat ini masih terbuka untuk diganti kalau telinga editor belum menerimanya; dua calon pengganti sudah diajukan.
+**Keputusan editor.** Tiga calon diajukan beserta versi Inggris masing-masing. Editor memilih **A**, yaitu bentuk yang sekarang terpasang:
+
+> *“Hawa panas terasa sampai ke wajah Lin Zhen walaupun jarak mereka masih sepuluh langkah, dan ia tahu apa artinya itu: tenaga laki-laki ini sudah keluar dari tubuhnya dan menutupi kulitnya.”*
+
+Kalimat itu **tidak diubah** karena sudah berbunyi demikian di naskah.
+
+**Pelajaran yang menjadi aturan baru.** Permintaan editor untuk melihat versi Inggris dulu menghasilkan temuan yang lebih penting daripada pilihan kata: **versi Inggris menyembunyikan cacat kalimat Indonesia.** *“Heat reached his face”* terdengar wajar, sedangkan *“hawa panas”* dalam bahasa Indonesia adalah kata cuaca. Karena itu `Pedoman.md` mendapat bagian baru, **“Uji terjemahan balik”**: kalimat yang terasa janggal diterjemahkan apa adanya ke bahasa Inggris, lalu diperiksa apakah versi Inggrisnya lebih rapi daripada versi Indonesianya. Bila ya, kalimat itu kerangka Inggris yang diisi kata Indonesia, dan harus ditulis ulang dari gambarannya.
+
+Panjang Bab 1 tetap **8.760 kata isi cerita**.
 
 ## Istilah tenaga ditetapkan: tenaga, hawa, dantian, nadi — bukan *qi* — 24 Desember 2026
 
