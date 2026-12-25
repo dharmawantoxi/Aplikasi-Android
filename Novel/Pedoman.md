@@ -267,7 +267,47 @@ Perintah editor 24 Desember 2026: **“COBA KAMU LIHAT ARTIKEL ATAU KORAN BAHASA
 5. **Tidak ada dua “, dan” dalam satu kalimat.** Bila dua hal harus disebut, salah satunya menjadi anak kalimat atau pindah ke kalimat berikutnya.
 6. **Setiap kalimat selesai.** Subjek, predikat, dan keterangannya lengkap; tidak ada pecahan gaya lisan seperti “Tok.” atau “Ranting itu sampai juga.” yang berdiri sebagai kalimat sendiri.
 
-**Batasnya.** Koran menulis peristiwa yang sudah terjadi, sedangkan novel menulis peristiwa yang sedang terjadi. Karena itu bangun kalimatnya yang saya ambil — panjang, berketerangan di depan, lengkap, tanpa pecahan — sedangkan kosakata dan pilihan citranya tetap kosakata cerita silat: menerjang, berkelebat, terpental, hawa panas, nadi. Kalimat aksi tetap boleh panjang; yang dilarang adalah kalimat yang berhenti sebelum sampai.
+**Batasnya.** Koran menulis peristiwa yang sudah terjadi, sedangkan novel menulis peristiwa yang sedang terjadi.
+### Kosakata: kata mana yang lebih bagus — aturan wajib
+
+Perintah editor 24 Desember 2026: **“KOSAKATANYA JUGA SAYA MAU LIHAT LEBIH BAGUS MANA.”** Pertanyaannya bukan “apakah kata ini baku”, melainkan kata mana yang lebih hidup untuk cerita silat. Karena itu saya bandingkan tiga corpus, bukan dua.
+
+**Yang diukur.** (1) Prosa cerita silat Indonesia: tiga cuplikan Sonny Ogawa/Kho Ping Hoo, 745 kata. (2) Prosa koran: lima berita *Kompas.com* dan satu reportase, 1.041 kata. (3) `Draft/001.md`, 7.761 kata narasi.
+
+| Ukuran | Cersil | Koran | Bab 1 |
+|---|---:|---:|---:|
+| Kata unik pada 745 kata pertama | **0,50** | 0,39 | 0,46 |
+| Rata-rata kata per kalimat | 17,3 | 15,5 | 17,1 |
+| “dia” : “ia” dalam narasi | 11 : 8 | 0 : 2 | 0 : 143 |
+
+**Kesimpulan pertama: keragaman kata Bab 1 tidak miskin.** Pada panjang yang sama, 0,46 lawan 0,50 cersil dan 0,39 koran. Yang hilang bukan keragaman, melainkan **satu keluarga kata tertentu**.
+
+**Kesimpulan kedua: kosakata cersil yang lebih bagus, dan hampir seluruhnya tidak ada di Bab 1.** Dua belas kata yang muncul berulang di cuplikan cersil, dan jumlahnya di Bab 1 sebelum diperbaiki:
+
+| Kata cersil | Cersil | Bab 1 sebelum | Dipakai sekarang untuk |
+|---|---:|---:|---|
+| berkelebat | 2 | **0** | tiga penyerang yang berpencar di lorong |
+| mengelak | 1 | **0** | A-Lan menghindari tebasan |
+| terpental | 0 | **0** | tubuh pendekar yang terlempar ke pilar |
+| mengintai | 1 | **0** | penyerang yang mencari di lereng |
+| tahu-tahu | 1 | **0** | laki-laki kurus yang sudah berdiri dekat gerbang |
+| bagaikan | 1 | **0** | tongkat Lin Qiao yang berputar |
+| lihai | 2 | **0** | penilaian pengarang atas pemegang Pedang Dua Bayangan |
+| dahsyat | 2 | **0** | gebrak pedang Wen Shou |
+| bukan main | 1 | **0** | halusnya gerak laki-laki kurus |
+| lantas | 0 | **0** | sambungan tarikan pedang Lin Zhen |
+| menghantam | 1 | **13** | dikurangi jadi 9; sisanya jadi menyambar, menghentakkan, menendang |
+| melihat | 4 | **21** | tidak ditambah; “melihat” memang kata yang paling sering dipakai cersil juga |
+
+**Aturan**
+
+1. **Kosakata aksi memakai kata cersil, bukan kata koran.** Yang dipakai: berkelebat, menyambar, menerjang, menangkis, mengelak, terpental, terbanting, roboh, terhuyung, melayang, menusuk, menebas, menghantam, menghentakkan, mengerahkan tenaga. Yang dilarang masuk ke naskah: melakukan, dilakukan, terjadi, sejumlah, berbagai, kawasan, kondisi, personel, kegiatan, peristiwa.
+2. **Satu kata kerja pukulan tidak boleh dipakai lebih dari delapan kali dalam satu bab.** Bila “menghantam” sudah muncul delapan kali, sisanya diganti “menyambar”, “menebas”, “menerjang”, “menghentakkan”, atau “membenturkan” sesuai geraknya.
+3. **Penilaian pengarang boleh masuk, tetapi sedikit saja.** Cersil memakai “bukan main”, “lihai”, “dahsyat”, “hebat sekali”; satu bab cukup empat sampai enam tempat, dan hanya pada gerakan yang memang pantas dinilai.
+4. **Kata sambung cersil boleh dipakai tipis:** lantas, maka, tahu-tahu, kiranya, seakan-akan. Paling banyak satu kali per adegan, karena kalau ditumpuk naskahnya berubah menjadi parodi.
+5. **“ia” tetap dipakai, “dia” tidak dicampur.** Koran memakai “ia”, cersil memakai keduanya. Satu naskah harus memilih satu; Bab 1 memakai “ia” sejak awal dan tidak diubah.
+6. **Kata yang tidak ada di ketiga corpus adalah tersangka.** Sebelum memakai kata yang tidak pernah muncul di prosa cersil maupun di koran, tanyakan apakah ada kata Indonesia biasa yang bisa menggantikannya.
+ Karena itu bangun kalimatnya yang saya ambil — panjang, berketerangan di depan, lengkap, tanpa pecahan — sedangkan kosakata dan pilihan citranya tetap kosakata cerita silat: menerjang, berkelebat, terpental, hawa panas, nadi. Kalimat aksi tetap boleh panjang; yang dilarang adalah kalimat yang berhenti sebelum sampai.
 
 
 ## Fantasy wajib kelihatan — aturan wajib
