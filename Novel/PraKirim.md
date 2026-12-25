@@ -276,6 +276,14 @@ Baca ulang utuh tanpa mengandalkan catatan. Di mana pembaca kehilangan arah, per
 - [ ] Apakah pilihan kata, panjang kalimat, dan cara berpikir sesuai usia, pengalaman, watak, serta situasi tokoh?
 - [ ] Apakah ada kalimat yang sengaja dibuat puitis atau bijaksana tetapi justru mengaburkan maksud?
 - [ ] Apakah ada pengulangan kata, informasi, atau deskripsi yang tidak diperlukan?
+
+**Uji “enak dibaca” — wajib, ditetapkan editor 24 Desember 2026**
+- [ ] Seluruh bab sudah **dibaca dari kalimat pertama sampai terakhir sebagai pembaca**, bukan sebagai penulis, khusus untuk menilai enak atau tidak enak dibaca.
+- [ ] Setiap kalimat sudah diuji dengan tiga pertanyaan editor: **enak dibaca, tidak ambigu, dan pernah dipakai dalam bahasa Indonesia sehari-hari.** Kalimat yang gagal salah satunya sudah ditulis ulang, walaupun benar secara tata bahasa dan lazim dalam novel terbitan.
+- [ ] Tidak ada kata benda yang berdiri sendiri padahal orang menyebutnya lengkap (misalnya “ambang” tanpa “pintu”).
+- [ ] Tidak ada penjelasan abstrak yang ditempelkan ke dalam adegan; prinsip gerakan terlihat sebagai gerakan, bukan sebagai keterangan atau penyangkalan.
+- [ ] Tidak ada kata ganti yang rujukannya bisa jatuh ke dua tokoh.
+- [ ] Hasil uji ini dicatat terpisah dari pemeriksaan mekanis. **Lulus pemeriksaan mekanis tidak boleh dipakai sebagai alasan untuk melewatkan uji baca.**
 - [ ] Apakah sebutan hubungan dan gelar sudah benar-benar terbentuk dalam cerita?
 - [ ] Setelah perbaikan bahasa, apakah seluruh bab dibaca ulang untuk memastikan alur, POV, dan kesinambungan tidak rusak?
 
@@ -365,7 +373,8 @@ Baca ulang utuh tanpa mengandalkan catatan. Di mana pembaca kehilangan arah, per
 3. Bandingkan setiap fakta baru dengan fakta terdahulu; periksa kontradiksi eksplisit maupun tersirat, bukan hanya pencarian kata yang sama.
 4. Periksa setiap adegan untuk memastikan siapa hadir, siapa melihat/mendengar, apa yang diketahui, benda dan luka yang dibawa, kemampuan yang tersedia, serta perubahan posisi dan waktu.
 5. Periksa ulang semua bagian terdampak setelah memperbaiki satu masalah. Satu perbaikan tidak boleh menciptakan masalah baru.
-5a. Untuk audit yang diminta editor atas bab yang sudah ACC, hasilnya adalah laporan temuan tanpa mengubah berkas. Perbaikan hanya ditulis bila editor memintanya; setelah diminta, revisi draf disimpan di `Draft/NNN.md` dan tidak pernah mengubah `Novel/NNN.md`, progres ACC, atau `webnovel/` sebelum ACC baru (Pedoman, “Proses editorial yang disepakati”).
+5a. Untuk audit yang diminta editor atas bab yang sudah ACC, hasilnya adalah laporan temuan tanpa mengubah berkas.
+5b. **Bila editor memerintahkan perbaikan atas bab yang sudah ACC, naskah resmi `Novel/NNN.md` ikut diperbaiki.** Ditetapkan editor pada 24 Desember 2026: “kalau salah harus diperbaiki walaupun sudah acc.” Sesudah diperbaiki, **ACC bab itu dinyatakan gugur dan wajib dimintakan kembali kepada editor**, perubahan dan alasannya dicatat di `Progres.md`, dan jumlah kata di `README.md` diperbarui. Salinan sumber `Draft/NNN.md` disamakan dengan naskah resmi. `webnovel/` tetap tidak disentuh dan terjemahan tetap ditahan sampai ada perintah editor.
 6. Perbarui CharacterBible, Kesinambungan, glosarium, atau dokumen terkait bila fakta atau aturan berubah. Catat pekerjaan di Progres.
 7. Jangan menyerahkan bab jika masih ada kontradiksi yang diketahui, fakta yang saling bertentangan, atau celah logika yang belum diselesaikan. Jika sumber acuan sendiri bertentangan, hentikan asumsi dan tandai konflik untuk diselesaikan terlebih dahulu.
 

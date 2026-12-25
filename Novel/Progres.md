@@ -1,15 +1,15 @@
 # Progres — Takhta di Atas Tulang Belulang
 
-**3 dari 3.000 bab disetujui · ACC penuh Bab 1–3 dikonfirmasi editor pada 24 Desember 2026, mencakup seluruh perubahan terakhir pada naskah resmi.**
+**3 dari 3.000 bab pernah disetujui · ACC Bab 1–3 gugur pada 24 Desember 2026 karena naskahnya diperbaiki atas perintah editor, dan menunggu konfirmasi ulang.**
 
 ## Status saat ini
 
 - Bab 1 mendapat **ACC penuh pada 24 Desember 2026**, dikonfirmasi ulang setelah perubahan terakhir, dan menjadi canon melalui [Novel/001.md](001.md).
-- Bab 1 — **Malam Ketika Pedang Padam** — naskah revisi mendapat ACC penuh pada 24 Desember 2026; jumlah kata isi cerita kini **7.941** (sebelumnya 6.560, lalu 7.931 sebelum pemberian nama tokoh). Salinan sumber: [Draft/001.md](../Draft/001.md).
+- Bab 1 — **Malam Ketika Pedang Padam** — pernah mendapat ACC penuh pada 24 Desember 2026; **ACC gugur dan menunggu konfirmasi ulang** sesudah 22 kalimatnya diperbaiki pada hari yang sama. Jumlah kata isi cerita kini **7.918** (sebelumnya 6.560, 7.931, lalu 7.941). Salinan sumber: [Draft/001.md](../Draft/001.md).
 - Lin Tian berusia tujuh tahun pada malam kehancuran keluarga Lin.
 - Bab 2 — **Jejak yang Belum Padam** — mendapat **ACC penuh pada 24 Desember 2026** dan menjadi canon melalui [Novel/002.md](002.md). Sumber draf yang disetujui: [Draft/002.md](../Draft/002.md).
-- Jumlah Bab 2 kini **5.991 kata isi cerita** (sebelumnya 5.214, lalu 5.990 sebelum pemberian nama tokoh), dihitung berdasarkan pemisahan spasi, tanpa judul, pemisah adegan, atau penanda kutipan.
-- Bab 3 — **Gerbang di Ujung Aliran** — naskah revisi mendapat **ACC penuh pada 24 Desember 2026** dan menjadi canon melalui [Novel/003.md](003.md). Sumber yang disetujui: [Draft/003.md](../Draft/003.md). Jumlah kini **5.906 kata isi cerita** (sebelumnya 5.143), dihitung berdasarkan pemisahan spasi tanpa judul, pemisah adegan, atau penanda kutipan.
+- Jumlah Bab 2 kini **6.005 kata isi cerita** (sebelumnya 5.214, 5.990, lalu 5.991); **ACC gugur dan menunggu konfirmasi ulang** sesudah 29 kalimatnya diperbaiki. Jumlah dihitung berdasarkan pemisahan spasi, tanpa judul, pemisah adegan, atau penanda kutipan.
+- Bab 3 — **Gerbang di Ujung Aliran** — naskah revisi mendapat **ACC penuh pada 24 Desember 2026** dan menjadi canon melalui [Novel/003.md](003.md). Sumber yang disetujui: [Draft/003.md](../Draft/003.md). Jumlah kini **5.905 kata isi cerita** (sebelumnya 5.143, lalu 5.906); **ACC gugur dan menunggu konfirmasi ulang** sesudah 28 kalimatnya diperbaiki. Dihitung berdasarkan pemisahan spasi tanpa judul, pemisah adegan, atau penanda kutipan.
 - **Terjemahan Inggris Bab 1, Bab 2, dan Bab 3 ditunda atas perintah editor** (“untuk terjemahan tunggu perintah saya”, 24 Desember 2026). Naskah canon ketiganya sudah siap diterjemahkan, tetapi jangan menerjemahkan dan jangan menyentuh `webnovel/` sebelum editor memberi perintahnya. Bila perintah itu datang, penomoran WebNovel harus tetap berurutan dari sumber canon Bab 1.
 - Panjang bab: sejak 24 Desember 2026 minimal **2.500 kata isi cerita** per bab, target biasa 2.500–4.000. Batas sebelumnya 5.000 kata; Bab 1–3 tetap berlaku tanpa perubahan.
 - **Bab 4 — Keping yang Tidak Bertuan** — draf aktif di [Draft/004.md](../Draft/004.md), ditulis 24 Desember 2026 atas perintah editor “tulis bab 4”. Panjang **3.151 kata isi cerita**. Kosakata dan kalimatnya sudah dua kali diperiksa atas perintah editor. **Belum ACC dan belum canon**; belum ada `Novel/004.md`. Rincian dan hasil pemeriksaannya ada di bagian “Draf Bab 4 ditulis — 24 Desember 2026” di bawah.
@@ -17,6 +17,54 @@
 - Revisi draf Bab 1–3 (permintaan penulis, 24 Desember 2026): temuan audit diperbaiki di [Draft/001.md](../Draft/001.md) (7.931 kata isi cerita ketika itu), [Draft/002.md](../Draft/002.md) (5.990), dan [Draft/003.md](../Draft/003.md) (5.906). Revisi itu kini sudah mendapat ACC. Pemeriksaan wajib dijalankan **dua putaran** pada hari yang sama; putaran kedua membaca ulang seluruh naskah dari awal sampai akhir dan hasilnya ada di bagian “Pemeriksaan ulang menyeluruh putaran kedua”. **Belum ACC.** Naskah resmi `Novel/001.md`–`003.md`, status ACC, dan terjemahan Inggris tidak berubah sampai editor memberi ACC atas revisi. Rincian perubahan ada di bagian “Revisi draf Bab 1–3” pada “Catatan editorial”.
 - Pemeriksaan wajib: sejak 24 Desember 2026 setiap bab baru dan setiap revisi wajib melewati seluruh daftar periksa di [PraKirim.md](PraKirim.md), termasuk “Daftar periksa wajib tiap bab (A–H)” di akhir dokumen; hasilnya dicatat dalam daftar temuan internal. Daftar itu dipakai pula untuk menilai Bab 1–3 di bawah ini.
 - Cara memeriksa draf revisi: naskah dibaca ulang paragraf demi paragraf, setiap dialog diuji penutur dan lawan bicaranya, luka dan benda setiap tokoh ditelusuri dari awal sampai akhir bab, keadaan keluar tiap bab dicocokkan dengan masuk bab berikutnya, lalu dijalankan pemeriksaan mekanis (jumlah kata, keseimbangan tanda kutip, spasi, baris kosong, kalimat terulang). Hasil akhirnya ada pada butir “Hasil pemeriksaan terakhir” dan pada “Pemeriksaan ulang menyeluruh putaran kedua” di akhir bagian ini.
+
+## Perbaikan kalimat Bab 1–3 sesudah ACC, dan penetapan uji “enak dibaca” — 24 Desember 2026
+
+Sesudah Bab 4 diperbaiki, editor bertanya “apa alasan kamu menulis seperti itu”. Jawaban yang jujur menuntun pada pemeriksaan lanjutan, dan editor lalu menetapkan dua hal:
+
+> “kalau salah harus diperbaiki walaupun sudah acc, dan terkait cek apakah kalimat yang ditulis enak dibaca, saya sangat setuju dengan pemeriksaan ini.”
+
+**Dua perintah itu mengubah cara kerja.** Selama ini `PraKirim.md` butir 5a melarang penyuntingan naskah yang sudah ACC. Aturan itu kini diganti butir 5b: bila editor memerintahkan perbaikan atas bab yang sudah ACC, naskah resminya ikut diperbaiki, ACC-nya dinyatakan gugur dan dimintakan kembali. Uji “enak dibaca” juga dipasang sebagai aturan wajib tersendiri di `Pedoman.md` (“Uji “enak dibaca” — wajib untuk setiap bab dan setiap revisi”) dan di `PraKirim.md`.
+
+**Sebab cacatnya, sebagaimana diakui kepada editor.** Aturannya sebenarnya sudah ada dan ditulis sendiri di `Pedoman.md:75`: “Tidak ada daftar kata terlarang. Penilaian dilakukan dengan membaca.” Yang terjadi justru sebaliknya: aturan membaca diubah menjadi pemeriksaan daftar dan pemindai, lalu dilaporkan “LULUS” dengan jujur menurut daftar itu. Pemindai dapat menghitung tanda petik dan konjungsi, tetapi tidak satu pun dapat menjawab “apakah kalimat ini enak dibaca”. Selain itu, kalimat Bab 4 yang ditolak editor ternyata **sudah berpola sama dengan Bab 1–3**, sehingga cacat itu diwarisi, bukan diperkenalkan di Bab 4.
+
+**Yang dilakukan.** Seluruh kalimat Bab 1, Bab 2, dan Bab 3 dibaca dari awal sampai akhir sebagai pembaca, lalu setiap kalimat diuji dengan tiga ukuran yang dipakai editor: enak dibaca, tidak ambigu, dan pernah dipakai dalam bahasa Indonesia sehari-hari. **79 perbaikan** dikerjakan dan semuanya berhasil.
+
+| Bab | Kalimat diperbaiki | Kata isi cerita sekarang |
+| --- | ---: | ---: |
+| Bab 1 — Malam Ketika Pedang Padam | 22 | 7.918 (sebelumnya 7.941) |
+| Bab 2 — Jejak yang Belum Padam | 29 | 6.005 (sebelumnya 5.991) |
+| Bab 3 — Gerbang di Ujung Aliran | 28 | 5.905 (sebelumnya 5.906) |
+| **Jumlah** | **79** | **19.828** |
+
+**Contoh perbaikan pada pola yang dipersoalkan editor.**
+
+| Sebelum | Sesudah | Bab |
+| --- | --- | --- |
+| Pisau pendek itu **tidak diayunkan**, melainkan diselipkan melewati ketiak lawan… | Lin Yue tidak mengayunkan pisau pendek itu. Ia menyelipkannya melewati ketiak lawan… | 1 |
+| …masih berjongkok **di luar ambang**. | …masih berjongkok **di depan pintu**. | 1 |
+| Pisau pendek itu tidak diayunkan… teknik ini **tidak sempat dibuka**. | …Di jarak rapat, ketika penyerang kedua datang dari samping, Wen Shou tidak sempat memakainya. | 1 |
+| …tebasan berat … **dan hanya boleh dipakai setelah tangan cukup kuat** … **Cara itu dipilih Lin Yue**… | …tebasan berat … Pedang itu jatuh tegak lurus ke bawah… Lin Yue memakai cara itu… | 1 |
+| Sun Ke menunggu sampai penyerang berperisai **melewati ambang**. | …**melewati pintu**. | 2 |
+| Lin Tian **mundur ke ambang**. | Lin Tian mundur ke ambang pintu. | 2 |
+| Lin Tian meraih anak-anak yang berdesakan **di ambang celah**. | …**di mulut celah**. | 2 |
+| …setiap perpindahan **berakhir di tempat yang memaksa pemanah mengubah sudut tembak**. | …Setiap kali berpindah, ia berhenti di tempat yang membuat pemanah harus mengubah arah tembaknya. | 2 |
+| Gerakan itu **bukan untuk berlari cepat, melainkan untuk berpindah** sambil terus menghadap lawan. | Ia tidak memakai gerakan itu untuk berlari cepat. Ia memakainya untuk berpindah tempat sambil tetap menghadap lawan. | 2 |
+| Gu Yan turun sambil bertumpu di tongkat **yang tinggal sejengkal** itu. | …pada tongkatnya **yang tinggal separuh** itu. | 2 |
+| …mencengkeram batu sampai **buku-bukunya** memutih. | …sampai **buku-buku jarinya** memutih. | 3 |
+| **Air berubah lebih dulu**, dan suara gemuruhnya menyusul sesudah itu. | **Arus berubah lebih dulu.** Suara gemuruhnya menyusul sesudah itu. | 3 |
+| …**berdiri diam di pintu satu-satunya cara** Lin Tian bisa menjaga Sun Ke saat itu. | …**berdiri diam di pintu adalah satu-satunya cara** Lin Tian bisa menjaga Sun Ke saat itu. | 3 |
+| Ia ingin bisa **agar suatu hari tidak harus bersembunyi**… | Ia ingin bisa, **supaya suatu hari ia tidak harus bersembunyi**… | 3 |
+
+**Kata “ambang” kini nol di seluruh novel** — Bab 1, Bab 2, Bab 3, maupun draf Bab 4. Kata “diayunkan”, “sepersekian”, dan “buku-bukunya” juga nol di keempat bab.
+
+**Temuan gramatikal yang ikut terperbaiki.** Di Bab 3 terdapat kalimat yang kurang kata: “dan berdiri diam di pintu satu-satunya cara Lin Tian bisa menjaga Sun Ke saat itu” — tanpa kata “adalah”. Kalimat itu kini utuh.
+
+**Empat kalimat kembar sengaja tidak diubah.** “Lin Tian menahan napas.”, “Lin Tian tidak bergerak.”, “Lin Tian mengangguk.”, dan “Sun Ke mengangguk.” sudah ada sejak naskah ACC dan tidak berurutan, sehingga tidak melanggar aturan Pedoman tentang pengulangan berturut-turut.
+
+**Keadaan sekarang.** Bab 1: 7.918 kata isi cerita; Bab 2: 6.005; Bab 3: 5.905; draf Bab 4: 3.151. Tanda petik melengkung berimbang di keempat bab, tanda petik lurus ASCII 0, spasi ganda 0, konjungsi terlarang di awal kalimat 0, kata “jurus” 0, kata tidak baku 0. Naskah resmi `Novel/001.md`–`003.md` dan salinan sumbernya `Draft/001.md`–`003.md` kini identik kembali.
+
+**Yang menunggu editor.** ACC Bab 1, Bab 2, dan Bab 3 **gugur karena naskahnya berubah** dan menunggu konfirmasi ulang editor. Bab 4 tetap draf dan belum ACC. `webnovel/` tidak disentuh dan terjemahan tetap ditahan atas perintah editor.
 
 ## Pemberian nama tokoh yang sebelumnya tanpa nama — 24 Desember 2026
 

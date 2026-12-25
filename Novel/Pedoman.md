@@ -74,6 +74,29 @@ Cara memilih katanya:
 
 Tidak ada daftar kata terlarang. Penilaian dilakukan dengan membaca: bila sebuah kata terasa asing di telinga pembaca sehari-hari, kata itu diganti.
 
+### Uji “enak dibaca” — wajib untuk setiap bab dan setiap revisi
+
+Ditetapkan editor pada 24 Desember 2026: “terkait cek apakah kalimat yang ditulis enak dibaca, saya sangat setuju dengan pemeriksaan ini.” Pemeriksaan ini **wajib** dan berdiri sendiri; tidak boleh digantikan oleh pemeriksaan lain.
+
+**Caranya.** Setelah draf selesai, baca seluruh bab dari kalimat pertama sampai kalimat terakhir sebagai pembaca, bukan sebagai penulis. Setiap kalimat dinilai dengan tiga pertanyaan yang dipakai editor sendiri:
+
+1. **Apakah kalimat ini enak dibaca?** Bila tersandung saat dibaca, tulis ulang.
+2. **Apakah kalimat ini ambigu?** Bila bisa ditafsirkan dengan dua cara, atau bila kata ganti punya dua kemungkinan rujukan, tulis ulang.
+3. **Apakah kalimat ini pernah dipakai dalam bahasa Indonesia sehari-hari?** Bila orang Indonesia tidak pernah mengucapkan atau menulisnya seperti itu, tulis ulang.
+
+**Kalimat yang benar secara tata bahasa tetap harus diganti** bila tidak lolos salah satu dari tiga pertanyaan di atas. Kebenaran tata bahasa dan kelaziman dalam novel terbitan bukan alasan untuk mempertahankannya.
+
+**Pola yang sudah terbukti gagal dan wajib diwaspadai:**
+
+- **Kata benda yang berdiri sendiri padahal orang menyebutnya lengkap.** “Ambang” seorang diri terdengar asing; tulis “ambang pintu” atau “di depan pintu”.
+- **Penjelasan abstrak yang ditempelkan ke dalam adegan.** Prinsip sebuah gerakan harus terlihat sebagai gerakan, bukan sebagai keterangan. “Tongkat itu tidak diayunkan” menjelaskan lewat penyangkalan; yang benar adalah memperlihatkan apa yang dilakukan: “Ia menggeser tongkatnya rendah, setinggi tulang kering, menyamping dari kiri ke kanan”.
+- **Kata ganti yang rujukannya bisa dua orang.** Bila dua tokoh berjenis kelamin sama berada dalam satu kalimat, sebut namanya.
+- **Susunan yang terlalu dipadatkan.** “Menjaga orang lukamu” dan “dua garis tipis, bekas kebiasaan menyipitkan mata” menghemat kata dengan mengorbankan kejelasan.
+
+**Pemeriksaan mekanis tidak menggantikan uji ini.** Menghitung tanda petik, spasi, konjungsi, dan jumlah kata tetap wajib, tetapi semuanya hanya menangkap kesalahan bentuk. Kalimat yang janggal, ambigu, dan tidak pernah diucapkan hanya ditemukan dengan membaca. Bab 4 pernah dinyatakan lulus seluruh pemeriksaan mekanis dua kali berturut-turut padahal kalimatnya masih janggal; yang menemukannya adalah editor, dengan membaca.
+
+**Berlaku juga untuk bab yang sudah ACC.** Editor menetapkan pada 24 Desember 2026: “kalau salah harus diperbaiki walaupun sudah acc.” Bila uji ini menemukan kalimat yang salah di naskah yang sudah disetujui, naskah itu diperbaiki, lalu ACC-nya dimintakan kembali kepada editor.
+
 ## Pengenalan tokoh
 
 Saat tokoh penting pertama kali hadir, beri pembaca gambaran tentang sosoknya, perannya dalam cerita, dan hubungannya dengan tokoh yang sedang diikuti. Pilih satu atau dua ciri yang mudah dibayangkan. Tunjukkan sifatnya lewat tindakan, kebiasaan, cara bicara, atau kenangan singkat yang berkaitan dengan adegan. Jangan hanya menyebut nama atau menghentikan adegan untuk membacakan riwayat hidupnya. Untuk tokoh yang lama tidak muncul, ingatkan pembaca lewat ciri atau hubungan yang sudah dikenal. Bedakan yang diketahui Lin Tian dari rahasia penulis.

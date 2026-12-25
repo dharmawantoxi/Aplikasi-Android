@@ -10,13 +10,15 @@
 
 Penulisan ulang telah dimulai. **3 dari 3.000 bab telah mendapat ACC penuh pada 24 Desember 2026** dan menjadi canon.
 
+> **Naskah Bab 1–3 diperbaiki sesudah ACC — 24 Desember 2026.** Editor menetapkan dua hal: “kalau salah harus diperbaiki walaupun sudah acc” dan “terkait cek apakah kalimat yang ditulis enak dibaca, saya sangat setuju dengan pemeriksaan ini.” Atas perintah itu, seluruh kalimat Bab 1, Bab 2, dan Bab 3 dibaca ulang satu per satu dan **79 kalimat diperbaiki** karena janggal, ambigu, atau tidak pernah dipakai dalam bahasa Indonesia sehari-hari. Naskah resmi `Novel/001.md`–`003.md` ikut berubah, sehingga **ACC ketiganya gugur dan menunggu konfirmasi ulang editor.** Rinciannya di [Progres.md](Progres.md).
+
 > **Pemberian nama dan konfirmasi ulang ACC — 24 Desember 2026.** Atas pertanyaan editor (“kenapa tidak diberi nama saja?”), tokoh yang selama ini disebut “anak perempuan kecil”, “tiga anak lain”, “perempuan itu”, dan sebutan sejenisnya **diberi nama**, dan nama itu dipakai surut sampai Bab 1. Lin Mei, Lin Song, Lin Rui, Lin Jing, Wei Ning, dan Xu Feng kini bernama di `Novel/001.md`–`003.md`; Ma Yao hanya ada di draf Bab 4. Editor kemudian memberi perintah **“acc bab 1-3”**, sehingga **ketiga naskah beserta perubahan nama itu kembali berstatus ACC penuh pada 24 Desember 2026**. Rinciannya di [Progres.md](Progres.md). Lin Tian berusia tujuh tahun pada malam kehancuran keluarga Lin dan masih berusia tujuh tahun pada akhir Bab 3.
 
 | Bab | Judul | Status | Naskah canon | Salinan sumber yang disetujui | Kata isi cerita |
 |---:|---|---|---|---|---:|
-| 1 | Malam Ketika Pedang Padam | **ACC penuh, 24 Desember 2026** (dikonfirmasi dua kali; terakhir sesudah pemberian nama tokoh) | [Novel/001.md](001.md) | [Draft/001.md](../Draft/001.md) | 7.941 |
-| 2 | Jejak yang Belum Padam | **ACC penuh, 24 Desember 2026** (dikonfirmasi dua kali; terakhir sesudah pemberian nama tokoh) | [Novel/002.md](002.md) | [Draft/002.md](../Draft/002.md) | 5.991 |
-| 3 | Gerbang di Ujung Aliran | **ACC penuh, 24 Desember 2026** (dikonfirmasi dua kali; terakhir sesudah pemberian nama tokoh) | [Novel/003.md](003.md) | [Draft/003.md](../Draft/003.md) | 5.906 |
+| 1 | Malam Ketika Pedang Padam | **ACC gugur, menunggu konfirmasi ulang** — naskah diperbaiki 24 Desember 2026 sesudah ACC | [Novel/001.md](001.md) | [Draft/001.md](../Draft/001.md) | 7.918 |
+| 2 | Jejak yang Belum Padam | **ACC gugur, menunggu konfirmasi ulang** — naskah diperbaiki 24 Desember 2026 sesudah ACC | [Novel/002.md](002.md) | [Draft/002.md](../Draft/002.md) | 6.005 |
+| 3 | Gerbang di Ujung Aliran | **ACC gugur, menunggu konfirmasi ulang** — naskah diperbaiki 24 Desember 2026 sesudah ACC | [Novel/003.md](003.md) | [Draft/003.md](../Draft/003.md) | 5.905 |
 | 4 | Keping yang Tidak Bertuan | **Draf aktif, belum ACC** — ditulis 24 Desember 2026 | belum ada | [Draft/004.md](../Draft/004.md) | 3.151 |
 
 Jumlah kata dihitung berdasarkan pemisahan spasi, tanpa judul, pemisah adegan, atau penanda kutipan. Sejak 24 Desember 2026 setiap bab baru minimal **2.500 kata isi cerita** (target biasa 2.500–4.000); Bab 1–3 ditulis ketika batasnya 5.000 kata dan tetap berlaku apa adanya. Ringkasan dan catatan kesinambungan tiap bab ada di [Progres.md](Progres.md) dan [Kesinambungan.md](Kesinambungan.md).
