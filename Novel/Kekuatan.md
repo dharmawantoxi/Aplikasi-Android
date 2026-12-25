@@ -31,7 +31,7 @@ Akibatnya nama-nama itu hanya nama. Yang dibaca pembaca adalah pertarungan yang 
 | --- | --- | --- | --- |
 | Tenaga kasar | penjaga biasa, penyerang bawahan | kekuatan otot saja | tidak ada apa pun |
 | Tenaga dalam | murid sekte yang sudah dilatih | menyalurkan tenaga ke senjata atau ke bagian tubuh; memutus nadi dengan sentuhan; bergerak lebih cepat daripada yang bisa diikuti mata | garis tipis seperti kabut, bunyi seperti tali putus, udara bergetar, debu terangkat dari lantai |
-| Sari puncak | pemimpin puncak | tenaga keluar dari tubuh; melukai nadi tanpa menyentuh kulit; menjangkau beberapa tombak | cahaya pucat di udara, hujan terbelah, hawa panas, bau besi panas |
+| Sari puncak | pemimpin puncak, pendekar tua | tenaga keluar dari tubuh; melukai nadi tanpa menyentuh kulit; menjangkau beberapa tombak; melompat sejauh halaman; berjalan di bawah hujan tanpa basah | cahaya pucat di udara, hujan terbelah, hawa panas, bau besi panas, debu terangkat dalam lingkaran |
 
 ## Nadi
 
@@ -45,23 +45,26 @@ Nadi adalah saluran tenaga di dalam tubuh. Yang paling sering diserang: pergelan
 - Orang yang terluka hanya kuat sekali. Pemakaian kedua bisa membuatnya pingsan.
 - Kalau dipaksa: darah keluar dari hidung atau mulut, nadi di tubuhnya sendiri rusak, dan pemakainya tidak bisa memakai tenaga dalam lagi.
 
-## Batas kekuatan di cerita ini
+## Batas yang menyalakan fantasy, bukan yang memadamkannya
 
-Agar fantasy tidak menghapus bahaya.
+Bagian ini menggantikan daftar larangan yang semula ada di sini. Bunyinya: *tidak ada orang terbang, tidak ada petir dari langit; tenaga hanya mengubah apa yang bisa dilakukan tangan dan bilah.* Ditetapkan 24 Desember 2026, dan **dicabut pada hari yang sama karena editor menolaknya**: *“saya tidak setuju aturan ini.”*
 
-- **Hanya sedikit orang yang bisa memakai tenaga dalam.** Di wilayah yang diceritakan, orang yang bisa memakainya bisa dihitung dengan jari.
-- **Kebanyakan penyerang dalam cerita ini hanya punya tenaga kasar.** Itulah sebabnya enam anak bisa bertahan sejauh ini.
-- **Orang yang terluka berat hanya kuat sekali.** Pemakaian kedua bisa membuatnya pingsan atau merusak nadinya sendiri.
-- **Tenaga dalam tidak menahan besi, tidak menahan panah, dan tidak menyembuhkan luka.**
-- **Tidak ada orang terbang, tidak ada orang menghilang, tidak ada petir yang dipanggil dari langit.** Yang ada: tenaga yang keluar dari tubuh dan mengubah apa yang bisa dilakukan tangan dan bilah. Batas ini yang menjaga novel ini tetap cerita silat, bukan cerita dewa.
+Editor benar. Aturan itu ditulis untuk menjaga realisme, dan justru itulah penyakitnya. Teknik bernama “Halilintar Pemutus Nadi” tidak boleh mengeluarkan halilintar. Orang yang tenaganya sudah sampai ke kulit tetap harus berjalan menapaki batu. Fantasy yang sudah ditetapkan di atas kertas mati di halaman. Aturan yang menggantikannya:
+
+1. **Tenaga dalam nyata dan besar.** Pemakai tingkat sari puncak boleh menyeberangi halaman dalam satu lompatan, berjalan di bawah hujan tanpa basah, memutus nadi orang di jarak beberapa tombak, membelah air dengan tebasan, dan mengeluarkan bunyi seperti petir dari dalam bilahnya. Kalau sebuah teknik dinamai halilintar, ia boleh berbunyi seperti halilintar.
+2. **Bahaya dinaikkan lewat lawan, bukan lewat mengecilkan tokoh.** Jangan pernah memperkecil kekuatan seseorang supaya cerita terasa “masuk akal”. Kalau tokohnya kuat, yang datang harus lebih kuat.
+3. **Biaya tetap ada, dan biaya itulah yang menegangkan:** dantian panas, tangan gemetar, tenaga habis, dan pemakaian kedua bisa mematikan pemakainya.
+4. **Kematian tetap nyata.** Orang sakti bukan orang kebal; ia sulit dijangkau, bukan tidak bisa dilukai. Ini soal taruhan, bukan soal membatasi kehebatan.
+5. **Jangan pernah menulis satu paragraf yang tugasnya membuktikan bahwa sesuatu mungkin secara fisik.** Kalau gerakannya besar, tulis besar; kalau tekniknya hebat, tulis hebat.
 
 ## Wujud fantasy untuk teknik yang sudah ada
 
 | Teknik | Pemakai | Wujud fantasinya |
 | --- | --- | --- |
-| Teknik “Naga Menyembah” | Wen Shou | Ujung pedang naik dalam satu busur, dan udara di atas bilah terbuka mengikuti busurnya. Hujan di sekitarnya terbelah dan tidak menyentuh bilah. |
+| Teknik “Naga Menyembah” | Lin Zhen (Bab 1), Wen Shou | Tarikan pedang ikut menarik hujan di atas bilah ke belakang; pada lepasannya udara di sepanjang bilah bergetar dan air hujan terbelah dua. |
+| Teknik “Pisau Pencabut Nyawa” | Lin Yue | Garis putih tipis menyusur dari pergelangan sampai siku lawan dan memutus nadi di dalam lengan itu. Tangan lawan kehilangan kekuatan tanpa satu pun luka di kulitnya. |
+| Teknik “Pedang Dua Bayangan” | laki-laki kurus yang memimpin penyerang (Bab 1) | Bilah meninggalkan bayangan kedua di udara, sehingga mata lawan menangkis bilah yang salah. |
 | Teknik “Halilintar Pemutus Nadi” | Wen Shou | Tenaga keluar dari bilah sebagai garis putih lurus selama satu ketukan jari. Bila garis itu menyentuh nadi lawan, nadi itu putus walaupun kulitnya hanya tergores. Karena itu namanya Pemutus Nadi. |
-| Teknik “Pedang Dua Bayangan” | laki-laki berjubah biru | Bilah meninggalkan bayangan kedua di udara. Mata lawan mengikuti bilah yang salah. |
 | Teknik “Awan Rendah Memutus Langkah” | Gu Yan | Tongkat mengeluarkan garis tipis seperti kabut, mendatar setinggi mata kaki. Kaki yang melewatinya kehilangan nadi di bawah lutut, sehingga langkah tidak bisa diselesaikan walaupun kakinya tidak terluka. |
 
 ## Aturan penulisan pertarungan
@@ -76,5 +79,6 @@ Agar fantasy tidak menghapus bahaya.
 
 | Bab | Keadaan |
 | --- | --- |
-| Bab 1–3 | **Belum disesuaikan.** Masih realistis sepenuhnya. Perlu izin editor karena mengubahnya membatalkan ACC. |
+| Bab 1 | **Sudah disesuaikan 24 Desember 2026** di `Draft/001.md`. Hujan terbelah di atas bilah “Naga Menyembah”; garis putih “Pisau Pencabut Nyawa” memutus nadi lengan lawan tanpa melukai kulitnya; “Halilintar Pemutus Nadi” menjatuhkan tombak tanpa menyentuh kulit; tongkat Lin Qiao memecahkan batu halaman; pemimpin penyerang berjalan di bawah hujan tanpa basah lalu melayang di atas puing. |
+| Bab 2–3 | **Belum disesuaikan.** Masih realistis sepenuhnya. Dikerjakan saat kedua bab itu ditulis ulang. |
 | Bab 4 | **Sudah disesuaikan** pada 24 Desember 2026: Teknik “Awan Rendah Memutus Langkah” kini memutus nadi, bukan menyandung kaki. |

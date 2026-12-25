@@ -215,9 +215,11 @@ Aturannya:
 3. **Nama teknik muncul sesudah gerakannya terlihat,** bukan sebagai pengganti gerakan.
 4. **Setiap teknik bernama memakai tenaga dalam dan meninggalkan jejak.** Teknik tanpa jejak bukan teknik bernama, melainkan gerakan biasa yang diberi nama.
 5. **Batas teknik ditunjukkan lewat kegagalan yang kelihatan,** bukan lewat penjelasan.
-6. **Fantasy menambah kehebatan, bukan menghapus bahaya.** Bilah baja tetap memotong dan panah tetap membunuh.
+6. **Fantasy menambah kehebatan, bukan menghapus bahaya.** Bilah baja tetap memotong dan panah tetap membunuh. Aturan ini **tidak boleh** dipakai membatasi kehebatan: bahaya dinaikkan lewat lawan yang lebih kuat, bukan dengan melarang tokoh menjadi hebat.
 
-Rincian sistemnya ada di [Kekuatan.md](Kekuatan.md).
+Rincian sistemnya ada di [Kekuatan.md](Kekuatan.md), termasuk bagian **“Batas yang menyalakan fantasy, bukan yang memadamkannya”** yang menggantikan daftar larangan lama.
+
+**Yang dilarang justru sebaliknya.** Jangan menulis pembenaran fisik untuk setiap kehebatan. Larangan “tidak ada orang terbang, tidak ada petir dari langit, tenaga hanya mengubah apa yang bisa dilakukan tangan dan bilah” sempat ditulis lalu **dicabut editor pada 24 Desember 2026** (*“saya tidak setuju aturan ini”*), karena aturan semacam itu membuat fantasy mati di halaman sementara namanya tetap ada di daftar.
 
 **Kegagalan yang harus diingat.** Aturan “bab terasa sebagai novel martial arts/xianxia” sudah ada di `PraKirim.md` §9 sejak awal. Saya memenuhinya secara hurufiah — memberi nama teknik dan menyebut hierarki kekuatan — sambil menulis empat bab tanpa satu pun unsur fantasy. Ini kegagalan yang sama seperti daftar kata terlarang: aturan dipenuhi di atas kertas, bukan di dalam naskah.
 

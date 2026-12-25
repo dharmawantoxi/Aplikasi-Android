@@ -18,6 +18,35 @@
 - Pemeriksaan wajib: sejak 24 Desember 2026 setiap bab baru dan setiap revisi wajib melewati seluruh daftar periksa di [PraKirim.md](PraKirim.md), termasuk “Daftar periksa wajib tiap bab (A–H)” di akhir dokumen; hasilnya dicatat dalam daftar temuan internal. Daftar itu dipakai pula untuk menilai Bab 1–3 di bawah ini.
 - Cara memeriksa draf revisi: naskah dibaca ulang paragraf demi paragraf, setiap dialog diuji penutur dan lawan bicaranya, luka dan benda setiap tokoh ditelusuri dari awal sampai akhir bab, keadaan keluar tiap bab dicocokkan dengan masuk bab berikutnya, lalu dijalankan pemeriksaan mekanis (jumlah kata, keseimbangan tanda kutip, spasi, baris kosong, kalimat terulang). Hasil akhirnya ada pada butir “Hasil pemeriksaan terakhir” dan pada “Pemeriksaan ulang menyeluruh putaran kedua” di akhir bagian ini.
 
+## Aturan yang membunuh fantasy dicabut, dan fantasy dimasukkan ke Bab 1 — 24 Desember 2026
+
+Editor 24 Desember 2026, menunjuk aturan di `Kekuatan.md`: **“Batas yang menjaga ini cerita silat, bukan cerita dewa: tidak ada orang terbang, tidak ada petir dari langit. Tenaga mengubah apa yang bisa dilakukan tangan dan bilah — tidak lebih. Besi tetap memotong, panah tetap membunuh. Saya tidak setuju aturan ini.”**
+
+Editor benar, dan aturan itu buatan saya sendiri. Bunyinya bahkan lebih panjang di dokumen aslinya: *tidak ada orang terbang, tidak ada orang menghilang, tidak ada petir yang dipanggil dari langit*. Akibatnya bisa dihitung: teknik bernama **“Halilintar Pemutus Nadi”** dilarang mengeluarkan halilintar; orang yang tenaga dalamnya sudah sampai ke kulit tetap harus berjalan menapaki batu; dan seluruh fantasy yang sudah ditetapkan di atas kertas mati di halaman. Saya menulis aturan itu untuk menjaga realisme, lalu mematuhinya sampai naskahnya tidak punya fantasy sama sekali. Penyakitnya sama dengan daftar kata terlarang: aturan dipenuhi di atas kertas, bukan di dalam cerita.
+
+**Yang dicabut.** Seluruh bagian “Batas kekuatan di cerita ini” di `Kekuatan.md`, termasuk kelima butirnya.
+
+**Yang menggantikannya.** Bagian baru **“Batas yang menyalakan fantasy, bukan yang memadamkannya”**, dengan lima butir: tenaga dalam nyata dan besar; bahaya dinaikkan lewat lawan yang lebih kuat, bukan lewat mengecilkan tokoh; biaya pemakaian tetap ada; kematian tetap nyata tetapi tidak dipakai membatasi kehebatan; dan larangan menulis paragraf yang tugasnya membuktikan sesuatu mungkin secara fisik.
+
+`Pedoman.md` juga diberi pagar: aturan lama “fantasy menambah kehebatan, bukan menghapus bahaya” kini disertai kalimat bahwa aturan itu **tidak boleh** dipakai membatasi kehebatan.
+
+**Yang dimasukkan ke Bab 1** (`Draft/001.md`), semuanya terlihat dan bisa ditunjuk:
+
+| Adegan | Fantasy yang sekarang ada |
+|---|---|
+| Latihan di halaman | Ranting Lin Zhen menolak air hujan; butirnya berbelok dan mengalir di dua sisi kayu. Lin Tian merasa panas kecil di perutnya setiap kali melihatnya. |
+| Kedatangan pemimpin penyerang | Hujan tidak sampai ke tubuhnya dan berbelok sejengkal sebelum wajahnya. Tubuhnya melayang rendah di atas puing, lalu mendarat tanpa bunyi. |
+| Teknik “Naga Menyembah” | Tarikan pedang ikut menarik hujan ke belakang; lepasannya membuat udara bergetar dan air hujan terbelah dua di atas bilah. |
+| Teknik “Pedang Dua Bayangan” | Bilah lawan meninggalkan bayangan kedua; Lin Zhen menangkis bilah yang salah dan terluka di pelipis. |
+| Teknik “Pisau Pencabut Nyawa” | Garis putih menyusur dari pergelangan sampai siku lawan dan memutus nadi di dalam lengannya; tangan lawan kehilangan tenaga tanpa luka di kulit. |
+| Teknik “Halilintar Pemutus Nadi” | Bunyi seperti petir kecil di dalam bilah, lalu garis putih lurus; tombak lawan jatuh tanpa ada yang menyentuh tangannya. |
+| Tongkat besi Lin Qiao | Batu halaman pecah, debu melompat setinggi lutut. |
+| Kehancuran Lin Zhen | Dantiannya panas seperti dibakar dari dalam dan tangannya gemetar; itulah sebabnya ia kalah, bukan karena lawannya lebih rapi. |
+
+Peristiwa, urutan, nama, dan isi dialog tidak berubah. Yang berubah: sekarang ada yang tidak bisa dilakukan manusia biasa di dalam adegan-adegan itu.
+
+**Hasil pemeriksaan.** **8.661 kata isi cerita**; 1 judul, 9 pemisah `***`; petik melengkung 222 berimbang, petik lurus 0; konjungsi terlarang di awal kalimat 0; kata “jurus” 0; “ambang” 0; bentuk tidak baku 0. `Novel/001.md` tetap tidak diubah.
+
 ## Bab 1 ditulis ulang dalam register prosa cerita silat — 24 Desember 2026
 
 Editor 24 Desember 2026: **“perbaiki bab 1-3”**.
@@ -28,7 +57,7 @@ Karena perbaikannya menyangkut irama seluruh narasi, Bab 1 ditulis ulang penuh, 
 
 | Ukuran | Sebelum | Sesudah |
 |---|---:|---:|
-| Kata isi cerita | 7.918 | **8.303** |
+| Kata isi cerita | 7.918 | **8.661** |
 | Kalimat narasi | 859 | 693 |
 | Kalimat narasi ≤6 kata | 426 (50%) | **258 (37%)** |
 | “menempel” | 4 | **0** |
@@ -49,7 +78,7 @@ Angka 37% sekarang setara dengan draf Bab 4 yang sudah ditulis ulang (40%), jadi
 
 *Kedua, sisa gaya forensik.* Inilah yang belum dibereskan pada penulisan ulang kemarin. Narasi Bab 1 masih memuat pemeriksaan jaringan tubuh seperti laporan tabib, dan itu penyakit yang sama dengan kebiasaan lama menjadikan fisika sebagai pembenaran. Tujuh kalimat diperbaiki: “sampai tulang di pelipisnya pecah”, “tulang dan uratnya terpotong”, “sampai tengkoraknya retak”, “memotong sampai ke tulang”, “memutus urat penggerak jari”, “lutut itu terlepas dari tempatnya”, serta “sehingga tenaganya berasal dari berat pedang itu sendiri”. Semuanya diganti akibat yang bisa dilihat: *lengan itu terkulai*, *genggaman terlepas sehingga tombak jatuh*, *lutut bengkok ke samping*, *pedang jatuh tegak lurus dari atas*.
 
-Yang **tidak** diubah: sebutan “di bawah tulang rusuk”. Itu bukan istilah kedokteran, melainkan penunjuk tempat yang dipakai konsisten di Bab 2 dan Bab 3 untuk melacak luka Sun Ke, jadi mengubahnya justru merusak kesinambungan. Panjang Bab 1 sekarang **8.303 kata isi cerita**.
+Yang **tidak** diubah: sebutan “di bawah tulang rusuk”. Itu bukan istilah kedokteran, melainkan penunjuk tempat yang dipakai konsisten di Bab 2 dan Bab 3 untuk melacak luka Sun Ke, jadi mengubahnya justru merusak kesinambungan. Panjang Bab 1 sekarang **8.661 kata isi cerita**.
 
 Sisa gaya forensik yang sama masih ada di Bab 2 (6 kalimat) dan Bab 3 (8 kalimat), misalnya “tidak ada tanda tulang patah”; keduanya dibereskan saat kedua bab itu ditulis ulang.
 
