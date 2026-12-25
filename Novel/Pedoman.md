@@ -234,6 +234,12 @@ Prosa Kho Ping Hoo, penulis cerita silat Indonesia yang paling banyak dibaca —
 2. Jangan memakai “tidak ada … yang …”, “merupakan”, “memiliki”, atau “terdapat” bila kalimat biasa bisa berdiri sendiri.
 3. Setiap adegan aksi wajib punya paling sedikit satu bunyi dan satu warna atau gerak.
 4. Baca setiap paragraf dengan suara keras. Bila terasa seperti kalimat terjemahan, tulis ulang.
+5. **Bangun kalimat diperiksa terpisah dari pilihan kata.** Kata boleh sudah benar semua sementara kalimatnya tetap rusak. Yang dihitung: kata pembuka setiap kalimat, panjang kalimat, jumlah klausa yang dirangkai dalam satu kalimat, dan berapa kali kata yang sama membuka kalimat berurutan.
+6. **Satu kalimat hanya boleh memuat satu “, dan”.** Bila muncul dua, kalimat itu dipecah menjadi dua, atau salah satu klausanya diubah menjadi anak kalimat dengan “karena”, “walaupun”, “sementara”, atau “sebelum”.
+7. **Jangan membuka tiga kalimat berurutan dengan kata yang sama**, terutama “Ia”. Bila satu paragraf sudah dibuka “Ia”, kalimat berikutnya dibuka dengan tempat, waktu, benda, atau bunyi: “Dari belakang terdengar langkah kaki…”, “Dekat tangga aula, Lin Qiao terbaring…”, “Beberapa kali Lin Tian menoleh…”. Kalimat berderet yang semuanya berpola subjek–verba–objek adalah cacat, bukan gaya.
+8. **Jangan menumpuk negasi.** Lebih dari dua “tidak/bukan/tanpa” dalam satu kalimat hampir selalu berarti kalimat itu ditulis ulang. Pengecualian hanya pengulangan yang jelas disengaja, misalnya tiga “tidak tahu” berderet sebagai penutup bab.
+9. **Paragraf yang seluruhnya kalimat pendek hanya boleh dipakai di titik ketegangan** — penemuan mayat, kematian, tangis. Di adegan biasa, kalimat pendek digabung menjadi satu rantai: “…, sementara di belakangnya …, dan …”.
+10. Angka acuan yang wajar untuk satu bab: rata-rata 10–13 kata per kalimat narasi, kalimat ≤6 kata tidak lebih dari 40 persen, kalimat di atas 20 kata paling sedikit 8 persen. Angka ini bukan target yang dikejar, melainkan tanda bahwa iramanya tidak rata.
 
 ## Fantasy wajib kelihatan — aturan wajib
 

@@ -38,7 +38,7 @@ Perintah itu dijalankan pada seluruh Bab 1 dengan urutan yang baru ditetapkan: t
 | *with force that made…* | → *“menghantam gerbang selatan, dan seluruh aula bergetar sampai debu turun”* |
 | *that sentence made his chest hurt* | → *“Kalimat itu kembali lagi, dan dadanya sakit.”* |
 
-**Hasil akhir Bab 1.** **8.752 kata isi cerita**; 1 judul, 9 pemisah `***`; petik melengkung 226 berimbang, petik lurus 0; konjungsi terlarang di awal kalimat 0; “menempel” 0; tengkorak 0; urat 0. Titik dua dalam narasi tinggal empat: satu pada kalimat yang **dipilih editor** (hawa panas), dua pada hitungan dan daftar nama, dan satu lagi sudah dipecah.
+**Hasil akhir Bab 1.** **8.759 kata isi cerita**; 1 judul, 9 pemisah `***`; petik melengkung 226 berimbang, petik lurus 0; konjungsi terlarang di awal kalimat 0; “menempel” 0; tengkorak 0; urat 0. Titik dua dalam narasi tinggal empat: satu pada kalimat yang **dipilih editor** (hawa panas), dua pada hitungan dan daftar nama, dan satu lagi sudah dipecah.
 
 `Pedoman.md` §“Uji terjemahan balik” kini memuat katalog di atas dan satu kalimat penegas: **pemeriksaan ini tugas penulis, bukan tugas editor.**
 
@@ -1243,3 +1243,34 @@ Editor meminta seluruh novel ditulis dengan kaidah bahasa Indonesia yang benar, 
 - `Draft/NNN.md` berisi draf revisi, bukan salinan sumber yang disetujui. Ketetapan ini mengikuti Pedoman “Proses editorial yang disepakati” dan sudah dijelaskan di `README.md`.
 
 - 24 Desember 2026 — Batas minimal panjang bab diturunkan dari 5.000 kata (tertulis 5.001) menjadi 2.500 kata isi cerita. Pedoman.md (pembuka, keputusan penulis, pedoman editorial, bagian “Panjang bab dan cara menghitung”, aturan WebNovel) dan PraKirim.md (syarat penyerahan, daftar audit terjemahan) diperbarui; README diselaraskan. Bab 1–3 tetap canon dan tidak dipangkas karena sudah melebihi batas baru.
+
+## Bangun kalimat Bab 1 diperiksa — 24 Desember 2026
+
+Perintah editor: **“PERIKSA BANGUN KALIMAT BAB 1.”** Pemeriksaan ini sengaja dipisahkan dari pemeriksaan kata. Bab 1 sudah lolos pemeriksaan register, daftar kata terlarang, dan uji 97 persen identik, tetapi ketiga pemeriksaan itu tidak pernah menghitung **bagaimana kalimatnya disusun**. Angka di bawah diambil dari naskah sebelum disentuh (keadaan `192f194`).
+
+| Ukuran | Sebelum | Sesudah |
+|---|---:|---:|
+| Kalimat narasi | 716 | **702** |
+| Rata-rata kata per kalimat narasi | 10,2 | **10,4** |
+| Kalimat narasi ≤6 kata | 38% | **37%** |
+| Kalimat narasi di atas 20 kata | 9% | **9%** |
+| Kalimat yang dibuka nama, kata ganti, atau anafora (pola subjek–verba) | 50% | **48%** |
+| Kalimat yang dibuka “Ia” | 92 | **74** |
+| Kalimat memuat dua “, dan” | 2 | **0** |
+| Kata isi cerita | 8.752 | **8.759** |
+
+**Tiga cacat yang ditemukan dan diperbaiki**
+- **Baris 456.** Satu kalimat memuat dua “, dan”: *“…ujung jembatan itu tampak diterangi obor, dan orang-orang berjubah kelabu sudah berdiri di atasnya, dan tali perahu sudah mereka putus.”* Dipecah menjadi dua kalimat; rangkaiannya tetap satu tarikan.
+- **Baris 621.** Satu kalimat 44 kata dengan tiga negasi berderet dan dua “, dan”: *“Ia tidak membawa pedang, tidak punya makanan, dan tidak tahu jalan mana yang pasti, tetapi ia ingat…, dan di dekat jembatan ada tempat pembakar arang…”* Dipecah menjadi tiga kalimat; isinya tidak ada yang dibuang.
+- **Baris 819.** Tiga kalimat berurutan dibuka “Ia melihat / Ia melihat / Ia juga melihat” di paragraf yang sama, tepat sesudah kalimat “Lin Tian melihat seluruh pertarungan itu”. Diganti menjadi satu kalimat pendek dan satu kalimat panjang yang memuat dua pengamatan sekaligus.
+
+**Dua puluh enam kalimat lain diperbaiki dengan alasan yang sama**, bukan karena katanya salah:
+- **Lima belas kalimat pendek yang berderet tanpa jeda** digabung menjadi satu rantai atau diubah salah satu klausanya menjadi anak kalimat: “Lin Zhen tidak menyela. Ia mengambil cangkir teh…” menjadi “Lin Zhen tidak menyela, hanya mengambil cangkir teh…”; “A-Lan tidak menjawab. Ia membantu dua anak masuk, lalu mengunci pintu.” menjadi satu kalimat; “Lin Tian tidak bergerak dari tempatnya. Ia terus memandang pintu.” menjadi satu kalimat; dan seterusnya.
+- **Sepuluh kalimat yang dibuka nama tokoh lalu verba** dipindahkan pembukanya ke tempat, waktu, atau benda: “Lin Zhen berjalan melewati halaman bersama enam orang tetua” menjadi “Bersama enam orang tetua, Lin Zhen berjalan melewati halaman”; “Lin Qiao menatapnya dari kursi di sisi kanan meja” menjadi “Dari kursi di sisi kanan meja, Lin Qiao menatapnya”; “Lin Tian mendengar langkah kaki di belakang. Bukan langkah mereka.” menjadi “Dari belakang terdengar langkah kaki, dan itu bukan langkah mereka.”
+- **Satu paragraf di lorong** (baris 440) yang seluruhnya kalimat pendek padahal adegannya tenang digabung menjadi satu rantai panjang.
+
+**Yang sengaja tidak diubah**, sesudah diperiksa satu per satu: baris 508 tetap memakai dua ketukan pendek — *“Lin Yue tidak ada di antaranya. Lin Tian juga tidak.”* — karena itu titik penemuan mayat; baris 295, 579, 673, dan 837 juga tetap pendek karena semuanya jatuh di titik ketegangan (bunyi dari atas, kematian Lin Yue, tangis, rumah yang terbakar di belakang). Kalimat penutup dengan tiga “tidak tahu” berderet juga dipertahankan: pengulangan itu disengaja. Kalimat “tidak ada … yang …” yang idiomatis tidak disentuh.
+
+**Aturan baru yang mengikat seluruh novel.** `Pedoman.md` bagian “Register prosa cerita silat Indonesia” kini memuat butir 5–10: bangun kalimat diperiksa terpisah dari pilihan kata; satu kalimat hanya boleh memuat satu “, dan”; tiga kalimat berurutan tidak boleh dibuka kata yang sama; negasi tidak boleh ditumpuk; paragraf yang seluruhnya kalimat pendek hanya untuk titik ketegangan; dan angka acuan irama (rata-rata 10–13 kata, kalimat ≤6 kata tidak lebih dari 40 persen, kalimat di atas 20 kata paling sedikit 8 persen).
+
+`Novel/001.md` tidak diubah dan tetap 7.918 kata. Sampai editor memberi ACC ulang, canon tetap `Novel/001.md`, bukan `Draft/001.md`.
