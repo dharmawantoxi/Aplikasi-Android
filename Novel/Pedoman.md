@@ -238,7 +238,16 @@ Empat kata itu tidak boleh dipertukarkan, karena masing-masing menunjuk hal yang
 | **dantian** | tempat tenaga itu berkumpul | *dantiannya terasa panas seperti dibakar dari dalam* |
 | **nadi** | saluran tenaga di dalam tubuh | *garis itu memutus nadi di dalam lengan lawan* |
 
-**Kesalahan yang sudah terjadi:** menulis *“tenaganya sudah sampai ke kulit”*. Di telinga orang Indonesia, *tenaga* berarti kekuatan otot — sesuatu yang dipakai, bukan sesuatu yang melapisi. Yang menolak air hujan adalah **hawa**, bukan tenaga. Karena itu kalimatnya dibetulkan menjadi: *“Kulit laki-laki itu sudah berlapis hawa yang tidak terlihat.”*
+**Kesalahan pertama:** menulis *“tenaganya sudah sampai ke kulit”*. Di telinga orang Indonesia, *tenaga* berarti kekuatan otot — sesuatu yang dipakai, bukan sesuatu yang melapisi.
+
+**Kesalahan kedua, yang ditemukan editor sesudahnya:** menggantinya dengan *“kulit laki-laki itu sudah berlapis hawa yang tidak terlihat”*. Ini masih terasa janggal, dan sebabnya dua:
+
+1. **“Hawa” tidak boleh dipakai telanjang.** Tanpa penjelas, *hawa* dalam bahasa Indonesia berarti udara atau cuaca — *hawa dingin*, *hawa pegunungan*, *hawa nafsu*. Jadi *“berlapis hawa”* terbaca seperti orang yang dilapisi udara. *Hawa* hanya boleh muncul dengan penjelas: **hawa panas**, **hawa dingin**, **hawa pelindung**.
+2. **“Berlapis” menuntut benda yang bisa dilihat.** Kita menulis *berlapis emas*, *berlapis cat*, *berlapis baja*. *Berlapis* + kata abstrak selalu terasa dikarang.
+
+**Bentuk yang dipakai sekarang, dan yang menjadi contoh:** *“Hawa panas terasa sampai ke wajah Lin Zhen walaupun jarak mereka masih sepuluh langkah, dan ia tahu apa artinya itu: tenaga laki-laki ini sudah keluar dari tubuhnya dan menyelimuti kulitnya.”* — hawa diberi penjelas (*panas*), dan yang menutupi kulit disebut apa adanya: **tenaga** yang sudah keluar dari tubuh.
+
+**Aturan umumnya:** untuk hal yang tidak bisa ditunjuk, jangan mengarang kata benda baru dan jangan memakai kata sifat sebagai zat. Tulis **akibat yang bisa dilihat atau dirasakan** (air berbelok, panas sampai ke wajah), lalu sebut sebabnya dengan kata yang paling sederhana dan paling sering dipakai (*tenaga*).
 
 **Mengapa bukan *qi*.** Kata *qi*, *zhenqi*, dan *jindan* tidak dipakai di dalam naskah, karena tiga sebab:
 
