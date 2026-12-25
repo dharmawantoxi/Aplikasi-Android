@@ -84,6 +84,25 @@ Ditetapkan 24 Desember 2026, sesudah editor meminta melihat versi Inggris dari k
 2. **Apakah ada bangun Inggris yang tidak berbahasa Indonesia?** Yang paling sering: titik dua yang membagikan definisi (*“ia tahu apa artinya: …”*), keterangan yang ditaruh di belakang sebagai pengganti akibat, dan kalimat yang menerangkan mekanisme padahal adegannya hanya perlu menunjukkan akibat.
 3. **Apakah versi Inggris itu menyembunyikan cacat?** Ini yang paling berbahaya. *“Hawa panas terasa sampai ke wajahnya”* terdengar wajar dalam bahasa Inggris sebagai *“heat reached his face”*, tetapi dalam bahasa Indonesia *hawa panas* adalah kata cuaca. Kalimat yang tampak benar dalam terjemahan balik belum tentu benar di halaman.
 
+**Pemeriksaan ini tugas penulis, bukan tugas editor.** Editor tidak wajib menunjukkan kalimat yang janggal. Setiap bab dan setiap revisi diperiksa dengan uji ini **sebelum** diserahkan, dan temuan serta perbaikannya dicatat.
+
+**Katalog bangun Inggris yang sudah tertangkap di Bab 1** (24 Desember 2026), semuanya diganti:
+
+| Bangun Inggris | Contoh yang tertangkap | Pengganti |
+| --- | --- | --- |
+| Titik dua yang membagikan definisi | *“Ia melangkah maju seperti yang diajarkan: kakinya bergerak lebih dulu…”* | Dua kalimat: *“Ia melangkah maju. Kakinya bergerak lebih dulu…”* |
+| Titik dua yang membagikan daftar sebab | *“penjagaan diperketat: dua pendekar dipanggil pulang…”* | Kalimat baru: *“…diperketat. Dua pendekar dari rumah cabang dipanggil pulang…”* |
+| *there was something that…* | *“Ada sesuatu yang ingin ia katakan”*; *“Di dalam dadanya ada sesuatu yang sudah patah”* | *“Ia ingin mengatakan sesuatu”*; *“Dadanya terasa seperti ada yang patah”* |
+| *he knew one thing:* | *“Namun ia tahu satu hal: kalau ia tertangkap…”*; *“Yang ia tahu hanya satu: keluarganya belum ditemukan”* | Dua kalimat, tanpa titik dua |
+| *he had a movement* | *“memiliki gerak yang jauh lebih halus”* | *“gerak laki-laki kurus di hadapannya jauh lebih halus”* |
+| *he did not have a sword* | *“Ia tidak memiliki pedang, makanan, atau jalan yang pasti”* | *“Ia tidak membawa pedang, tidak punya makanan, dan tidak tahu jalan mana yang pasti”* |
+| *it was not the wound that made him…* | *“bukan luka itu yang membuatnya menundukkan kepala”* | *“Ia menundukkan kepala bukan karena luka itu.”* |
+| *waiting felt like the only thing* | *“menunggu terasa seperti satu-satunya hal yang bisa ia lakukan”* | *“tidak ada yang bisa ia lakukan selain menunggu”* |
+| *with force that made…* | *“menghantam gerbang dengan tenaga yang membuat seluruh aula bergetar”* | *“menghantam gerbang selatan, dan seluruh aula bergetar sampai debu turun”* |
+| *he did not like being treated as if…* + *used that voice* | *“diperlakukan seolah tidak mengerti… memakai suara seperti itu”* | *“…jarang bersuara seperti itu tanpa alasan”* |
+| *that sentence made his chest hurt* | *“Kalimat itu membuat dadanya terasa sakit.”* | *“Kalimat itu kembali lagi, dan dadanya sakit.”* |
+| *something was happening, only he did not know what* | *“tahu ada sesuatu yang sedang terjadi, hanya saja ia belum tahu apa”* | *“tahu penjagaan seketat itu bukan tanpa sebab, hanya saja belum ada yang mau mengatakan sebabnya”* |
+
 **Contoh yang sudah terjadi.** Editor menolak *“Kulit laki-laki itu sudah berlapis hawa yang tidak terlihat”* dan *“tenaganya sudah sampai ke kulit”*. Versi Inggris keduanya terlihat mulus, dan justru itu tandanya: yang salah bukan katanya, melainkan kerangkanya.
 
 ### Uji “enak dibaca” — wajib untuk setiap bab dan setiap revisi
