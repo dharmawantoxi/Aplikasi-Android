@@ -1,11 +1,11 @@
 # Progres — Takhta di Atas Tulang Belulang
 
-**3 dari 3.000 bab disetujui · ACC penuh Bab 1–3 diberikan editor pada 24 Desember 2026 dan dikonfirmasi kembali sesudah naskahnya diperbaiki.**
+**3 dari 3.000 bab disetujui · ACC penuh Bab 1–3 diberikan editor pada 24 Desember 2026. Bab 1 di-ACC ulang atas naskah yang ditulis kembali dalam register cerita silat dan disusun mengikuti bangun kalimat artikel koran; naskah resminya kini 9.244 kata isi cerita.**
 
 ## Status saat ini
 
 - Bab 1 mendapat **ACC penuh pada 24 Desember 2026**, dikonfirmasi tiga kali dan terakhir sesudah perbaikan kalimat, dan menjadi canon melalui [Novel/001.md](001.md).
-- Bab 1 — **Malam Ketika Pedang Padam** — mendapat ACC penuh pada 24 Desember 2026, dikonfirmasi kembali sesudah 22 kalimatnya diperbaiki. Jumlah kata isi cerita **7.918** (sebelumnya 6.560, 7.931, lalu 7.941). Salinan sumber: [Draft/001.md](../Draft/001.md).
+- Bab 1 — **Malam Ketika Pedang Padam** — mendapat ACC penuh pada 24 Desember 2026, lalu **di-ACC ulang pada hari yang sama atas naskah yang ditulis kembali** dalam register cerita silat Indonesia dan disusun mengikuti bangun kalimat artikel koran. Jumlah kata isi cerita **9.244** (riwayat: 6.560 → 7.931 → 7.941 → 7.918 → 8.752 → 8.759 → 9.207 → **9.244**). Naskah canon [Novel/001.md](001.md) kini identik dengan [Draft/001.md](../Draft/001.md): 795 baris, 1 judul, 9 pemisah `***`, petik melengkung 224 berimbang. Naskah ACC yang lama tetap ada di riwayat Git.
 - Lin Tian berusia tujuh tahun pada malam kehancuran keluarga Lin.
 - Bab 2 — **Jejak yang Belum Padam** — mendapat **ACC penuh pada 24 Desember 2026** dan menjadi canon melalui [Novel/002.md](002.md). Sumber draf yang disetujui: [Draft/002.md](../Draft/002.md). ACC dikonfirmasi kembali sesudah 33 kalimatnya diperbaiki.
 - Jumlah Bab 2 kini **6.007 kata isi cerita** (sebelumnya 5.214, 5.990, lalu 5.991). Jumlah dihitung berdasarkan pemisahan spasi, tanpa judul, pemisah adegan, atau penanda kutipan.
@@ -1336,4 +1336,24 @@ Perintah editor: **“SAYA INGIN DIREADME KAMU TULIS PERATURAN SAAT MENULIS, KOR
 - **Daftar larangan** setiap giliran, termasuk mengandalkan ingatan sebagai acuan aturan dan menutup pekerjaan dengan pertanyaan “mana yang salah”.
 
 `Pedoman.md` bagian “Kewajiban membaca repositori sebelum setiap pekerjaan” kini merujuk balik ke bagian README itu: Pedoman menetapkan isi aturannya, README menetapkan urutan pekerjaannya. Tidak ada naskah yang berubah pada giliran ini; `Draft/001.md` tetap 9.244 kata dan `Novel/001.md` tetap 7.918 kata.
+
+## ACC Bab 1 atas naskah baru — 24 Desember 2026
+
+Perintah editor: **“ACC BAB 1.”**
+
+**Yang dipindahkan.** [Draft/001.md](../Draft/001.md) disalin ke [Novel/001.md](001.md) tanpa satu kata pun diubah; sesudah penyalinan kedua berkas dibandingkan byte demi byte dan hasilnya identik. Naskah lama (7.918 kata) tetap tersimpan di riwayat Git dan tidak dihapus.
+
+**Isi naskah yang kini canon.** **9.244 kata isi cerita**; 795 baris; 1 judul; 9 pemisah `***`; petik melengkung **224 berimbang**; petik lurus 0; konjungsi terlarang di awal kalimat 0; kalimat dengan dua “, dan” 0; rata-rata kalimat narasi 17,1 kata; kalimat ≤6 kata 14 persen. Naskah ini sudah melewati tiga penulisan ulang berurutan: register cerita silat Indonesia, bangun kalimat artikel koran, lalu kosakata cersil.
+
+**Berkas yang diperbarui pada giliran ini**
+
+- `Novel/001.md` — naskah canon baru.
+- `README.md` — baris tabel Bab 1 kini menyebut **9.244** dan status ACC mencakup naskah yang ditulis ulang; bagian “Status naskah” menyebut jumlah kata, baris, dan keseimbangan petik.
+- `CharacterBible.md` — lembar Lin Zhen mendapat butir **Ciri** dari naskah baru; A-Lan ditetapkan sebagai **bibi Lin Tian dari pihak ibunya** dan gugur di `Novel/001.md:505`; rincian Lin Qiao, Lin He, dan Lin Shun ditetapkan canon dengan nomor baris baru (`:333`).
+- `Kesinambungan.md` — dua butir Bab 1 ditulis ulang: nomor baris mengikuti naskah baru, dan seluruh catatan lama yang membandingkan “naskah ACC lama” dengan “draf revisi” dicabut karena naskah resmi sudah diganti.
+- `Progres.md` — berkas ini.
+
+**Yang sengaja tidak dikerjakan.** Terjemahan Inggris Bab 1 **tidak** dibuat, karena editor menundanya pada 24 Desember 2026 dengan kalimat “untuk terjemahan tunggu perintah saya”. `webnovel/` tidak disentuh. `Pedoman.md` tidak berubah pada giliran ini karena aturan yang dipakai saat menulis naskah ini sudah ditulis di sana pada giliran sebelumnya (register cersil, bangun kalimat koran, kosakata cersil).
+
+**Yang masih terbuka.** Bab 2 dan Bab 3 belum ditulis ulang dan masih kembar dengan `Novel/`. Bab 4 (`Draft/004.md`, 3.374 kata) belum ACC dan belum memakai kosakata cersil yang sekarang diwajibkan `Pedoman.md`.
 
