@@ -18,6 +18,33 @@
 - Pemeriksaan wajib: sejak 24 Desember 2026 setiap bab baru dan setiap revisi wajib melewati seluruh daftar periksa di [PraKirim.md](PraKirim.md), termasuk “Daftar periksa wajib tiap bab (A–H)” di akhir dokumen; hasilnya dicatat dalam daftar temuan internal. Daftar itu dipakai pula untuk menilai Bab 1–3 di bawah ini.
 - Cara memeriksa draf revisi: naskah dibaca ulang paragraf demi paragraf, setiap dialog diuji penutur dan lawan bicaranya, luka dan benda setiap tokoh ditelusuri dari awal sampai akhir bab, keadaan keluar tiap bab dicocokkan dengan masuk bab berikutnya, lalu dijalankan pemeriksaan mekanis (jumlah kata, keseimbangan tanda kutip, spasi, baris kosong, kalimat terulang). Hasil akhirnya ada pada butir “Hasil pemeriksaan terakhir” dan pada “Pemeriksaan ulang menyeluruh putaran kedua” di akhir bagian ini.
 
+## Bab 1 ditulis ulang dalam register prosa cerita silat — 24 Desember 2026
+
+Editor 24 Desember 2026: **“perbaiki bab 1-3”**.
+
+Pemeriksaan sebelum menyentuh naskah menemukan angka dasar yang menjelaskan keluhan editor tentang “language barier”. Kalimat narasi Bab 1 yang panjangnya enam kata atau kurang berjumlah **426 dari 859 kalimat, atau 50%**. Bab 2 **216 dari 624 (35%)**, Bab 3 **188 dari 571 (33%)**. Irama terpenggal-penggal itulah yang membuat prosa terasa diterjemahkan, bukan ditulis dalam bahasa Indonesia; kosakatanya sendiri sudah benar.
+
+Karena perbaikannya menyangkut irama seluruh narasi, Bab 1 ditulis ulang penuh, paragraf demi paragraf, dengan cara yang sama seperti Bab 4. Peristiwa, urutan adegan, nama tokoh, isi dialog, dan nama teknik tidak berubah.
+
+| Ukuran | Sebelum | Sesudah |
+|---|---:|---:|
+| Kata isi cerita | 7.918 | **8.326** |
+| Kalimat narasi | 859 | 693 |
+| Kalimat narasi ≤6 kata | 426 (50%) | **258 (37%)** |
+| “menempel” | 4 | **0** |
+| “Suasana …” | 1 | **0** |
+| “Ia tidak tahu” | 7 | 5 |
+
+Angka 37% sekarang setara dengan draf Bab 4 yang sudah ditulis ulang (40%), jadi tidak ada lagi dua register berbeda di dalam satu naskah. Sisa kalimat pendek sebagian besar adalah kalimat penutur dialog (“kata Lin Zhen.”, “tanyanya.”) dan gerak satu langkah, dan itu memang dipakai penulis pembanding.
+
+**Yang dibuang dari narasi Bab 1.** “Suasana aula berubah.” diganti peristiwa yang bisa dilihat: *Beberapa pendekar muda saling pandang, dan seorang tetua menggenggam tongkatnya lebih erat sampai buku-buku jarinya memutih.* “Kesunyian itu lebih buruk daripada teriakan.” diganti *Sesudah itu tidak ada bunyi apa pun, dan tangan Lin Bo makin erat menggenggam bajunya.* “Tidak tahu nasib mereka menyiksanya lebih keras daripada luka-lukanya.” diganti *Luka di bahunya masih mengalirkan darah ke batu, tetapi bukan luka itu yang membuatnya menundukkan kepala.* Bentuk “menempel” untuk tongkat dan lengan dibuang seluruhnya.
+
+**Kalimat yang selama ini ditandai dan kini diselesaikan.** `Novel/001.md` memuat *kata pulang tidak lagi menunjuk ke sebuah tempat yang masih berdiri*, kalimat kiasan yang menggantikan fakta dan sudah lama tercatat belum diselesaikan. Atas perintah “perbaiki bab 1-3” kalimat itu diganti pernyataan langsung: *Ia hanya tahu bahwa sejak malam itu tidak ada lagi rumah yang bisa ia tuju.* Perubahan ini hanya ada di draf, belum di naskah canon.
+
+**Hasil pemeriksaan.** 1 judul, 9 pemisah `***`; tanda petik melengkung 222 berimbang, tanda petik lurus 0; konjungsi terlarang di awal kalimat 0; kata “jurus” 0; “ambang” 0 (yang terhitung hanya “lambang”); “diayunkan” 0; bentuk tidak baku 0; pleonasme 0; “pada” 0; sepuluh “daripada” semuanya perbandingan; titik koma 11, semuanya menyambung klausa mandiri sehingga sesuai EYD.
+
+**Batas yang dijaga.** [Novel/001.md](001.md) **tidak diubah** dan tetap 7.918 kata. Revisi ini hidup di [Draft/001.md](../Draft/001.md) sampai editor memberi ACC ulang. Bab 2 dan Bab 3 belum disentuh; keduanya dikerjakan dengan cara yang sama pada giliran berikutnya, satu bab per giliran, sesuai aturan satu bab penuh per giliran di `README.md`.
+
 ## Seluruh Bab 4 ditulis ulang dalam register prosa cerita silat — 24 Desember 2026
 
 Editor 24 Desember 2026: **“perbaiki bab 4”**.
