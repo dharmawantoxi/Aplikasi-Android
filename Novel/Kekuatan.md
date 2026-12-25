@@ -2,7 +2,7 @@
 
 Dokumen ini menetapkan aturan fantasy untuk seluruh novel. Dibuat 24 Desember 2026 atas perintah editor: **“pertarungan tehnik yang digunakan terlalu sederhana dan realistis, tidak ada fantasy martial arts nya sama sekali… realisme dalam novel ini membunuh fantasy.”**
 
-Judul dokumen memakai kata “tenaga dalam” dengan ejaan baku; di dalam narasi, istilah yang dipakai adalah **tenaga dalam**, **dantian**, dan **nadi**.
+Judul dokumen memakai kata “tenaga dalam” dengan ejaan baku. Di dalam narasi, istilah yang dipakai adalah **tenaga**, **hawa**, **dantian**, dan **nadi** — pembagian tugas keempat kata itu ada di `Pedoman.md` §“Istilah tenaga”. Kata **qi**, **zhenqi**, dan **jindan** tidak dipakai di dalam naskah.
 
 ## Sebab dokumen ini dibuat
 

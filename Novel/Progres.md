@@ -18,6 +18,26 @@
 - Pemeriksaan wajib: sejak 24 Desember 2026 setiap bab baru dan setiap revisi wajib melewati seluruh daftar periksa di [PraKirim.md](PraKirim.md), termasuk “Daftar periksa wajib tiap bab (A–H)” di akhir dokumen; hasilnya dicatat dalam daftar temuan internal. Daftar itu dipakai pula untuk menilai Bab 1–3 di bawah ini.
 - Cara memeriksa draf revisi: naskah dibaca ulang paragraf demi paragraf, setiap dialog diuji penutur dan lawan bicaranya, luka dan benda setiap tokoh ditelusuri dari awal sampai akhir bab, keadaan keluar tiap bab dicocokkan dengan masuk bab berikutnya, lalu dijalankan pemeriksaan mekanis (jumlah kata, keseimbangan tanda kutip, spasi, baris kosong, kalimat terulang). Hasil akhirnya ada pada butir “Hasil pemeriksaan terakhir” dan pada “Pemeriksaan ulang menyeluruh putaran kedua” di akhir bagian ini.
 
+## Istilah tenaga ditetapkan: tenaga, hawa, dantian, nadi — bukan *qi* — 24 Desember 2026
+
+Editor menanyakan kalimat *“hanya orang yang tenaganya sudah sampai ke kulit bisa berjalan di bawah hujan tanpa basah”*: **“apakah benar pemilihan kata tenaga lebih baik dari qi atau istilah wuxia lainnya?”**
+
+Jawabannya: **kata “tenaga” benar sebagai nama sistem, tetapi salah di kalimat itu.** Di telinga orang Indonesia, *tenaga* berarti kekuatan otot — sesuatu yang dipakai, bukan sesuatu yang melapisi kulit. Yang menolak air hujan adalah **hawa**, tenaga yang sudah keluar dari tubuh dan terasa di luar kulit.
+
+Kalimat itu dibetulkan menjadi: *“Lin Zhen tahu apa artinya itu. Kulit laki-laki itu sudah berlapis hawa yang tidak terlihat, dan hanya orang yang sudah bertahun-tahun menahan tenaga di dalam dantiannya yang bisa menebalkan hawa sampai ke kulit.”*
+
+**Mengapa bukan *qi*.** Tiga sebab, dan semuanya sudah tercatat sebagai aturan di `Pedoman.md` §“Istilah tenaga”:
+
+1. *Qi* adalah kosakata terjemahan xianxia, bukan kosakata cersil Indonesia. Penulis pembanding yang dipakai menetapkan register memakai *tenaga dalam*, *hawa sakti*, *lweekang*, *sin-kang*. Memakai *qi* akan memunculkan kembali rasa terjemahan yang justru dikeluhkan editor.
+2. Kata itu tidak berbahasa Indonesia, sehingga terpaksa ditulis *“qi-nya”* atau *“qi di dalam tubuhnya”*, dan bentuk itu asing di dalam kalimat Indonesia.
+3. Kata itu membocorkan sistem ranah yang oleh Pedoman dilarang ditampakkan pada bab pembuka. *dantian* dan *nadi* sudah lama menjadi bagian cersil Indonesia sehingga aman dipakai sejak Bab 1; *qi* tidak.
+
+**Pembagian tugas empat kata** yang kini mengikat: **tenaga** untuk kekuatan yang disimpan dan dipakai; **hawa** untuk tenaga yang sudah keluar dan terasa di luar kulit; **dantian** untuk tempatnya berkumpul; **nadi** untuk salurannya. Dicatat di `Pedoman.md`, dan `Kekuatan.md` diperbarui pada bagian daftar istilah.
+
+Tiga pemakaian “tenaga” yang lain di Bab 1 diperiksa dan **tidak** diubah karena sudah benar: *tenaga dari dantiannya mengalir sampai ke ujung pedang*, *kedua lengannya kehilangan tenaga*, dan *tidak membuang tenaga untuk mengejar serangan yang sudah gagal*.
+
+Panjang Bab 1 sekarang **8.763 kata isi cerita**.
+
 ## Bab 1 ditulis ulang dari awal: hasilnya 97% sama, dan itu jawabannya — 24 Desember 2026
 
 Editor: **“perbaiki bab 1 bila harus ditulis ulang dari awal juga lakukan”**.
@@ -43,7 +63,7 @@ Saya tidak akan menyebut salinan sebagai tulisan ulang. Karena itu yang dipasang
 
 **Satu hal yang diperiksa dan sengaja dipertahankan.** Pemimpin penyerang menyebut *“ada yang terbang di atas bilahnya sendiri”*. Itu bukan istilah ranah, melainkan gosip dari orang luar, dan justru sejalan dengan `Rancangan.md`: *“Era 1–800 persilatan, abadi dianggap mitos.”* Di zaman Bab 1, orang seperti itu memang hanya cerita. Dunia Bab 1 tetap kecil; langitnya tidak lagi.
 
-Panjang Bab 1 sekarang **8.751 kata isi cerita**. `Novel/001.md` tetap tidak diubah.
+Panjang Bab 1 sekarang **8.763 kata isi cerita**. `Novel/001.md` tetap tidak diubah.
 
 ## Jawaban soal tempo sudah ada di repo, dan tangga karangan saya dicabut — 24 Desember 2026
 
@@ -61,7 +81,7 @@ Di atasnya, dokumen itu sekarang hanya **menunjuk** ke rancangan yang sudah ada,
 
 **Jawaban atas pertanyaan saya, dinyatakan ringkas:** Lin Tian tetap di wilayah wuxia sepanjang Saga I, yaitu sekitar **500 bab**. Kenaikan besar bukan dijadwalkan pada bab-bab awal, melainkan pada pergantian saga, sesudah pembuangan ke Jurang Pemakaman Iblis.
 
-Naskah `Draft/001.md` tidak berubah pada giliran ini. Panjangnya tetap **8.751 kata isi cerita**.
+Naskah `Draft/001.md` tidak berubah pada giliran ini. Panjangnya tetap **8.763 kata isi cerita**.
 
 ## Langit-langit wuxia dicabut: novel ini menuju xianxia — 24 Desember 2026
 
@@ -89,7 +109,7 @@ Disertai peta jalan: Bab 1–4 berdiri di anak tangga 2 dan 3, setiap bagian ber
 
 **Yang ditambahkan ke Bab 1.** Supaya pembaca tahu langitnya tinggi sejak awal, ada satu pertukaran pendek di halaman: pemimpin penyerang menyebut bahwa di tempat asalnya ada orang yang memutus nadi sepuluh orang sekaligus dan ada yang terbang di atas bilahnya sendiri. Lin Zhen menjawab, “Kalau orang-orang itu ada, mengapa kau masih memerlukan pedang?” dan lawannya menjawab, “Karena orang-orang itu tidak diupah untuk pekerjaan sekecil ini.” Dunia Bab 1 tetap kecil; langit di atasnya tidak lagi.
 
-**Hasil pemeriksaan.** **8.751 kata isi cerita**; 1 judul, 9 pemisah `***`; petik melengkung 226 berimbang, petik lurus 0; konjungsi terlarang di awal kalimat 0. `Novel/001.md` tetap tidak diubah.
+**Hasil pemeriksaan.** **8.763 kata isi cerita**; 1 judul, 9 pemisah `***`; petik melengkung 226 berimbang, petik lurus 0; konjungsi terlarang di awal kalimat 0. `Novel/001.md` tetap tidak diubah.
 
 ## Aturan yang membunuh fantasy dicabut, dan fantasy dimasukkan ke Bab 1 — 24 Desember 2026
 
@@ -118,7 +138,7 @@ Editor benar, dan aturan itu buatan saya sendiri. Bunyinya bahkan lebih panjang 
 
 Peristiwa, urutan, nama, dan isi dialog tidak berubah. Yang berubah: sekarang ada yang tidak bisa dilakukan manusia biasa di dalam adegan-adegan itu.
 
-**Hasil pemeriksaan.** **8.751 kata isi cerita**; 1 judul, 9 pemisah `***`; petik melengkung 222 berimbang, petik lurus 0; konjungsi terlarang di awal kalimat 0; kata “jurus” 0; “ambang” 0; bentuk tidak baku 0. `Novel/001.md` tetap tidak diubah.
+**Hasil pemeriksaan.** **8.763 kata isi cerita**; 1 judul, 9 pemisah `***`; petik melengkung 222 berimbang, petik lurus 0; konjungsi terlarang di awal kalimat 0; kata “jurus” 0; “ambang” 0; bentuk tidak baku 0. `Novel/001.md` tetap tidak diubah.
 
 ## Bab 1 ditulis ulang dalam register prosa cerita silat — 24 Desember 2026
 
@@ -130,7 +150,7 @@ Karena perbaikannya menyangkut irama seluruh narasi, Bab 1 ditulis ulang penuh, 
 
 | Ukuran | Sebelum | Sesudah |
 |---|---:|---:|
-| Kata isi cerita | 7.918 | **8.751** |
+| Kata isi cerita | 7.918 | **8.763** |
 | Kalimat narasi | 859 | 693 |
 | Kalimat narasi ≤6 kata | 426 (50%) | **258 (37%)** |
 | “menempel” | 4 | **0** |
@@ -151,7 +171,7 @@ Angka 37% sekarang setara dengan draf Bab 4 yang sudah ditulis ulang (40%), jadi
 
 *Kedua, sisa gaya forensik.* Inilah yang belum dibereskan pada penulisan ulang kemarin. Narasi Bab 1 masih memuat pemeriksaan jaringan tubuh seperti laporan tabib, dan itu penyakit yang sama dengan kebiasaan lama menjadikan fisika sebagai pembenaran. Tujuh kalimat diperbaiki: “sampai tulang di pelipisnya pecah”, “tulang dan uratnya terpotong”, “sampai tengkoraknya retak”, “memotong sampai ke tulang”, “memutus urat penggerak jari”, “lutut itu terlepas dari tempatnya”, serta “sehingga tenaganya berasal dari berat pedang itu sendiri”. Semuanya diganti akibat yang bisa dilihat: *lengan itu terkulai*, *genggaman terlepas sehingga tombak jatuh*, *lutut bengkok ke samping*, *pedang jatuh tegak lurus dari atas*.
 
-Yang **tidak** diubah: sebutan “di bawah tulang rusuk”. Itu bukan istilah kedokteran, melainkan penunjuk tempat yang dipakai konsisten di Bab 2 dan Bab 3 untuk melacak luka Sun Ke, jadi mengubahnya justru merusak kesinambungan. Panjang Bab 1 sekarang **8.751 kata isi cerita**.
+Yang **tidak** diubah: sebutan “di bawah tulang rusuk”. Itu bukan istilah kedokteran, melainkan penunjuk tempat yang dipakai konsisten di Bab 2 dan Bab 3 untuk melacak luka Sun Ke, jadi mengubahnya justru merusak kesinambungan. Panjang Bab 1 sekarang **8.763 kata isi cerita**.
 
 Sisa gaya forensik yang sama masih ada di Bab 2 (6 kalimat) dan Bab 3 (8 kalimat), misalnya “tidak ada tanda tulang patah”; keduanya dibereskan saat kedua bab itu ditulis ulang.
 

@@ -225,6 +225,29 @@ Rincian sistemnya ada di [Kekuatan.md](Kekuatan.md), termasuk bagian **“Batas 
 
 **Kegagalan yang harus diingat.** Aturan “bab terasa sebagai novel martial arts/xianxia” sudah ada di `PraKirim.md` §9 sejak awal. Saya memenuhinya secara hurufiah — memberi nama teknik dan menyebut hierarki kekuatan — sambil menulis empat bab tanpa satu pun unsur fantasy. Ini kegagalan yang sama seperti daftar kata terlarang: aturan dipenuhi di atas kertas, bukan di dalam naskah.
 
+## Istilah tenaga: tenaga, hawa, dantian, nadi — dan mengapa bukan *qi*
+
+Ditetapkan 24 Desember 2026 setelah editor menanyakan pilihan kata pada kalimat *“hanya orang yang tenaganya sudah sampai ke kulit”*.
+
+Empat kata itu tidak boleh dipertukarkan, karena masing-masing menunjuk hal yang berbeda:
+
+| Kata | Yang ditunjuk | Contoh pemakaian yang benar |
+| --- | --- | --- |
+| **tenaga** | kekuatan yang disimpan di dalam tubuh dan dipakai | *tenaga dari dantiannya mengalir sampai ke ujung pedang*; *kedua lengannya kehilangan tenaga* |
+| **hawa** | tenaga yang sudah keluar dari tubuh dan terasa di luar kulit | *kulitnya berlapis hawa*; *hawa panas*; *hawa pelindung* |
+| **dantian** | tempat tenaga itu berkumpul | *dantiannya terasa panas seperti dibakar dari dalam* |
+| **nadi** | saluran tenaga di dalam tubuh | *garis itu memutus nadi di dalam lengan lawan* |
+
+**Kesalahan yang sudah terjadi:** menulis *“tenaganya sudah sampai ke kulit”*. Di telinga orang Indonesia, *tenaga* berarti kekuatan otot — sesuatu yang dipakai, bukan sesuatu yang melapisi. Yang menolak air hujan adalah **hawa**, bukan tenaga. Karena itu kalimatnya dibetulkan menjadi: *“Kulit laki-laki itu sudah berlapis hawa yang tidak terlihat.”*
+
+**Mengapa bukan *qi*.** Kata *qi*, *zhenqi*, dan *jindan* tidak dipakai di dalam naskah, karena tiga sebab:
+
+1. **Itu kosakata terjemahan, bukan kosakata cersil Indonesia.** Penulis pembanding yang dibaca untuk menetapkan register — Kho Ping Hoo dan cersil Indonesia lain — memakai *tenaga dalam*, *hawa sakti*, *lweekang*, *sin-kang*. *Qi* masuk ke bahasa Indonesia lewat terjemahan novel xianxia, dan memakainya akan memunculkan kembali rasa terjemahan yang justru dikeluhkan editor.
+2. **Kata itu tidak berbahasa Indonesia, sehingga merusak kalimat.** *Qi* harus ditulis *“qi-nya”* atau *“qi di dalam tubuhnya”*, dan bentuk itu asing di dalam kalimat Indonesia.
+3. **Kata itu membocorkan sistem ranah.** `Rancangan.md` menempatkan era kultivasi jauh di depan, dan Pedoman “Peta suara tokoh dan skala kekuatan” melarang menampakkan sistem ranah pada bab pembuka. *dantian* dan *nadi* sudah lama menjadi bagian cersil Indonesia sehingga aman dipakai sejak Bab 1; *qi* tidak.
+
+**Kalau era kultivasi nanti memerlukan istilah baru,** pilih yang berbahasa Indonesia lebih dulu: *hawa murni*, *tenaga murni*, *inti tenaga*. Pinyin hanya boleh muncul sebagai ucapan tokoh asing, dan harus dijelaskan di dalam adegan, bukan di dalam narasi.
+
 ## Hierarki kekuatan — berlaku untuk semua pihak
 
 Nilai kemampuan dari prestasi dan kondisi nyata, bukan jabatan. Pendekar kelas atas mendominasi prajurit biasa, bahkan dalam jumlah besar. Pasukan terlatih bisa menuntut keseriusan; formasi khusus hanya mengancam bila cara kerjanya relevan dan sudah dibangun. Antarlawan sekelas, pengalaman, teknik, siasat dan kondisi menentukan. Melawan kekuatan jauh di atasnya, lolos saja bisa menjadi kemenangan. Ini pedoman relatif, bukan rumus jumlah lawan.
