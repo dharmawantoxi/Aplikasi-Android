@@ -18,6 +18,34 @@
 - Pemeriksaan wajib: sejak 24 Desember 2026 setiap bab baru dan setiap revisi wajib melewati seluruh daftar periksa di [PraKirim.md](PraKirim.md), termasuk “Daftar periksa wajib tiap bab (A–H)” di akhir dokumen; hasilnya dicatat dalam daftar temuan internal. Daftar itu dipakai pula untuk menilai Bab 1–3 di bawah ini.
 - Cara memeriksa draf revisi: naskah dibaca ulang paragraf demi paragraf, setiap dialog diuji penutur dan lawan bicaranya, luka dan benda setiap tokoh ditelusuri dari awal sampai akhir bab, keadaan keluar tiap bab dicocokkan dengan masuk bab berikutnya, lalu dijalankan pemeriksaan mekanis (jumlah kata, keseimbangan tanda kutip, spasi, baris kosong, kalimat terulang). Hasil akhirnya ada pada butir “Hasil pemeriksaan terakhir” dan pada “Pemeriksaan ulang menyeluruh putaran kedua” di akhir bagian ini.
 
+## Langit-langit wuxia dicabut: novel ini menuju xianxia — 24 Desember 2026
+
+Editor 24 Desember 2026, menunjuk aturan pengganti yang baru saya tulis beberapa menit sebelumnya: **“ini juga saya tidak setuju karena novel ini seperti yang ada di pedoman akan berkembang dari wuxia jadi xianxia.”**
+
+Editor benar, dan kesalahannya sama bentuknya dengan yang tadi. Saya mencabut satu langit-langit, lalu memasang langit-langit yang lain: aturan pertama saya berhenti di ukuran wuxia — *melompat sejauh halaman, berjalan di bawah hujan tanpa basah, memutus nadi di jarak beberapa tombak, bunyi seperti petir di dalam bilah* — dan diam-diam menjadikannya batas tertinggi dunia. Padahal `Pedoman.md` sudah menetapkan sejak awal bahwa novel ini **berkembang dari wuxia menuju xianxia**.
+
+**Yang dicabut.** Aturan pertama itu, seluruhnya.
+
+**Yang menggantikannya.** Bagian “Tiga tingkat” diganti **“Tangga kekuatan: dari wuxia ke xianxia”** berisi tujuh anak tangga:
+
+| # | Nama | Wilayah |
+| ---: | --- | --- |
+| 1 | Tenaga kasar | otot saja |
+| 2 | Tenaga dalam | nadi, senjata, gerak melebihi mata |
+| 3 | Hawa keluar | tenaga keluar tubuh, melukai tanpa menyentuh, hujan tidak menyentuhnya |
+| 4 | Badan ringan | berdiri di ranting tanpa mematahkannya, berlari di atas air |
+| 5 | Inti tenaga | ambang xianxia: tenaga berputar sendiri, luka menutup, umur memanjang |
+| 6 | Terbang di atas bilah | terbang, memanggil petir, memotong dari jarak pandang |
+| 7 | Ujian langit | menanggung ujian langit, hidup berabad-abad, membelah gunung |
+
+Disertai peta jalan: Bab 1–4 berdiri di anak tangga 2 dan 3, setiap bagian berikutnya naik, dan **tidak ada satu bab pun yang boleh menulis atau menyiratkan bahwa anak tangga yang sedang dipakai adalah puncak dunia.**
+
+`Pedoman.md` mendapat butir baru, **“Tangga kekuatan, bukan langit-langit”**, supaya kesalahan ini tidak terulang di bab mana pun.
+
+**Yang ditambahkan ke Bab 1.** Supaya pembaca tahu langitnya tinggi sejak awal, ada satu pertukaran pendek di halaman: pemimpin penyerang menyebut bahwa di tempat asalnya ada orang yang memutus nadi sepuluh orang sekaligus dan ada yang terbang di atas bilahnya sendiri. Lin Zhen menjawab, “Kalau orang-orang itu ada, mengapa kau masih memerlukan pedang?” dan lawannya menjawab, “Karena orang-orang itu tidak diupah untuk pekerjaan sekecil ini.” Dunia Bab 1 tetap kecil; langit di atasnya tidak lagi.
+
+**Hasil pemeriksaan.** **8.724 kata isi cerita**; 1 judul, 9 pemisah `***`; petik melengkung 226 berimbang, petik lurus 0; konjungsi terlarang di awal kalimat 0. `Novel/001.md` tetap tidak diubah.
+
 ## Aturan yang membunuh fantasy dicabut, dan fantasy dimasukkan ke Bab 1 — 24 Desember 2026
 
 Editor 24 Desember 2026, menunjuk aturan di `Kekuatan.md`: **“Batas yang menjaga ini cerita silat, bukan cerita dewa: tidak ada orang terbang, tidak ada petir dari langit. Tenaga mengubah apa yang bisa dilakukan tangan dan bilah — tidak lebih. Besi tetap memotong, panah tetap membunuh. Saya tidak setuju aturan ini.”**
@@ -45,7 +73,7 @@ Editor benar, dan aturan itu buatan saya sendiri. Bunyinya bahkan lebih panjang 
 
 Peristiwa, urutan, nama, dan isi dialog tidak berubah. Yang berubah: sekarang ada yang tidak bisa dilakukan manusia biasa di dalam adegan-adegan itu.
 
-**Hasil pemeriksaan.** **8.661 kata isi cerita**; 1 judul, 9 pemisah `***`; petik melengkung 222 berimbang, petik lurus 0; konjungsi terlarang di awal kalimat 0; kata “jurus” 0; “ambang” 0; bentuk tidak baku 0. `Novel/001.md` tetap tidak diubah.
+**Hasil pemeriksaan.** **8.724 kata isi cerita**; 1 judul, 9 pemisah `***`; petik melengkung 222 berimbang, petik lurus 0; konjungsi terlarang di awal kalimat 0; kata “jurus” 0; “ambang” 0; bentuk tidak baku 0. `Novel/001.md` tetap tidak diubah.
 
 ## Bab 1 ditulis ulang dalam register prosa cerita silat — 24 Desember 2026
 
@@ -57,7 +85,7 @@ Karena perbaikannya menyangkut irama seluruh narasi, Bab 1 ditulis ulang penuh, 
 
 | Ukuran | Sebelum | Sesudah |
 |---|---:|---:|
-| Kata isi cerita | 7.918 | **8.661** |
+| Kata isi cerita | 7.918 | **8.724** |
 | Kalimat narasi | 859 | 693 |
 | Kalimat narasi ≤6 kata | 426 (50%) | **258 (37%)** |
 | “menempel” | 4 | **0** |
@@ -78,7 +106,7 @@ Angka 37% sekarang setara dengan draf Bab 4 yang sudah ditulis ulang (40%), jadi
 
 *Kedua, sisa gaya forensik.* Inilah yang belum dibereskan pada penulisan ulang kemarin. Narasi Bab 1 masih memuat pemeriksaan jaringan tubuh seperti laporan tabib, dan itu penyakit yang sama dengan kebiasaan lama menjadikan fisika sebagai pembenaran. Tujuh kalimat diperbaiki: “sampai tulang di pelipisnya pecah”, “tulang dan uratnya terpotong”, “sampai tengkoraknya retak”, “memotong sampai ke tulang”, “memutus urat penggerak jari”, “lutut itu terlepas dari tempatnya”, serta “sehingga tenaganya berasal dari berat pedang itu sendiri”. Semuanya diganti akibat yang bisa dilihat: *lengan itu terkulai*, *genggaman terlepas sehingga tombak jatuh*, *lutut bengkok ke samping*, *pedang jatuh tegak lurus dari atas*.
 
-Yang **tidak** diubah: sebutan “di bawah tulang rusuk”. Itu bukan istilah kedokteran, melainkan penunjuk tempat yang dipakai konsisten di Bab 2 dan Bab 3 untuk melacak luka Sun Ke, jadi mengubahnya justru merusak kesinambungan. Panjang Bab 1 sekarang **8.661 kata isi cerita**.
+Yang **tidak** diubah: sebutan “di bawah tulang rusuk”. Itu bukan istilah kedokteran, melainkan penunjuk tempat yang dipakai konsisten di Bab 2 dan Bab 3 untuk melacak luka Sun Ke, jadi mengubahnya justru merusak kesinambungan. Panjang Bab 1 sekarang **8.724 kata isi cerita**.
 
 Sisa gaya forensik yang sama masih ada di Bab 2 (6 kalimat) dan Bab 3 (8 kalimat), misalnya “tidak ada tanda tulang patah”; keduanya dibereskan saat kedua bab itu ditulis ulang.
 

@@ -219,6 +219,8 @@ Aturannya:
 
 Rincian sistemnya ada di [Kekuatan.md](Kekuatan.md), termasuk bagian **“Batas yang menyalakan fantasy, bukan yang memadamkannya”** yang menggantikan daftar larangan lama.
 
+**Tangga kekuatan, bukan langit-langit.** Novel ini berkembang dari wuxia menuju xianxia (lihat “Keputusan jangka panjang”), jadi tidak ada satu tingkat pun yang boleh diperlakukan sebagai puncak dunia. Bab 1–4 berdiri di anak tangga 2–3 dari tujuh; di atasnya masih ada inti tenaga, terbang di atas bilah, petir yang dipanggil, dan ujian langit. Rinciannya di [Kekuatan.md](Kekuatan.md).
+
 **Yang dilarang justru sebaliknya.** Jangan menulis pembenaran fisik untuk setiap kehebatan. Larangan “tidak ada orang terbang, tidak ada petir dari langit, tenaga hanya mengubah apa yang bisa dilakukan tangan dan bilah” sempat ditulis lalu **dicabut editor pada 24 Desember 2026** (*“saya tidak setuju aturan ini”*), karena aturan semacam itu membuat fantasy mati di halaman sementara namanya tetap ada di daftar.
 
 **Kegagalan yang harus diingat.** Aturan “bab terasa sebagai novel martial arts/xianxia” sudah ada di `PraKirim.md` §9 sejak awal. Saya memenuhinya secara hurufiah — memberi nama teknik dan menyebut hierarki kekuatan — sambil menulis empat bab tanpa satu pun unsur fantasy. Ini kegagalan yang sama seperti daftar kata terlarang: aturan dipenuhi di atas kertas, bukan di dalam naskah.
