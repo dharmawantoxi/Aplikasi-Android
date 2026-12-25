@@ -12,11 +12,46 @@
 - Bab 3 — **Gerbang di Ujung Aliran** — naskah revisi mendapat **ACC penuh pada 24 Desember 2026** dan menjadi canon melalui [Novel/003.md](003.md). Sumber yang disetujui: [Draft/003.md](../Draft/003.md). Jumlah kini **5.907 kata isi cerita** (sebelumnya 5.143, lalu 5.906). ACC dikonfirmasi kembali sesudah 29 kalimatnya diperbaiki. Dihitung berdasarkan pemisahan spasi tanpa judul, pemisah adegan, atau penanda kutipan.
 - **Terjemahan Inggris Bab 1, Bab 2, dan Bab 3 ditunda atas perintah editor** (“untuk terjemahan tunggu perintah saya”, 24 Desember 2026). Naskah canon ketiganya sudah siap diterjemahkan, tetapi jangan menerjemahkan dan jangan menyentuh `webnovel/` sebelum editor memberi perintahnya. Bila perintah itu datang, penomoran WebNovel harus tetap berurutan dari sumber canon Bab 1.
 - Panjang bab: sejak 24 Desember 2026 minimal **2.500 kata isi cerita** per bab, target biasa 2.500–4.000. Batas sebelumnya 5.000 kata; Bab 1–3 tetap berlaku tanpa perubahan.
-- **Bab 4 — Keping yang Tidak Bertuan** — draf aktif di [Draft/004.md](../Draft/004.md), ditulis 24 Desember 2026 atas perintah editor “tulis bab 4”. Panjang **3.151 kata isi cerita**. Kosakata dan kalimatnya sudah dua kali diperiksa atas perintah editor. **Belum ACC dan belum canon**; belum ada `Novel/004.md`. Rincian dan hasil pemeriksaannya ada di bagian “Draf Bab 4 ditulis — 24 Desember 2026” di bawah.
+- **Bab 4 — Keping yang Tidak Bertuan** — draf aktif di [Draft/004.md](../Draft/004.md), ditulis 24 Desember 2026 atas perintah editor “tulis bab 4”. Panjang **3.155 kata isi cerita**. Sudah diperiksa menyeluruh atas perintah editor “periksa bab 4”. **Belum ACC dan belum canon**; belum ada `Novel/004.md`. Rincian dan hasil pemeriksaannya ada di bagian “Draf Bab 4 ditulis — 24 Desember 2026” di bawah.
 - **Bab 1–3 — ACC penuh dikonfirmasi kembali pada 24 Desember 2026 sesudah pemberian nama tokoh.** Atas pertanyaan editor, enam tokoh yang sebelumnya tidak bernama diberi nama dan nama itu dituliskan surut ke `Novel/001.md`–`003.md`; editor kemudian memberi perintah “acc bab 1-3”. Ketiga naskah kini canon penuh dan mengikat. Rinciannya di bagian “Pemberian nama tokoh yang sebelumnya tanpa nama — 24 Desember 2026” dan “ACC Bab 1–3 sesudah pemberian nama tokoh — 24 Desember 2026” di bawah.
 - Revisi draf Bab 1–3 (permintaan penulis, 24 Desember 2026): temuan audit diperbaiki di [Draft/001.md](../Draft/001.md) (7.931 kata isi cerita ketika itu), [Draft/002.md](../Draft/002.md) (5.990), dan [Draft/003.md](../Draft/003.md) (5.906). Revisi itu kini sudah mendapat ACC. Pemeriksaan wajib dijalankan **dua putaran** pada hari yang sama; putaran kedua membaca ulang seluruh naskah dari awal sampai akhir dan hasilnya ada di bagian “Pemeriksaan ulang menyeluruh putaran kedua”. **Belum ACC.** Naskah resmi `Novel/001.md`–`003.md`, status ACC, dan terjemahan Inggris tidak berubah sampai editor memberi ACC atas revisi. Rincian perubahan ada di bagian “Revisi draf Bab 1–3” pada “Catatan editorial”.
 - Pemeriksaan wajib: sejak 24 Desember 2026 setiap bab baru dan setiap revisi wajib melewati seluruh daftar periksa di [PraKirim.md](PraKirim.md), termasuk “Daftar periksa wajib tiap bab (A–H)” di akhir dokumen; hasilnya dicatat dalam daftar temuan internal. Daftar itu dipakai pula untuk menilai Bab 1–3 di bawah ini.
 - Cara memeriksa draf revisi: naskah dibaca ulang paragraf demi paragraf, setiap dialog diuji penutur dan lawan bicaranya, luka dan benda setiap tokoh ditelusuri dari awal sampai akhir bab, keadaan keluar tiap bab dicocokkan dengan masuk bab berikutnya, lalu dijalankan pemeriksaan mekanis (jumlah kata, keseimbangan tanda kutip, spasi, baris kosong, kalimat terulang). Hasil akhirnya ada pada butir “Hasil pemeriksaan terakhir” dan pada “Pemeriksaan ulang menyeluruh putaran kedua” di akhir bagian ini.
+
+## Pemeriksaan menyeluruh Bab 4 — 24 Desember 2026
+
+Editor memberi perintah **“periksa bab 4”**. Pemeriksaan dijalankan dua lapis: uji baca “enak dibaca” yang ditetapkan editor pada hari yang sama, lalu seluruh pemeriksaan mekanis `PraKirim.md`. Hasilnya **26 kalimat diperbaiki** dan semuanya berhasil. Panjang bab kini **3.155 kata isi cerita**.
+
+**Temuan pada uji baca.**
+
+| Sebelum | Sesudah |
+| --- | --- |
+| tanyanya **tanpa menurunkan suara** | tanyanya **tanpa berbisik** |
+| berhenti dua langkah **di luarnya** | berhenti dua langkah **di luar pintu** |
+| Tangan kanannya **terangkat ke arah pintu**. Pedangnya tergantung di dinding, jauh di luar jangkauannya. | Tangan kanannya **terangkat, mencoba meraih pedangnya yang tergantung di dinding, tetapi pedang itu terlalu jauh.** |
+| Ia **turun ke lantai** dan duduk bersandar **pada** tiang pintu. | Ia **merosot ke lantai** dan duduk bersandar **di** tiang pintu. |
+| …sebelum **kaki kanannya yang terluka menyerah**. | …Gu Yan tidak akan sempat mengangkat tongkatnya. **Kaki kanannya yang terluka lebih dulu tidak sanggup menahan tubuhnya.** |
+| Lin Tian **menimbang hal itu sambil berdiri** | Lin Tian **menimbang hal itu sejenak** |
+| …dan tidak **ditanya sendiri-sendiri**. | …dan tidak **ditanya seorang diri**. |
+| sedikut lebih tinggi **daripada tubuh** Sun Ke | sedikit lebih tinggi **daripada** Sun Ke |
+| Mereka tidak mau **membunuh aku** | Mereka tidak mau **membunuhku** |
+| **keping itulah yang membawanya kemari** | **keping itulah yang membuat semua ini terjadi** |
+| anak yang mereka cari **berada di dalam gerbang utama kita** | anak yang mereka cari **sudah berada di balik gerbang utama kita** |
+| Anak buahnya **yang seorang lagi** berjalan di belakangnya. | **Seorang anak buahnya** berjalan di belakangnya. |
+
+**Kesalahan yang sudah pernah saya nyatakan diperbaiki, tetapi ternyata masih ada.** Kalimat “anak yang mereka cari berada di dalam gerbang utama kita” tercatat dalam daftar kesalahan yang sudah diperbaiki pada pemeriksaan terdahulu. Setelah dicocokkan dengan berkasnya, kalimat itu **masih ada**. Keberadaannya memang janggal secara logika: seseorang tidak dapat berada “di dalam” sebuah gerbang. Kini kalimatnya berbunyi “sudah berada di balik gerbang utama kita”.
+
+**Temuan ketidakkonsistenan jumlah pembantu tabib.** Shen Qing disebut mempunyai “dua murid pembantunya”, tetapi tiga kalimat sesudahnya memakai bentuk tunggal — “katanya kepada pembantunya”, “yang disodorkan pembantunya”, dan “dibawa pergi oleh murid pembantu tabib”. Ketiganya kini menyebut “salah seorang pembantunya” atau “seorang pembantu tabib”.
+
+**Penjelasan yang salah rujukan.** Kalimat “keping itulah yang membawanya kemari” bermasalah ganda: secara makna, keping logam itu bukan yang membawa Lin Tian sampai ke Balai Pengobatan — rombongan mereka diantar patroli Zhou Kai sesudah air bah; dan secara kalimat, “membawanya kemari” dapat terbaca dua arti. Kini berbunyi “keping itulah yang membuat semua ini terjadi”.
+
+**Kesinambungan dengan naskah canon Bab 1–3 diperiksa dan lulus.** Luka Lin Tian (pergelangan tangan kanan terkilir, lengan kiri, telapak tangan kiri lecet), luka Gu Yan (lengan kiri dan paha kanan, tongkat pinjaman tabib dan tongkatnya sendiri yang tinggal separuh), luka Sun Ke (di bawah tulang rusuk), bibir Lin Mei, pergelangan kaki kanan Lin Bo, keenam anak, ciri Wei Ning, Xu Feng, dan Han Yu, serta hari keberangkatan Wen Shou — semuanya cocok. Kalimat Lin Tian “Sun Ke sudah mengatakan hal yang sama kepadanya kemarin” juga benar: yang dimaksud adalah ucapan Sun Ke di Bab 2, “bantu aku menjaga anak-anak tetap bersama”, yang memang diucapkan sehari sebelumnya.
+
+**Dua temuan yang diperiksa dan ternyata sudah benar, sehingga tidak diubah.** Nama teknik di dalam kalimat langsung ditulis tanpa tanda petik tambahan — “Itu Teknik Awan Rendah Memutus Langkah.” — dan itu sesuai dengan naskah canon Bab 1, “Naga Menyembah,” katanya datar. Keenam pemakaian “daripada” semuanya perbandingan yang sah. Pemakaian “Pada” pada “Pada percobaan kelima” juga benar.
+
+**Keadaan sesudah perbaikan.** 3.155 kata isi cerita; judul tunggal dan 4 pemisah adegan; tanda petik melengkung 89 berimbang, tanda petik lurus ASCII 0; spasi ganda 0, spasi akhir baris 0, baris kosong berturut-turut 0; konjungsi terlarang di awal kalimat 0; titik koma 0; kata “jurus” 0; kata tidak baku dan kata gaul 0; pleonasme 0; “ambang” 0; “diayunkan” 0; kalimat kembar 0. Porsi dialog 1.051 kata atau 33,3% dalam 89 giliran. Teknik bernama tetap satu, Teknik “Awan Rendah Memutus Langkah”.
+
+**Berkas yang berubah.** Hanya `Draft/004.md`, `Progres.md`, dan `README.md`. Naskah resmi `Novel/001.md`–`003.md` dan salinan sumbernya tidak disentuh, sehingga ACC Bab 1–3 tidak terpengaruh. `webnovel/` tidak disentuh dan terjemahan tetap ditahan. **Belum ada `Novel/004.md`; Bab 4 tetap draf dan belum ACC.**
 
 ## ACC Bab 1–3 sesudah perbaikan kalimat — 24 Desember 2026
 
