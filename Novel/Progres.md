@@ -131,7 +131,7 @@ Lima perbaikan tambahan ditemukan kemudian pada pemeriksaan kelayakan ACC dan di
 
 **Empat kalimat kembar sengaja tidak diubah.** “Lin Tian menahan napas.”, “Lin Tian tidak bergerak.”, “Lin Tian mengangguk.”, dan “Sun Ke mengangguk.” sudah ada sejak naskah ACC dan tidak berurutan, sehingga tidak melanggar aturan Pedoman tentang pengulangan berturut-turut.
 
-**Keadaan sekarang.** Bab 1: 7.918 kata isi cerita; Bab 2: 6.005; Bab 3: 5.905; draf Bab 4: 3.151. Tanda petik melengkung berimbang di keempat bab, tanda petik lurus ASCII 0, spasi ganda 0, konjungsi terlarang di awal kalimat 0, kata “jurus” 0, kata tidak baku 0. Naskah resmi `Novel/001.md`–`003.md` dan salinan sumbernya `Draft/001.md`–`003.md` kini identik kembali.
+**Keadaan ketika itu.** Bab 1: 7.918 kata isi cerita; Bab 2: 6.005; Bab 3: 5.905; draf Bab 4: 3.151. (Angka terakhir sesudah ACC: 6.007, 5.907, dan 3.155.) Tanda petik melengkung berimbang di keempat bab, tanda petik lurus ASCII 0, spasi ganda 0, konjungsi terlarang di awal kalimat 0, kata “jurus” 0, kata tidak baku 0. Naskah resmi `Novel/001.md`–`003.md` dan salinan sumbernya `Draft/001.md`–`003.md` kini identik kembali.
 
 **Yang menunggu editor.** ACC Bab 1, Bab 2, dan Bab 3 **gugur karena naskahnya berubah** dan menunggu konfirmasi ulang editor. Bab 4 tetap draf dan belum ACC. `webnovel/` tidak disentuh dan terjemahan tetap ditahan atas perintah editor.
 
@@ -295,7 +295,7 @@ Kata “ambang” yang dipersoalkan editor kini **berjumlah nol** di seluruh bab
 
 **Satu temuan yang ternyata positif palsu dan sengaja tidak diubah.** Kalimat “Itulah Teknik “Awan Rendah Memutus Langkah”.” berakhir dengan tanda titik **di luar** tanda petik. Pemeriksaan mekanis menandainya sebagai tanda baca di luar petik, tetapi setelah dicocokkan dengan naskah canon, `Novel/001.md:551` memakai pola yang persis sama — “Di rumah keluarga Lin, gerakan itu disebut Teknik “Pisau Pencabut Nyawa”.” Aturan Pedoman yang menaruh tanda titik di dalam tanda petik berlaku untuk **kalimat langsung**, bukan untuk nama teknik di dalam narasi. Jadi kalimat Bab 4 itu sudah benar dan tidak diubah.
 
-**Keadaan naskah sesudah perbaikan.** 3.151 kata isi cerita; judul tunggal dan 4 pemisah adegan; tanda petik melengkung 89 berimbang, tanda petik lurus ASCII 0; spasi ganda 0, spasi akhir baris 0, baris kosong berturut-turut 0; konjungsi terlarang di awal kalimat 0; titik koma 0; kata “jurus” 0; kata tidak baku dan kata gaul 0; pleonasme 0; kalimat kembar 0; “ambang” 0; “diayunkan” 0. Porsi dialog 1.051 kata atau 33,4% dalam 89 giliran. Teknik bernama tetap satu, Teknik “Awan Rendah Memutus Langkah”.
+**Keadaan naskah sesudah perbaikan ketika itu.** 3.151 kata isi cerita; judul tunggal dan 4 pemisah adegan; tanda petik melengkung 89 berimbang, tanda petik lurus ASCII 0; spasi ganda 0, spasi akhir baris 0, baris kosong berturut-turut 0; konjungsi terlarang di awal kalimat 0; titik koma 0; kata “jurus” 0; kata tidak baku dan kata gaul 0; pleonasme 0; kalimat kembar 0; “ambang” 0; “diayunkan” 0. Porsi dialog 1.051 kata atau 33,4% dalam 89 giliran. Teknik bernama tetap satu, Teknik “Awan Rendah Memutus Langkah”.
 
 **Berkas yang berubah.** Hanya `Draft/004.md`, `Progres.md`, dan `README.md`. Naskah resmi `Novel/001.md`–`003.md` dan salinan sumbernya tidak disentuh, sehingga ACC Bab 1–3 tidak terpengaruh. `webnovel/` tidak disentuh dan terjemahan tetap ditahan. **Bab 4 tetap draf dan belum ACC.**
 
