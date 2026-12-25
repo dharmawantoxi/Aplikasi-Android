@@ -12,7 +12,7 @@
 - Bab 3 — **Gerbang di Ujung Aliran** — naskah revisi mendapat **ACC penuh pada 24 Desember 2026** dan menjadi canon melalui [Novel/003.md](003.md). Sumber yang disetujui: [Draft/003.md](../Draft/003.md). Jumlah kini **5.906 kata isi cerita** (sebelumnya 5.143), dihitung berdasarkan pemisahan spasi tanpa judul, pemisah adegan, atau penanda kutipan.
 - **Terjemahan Inggris Bab 1, Bab 2, dan Bab 3 ditunda atas perintah editor** (“untuk terjemahan tunggu perintah saya”, 24 Desember 2026). Naskah canon ketiganya sudah siap diterjemahkan, tetapi jangan menerjemahkan dan jangan menyentuh `webnovel/` sebelum editor memberi perintahnya. Bila perintah itu datang, penomoran WebNovel harus tetap berurutan dari sumber canon Bab 1.
 - Panjang bab: sejak 24 Desember 2026 minimal **2.500 kata isi cerita** per bab, target biasa 2.500–4.000. Batas sebelumnya 5.000 kata; Bab 1–3 tetap berlaku tanpa perubahan.
-- **Bab 4 — Keping yang Tidak Bertuan** — draf aktif di [Draft/004.md](../Draft/004.md), ditulis 24 Desember 2026 atas perintah editor “tulis bab 4”. Panjang **3.170 kata isi cerita**. **Belum ACC dan belum canon**; belum ada `Novel/004.md`. Rincian dan hasil pemeriksaannya ada di bagian “Draf Bab 4 ditulis — 24 Desember 2026” di bawah.
+- **Bab 4 — Keping yang Tidak Bertuan** — draf aktif di [Draft/004.md](../Draft/004.md), ditulis 24 Desember 2026 atas perintah editor “tulis bab 4”. Panjang **3.169 kata isi cerita**. Kosakatanya sudah diperiksa atas perintah editor “cek penggunaan kosakata pada bab 4”. **Belum ACC dan belum canon**; belum ada `Novel/004.md`. Rincian dan hasil pemeriksaannya ada di bagian “Draf Bab 4 ditulis — 24 Desember 2026” di bawah.
 - **Bab 1–3 — ACC penuh dikonfirmasi kembali pada 24 Desember 2026 sesudah pemberian nama tokoh.** Atas pertanyaan editor, enam tokoh yang sebelumnya tidak bernama diberi nama dan nama itu dituliskan surut ke `Novel/001.md`–`003.md`; editor kemudian memberi perintah “acc bab 1-3”. Ketiga naskah kini canon penuh dan mengikat. Rinciannya di bagian “Pemberian nama tokoh yang sebelumnya tanpa nama — 24 Desember 2026” dan “ACC Bab 1–3 sesudah pemberian nama tokoh — 24 Desember 2026” di bawah.
 - Revisi draf Bab 1–3 (permintaan penulis, 24 Desember 2026): temuan audit diperbaiki di [Draft/001.md](../Draft/001.md) (7.931 kata isi cerita ketika itu), [Draft/002.md](../Draft/002.md) (5.990), dan [Draft/003.md](../Draft/003.md) (5.906). Revisi itu kini sudah mendapat ACC. Pemeriksaan wajib dijalankan **dua putaran** pada hari yang sama; putaran kedua membaca ulang seluruh naskah dari awal sampai akhir dan hasilnya ada di bagian “Pemeriksaan ulang menyeluruh putaran kedua”. **Belum ACC.** Naskah resmi `Novel/001.md`–`003.md`, status ACC, dan terjemahan Inggris tidak berubah sampai editor memberi ACC atas revisi. Rincian perubahan ada di bagian “Revisi draf Bab 1–3” pada “Catatan editorial”.
 - Pemeriksaan wajib: sejak 24 Desember 2026 setiap bab baru dan setiap revisi wajib melewati seluruh daftar periksa di [PraKirim.md](PraKirim.md), termasuk “Daftar periksa wajib tiap bab (A–H)” di akhir dokumen; hasilnya dicatat dalam daftar temuan internal. Daftar itu dipakai pula untuk menilai Bab 1–3 di bawah ini.
@@ -92,11 +92,49 @@ Jumlah kata isi cerita Bab 1–3 seluruhnya kini **19.838**.
 
 **Perintah tahan terjemahan tetap berlaku.** “acc bab 1-3” adalah ACC naskah Indonesia, bukan perintah menerjemahkan. Perintah editor “untuk terjemahan tunggu perintah saya” tidak dicabut oleh perintah ini, sehingga `webnovel/` tidak disentuh dan belum ada terjemahan Inggris yang dikerjakan.
 
+## Pemeriksaan kosakata Bab 4 — 24 Desember 2026
+
+Editor memberi perintah “cek penggunaan kosakata pada bab 4”. Seluruh bab dibaca kata demi kata, sesuai perintah editor sebelumnya: “tidak usah ada kata terlarang, cukup pilih kosakata yang biasa digunakan sehari hari saja.” Karena itu pemeriksaan ini **tidak** memakai daftar kata terlarang; setiap kata dinilai langsung, apakah biasa dipakai orang Indonesia sehari-hari atau tidak.
+
+**Cara memeriksa.** Pertama, bab dibaca utuh dari awal sampai akhir dan setiap kata dinilai di tempatnya. Kedua, seluruh kata isi sepanjang lebih dari empat huruf dikeluarkan dan ditelaah satu per satu sebagai alat kelengkapan, supaya tidak ada yang terlewat dari mata. Ketiga, seluruh 89 giliran kalimat langsung dibaca tersendiri sebagai bahasa lisan, karena keberatan editor dahulu memang tentang bahasa yang dipakai dalam percakapan.
+
+**Temuan dan perbaikannya — 19 penggantian, semuanya berhasil.**
+
+| Sebelum | Sesudah | Alasan |
+| --- | --- | --- |
+| menghapus sisa kantuk dari wajahnya | mengusap sisa kantuk di matanya | “menghapus … dari wajahnya” bukan susunan yang dipakai orang sehari-hari |
+| sebelum cahaya berubah | sebelum gelap | tidak pernah diucapkan sehari-hari |
+| Laki-laki itu mengalihkan pandangan kepadanya | Laki-laki itu berpaling kepadanya | “mengalihkan pandangan” bahasa tulis |
+| catatannya ada padaku | aku yang menyimpan catatannya | “padaku” tidak sewajar bentuk lisan |
+| menjaga orang lukamu | soal orang yang kau rawat | “orang lukamu” janggal diucapkan |
+| hampir mati karenanya | hampir mati karena itu | “karenanya” bahasa tulis |
+| Butuh waktu baginya untuk berdiri | Ia butuh waktu untuk berdiri | susunan kalimat terbalik, tidak wajar dibaca |
+| aku ada di sana ketika ia mengucapkannya | aku mendengarnya sendiri | lebih pendek dan lebih lisan |
+| Hal itu jugalah sebabnya perkara ini | Itu juga sebabnya urusan ini | “jugalah sebabnya” dan “perkara” bukan kosakata harian |
+| tangan kanannya terulur | tangan kanannya terjulur | “terulur” bentuk sastrawi; “terjulur” yang dipakai sehari-hari |
+| menyuruh benda itu digantung | menyuruh pedang itu digantung | sekaligus memenuhi aturan Pedoman: sebut nama bendanya |
+| Shen Qing mendahului dua murid pembantunya | Shen Qing masuk lebih dulu daripada dua murid pembantunya | “mendahului” bahasa tulis |
+| ketika cahaya matahari bergeser | karena matahari mulai rendah | “cahaya matahari bergeser” tidak diucapkan sehari-hari |
+| Luo Cheng membutuhkan sesuatu | Luo Cheng butuh sesuatu | “butuh” lebih harian; kata itu sudah dipakai di tempat lain dalam bab ini |
+| Sun Ke terbaring dan dilarang bicara | Sun Ke berbaring dan tidak boleh diajak bicara | “berbaring” lebih harian, dan sekaligus lebih setia pada ucapan tabib, “tidak bisa diajak berbicara” |
+| berhenti menulis sepersekian saat | berhenti menulis sekejap | “sepersekian saat” bukan kosakata harian |
+| catatan tanda tugas para penjaga ada padanya | catatan tanda tugas para penjaga dibawanya sendiri | “padanya” tidak sewajar bentuk lisan |
+| tanpa ada lagi yang bisa ia tukarkan dengan ucapan itu | tanpa ada lagi yang bisa ia tawarkan sebagai ganti | lebih jelas dan lebih harian |
+| dua titik koma dalam kalimat narasi | diganti tanda titik | dua kalimat utuh lebih wajar dibaca daripada disambung titik koma |
+
+**Yang diperiksa dan dinyatakan sudah benar, jadi tidak diubah.** “tergeletak”, “tertelungkup”, “jengkal”, “tegap”, “menyipitkan mata”, “mencengkeram”, “merembes”, “mengerang”, “terhantam”, “terpejam”, “wewenang”, “sanggup”, “ambang”, “balutan”, “jahitan”, “kendi”, “tikar”, “tombak”, “kuas”, “logam”, “keping”, “senja”, dan “subuh”. Semuanya kata yang memang dipakai dalam percakapan sehari-hari. “Penerima” dan “tanda tugas” juga dipertahankan karena itu suara Luo Cheng sebagai petugas catatan, dan keduanya tetap bahasa Indonesia yang lazim.
+
+**Pemeriksaan lain yang dijalankan bersamaan dan hasilnya.** Preposisi “pada”, termasuk bentuk “padaku” dan “padanya”, kini **0**. “Daripada” berjumlah 6 dan **semuanya perbandingan**, termasuk satu yang baru ditambahkan, “masuk lebih dulu daripada dua murid pembantunya”. Kata “jurus” 0. Kata tidak baku dan kata gaul 0. Pleonasme 0. Konjungsi terlarang di awal kalimat 0. Tanda titik koma 0. Tanda petik melengkung 89 berimbang, tanda petik lurus ASCII 0, spasi ganda 0, spasi di akhir baris 0, baris kosong berturut-turut 0, kalimat panjang kembar 0.
+
+**Kesimpulan pemeriksaan kosakata.** Sesudah 19 perbaikan itu, seluruh kata di Bab 4 adalah kosakata yang lazim dipakai sehari-hari, di narasi maupun di dalam 89 giliran dialog. Tidak ada kata yang dipertahankan hanya karena terdengar indah.
+
+**Akibat pada berkas lain.** Hanya `Draft/004.md` yang berubah. Naskah resmi `Novel/001.md`–`003.md` dan salinan sumbernya tidak disentuh, sehingga ACC Bab 1–3 tidak terpengaruh. Panjang draf Bab 4 berubah dari 3.170 menjadi **3.169 kata isi cerita**. Bab 4 **tetap draf, belum ACC**, dan tetap tidak dipindahkan ke `Novel/`. `webnovel/` tidak disentuh dan terjemahan tetap ditahan.
+
 ## Draf Bab 4 ditulis — 24 Desember 2026
 
 Editor memerintahkan “tulis bab 4”. Bab 4 ditulis utuh sebagai satu bab penuh dan disimpan di `Draft/004.md`. **Naskah resmi, progres ACC Bab 1–3, `CharacterBible.md`, dan `webnovel/` tidak diubah**, karena menurut Pedoman dan `AGENTS.md` ketiganya hanya berubah setelah editor memberi ACC. Belum ada `Novel/004.md`.
 
-**Judul dan panjang.** Bab 4 — Keping yang Tidak Bertuan. **3.175 kata isi cerita**, dihitung berdasarkan pemisahan spasi tanpa baris judul, pemisah adegan, dan penanda kutipan. Batas minimal 2.500 terpenuhi dan berada dalam rentang target 2.500–4.000.
+**Judul dan panjang.** Bab 4 — Keping yang Tidak Bertuan. **3.175 kata isi cerita ketika pertama ditulis, kini 3.169** sesudah pemeriksaan kosakata, dihitung berdasarkan pemisahan spasi tanpa baris judul, pemisah adegan, dan penanda kutipan. Batas minimal 2.500 terpenuhi dan berada dalam rentang target 2.500–4.000.
 
 **Bentuk konflik (agar tidak mengulang bab sebelumnya).** Bab 2 memakai penyergapan dari dua arah dan penyamaran utusan; Bab 3 memakai bencana alam dan penyelamatan. Bab 4 memakai bentuk lain sesuai kewajiban variasi di Pedoman: **negosiasi berisiko dan pertentangan kewenangan di dalam Sekte Pedang Awan Biru**, tanpa penyergapan dan tanpa bencana. Tekanan datang dari empat pihak yang sama-sama berwenang — Balai Luar, Puncak Seribu Jalan, Balai Pengobatan, dan regu patroli — atas satu anak saksi.
 
@@ -110,7 +148,7 @@ Editor memerintahkan “tulis bab 4”. Bab 4 ditulis utuh sebagai satu bab penu
 
 | Butir | Hasil |
 | --- | --- |
-| Panjang minimal 2.500 kata isi cerita | Lulus, 3.175 kata |
+| Panjang minimal 2.500 kata isi cerita | Lulus, 3.175 kata ketika diperiksa, kini 3.169 |
 | Judul tunggal, tanpa label bagian atau catatan editorial | Lulus |
 | Tanda petik melengkung berimbang | Lulus, 88/88 |
 | Tanda petik lurus ASCII, spasi ganda, spasi akhir baris, baris kosong berturut-turut | Lulus, semuanya 0 |
@@ -124,7 +162,7 @@ Editor memerintahkan “tulis bab 4”. Bab 4 ditulis utuh sebagai satu bab penu
 | Ejaan kata depan dan partikel, kata ulang, huruf kapital | Lulus |
 | Sebutan umum “… itu” untuk tokoh bernama | Diperiksa satu per satu; yang tersisa hanya untuk tokoh yang memang belum bernama |
 | Preposisi “pada” | Lulus, 0 |
-| Porsi kata dalam dialog | 1.044 dari 3.175 kata, **32,9%**, 88 giliran; di atas batas 10% |
+| Porsi kata dalam dialog | 1.044 dari 3.175 kata, **32,9%**, 88 giliran ketika diperiksa; kini 1.051 dari 3.169 kata, **33,2%**, 89 giliran; di atas batas 10% |
 | Porsi aksi dan konflik persilatan | **65,7%** dari kata isi cerita, dicatat sebagai alat pantau sasaran 70% seluruh cerita; tidak ada pertarungan tambahan yang disisipkan demi angka |
 | Teknik bernama dalam bab | 1, di bawah patokan longgar dua sampai empat; Bab 3 canon juga tanpa teknik bernama |
 | Sudut pandang | Satu tokoh fokus, Lin Tian, pada kelima adegan |
