@@ -1357,3 +1357,26 @@ Perintah editor: **“ACC BAB 1.”**
 
 **Yang masih terbuka.** Bab 2 dan Bab 3 belum ditulis ulang dan masih kembar dengan `Novel/`. Bab 4 (`Draft/004.md`, 3.374 kata) belum ACC dan belum memakai kosakata cersil yang sekarang diwajibkan `Pedoman.md`.
 
+## Bab 2 ditulis ulang — 24 Desember 2026
+
+Perintah editor: **“KERJAKAN BAB 2.”** Bab 2 ditulis ulang penuh di [Draft/002.md](../Draft/002.md) dengan tiga patokan yang sekarang mengikat seluruh novel: register prosa cerita silat Indonesia, bangun kalimat artikel koran, dan kosakata cersil dari `Pedoman.md`.
+
+**Yang tidak berubah.** Peristiwa, urutan adegan, nama tokoh, dialog yang disetujui, luka, benda, dan penutup bab semuanya sama dengan naskah canon: dua penjaga baru (Sun Ke dan Gu Yan) tiba di pos penjagaan; serangan sore dari tiga orang ditambah satu orang yang sudah menunggu di pintu belakang; Lin Tian bertahan di ruang bawah tanah dan Lin Bo melempar kendi; pelarian ke lereng utara; tawanan yang diikat dan ditandai kain biru; pondok penyimpanan di kebun batu; tiga orang berpakaian lambang palsu pada malam hari; api, celah batu, aliran air, dan penutup “Wen Shou belum kembali”. Teknik “Pedang Dua Bayangan” tetap dipakai laki-laki berjubah biru itu.
+
+| Ukuran | Canon lama | Draf baru |
+|---|---:|---:|
+| Kata isi cerita | 6.007 | **6.312** |
+| Baris | 485 | **447** |
+| Rata-rata kata per kalimat narasi | — | **17,2** |
+| Median kata per kalimat | — | **16** |
+| Kalimat narasi ≤6 kata | — | **12%** |
+| Kalimat dengan dua “, dan” | ada | **0** |
+| Petik melengkung | 66 berimbang | **68 berimbang** |
+| Pemisah `***` | 5 | **5** |
+
+**Kosakata cersil yang masuk:** berkelebat, menyambar (6), mengelak, terpental, terbanting, mengintai, tahu-tahu, bagaikan, lihai, dahsyat. “Menghantam” dibatasi **8 kali** sesuai aturan `Pedoman.md`; sisanya menjadi menyambar, memukul, menghentakkan, membentur, dan menabrak.
+
+**Yang belum beres dan saya sebut sendiri.** Kalimat di atas 20 kata masih **35 persen**, sedangkan patokan koran 17 persen — lebih tinggi daripada Bab 1 yang 32 persen. Saya sudah memecah sepuluh kalimat terpanjang, tetapi masih ada 37 kalimat di atas 30 kata. Perbaikan berikutnya: memecah kalimat panjang itu tanpa memutus tarikan adegan.
+
+`Novel/002.md` **tidak diubah** dan tetap 6.007 kata; canon Bab 2 baru berganti kalau editor memberi ACC. `Draft/002.md` adalah salinan sumber yang menunggu ACC.
+

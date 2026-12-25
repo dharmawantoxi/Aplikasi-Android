@@ -68,7 +68,7 @@ Penulisan ulang telah dimulai. **3 dari 3.000 bab telah mendapat ACC penuh pada 
 | Bab | Judul | Status | Naskah canon | Salinan sumber yang disetujui | Kata isi cerita |
 |---:|---|---|---|---|---:|
 | 1 | Malam Ketika Pedang Padam | **ACC penuh, 24 Desember 2026** — termasuk atas naskah yang ditulis ulang dalam register cerita silat dan disusun mengikuti bangun kalimat artikel koran | [Novel/001.md](001.md) (9.244) | [Draft/001.md](../Draft/001.md) (9.244) | **9.244** |
-| 2 | Jejak yang Belum Padam | **ACC penuh, 24 Desember 2026** (dikonfirmasi tiga kali; terakhir sesudah perbaikan 84 kalimat) | [Novel/002.md](002.md) | [Draft/002.md](../Draft/002.md) | 6.007 |
+| 2 | Jejak yang Belum Padam | **ACC penuh, 24 Desember 2026** — **draf ditulis ulang, menunggu ACC ulang** | [Novel/002.md](002.md) (6.007) | [Draft/002.md](../Draft/002.md) (6.312) | 6.007 |
 | 3 | Gerbang di Ujung Aliran | **ACC penuh, 24 Desember 2026** (dikonfirmasi tiga kali; terakhir sesudah perbaikan 84 kalimat) | [Novel/003.md](003.md) | [Draft/003.md](../Draft/003.md) | 5.907 |
 | 4 | Keping yang Tidak Bertuan | **Draf aktif, belum ACC** — ditulis, ditulis ulang penuh dalam register cerita silat, dan diperiksa 24 Desember 2026 | belum ada | [Draft/004.md](../Draft/004.md) | 3.374 |
 
@@ -133,7 +133,7 @@ Prosedur lengkapnya ada di bagian **“Peraturan kerja — menulis, mengoreksi, 
 ## Status naskah
 
 - Bab 1: ACC penuh / canon di [Novel/001.md](001.md) — **9.244 kata isi cerita**, 795 baris, 1 judul, 9 pemisah `***`, petik melengkung 224 berimbang. Naskah resmi identik dengan [Draft/001.md](../Draft/001.md).
-- Bab 2: ACC penuh / canon di [Novel/002.md](002.md).
+- Bab 2: ACC penuh / canon di [Novel/002.md](002.md) (6.007 kata). Draf yang ditulis ulang dalam register cerita silat, bangun kalimat artikel koran, dan kosakata cersil ada di [Draft/002.md](../Draft/002.md) (**6.312 kata isi cerita**, 447 baris, 5 pemisah `***`, petik melengkung 68 berimbang), **belum ACC**; naskah canon tidak diubah.
 - Bab 3: ACC penuh / canon di [Novel/003.md](003.md).
 - Naskah resmi Bab 1–3 sejak ACC 24 Desember 2026 identik dengan salinan sumbernya di [Draft/001.md](../Draft/001.md), [Draft/002.md](../Draft/002.md), dan [Draft/003.md](../Draft/003.md).
 - Pemeriksaan wajib: setiap bab baru dan setiap revisi wajib melewati seluruh daftar periksa di [PraKirim.md](PraKirim.md), termasuk “Daftar periksa wajib tiap bab (A–H)” di akhir dokumen.
