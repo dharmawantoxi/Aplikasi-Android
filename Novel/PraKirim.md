@@ -161,6 +161,10 @@ Baca ulang utuh tanpa mengandalkan catatan. Di mana pembaca kehilangan arah, per
 - [ ] Perubahan cara bicara memiliki sebab yang tampak dalam perkembangan karakter.
 
 ## 9. Audit identitas martial arts dan keterlihatan kekuatan
+- [ ] Setiap paragraf sudah dibaca dengan suara keras dan tidak terasa seperti kalimat terjemahan.
+- [ ] Tidak ada medium abstrak yang dijadikan pelaku (“udara memutih”, “keheningan menyelimuti”); yang disebut harus benda yang bisa ditunjuk (“kabut tipis menyapu lantai”).
+- [ ] Tidak ada pola “tidak ada X yang Y”, “merupakan”, “memiliki”, atau “terdapat” bila kalimat biasa bisa berdiri sendiri.
+- [ ] Setiap adegan aksi memuat paling sedikit satu bunyi dan satu warna atau gerak.
 - [ ] Bab terasa sebagai bagian dari novel martial arts/xianxia, bukan drama sehari-hari yang hanya memiliki konflik keluarga. **Diuji dengan cara yang tidak bisa ditipu: adakah satu hal dalam bab ini yang tidak bisa dilakukan manusia sungguhan?** Bila tidak ada, bab ini gagal butir ini.
 - [ ] Setiap pertarungan memuat paling sedikit satu wujud tenaga dalam yang terlihat, terdengar, atau terasa (garis tipis di udara, udara memutih, bunyi seperti tali putus, debu terangkat). Rinciannya di `Kekuatan.md`.
 - [ ] Tidak ada pertarungan yang seluruhnya bisa dilakukan orang sungguhan tanpa tenaga dalam.

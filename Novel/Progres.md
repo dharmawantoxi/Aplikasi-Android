@@ -18,6 +18,55 @@
 - Pemeriksaan wajib: sejak 24 Desember 2026 setiap bab baru dan setiap revisi wajib melewati seluruh daftar periksa di [PraKirim.md](PraKirim.md), termasuk “Daftar periksa wajib tiap bab (A–H)” di akhir dokumen; hasilnya dicatat dalam daftar temuan internal. Daftar itu dipakai pula untuk menilai Bab 1–3 di bawah ini.
 - Cara memeriksa draf revisi: naskah dibaca ulang paragraf demi paragraf, setiap dialog diuji penutur dan lawan bicaranya, luka dan benda setiap tokoh ditelusuri dari awal sampai akhir bab, keadaan keluar tiap bab dicocokkan dengan masuk bab berikutnya, lalu dijalankan pemeriksaan mekanis (jumlah kata, keseimbangan tanda kutip, spasi, baris kosong, kalimat terulang). Hasil akhirnya ada pada butir “Hasil pemeriksaan terakhir” dan pada “Pemeriksaan ulang menyeluruh putaran kedua” di akhir bagian ini.
 
+## Register prosa Indonesia dan pembuangan bangun kalimat Inggris — 24 Desember 2026
+
+Editor 24 Desember 2026: **“kenapa cara kamu memilih kosakata dan menyusun kalimat sangat aneh, sangat janggal bagi saya yang berbahasa indonesia, saya mau coba kamu searching sastra sastra atau novel novel yang berbahasa indonesia dan lihat bagaimana pemilihan katanya, ini juga merupakan isu terbesar yang saya rasakan, seperti ada language barier walaupun bahasa yang kamu gunakan bahasa indonesia.”**
+
+Editor benar. Masalahnya bukan kosakata. Setiap kata yang saya pakai ada di KBBI. Masalahnya **bangun kalimat**: saya menyusun gagasan dalam kerangka bahasa Inggris, lalu mengisinya dengan kata Indonesia. Pembaca Indonesia merasakannya sebagai janggal walaupun tidak ada satu kata pun yang salah.
+
+**Yang saya baca sebagai pembanding.** Prosa Kho Ping Hoo, penulis cerita silat Indonesia dengan lebih dari 400 judul, dan penulis-penulis cersil lain yang meneruskan gayanya.
+
+> “Matahari muda memuntahkan cahayanya yang kuning keemasan ke permukaan bumi, menghidupkan kembali rumput-rumput yang hampir lumpuh oleh embun.”
+
+> “Nampak sinar hitam berkelebat, dan tahu-tahu dia telah memegang sebuah pedang yang aneh sekali.”
+
+> “Pedangnya menusuk ke arah perut lawan melalui atas kaki kirinya yang dilonjorkan. Inilah gerak tipu Burung Hong Mengulur Leher.”
+
+**Yang dipelajari dari prosa itu.** Benda yang terlihat lebih penting daripada medium abstrak. Setiap peristiwa besar punya warna, bunyi, atau gerak. Kata kerjanya bergerak: berkelebat, menyambar, menyapu, meluncur, menerjang, terpental. Kata ulang dipakai untuk gerak. Nama teknik muncul sesudah gerakannya. Pengarang boleh menilai: “bukan main hebatnya”, “tahu-tahu”. Dan kalimatnya panjang, berantai dengan koma — bukan kalimat pendek-pendek berhenti seperti bahasa Inggris.
+
+**Penyakit kalimat saya, ditemukan dan dibuang.**
+
+| Penyakit | Kalimat saya | Pengganti |
+| --- | --- | --- |
+| Medium abstrak dijadikan pelaku | “Udara di bawah tongkat itu memutih.” | “Kabut tipis menyapu lantai, putih pucat.” |
+| Pola “tidak ada X yang Y” | “Tidak ada tulang yang patah dan tidak ada darah yang keluar.” | “Tulangnya tidak patah. Tidak ada darah setetes pun.” |
+| “Menempel” untuk anggota badan | “Kaki Ma Yao masih menempel di tubuhnya.” | “Kakinya masih utuh dan masih di tempatnya.” |
+| Abstraksi “tidak ada lagi yang menjawab” | “…tidak ada lagi yang menjawab.” | “…kaki itu tidak menurut lagi.” |
+| Keterangan ditumpuk di belakang kata benda | “membentang mendatar, setinggi mata kaki, dari tongkat ke kedua sisi pintu” | “menyapu lantai dari ujung tongkat sampai kedua sisi pintu, hanya setinggi mata kaki” |
+| Kata kerja untuk benda yang tidak bisa melakukannya | “telapak tangannya menempel kasar di tikar” | “telapak tangannya bergesek kasar dengan tikar” |
+
+**Dua tempat yang sudah ditulis ulang.**
+
+Paragraf pertama bab:
+
+> Lonceng kecil di halaman dalam berbunyi, tanda latihan pagi sudah selesai. Sejak itu Lin Tian berbaring di dekat pintu dengan mata terpejam, tetapi ia tidak tidur. Pergelangan tangan kanannya berdenyut, dan luka di lengan kirinya terasa panas di balik balutan baru. Setiap kali ia bergeser, telapak tangan kirinya yang tergores akar bergesek kasar dengan tikar.
+
+Adegan teknik:
+
+> Ma Yao melangkah masuk. Gu Yan menunggu sampai kaki depan Ma Yao terangkat dari lantai, lalu tongkatnya bergerak rendah di atas lantai dan berhenti di sana.
+>
+> Kabut tipis menyapu lantai dari ujung tongkat sampai kedua sisi pintu, putih pucat, hanya setinggi mata kaki.
+>
+> Kaki Ma Yao melewati kabut itu.
+>
+> Tulangnya tidak patah. Tidak ada darah setetes pun. Kakinya masih utuh dan masih di tempatnya, akan tetapi mulai dari bawah lutut kaki itu tidak menurut lagi, seakan-akan kaki itu bukan kakinya. Itulah Teknik “Awan Rendah Memutus Langkah”.
+
+**Aturan baru yang dipasang.** `Pedoman.md` mendapat bagian **“Register prosa cerita silat Indonesia — wajib”** berisi sembilan ciri prosa pembanding, tabel enam penyakit kalimat, dan empat aturan, termasuk ujian: *benda apa yang bisa saya tunjuk di dalam kalimat ini?* `PraKirim.md` mendapat empat butir periksa baru, sehingga daftar periksa menjadi **273 butir**.
+
+**Yang belum dikerjakan.** Register ini baru diterapkan pada dua tempat di Bab 4. Seluruh bab, dan Bab 1–3, masih memakai bangun kalimat lama. Perlu penulisan ulang bertahap per bab.
+
+**Keadaan Bab 4.** **3.327 kata isi cerita**; tanda petik melengkung 100 berimbang, tanda petik lurus 0; konjungsi terlarang di awal kalimat 0. **Bab 4 tetap draf dan belum ACC.**
+
 ## Sistem tenaga dalam dan fantasy pertarungan — 24 Desember 2026
 
 Editor membaca keempat bab lalu menilai bahwa seluruh pertarungannya gagal sebagai cerita silat: **“pertarungan tehnik yang digunakan terlalu sederhana dan realistis, tidak ada fantasy martial arts nya sama sekali, ini seperti ketika kita melihat kungfu shaolin di dunia nyata, kungfu itu terlihat biasa saja tidak ada yang hebat atau megah, tapi saat kita membaca tehnik shaolin di novel novel sangat hebat dan megah ini yang saya maksud fantasy, realisme dalam novel ini membunuh fantasy.”**

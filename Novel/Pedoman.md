@@ -158,6 +158,52 @@ Tulis satu bab utuh per giliran. Bangun adegan berdasarkan visi cerita dan sebab
 
 Narator bukan anggota keluarga tokoh. Di luar ucapan langsung, gunakan nama atau hubungan yang memang telah ditetapkan dalam cerita yang berlaku. Pertahankan orang ketiga terbatas dengan pergantian fokus antaradegan yang jelas. Perlihatkan kejadian langsung tanpa terus mengantarkannya dengan “tokoh melihat/mendengar”. Bangun ruang lewat pergerakan, bukan inventaris. Tuntun perhatian pembaca dari pemicu ke reaksi dan akibat dengan gerakan utuh, tempo bervariasi, serta jeda emosional. Simpan perhitungan teknis di catatan kerja. Pangkas adegan dan kalimat pengisi sebelum memangkas detail penting bagi ruang, aksi, luka, dan sebab-akibat. Uji sebutan narator, kejernihan ruang, urutan tindakan, pengulangan, dan kelancaran setiap sambungan pada versi final.
 
+## Register prosa cerita silat Indonesia — wajib
+
+Editor 24 Desember 2026: **“kenapa cara kamu memilih kosakata dan menyusun kalimat sangat aneh, sangat janggal bagi saya yang berbahasa indonesia… seperti ada language barier walaupun bahasa yang kamu gunakan bahasa indonesia.”**
+
+Sebabnya bukan kosakata, melainkan **bangun kalimat**. Kata-katanya Indonesia, kerangkanya bahasa Inggris. Setiap kali menulis, saya menyusun gagasan dalam pola Inggris lalu mengisinya dengan kata Indonesia, dan hasilnya janggal bagi pembaca Indonesia walaupun tidak ada satu kata pun yang salah.
+
+### Pembanding yang saya baca
+
+Prosa Kho Ping Hoo, penulis cerita silat Indonesia yang paling banyak dibaca — lebih dari 400 judul. Tiga contoh:
+
+> “Matahari muda memuntahkan cahayanya yang kuning keemasan ke permukaan bumi, menghidupkan kembali rumput-rumput yang hampir lumpuh oleh embun,” — *Bu Kek Siansu*
+
+> “Nampak sinar hitam berkelebat, dan tahu-tahu dia telah memegang sebuah pedang yang aneh sekali,” — *Suling Naga*
+
+> “Pedangnya menusuk ke arah perut lawan melalui atas kaki kirinya yang dilonjorkan. Inilah gerak tipu Burung Hong Mengulur Leher,” — *Rajawali Emas*
+
+### Yang dilakukan prosa itu, dan harus saya tiru
+
+1. **Menyebut benda yang terlihat, bukan medium yang abstrak.** Bukan “udara menjadi gelap”, melainkan “nampak sinar hitam berkelebat”.
+2. **Setiap peristiwa besar punya warna, suara, atau gerak.** “Sinar biru yang menyilaukan mata”, “suara mengaum seperti seekor singa”, “bunga api berterbangan”.
+3. **Kata kerja gerak yang hidup:** berkelebat, menyambar, menyapu, meluncur, menerjang, terpental, bergulung-gulung, menghentak.
+4. **Kata ulang untuk gerak:** meliuk-liuk, bergulung-gulung, berkunang-kunang, gerak-gerik.
+5. **Perbandingan dengan “bagaikan”, “seakan-akan”, “seperti”.**
+6. **Nama teknik muncul sesudah gerakannya,** bukan sebelum: “Inilah gerak tipu Burung Hong Mengulur Leher.”
+7. **Penilaian pengarang boleh masuk:** “bukan main hebatnya”, “hebat sekali”, “tahu-tahu”, “kiranya”.
+8. **Kata sambung khas Indonesia:** maka, lantas, kiranya, mendadak, tiba-tiba, sungguh pun.
+9. **Kalimat berantai dengan koma.** Prosa ini memakai kalimat panjang yang mengalir, bukan kalimat pendek-pendek berhenti yang khas bahasa Inggris.
+
+### Penyakit kalimat saya, dan penggantinya
+
+| Penyakit | Kalimat saya | Yang benar |
+| --- | --- | --- |
+| Medium abstrak dijadikan pelaku | “Udara di bawah tongkat itu memutih.” | “Kabut tipis menyapu lantai, putih pucat.” |
+| Pola “tidak ada X yang Y” | “Tidak ada tulang yang patah dan tidak ada darah yang keluar.” | “Tulangnya tidak patah. Tidak ada darah setetes pun.” |
+| “Menempel” untuk anggota badan | “Kaki Ma Yao masih menempel di tubuhnya.” | “Kakinya masih utuh dan masih di tempatnya.” |
+| Abstraksi “tidak ada lagi yang menjawab” | “…tidak ada lagi yang menjawab.” | “…kaki itu tidak menurut lagi.” |
+| Keterangan ditumpuk di belakang kata benda | “membentang mendatar, setinggi mata kaki, dari tongkat ke kedua sisi pintu” | “menyapu lantai dari ujung tongkat sampai kedua sisi pintu, hanya setinggi mata kaki” |
+| Kata kerja dipakai untuk benda yang tidak bisa melakukannya | “telapak tangannya menempel kasar di tikar” | “telapak tangannya bergesek kasar dengan tikar” |
+
+### Aturan
+
+1. Sebelum sebuah kalimat dianggap selesai, tanyakan: **benda apa yang bisa saya tunjuk di dalam kalimat ini?** Kalau jawabannya “tidak ada”, kalimat itu ditulis ulang.
+2. Jangan memakai “tidak ada … yang …”, “merupakan”, “memiliki”, atau “terdapat” bila kalimat biasa bisa berdiri sendiri.
+3. Setiap adegan aksi wajib punya paling sedikit satu bunyi dan satu warna atau gerak.
+4. Baca setiap paragraf dengan suara keras. Bila terasa seperti kalimat terjemahan, tulis ulang.
+
 ## Fantasy wajib kelihatan — aturan wajib
 
 Ditetapkan editor 24 Desember 2026: **“pertarungan tehnik yang digunakan terlalu sederhana dan realistis, tidak ada fantasy martial arts nya sama sekali… ini seperti ketika kita melihat kungfu shaolin di dunia nyata, kungfu itu terlihat biasa saja… tapi saat kita membaca tehnik shaolin di novel novel sangat hebat dan megah. realisme dalam novel ini membunuh fantasy.”**
