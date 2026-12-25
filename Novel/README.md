@@ -6,19 +6,77 @@
 >
 > Setelah Pedoman dibaca utuh, baca `PraKirim.md` dan semua dokumen serta naskah lain yang diwajibkan atau relevan. README ini hanya petunjuk navigasi dan prosedur; tidak menggantikan, membatasi, atau mengesampingkan Pedoman.
 
+## Peraturan kerja — menulis, mengoreksi, meninjau
+
+**Aturan nol: repositori adalah satu-satunya sumber kebenaran.** Ingatan agen, ringkasan percakapan, dan kebiasaan dari giliran sebelumnya **bukan** acuan. Setiap kali mulai bekerja — menulis bab baru, mengoreksi naskah, menjawab pertanyaan editor, atau mengubah berkas apa pun — buka branch kerja, lalu baca berkasnya dari repo. Bila ingatan berbeda dengan isi berkas, **berkas yang menang**. Bila berkas tidak mengatur sesuatu, jangan mengarang aturan di tengah pekerjaan; catat pertanyaannya dan tanyakan kepada editor.
+
+**Berkas mana yang wajib dibaca untuk pekerjaan apa**
+
+| Pekerjaan | Wajib dibaca lebih dulu | Bagian `Pedoman.md` yang mengikat |
+|---|---|---|
+| Menulis bab baru | `Pedoman.md` utuh, `PraKirim.md` (Gerbang A–F dan daftar periksa A–H), `Rancangan.md`, `Kekuatan.md`, `Kesinambungan.md`, `CharacterBible.md`, `Teknik.md`, `Progres.md`, bab canon terakhir | “Register prosa cerita silat Indonesia”, “Bangun kalimat mengikuti artikel koran”, “Kosakata: kata mana yang lebih bagus”, “Fantasy wajib kelihatan”, “Istilah tenaga”, “Peta suara tokoh” |
+| Mengoreksi naskah | `Pedoman.md` utuh, `PraKirim.md`, `Progres.md` (bagian pekerjaan terakhir), naskah yang dikoreksi | “Uji terjemahan balik”, “Uji enak dibaca”, “Pemeriksaan wajib setiap bab dan revisi”, “Audit kontradiksi dan kesinambungan” |
+| Menjawab pertanyaan editor | `Pedoman.md` bagian yang bersangkutan, naskah yang ditanyakan, `Kekuatan.md` bila menyangkut tenaga | Bagian yang sedang ditanyakan, apa adanya |
+| Menerjemahkan | `webnovel/README.md`, `webnovel/Glossary.md`, `Pedoman.md` | “Pembagian bab terjemahan untuk platform WebNovel” |
+| Mengubah aturan | `Pedoman.md`, `PraKirim.md`, `Progres.md` | seluruh bagian yang bersangkutan |
+
+**Prosedur menulis bab baru**
+
+1. `git fetch` branch kerja, lalu baca `Pedoman.md` dari awal sampai akhir. Ringkasan dan ingatan tidak dipakai.
+2. Baca `PraKirim.md` Gerbang A–F dan daftar periksa A–H.
+3. Baca `Rancangan.md`, `Kekuatan.md`, `Kesinambungan.md`, `CharacterBible.md`, `Teknik.md` untuk fakta yang mengikat.
+4. Baca bab canon terakhir dari `Novel/` supaya keadaan tokoh, luka, dan benda bersambung.
+5. Tetapkan fungsi adegan lebih dulu, dialog belakangan (Gerbang B).
+6. Tulis satu bab penuh, simpan di `Draft/NNN.md`, minimal 2.500 kata isi cerita.
+7. Jalankan seluruh pemeriksaan `PraKirim.md` dan ukur hasilnya dengan skrip, bukan dengan perasaan: jumlah kata, petik, konjungsi awal kalimat, panjang kalimat, kalimat dengan dua “, dan”, kata kerja pukulan.
+8. Tulis hasilnya di `Progres.md` pada giliran yang sama. Pekerjaan yang tidak tercatat dianggap belum dikerjakan.
+
+**Prosedur mengoreksi naskah**
+
+1. Baca `Pedoman.md` dan `PraKirim.md` lebih dulu; jangan mengandalkan daftar kesalahan yang diingat dari giliran sebelumnya.
+2. Cari cacatnya sendiri. Editor tidak bertugas menemukan cacat; tugasnya menilai hasil. Jangan menunggu perintah untuk memeriksa.
+3. Periksa berlapis: pilihan kata, bangun kalimat, register cersil, terjemahan balik, kesinambungan luka dan benda, lalu kaidah EYD.
+4. Perbaiki hanya yang terbukti cacat, dan sebutkan alasannya. Jangan mengubah kalimat yang sudah diputuskan editor.
+5. Periksa ulang sesudah memperbaiki; perbaikan bisa menimbulkan cacat baru.
+6. Hitung ulang seluruh angka dan tulis di `Progres.md`.
+7. Jangan menyentuh `Novel/001.md`–`Novel/003.md` atau `webnovel/` tanpa ACC atau perintah editor.
+
+**Prosedur melapor kepada editor**
+
+1. Beri tautan yang bisa diklik: berkas di GitHub pada branch kerja, dan bila perlu berkas pembanding.
+2. Sebut jumlah kata isi cerita, jumlah baris, jumlah pemisah `***`, keseimbangan petik, dan status ACC atau belum.
+3. Sebutkan cacat yang ditemukan **beserta yang belum diperbaiki**, tanpa membesarkan jumlah temuan.
+4. Jangan membela kalimat yang editor rasa janggal. Perbaiki.
+
+**Larangan yang berlaku setiap giliran**
+
+- Mengandalkan ingatan agen, ringkasan percakapan, atau berkas di luar repo sebagai acuan aturan.
+- Menulis dari daftar kata terlarang saja lalu menyatakan lulus; kelulusan harus datang dari pemeriksaan berlapis.
+- Memindahkan draf ke `Novel/` sebelum ACC.
+- Mengubah naskah yang sudah ACC tanpa perintah editor.
+- Menyebut atau membocorkan isi yang belum terbit kepada pembaca.
+- Menutup pekerjaan dengan pertanyaan “mana yang salah”; pemeriksaan adalah tugas penulis.
+
 ## Status proyek
 
-Penulisan ulang telah dimulai. **3 dari 3.000 bab telah mendapat ACC penuh pada 24 Desember 2026** dan menjadi canon. Lin Tian berusia tujuh tahun pada malam kehancuran keluarga Lin dan masih berusia tujuh tahun pada akhir Bab 3.
+Penulisan ulang telah dimulai. **3 dari 3.000 bab telah mendapat ACC penuh pada 24 Desember 2026** dan menjadi canon. ACC Bab 1–3 diberikan tiga kali pada hari yang sama, terakhir sesudah perbaikan kalimat.
+
+> **Naskah Bab 1–3 diperbaiki lalu di-ACC ulang — 24 Desember 2026.** Editor menetapkan dua hal: “kalau salah harus diperbaiki walaupun sudah acc” dan “terkait cek apakah kalimat yang ditulis enak dibaca, saya sangat setuju dengan pemeriksaan ini.” Atas perintah itu, seluruh kalimat Bab 1, Bab 2, dan Bab 3 dibaca ulang satu per satu dan **84 kalimat diperbaiki** karena janggal, ambigu, atau tidak pernah dipakai dalam bahasa Indonesia sehari-hari. Naskah resmi `Novel/001.md`–`003.md` ikut berubah, ACC ketiganya gugur, lalu **dikonfirmasi kembali oleh editor dengan perintah “acc bab 1-3” pada hari yang sama.** Rinciannya di [Progres.md](Progres.md).
+
+> **Pemberian nama dan konfirmasi ulang ACC — 24 Desember 2026.** Atas pertanyaan editor (“kenapa tidak diberi nama saja?”), tokoh yang selama ini disebut “anak perempuan kecil”, “tiga anak lain”, “perempuan itu”, dan sebutan sejenisnya **diberi nama**, dan nama itu dipakai surut sampai Bab 1. Lin Mei, Lin Song, Lin Rui, Lin Jing, Wei Ning, dan Xu Feng kini bernama di `Novel/001.md`–`003.md`; Ma Yao hanya ada di draf Bab 4. Editor kemudian memberi perintah **“acc bab 1-3”**, sehingga **ketiga naskah beserta perubahan nama itu kembali berstatus ACC penuh pada 24 Desember 2026**. Rinciannya di [Progres.md](Progres.md). Lin Tian berusia tujuh tahun pada malam kehancuran keluarga Lin dan masih berusia tujuh tahun pada akhir Bab 3.
 
 | Bab | Judul | Status | Naskah canon | Salinan sumber yang disetujui | Kata isi cerita |
 |---:|---|---|---|---|---:|
-| 1 | Malam Ketika Pedang Padam | ACC penuh, 24 Desember 2026 (dikonfirmasi ulang) | [Novel/001.md](001.md) | [Draft/001.md](../Draft/001.md) | 7.931 |
-| 2 | Jejak yang Belum Padam | ACC penuh, 24 Desember 2026 (dikonfirmasi ulang) | [Novel/002.md](002.md) | [Draft/002.md](../Draft/002.md) | 5.990 |
-| 3 | Gerbang di Ujung Aliran | ACC penuh, 24 Desember 2026 (dikonfirmasi ulang) | [Novel/003.md](003.md) | [Draft/003.md](../Draft/003.md) | 5.906 |
+| 1 | Malam Ketika Pedang Padam | **ACC penuh, 24 Desember 2026** — termasuk atas naskah yang ditulis ulang dalam register cerita silat dan disusun mengikuti bangun kalimat artikel koran | [Novel/001.md](001.md) (9.244) | [Draft/001.md](../Draft/001.md) (9.244) | **9.244** |
+| 2 | Jejak yang Belum Padam | **ACC penuh, 24 Desember 2026** (dikonfirmasi tiga kali; terakhir sesudah perbaikan 84 kalimat) | [Novel/002.md](002.md) | [Draft/002.md](../Draft/002.md) | 6.007 |
+| 3 | Gerbang di Ujung Aliran | **ACC penuh, 24 Desember 2026** (dikonfirmasi tiga kali; terakhir sesudah perbaikan 84 kalimat) | [Novel/003.md](003.md) | [Draft/003.md](../Draft/003.md) | 5.907 |
+| 4 | Keping yang Tidak Bertuan | **Draf aktif, belum ACC** — ditulis, ditulis ulang penuh dalam register cerita silat, dan diperiksa 24 Desember 2026 | belum ada | [Draft/004.md](../Draft/004.md) | 3.374 |
 
 Jumlah kata dihitung berdasarkan pemisahan spasi, tanpa judul, pemisah adegan, atau penanda kutipan. Sejak 24 Desember 2026 setiap bab baru minimal **2.500 kata isi cerita** (target biasa 2.500–4.000); Bab 1–3 ditulis ketika batasnya 5.000 kata dan tetap berlaku apa adanya. Ringkasan dan catatan kesinambungan tiap bab ada di [Progres.md](Progres.md) dan [Kesinambungan.md](Kesinambungan.md).
 
-**Draf aktif:** tidak ada. Bab 1–3 sudah ACC penuh pada 24 Desember 2026, dan ACC itu dikonfirmasi ulang oleh editor setelah penulisan nama teknik diberi tanda petik dan kata “jurus” diganti menjadi “teknik”, sehingga teks naskah resmi yang berlaku sekarang sudah disetujui seluruhnya. Naskah resminya sudah diganti dengan naskah revisi, jadi `Novel/001.md`–`003.md` kini identik dengan `Draft/001.md`–`003.md`. Bab 4 belum ditulis dan baru dimulai atas permintaan penulis. **Terjemahan Inggris untuk Bab 1–3 sengaja belum dikerjakan:** editor memerintahkan agar terjemahan menunggu perintahnya, sehingga butir 4 “Setelah bab mendapat ACC” ditunda sampai ada perintah itu. Riwayat revisi Bab 1–3: atas permintaan penulis pada 24 Desember 2026 (“perbaiki semua bab berdasarkan temuan, dan jadikan pemeriksaan wajib”), temuan audit Bab 1–3 diperbaiki dalam `Draft/001.md`, `Draft/002.md`, dan `Draft/003.md`, lalu diperiksa ulang menyeluruh dari awal sampai akhir; pilihan katanya kemudian diperbaiki dua kali atas koreksi editor (kalimat terpotong, kalimat yang harus ditebak maksudnya, dan kosakata yang tidak dipakai dalam bahasa sehari-hari, misalnya “serambi” menjadi “teras”); 71 perbaikan kalimat diterapkan pada 64 paragraf dan keputusan yang tersisa ditetapkan penulis naskah atas pelimpahan editor, selalu dengan dasar `Pedoman.md`. Pemeriksaan itu kini wajib untuk setiap bab baru dan setiap revisi: seluruh butir [PraKirim.md](PraKirim.md), termasuk “Daftar periksa wajib tiap bab (A–H)” dan blok I “Kaidah bahasa Indonesia”. Jumlah kata isi cerita naskah canon: Bab 1 7.931, Bab 2 5.990, Bab 3 5.906; rinciannya di [Progres.md](Progres.md).
+**Revisi register Bab 1:** [Draft/001.md](../Draft/001.md) sudah ditulis ulang penuh dalam register prosa cerita silat Indonesia atas perintah editor “perbaiki bab 1-3”, dan panjangnya kini **9.244 kata isi cerita**. Naskah canon [Novel/001.md](001.md) belum diubah dan tetap 7.918 kata sampai editor memberi ACC ulang. Selisih keduanya adalah selisih register, bukan selisih peristiwa.
+
+**Draf aktif:** [Draft/004.md](../Draft/004.md) — **Bab 4, Keping yang Tidak Bertuan**, ditulis 24 Desember 2026 atas perintah editor “tulis bab 4”. Panjangnya **3.374 kata isi cerita**. Seluruh bab sudah ditulis ulang penuh dalam register prosa cerita silat Indonesia atas perintah editor “perbaiki bab 4”, dan seluruh daftar periksa PraKirim sudah dijalankan, tetapi **belum ACC dan belum menjadi canon**; belum ada `Novel/004.md`. Bab 1–3 sudah ACC penuh pada 24 Desember 2026, dan ACC itu dikonfirmasi ulang oleh editor setelah penulisan nama teknik diberi tanda petik dan kata “jurus” diganti menjadi “teknik”, sehingga teks naskah resmi yang berlaku sekarang sudah disetujui seluruhnya. Naskah resminya sudah diganti dengan naskah revisi, jadi `Novel/001.md`–`003.md` kini identik dengan `Draft/001.md`–`003.md`. Bab 4 sudah ditulis sebagai draf dan menunggu penilaian editor; Bab 5 dan seterusnya belum ditulis. **Terjemahan Inggris untuk Bab 1–3 sengaja belum dikerjakan:** editor memerintahkan agar terjemahan menunggu perintahnya, sehingga butir 4 “Setelah bab mendapat ACC” ditunda sampai ada perintah itu. Riwayat revisi Bab 1–3: atas permintaan penulis pada 24 Desember 2026 (“perbaiki semua bab berdasarkan temuan, dan jadikan pemeriksaan wajib”), temuan audit Bab 1–3 diperbaiki dalam `Draft/001.md`, `Draft/002.md`, dan `Draft/003.md`, lalu diperiksa ulang menyeluruh dari awal sampai akhir; pilihan katanya kemudian diperbaiki dua kali atas koreksi editor (kalimat terpotong, kalimat yang harus ditebak maksudnya, dan kosakata yang tidak dipakai dalam bahasa sehari-hari, misalnya “serambi” menjadi “teras”); 71 perbaikan kalimat diterapkan pada 64 paragraf dan keputusan yang tersisa ditetapkan penulis naskah atas pelimpahan editor, selalu dengan dasar `Pedoman.md`. Pemeriksaan itu kini wajib untuk setiap bab baru dan setiap revisi: seluruh butir [PraKirim.md](PraKirim.md), termasuk “Daftar periksa wajib tiap bab (A–H)” dan blok I “Kaidah bahasa Indonesia”. Jumlah kata isi cerita naskah canon: Bab 1 7.931, Bab 2 5.990, Bab 3 5.906; rinciannya di [Progres.md](Progres.md).
 
 **Edisi Inggris:** belum ada bab yang terbit. Bab 1, Bab 2, dan Bab 3 sudah berstatus ACC dan siap diterjemahkan, tetapi penerjemahannya **ditunda atas perintah editor** (“untuk terjemahan tunggu perintah saya”, 24 Desember 2026). Jangan menerjemahkan sebelum ada perintah itu; lihat [webnovel/](../webnovel/README.md).
 
@@ -35,6 +93,7 @@ Jumlah kata dihitung berdasarkan pemisahan spasi, tanpa judul, pemisah adegan, a
 | [CharacterBible.md](CharacterBible.md) | Profil karakter berdasarkan naskah yang berlaku. |
 | [Rancangan.md](Rancangan.md) | Bank gagasan dan spoiler jangka panjang, bukan canon otomatis. |
 | [Teknik.md](Teknik.md) | Daftar teknik dan aliran beserta pemilik, cara kerja, dan status canonnya. |
+| [Kekuatan.md](Kekuatan.md) | Sistem tenaga dalam: tingkat, nadi, biaya, wujud fantasy tiap teknik, dan aturan penulisan pertarungan. |
 
 ### Naskah canon
 
@@ -44,13 +103,13 @@ Jumlah kata dihitung berdasarkan pemisahan spasi, tanpa judul, pemisah adegan, a
 
 ### Folder lain
 
-- `Draft/` — draf yang belum ACC dan salinan sumber bab yang sudah disetujui. Saat ini `Draft/001.md`, `Draft/002.md`, dan `Draft/003.md` adalah **salinan sumber yang identik dengan naskah canon** `Novel/001.md`–`003.md` sejak ACC 24 Desember 2026. Draf baru disimpan di sini sebagai `Draft/NNN.md`.
+- `Draft/` — draf yang belum ACC dan salinan sumber bab yang sudah disetujui. Saat ini `Draft/001.md`, `Draft/002.md`, dan `Draft/003.md` adalah **salinan sumber yang identik dengan naskah canon** `Novel/001.md`–`003.md` sejak ACC 24 Desember 2026, sedangkan `Draft/004.md` adalah **draf aktif yang belum ACC**. Draf baru disimpan di sini sebagai `Draft/NNN.md`.
 - [webnovel/](../webnovel/README.md) — edisi Inggris *Throne of Bones*: [panduan](../webnovel/README.md), [progres terjemahan](../webnovel/Progress.md), dan [glosarium](../webnovel/Glossary.md). Hanya berkas bernomor `webnovel/NNN.md` yang merupakan naskah bab Inggris.
 - [AGENTS.md](../AGENTS.md) — instruksi singkat agen untuk pekerjaan di `Novel/`, `Draft/`, dan `webnovel/`.
 
 ## Instruksi melanjutkan proyek
 
-Untuk setiap pekerjaan, baca seluruh Pedoman terlebih dahulu, lalu PraKirim dan dokumen acuan terkait. Lanjutkan dari naskah canon dan draf aktif yang belum dibatalkan. Jangan menentukan versi aktif dari nomor berkas tertinggi. Jangan membaca atau menggunakan draf lama yang telah dibatalkan. Tulis satu bab penuh per giliran (minimal 2.500 kata isi cerita), simpan draf di `Draft/`, lakukan audit menyeluruh, lalu serahkan tautan, jumlah kata, dan status. Jangan memindahkan draf ke `Novel/` sebelum ACC. Setelah ACC, pindahkan naskah yang disetujui tanpa mengubah prosa dan perbarui catatan serta terjemahan sesuai Pedoman.
+Prosedur lengkapnya ada di bagian **“Peraturan kerja — menulis, mengoreksi, meninjau”** di atas; ringkasannya di sini. Untuk setiap pekerjaan, baca seluruh Pedoman terlebih dahulu, lalu PraKirim dan dokumen acuan terkait. Lanjutkan dari naskah canon dan draf aktif yang belum dibatalkan. Jangan menentukan versi aktif dari nomor berkas tertinggi. Jangan membaca atau menggunakan draf lama yang telah dibatalkan. Tulis satu bab penuh per giliran (minimal 2.500 kata isi cerita), simpan draf di `Draft/`, lakukan audit menyeluruh, lalu serahkan tautan, jumlah kata, dan status. Jangan memindahkan draf ke `Novel/` sebelum ACC. Setelah ACC, pindahkan naskah yang disetujui tanpa mengubah prosa dan perbarui catatan serta terjemahan sesuai Pedoman.
 
 ## Setelah bab mendapat ACC
 
@@ -68,14 +127,16 @@ Untuk setiap pekerjaan, baca seluruh Pedoman terlebih dahulu, lalu PraKirim dan 
 4. [Kesinambungan](Kesinambungan.md)
 5. [Character Bible](CharacterBible.md)
 6. [Teknik](Teknik.md)
-7. [Rancangan](Rancangan.md)
+7. [Kekuatan](Kekuatan.md)
+8. [Rancangan](Rancangan.md)
 
 ## Status naskah
 
-- Bab 1: ACC penuh / canon di [Novel/001.md](001.md).
+- Bab 1: ACC penuh / canon di [Novel/001.md](001.md) — **9.244 kata isi cerita**, 795 baris, 1 judul, 9 pemisah `***`, petik melengkung 224 berimbang. Naskah resmi identik dengan [Draft/001.md](../Draft/001.md).
 - Bab 2: ACC penuh / canon di [Novel/002.md](002.md).
 - Bab 3: ACC penuh / canon di [Novel/003.md](003.md).
 - Naskah resmi Bab 1–3 sejak ACC 24 Desember 2026 identik dengan salinan sumbernya di [Draft/001.md](../Draft/001.md), [Draft/002.md](../Draft/002.md), dan [Draft/003.md](../Draft/003.md).
 - Pemeriksaan wajib: setiap bab baru dan setiap revisi wajib melewati seluruh daftar periksa di [PraKirim.md](PraKirim.md), termasuk “Daftar periksa wajib tiap bab (A–H)” di akhir dokumen.
-- Bab 4 dan seterusnya: belum ditulis.
+- Bab 4: draf aktif di [Draft/004.md](../Draft/004.md) (3.374 kata isi cerita, sudah ditulis ulang dalam register cerita silat), **belum ACC**; belum ada naskah canon untuk Bab 4.
+- Bab 5 dan seterusnya: belum ditulis.
 - Terjemahan Inggris: Bab 1 dan Bab 2 masih tertunda; Bab 3 menunggu giliran setelah sumber terdahulu diterjemahkan agar nomor publikasi berurutan.

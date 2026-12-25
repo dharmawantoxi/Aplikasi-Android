@@ -161,7 +161,15 @@ Baca ulang utuh tanpa mengandalkan catatan. Di mana pembaca kehilangan arah, per
 - [ ] Perubahan cara bicara memiliki sebab yang tampak dalam perkembangan karakter.
 
 ## 9. Audit identitas martial arts dan keterlihatan kekuatan
-- [ ] Bab terasa sebagai bagian dari novel martial arts/xianxia, bukan drama sehari-hari yang hanya memiliki konflik keluarga.
+- [ ] Setiap paragraf sudah dibaca dengan suara keras dan tidak terasa seperti kalimat terjemahan.
+- [ ] Tidak ada medium abstrak yang dijadikan pelaku (“udara memutih”, “keheningan menyelimuti”); yang disebut harus benda yang bisa ditunjuk (“kabut tipis menyapu lantai”).
+- [ ] Tidak ada pola “tidak ada X yang Y”, “merupakan”, “memiliki”, atau “terdapat” bila kalimat biasa bisa berdiri sendiri.
+- [ ] Setiap adegan aksi memuat paling sedikit satu bunyi dan satu warna atau gerak.
+- [ ] Bab terasa sebagai bagian dari novel martial arts/xianxia, bukan drama sehari-hari yang hanya memiliki konflik keluarga. **Diuji dengan cara yang tidak bisa ditipu: adakah satu hal dalam bab ini yang tidak bisa dilakukan manusia sungguhan?** Bila tidak ada, bab ini gagal butir ini.
+- [ ] Setiap pertarungan memuat paling sedikit satu wujud tenaga dalam yang terlihat, terdengar, atau terasa (garis tipis di udara, udara memutih, bunyi seperti tali putus, debu terangkat). Rinciannya di `Kekuatan.md`.
+- [ ] Tidak ada pertarungan yang seluruhnya bisa dilakukan orang sungguhan tanpa tenaga dalam.
+- [ ] Nama teknik tidak dipakai sebagai pengganti gerakan; gerakannya terlihat lebih dulu, namanya menyusul.
+- [ ] Fantasy tidak menghapus bahaya: besi tetap memotong, panah tetap membunuh, dan pemakaian tenaga dalam berbiaya.
 - [ ] Dunia persilatan memengaruhi kehidupan, aturan, status, sumber daya, hubungan, ancaman, dan keputusan tokoh.
 - [ ] Kekuatan karakter diperlihatkan lewat tindakan, teknik, kontrol tubuh/tenaga, taktik, hasil, dan batas kemampuan; bukan hanya disebutkan lewat gelar atau narasi.
 - [ ] Perbedaan tingkat kemampuan terasa dan konsisten. Kesenjangan kekuatan memiliki dampak nyata; kemenangan tidak diberikan tanpa alasan dan biaya.
@@ -276,6 +284,21 @@ Baca ulang utuh tanpa mengandalkan catatan. Di mana pembaca kehilangan arah, per
 - [ ] Apakah pilihan kata, panjang kalimat, dan cara berpikir sesuai usia, pengalaman, watak, serta situasi tokoh?
 - [ ] Apakah ada kalimat yang sengaja dibuat puitis atau bijaksana tetapi justru mengaburkan maksud?
 - [ ] Apakah ada pengulangan kata, informasi, atau deskripsi yang tidak diperlukan?
+
+**Uji “enak dibaca” — wajib, ditetapkan editor 24 Desember 2026**
+- [ ] Seluruh bab sudah **dibaca dari kalimat pertama sampai terakhir sebagai pembaca**, bukan sebagai penulis, khusus untuk menilai enak atau tidak enak dibaca.
+- [ ] Setiap kalimat sudah diuji dengan tiga pertanyaan editor: **enak dibaca, tidak ambigu, dan pernah dipakai dalam bahasa Indonesia sehari-hari.** Kalimat yang gagal salah satunya sudah ditulis ulang, walaupun benar secara tata bahasa dan lazim dalam novel terbitan.
+- [ ] Tidak ada kata benda yang berdiri sendiri padahal orang menyebutnya lengkap (misalnya “ambang” tanpa “pintu”).
+- [ ] Tidak ada penjelasan abstrak yang ditempelkan ke dalam adegan; prinsip gerakan terlihat sebagai gerakan, bukan sebagai keterangan atau penyangkalan.
+- [ ] Tidak ada kata ganti yang rujukannya bisa jatuh ke dua tokoh.
+- [ ] Tidak ada kata kiasan yang menggantikan fakta (“apa yang sudah dibayar” → “apa yang terjadi”; “harga” untuk “kerugian”).
+- [ ] Tidak ada kata kerja yang objeknya harus ditebak (“menanggungnya” → “menanggung akibatnya”).
+- [ ] Setiap kalimat dapat dipahami pada bacaan pertama, tanpa penafsiran dari pembaca.
+- [ ] Tidak ada kalimat padat yang memutus rantai sebabnya: setiap “karena” diikuti perbuatan yang bisa dibayangkan, bukan kata kerja telanjang (“hampir mati karena duduk”).
+- [ ] Tidak ada tiga hal yang disusun sejajar bila yang ketiga bukan jenis yang sama dengan dua yang pertama.
+- [ ] Setiap kalimat punya predikat; tidak ada pecahan yang terbaca sebagai keterangan menggantung.
+- [ ] Tidak ada kata yang dipadatkan sampai tidak terbaca (“Perintahnya seluruh regu”).
+- [ ] Hasil uji ini dicatat terpisah dari pemeriksaan mekanis. **Lulus pemeriksaan mekanis tidak boleh dipakai sebagai alasan untuk melewatkan uji baca.**
 - [ ] Apakah sebutan hubungan dan gelar sudah benar-benar terbentuk dalam cerita?
 - [ ] Setelah perbaikan bahasa, apakah seluruh bab dibaca ulang untuk memastikan alur, POV, dan kesinambungan tidak rusak?
 
@@ -365,7 +388,8 @@ Baca ulang utuh tanpa mengandalkan catatan. Di mana pembaca kehilangan arah, per
 3. Bandingkan setiap fakta baru dengan fakta terdahulu; periksa kontradiksi eksplisit maupun tersirat, bukan hanya pencarian kata yang sama.
 4. Periksa setiap adegan untuk memastikan siapa hadir, siapa melihat/mendengar, apa yang diketahui, benda dan luka yang dibawa, kemampuan yang tersedia, serta perubahan posisi dan waktu.
 5. Periksa ulang semua bagian terdampak setelah memperbaiki satu masalah. Satu perbaikan tidak boleh menciptakan masalah baru.
-5a. Untuk audit yang diminta editor atas bab yang sudah ACC, hasilnya adalah laporan temuan tanpa mengubah berkas. Perbaikan hanya ditulis bila editor memintanya; setelah diminta, revisi draf disimpan di `Draft/NNN.md` dan tidak pernah mengubah `Novel/NNN.md`, progres ACC, atau `webnovel/` sebelum ACC baru (Pedoman, “Proses editorial yang disepakati”).
+5a. Untuk audit yang diminta editor atas bab yang sudah ACC, hasilnya adalah laporan temuan tanpa mengubah berkas.
+5b. **Bila editor memerintahkan perbaikan atas bab yang sudah ACC, naskah resmi `Novel/NNN.md` ikut diperbaiki.** Ditetapkan editor pada 24 Desember 2026: “kalau salah harus diperbaiki walaupun sudah acc.” Sesudah diperbaiki, **ACC bab itu dinyatakan gugur dan wajib dimintakan kembali kepada editor**, perubahan dan alasannya dicatat di `Progres.md`, dan jumlah kata di `README.md` diperbarui. Salinan sumber `Draft/NNN.md` disamakan dengan naskah resmi. `webnovel/` tetap tidak disentuh dan terjemahan tetap ditahan sampai ada perintah editor.
 6. Perbarui CharacterBible, Kesinambungan, glosarium, atau dokumen terkait bila fakta atau aturan berubah. Catat pekerjaan di Progres.
 7. Jangan menyerahkan bab jika masih ada kontradiksi yang diketahui, fakta yang saling bertentangan, atau celah logika yang belum diselesaikan. Jika sumber acuan sendiri bertentangan, hentikan asumsi dan tandai konflik untuk diselesaikan terlebih dahulu.
 
@@ -487,6 +511,7 @@ Daftar ini merangkum pemeriksaan yang dijalankan pada audit dan revisi draf Bab 
 - [ ] Tidak ada kalimat panjang yang tercetak dua kali, kata yang terulang beruntun, nama tokoh terpotong atau salah ketik, dan kata asing atau singkatan yang tidak pada tempatnya.
 - [ ] Naskah diuji dengan pencarian kalimat kembar tiga kata atau lebih, bukan hanya dengan dibaca; kalimat pendek yang tercetak dua kali berturut-turut ikut dihapus.
 - [ ] Sebutan umum “anak itu”, “bocah itu”, “perempuan itu”, “lelaki itu” dipakai hanya untuk tokoh yang belum bernama atau belum dikenali; untuk tokoh bernama, namanya yang ditulis.
+- [ ] Setiap tokoh yang muncul lebih dari sekali, atau yang berbicara, diperiksa satu per satu: **apakah ia seharusnya sudah bernama?** Tokoh yang berulang, punya peran, atau mendapat kalimat langsung diberi nama **di dalam adegan oleh orang yang mengetahuinya, bukan oleh narator**. Sebutan umum yang bertahan pada tokoh semacam ini adalah temuan, bukan pilihan gaya. Catat nama barunya di `CharacterBible.md` setelah babnya ACC.
 - [ ] Jumlah kata isi cerita dihitung dengan cara Pedoman (“Panjang bab dan cara menghitung”) dan minimal 2.500.
 - [ ] Kalimat narasi pendek diuji dengan cara yang sama seperti dialog: tidak ada kalimat yang berakhir pada kata kerja tanpa objek atau keterangan sehingga maknanya menggantung.
 - [ ] Kosakata seluruh bab memakai kata yang biasa dipakai dalam kehidupan sehari-hari, di narasi maupun di dialog. Baca kata demi kata; bila ada kata yang terasa asing di telinga pembaca sehari-hari, ganti.

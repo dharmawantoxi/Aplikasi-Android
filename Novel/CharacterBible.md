@@ -1,6 +1,8 @@
 # Character Bible — Takhta di Atas Tulang Belulang
 
-**Status: profil canon diperbarui berdasarkan Bab 1–3 yang mendapat ACC pada 24 Desember 2026.** Profil ini diperbarui pada ACC Bab 1–3, 24 Desember 2026. Catatan dari revisi Bab 1–3 dikumpulkan di bagian akhir dan sejak ACC itu sudah menjadi canon; rincian teknik ada di [Teknik.md](Teknik.md).
+**Status: profil canon diperbarui berdasarkan Bab 1–3 yang mendapat ACC penuh pada 24 Desember 2026, termasuk konfirmasi ulang sesudah pemberian nama tokoh. Seluruh entri di bawah berstatus canon, kecuali yang ditandai usulan sementara untuk draf Bab 4.**
+
+**Catatan 24 Desember 2026 — pemberian nama atas perintah editor.** Editor memerintahkan agar tokoh yang selama ini disebut “anak perempuan kecil”, “tiga anak lain”, “perempuan itu”, dan sebutan sejenisnya diberi nama, dan agar nama itu dipakai surut sampai Bab 1. Nama baru sudah ditulis ke `Novel/001.md`–`003.md` dan `Draft/004.md`. **Ketiga naskah ACC itu berubah, sehingga ACC Bab 1–3 perlu dikonfirmasi ulang oleh editor.** Editor kemudian memberi perintah “acc bab 1-3”, sehingga seluruh entri di bawah **sudah canon penuh** dan tidak ada lagi yang berstatus menunggu. Profil ini diperbarui pada ACC Bab 1–3, 24 Desember 2026. Catatan dari revisi Bab 1–3 dikumpulkan di bagian akhir dan sejak ACC itu sudah menjadi canon; rincian teknik ada di [Teknik.md](Teknik.md).
 
 ## Aturan
 Bedakan fakta canon, dugaan tokoh, rahasia penulis, dan hal yang belum ditentukan. Jangan mengisi kekosongan dengan rekaan. Perbarui usia, kondisi, kemampuan, pengetahuan, hubungan, dan inventaris setelah setiap bab ACC.
@@ -19,6 +21,7 @@ Bedakan fakta canon, dugaan tokoh, rahasia penulis, dan hal yang belum ditentuka
 - **Status:** Canon; meninggal pada Bab 1.
 - **Hubungan:** Ayah Lin Tian, suami Lin Yue.
 - **Tindakan:** Melindungi keluarga dan menolak memberi tahu penyerang lokasi benda yang disembunyikannya.
+- **Ciri (canon, `Novel/001.md`):** tinggi dan tegap; uban mulai menyisipi rambut hitamnya di pelipis; bekas luka tipis melintasi dagu dari arah telinga kanan; kepalanya selalu sedikit miring ke samping saat menilai sesuatu; wajahnya jarang menunjukkan kemarahan dan ia tidak pernah memuji sesuatu yang belum pantas dipuji.
 - **Kemampuan:** Pendekar yang mampu bertahan melawan beberapa penyerang; tingkat dan teknik belum ditetapkan.
 - **Kondisi akhir:** Tenggorokan dibelah oleh pemimpin penyerang; meninggal di halaman kediaman keluarga Lin.
 - **Rahasia:** Mengetahui benda yang dicari dan lokasi persembunyiannya; belum diketahui siapa lagi yang mengetahuinya.
@@ -52,13 +55,24 @@ Bedakan fakta canon, dugaan tokoh, rahasia penulis, dan hal yang belum ditentuka
 - **Kondisi Bab 1:** Pergelangan kaki cedera karena terjatuh; tidak patah dan telah dibalut.
 - **Kepribadian:** Belum cukup bukti.
 
-## Empat anak lain yang selamat
-- Identitas, usia, hubungan, watak, dan kondisi rinci belum ditetapkan.
+## Lin Mei
+- **Status:** Canon; nama diberikan pada 24 Desember 2026 dan sudah termasuk dalam ACC penuh. Sebelumnya di seluruh naskah disebut “anak perempuan kecil”.
+- **Keluarga:** Keluarga Lin; salah satu dari enam anak yang selamat. Lin Tian menyebutnya sebagai keluarganya di `Novel/001.md`.
+- **Usia:** Paling kecil di antara enam anak, lebih muda daripada Lin Bo. Angka pasti belum ditetapkan.
+- **Ciri yang sudah terbukti:** Berani; menggigit lengan penyerang yang menampar Lin Tian di lereng Bab 2, dan terlempar sehingga bibirnya pecah. Tidak menangis walau matanya basah. Menunjuk pintu dan bertanya tentang bahaya yang datang, jadi ia memperhatikan dan berpikir, bukan hanya mengikuti. Berbicara dengan suara kecil dan sedikit tidak jelas selama bibirnya bengkak.
+- **Kondisi akhir Bab 3:** Luka bibir mulai mengering, bagian dalam masih bengkak, mendapat pembalut bersih; dilarang menggigit atau mengelupas kulit bibirnya.
+
+## Lin Song, Lin Rui, dan Lin Jing
+- **Status:** Canon; nama diberikan pada 24 Desember 2026 dan sudah termasuk dalam ACC penuh. Sebelumnya di seluruh naskah disebut “tiga anak lain” atau “tiga anak lainnya”.
+- **Keluarga:** Keluarga Lin; ketiganya termasuk enam anak yang selamat dan seusia Lin Bo atau lebih kecil (`Novel/001.md`).
+- **Yang sudah terbukti:** Bergerak dalam satu kelompok, mengikuti arahan Lin Tian tanpa membantah, dan sanggup berjalan sendiri. Lin Rui pernah hampir terpeleset di tangga pos penjagaan dan ditahan Lin Tian. Lin Song dan Lin Rui membantu menjaga Lin Bo agar tidak tertinggal di lereng Bab 3.
+- **Yang belum ditetapkan:** usia masing-masing, watak masing-masing, dan perbedaan rinci di antara ketiganya. Lin Jing ditetapkan anak perempuan; untuk Lin Song dan Lin Rui jenis kelamin belum dinyatakan di naskah.
 
 ## Belum ditetapkan
 - Identitas/pemimpin kelompok penyerang.
 - Hubungan rinci Wen Shou dengan Lin Zhen.
-- Usia dan profil lengkap anak-anak selain Lin Tian.
+- Usia pasti dan profil lengkap Lin Bo, Lin Mei, Lin Song, Lin Rui, dan Lin Jing.
+- Watak masing-masing Lin Song, Lin Rui, dan Lin Jing; selama ini ketiganya bergerak sebagai satu kelompok.
 - Tingkat kultivasi, peringkat kekuatan, dan asal luka Wen Shou.
 
 
@@ -75,9 +89,9 @@ Bedakan fakta canon, dugaan tokoh, rahasia penulis, dan hal yang belum ditentuka
 - **Kondisi akhir Bab 3:** Luka lengan kiri dan paha kanan dari Bab 2 masih ada. Kaki kanan semakin sakit setelah menahan diri di arus dan membantu menyelamatkan Lin Bo; tidak ada luka baru yang dipastikan. Tongkat patah berhasil diambil kembali; berjalan dengan tongkat baru yang dipinjamkan tabib.
 
 ## Anak-anak yang selamat bersama Lin Tian
-- **Lin Bo:** Salah satu anak yang selamat. Cedera pergelangan kaki tidak patah dari Bab 1 bertambah bengkak setelah terseret arus di Bab 3; tabib tidak menemukan tanda patah dan melarangnya berjalan tanpa bantuan.
-- **Anak perempuan kecil:** Identitas dan usia belum ditetapkan. Bibir pecah setelah terlempar dan membentur batu saat penyergapan di lereng Bab 2; lukanya dibalut.
-- **Tiga anak lain:** Identitas, usia, hubungan, dan watak belum ditetapkan. Tetap bersama kelompok pada akhir Bab 2.
+- **Lin Bo:** Anak keluarga Lin yang selamat. Cedera pergelangan kaki tidak patah dari Bab 1 bertambah bengkak setelah terseret arus di Bab 3; tabib tidak menemukan tanda patah dan melarangnya berjalan tanpa bantuan.
+- **Lin Mei:** Anak keluarga Lin yang selamat, yang paling kecil. Bibir pecah setelah terlempar dan membentur batu saat penyergapan di lereng Bab 2; lukanya dibalut.
+- **Lin Song, Lin Rui, dan Lin Jing:** Tiga anak keluarga Lin yang selamat. Tetap bersama kelompok pada akhir Bab 2.
 
 ## Status penyerang setelah Bab 2
 - Pos penjagaan: satu penyerang tewas, satu pingsan dan masih hidup ketika ditinggalkan, dua melarikan diri.
@@ -97,6 +111,27 @@ Bedakan fakta canon, dugaan tokoh, rahasia penulis, dan hal yang belum ditentuka
 - **Kedudukan:** Murid Puncak Seribu Jalan.
 - **Penampilan:** Rambut diikat rendah, bekas luka bakar kecil di punggung tangan kiri, membawa pedang pendek.
 - **Tindakan/pengetahuan:** Datang setelah menerima kabar dari gerbang. Menyampaikan bahwa orang akan dikirim menyusuri jalur yang dilewati Pemimpin Puncak. Tidak mengetahui kapan Wen Shou kembali.
+## Wei Ning
+- **Status:** Canon sejak Bab 3; nama diberikan pada 24 Desember 2026 dan sudah termasuk dalam ACC penuh. Sebelumnya disebut “anggota patroli perempuan” dan “perempuan itu”.
+- **Kedudukan:** Anggota regu patroli jalur timur Sekte Pedang Awan Biru, di bawah Zhou Kai.
+- **Penampilan:** Perempuan muda, rambut sebahu, menyandang pedang di punggung.
+- **Watak/tindakan:** Bertanggung jawab dan terus terang. Menahan bahu Gu Yan agar tetap duduk dan menegurnya, “Kalau kau ikut jatuh, siapa yang akan menjaga anak-anak?” Membagikan bubur kepada anak-anak dan tetap bersama mereka sepanjang perjalanan.
+- **Kemampuan:** Belum diperlihatkan bertarung di naskah; baru terlihat mengawal dan menopang.
+- **Hubungan:** Anak buah Zhou Kai. Hubungan lain belum ditetapkan.
+
+## Xu Feng
+- **Status:** Canon sejak Bab 3; nama diberikan pada 24 Desember 2026 dan sudah termasuk dalam ACC penuh. Sebelumnya disebut “pemuda berwajah bulat” dan “pemuda bertombak”. Muncul pertama kali di Bab 3, dalam kalimat yang sama dengan Wei Ning.
+- **Kedudukan:** Anggota regu patroli jalur timur Sekte Pedang Awan Biru, di bawah Zhou Kai.
+- **Penampilan:** Pemuda berwajah bulat, membawa tombak pendek.
+- **Tindakan:** Berjalan di sisi Sun Ke untuk menopangnya; Zhou Kai menyerahkan Sun Ke kepadanya.
+- **Watak dan kemampuan:** Belum cukup bukti.
+
+## Ma Yao
+- **Status:** **(usulan sementara, bukan canon)**; hanya muncul di `Draft/004.md`. Bab 4 belum ACC, jadi entri ini belum menjadi canon dan tidak termasuk dalam ACC Bab 1–3.
+- **Kedudukan:** Anak buah Luo Cheng dari Balai Luar.
+- **Tindakan:** Masuk ke ruangan anak-anak atas perintah Luo Cheng dan dijatuhkan Gu Yan dengan Teknik “Awan Rendah Memutus Langkah”; lukanya di atas alis dan ia dibawa pergi murid pembantu tabib.
+- **Catatan:** Dinamai karena dialah yang menanggung akibat terbesar dalam pertentangan di Bab 4. Anak buah Luo Cheng yang seorang lagi sengaja **tidak** diberi nama, karena Lin Tian tidak pernah mengetahui namanya dan Pedoman melarang menambah nama yang tidak perlu.
+
 ## Catatan revisi Bab 1–3 — canon sejak ACC 24 Desember 2026
 
 Butir di bawah hanya ada di `Draft/001.md`–`003.md` dan berlaku setelah editor memberi ACC. Sumber rincian teknik: [Teknik.md](Teknik.md).
@@ -105,12 +140,12 @@ Butir di bawah hanya ada di `Draft/001.md`–`003.md` dan berlaku setelah editor
 - **Lin Zhen (usulan babak akhir):** kepala keluarga Lin; memakai Teknik “Naga Menyembah”, pembukaan Ilmu Pedang “Naga Tidur”. **Lin Yue:** memakai Teknik “Pisau Pencabut Nyawa”; tebasan beratnya tidak bernama.
 - **Sun Ke — Asal tugas:** dikirim Pemimpin Puncak Puncak Seribu Jalan, yaitu Wen Shou, bersama Gu Yan untuk menjaga anak-anak di pos penjagaan tua. **Luka (draf revisi):** goresan anak panah pada lengan atas kanan (lereng, tidak dalam), sayatan pedang pada lengan kanan (pondok), tebasan pada bahu kiri dan sisi bawah tulang rusuk (pondok). Bertarung dan menggenggam pedang dengan tangan kiri karena lengan atas kanannya tergores anak panah; dalam Bab 3 berjalan bertongkat tangan kiri. Catatan sebelumnya yang menyebut tangan kirinya tidak mampu mengangkat gagang sarung pedang **keliru dan sudah dicabut**: itu ciri Wen Shou di Bab 1, bukan ciri Sun Ke. Pedangnya, yang ditancapkan ke celah tanah di tepi lereng aliran untuk menambatkan sabuk, ditariknya kembali sebelum melanjutkan jalan, tetapi kemudian tertinggal bersama kantong obat dan kain pembalut yang hanyut. **Teknik/istilah:** “pintu menyempit”, “berjalan di antara dua pintu” (usulan).
 - **Gu Yan — Asal tugas:** sama dengan Sun Ke; pernah bertugas tiga bulan di regu patroli jalur timur sebelum dipindahkan ke pos penjagaan (draf revisi Bab 3). **Tongkat:** berasal dari pintu samping pos yang ia patah; patah di tengah saat serangan di pondok dan sejak itu tinggal separuh. Dipakannya dari pondok, di aliran (sebagai tumpuan menyelamatkan Lin Bo), sampai tiba di Sekte Pedang Awan Biru, tempat ia memakai tongkat pinjaman tabib. **Teknik:** belum ditetapkan. **Barang lain:** tombak pendek di pos dilempar ke penyerang berperisai dan tertinggal; di lereng ia mengambil sebuah kantong dari punggung penyerang yang diikat (isi tidak disebut di tempat); perban dan botol obat yang dipakai di Bab 3 berasal dari kantong itu.
-- **A-Lan (belum punya lembar di bible ini):** pelayan tua keluarga Lin yang menggiring Lin Tian keluar. Ia gugur di jalur batu di atas celah tempat anak-anak bersembunyi; naskah canon (`Novel/001.md:567`) dan draf revisi sama pada hal ini. Usulan draf revisi: ia bibi Lin Tian dari pihak ibunya. Lin Tian hanya mendengar teriakannya dan tidak mengetahui nasibnya.
-- **Lin Qiao, Lin He, Lin Shun (diperkenalkan bernama di naskah canon Bab 1, belum punya lembar di bible ini):** Lin Qiao — tetua tertua keluarga Lin, bertongkat besi dengan tangan kanan karena tangan kirinya bergetar akibat luka lama; pada malam serangan tongkatnya dipatahkan golok penyerang ketiga dan golok yang sama menghantam belakang kepalanya, sehingga ia terbaring dengan luka menganga di sana dan statusnya terbuka. Lin He — tetua berjubah cokelat, status terbuka. Lin Shun — penjaga pintu rumah obat sekaligus tabib keluarga, status terbuka setelah pintu dibuka penyerang. Usulan penambahan lembar penuh; belum canon.
-- **Anak perempuan kecil:** yang paling kecil di antara enam anak; bibir pecah pada malam serangan, dibalut Lin Tian sejak di rumah pembakar arang dan tetap memakai kain penutup bibir sampai tiba di Sekte Pedang Awan Biru (draf revisi Bab 1–3). Belum bernama.
+- **A-Lan (belum punya lembar di bible ini):** pelayan tua keluarga Lin, **bibi Lin Tian dari pihak ibunya**, sudah bekerja di rumah itu sebelum Lin Tian lahir. Rambutnya putih seluruhnya, tetapi langkahnya masih cepat. Pada malam serangan ia membunuh/melukai penyerang dengan pisau kecil, terluka di bahu, lalu **gugur di jalur batu di atas celah** tempat anak-anak bersembunyi (`Novel/001.md:505`). Lin Tian hanya mendengar teriakannya dan tidak mengetahui nasibnya. **Canon sejak ACC Bab 1, 24 Desember 2026.**
+- **Lin Qiao, Lin He, Lin Shun (diperkenalkan bernama di naskah canon Bab 1, belum punya lembar di bible ini):** Lin Qiao — tetua tertua keluarga Lin, bertongkat besi dengan tangan kanan karena tangan kirinya bergetar akibat luka lama; pada malam serangan tongkatnya dipatahkan golok penyerang ketiga dan golok yang sama menyambar belakang kepalanya, sehingga ia terbaring dengan luka menganga di sana dan statusnya terbuka (`Novel/001.md:333`). Lin He — tetua berjubah cokelat, tubuh besar dan janggut pendek, mengusulkan perundingan, tidak bergerak ketika diperintah Lin Zhen, lalu menghilang lewat aula belakang; status terbuka. Lin Shun — tabib tua yang menjaga pintu rumah obat, diberi dua jarum perak oleh Lin Yue; status terbuka setelah pintu dibuka penyerang. **Rincian ini canon sejak ACC Bab 1, 24 Desember 2026**; lembar penuh untuk ketiganya belum dibuat.
+- **Lin Mei:** yang paling kecil di antara enam anak; bibir pecah pada malam serangan, dibalut Lin Tian sejak di rumah pembakar arang dan tetap memakai kain penutup bibir sampai tiba di Sekte Pedang Awan Biru. **Diberi nama Lin Mei pada 24 Desember 2026 atas perintah editor; sebelumnya “anak perempuan kecil”.**
 
 
 ## Kondisi akhir anak-anak setelah Bab 3
 - **Lin Bo:** Pergelangan kaki **kanan** semakin bengkak setelah terseret arus; tabib tidak menemukan tanda patah dan melarangnya berjalan tanpa bantuan. Ia tidak bisa berenang.
-- **Anak perempuan kecil:** Luka bibir mulai mengering, tetapi bagian dalam masih bengkak; mendapat pembalut bersih.
-- **Tiga anak lain:** Tetap bersama Lin Tian; identitas, usia, dan watak belum ditetapkan.
+- **Lin Mei:** Luka bibir mulai mengering, tetapi bagian dalam masih bengkak; mendapat pembalut bersih.
+- **Lin Song, Lin Rui, dan Lin Jing:** Tetap bersama Lin Tian; usia dan watak masing-masing belum ditetapkan.

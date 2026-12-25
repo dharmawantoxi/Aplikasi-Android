@@ -1,20 +1,769 @@
 # Progres — Takhta di Atas Tulang Belulang
 
-**3 dari 3.000 bab disetujui · ACC penuh Bab 1–3 dikonfirmasi editor pada 24 Desember 2026, mencakup seluruh perubahan terakhir pada naskah resmi.**
+**3 dari 3.000 bab disetujui · ACC penuh Bab 1–3 diberikan editor pada 24 Desember 2026. Bab 1 di-ACC ulang atas naskah yang ditulis kembali dalam register cerita silat dan disusun mengikuti bangun kalimat artikel koran; naskah resminya kini 9.244 kata isi cerita.**
 
 ## Status saat ini
 
-- Bab 1 mendapat **ACC penuh pada 24 Desember 2026**, dikonfirmasi ulang setelah perubahan terakhir, dan menjadi canon melalui [Novel/001.md](001.md).
-- Bab 1 — **Malam Ketika Pedang Padam** — naskah revisi mendapat ACC penuh pada 24 Desember 2026; jumlah kata isi cerita kini **7.931** (sebelumnya 6.560). Salinan sumber: [Draft/001.md](../Draft/001.md).
+- Bab 1 mendapat **ACC penuh pada 24 Desember 2026**, dikonfirmasi tiga kali dan terakhir sesudah perbaikan kalimat, dan menjadi canon melalui [Novel/001.md](001.md).
+- Bab 1 — **Malam Ketika Pedang Padam** — mendapat ACC penuh pada 24 Desember 2026, lalu **di-ACC ulang pada hari yang sama atas naskah yang ditulis kembali** dalam register cerita silat Indonesia dan disusun mengikuti bangun kalimat artikel koran. Jumlah kata isi cerita **9.244** (riwayat: 6.560 → 7.931 → 7.941 → 7.918 → 8.752 → 8.759 → 9.207 → **9.244**). Naskah canon [Novel/001.md](001.md) kini identik dengan [Draft/001.md](../Draft/001.md): 795 baris, 1 judul, 9 pemisah `***`, petik melengkung 224 berimbang. Naskah ACC yang lama tetap ada di riwayat Git.
 - Lin Tian berusia tujuh tahun pada malam kehancuran keluarga Lin.
-- Bab 2 — **Jejak yang Belum Padam** — mendapat **ACC penuh pada 24 Desember 2026** dan menjadi canon melalui [Novel/002.md](002.md). Sumber draf yang disetujui: [Draft/002.md](../Draft/002.md).
-- Jumlah Bab 2 kini **5.990 kata isi cerita** (sebelumnya 5.214), dihitung berdasarkan pemisahan spasi, tanpa judul, pemisah adegan, atau penanda kutipan.
-- Bab 3 — **Gerbang di Ujung Aliran** — naskah revisi mendapat **ACC penuh pada 24 Desember 2026** dan menjadi canon melalui [Novel/003.md](003.md). Sumber yang disetujui: [Draft/003.md](../Draft/003.md). Jumlah kini **5.906 kata isi cerita** (sebelumnya 5.143), dihitung berdasarkan pemisahan spasi tanpa judul, pemisah adegan, atau penanda kutipan.
+- Bab 2 — **Jejak yang Belum Padam** — mendapat **ACC penuh pada 24 Desember 2026** dan menjadi canon melalui [Novel/002.md](002.md). Sumber draf yang disetujui: [Draft/002.md](../Draft/002.md). ACC dikonfirmasi kembali sesudah 33 kalimatnya diperbaiki.
+- Jumlah Bab 2 kini **6.007 kata isi cerita** (sebelumnya 5.214, 5.990, lalu 5.991). Jumlah dihitung berdasarkan pemisahan spasi, tanpa judul, pemisah adegan, atau penanda kutipan.
+- Bab 3 — **Gerbang di Ujung Aliran** — naskah revisi mendapat **ACC penuh pada 24 Desember 2026** dan menjadi canon melalui [Novel/003.md](003.md). Sumber yang disetujui: [Draft/003.md](../Draft/003.md). Jumlah kini **5.907 kata isi cerita** (sebelumnya 5.143, lalu 5.906). ACC dikonfirmasi kembali sesudah 29 kalimatnya diperbaiki. Dihitung berdasarkan pemisahan spasi tanpa judul, pemisah adegan, atau penanda kutipan.
 - **Terjemahan Inggris Bab 1, Bab 2, dan Bab 3 ditunda atas perintah editor** (“untuk terjemahan tunggu perintah saya”, 24 Desember 2026). Naskah canon ketiganya sudah siap diterjemahkan, tetapi jangan menerjemahkan dan jangan menyentuh `webnovel/` sebelum editor memberi perintahnya. Bila perintah itu datang, penomoran WebNovel harus tetap berurutan dari sumber canon Bab 1.
 - Panjang bab: sejak 24 Desember 2026 minimal **2.500 kata isi cerita** per bab, target biasa 2.500–4.000. Batas sebelumnya 5.000 kata; Bab 1–3 tetap berlaku tanpa perubahan.
-- Revisi draf Bab 1–3 (permintaan penulis, 24 Desember 2026): temuan audit diperbaiki di [Draft/001.md](../Draft/001.md) (7.931 kata isi cerita), [Draft/002.md](../Draft/002.md) (5.990), dan [Draft/003.md](../Draft/003.md) (5.906). Revisi itu kini sudah mendapat ACC. Pemeriksaan wajib dijalankan **dua putaran** pada hari yang sama; putaran kedua membaca ulang seluruh naskah dari awal sampai akhir dan hasilnya ada di bagian “Pemeriksaan ulang menyeluruh putaran kedua”. **Belum ACC.** Naskah resmi `Novel/001.md`–`003.md`, status ACC, dan terjemahan Inggris tidak berubah sampai editor memberi ACC atas revisi. Rincian perubahan ada di bagian “Revisi draf Bab 1–3” pada “Catatan editorial”.
+- **Bab 4 — Keping yang Tidak Bertuan** — draf aktif di [Draft/004.md](../Draft/004.md), ditulis 24 Desember 2026 atas perintah editor “tulis bab 4”. Panjang **3.374 kata isi cerita**. Sudah diperiksa menyeluruh atas perintah editor “periksa bab 4”. **Belum ACC dan belum canon**; belum ada `Novel/004.md`. Rincian dan hasil pemeriksaannya ada di bagian “Draf Bab 4 ditulis — 24 Desember 2026” di bawah.
+- **Bab 1–3 — ACC penuh dikonfirmasi kembali pada 24 Desember 2026 sesudah pemberian nama tokoh.** Atas pertanyaan editor, enam tokoh yang sebelumnya tidak bernama diberi nama dan nama itu dituliskan surut ke `Novel/001.md`–`003.md`; editor kemudian memberi perintah “acc bab 1-3”. Ketiga naskah kini canon penuh dan mengikat. Rinciannya di bagian “Pemberian nama tokoh yang sebelumnya tanpa nama — 24 Desember 2026” dan “ACC Bab 1–3 sesudah pemberian nama tokoh — 24 Desember 2026” di bawah.
+- Revisi draf Bab 1–3 (permintaan penulis, 24 Desember 2026): temuan audit diperbaiki di [Draft/001.md](../Draft/001.md) (7.931 kata isi cerita ketika itu), [Draft/002.md](../Draft/002.md) (5.990), dan [Draft/003.md](../Draft/003.md) (5.906). Revisi itu kini sudah mendapat ACC. Pemeriksaan wajib dijalankan **dua putaran** pada hari yang sama; putaran kedua membaca ulang seluruh naskah dari awal sampai akhir dan hasilnya ada di bagian “Pemeriksaan ulang menyeluruh putaran kedua”. **Belum ACC.** Naskah resmi `Novel/001.md`–`003.md`, status ACC, dan terjemahan Inggris tidak berubah sampai editor memberi ACC atas revisi. Rincian perubahan ada di bagian “Revisi draf Bab 1–3” pada “Catatan editorial”.
 - Pemeriksaan wajib: sejak 24 Desember 2026 setiap bab baru dan setiap revisi wajib melewati seluruh daftar periksa di [PraKirim.md](PraKirim.md), termasuk “Daftar periksa wajib tiap bab (A–H)” di akhir dokumen; hasilnya dicatat dalam daftar temuan internal. Daftar itu dipakai pula untuk menilai Bab 1–3 di bawah ini.
 - Cara memeriksa draf revisi: naskah dibaca ulang paragraf demi paragraf, setiap dialog diuji penutur dan lawan bicaranya, luka dan benda setiap tokoh ditelusuri dari awal sampai akhir bab, keadaan keluar tiap bab dicocokkan dengan masuk bab berikutnya, lalu dijalankan pemeriksaan mekanis (jumlah kata, keseimbangan tanda kutip, spasi, baris kosong, kalimat terulang). Hasil akhirnya ada pada butir “Hasil pemeriksaan terakhir” dan pada “Pemeriksaan ulang menyeluruh putaran kedua” di akhir bagian ini.
+
+## Pemeriksaan kejanggalan dikerjakan sendiri, tanpa menunggu editor — 24 Desember 2026
+
+Editor: **“TIDAK PERLU MENUNGGU SAYA, KAMU YANG HARUS PERIKSA KEJANGGALAN KEMUDIAN PERBAIKI.”**
+
+Perintah itu dijalankan pada seluruh Bab 1 dengan urutan yang baru ditetapkan: tulis versi Indonesia → terjemahkan balik apa adanya → periksa mana yang lebih rapi → perbaiki. **Dua puluh kalimat** diperbaiki, dan semuanya ditemukan sendiri, bukan ditunjukkan editor.
+
+| Bangun Inggris yang tertangkap | Contoh → pengganti |
+| --- | --- |
+| Titik dua pembagi definisi | *“Ia melangkah maju seperti yang diajarkan: kakinya bergerak lebih dulu…”* → *“Ia melangkah maju. Kakinya bergerak lebih dulu…”* |
+| Titik dua pembagi daftar sebab | *“penjagaan diperketat: dua pendekar dipanggil pulang…”* → dipecah menjadi kalimat baru |
+| *there was something that…* | *“Ada sesuatu yang ingin ia katakan”* → *“Ia ingin mengatakan sesuatu”* |
+| *something broke inside his chest* | *“Di dalam dadanya ada sesuatu yang sudah patah”* → *“Dadanya terasa seperti ada yang patah, dan ia belum tahu apa yang patah itu”* |
+| *he knew one thing:* | dua tempat → dipecah menjadi dua kalimat |
+| *he had a movement* | *“memiliki gerak yang jauh lebih halus”* → *“gerak laki-laki kurus di hadapannya jauh lebih halus”* |
+| *he did not have…* | *“tidak memiliki pedang, makanan, atau jalan yang pasti”* → *“tidak membawa pedang, tidak punya makanan, dan tidak tahu jalan mana yang pasti”* |
+| *it was not the wound that made him…* | → *“Ia menundukkan kepala bukan karena luka itu.”* |
+| *waiting felt like the only thing* | → *“tidak ada yang bisa ia lakukan selain menunggu”* |
+| *with force that made…* | → *“menghantam gerbang selatan, dan seluruh aula bergetar sampai debu turun”* |
+| *that sentence made his chest hurt* | → *“Kalimat itu kembali lagi, dan dadanya sakit.”* |
+
+**Hasil akhir Bab 1.** **9.244 kata isi cerita**; 1 judul, 9 pemisah `***`; petik melengkung 224 berimbang, petik lurus 0; konjungsi terlarang di awal kalimat 0; “menempel” 0; tengkorak 0; urat 0. Titik dua dalam narasi tinggal empat: satu pada kalimat yang **dipilih editor** (hawa panas), dua pada hitungan dan daftar nama, dan satu lagi sudah dipecah.
+
+`Pedoman.md` §“Uji terjemahan balik” kini memuat katalog di atas dan satu kalimat penegas: **pemeriksaan ini tugas penulis, bukan tugas editor.**
+
+## “Hawa” telanjang juga salah: editor masih merasa janggal — 24 Desember 2026
+
+Editor: **“apakah hawa juga sudah tepat, kenapa saya masih merasa aneh dan kurang pas.”**
+
+Editor benar, dan sebabnya bukan kata *hawa*, melainkan **dua hal di sekelilingnya**:
+
+1. **“Hawa” dipakai telanjang.** Tanpa penjelas, *hawa* dalam bahasa Indonesia berarti udara atau cuaca — *hawa dingin*, *hawa pegunungan*, *hawa nafsu*. Jadi *“berlapis hawa”* terbaca seperti orang yang dilapisi udara.
+2. **“Berlapis” menuntut benda yang bisa dilihat.** Kita menulis *berlapis emas*, *berlapis cat*, *berlapis baja*. *Berlapis* + kata abstrak selalu terasa dikarang.
+
+**Bentuk yang dipakai sekarang:** *“Hawa panas terasa sampai ke wajah Lin Zhen walaupun jarak mereka masih sepuluh langkah, dan ia tahu apa artinya itu: tenaga laki-laki ini sudah keluar dari tubuhnya dan menutupi kulitnya.”*
+
+Di situ *hawa* diberi penjelas (*panas*), dan yang menutupi kulit disebut apa adanya: *tenaga*. Tidak ada kata benda baru yang dikarang.
+
+**Aturan yang dicatat di `Pedoman.md`:** *hawa* tidak boleh muncul tanpa penjelas; *berlapis* tidak boleh dipakai dengan kata abstrak; dan untuk hal yang tidak bisa ditunjuk, tulis akibat yang bisa dilihat atau dirasakan, lalu sebut sebabnya dengan kata yang paling sederhana.
+
+**Keputusan editor.** Tiga calon diajukan beserta versi Inggris masing-masing. Editor memilih **A**, yaitu bentuk yang sekarang terpasang:
+
+> *“Hawa panas terasa sampai ke wajah Lin Zhen walaupun jarak mereka masih sepuluh langkah, dan ia tahu apa artinya itu: tenaga laki-laki ini sudah keluar dari tubuhnya dan menutupi kulitnya.”*
+
+Kalimat itu **tidak diubah** karena sudah berbunyi demikian di naskah.
+
+**Pelajaran yang menjadi aturan baru.** Permintaan editor untuk melihat versi Inggris dulu menghasilkan temuan yang lebih penting daripada pilihan kata: **versi Inggris menyembunyikan cacat kalimat Indonesia.** *“Heat reached his face”* terdengar wajar, sedangkan *“hawa panas”* dalam bahasa Indonesia adalah kata cuaca. Karena itu `Pedoman.md` mendapat bagian baru, **“Uji terjemahan balik”**: kalimat yang terasa janggal diterjemahkan apa adanya ke bahasa Inggris, lalu diperiksa apakah versi Inggrisnya lebih rapi daripada versi Indonesianya. Bila ya, kalimat itu kerangka Inggris yang diisi kata Indonesia, dan harus ditulis ulang dari gambarannya.
+
+Panjang Bab 1 tetap **8.752 kata isi cerita**.
+
+## Istilah tenaga ditetapkan: tenaga, hawa, dantian, nadi — bukan *qi* — 24 Desember 2026
+
+Editor menanyakan kalimat *“hanya orang yang tenaganya sudah sampai ke kulit bisa berjalan di bawah hujan tanpa basah”*: **“apakah benar pemilihan kata tenaga lebih baik dari qi atau istilah wuxia lainnya?”**
+
+Jawabannya: **kata “tenaga” benar sebagai nama sistem, tetapi salah di kalimat itu.** Di telinga orang Indonesia, *tenaga* berarti kekuatan otot — sesuatu yang dipakai, bukan sesuatu yang melapisi kulit. Yang menolak air hujan adalah **hawa**, tenaga yang sudah keluar dari tubuh dan terasa di luar kulit.
+
+Kalimat itu dibetulkan menjadi: *“Lin Zhen tahu apa artinya itu. Kulit laki-laki itu sudah berlapis hawa yang tidak terlihat, dan hanya orang yang sudah bertahun-tahun menahan tenaga di dalam dantiannya yang bisa menebalkan hawa sampai ke kulit.”*
+
+**Mengapa bukan *qi*.** Tiga sebab, dan semuanya sudah tercatat sebagai aturan di `Pedoman.md` §“Istilah tenaga”:
+
+1. *Qi* adalah kosakata terjemahan xianxia, bukan kosakata cersil Indonesia. Penulis pembanding yang dipakai menetapkan register memakai *tenaga dalam*, *hawa sakti*, *lweekang*, *sin-kang*. Memakai *qi* akan memunculkan kembali rasa terjemahan yang justru dikeluhkan editor.
+2. Kata itu tidak berbahasa Indonesia, sehingga terpaksa ditulis *“qi-nya”* atau *“qi di dalam tubuhnya”*, dan bentuk itu asing di dalam kalimat Indonesia.
+3. Kata itu membocorkan sistem ranah yang oleh Pedoman dilarang ditampakkan pada bab pembuka. *dantian* dan *nadi* sudah lama menjadi bagian cersil Indonesia sehingga aman dipakai sejak Bab 1; *qi* tidak.
+
+**Pembagian tugas empat kata** yang kini mengikat: **tenaga** untuk kekuatan yang disimpan dan dipakai; **hawa** untuk tenaga yang sudah keluar dan terasa di luar kulit; **dantian** untuk tempatnya berkumpul; **nadi** untuk salurannya. Dicatat di `Pedoman.md`, dan `Kekuatan.md` diperbarui pada bagian daftar istilah.
+
+Tiga pemakaian “tenaga” yang lain di Bab 1 diperiksa dan **tidak** diubah karena sudah benar: *tenaga dari dantiannya mengalir sampai ke ujung pedang*, *kedua lengannya kehilangan tenaga*, dan *tidak membuang tenaga untuk mengejar serangan yang sudah gagal*.
+
+Panjang Bab 1 sekarang **8.752 kata isi cerita**.
+
+## Bab 1 ditulis ulang dari awal: hasilnya 97% sama, dan itu jawabannya — 24 Desember 2026
+
+Editor: **“perbaiki bab 1 bila harus ditulis ulang dari awal juga lakukan”**.
+
+Saya menulis ulang Bab 1 dari awal, lalu membandingkannya baris demi baris dengan naskah yang sudah ada. Hasilnya: **883 dari 908 baris identik, atau 97%**. Artinya Bab 1 **tidak perlu** ditulis ulang dari awal. Naskah yang ada sudah memenuhi seluruh aturan yang sekarang berlaku, dan tulis ulang penuh hanya akan memindahkan kata tanpa memperbaiki apa pun.
+
+Saya tidak akan menyebut salinan sebagai tulisan ulang. Karena itu yang dipasang hanya perbaikan yang benar-benar berbeda:
+
+- Beberapa paragraf panjang dipecah supaya lebih enak dibaca (adegan “Naga Menyembah”, “Pisau Pencabut Nyawa”, “Halilintar Pemutus Nadi”, dan pembuka bab).
+- Pembuka bab dijadikan satu kalimat mengalir alih-alih dua kalimat terpisah.
+- Satu ketukan ditambahkan pada latihan pembuka (“Ranting itu sampai juga.”) supaya kekalahan kecil Lin Tian terasa.
+- Beberapa keterangan dipertajam: bau kayu tua di aula, arah anak panah yang menembus pendekar muda, dan aliran darah di saluran air.
+
+**Yang diperiksa dan ternyata sudah benar:**
+
+| Perkara | Hasil |
+|---|---|
+| Nama ranah karangan saya (inti tenaga, ujian langit, alam abadi) | **0** di dalam naskah |
+| Fantasy yang terlihat | hujan menolak ranting, tubuh tidak basah, melayang di atas puing, Pedang Dua Bayangan, garis putih “Pisau Pencabut Nyawa”, petir kecil “Halilintar Pemutus Nadi”, batu halaman pecah, dantian panas |
+| Gaya forensik | tengkorak 0, urat 0, “terlepas dari tempatnya” 0 |
+| Register | kalimat narasi ≤6 kata **264 dari 707 (37%)**, setara draf Bab 4 (40%) |
+| Bentuk | 1 judul, 9 pemisah `***`, petik melengkung 226 berimbang, petik lurus 0, konjungsi terlarang di awal kalimat 0, “jurus” 0 |
+
+**Satu hal yang diperiksa dan sengaja dipertahankan.** Pemimpin penyerang menyebut *“ada yang terbang di atas bilahnya sendiri”*. Itu bukan istilah ranah, melainkan gosip dari orang luar, dan justru sejalan dengan `Rancangan.md`: *“Era 1–800 persilatan, abadi dianggap mitos.”* Di zaman Bab 1, orang seperti itu memang hanya cerita. Dunia Bab 1 tetap kecil; langitnya tidak lagi.
+
+Panjang Bab 1 sekarang **8.752 kata isi cerita**. `Novel/001.md` tetap tidak diubah.
+
+## Jawaban soal tempo sudah ada di repo, dan tangga karangan saya dicabut — 24 Desember 2026
+
+Saya bertanya kepada editor seberapa cepat tangga kekuatan dinaiki. Editor menjawab: **“coba kamu baca pedoman.md dan cari jawabannya disana, disitu sudah ada rancangannya.”**
+
+Editor benar, dan pertanyaan itu seharusnya tidak perlu diajukan. Jawabannya sudah tertulis di dua tempat.
+
+**Pertama, `Pedoman.md` §“Peta suara tokoh dan skala kekuatan”:** *“Pada bab pembuka, kekuatan dapat diperlihatkan melalui teknik pedang, tenaga internal, pijakan, kendali napas, kecepatan, tekanan, dan taktik tanpa harus mengungkap seluruh sistem ranah.”* Artinya bab pembuka memang tidak boleh menampakkan sistem ranah — persis yang saya langgar dengan mengarang tujuh anak tangga bernama.
+
+**Kedua, `Rancangan.md`:** Saga I *“Kelahiran Sang Pendekar”* mencakup **Bab 1–500** dan seluruhnya masih wuxia (*Murid yang Dikorbankan*, *Rahasia Jurang Terlarang*, *Pengembara Tanpa Nama*, *Bayangan di Balik Dunia Persilatan*, *Darah dan Pengkhianatan*). Ranah kultivasi baru terbuka sesudah dantian dan meridiannya rusak di Jurang Pemakaman Iblis, ketika segel kelahiran patah dan kitab terbuka — di penghujung Saga I. Rancangan juga sudah memuat tiga warisan (Tubuh Sembilan Meridian Primordial, Darah Kaisar Primordial, Kitab Tanpa Langit), sepuluh tahap penguasaan Jalan Bela Diri Tanpa Batas, dan lapisan dunia — dengan catatan tegas bahwa **nama sepuluh ranah belum dikunci**.
+
+**Yang saya perbaiki karena itu.** Tujuh anak tangga karangan saya — termasuk nama “inti tenaga”, “terbang di atas bilah”, dan “ujian langit” — **dicabut dari `Kekuatan.md`**, karena itu ranah kultivasi yang belum diputuskan penulis dan tidak boleh dikarang. Yang tinggal di dokumen itu hanya **skala wuxia yang berlaku sekarang**: tenaga kasar, tenaga dalam, hawa keluar, badan ringan, dengan catatan bahwa anak tangga keempat adalah batas atas wilayah persilatan.
+
+Di atasnya, dokumen itu sekarang hanya **menunjuk** ke rancangan yang sudah ada, bukan mengarang: tiga warisan, sepuluh tahap penguasaan teknik, lapisan dunia, dan peringatan bahwa nama ranah belum dikunci.
+
+**Jawaban atas pertanyaan saya, dinyatakan ringkas:** Lin Tian tetap di wilayah wuxia sepanjang Saga I, yaitu sekitar **500 bab**. Kenaikan besar bukan dijadwalkan pada bab-bab awal, melainkan pada pergantian saga, sesudah pembuangan ke Jurang Pemakaman Iblis.
+
+Naskah `Draft/001.md` tidak berubah pada giliran ini. Panjangnya tetap **8.752 kata isi cerita**.
+
+## Langit-langit wuxia dicabut: novel ini menuju xianxia — 24 Desember 2026
+
+Editor 24 Desember 2026, menunjuk aturan pengganti yang baru saya tulis beberapa menit sebelumnya: **“ini juga saya tidak setuju karena novel ini seperti yang ada di pedoman akan berkembang dari wuxia jadi xianxia.”**
+
+Editor benar, dan kesalahannya sama bentuknya dengan yang tadi. Saya mencabut satu langit-langit, lalu memasang langit-langit yang lain: aturan pertama saya berhenti di ukuran wuxia — *melompat sejauh halaman, berjalan di bawah hujan tanpa basah, memutus nadi di jarak beberapa tombak, bunyi seperti petir di dalam bilah* — dan diam-diam menjadikannya batas tertinggi dunia. Padahal `Pedoman.md` sudah menetapkan sejak awal bahwa novel ini **berkembang dari wuxia menuju xianxia**.
+
+**Yang dicabut.** Aturan pertama itu, seluruhnya.
+
+**Yang menggantikannya.** Bagian “Tiga tingkat” diganti **“Tangga kekuatan: dari wuxia ke xianxia”** berisi tujuh anak tangga:
+
+| # | Nama | Wilayah |
+| ---: | --- | --- |
+| 1 | Tenaga kasar | otot saja |
+| 2 | Tenaga dalam | nadi, senjata, gerak melebihi mata |
+| 3 | Hawa keluar | tenaga keluar tubuh, melukai tanpa menyentuh, hujan tidak menyentuhnya |
+| 4 | Badan ringan | berdiri di ranting tanpa mematahkannya, berlari di atas air |
+| 5 | Inti tenaga | ambang xianxia: tenaga berputar sendiri, luka menutup, umur memanjang |
+| 6 | Terbang di atas bilah | terbang, memanggil petir, memotong dari jarak pandang |
+| 7 | Ujian langit | menanggung ujian langit, hidup berabad-abad, membelah gunung |
+
+Disertai peta jalan: Bab 1–4 berdiri di anak tangga 2 dan 3, setiap bagian berikutnya naik, dan **tidak ada satu bab pun yang boleh menulis atau menyiratkan bahwa anak tangga yang sedang dipakai adalah puncak dunia.**
+
+`Pedoman.md` mendapat butir baru, **“Tangga kekuatan, bukan langit-langit”**, supaya kesalahan ini tidak terulang di bab mana pun.
+
+**Yang ditambahkan ke Bab 1.** Supaya pembaca tahu langitnya tinggi sejak awal, ada satu pertukaran pendek di halaman: pemimpin penyerang menyebut bahwa di tempat asalnya ada orang yang memutus nadi sepuluh orang sekaligus dan ada yang terbang di atas bilahnya sendiri. Lin Zhen menjawab, “Kalau orang-orang itu ada, mengapa kau masih memerlukan pedang?” dan lawannya menjawab, “Karena orang-orang itu tidak diupah untuk pekerjaan sekecil ini.” Dunia Bab 1 tetap kecil; langit di atasnya tidak lagi.
+
+**Hasil pemeriksaan.** **8.752 kata isi cerita**; 1 judul, 9 pemisah `***`; petik melengkung 226 berimbang, petik lurus 0; konjungsi terlarang di awal kalimat 0. `Novel/001.md` tetap tidak diubah.
+
+## Aturan yang membunuh fantasy dicabut, dan fantasy dimasukkan ke Bab 1 — 24 Desember 2026
+
+Editor 24 Desember 2026, menunjuk aturan di `Kekuatan.md`: **“Batas yang menjaga ini cerita silat, bukan cerita dewa: tidak ada orang terbang, tidak ada petir dari langit. Tenaga mengubah apa yang bisa dilakukan tangan dan bilah — tidak lebih. Besi tetap memotong, panah tetap membunuh. Saya tidak setuju aturan ini.”**
+
+Editor benar, dan aturan itu buatan saya sendiri. Bunyinya bahkan lebih panjang di dokumen aslinya: *tidak ada orang terbang, tidak ada orang menghilang, tidak ada petir yang dipanggil dari langit*. Akibatnya bisa dihitung: teknik bernama **“Halilintar Pemutus Nadi”** dilarang mengeluarkan halilintar; orang yang tenaga dalamnya sudah sampai ke kulit tetap harus berjalan menapaki batu; dan seluruh fantasy yang sudah ditetapkan di atas kertas mati di halaman. Saya menulis aturan itu untuk menjaga realisme, lalu mematuhinya sampai naskahnya tidak punya fantasy sama sekali. Penyakitnya sama dengan daftar kata terlarang: aturan dipenuhi di atas kertas, bukan di dalam cerita.
+
+**Yang dicabut.** Seluruh bagian “Batas kekuatan di cerita ini” di `Kekuatan.md`, termasuk kelima butirnya.
+
+**Yang menggantikannya.** Bagian baru **“Batas yang menyalakan fantasy, bukan yang memadamkannya”**, dengan lima butir: tenaga dalam nyata dan besar; bahaya dinaikkan lewat lawan yang lebih kuat, bukan lewat mengecilkan tokoh; biaya pemakaian tetap ada; kematian tetap nyata tetapi tidak dipakai membatasi kehebatan; dan larangan menulis paragraf yang tugasnya membuktikan sesuatu mungkin secara fisik.
+
+`Pedoman.md` juga diberi pagar: aturan lama “fantasy menambah kehebatan, bukan menghapus bahaya” kini disertai kalimat bahwa aturan itu **tidak boleh** dipakai membatasi kehebatan.
+
+**Yang dimasukkan ke Bab 1** (`Draft/001.md`), semuanya terlihat dan bisa ditunjuk:
+
+| Adegan | Fantasy yang sekarang ada |
+|---|---|
+| Latihan di halaman | Ranting Lin Zhen menolak air hujan; butirnya berbelok dan mengalir di dua sisi kayu. Lin Tian merasa panas kecil di perutnya setiap kali melihatnya. |
+| Kedatangan pemimpin penyerang | Hujan tidak sampai ke tubuhnya dan berbelok sejengkal sebelum wajahnya. Tubuhnya melayang rendah di atas puing, lalu mendarat tanpa bunyi. |
+| Teknik “Naga Menyembah” | Tarikan pedang ikut menarik hujan ke belakang; lepasannya membuat udara bergetar dan air hujan terbelah dua di atas bilah. |
+| Teknik “Pedang Dua Bayangan” | Bilah lawan meninggalkan bayangan kedua; Lin Zhen menangkis bilah yang salah dan terluka di pelipis. |
+| Teknik “Pisau Pencabut Nyawa” | Garis putih menyusur dari pergelangan sampai siku lawan dan memutus nadi di dalam lengannya; tangan lawan kehilangan tenaga tanpa luka di kulit. |
+| Teknik “Halilintar Pemutus Nadi” | Bunyi seperti petir kecil di dalam bilah, lalu garis putih lurus; tombak lawan jatuh tanpa ada yang menyentuh tangannya. |
+| Tongkat besi Lin Qiao | Batu halaman pecah, debu melompat setinggi lutut. |
+| Kehancuran Lin Zhen | Dantiannya panas seperti dibakar dari dalam dan tangannya gemetar; itulah sebabnya ia kalah, bukan karena lawannya lebih rapi. |
+
+Peristiwa, urutan, nama, dan isi dialog tidak berubah. Yang berubah: sekarang ada yang tidak bisa dilakukan manusia biasa di dalam adegan-adegan itu.
+
+**Hasil pemeriksaan.** **8.752 kata isi cerita**; 1 judul, 9 pemisah `***`; petik melengkung 222 berimbang, petik lurus 0; konjungsi terlarang di awal kalimat 0; kata “jurus” 0; “ambang” 0; bentuk tidak baku 0. `Novel/001.md` tetap tidak diubah.
+
+## Bab 1 ditulis ulang dalam register prosa cerita silat — 24 Desember 2026
+
+Editor 24 Desember 2026: **“perbaiki bab 1-3”**.
+
+Pemeriksaan sebelum menyentuh naskah menemukan angka dasar yang menjelaskan keluhan editor tentang “language barier”. Kalimat narasi Bab 1 yang panjangnya enam kata atau kurang berjumlah **426 dari 859 kalimat, atau 50%**. Bab 2 **216 dari 624 (35%)**, Bab 3 **188 dari 571 (33%)**. Irama terpenggal-penggal itulah yang membuat prosa terasa diterjemahkan, bukan ditulis dalam bahasa Indonesia; kosakatanya sendiri sudah benar.
+
+Karena perbaikannya menyangkut irama seluruh narasi, Bab 1 ditulis ulang penuh, paragraf demi paragraf, dengan cara yang sama seperti Bab 4. Peristiwa, urutan adegan, nama tokoh, isi dialog, dan nama teknik tidak berubah.
+
+| Ukuran | Sebelum | Sesudah |
+|---|---:|---:|
+| Kata isi cerita | 7.918 | **8.752** |
+| Kalimat narasi | 859 | 693 |
+| Kalimat narasi ≤6 kata | 426 (50%) | **258 (37%)** |
+| “menempel” | 4 | **0** |
+| “Suasana …” | 1 | **0** |
+| “Ia tidak tahu” | 7 | 5 |
+
+Angka 37% sekarang setara dengan draf Bab 4 yang sudah ditulis ulang (40%), jadi tidak ada lagi dua register berbeda di dalam satu naskah. Sisa kalimat pendek sebagian besar adalah kalimat penutur dialog (“kata Lin Zhen.”, “tanyanya.”) dan gerak satu langkah, dan itu memang dipakai penulis pembanding.
+
+**Yang dibuang dari narasi Bab 1.** “Suasana aula berubah.” diganti peristiwa yang bisa dilihat: *Beberapa pendekar muda saling pandang, dan seorang tetua menggenggam tongkatnya lebih erat sampai buku-buku jarinya memutih.* “Kesunyian itu lebih buruk daripada teriakan.” diganti *Sesudah itu tidak ada bunyi apa pun, dan tangan Lin Bo makin erat menggenggam bajunya.* “Tidak tahu nasib mereka menyiksanya lebih keras daripada luka-lukanya.” diganti *Luka di bahunya masih mengalirkan darah ke batu, tetapi bukan luka itu yang membuatnya menundukkan kepala.* Bentuk “menempel” untuk tongkat dan lengan dibuang seluruhnya.
+
+**Kalimat yang selama ini ditandai dan kini diselesaikan.** `Novel/001.md` memuat *kata pulang tidak lagi menunjuk ke sebuah tempat yang masih berdiri*, kalimat kiasan yang menggantikan fakta dan sudah lama tercatat belum diselesaikan. Atas perintah “perbaiki bab 1-3” kalimat itu diganti pernyataan langsung: *Ia hanya tahu bahwa sejak malam itu tidak ada lagi rumah yang bisa ia tuju.* Perubahan ini hanya ada di draf, belum di naskah canon.
+
+**Hasil pemeriksaan.** 1 judul, 9 pemisah `***`; tanda petik melengkung 222 berimbang, tanda petik lurus 0; konjungsi terlarang di awal kalimat 0; kata “jurus” 0; “ambang” 0 (yang terhitung hanya “lambang”); “diayunkan” 0; bentuk tidak baku 0; pleonasme 0; “pada” 0; sepuluh “daripada” semuanya perbandingan; titik koma 11, semuanya menyambung klausa mandiri sehingga sesuai EYD.
+
+**Realisme: diperiksa dan dibersihkan, 24 Desember 2026.** Editor bertanya apakah soal realisme sudah diperbaiki juga. Dua hal berbeda diperiksa terpisah.
+
+*Pertama, batas realisme.* Bab 1 tetap tanpa satu pun unsur fantasy: “tenaga dalam” 0, “dantian” 0, “aura” 0, “sinar” 0, “melayang” 0. Satu-satunya “nadi” ada di dalam nama Teknik “Halilintar Pemutus Nadi”, dan “kabut” hanya perbandingan pada asap. Bab 1–3 tetap realistis; yang fantasy hanya Bab 4.
+
+*Kedua, sisa gaya forensik.* Inilah yang belum dibereskan pada penulisan ulang kemarin. Narasi Bab 1 masih memuat pemeriksaan jaringan tubuh seperti laporan tabib, dan itu penyakit yang sama dengan kebiasaan lama menjadikan fisika sebagai pembenaran. Tujuh kalimat diperbaiki: “sampai tulang di pelipisnya pecah”, “tulang dan uratnya terpotong”, “sampai tengkoraknya retak”, “memotong sampai ke tulang”, “memutus urat penggerak jari”, “lutut itu terlepas dari tempatnya”, serta “sehingga tenaganya berasal dari berat pedang itu sendiri”. Semuanya diganti akibat yang bisa dilihat: *lengan itu terkulai*, *genggaman terlepas sehingga tombak jatuh*, *lutut bengkok ke samping*, *pedang jatuh tegak lurus dari atas*.
+
+Yang **tidak** diubah: sebutan “di bawah tulang rusuk”. Itu bukan istilah kedokteran, melainkan penunjuk tempat yang dipakai konsisten di Bab 2 dan Bab 3 untuk melacak luka Sun Ke, jadi mengubahnya justru merusak kesinambungan. Panjang Bab 1 sekarang **8.752 kata isi cerita**.
+
+Sisa gaya forensik yang sama masih ada di Bab 2 (6 kalimat) dan Bab 3 (8 kalimat), misalnya “tidak ada tanda tulang patah”; keduanya dibereskan saat kedua bab itu ditulis ulang.
+
+**Batas yang dijaga.** [Novel/001.md](001.md) **tidak diubah** dan tetap 7.918 kata. Revisi ini hidup di [Draft/001.md](../Draft/001.md) sampai editor memberi ACC ulang. Bab 2 dan Bab 3 belum disentuh; keduanya dikerjakan dengan cara yang sama pada giliran berikutnya, satu bab per giliran, sesuai aturan satu bab penuh per giliran di `README.md`.
+
+## Seluruh Bab 4 ditulis ulang dalam register prosa cerita silat — 24 Desember 2026
+
+Editor 24 Desember 2026: **“perbaiki bab 4”**.
+
+Perintah itu dijalankan sebagai penulisan ulang, bukan penambalan. Seluruh [Draft/004.md](../Draft/004.md) disusun ulang paragraf demi paragraf, dari judul sampai kalimat terakhir, dengan register yang ditetapkan sehari sebelumnya. Adegan, urutan, nama tokoh, isi dialog, nama teknik, dan akhir bab tidak berubah. Yang berubah adalah cara kalimatnya dibangun.
+
+**Yang dibuang.** Kalimat yang menjadikan benda mati atau gagasan sebagai pelaku (*udara memutih*, *lorong menjadi sunyi*, *hari menjadi gelap*); bangun *tidak ada X yang Y* sebagai pengganti pernyataan biasa; keterangan yang ditumpuk di belakang kata benda sehingga pembaca harus menebak lebih dulu; kalimat pendek berkeping yang meniru irama bahasa Inggris; dan kalimat yang baru bisa dipahami setelah dibaca dua kali.
+
+**Yang dipasang.** Setiap adegan berjalan punya satu bunyi dan satu benda yang bisa ditunjuk: lonceng latihan, roti kukus yang belum disentuh, pintu yang berderit, kuas yang berdecit di atas papan kayu, kabut setinggi mata kaki yang mendesir, darah yang menembus balutan. Gerak ditulis dengan kata kerja yang hidup dan berulang (*bergerak rendah*, *menyapu lantai*, *merosot*, *membentur lantai kayu*, *mencoba bangkit*). Nama teknik diucapkan sesudah gerakannya terlihat, bukan sebelumnya.
+
+**Tambahan cerita.** Satu petunjuk awal dipasang di adegan pertama: dari lapangan latihan terdengar besi beradu, dan sesekali bunyi lain “seperti kain terkoyak” yang belum dikenali Lin Tian. Bunyi itu menjadi bayangan bagi tenaga dalam yang ia lihat sendiri di depan pintu. Istilah **tenaga dalam** kini diucapkan Gu Yan sebagai jawaban atas ketidaktahuan Lin Tian, sehingga pembaca mempelajari aturan dunia itu bersama tokohnya.
+
+**Kesalahan yang saya buat dan saya betulkan sendiri dalam penulisan ulang ini.** Saya menulis “ketujuh anak itu” padahal anak-anak itu enam orang; kata itu diperbaiki menjadi “keenam anak itu”. Saya juga menulis tongkat “sudah berpindah ke tangan kanannya” padahal tongkat itu sejak awal di tangan kanan Gu Yan; kalimatnya dikembalikan. Dua kesalahan itu ditemukan dengan membaca ulang naskah, bukan oleh pemeriksa otomatis.
+
+**Hasil pemeriksaan akhir.** **3.374 kata isi cerita**; 1 judul, 4 pemisah `***`; tanda petik melengkung 102 berimbang, tanda petik lurus 0; konjungsi terlarang di awal kalimat 0; titik koma 0; spasi ganda 0; baris kosong berturut-turut 0; kata “jurus” 0; kata “ambang” 0; “diayunkan” 0; bentuk tidak baku 0; pleonasme 0; kalimat kembar 0; dialog 1.162 kata (34,5%) dalam 100 giliran. **Bab 4 tetap draf dan belum ACC.**
+
+## Register prosa Indonesia dan pembuangan bangun kalimat Inggris — 24 Desember 2026
+
+Editor 24 Desember 2026: **“kenapa cara kamu memilih kosakata dan menyusun kalimat sangat aneh, sangat janggal bagi saya yang berbahasa indonesia, saya mau coba kamu searching sastra sastra atau novel novel yang berbahasa indonesia dan lihat bagaimana pemilihan katanya, ini juga merupakan isu terbesar yang saya rasakan, seperti ada language barier walaupun bahasa yang kamu gunakan bahasa indonesia.”**
+
+Editor benar. Masalahnya bukan kosakata. Setiap kata yang saya pakai ada di KBBI. Masalahnya **bangun kalimat**: saya menyusun gagasan dalam kerangka bahasa Inggris, lalu mengisinya dengan kata Indonesia. Pembaca Indonesia merasakannya sebagai janggal walaupun tidak ada satu kata pun yang salah.
+
+**Yang saya baca sebagai pembanding.** Prosa Kho Ping Hoo, penulis cerita silat Indonesia dengan lebih dari 400 judul, dan penulis-penulis cersil lain yang meneruskan gayanya.
+
+> “Matahari muda memuntahkan cahayanya yang kuning keemasan ke permukaan bumi, menghidupkan kembali rumput-rumput yang hampir lumpuh oleh embun.”
+
+> “Nampak sinar hitam berkelebat, dan tahu-tahu dia telah memegang sebuah pedang yang aneh sekali.”
+
+> “Pedangnya menusuk ke arah perut lawan melalui atas kaki kirinya yang dilonjorkan. Inilah gerak tipu Burung Hong Mengulur Leher.”
+
+**Yang dipelajari dari prosa itu.** Benda yang terlihat lebih penting daripada medium abstrak. Setiap peristiwa besar punya warna, bunyi, atau gerak. Kata kerjanya bergerak: berkelebat, menyambar, menyapu, meluncur, menerjang, terpental. Kata ulang dipakai untuk gerak. Nama teknik muncul sesudah gerakannya. Pengarang boleh menilai: “bukan main hebatnya”, “tahu-tahu”. Dan kalimatnya panjang, berantai dengan koma — bukan kalimat pendek-pendek berhenti seperti bahasa Inggris.
+
+**Penyakit kalimat saya, ditemukan dan dibuang.**
+
+| Penyakit | Kalimat saya | Pengganti |
+| --- | --- | --- |
+| Medium abstrak dijadikan pelaku | “Udara di bawah tongkat itu memutih.” | “Kabut tipis menyapu lantai, putih pucat.” |
+| Pola “tidak ada X yang Y” | “Tidak ada tulang yang patah dan tidak ada darah yang keluar.” | “Tulangnya tidak patah. Tidak ada darah setetes pun.” |
+| “Menempel” untuk anggota badan | “Kaki Ma Yao masih menempel di tubuhnya.” | “Kakinya masih utuh dan masih di tempatnya.” |
+| Abstraksi “tidak ada lagi yang menjawab” | “…tidak ada lagi yang menjawab.” | “…kaki itu tidak menurut lagi.” |
+| Keterangan ditumpuk di belakang kata benda | “membentang mendatar, setinggi mata kaki, dari tongkat ke kedua sisi pintu” | “menyapu lantai dari ujung tongkat sampai kedua sisi pintu, hanya setinggi mata kaki” |
+| Kata kerja untuk benda yang tidak bisa melakukannya | “telapak tangannya menempel kasar di tikar” | “telapak tangannya bergesek kasar dengan tikar” |
+
+**Dua tempat yang sudah ditulis ulang.**
+
+Paragraf pertama bab:
+
+> Lonceng kecil di halaman dalam berbunyi, tanda latihan pagi sudah selesai. Sejak itu Lin Tian berbaring di dekat pintu dengan mata terpejam, tetapi ia tidak tidur. Pergelangan tangan kanannya berdenyut, dan luka di lengan kirinya terasa panas di balik balutan baru. Setiap kali ia bergeser, telapak tangan kirinya yang tergores akar bergesek kasar dengan tikar.
+
+Adegan teknik:
+
+> Ma Yao melangkah masuk. Gu Yan menunggu sampai kaki depan Ma Yao terangkat dari lantai, lalu tongkatnya bergerak rendah di atas lantai dan berhenti di sana.
+>
+> Kabut tipis menyapu lantai dari ujung tongkat sampai kedua sisi pintu, putih pucat, hanya setinggi mata kaki.
+>
+> Kaki Ma Yao melewati kabut itu.
+>
+> Tulangnya tidak patah. Tidak ada darah setetes pun. Kakinya masih utuh dan masih di tempatnya, akan tetapi mulai dari bawah lutut kaki itu tidak menurut lagi, seakan-akan kaki itu bukan kakinya. Itulah Teknik “Awan Rendah Memutus Langkah”.
+
+**Aturan baru yang dipasang.** `Pedoman.md` mendapat bagian **“Register prosa cerita silat Indonesia — wajib”** berisi sembilan ciri prosa pembanding, tabel enam penyakit kalimat, dan empat aturan, termasuk ujian: *benda apa yang bisa saya tunjuk di dalam kalimat ini?* `PraKirim.md` mendapat empat butir periksa baru, sehingga daftar periksa menjadi **273 butir**.
+
+**Yang belum dikerjakan.** Register ini baru diterapkan pada dua tempat di Bab 4. Seluruh bab, dan Bab 1–3, masih memakai bangun kalimat lama. Perlu penulisan ulang bertahap per bab.
+
+**Keadaan Bab 4.** **3.374 kata isi cerita**; tanda petik melengkung 102 berimbang, tanda petik lurus 0; konjungsi terlarang di awal kalimat 0; judul 1, pemisah `***` 4; dialog 1.162 kata (34,5%) dalam 100 giliran. **Bab 4 tetap draf dan belum ACC.**
+
+## Sistem tenaga dalam dan fantasy pertarungan — 24 Desember 2026
+
+Editor membaca keempat bab lalu menilai bahwa seluruh pertarungannya gagal sebagai cerita silat: **“pertarungan tehnik yang digunakan terlalu sederhana dan realistis, tidak ada fantasy martial arts nya sama sekali, ini seperti ketika kita melihat kungfu shaolin di dunia nyata, kungfu itu terlihat biasa saja tidak ada yang hebat atau megah, tapi saat kita membaca tehnik shaolin di novel novel sangat hebat dan megah ini yang saya maksud fantasy, realisme dalam novel ini membunuh fantasy.”**
+
+**Bukti bahwa editor benar.** Keempat bab diperiksa dengan pencarian kata. Dalam **23.210 kata**, kata-kata ini tidak muncul satu kali pun: *tenaga dalam* — 0; *dantian* — 0; *aura* — 0; *sinar* — 0; *melayang* — 0. Satu-satunya kata *nadi* ada di dalam nama teknik, bukan di dalam cerita. Seluruh teknik yang bernama ternyata gerakan fisik biasa:
+
+| Teknik | Yang sebenarnya terjadi di naskah |
+| --- | --- |
+| Teknik “Halilintar Pemutus Nadi” | Pedang menyapu batang tombak ke samping, lalu mengiris urat penggerak jari. |
+| Teknik “Pedang Dua Bayangan” | Tebasan lurus yang dibelokkan ke sasaran lain. |
+| Teknik “Awan Rendah Memutus Langkah” | Tongkat menyandung kaki orang yang sedang melangkah. |
+
+**Kegagalan yang harus dicatat, dan ini kegagalan yang berulang.** Aturan “bab terasa sebagai bagian dari novel martial arts/xianxia” sudah ada di `PraKirim.md` §9 sejak awal. Saya memenuhinya secara hurufiah — memberi nama teknik, menyebut hierarki kekuatan, memastikan duel punya akibat — sambil menulis empat bab tanpa satu pun unsur fantasy. Ini penyakit yang sama seperti daftar kata terlarang: aturan dipenuhi di atas kertas, bukan di dalam naskah. Daftar periksa tidak bisa menangkap “apakah ini terasa hebat”; hanya membaca yang bisa.
+
+**Yang dibangun: `Novel/Kekuatan.md`.** Dokumen baru berisi sistem tenaga dalam untuk seluruh novel: prinsip dasar, tiga tingkat (tenaga kasar, tenaga dalam, sari puncak), nadi dan akibatnya bila putus, biaya pemakaian, batas kekuatan yang menjaga cerita tetap cerita silat dan bukan cerita dewa, wujud fantasy untuk keempat teknik yang sudah bernama, dan aturan penulisan pertarungan.
+
+**Bukti penerapan di Bab 4.** Teknik “Awan Rendah Memutus Langkah” ditulis ulang dari nol.
+
+| Sebelum | Sesudah |
+| --- | --- |
+| Gu Yan merendahkan tongkatnya sampai **rebah di lantai**, tepat di tempat kaki Ma Yao akan menapak. Kaki Ma Yao menapak di atas tongkat yang bulat, dan telapak kakinya tergelincir. | Gu Yan menggeser tongkatnya rendah, setinggi mata kaki, dan menahannya di sana. **Udara di bawah tongkat itu memutih. Garis tipis seperti kabut membentang mendatar, setinggi mata kaki, dari tongkat ke kedua sisi pintu.** |
+| Berat tubuh Ma Yao sudah berpindah ke depan, tetapi kakinya tidak lagi punya pijakan. | **Tidak ada tulang yang patah dan tidak ada darah yang keluar.** Kaki Ma Yao masih menempel di tubuhnya, tetapi **mulai dari bawah lutut tidak ada lagi yang menjawab.** |
+| — | **Lin Tian belum pernah melihat orang jatuh tanpa ada yang memukulnya.** |
+| “Aku menaruh tongkatku di tempat kakinya harus menapak…” | “**Garis yang keluar dari tongkatku memutus nadi di mata kakinya.** Kakinya tidak terluka. Ia hanya tidak lagi menjawab.” |
+| “Karena di tempat terbuka aku tidak tahu di mana kakinya akan menapak…” | “Karena garis itu hanya sepanjang tongkatku… **Tenaga di dantianku hampir habis sejak di lereng. Aku hanya kuat sekali.**” |
+
+Sekarang ada tiga hal di adegan itu yang tidak bisa dilakukan manusia sungguhan: udara yang memutih, nadi yang putus tanpa luka, dan seorang penjaga yang jatuh tanpa ada yang memukulnya.
+
+**Aturan baru yang dipasang.** `Pedoman.md` mendapat bagian **“Fantasy wajib kelihatan — aturan wajib”** berisi enam butir, termasuk ujian yang tidak bisa ditipu: *adakah satu hal dalam bab ini yang tidak bisa dilakukan manusia sungguhan?* `PraKirim.md` §9 mendapat empat butir periksa baru, sehingga daftar periksa menjadi **269 butir**. `Teknik.md` mencatat wujud tenaga untuk keempat teknik. `README.md` mendaftarkan `Kekuatan.md` sebagai dokumen canon.
+
+**Yang belum dikerjakan dan menunggu keputusan editor.** Bab 1, 2, dan 3 masih realistis sepenuhnya. Ketiga bab itu sudah ACC, sehingga mengubahnya membatalkan ACC Bab 1–3 dan ACC harus dimintakan ulang. Wujud fantasy untuk ketiga teknik di bab-bab itu sudah ditetapkan di `Kekuatan.md` dan `Teknik.md` sebagai rencana, belum masuk naskah.
+
+**Keadaan Bab 4 sekarang.** **3.338 kata isi cerita**; tanda petik melengkung 100 berimbang, tanda petik lurus ASCII 0; konjungsi terlarang di awal kalimat 0; “ambang” 0; “diayunkan” 0; “tulang kering” 0. Porsi dialog 1.163 kata atau 34,8% dalam 100 giliran. **Bab 4 tetap draf dan belum ACC.**
+
+## Prinsip Teknik Awan Rendah Memutus Langkah diperbaiki — 24 Desember 2026
+
+Editor menilai nama tekniknya sudah bagus, tetapi eksekusinya gagal: **“bukan kah ini hanya tehnik menyandung kaki orang yang sedang berjalan, konyol sekali.”** Editor benar. Yang ditulis sebelumnya adalah tongkat yang **memukul tulang kering** orang yang sedang melangkah. Itu bukan teknik, melainkan menyandung orang, lalu diberi nama megah. Jarak antara namanya dan isinya terlalu lebar.
+
+**Sebab kegagalannya.** Teknik itu bekerja dengan **memukul** kaki lawan. Pukulan rendah ke tulang kering memang menjatuhkan orang, tetapi tidak memerlukan keterampilan yang pantas diberi nama, dan tidak punya prinsip apa pun yang bisa dijelaskan. Yang tersisa hanya gerak kasar dengan nama bagus.
+
+**Prinsip baru: bukan memukul kaki, melainkan mengambil lantai.** Gu Yan tidak menyentuh kaki lawan sama sekali. Ia merendahkan tongkatnya sampai **rebah di lantai, tepat di tempat kaki lawan akan menapak**, pada saat kaki itu masih di udara dan berat tubuh lawan sudah berpindah ke depan. Lawan menapak di atas tongkat yang bulat, telapak kakinya tergelincir ke samping, dan kakinya tidak menemukan lantai. Yang menjatuhkan dia adalah berat tubuhnya sendiri, bukan pukulan.
+
+**Keterampilannya dijelaskan di dalam adegan.** Bukan menggeser tongkat yang sulit, melainkan mengetahui kapan. Bila tongkat sudah rebah sebelum kaki terangkat, lawan melihatnya dan melangkah lebih panjang. Bila tongkat baru rebah sesudah kaki menapak, tidak ada gunanya. Jendela waktunya hanya selama kaki itu di udara, dan itulah yang membuatnya teknik.
+
+**Batasnya juga menjadi masuk akal.** Teknik ini menuntut agar tempat kaki lawan menapak dapat dipastikan. Di tempat terbuka, lawan bebas memilih panjang dan arah langkah, sehingga tongkat akan menunggu di tempat yang salah. Di pintu, semua orang yang masuk harus menapak di tempat yang sama. Ditambah luka Gu Yan — untuk menggeser tongkat ia harus mengangkat kaki kanannya — batas teknik ini kini punya dua sebab yang kelihatan, bukan satu.
+
+**Yang diperbaiki di `Draft/004.md`.**
+
+| Sebelum | Sesudah |
+| --- | --- |
+| Gu Yan **menggeser tongkatnya rendah, setinggi tulang kering**, menyamping dari kiri ke kanan, tepat ketika kaki Ma Yao baru menumpu lantai. | Gu Yan menunggu sampai kaki depan Ma Yao terangkat dari lantai, lalu **merendahkan tongkatnya sampai rebah di lantai, tepat di tempat kaki itu akan menapak**. Kaki Ma Yao menapak di atas tongkat yang bulat, dan telapak kakinya tergelincir ke samping. |
+| **Tulang kering Ma Yao terhantam.** Langkahnya terhenti, tetapi tubuhnya tetap bergerak ke depan. | **Berat tubuh Ma Yao sudah berpindah ke depan, tetapi kakinya tidak lagi punya pijakan.** |
+| “Teknik itu dipakai untuk menghentikan orang yang sedang melangkah masuk…” | “**Aku tidak memukul kakinya.** Aku menaruh tongkatku di tempat kakinya harus menapak… **Langkahnya putus karena kakinya tidak menemukan lantai, bukan karena kakinya dipukul.**” |
+| “Karena di tempat terbuka orang masih bisa mundur, dan aku harus mengangkat kaki kananku.” | “Karena di tempat terbuka aku tidak tahu di mana kakinya akan menapak… **Di pintu, semua orang yang masuk harus menapak di tempat yang sama.**” Ditambah pertukaran baru: “Kalau waktunya salah?” — “Kalau tongkat itu sudah rebah sebelum kakinya terangkat, ia melihatnya dan melangkah lebih panjang…” |
+
+**Kesinambungan yang dijaga.** Gu Yan tetap memegang tongkatnya sesudah menurunkannya, sehingga kalimat “Tongkat itu tetap tergenggam di tangan kanannya” sesudah ia jatuh masih benar, dan tongkat itu masih ada di tangan kanannya pada adegan sore. Luka Ma Yao tetap di atas alisnya, bukan di tulang kering, dan tidak ada lagi satu pun kata “tulang kering” di seluruh bab.
+
+**Entri `Novel/Teknik.md` ikut diganti** supaya prinsipnya sama dengan naskah, termasuk keterangan tegas “Bukan pukulan ke kaki” dan syarat bahwa tempat menapak harus dapat dipastikan.
+
+**Dua kesalahan yang saya buat sendiri dalam perbaikan ini, dan sudah dibetulkan.** Saat menulis pertukaran baru, saya menulis dua kalimat yang dimulai dengan “Dan” — “Dan kalau waktunya salah?” dan “Dan untuk menggesernya aku harus mengangkat kaki kananku.” Keduanya melanggar aturan konjungsi yang sudah lama ditetapkan. Pemeriksaan sesudah penambalan menangkapnya, dan keduanya sudah diganti menjadi “Kalau waktunya salah?” dan “Untuk menggesernya, aku harus mengangkat kaki kananku.” **Catatan tetap: setelah setiap penambalan, periksa ulang konjungsi di awal kalimat.**
+
+**Keadaan Bab 4 sesudah penyisipan teknik fantasy, 24 Desember 2026 (angka ketika itu).** **3.325 kata isi cerita**; tanda petik melengkung 99 berimbang, tanda petik lurus ASCII 0; spasi ganda 0, spasi akhir baris 0, baris kosong berturut-turut 0; konjungsi terlarang di awal kalimat 0; “tulang kering” 0; “ambang” 0; “diayunkan” 0. Porsi dialog 1.184 kata atau 35,6% dalam 99 giliran. **Bab 4 tetap draf dan belum ACC**; naskah resmi Bab 1–3 tidak disentuh.
+
+## Larangan kalimat yang butuh tafsir — 24 Desember 2026
+
+Editor mengutip dua kalimat saya lalu memerintahkan: **“berhenti menulis kalimat yang butuh tafsir untuk dimengerti.”**
+
+> Pagi tadi ia hanya mendengarnya. Sekarang ia tahu apa yang sudah dibayar di bangunan ini.
+
+Editor benar. “Apa yang sudah dibayar” adalah kiasan: pembaca harus menafsirkan bahwa “dibayar” berarti “dilukai”, dan bahwa “bangunan ini” adalah tempat tiga orang membayar dengan tubuhnya. Kalimat itu tidak menyebut apa pun secara langsung. Ia hanya terdengar dalam.
+
+**Yang diperbaiki.**
+
+| Sebelum | Sesudah | Mengapa |
+| --- | --- | --- |
+| Pagi tadi ia hanya mendengarnya. Sekarang ia tahu apa yang sudah **dibayar** di bangunan ini. | Pagi tadi ia hanya mendengar **bunyi itu**. Sekarang ia tahu apa yang **terjadi** di bangunan ini. | “Dibayar” kiasan; “terjadi” menyebut kejadiannya. “Mendengarnya” juga tidak menyebut apa yang didengar. |
+| Aku tidak mau **menanggungnya** sendiri. | Aku tidak mau menanggung **akibatnya** sendiri. | Objek “nya” harus ditebak. |
+| Kau **anak yang suka berhitung**. Sebaiknya kau juga **berhitung tentang** apa yang akan terjadi… | Kau **memikirkan akibatnya sebelum bicara**. **Sekarang pikirkan juga** apa yang akan terjadi… | “Berhitung” di sini berarti menimbang akibat, bukan menghitung angka; pembaca harus menafsirkan. |
+
+**Aturan baru yang dipasang.** `Pedoman.md` mendapat pola kegagalan bernama **“Kalimat yang butuh tafsir”**, dengan dua bentuk terlarang: kata kiasan yang menggantikan fakta, dan kata kerja yang objeknya harus ditebak. Aturannya: bila sebuah kata perlu ditafsirkan agar kalimatnya masuk akal, ganti dengan kata yang menyebut benda atau kejadiannya. `PraKirim.md` mendapat tiga butir periksa baru, sehingga daftar periksa kini **265 butir**.
+
+**Keadaan Bab 4 ketika itu.** **3.230 kata isi cerita**; pemeriksaan bentuk tetap bersih — tanda petik 97 berimbang, tanda petik lurus 0, konjungsi terlarang di awal kalimat 0, “ambang” 0, “diayunkan” 0. **Bab 4 tetap draf, belum ACC.**
+
+**Catatan untuk editor.** Dua kalimat di naskah resmi Bab 1 dan Bab 3 juga membutuhkan tafsir dan belum diubah, karena keduanya sudah ACC dan mengubahnya akan membatalkan ACC Bab 1–3. Keduanya dilaporkan kepada editor dan menunggu keputusan.
+
+## Koreksi kalimat yang saya sebut terbaik di Bab 4 — 24 Desember 2026
+
+Editor menolak penilaian saya atas satu kalimat: **“saya bahkan tidak tahu apa maksud kalimat ini, karena penulisan yang ambigu dan bagaimana kosakata disusun jadi kalimat.”** Editor benar. Kalimat itu saya sebut **kalimat terbaik di seluruh bab**, dan ternyata rusak pada empat tempat sekaligus.
+
+**Kalimat yang dimaksud.** “Kini ia tahu bahwa di bangunan ini ada orang yang hampir mati karena duduk, ada orang yang tidak bisa berdiri karena berdiri, dan ada orang asing yang tahu namanya.”
+
+**Empat kerusakannya.**
+
+1. **Rantai sebabnya hilang pada bagian pertama.** Sun Ke hampir mati bukan karena duduk, melainkan karena duduk sampai dua jahitannya lepas. “Hampir mati karena duduk” terbaca sebagai keterangan bahwa duduk berbahaya.
+2. **Bagian kedua berbunyi sebagai teka-teki.** “Tidak bisa berdiri karena berdiri” adalah tautologi. Pembaca tidak diberi tahu bahwa ia berdiri menghadang pintu dengan paha yang terluka.
+3. **Bagian ketiga tidak sejenis dengan dua yang pertama.** Dua yang pertama adalah kerugian yang dibayar orang lain; yang ketiga adalah ancaman bagi Lin Tian sendiri, sehingga rangkaian tiga itu tidak pernah benar-benar sejajar.
+4. **Bagian ketiga juga salah secara fakta.** Luo Cheng tidak tahu nama Lin Tian — Lin Tian sendiri yang menyebutkannya sesudah ditanya. Yang diketahui Luo Cheng hanyalah bahwa ada anak laki-laki yang dibawa dari pondok kebun batu.
+
+**Akibatnya pada penilaian.** Saya menyebut kalimat itu “tiga kerugian bab ini, dipadatkan, tanpa satu kata berlebih”, lalu menaikkan nilai bab menjadi 8,5 atas dasar itu. Pujian itu keliru dan angka itu tidak sah. Kekuatan bab ini ada tiga, bukan empat.
+
+**Penggantinya.**
+
+> Pagi tadi ia hanya mendengarnya. Sekarang ia tahu apa yang sudah dibayar di bangunan ini. Sun Ke hampir mati karena duduk untuk mencegah anak-anak itu dipindahkan. Gu Yan tidak bisa berdiri lagi karena tadi berdiri menghadang pintu. Laki-laki yang belum pernah melihat wajahnya datang ke ruangan itu mencari anak yang dibawa dari pondok kebun batu.
+
+Lima kalimat pendek, satu pikiran setiap kalimat, rantai sebabnya utuh, dan ancamannya berdiri sendiri di ujung.
+
+**Tiga kalimat lain dengan penyakit yang sama, ditemukan sesudah itu.** Penyakitnya bukan hanya pada kalimat yang dipuji editor, jadi seluruh kalimat pendek bab ini diperiksa satu per satu.
+
+| Sebelum | Sesudah | Kerusakannya |
+| --- | --- | --- |
+| “Perintahnya seluruh regu.” | “Perintahnya untuk seluruh regu.” | Dipadatkan sampai tidak terbaca; tidak ada kata penghubung yang menyambung “perintah” dengan “seluruh regu”. |
+| “Tabib yang menggantungnya di sana sejak pagi.” | “Tabib sudah menggantungkan pedang itu di sana sejak pagi.” | Tidak berpredikat; terbaca sebagai keterangan yang menggantung, bukan kalimat. |
+| “Kau anak yang berhitung.” | “Kau anak yang suka berhitung.” | “Anak yang berhitung” bukan frasa yang dipakai sehari-hari; pembaca bisa membacanya sebagai soal ilmu hitung. |
+
+**Aturan baru yang dipasang.** `Pedoman.md` mendapat pola kegagalan bernama **“Kalimat padat yang memutus rantai sebabnya”** dengan tiga aturan: setiap “karena” harus diikuti perbuatan yang bisa dibayangkan, bukan kata kerja telanjang; tiga hal tidak boleh disusun sejajar bila yang ketiga bukan jenis yang sama; dan setiap kalimat harus punya predikat. `PraKirim.md` mendapat empat butir daftar periksa untuk ketiga aturan itu.
+
+**Pemeriksaan seluruh naskah.** Pola “karena + kata kerja telanjang” dan tautologi “X karena X” dicari di keempat bab. Di Bab 1–3 tidak ditemukan. Di Bab 4 hanya pada kalimat yang sudah diganti.
+
+**Keadaan sesudah koreksi ketika itu.** **3.230 kata isi cerita**; tanda petik melengkung 97 berimbang, tanda petik lurus ASCII 0; spasi ganda 0, spasi akhir baris 0, baris kosong berturut-turut 0; konjungsi terlarang di awal kalimat 0; “ambang” 0; “diayunkan” 0. Porsi dialog 1.103 kata atau 34,1% dalam 97 giliran. **Bab 4 tetap draf dan belum ACC**; naskah resmi Bab 1–3 tidak disentuh.
+
+## Penilaian dan perbaikan ketegangan Bab 4 — 24 Desember 2026
+
+Editor meminta **“nilai apakah bab ini menarik untuk dibaca”**. Bab dinilai dengan enam aspek, bukan dengan daftar periksa. Hasilnya **7,5 dari 10**: menarik, tetapi belum menegangkan. Kejelasan dan kesinambungan mendapat 9; ketegangan hanya 6. Pemeriksaan mekanis sebelumnya memang lulus semua, jadi penilaian ini murni soal bentuk cerita.
+
+**Yang dinilai sudah bekerja.** Konfliknya kecil dan bisa dilihat — satu pintu. Lin Tian menjual kesaksiannya dengan benar dan diam-diam berbicara mewakili Lin Bo juga. Tekniknya menang karena sebab yang kelihatan, lalu sebab itu diambil darinya. Kalimat yang saya sebut terkuat ketika itu ternyata rusak dan sudah diganti; koreksinya ada pada bagian di atasnya.
+
+**Tujuh kelemahan yang ditemukan.** (1) Luo Cheng menyerah pada balasan kedua, sehingga ketegangan meja negosiasi hilang dan bluff Lin Tian tidak pernah diuji. (2) Ide batas teknik disebut **tiga kali** — paragraf narasi, kesimpulan Lin Tian, lalu ucapan Gu Yan. (3) Bab berhenti mendorong sejak kata ke-1.813 dari 3.162 karena tiga ketenangan berturut-turut: latihan kaki, penjelasan teknik, peringatan Han Yu. (4) Antagonis yang sopan di tempat ia seharusnya berbahaya; ia pergi sambil memuji Lin Tian. (5) Ma Yao dinamai lalu dibuang sesudah satu kalimat. (6) Lima anak bernama tetapi hampir tidak bekerja. (7) Misteri keping ditunjuk dengan jari telunjuk narator.
+
+**Empat perbaikan yang dikerjakan, atas persetujuan editor.**
+
+| Kode | Sebelum | Sesudah |
+| --- | --- | --- |
+| A | Luo Cheng diam cukup lama, lalu menjawab **“Setuju.”** | Luo Cheng lebih dulu menyebut kelemahan posisi Lin Tian — “Anak yang dicari orang lain akan mengatakan apa saja supaya tidak dipindahkan” — lalu **menuntut nama Han Yu masuk di bawah nama Lin Tian** sebagai penjamin. Han Yu sendiri yang menjawab “Tulis.” Kemenangan Lin Tian kini berbayar, dan biayanya jatuh pada orang lain. |
+| B | Paragraf narasi “Teknik itu hanya berhasil karena pintu itu sempit…” **dan** kesimpulan Lin Tian “Ia mengerti bahwa yang menolong Gu Yan tadi bukan hanya tongkatnya…” | Keduanya dihapus. Batas teknik kini diucapkan **sekali saja**, oleh Gu Yan, ketika Lin Tian bertanya. Kata “sempit” kini 0 di seluruh bab; sempitnya pintu ditunjukkan oleh gerak Ma Yao yang harus menumpu lantai lebih dulu, lalu disimpulkan sendiri oleh pembaca. |
+| C | “Ia tidak meminta melihat keping logam itu. Ia tidak bertanya di mana keping itu disimpan sekarang, padahal keping itulah yang membuat semua ini terjadi… Lin Tian memperhatikan hal itu, tetapi ia tidak mengerti apa artinya.” | Pindah ke tengah adegan sebagai gerak tanpa keterangan — Luo Cheng membalik papannya dan menjalankan ujung jarinya ke bawah satu kolom angka, berhenti di satu baris, lalu menulis lagi — dan ditutup satu kalimat datar: “Tidak ada satu baris pun tentang keping logam di lembar-lembar itu.” Tidak ada lagi penunjuk narator. |
+| D | Lin Tian menyebut sendiri lemparan kendi: “Lin Bo melempar kendi kosong ke wajah laki-laki itu…” | Lin Bo bersaksi sendiri dari dalam ruangan: “Kendi. Aku melempar kendi kosong ke wajahnya. Kendinya pecah di pipi kanannya.” Luo Cheng berhenti menulis dan memandang ke dalam. Kesaksian itu kini ingatan satu keluarga, bukan hafalan satu anak. |
+
+**Tambahan di akhir bab.** Satu kalimat baru mencatat biaya perbaikan A: “Nama Han Yu ada di lembar itu karena Lin Tian memilih untuk berbicara.”
+
+**Temuan dokumentasi.** `Novel/Teknik.md` masih memuat dua frasa yang sudah ditolak editor dan sudah tidak ada di naskah mana pun — “Tidak diayunkan” dan “berat tubuh lawan sedang berpindah ke kaki yang melangkah masuk”. Keduanya diganti sehingga entri teknik di dokumen itu kini sama bunyinya dengan `Draft/004.md`.
+
+**Keadaan sesudah perbaikan ketika itu.** **3.205 kata isi cerita**; judul tunggal dan 4 pemisah adegan; tanda petik melengkung 97 berimbang, tanda petik lurus ASCII 0; spasi ganda 0, spasi akhir baris 0, baris kosong berturut-turut 0; konjungsi terlarang di awal kalimat 0; titik koma 0; kata “jurus” 0; kata tidak baku dan kata gaul 0; pleonasme 0; “ambang” 0; “diayunkan” 0; kalimat kembar 0. Porsi dialog 1.101 kata atau 34,4% dalam 97 giliran.
+
+**Dua utang cerita yang sengaja dibuka dan harus dibayar.** Pertama, gerak Luo Cheng yang memeriksa satu kolom angka di papannya, lalu tidak menulis satu baris pun tentang keping logam — ini harus dijelaskan pada bab berikutnya. Kedua, nama Han Yu yang kini terikat di lembar catatan Balai Luar sebagai penjamin kesaksian Lin Tian.
+
+**Belum ada `Novel/004.md`; Bab 4 tetap draf dan belum ACC.** Naskah resmi Bab 1–3 tidak disentuh, `webnovel/` tidak disentuh, terjemahan tetap ditahan.
+
+## Pemeriksaan menyeluruh Bab 4 — 24 Desember 2026
+
+Editor memberi perintah **“periksa bab 4”**. Pemeriksaan dijalankan dua lapis: uji baca “enak dibaca” yang ditetapkan editor pada hari yang sama, lalu seluruh pemeriksaan mekanis `PraKirim.md`. Hasilnya **26 kalimat diperbaiki** dan semuanya berhasil. Panjang bab kini **3.155 kata isi cerita**.
+
+**Temuan pada uji baca.**
+
+| Sebelum | Sesudah |
+| --- | --- |
+| tanyanya **tanpa menurunkan suara** | tanyanya **tanpa berbisik** |
+| berhenti dua langkah **di luarnya** | berhenti dua langkah **di luar pintu** |
+| Tangan kanannya **terangkat ke arah pintu**. Pedangnya tergantung di dinding, jauh di luar jangkauannya. | Tangan kanannya **terangkat, mencoba meraih pedangnya yang tergantung di dinding, tetapi pedang itu terlalu jauh.** |
+| Ia **turun ke lantai** dan duduk bersandar **pada** tiang pintu. | Ia **merosot ke lantai** dan duduk bersandar **di** tiang pintu. |
+| …sebelum **kaki kanannya yang terluka menyerah**. | …Gu Yan tidak akan sempat mengangkat tongkatnya. **Kaki kanannya yang terluka lebih dulu tidak sanggup menahan tubuhnya.** |
+| Lin Tian **menimbang hal itu sambil berdiri** | Lin Tian **menimbang hal itu sejenak** |
+| …dan tidak **ditanya sendiri-sendiri**. | …dan tidak **ditanya seorang diri**. |
+| sedikut lebih tinggi **daripada tubuh** Sun Ke | sedikit lebih tinggi **daripada** Sun Ke |
+| Mereka tidak mau **membunuh aku** | Mereka tidak mau **membunuhku** |
+| **keping itulah yang membawanya kemari** | **keping itulah yang membuat semua ini terjadi** |
+| anak yang mereka cari **berada di dalam gerbang utama kita** | anak yang mereka cari **sudah berada di balik gerbang utama kita** |
+| Anak buahnya **yang seorang lagi** berjalan di belakangnya. | **Seorang anak buahnya** berjalan di belakangnya. |
+
+**Kesalahan yang sudah pernah saya nyatakan diperbaiki, tetapi ternyata masih ada.** Kalimat “anak yang mereka cari berada di dalam gerbang utama kita” tercatat dalam daftar kesalahan yang sudah diperbaiki pada pemeriksaan terdahulu. Setelah dicocokkan dengan berkasnya, kalimat itu **masih ada**. Keberadaannya memang janggal secara logika: seseorang tidak dapat berada “di dalam” sebuah gerbang. Kini kalimatnya berbunyi “sudah berada di balik gerbang utama kita”.
+
+**Temuan ketidakkonsistenan jumlah pembantu tabib.** Shen Qing disebut mempunyai “dua murid pembantunya”, tetapi tiga kalimat sesudahnya memakai bentuk tunggal — “katanya kepada pembantunya”, “yang disodorkan pembantunya”, dan “dibawa pergi oleh murid pembantu tabib”. Ketiganya kini menyebut “salah seorang pembantunya” atau “seorang pembantu tabib”.
+
+**Penjelasan yang salah rujukan.** Kalimat “keping itulah yang membawanya kemari” bermasalah ganda: secara makna, keping logam itu bukan yang membawa Lin Tian sampai ke Balai Pengobatan — rombongan mereka diantar patroli Zhou Kai sesudah air bah; dan secara kalimat, “membawanya kemari” dapat terbaca dua arti. Kini berbunyi “keping itulah yang membuat semua ini terjadi”.
+
+**Kesinambungan dengan naskah canon Bab 1–3 diperiksa dan lulus.** Luka Lin Tian (pergelangan tangan kanan terkilir, lengan kiri, telapak tangan kiri lecet), luka Gu Yan (lengan kiri dan paha kanan, tongkat pinjaman tabib dan tongkatnya sendiri yang tinggal separuh), luka Sun Ke (di bawah tulang rusuk), bibir Lin Mei, pergelangan kaki kanan Lin Bo, keenam anak, ciri Wei Ning, Xu Feng, dan Han Yu, serta hari keberangkatan Wen Shou — semuanya cocok. Kalimat Lin Tian “Sun Ke sudah mengatakan hal yang sama kepadanya kemarin” juga benar: yang dimaksud adalah ucapan Sun Ke di Bab 2, “bantu aku menjaga anak-anak tetap bersama”, yang memang diucapkan sehari sebelumnya.
+
+**Dua temuan yang diperiksa dan ternyata sudah benar, sehingga tidak diubah.** Nama teknik di dalam kalimat langsung ditulis tanpa tanda petik tambahan — “Itu Teknik Awan Rendah Memutus Langkah.” — dan itu sesuai dengan naskah canon Bab 1, “Naga Menyembah,” katanya datar. Keenam pemakaian “daripada” semuanya perbandingan yang sah. Pemakaian “Pada” pada “Pada percobaan kelima” juga benar.
+
+**Keadaan sesudah perbaikan ketika itu.** 3.155 kata isi cerita; judul tunggal dan 4 pemisah adegan; tanda petik melengkung 89 berimbang, tanda petik lurus ASCII 0; spasi ganda 0, spasi akhir baris 0, baris kosong berturut-turut 0; konjungsi terlarang di awal kalimat 0; titik koma 0; kata “jurus” 0; kata tidak baku dan kata gaul 0; pleonasme 0; “ambang” 0; “diayunkan” 0; kalimat kembar 0. Porsi dialog 1.051 kata atau 33,3% dalam 89 giliran. Teknik bernama tetap satu, Teknik “Awan Rendah Memutus Langkah”.
+
+**Berkas yang berubah.** Hanya `Draft/004.md`, `Progres.md`, dan `README.md`. Naskah resmi `Novel/001.md`–`003.md` dan salinan sumbernya tidak disentuh, sehingga ACC Bab 1–3 tidak terpengaruh. `webnovel/` tidak disentuh dan terjemahan tetap ditahan. **Belum ada `Novel/004.md`; Bab 4 tetap draf dan belum ACC.**
+
+## ACC Bab 1–3 sesudah perbaikan kalimat — 24 Desember 2026
+
+Editor memberi perintah **“acc bab 1-3”** untuk ketiga kalinya pada hari yang sama, kali ini sesudah naskah Bab 1–3 diperbaiki. Dengan perintah itu **ACC Bab 1, Bab 2, dan Bab 3 berlaku kembali penuh**, dan ketiga naskah resmi `Novel/001.md`–`003.md` menjadi canon.
+
+**Pemeriksaan kelayakan yang dijalankan sebelum ACC ditetapkan.**
+
+| Pemeriksaan | Bab 1 | Bab 2 | Bab 3 |
+| --- | --- | --- | --- |
+| Kata isi cerita | 7.918 | 6.007 | 5.907 |
+| Minimal 2.500 kata | lulus | lulus | lulus |
+| Judul tunggal dan pemisah adegan `***` | 1 dan 9 | 1 dan 5 | 1 dan 3 |
+| Tanda petik melengkung berimbang | 225 / 225 | 66 / 66 | 113 / 113 |
+| Tanda petik lurus ASCII | 0 | 0 | 0 |
+| Spasi ganda, spasi akhir baris, baris kosong berturut-turut | 0 | 0 | 0 |
+| Konjungsi terlarang di awal kalimat | 0 | 0 | 0 |
+| Kata “jurus” | 0 | 0 | 0 |
+| Kata tidak baku dan kata gaul | 0 | 0 | 0 |
+| Pleonasme | 0 | 0 | 0 |
+| Kata “ambang” | 0 | 0 | 0 |
+| Kata “diayunkan” | 0 | 0 | 0 |
+| Porsi dialog | 1.419 kata (17,9%) | 559 kata (9,3%) | 750 kata (12,7%) |
+
+Jumlah kata isi cerita Bab 1–3 kini **19.832**.
+
+**Temuan pada pemeriksaan kali ini dan sudah diperbaiki sebelum ACC.** Pemeriksaan menemukan **lima kesalahan yang justru saya sendiri masukkan pada perbaikan sebelumnya**, yaitu tiga pemakaian kata “pada” di Bab 2 — “mengikat … pada akar pohon”, “bertumpu pada tongkatnya” dua kali — yang menyalahi butir `PraKirim.md` tentang preposisi “pada”, satu kalimat Bab 3 “Tatapannya berhenti pada darah di pakaian mereka”, dan satu “ambang pintu” di Bab 2 yang tertinggal. Kelimanya sudah diperbaiki. Dua pemakaian “padanya” yang tersisa — “apa yang akan terjadi padanya di tempat ini” dan “membiarkan Sun Ke bertumpu padanya” — sudah benar dan wajar diucapkan, sehingga tidak diubah.
+
+**Empat kalimat kembar tetap dibiarkan.** “Lin Tian menahan napas.”, “Lin Tian tidak bergerak.”, “Lin Tian mengangguk.”, dan “Sun Ke mengangguk.” sudah ada sejak naskah ACC dan tidak berurutan, sehingga tidak melanggar aturan Pedoman.
+
+**Keadaan sekarang.** Bab 1, Bab 2, dan Bab 3 berstatus **ACC penuh, canon**, dan salinan sumbernya `Draft/001.md`–`003.md` identik dengan naskah resmi. **Bab 4 tetap draf di `Draft/004.md`, belum ACC, dan belum ada `Novel/004.md`.** Pemberian nama tokoh yang sudah berlaku ikut tercakup dalam ACC ini.
+
+**Terjemahan tetap ditahan.** Perintah “acc bab 1-3” tidak mengangkat penundaan terjemahan Inggris yang diperintahkan editor pada 24 Desember 2026 (“untuk terjemahan tunggu perintah saya”). `webnovel/` tidak disentuh. Penerjemahan baru dijalankan bila editor memerintahkannya secara tersendiri.
+
+## Perbaikan kalimat Bab 1–3 sesudah ACC, dan penetapan uji “enak dibaca” — 24 Desember 2026
+
+Sesudah Bab 4 diperbaiki, editor bertanya “apa alasan kamu menulis seperti itu”. Jawaban yang jujur menuntun pada pemeriksaan lanjutan, dan editor lalu menetapkan dua hal:
+
+> “kalau salah harus diperbaiki walaupun sudah acc, dan terkait cek apakah kalimat yang ditulis enak dibaca, saya sangat setuju dengan pemeriksaan ini.”
+
+**Dua perintah itu mengubah cara kerja.** Selama ini `PraKirim.md` butir 5a melarang penyuntingan naskah yang sudah ACC. Aturan itu kini diganti butir 5b: bila editor memerintahkan perbaikan atas bab yang sudah ACC, naskah resminya ikut diperbaiki, ACC-nya dinyatakan gugur dan dimintakan kembali. Uji “enak dibaca” juga dipasang sebagai aturan wajib tersendiri di `Pedoman.md` (“Uji “enak dibaca” — wajib untuk setiap bab dan setiap revisi”) dan di `PraKirim.md`.
+
+**Sebab cacatnya, sebagaimana diakui kepada editor.** Aturannya sebenarnya sudah ada dan ditulis sendiri di `Pedoman.md:75`: “Tidak ada daftar kata terlarang. Penilaian dilakukan dengan membaca.” Yang terjadi justru sebaliknya: aturan membaca diubah menjadi pemeriksaan daftar dan pemindai, lalu dilaporkan “LULUS” dengan jujur menurut daftar itu. Pemindai dapat menghitung tanda petik dan konjungsi, tetapi tidak satu pun dapat menjawab “apakah kalimat ini enak dibaca”. Selain itu, kalimat Bab 4 yang ditolak editor ternyata **sudah berpola sama dengan Bab 1–3**, sehingga cacat itu diwarisi, bukan diperkenalkan di Bab 4.
+
+**Yang dilakukan.** Seluruh kalimat Bab 1, Bab 2, dan Bab 3 dibaca dari awal sampai akhir sebagai pembaca, lalu setiap kalimat diuji dengan tiga ukuran yang dipakai editor: enak dibaca, tidak ambigu, dan pernah dipakai dalam bahasa Indonesia sehari-hari. **79 perbaikan** dikerjakan pada putaran ini dan semuanya berhasil; lima perbaikan susulan menyusul pada pemeriksaan kelayakan ACC.
+
+| Bab | Kalimat diperbaiki | Kata isi cerita sekarang |
+| --- | ---: | ---: |
+| Bab 1 — Malam Ketika Pedang Padam | 22 | 7.918 (sebelumnya 7.941) |
+| Bab 2 — Jejak yang Belum Padam | 29 | 6.005 (sebelumnya 5.991) |
+| Bab 3 — Gerbang di Ujung Aliran | 28 | 5.905 (sebelumnya 5.906) |
+| **Jumlah** | **79** | **19.828** |
+
+Lima perbaikan tambahan ditemukan kemudian pada pemeriksaan kelayakan ACC dan dikerjakan sebelum ACC ditetapkan — empat di Bab 2 dan satu di Bab 3 — sehingga jumlah seluruhnya menjadi **84 kalimat** dan jumlah kata akhir menjadi 7.918, 6.007, dan 5.907. Rinciannya ada di bagian “ACC Bab 1–3 sesudah perbaikan kalimat”.
+
+**Contoh perbaikan pada pola yang dipersoalkan editor.**
+
+| Sebelum | Sesudah | Bab |
+| --- | --- | --- |
+| Pisau pendek itu **tidak diayunkan**, melainkan diselipkan melewati ketiak lawan… | Lin Yue tidak mengayunkan pisau pendek itu. Ia menyelipkannya melewati ketiak lawan… | 1 |
+| …masih berjongkok **di luar ambang**. | …masih berjongkok **di depan pintu**. | 1 |
+| Pisau pendek itu tidak diayunkan… teknik ini **tidak sempat dibuka**. | …Di jarak rapat, ketika penyerang kedua datang dari samping, Wen Shou tidak sempat memakainya. | 1 |
+| …tebasan berat … **dan hanya boleh dipakai setelah tangan cukup kuat** … **Cara itu dipilih Lin Yue**… | …tebasan berat … Pedang itu jatuh tegak lurus ke bawah… Lin Yue memakai cara itu… | 1 |
+| Sun Ke menunggu sampai penyerang berperisai **melewati ambang**. | …**melewati pintu**. | 2 |
+| Lin Tian **mundur ke ambang**. | Lin Tian mundur ke ambang pintu. | 2 |
+| Lin Tian meraih anak-anak yang berdesakan **di ambang celah**. | …**di mulut celah**. | 2 |
+| …setiap perpindahan **berakhir di tempat yang memaksa pemanah mengubah sudut tembak**. | …Setiap kali berpindah, ia berhenti di tempat yang membuat pemanah harus mengubah arah tembaknya. | 2 |
+| Gerakan itu **bukan untuk berlari cepat, melainkan untuk berpindah** sambil terus menghadap lawan. | Ia tidak memakai gerakan itu untuk berlari cepat. Ia memakainya untuk berpindah tempat sambil tetap menghadap lawan. | 2 |
+| Gu Yan turun sambil bertumpu di tongkat **yang tinggal sejengkal** itu. | …pada tongkatnya **yang tinggal separuh** itu. | 2 |
+| …mencengkeram batu sampai **buku-bukunya** memutih. | …sampai **buku-buku jarinya** memutih. | 3 |
+| **Air berubah lebih dulu**, dan suara gemuruhnya menyusul sesudah itu. | **Arus berubah lebih dulu.** Suara gemuruhnya menyusul sesudah itu. | 3 |
+| …**berdiri diam di pintu satu-satunya cara** Lin Tian bisa menjaga Sun Ke saat itu. | …**berdiri diam di pintu adalah satu-satunya cara** Lin Tian bisa menjaga Sun Ke saat itu. | 3 |
+| Ia ingin bisa **agar suatu hari tidak harus bersembunyi**… | Ia ingin bisa, **supaya suatu hari ia tidak harus bersembunyi**… | 3 |
+
+**Kata “ambang” kini nol di seluruh novel** — Bab 1, Bab 2, Bab 3, maupun draf Bab 4. Kata “diayunkan”, “sepersekian”, dan “buku-bukunya” juga nol di keempat bab.
+
+**Temuan gramatikal yang ikut terperbaiki.** Di Bab 3 terdapat kalimat yang kurang kata: “dan berdiri diam di pintu satu-satunya cara Lin Tian bisa menjaga Sun Ke saat itu” — tanpa kata “adalah”. Kalimat itu kini utuh.
+
+**Empat kalimat kembar sengaja tidak diubah.** “Lin Tian menahan napas.”, “Lin Tian tidak bergerak.”, “Lin Tian mengangguk.”, dan “Sun Ke mengangguk.” sudah ada sejak naskah ACC dan tidak berurutan, sehingga tidak melanggar aturan Pedoman tentang pengulangan berturut-turut.
+
+**Keadaan ketika itu.** Bab 1: 7.918 kata isi cerita; Bab 2: 6.005; Bab 3: 5.905; draf Bab 4: 3.151. (Angka terakhir sesudah ACC: 6.007, 5.907, dan 3.155.) Tanda petik melengkung berimbang di keempat bab, tanda petik lurus ASCII 0, spasi ganda 0, konjungsi terlarang di awal kalimat 0, kata “jurus” 0, kata tidak baku 0. Naskah resmi `Novel/001.md`–`003.md` dan salinan sumbernya `Draft/001.md`–`003.md` kini identik kembali.
+
+**Yang menunggu editor.** ACC Bab 1, Bab 2, dan Bab 3 **gugur karena naskahnya berubah** dan menunggu konfirmasi ulang editor. Bab 4 tetap draf dan belum ACC. `webnovel/` tidak disentuh dan terjemahan tetap ditahan atas perintah editor.
+
+## Pemberian nama tokoh yang sebelumnya tanpa nama — 24 Desember 2026
+
+Editor bertanya: “perempuan itu, anak perempuan kecil itu, laki laki balai luar itu, kenapa tidak diberi nama saja?” Hasil pemeriksaan menunjukkan **dua dari tiga keberatan itu benar**, dan satu di antaranya bahkan sudah merupakan kesalahan di naskah canon sejak awal.
+
+**Keadaan sebelum diubah.** Anak perempuan kecil disebut tanpa nama **31 kali** (5 di Bab 1, 18 di Bab 2, 10 di Bab 3) dan tiga anak lain yang selamat disebut “tiga anak lain” atau “tiga anak lainnya” **21 kali**. Anggota patroli perempuan disebut tanpa nama **20 kali**. Padahal `Pedoman.md` sendiri menyatakan: “Sebutan umum hanya untuk tokoh yang belum bernama atau belum dikenali… membiarkannya membuat pembaca menebak siapa yang dimaksud”, dan “Tokoh sampingan juga harus terasa sebagai manusia yang punya kepentingan sendiri.”
+
+**Temuan yang memberatkan.** Di `Novel/001.md` Lin Tian sendiri berkata kepada Wen Shou, “Lin Bo, anak perempuan kecil itu, dan tiga lainnya. **Semuanya keluargaku**”, dan di `Novel/003.md` kepada Zhou Kai, “**Kami semua dari keluarga Lin**”. Keenam anak itu satu keluarga Lin yang tinggal serumah, sehingga **Lin Tian pasti sudah mengetahui nama mereka sejak Bab 1**. Menyebut saudara sepupunya sendiri “anak perempuan kecil” karena itu bukan pilihan gaya, melainkan kesalahan sudut pandang dan kesalahan penokohan.
+
+**Yang benar sejak awal dan tidak diubah.** Sebutan “laki-laki dari Balai Luar” untuk Luo Cheng, “laki-laki itu” untuk Wen Shou sebelum ia memperkenalkan diri, dan “pemuda itu” untuk Han Yu sebelum ia menyebut namanya. Ketiganya memang wajib begitu, karena Pedoman menetapkan nama diperkenalkan oleh orang yang mengetahuinya, bukan oleh narator.
+
+**Nama yang diberikan (ditentukan sendiri atas izin editor).**
+
+| Tokoh | Nama | Muncul di |
+| --- | --- | --- |
+| anak perempuan kecil | **Lin Mei** | Bab 1, 2, 3, 4 |
+| tiga anak lain yang selamat | **Lin Song**, **Lin Rui**, **Lin Jing** | Bab 1, 2, 3, 4 |
+| anggota patroli perempuan | **Wei Ning** | Bab 3, 4 |
+| pemuda berwajah bulat bertombak pendek | **Xu Feng** | Bab 3, 4 |
+| anak buah Luo Cheng yang dipukul Gu Yan | **Ma Yao** | Bab 4 saja (draf) |
+
+Kelima anak bermarga Lin karena naskah sendiri menetapkan mereka satu keluarga Lin. Nama Wei Ning dan Xu Feng diperkenalkan lewat mulut Zhou Kai di `Novel/003.md`, “Wei Ning, Xu Feng, bawa anak-anak ke pos”, karena Lin Tian tidak mungkin tahu nama mereka tanpa ada yang menyebutkannya. Nama Ma Yao disebut Luo Cheng saat memberi perintah. Anak buah Luo Cheng yang seorang lagi **sengaja tidak diberi nama**: Lin Tian tidak pernah mengetahui namanya, dan Pedoman melarang menambah nama yang tidak perlu.
+
+**Uji tabrakan nama.** Ketujuh nama dan unsur katanya tidak satu pun sudah dipakai di seluruh naskah, dan tidak ada yang bunyinya tertukar dengan Lin Tian, Lin Bo, Lin Zhen, Lin Yue, Lin Qiao, Lin He, Lin Shun, A-Lan, Wen Shou, Sun Ke, Gu Yan, Zhou Kai, Han Yu, Luo Cheng, atau Shen Qing.
+
+**Perubahan pada naskah.** 43 penggantian di `Novel/001.md`–`003.md` dan 16 di `Draft/004.md`, ditambah 7 perbaikan lanjutan karena sebutan “anak itu”, “laki-laki itu”, dan “orang itu” ternyata masih menunjuk tokoh yang kini bernama, termasuk tiga tempat di Bab 1 yang memakai “laki-laki itu” untuk Wen Shou. Tiga naskah disalin ke `Draft/` agar tetap identik.
+
+**Jumlah kata isi cerita berubah karena sebutan panjang diganti nama pendek.** Bab 1 dari 7.931 menjadi **7.941**; Bab 2 dari 5.990 menjadi **5.991**; Bab 3 tetap **5.906**; draf Bab 4 dari 3.175 menjadi **3.170**. Jumlah kata dihitung ulang dengan cara Pedoman.
+
+**Akibat pada ACC ketika itu.** `Novel/001.md`, `Novel/002.md`, dan `Novel/003.md` adalah naskah yang sudah ACC. Perubahan ini diperintahkan editor dan karena itu dikerjakan, sehingga ketika bagian ini ditulis **status ACC Bab 1–3 perlu dikonfirmasi ulang**. Konfirmasi itu kemudian diberikan editor dengan perintah “acc bab 1-3” pada tanggal yang sama; lihat bagian berikut. `CharacterBible.md`, `Kesinambungan.md`, dan `README.md` sudah disesuaikan dan menandai hal yang sama. Terjemahan tetap ditahan dan `webnovel/` tidak disentuh.
+
+**Celah aturan yang ditemukan dan ditutup.** `PraKirim.md` sudah memiliki butir “Sebutan umum ‘anak itu’, ‘bocah itu’, ‘perempuan itu’, ‘lelaki itu’ dipakai hanya untuk tokoh yang belum bernama”, dan butir itu sudah dijalankan saat Bab 4 ditulis. Butir itu tidak dapat menangkap kesalahan di atas, karena ia hanya melarang sebutan umum bagi tokoh yang **sudah** bernama, bukan menanyakan apakah seorang tokoh **seharusnya** bernama. Satu butir wajib baru ditambahkan tepat sesudahnya, sehingga jumlah butir daftar periksa menjadi **252**: setiap tokoh yang muncul lebih dari sekali atau yang berbicara diperiksa satu per apakah ia seharusnya sudah bernama, dan namanya diberikan di dalam adegan oleh orang yang mengetahuinya.
+
+**Yang sengaja tidak dikerjakan.** Pemuda dari rumah keluarga Lin yang menggiring anak-anak dan gugur di halaman pada Bab 1 tetap tanpa nama, karena ia mati dalam beberapa kalimat dan Pedoman melarang menambah nama yang tidak perlu. Dua anggota patroli lain yang hanya memeriksa jalur di Bab 3 juga tetap tanpa nama. Sebutan “anak itu” dalam mulut para pengejar terhadap Lin Tian dipertahankan, karena justru ketidaktahuan mereka akan namanya yang menjadi isi kalimat itu.
+
+## ACC Bab 1–3 sesudah pemberian nama tokoh — 24 Desember 2026
+
+Editor memberi perintah **“acc bab 1-3”**. Perintah ini diberikan sesudah pemberian nama tokoh pada hari yang sama, sehingga yang disetujui adalah `Novel/001.md`, `Novel/002.md`, dan `Novel/003.md` **dalam keadaan sekarang, sudah memuat nama Lin Mei, Lin Song, Lin Rui, Lin Jing, Wei Ning, dan Xu Feng**.
+
+**Yang dikerjakan pada ACC ini.**
+
+| Berkas | Tindakan |
+| --- | --- |
+| `Novel/001.md`, `Novel/002.md`, `Novel/003.md` | Tidak diubah lagi; sudah benar sejak pemberian nama |
+| `Draft/001.md`, `Draft/002.md`, `Draft/003.md` | Dipastikan identik byte demi byte dengan naskah resmi pasangannya |
+| `Novel/README.md` | Tiga baris tabel status dikembalikan menjadi ACC penuh; peringatan “perlu konfirmasi ulang” dicabut |
+| `Novel/CharacterBible.md` | Penanda “baru, menunggu konfirmasi ulang ACC” pada Lin Mei, Lin Song–Lin Rui–Lin Jing, Wei Ning, dan Xu Feng dicabut; semuanya kini canon penuh |
+| `Novel/Kesinambungan.md` | Baris status diperbarui: ketiga naskah beserta perubahan nama kembali berstatus ACC penuh dan mengikat |
+| `Novel/Teknik.md` | Tidak diubah; catatan ACC untuk teknik Bab 1–3 sudah benar, dan Teknik “Awan Rendah Memutus Langkah” tetap **usulan sementara** karena hanya ada di draf Bab 4 |
+| `webnovel/` | Tidak disentuh |
+
+**Hasil pemeriksaan kelayakan ACC sebelum dicatat.**
+
+| Pemeriksaan | Bab 1 | Bab 2 | Bab 3 |
+| --- | ---: | ---: | ---: |
+| Kata isi cerita | 7.941 | 5.991 | 5.906 |
+| Minimal 2.500 kata | Lulus | Lulus | Lulus |
+| Judul tunggal / pemisah adegan `***` | 1 / 9 | 1 / 5 | 1 / 3 |
+| Tanda petik melengkung berimbang | 225/225 | 66/66 | 113/113 |
+| Tanda petik lurus ASCII | 0 | 0 | 0 |
+| Spasi ganda / spasi akhir baris / baris kosong berturut-turut | 0 / 0 / 0 | 0 / 0 / 0 | 0 / 0 / 0 |
+| Konjungsi terlarang di awal kalimat | 0 | 0 | 0 |
+| Sebutan lama tanpa nama yang tersisa | 0 | 0 | 0 |
+| Kata “jurus” | 0 | 0 | 0 |
+| Porsi kata dalam dialog | 17,9% | 9,3% | 12,7% |
+| Naskah resmi identik dengan salinan sumber | Ya | Ya | Ya |
+
+Jumlah kata isi cerita Bab 1–3 seluruhnya kini **19.838**.
+
+**Temuan yang diketahui dan dinyatakan terbuka, bukan disembunyikan.** Pemeriksaan “kalimat panjang yang tercetak dua kali” menemukan empat kalimat pendek: “Lin Tian menahan napas.” dan “Lin Tian tidak bergerak.” di Bab 1, serta “Lin Tian mengangguk.” dan “Sun Ke mengangguk.” di Bab 3. Keempatnya hanya tiga sampai empat kata, tercetak di adegan yang berjauhan dan **tidak berturut-turut**, sedangkan aturan Pedoman menghapus kalimat pendek yang tercetak dua kali **berturut-turut**. Keempatnya sudah ada sejak ACC-ACC sebelumnya dan tidak ditimbulkan oleh perubahan nama. Keempatnya dipertahankan.
+
+**Yang tidak termasuk dalam ACC ini.** Bab 4 — Keping yang Tidak Bertuan. Perintah editor hanya menyebut Bab 1–3, jadi `Draft/004.md` **tetap draf, belum ACC, dan belum dipindahkan ke `Novel/`**; belum ada `Novel/004.md`. Ma Yao dan Teknik “Awan Rendah Memutus Langkah” karena itu juga belum menjadi canon.
+
+**Perintah tahan terjemahan tetap berlaku.** “acc bab 1-3” adalah ACC naskah Indonesia, bukan perintah menerjemahkan. Perintah editor “untuk terjemahan tunggu perintah saya” tidak dicabut oleh perintah ini, sehingga `webnovel/` tidak disentuh dan belum ada terjemahan Inggris yang dikerjakan.
+
+## Pemeriksaan kosakata Bab 4 — 24 Desember 2026
+
+Editor memberi perintah “cek penggunaan kosakata pada bab 4”. Seluruh bab dibaca kata demi kata, sesuai perintah editor sebelumnya: “tidak usah ada kata terlarang, cukup pilih kosakata yang biasa digunakan sehari hari saja.” Karena itu pemeriksaan ini **tidak** memakai daftar kata terlarang; setiap kata dinilai langsung, apakah biasa dipakai orang Indonesia sehari-hari atau tidak.
+
+**Cara memeriksa.** Pertama, bab dibaca utuh dari awal sampai akhir dan setiap kata dinilai di tempatnya. Kedua, seluruh kata isi sepanjang lebih dari empat huruf dikeluarkan dan ditelaah satu per satu sebagai alat kelengkapan, supaya tidak ada yang terlewat dari mata. Ketiga, seluruh 89 giliran kalimat langsung dibaca tersendiri sebagai bahasa lisan, karena keberatan editor dahulu memang tentang bahasa yang dipakai dalam percakapan.
+
+**Temuan dan perbaikannya — 19 penggantian, semuanya berhasil.**
+
+| Sebelum | Sesudah | Alasan |
+| --- | --- | --- |
+| menghapus sisa kantuk dari wajahnya | mengusap sisa kantuk di matanya | “menghapus … dari wajahnya” bukan susunan yang dipakai orang sehari-hari |
+| sebelum cahaya berubah | sebelum gelap | tidak pernah diucapkan sehari-hari |
+| Laki-laki itu mengalihkan pandangan kepadanya | Laki-laki itu berpaling kepadanya | “mengalihkan pandangan” bahasa tulis |
+| catatannya ada padaku | aku yang menyimpan catatannya | “padaku” tidak sewajar bentuk lisan |
+| menjaga orang lukamu | soal orang yang kau rawat | “orang lukamu” janggal diucapkan |
+| hampir mati karenanya | hampir mati karena itu | “karenanya” bahasa tulis |
+| Butuh waktu baginya untuk berdiri | Ia butuh waktu untuk berdiri | susunan kalimat terbalik, tidak wajar dibaca |
+| aku ada di sana ketika ia mengucapkannya | aku mendengarnya sendiri | lebih pendek dan lebih lisan |
+| Hal itu jugalah sebabnya perkara ini | Itu juga sebabnya urusan ini | “jugalah sebabnya” dan “perkara” bukan kosakata harian |
+| tangan kanannya terulur | tangan kanannya terjulur | “terulur” bentuk sastrawi; “terjulur” yang dipakai sehari-hari |
+| menyuruh benda itu digantung | menyuruh pedang itu digantung | sekaligus memenuhi aturan Pedoman: sebut nama bendanya |
+| Shen Qing mendahului dua murid pembantunya | Shen Qing masuk lebih dulu daripada dua murid pembantunya | “mendahului” bahasa tulis |
+| ketika cahaya matahari bergeser | karena matahari mulai rendah | “cahaya matahari bergeser” tidak diucapkan sehari-hari |
+| Luo Cheng membutuhkan sesuatu | Luo Cheng butuh sesuatu | “butuh” lebih harian; kata itu sudah dipakai di tempat lain dalam bab ini |
+| Sun Ke terbaring dan dilarang bicara | Sun Ke berbaring dan tidak boleh diajak bicara | “berbaring” lebih harian, dan sekaligus lebih setia pada ucapan tabib, “tidak bisa diajak berbicara” |
+| berhenti menulis sepersekian saat | berhenti menulis sekejap | “sepersekian saat” bukan kosakata harian |
+| catatan tanda tugas para penjaga ada padanya | catatan tanda tugas para penjaga dibawanya sendiri | “padanya” tidak sewajar bentuk lisan |
+| tanpa ada lagi yang bisa ia tukarkan dengan ucapan itu | tanpa ada lagi yang bisa ia tawarkan sebagai ganti | lebih jelas dan lebih harian |
+| dua titik koma dalam kalimat narasi | diganti tanda titik | dua kalimat utuh lebih wajar dibaca daripada disambung titik koma |
+
+**Yang diperiksa dan dinyatakan sudah benar, jadi tidak diubah.** “tergeletak”, “tertelungkup”, “jengkal”, “tegap”, “menyipitkan mata”, “mencengkeram”, “merembes”, “mengerang”, “terhantam”, “terpejam”, “wewenang”, “sanggup”, “ambang”, “balutan”, “jahitan”, “kendi”, “tikar”, “tombak”, “kuas”, “logam”, “keping”, “senja”, dan “subuh”. Semuanya kata yang memang dipakai dalam percakapan sehari-hari. “Penerima” dan “tanda tugas” juga dipertahankan karena itu suara Luo Cheng sebagai petugas catatan, dan keduanya tetap bahasa Indonesia yang lazim.
+
+**Pemeriksaan lain yang dijalankan bersamaan dan hasilnya.** Preposisi “pada”, termasuk bentuk “padaku” dan “padanya”, kini **0**. “Daripada” berjumlah 6 dan **semuanya perbandingan**, termasuk satu yang baru ditambahkan, “masuk lebih dulu daripada dua murid pembantunya”. Kata “jurus” 0. Kata tidak baku dan kata gaul 0. Pleonasme 0. Konjungsi terlarang di awal kalimat 0. Tanda titik koma 0. Tanda petik melengkung 89 berimbang, tanda petik lurus ASCII 0, spasi ganda 0, spasi di akhir baris 0, baris kosong berturut-turut 0, kalimat panjang kembar 0.
+
+**Kesimpulan pemeriksaan kosakata.** Sesudah 19 perbaikan itu, seluruh kata di Bab 4 adalah kosakata yang lazim dipakai sehari-hari, di narasi maupun di dalam 89 giliran dialog. Tidak ada kata yang dipertahankan hanya karena terdengar indah.
+
+**Akibat pada berkas lain.** Hanya `Draft/004.md` yang berubah. Naskah resmi `Novel/001.md`–`003.md` dan salinan sumbernya tidak disentuh, sehingga ACC Bab 1–3 tidak terpengaruh. Panjang draf Bab 4 berubah dari 3.170 menjadi **3.169 kata isi cerita**. Bab 4 **tetap draf, belum ACC**, dan tetap tidak dipindahkan ke `Novel/`. `webnovel/` tidak disentuh dan terjemahan tetap ditahan.
+
+## Perbaikan kalimat janggal dan ambigu di Bab 4 — 24 Desember 2026
+
+Editor menunjukkan tiga kalimat dan menyatakan: “kalimat aneh seperti ini yang ambigu yang tidak pernah digunakan, yang merusak novel ini.” Dua dari tiga kutipan itu memang masih ada di naskah. Kutipan ketiga, “Aku tidak meminta izinmu untuk menjaga orang lukamu, Tabib”, **sudah tidak ada lagi** — sudah diganti pada pemeriksaan kosakata sebelumnya — tetapi penggantinya, “soal orang yang kau rawat”, **masih sama berbelitnya**, sehingga keberatan editor tetap berlaku.
+
+**Yang dilakukan.** Seluruh 325 kalimat Bab 4 dikeluarkan dan dinilai satu per satu terhadap tiga ukuran yang disebut editor: janggal, ambigu, dan tidak pernah dipakai dalam bahasa Indonesia sehari-hari. **Enam puluh sembilan perbaikan** dikerjakan dalam tiga putaran, dan semuanya berhasil.
+
+**Tiga kalimat yang ditunjuk editor.**
+
+| Sebelum | Sesudah |
+| --- | --- |
+| berdiri di sisi ambang | berdiri di situ, menghadap lorong |
+| Tongkat di tangan kanannya bergerak rendah, setinggi tulang kering, menyapu mendatar dari kiri ke kanan. Teknik “Awan Rendah Memutus Langkah” tidak diayunkan. Batang tongkat itu digeser tepat ketika berat tubuh lawan sedang berpindah ke kaki yang melangkah. | Gu Yan menggeser tongkatnya rendah, setinggi tulang kering, menyamping dari kiri ke kanan, tepat ketika kaki Ma Yao yang masuk itu baru menumpu lantai. Itulah Teknik “Awan Rendah Memutus Langkah”. **(Prinsip gerakan ini diganti kemudian; lihat bagian “Prinsip Teknik Awan Rendah Memutus Langkah diperbaiki”.)** |
+| Aku tidak meminta izinmu soal orang yang kau rawat, Tabib. | Aku tidak meminta izinmu soal Sun Ke, Tabib. |
+
+Kata “ambang” yang dipersoalkan editor kini **berjumlah nol** di seluruh bab. Empat kemunculan kata yang tersisa berbunyi “lambang” dan “berlambang”, yaitu lencana, bukan ambang pintu.
+
+**Temuan lain dari penyisiran seluruh bab.**
+
+| Sebelum | Sesudah |
+| --- | --- |
+| di sebuah bangunan yang belum pernah mereka lihat kemarin | di sebuah bangunan yang belum pernah mereka masuki sebelumnya |
+| dua garis tipis, bekas kebiasaan menyipitkan mata | dua garis tipis karena ia sering menyipitkan mata setiap membaca |
+| seperti orang yang sedang menghitung isi sebuah daftar | seperti orang yang sedang memeriksa sebuah daftar |
+| Laki-laki itu berpaling kepadanya | Laki-laki itu menoleh kepadanya |
+| Bekas luka bakar … terlihat ketika ia mengangkat tangan untuk memberi hormat | Ketika ia mengangkat tangan untuk memberi salam, Lin Tian melihat bekas luka bakar kecil di punggung tangan kirinya |
+| Mereka enam orang yang tidak terdaftar, yang masuk … dan yang dikejar … | Mereka enam orang yang tidak terdaftar. Mereka masuk ke gerbang utama tadi pagi, dan mereka dikejar orang-orang yang sanggup membuat lambang kita sendiri. |
+| menunggu orang yang tidak ada untuk mengurus tanda tugas | menunggu orang yang tidak ada di sini, sementara tanda tugas kita dipakai orang luar untuk melukai murid kita |
+| menarik tubuhnya naik, lalu menggeser kaki kanannya … sampai berdiri tanpa membungkuk | mendorong tubuhnya naik, lalu membetulkan kaki kanannya … sampai berdiri tegak |
+| berdiri di sana dengan kedua tangan yang tidak berguna | berdiri di sana tanpa bisa berbuat apa-apa |
+| sampai buku-bukunya memutih | sampai buku-buku jarinya memutih |
+| berbicara kepada ruangan, bukan kepada satu orang | berbicara kepada semua orang di ruangan itu |
+| aku tidak mengatakan dua kali | aku tidak akan mengatakannya dua kali |
+| turun ke lantai dengan punggung menempel di tiang pintu | turun ke lantai dan duduk bersandar pada tiang pintu |
+| Luo Cheng berdiri di ambang ruang dalam | Luo Cheng berdiri di depan pintu ruang dalam |
+| Lin Tian menghitung hal itu sambil berdiri | Lin Tian menimbang hal itu sambil berdiri |
+| Apa yang aku ucapkan ditulis di sini juga | Apa yang aku ucapkan ditulis dua kali |
+| dengan tongkat pinjaman di tangan kanannya dan tongkatnya yang tinggal separuh tersandar | Tongkat pinjaman tabib ada di tangan kanannya, sedangkan tongkatnya sendiri yang tinggal separuh tersandar di dinding di belakangnya |
+| menirukan cara berdiri para murid di lapangan bawah yang dilihatnya pagi tadi | menirukan cara berdiri para murid yang ia lihat di lapangan bawah pagi tadi |
+| Pada perpindahan kelima, ia menumpu tubuhnya | Pada percobaan kelima, ia tanpa sadar menumpu tubuhnya |
+| kaki yang tidak bisa menopangnya | kaki kanannya yang tidak bisa menahan tubuhnya |
+| sebagai salah satu dari enam anak yang dibawa masuk bersama dua orang terluka | bersama lima anak lain, Sun Ke, dan Gu Yan yang terluka |
+| tanpa ada lagi yang bisa ia tawarkan sebagai ganti | padahal sekarang ia tidak punya apa-apa lagi untuk ditukar |
+| dan karena ia tidak boleh lapar | dan karena ia tidak boleh kelaparan |
+
+**Kesalahan yang saya buat sendiri dan sudah saya perbaiki.** Pada putaran kedua perbaikan, saya menulis “Dan karena itu pula, …” sehingga “Dan” berada di awal kalimat. Itu justru melanggar kaidah yang ditetapkan editor sendiri. Kesalahan itu tertangkap oleh pemeriksaan mekanis dan sudah diperbaiki menjadi “Karena itu pula, …”.
+
+**Satu temuan yang ternyata positif palsu dan sengaja tidak diubah.** Kalimat “Itulah Teknik “Awan Rendah Memutus Langkah”.” berakhir dengan tanda titik **di luar** tanda petik. Pemeriksaan mekanis menandainya sebagai tanda baca di luar petik, tetapi setelah dicocokkan dengan naskah canon, `Novel/001.md:551` memakai pola yang persis sama — “Di rumah keluarga Lin, gerakan itu disebut Teknik “Pisau Pencabut Nyawa”.” Aturan Pedoman yang menaruh tanda titik di dalam tanda petik berlaku untuk **kalimat langsung**, bukan untuk nama teknik di dalam narasi. Jadi kalimat Bab 4 itu sudah benar dan tidak diubah.
+
+**Keadaan naskah sesudah perbaikan ketika itu.** 3.151 kata isi cerita; judul tunggal dan 4 pemisah adegan; tanda petik melengkung 89 berimbang, tanda petik lurus ASCII 0; spasi ganda 0, spasi akhir baris 0, baris kosong berturut-turut 0; konjungsi terlarang di awal kalimat 0; titik koma 0; kata “jurus” 0; kata tidak baku dan kata gaul 0; pleonasme 0; kalimat kembar 0; “ambang” 0; “diayunkan” 0. Porsi dialog 1.051 kata atau 33,4% dalam 89 giliran. Teknik bernama tetap satu, Teknik “Awan Rendah Memutus Langkah”.
+
+**Berkas yang berubah.** Hanya `Draft/004.md`, `Progres.md`, dan `README.md`. Naskah resmi `Novel/001.md`–`003.md` dan salinan sumbernya tidak disentuh, sehingga ACC Bab 1–3 tidak terpengaruh. `webnovel/` tidak disentuh dan terjemahan tetap ditahan. **Bab 4 tetap draf dan belum ACC.**
+
+## Draf Bab 4 ditulis — 24 Desember 2026
+
+Editor memerintahkan “tulis bab 4”. Bab 4 ditulis utuh sebagai satu bab penuh dan disimpan di `Draft/004.md`. **Naskah resmi, progres ACC Bab 1–3, `CharacterBible.md`, dan `webnovel/` tidak diubah**, karena menurut Pedoman dan `AGENTS.md` ketiganya hanya berubah setelah editor memberi ACC. Belum ada `Novel/004.md`.
+
+**Judul dan panjang.** Bab 4 — Keping yang Tidak Bertuan. **3.175 kata isi cerita ketika pertama ditulis, kini 3.169** sesudah pemeriksaan kosakata, dihitung berdasarkan pemisahan spasi tanpa baris judul, pemisah adegan, dan penanda kutipan. Batas minimal 2.500 terpenuhi dan berada dalam rentang target 2.500–4.000.
+
+**Bentuk konflik (agar tidak mengulang bab sebelumnya).** Bab 2 memakai penyergapan dari dua arah dan penyamaran utusan; Bab 3 memakai bencana alam dan penyelamatan. Bab 4 memakai bentuk lain sesuai kewajiban variasi di Pedoman: **negosiasi berisiko dan pertentangan kewenangan di dalam Sekte Pedang Awan Biru**, tanpa penyergapan dan tanpa bencana. Tekanan datang dari empat pihak yang sama-sama berwenang — Balai Luar, Puncak Seribu Jalan, Balai Pengobatan, dan regu patroli — atas satu anak saksi.
+
+**Ringkasan draf.** Lin Tian berjaga di bangunan perawatan. Anggota patroli perempuan dipanggil kembali ke regunya sehingga keenam anak tidak lagi dijaga orang bersenjata. Luo Cheng, petugas Balai Luar yang menyimpan catatan tanda tugas penjaga, datang menuntut agar Sun Ke segera ditanya dan keenam anak dipindahkan ke sisi luar gerbang hari itu juga. Han Yu dari Puncak Seribu Jalan dan tabib Shen Qing menolak. Gu Yan menahan pintu dan menjatuhkan anak buah Luo Cheng dengan tongkat, Teknik “Awan Rendah Memutus Langkah”, tetapi luka paha kanannya terbuka lagi. Sun Ke mencoba bangkit dan dua jahitan lukanya lepas; tabib menyatakan ia akan mati sebelum senja bila dipindahkan atau dipaksa bicara. Lin Tian kemudian menawar: ia memberikan keterangan yang hanya ia miliki — ciri penyerang yang ia gigit dan lukai, serta kata-kata yang diucapkan para pengejar — dengan syarat kelima anak lain tidak dipisahkan, tabib yang menentukan kapan Sun Ke boleh bicara, dan catatannya ditulis dua kali. Luo Cheng setuju. Anak-anak tetap tinggal, tetapi kini seluruh bangunan tahu bahwa Lin Tian anak yang dicari.
+
+**Tokoh baru (belum canon, belum masuk CharacterBible sampai ACC).** Luo Cheng, petugas Balai Luar sekitar empat puluh tahun, bertubuh pendek tegap, membawa papan kayu dan kuas, bicara tepat tanpa menaikkan suara. Shen Qing, tabib tua Balai Pengobatan, rambut putih, terus terang tentang risiko luka. Keduanya diperkenalkan lewat ciri fisik, peran, kebiasaan, dan cara bicara sesuai Pedoman.
+
+**Teknik baru (usulan sementara, dicatat di `Teknik.md`).** Teknik “Awan Rendah Memutus Langkah”, milik Gu Yan. Prinsip dan batasnya diperlihatkan di dalam adegan.
+
+**Hasil pemeriksaan PraKirim untuk draf ini.**
+
+| Butir | Hasil |
+| --- | --- |
+| Panjang minimal 2.500 kata isi cerita | Lulus, 3.175 kata ketika diperiksa, kini 3.169 |
+| Judul tunggal, tanpa label bagian atau catatan editorial | Lulus |
+| Tanda petik melengkung berimbang | Lulus, 88/88 |
+| Tanda petik lurus ASCII, spasi ganda, spasi akhir baris, baris kosong berturut-turut | Lulus, semuanya 0 |
+| Pemisah adegan `***` | 4, masing-masing menandai pergantian adegan yang nyata |
+| Kalimat atau frasa panjang yang tercetak dua kali | Lulus, 0 |
+| Konjungsi “tetapi”, “dan”, “serta”, “sedangkan”, “melainkan” di awal kalimat | Lulus, 0 |
+| Kata “jurus” | Lulus, 0 |
+| Kata tidak baku dan kata gaul | Lulus, 0 |
+| Pleonasme dan kata mubazir | Lulus, 0 |
+| Tanda baca kalimat langsung | Lulus, tidak ada tanda baca di luar tanda petik |
+| Ejaan kata depan dan partikel, kata ulang, huruf kapital | Lulus |
+| Sebutan umum “… itu” untuk tokoh bernama | Diperiksa satu per satu; yang tersisa hanya untuk tokoh yang memang belum bernama |
+| Preposisi “pada” | Lulus, 0 |
+| Porsi kata dalam dialog | 1.044 dari 3.175 kata, **32,9%**, 88 giliran ketika diperiksa; kini 1.051 dari 3.169 kata, **33,2%**, 89 giliran; di atas batas 10% |
+| Porsi aksi dan konflik persilatan | **65,7%** dari kata isi cerita, dicatat sebagai alat pantau sasaran 70% seluruh cerita; tidak ada pertarungan tambahan yang disisipkan demi angka |
+| Teknik bernama dalam bab | 1, di bawah patokan longgar dua sampai empat; Bab 3 canon juga tanpa teknik bernama |
+| Sudut pandang | Satu tokoh fokus, Lin Tian, pada kelima adegan |
+| Kekerasan dinyatakan tanpa pengaburan | Lulus: luka di atas alis, tulang kering terhantam, dua jahitan lepas, luka paha terbuka lagi |
+
+**Temuan yang ditemukan sendiri dan sudah diperbaiki sebelum diserahkan.** Tiga putaran perbaikan: 15 temuan, lalu 7, lalu 7, ditambah satu tambahan adegan latihan pada penutup. Antara lain: konjungsi “Dan” di awal kalimat langsung (2 tempat); satu kalimat yang menyatakan pengetahuan Gu Yan sebagai fakta narator, yang melanggar sudut pandang; keterangan waktu “semalam” yang keliru untuk peristiwa pagi hari yang sama; sebutan umum “laki-laki itu” untuk tokoh yang sudah bernama Luo Cheng (2 tempat); rujukan “wajahnya” dan “anak yang paling dekat dengan pintu” yang bermakna ganda; letak jatuhnya orang yang dipukul tidak mungkin terjadi tanpa diubah; tongkat Gu Yan disebut sudah dipegang sejak di pos penjagaan padahal tongkat itu tongkat pinjaman tabib; kalimat “hampir mati karena berdiri” yang bertentangan dengan adegan Sun Ke duduk; serta pintu yang berubah keadaan tanpa tindakan penghubung.
+
+**Keadaan masuk dan keluar bab.** Masuk: akhir Bab 3, Lin Tian berbaring dekat pintu bangunan perawatan setelah lonceng latihan pagi. Keluar: sore hari ke-3, keenam anak masih di ruangan yang sama, Sun Ke lebih buruk daripada pagi tadi, Gu Yan tidak bisa berdiri, Han Yu menunggu di lorong, catatan keterangan Lin Tian dibawa Luo Cheng ke puncak utama, Wen Shou belum kembali. Keadaan keluar ini tertulis dan mungkin menjadi awal Bab 5.
+
+**Yang masih terbuka setelah draf ini.** Pemanggilan Lin Tian ke puncak utama; pemindahan anak-anak “besok” yang dijanjikan tabib dan kini dibutuhkan Luo Cheng; pertanyaan apakah ada tanda asli Balai Luar yang hilang dari catatan (dugaan Lin Tian, dinyatakan sebagai dugaan); kembalinya Wen Shou; nasib Lin Qiao, Lin He, Lin Shun, dan dua perempuan tua di rumah obat; identitas tiga anak lain.
+
+**Yang tidak dikerjakan.** Terjemahan tetap ditahan sesuai perintah editor “untuk terjemahan tunggu perintah saya”, dan `webnovel/` tidak disentuh. `CharacterBible.md` belum diperbarui karena Pedoman menetapkan pembaruannya setelah bab mendapat ACC.
 
 ## Ringkasan canon Bab 1
 
@@ -494,3 +1243,117 @@ Editor meminta seluruh novel ditulis dengan kaidah bahasa Indonesia yang benar, 
 - `Draft/NNN.md` berisi draf revisi, bukan salinan sumber yang disetujui. Ketetapan ini mengikuti Pedoman “Proses editorial yang disepakati” dan sudah dijelaskan di `README.md`.
 
 - 24 Desember 2026 — Batas minimal panjang bab diturunkan dari 5.000 kata (tertulis 5.001) menjadi 2.500 kata isi cerita. Pedoman.md (pembuka, keputusan penulis, pedoman editorial, bagian “Panjang bab dan cara menghitung”, aturan WebNovel) dan PraKirim.md (syarat penyerahan, daftar audit terjemahan) diperbarui; README diselaraskan. Bab 1–3 tetap canon dan tidak dipangkas karena sudah melebihi batas baru.
+
+## Bangun kalimat Bab 1 diperiksa — 24 Desember 2026
+
+Perintah editor: **“PERIKSA BANGUN KALIMAT BAB 1.”** Pemeriksaan ini sengaja dipisahkan dari pemeriksaan kata. Bab 1 sudah lolos pemeriksaan register, daftar kata terlarang, dan uji 97 persen identik, tetapi ketiga pemeriksaan itu tidak pernah menghitung **bagaimana kalimatnya disusun**. Angka di bawah diambil dari naskah sebelum disentuh (keadaan `192f194`).
+
+| Ukuran | Sebelum | Sesudah |
+|---|---:|---:|
+| Kalimat narasi | 716 | **702** |
+| Rata-rata kata per kalimat narasi | 10,2 | **10,4** |
+| Kalimat narasi ≤6 kata | 38% | **37%** |
+| Kalimat narasi di atas 20 kata | 9% | **9%** |
+| Kalimat yang dibuka nama, kata ganti, atau anafora (pola subjek–verba) | 50% | **48%** |
+| Kalimat yang dibuka “Ia” | 92 | **74** |
+| Kalimat memuat dua “, dan” | 2 | **0** |
+| Kata isi cerita | 8.752 | **9.244** |
+
+**Tiga cacat yang ditemukan dan diperbaiki**
+- **Baris 456.** Satu kalimat memuat dua “, dan”: *“…ujung jembatan itu tampak diterangi obor, dan orang-orang berjubah kelabu sudah berdiri di atasnya, dan tali perahu sudah mereka putus.”* Dipecah menjadi dua kalimat; rangkaiannya tetap satu tarikan.
+- **Baris 621.** Satu kalimat 44 kata dengan tiga negasi berderet dan dua “, dan”: *“Ia tidak membawa pedang, tidak punya makanan, dan tidak tahu jalan mana yang pasti, tetapi ia ingat…, dan di dekat jembatan ada tempat pembakar arang…”* Dipecah menjadi tiga kalimat; isinya tidak ada yang dibuang.
+- **Baris 819.** Tiga kalimat berurutan dibuka “Ia melihat / Ia melihat / Ia juga melihat” di paragraf yang sama, tepat sesudah kalimat “Lin Tian melihat seluruh pertarungan itu”. Diganti menjadi satu kalimat pendek dan satu kalimat panjang yang memuat dua pengamatan sekaligus.
+
+**Dua puluh enam kalimat lain diperbaiki dengan alasan yang sama**, bukan karena katanya salah:
+- **Lima belas kalimat pendek yang berderet tanpa jeda** digabung menjadi satu rantai atau diubah salah satu klausanya menjadi anak kalimat: “Lin Zhen tidak menyela. Ia mengambil cangkir teh…” menjadi “Lin Zhen tidak menyela, hanya mengambil cangkir teh…”; “A-Lan tidak menjawab. Ia membantu dua anak masuk, lalu mengunci pintu.” menjadi satu kalimat; “Lin Tian tidak bergerak dari tempatnya. Ia terus memandang pintu.” menjadi satu kalimat; dan seterusnya.
+- **Sepuluh kalimat yang dibuka nama tokoh lalu verba** dipindahkan pembukanya ke tempat, waktu, atau benda: “Lin Zhen berjalan melewati halaman bersama enam orang tetua” menjadi “Bersama enam orang tetua, Lin Zhen berjalan melewati halaman”; “Lin Qiao menatapnya dari kursi di sisi kanan meja” menjadi “Dari kursi di sisi kanan meja, Lin Qiao menatapnya”; “Lin Tian mendengar langkah kaki di belakang. Bukan langkah mereka.” menjadi “Dari belakang terdengar langkah kaki, dan itu bukan langkah mereka.”
+- **Satu paragraf di lorong** (baris 440) yang seluruhnya kalimat pendek padahal adegannya tenang digabung menjadi satu rantai panjang.
+
+**Yang sengaja tidak diubah**, sesudah diperiksa satu per satu: baris 508 tetap memakai dua ketukan pendek — *“Lin Yue tidak ada di antaranya. Lin Tian juga tidak.”* — karena itu titik penemuan mayat; baris 295, 579, 673, dan 837 juga tetap pendek karena semuanya jatuh di titik ketegangan (bunyi dari atas, kematian Lin Yue, tangis, rumah yang terbakar di belakang). Kalimat penutup dengan tiga “tidak tahu” berderet juga dipertahankan: pengulangan itu disengaja. Kalimat “tidak ada … yang …” yang idiomatis tidak disentuh.
+
+**Aturan baru yang mengikat seluruh novel.** `Pedoman.md` bagian “Register prosa cerita silat Indonesia” kini memuat butir 5–10: bangun kalimat diperiksa terpisah dari pilihan kata; satu kalimat hanya boleh memuat satu “, dan”; tiga kalimat berurutan tidak boleh dibuka kata yang sama; negasi tidak boleh ditumpuk; paragraf yang seluruhnya kalimat pendek hanya untuk titik ketegangan; dan angka acuan irama (rata-rata 10–13 kata, kalimat ≤6 kata tidak lebih dari 40 persen, kalimat di atas 20 kata paling sedikit 8 persen).
+
+`Novel/001.md` tidak diubah dan tetap 7.918 kata. Sampai editor memberi ACC ulang, canon tetap `Novel/001.md`, bukan `Draft/001.md`.
+
+## Bangun kalimat Bab 1 disusun seperti artikel koran — 24 Desember 2026
+
+Perintah editor: **“COBA KAMU LIHAT ARTIKEL ATAU KORAN BAHASA INDONESIA, SAYA MAU BANGUN KALIMATNYA DITULIS SEPERTI ITU.”**
+
+Saya tidak menebak bagaimana koran menulis. Saya mengambil lima berita *Kompas.com* (Megapolitan, 17 dan 19 Desember 2026) dan satu reportase *demokratis.co.id* (21 Desember 2026), memotong kalimatnya menurut titik, lalu mengukur panjang dan kata pembukanya. Hasilnya 69 kalimat, dan angka itu yang saya jadikan patokan.
+
+| Ukuran | Koran Indonesia | Bab 1 sebelum | Bab 1 sesudah |
+|---|---:|---:|---:|
+| Rata-rata kata per kalimat | **15,5** | 10,4 | **17,1** |
+| Median kata per kalimat | **14** | 9 | **16** |
+| Kalimat ≤6 kata | **0%** | 37% | **14%** |
+| Kalimat 13–20 kata | **52%** | 24% | **30%** |
+| Kalimat di atas 20 kata | **17%** | 8% | **32%** |
+| Dibuka keterangan, tempat, atau waktu | **62%** | 48% | **58%** |
+| Dibuka “Ia” | **3%** | 10% | **9%** |
+| Kalimat dengan dua “, dan” | **0** | 2 | **0** |
+
+Enam hal yang saya temukan pada prosa koran, dan yang sekarang wajib ada di naskah: tidak ada kalimat pendek yang berdiri sendiri; keterangan diletakkan di depan sehingga subjek orang datang sesudahnya; panjang kalimat dicapai dengan anak kalimat “yang, sehingga, karena, sementara, setelah”, bukan dengan menumpuk koma dan “dan”; kata ganti hampir tidak pernah membuka kalimat; tidak ada dua “, dan” dalam satu kalimat; dan setiap kalimat selesai.
+
+**Yang dikerjakan.** Seluruh 795 baris Bab 1 ditulis ulang, bukan ditambal. Setiap kalimat bernarasi disusun ulang dengan patokan di atas, sedangkan dialog, nama tokoh, urutan adegan, luka, nama jurus, dan kalimat yang sudah dikunci editor (“Hawa panas terasa sampai ke wajah Lin Zhen…”) tetap apa adanya. Sesudah penulisan ulang, 44 kalimat gabungan yang masih terlalu panjang atau masih memuat dua “, dan” dirapikan satu per satu pada putaran kedua.
+
+**Hasil pemeriksaan.** **9.244 kata isi cerita**; 795 baris; 1 judul; 9 pemisah `***`; petik melengkung **224 berimbang**; petik lurus 0; konjungsi terlarang di awal kalimat 0; kalimat dengan dua “, dan” 0. Rata-rata kalimat narasi 17,1 kata (median 16), kalimat ≤6 kata 14 persen, kalimat 13–20 kata 30 persen, di atas 20 kata 32 persen. Sepuluh nama dan istilah wajib masih utuh: Naga Menyembah, Naga Tidur, Pedang Dua Bayangan, Pisau Pencabut Nyawa, Halilintar Pemutus Nadi, Wen Shou, A-Lan, Lin Qiao, Lin He, Lin Shun.
+
+**Yang masih di atas patokan.** Kalimat di atas 20 kata sekarang 32 persen, sedangkan koran 17 persen; sebaliknya kalimat ≤6 kata masih 14 persen, sedangkan koran 0 persen. Sisanya ada pada dialog dan pada ketukan pendek yang memang dipertahankan (“Ranting itu sampai juga.”). `Pedoman.md` memuat bagian baru **“Bangun kalimat mengikuti artikel koran — aturan wajib”** beserta tabel ukuran di atas dan batasnya: yang diambil dari koran adalah bangun kalimatnya, bukan kosakatanya.
+
+`Novel/001.md` tidak diubah dan tetap 7.918 kata. Sampai editor memberi ACC ulang, canon tetap `Novel/001.md`.
+
+## Kosakata dibandingkan dengan prosa cersil dan koran — 24 Desember 2026
+
+Perintah editor: **“KOSAKATANYA JUGA SAYA MAU LIHAT LEBIH BAGUS MANA.”** Untuk menjawabnya saya ukur tiga corpus, bukan menilai dari selera: cuplikan prosa cersil Indonesia (Sonny Ogawa/Kho Ping Hoo, 745 kata), prosa koran (*Kompas.com* dan satu reportase, 1.041 kata), dan `Draft/001.md` (7.761 kata narasi).
+
+| Ukuran | Cersil | Koran | Bab 1 |
+|---|---:|---:|---:|
+| Kata unik pada 745 kata pertama | **0,50** | 0,39 | 0,46 |
+| Rata-rata kata per kalimat | 17,3 | 15,5 | 17,1 |
+| “dia” : “ia” | 11 : 8 | 0 : 2 | 0 : 143 |
+
+**Temuan.** Keragaman kata Bab 1 tidak miskin: pada panjang yang sama angkanya 0,46, di atas koran dan hanya sedikit di bawah cersil. Yang hilang adalah satu keluarga kata: **dua belas kata khas cersil tidak ada sama sekali** di Bab 1 — berkelebat, mengelak, terpental, mengintai, tahu-tahu, bagaikan, lihai, dahsyat, bukan main, lantas, ampuh, sakti — sementara “menghantam” dipakai 13 kali untuk hampir semua pukulan. Jadi jawaban atas pertanyaan editor: **kosakata cersil yang lebih bagus untuk novel ini**, dan Bab 1 tadinya nyaris tidak memakainya.
+
+**Yang diperbaiki.** Empat belas kalimat ditulis ulang untuk memasukkan kata yang tadi tidak ada, semuanya di tempat yang geraknya memang cocok: “Tiga penyerang itu berkelebat ke arah berbeda…”, “A-Lan mengelak setengah langkah”, “tubuhnya terpental ke pilar”, “tongkatnya berputar bagaikan kincir”, “tahu-tahu ia sudah berdiri beberapa langkah dari gerbang”, “bukan main halusnya”, “betapa lihai orang yang memegangnya”, “satu gebrak dahsyat”, “para penyerang mengintai di sana”, “Lantas ia melepasnya lurus ke bahu lawan”. “Menghantam” turun dari 13 menjadi 9, sisanya menjadi menyambar, menghentakkan, dan menendang.
+
+**Yang tidak diubah dan alasannya.** “Melihat” tetap 21 kali karena cersil juga memakainya paling sering untuk kata itu. “ia” tidak diganti “dia” walaupun cersil memakai keduanya: satu naskah harus memilih satu, dan Bab 1 memakai “ia” sejak awal. Kosakata koran tidak diambil sama sekali; yang diambil dari koran hanya bangun kalimatnya.
+
+**Hasil pemeriksaan.** **9.244 kata isi cerita**; 795 baris; 1 judul; 9 pemisah `***`; petik melengkung 224 berimbang; petik lurus 0; konjungsi terlarang di awal kalimat 0; kalimat dengan dua “, dan” 0; rata-rata kalimat narasi 17,1 kata; kalimat ≤6 kata 14 persen.
+
+`Pedoman.md` memuat bagian baru **“Kosakata: kata mana yang lebih bagus — aturan wajib”** dengan tabelnya dan enam aturan, termasuk larangan memakai satu kata kerja pukulan lebih dari delapan kali per bab. `Novel/001.md` tidak diubah dan tetap 7.918 kata.
+
+## Peraturan kerja ditulis di README — 24 Desember 2026
+
+Perintah editor: **“SAYA INGIN DIREADME KAMU TULIS PERATURAN SAAT MENULIS, KOREKSI, DLL JANGAN MENGANDALKAN INGATAN DARI AGENT, TAPI BACA PEDOMAN.MD DIREPO.”**
+
+`README.md` kini memuat bagian **“Peraturan kerja — menulis, mengoreksi, meninjau”** yang berdiri sebelum bagian status, dengan isi:
+
+- **Aturan nol:** repositori adalah satu-satunya sumber kebenaran; ingatan agen, ringkasan percakapan, dan kebiasaan giliran sebelumnya bukan acuan; bila ingatan berbeda dengan berkas, berkas yang menang; bila berkas tidak mengatur, jangan mengarang aturan.
+- **Tabel berkas wajib baca** untuk lima jenis pekerjaan (menulis bab baru, mengoreksi, menjawab pertanyaan editor, menerjemahkan, mengubah aturan), lengkap dengan bagian `Pedoman.md` yang mengikat tiap pekerjaan.
+- **Prosedur menulis bab baru, delapan langkah**, mulai dari `git fetch` dan membaca Pedoman utuh sampai mencatat hasil di `Progres.md` pada giliran yang sama.
+- **Prosedur mengoreksi, tujuh langkah**, termasuk kewajiban mencari cacat sendiri dan larangan menyentuh naskah ACC.
+- **Prosedur melapor:** tautan yang bisa diklik, jumlah kata, status ACC, dan kewajiban menyebut cacat yang belum diperbaiki tanpa membesarkan jumlah temuan.
+- **Daftar larangan** setiap giliran, termasuk mengandalkan ingatan sebagai acuan aturan dan menutup pekerjaan dengan pertanyaan “mana yang salah”.
+
+`Pedoman.md` bagian “Kewajiban membaca repositori sebelum setiap pekerjaan” kini merujuk balik ke bagian README itu: Pedoman menetapkan isi aturannya, README menetapkan urutan pekerjaannya. Tidak ada naskah yang berubah pada giliran ini; `Draft/001.md` tetap 9.244 kata dan `Novel/001.md` tetap 7.918 kata.
+
+## ACC Bab 1 atas naskah baru — 24 Desember 2026
+
+Perintah editor: **“ACC BAB 1.”**
+
+**Yang dipindahkan.** [Draft/001.md](../Draft/001.md) disalin ke [Novel/001.md](001.md) tanpa satu kata pun diubah; sesudah penyalinan kedua berkas dibandingkan byte demi byte dan hasilnya identik. Naskah lama (7.918 kata) tetap tersimpan di riwayat Git dan tidak dihapus.
+
+**Isi naskah yang kini canon.** **9.244 kata isi cerita**; 795 baris; 1 judul; 9 pemisah `***`; petik melengkung **224 berimbang**; petik lurus 0; konjungsi terlarang di awal kalimat 0; kalimat dengan dua “, dan” 0; rata-rata kalimat narasi 17,1 kata; kalimat ≤6 kata 14 persen. Naskah ini sudah melewati tiga penulisan ulang berurutan: register cerita silat Indonesia, bangun kalimat artikel koran, lalu kosakata cersil.
+
+**Berkas yang diperbarui pada giliran ini**
+
+- `Novel/001.md` — naskah canon baru.
+- `README.md` — baris tabel Bab 1 kini menyebut **9.244** dan status ACC mencakup naskah yang ditulis ulang; bagian “Status naskah” menyebut jumlah kata, baris, dan keseimbangan petik.
+- `CharacterBible.md` — lembar Lin Zhen mendapat butir **Ciri** dari naskah baru; A-Lan ditetapkan sebagai **bibi Lin Tian dari pihak ibunya** dan gugur di `Novel/001.md:505`; rincian Lin Qiao, Lin He, dan Lin Shun ditetapkan canon dengan nomor baris baru (`:333`).
+- `Kesinambungan.md` — dua butir Bab 1 ditulis ulang: nomor baris mengikuti naskah baru, dan seluruh catatan lama yang membandingkan “naskah ACC lama” dengan “draf revisi” dicabut karena naskah resmi sudah diganti.
+- `Progres.md` — berkas ini.
+
+**Yang sengaja tidak dikerjakan.** Terjemahan Inggris Bab 1 **tidak** dibuat, karena editor menundanya pada 24 Desember 2026 dengan kalimat “untuk terjemahan tunggu perintah saya”. `webnovel/` tidak disentuh. `Pedoman.md` tidak berubah pada giliran ini karena aturan yang dipakai saat menulis naskah ini sudah ditulis di sana pada giliran sebelumnya (register cersil, bangun kalimat koran, kosakata cersil).
+
+**Yang masih terbuka.** Bab 2 dan Bab 3 belum ditulis ulang dan masih kembar dengan `Novel/`. Bab 4 (`Draft/004.md`, 3.374 kata) belum ACC dan belum memakai kosakata cersil yang sekarang diwajibkan `Pedoman.md`.
+

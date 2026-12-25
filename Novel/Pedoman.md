@@ -20,6 +20,8 @@ Sebelum menulis, melanjutkan, merevisi, menerjemahkan, atau mengubah naskah, buk
 
 Baca README utama, README Novel, Pedoman.md, PraKirim.md, Kesinambungan.md, Rancangan.md, Progres.md, CharacterBible.md, glosarium dan aturan terkait, serta naskah sumber dan bab yang bersambung. Periksa dokumen tambahan yang dirujuk oleh aturan atau diperlukan untuk pekerjaan tersebut. Pastikan status ACC/draf, sumber canon, nomor bab, usia tokoh, waktu, lokasi, luka, hubungan, pengetahuan tokoh, dan konsekuensi terbuka sebelum menyusun kalimat pertama.
 
+Prosedur kerjanya, termasuk daftar berkas yang wajib dibaca untuk tiap jenis pekerjaan, ditulis di `README.md` bagian **“Peraturan kerja — menulis, mengoreksi, meninjau”**. Pedoman ini menetapkan isi aturannya; README menetapkan urutan pekerjaannya.
+
 Untuk revisi yang tampak kecil sekalipun, ambil versi terbaru berkas yang akan diubah dan periksa konteks sebelum serta sesudah bagian sasaran. Jika repositori atau berkas penting tidak dapat diakses, jangan berpura-pura sudah memeriksanya dan jangan menulis berdasarkan tebakan; jelaskan kendalanya. Setelah mengubah berkas, ambil ulang versi remote untuk memastikan isi dan tautannya benar sebelum menyatakan pekerjaan selesai.
 
 ## Pedoman editorial kerja
@@ -73,6 +75,62 @@ Cara memilih katanya:
 5. Hindari ungkapan terjemahan yang kaku dan perumpamaan yang membuat pembaca harus menebak maksudnya.
 
 Tidak ada daftar kata terlarang. Penilaian dilakukan dengan membaca: bila sebuah kata terasa asing di telinga pembaca sehari-hari, kata itu diganti.
+
+### Uji terjemahan balik — wajib bila sebuah kalimat terasa janggal
+
+Ditetapkan 24 Desember 2026, sesudah editor meminta melihat versi Inggris dari kalimat yang ia rasa janggal.
+
+**Caranya.** Bila sebuah kalimat Indonesia terasa aneh dan sebabnya belum jelas, terjemahkan kalimat itu ke bahasa Inggris apa adanya — bukan versi yang diperbaiki, melainkan apa yang benar-benar tertulis. Lalu periksa tiga hal:
+
+1. **Apakah versi Inggrisnya lebih rapi daripada versi Indonesianya?** Bila ya, kalimat itu disusun dalam kerangka Inggris lalu diisi kata Indonesia. Tulis ulang dari gambarannya, bukan dari kalimat Inggris itu.
+2. **Apakah ada bangun Inggris yang tidak berbahasa Indonesia?** Yang paling sering: titik dua yang membagikan definisi (*“ia tahu apa artinya: …”*), keterangan yang ditaruh di belakang sebagai pengganti akibat, dan kalimat yang menerangkan mekanisme padahal adegannya hanya perlu menunjukkan akibat.
+3. **Apakah versi Inggris itu menyembunyikan cacat?** Ini yang paling berbahaya. *“Hawa panas terasa sampai ke wajahnya”* terdengar wajar dalam bahasa Inggris sebagai *“heat reached his face”*, tetapi dalam bahasa Indonesia *hawa panas* adalah kata cuaca. Kalimat yang tampak benar dalam terjemahan balik belum tentu benar di halaman.
+
+**Pemeriksaan ini tugas penulis, bukan tugas editor.** Editor tidak wajib menunjukkan kalimat yang janggal. Setiap bab dan setiap revisi diperiksa dengan uji ini **sebelum** diserahkan, dan temuan serta perbaikannya dicatat.
+
+**Katalog bangun Inggris yang sudah tertangkap di Bab 1** (24 Desember 2026), semuanya diganti:
+
+| Bangun Inggris | Contoh yang tertangkap | Pengganti |
+| --- | --- | --- |
+| Titik dua yang membagikan definisi | *“Ia melangkah maju seperti yang diajarkan: kakinya bergerak lebih dulu…”* | Dua kalimat: *“Ia melangkah maju. Kakinya bergerak lebih dulu…”* |
+| Titik dua yang membagikan daftar sebab | *“penjagaan diperketat: dua pendekar dipanggil pulang…”* | Kalimat baru: *“…diperketat. Dua pendekar dari rumah cabang dipanggil pulang…”* |
+| *there was something that…* | *“Ada sesuatu yang ingin ia katakan”*; *“Di dalam dadanya ada sesuatu yang sudah patah”* | *“Ia ingin mengatakan sesuatu”*; *“Dadanya terasa seperti ada yang patah”* |
+| *he knew one thing:* | *“Namun ia tahu satu hal: kalau ia tertangkap…”*; *“Yang ia tahu hanya satu: keluarganya belum ditemukan”* | Dua kalimat, tanpa titik dua |
+| *he had a movement* | *“memiliki gerak yang jauh lebih halus”* | *“gerak laki-laki kurus di hadapannya jauh lebih halus”* |
+| *he did not have a sword* | *“Ia tidak memiliki pedang, makanan, atau jalan yang pasti”* | *“Ia tidak membawa pedang, tidak punya makanan, dan tidak tahu jalan mana yang pasti”* |
+| *it was not the wound that made him…* | *“bukan luka itu yang membuatnya menundukkan kepala”* | *“Ia menundukkan kepala bukan karena luka itu.”* |
+| *waiting felt like the only thing* | *“menunggu terasa seperti satu-satunya hal yang bisa ia lakukan”* | *“tidak ada yang bisa ia lakukan selain menunggu”* |
+| *with force that made…* | *“menghantam gerbang dengan tenaga yang membuat seluruh aula bergetar”* | *“menghantam gerbang selatan, dan seluruh aula bergetar sampai debu turun”* |
+| *he did not like being treated as if…* + *used that voice* | *“diperlakukan seolah tidak mengerti… memakai suara seperti itu”* | *“…jarang bersuara seperti itu tanpa alasan”* |
+| *that sentence made his chest hurt* | *“Kalimat itu membuat dadanya terasa sakit.”* | *“Kalimat itu kembali lagi, dan dadanya sakit.”* |
+| *something was happening, only he did not know what* | *“tahu ada sesuatu yang sedang terjadi, hanya saja ia belum tahu apa”* | *“tahu penjagaan seketat itu bukan tanpa sebab, hanya saja belum ada yang mau mengatakan sebabnya”* |
+
+**Contoh yang sudah terjadi.** Editor menolak *“Kulit laki-laki itu sudah berlapis hawa yang tidak terlihat”* dan *“tenaganya sudah sampai ke kulit”*. Versi Inggris keduanya terlihat mulus, dan justru itu tandanya: yang salah bukan katanya, melainkan kerangkanya.
+
+### Uji “enak dibaca” — wajib untuk setiap bab dan setiap revisi
+
+Ditetapkan editor pada 24 Desember 2026: “terkait cek apakah kalimat yang ditulis enak dibaca, saya sangat setuju dengan pemeriksaan ini.” Pemeriksaan ini **wajib** dan berdiri sendiri; tidak boleh digantikan oleh pemeriksaan lain.
+
+**Caranya.** Setelah draf selesai, baca seluruh bab dari kalimat pertama sampai kalimat terakhir sebagai pembaca, bukan sebagai penulis. Setiap kalimat dinilai dengan tiga pertanyaan yang dipakai editor sendiri:
+
+1. **Apakah kalimat ini enak dibaca?** Bila tersandung saat dibaca, tulis ulang.
+2. **Apakah kalimat ini ambigu?** Bila bisa ditafsirkan dengan dua cara, atau bila kata ganti punya dua kemungkinan rujukan, tulis ulang.
+3. **Apakah kalimat ini pernah dipakai dalam bahasa Indonesia sehari-hari?** Bila orang Indonesia tidak pernah mengucapkan atau menulisnya seperti itu, tulis ulang.
+
+**Kalimat yang benar secara tata bahasa tetap harus diganti** bila tidak lolos salah satu dari tiga pertanyaan di atas. Kebenaran tata bahasa dan kelaziman dalam novel terbitan bukan alasan untuk mempertahankannya.
+
+**Pola yang sudah terbukti gagal dan wajib diwaspadai:**
+
+- **Kata benda yang berdiri sendiri padahal orang menyebutnya lengkap.** “Ambang” seorang diri terdengar asing; tulis “ambang pintu” atau “di depan pintu”.
+- **Penjelasan abstrak yang ditempelkan ke dalam adegan.** Prinsip sebuah gerakan harus terlihat sebagai gerakan, bukan sebagai keterangan. “Tongkat itu tidak diayunkan” menjelaskan lewat penyangkalan; yang benar adalah memperlihatkan apa yang dilakukan: “Ia menggeser tongkatnya rendah, setinggi tulang kering, menyamping dari kiri ke kanan”.
+- **Kata ganti yang rujukannya bisa dua orang.** Bila dua tokoh berjenis kelamin sama berada dalam satu kalimat, sebut namanya.
+- **Susunan yang terlalu dipadatkan.** “Menjaga orang lukamu” dan “dua garis tipis, bekas kebiasaan menyipitkan mata” menghemat kata dengan mengorbankan kejelasan.
+- **Kalimat yang butuh tafsir.** Larangan editor 24 Desember 2026: “berhenti menulis kalimat yang butuh tafsir untuk dimengerti.” Kalimat harus dapat dipahami pada bacaan pertama, tanpa pembaca menebak apa yang dimaksud. Dua bentuk yang paling sering saya pakai, dan keduanya dilarang. **(a) Kata kiasan yang menggantikan fakta.** “Sekarang ia tahu apa yang sudah dibayar di bangunan ini” menuntut pembaca menafsirkan “dibayar” sebagai “dilukai”. Yang benar adalah menyebut kejadiannya: “Sekarang ia tahu apa yang terjadi di bangunan ini.” **(b) Kata kerja yang objeknya harus ditebak.** “Aku tidak mau menanggungnya sendiri” menuntut pembaca menebak apa yang ditanggung. Yang benar: “Aku tidak mau menanggung akibatnya sendiri.” **Aturan:** bila sebuah kata perlu ditafsirkan agar kalimatnya masuk akal, ganti kata itu dengan kata yang menyebut benda atau kejadiannya secara langsung. Kalimat yang bagus didengar tetapi harus ditafsirkan tetap dianggap salah.
+- **Kalimat padat yang memutus rantai sebabnya.** Memadatkan kalimat sampai sebab dan akibatnya terlepas menghasilkan kalimat yang tidak dapat dipahami, bukan kalimat yang tajam. “Ada orang yang hampir mati karena duduk, ada orang yang tidak bisa berdiri karena berdiri” tidak memberi tahu pembaca mengapa duduk membunuh dan mengapa berdiri menghilangkan kemampuan berdiri, sehingga terbaca sebagai teka-teki. Yang benar adalah menyebut perbuatannya: “Sun Ke hampir mati karena duduk untuk mencegah anak-anak itu dipindahkan. Gu Yan tidak bisa berdiri lagi karena tadi berdiri menghadang pintu.” **Aturan pertama:** setiap “karena” harus diikuti perbuatan yang bisa dibayangkan, bukan kata kerja telanjang. **Aturan kedua:** tiga hal tidak boleh disusun sejajar bila yang ketiga bukan jenis yang sama dengan dua yang pertama. **Aturan ketiga:** setiap kalimat harus punya predikat; pecahan seperti “Tabib yang menggantungnya di sana sejak pagi” terbaca sebagai keterangan yang menggantung, bukan sebagai kalimat.
+
+**Pemeriksaan mekanis tidak menggantikan uji ini.** Menghitung tanda petik, spasi, konjungsi, dan jumlah kata tetap wajib, tetapi semuanya hanya menangkap kesalahan bentuk. Kalimat yang janggal, ambigu, dan tidak pernah diucapkan hanya ditemukan dengan membaca. Bab 4 pernah dinyatakan lulus seluruh pemeriksaan mekanis dua kali berturut-turut padahal kalimatnya masih janggal; yang menemukannya adalah editor, dengan membaca.
+
+**Berlaku juga untuk bab yang sudah ACC.** Editor menetapkan pada 24 Desember 2026: “kalau salah harus diperbaiki walaupun sudah acc.” Bila uji ini menemukan kalimat yang salah di naskah yang sudah disetujui, naskah itu diperbaiki, lalu ACC-nya dimintakan kembali kepada editor.
 
 ## Pengenalan tokoh
 
@@ -132,6 +190,180 @@ Hindari sebutan umum seperti “perempuan itu”, “lelaki itu”, “anak itu�
 Tulis satu bab utuh per giliran. Bangun adegan berdasarkan visi cerita dan sebab-akibat yang kuat; jangan menganggap susunan atau peristiwa dari naskah yang dibatalkan sebagai acuan. Naskah yang sudah ACC menjadi sumber fakta sampai penggantinya disetujui. Setiap revisi harus memiliki pengolahan adegan tersendiri, bahasa Indonesia alami, ritme luwes, serta narasi matang.
 
 Narator bukan anggota keluarga tokoh. Di luar ucapan langsung, gunakan nama atau hubungan yang memang telah ditetapkan dalam cerita yang berlaku. Pertahankan orang ketiga terbatas dengan pergantian fokus antaradegan yang jelas. Perlihatkan kejadian langsung tanpa terus mengantarkannya dengan “tokoh melihat/mendengar”. Bangun ruang lewat pergerakan, bukan inventaris. Tuntun perhatian pembaca dari pemicu ke reaksi dan akibat dengan gerakan utuh, tempo bervariasi, serta jeda emosional. Simpan perhitungan teknis di catatan kerja. Pangkas adegan dan kalimat pengisi sebelum memangkas detail penting bagi ruang, aksi, luka, dan sebab-akibat. Uji sebutan narator, kejernihan ruang, urutan tindakan, pengulangan, dan kelancaran setiap sambungan pada versi final.
+
+## Register prosa cerita silat Indonesia — wajib
+
+Editor 24 Desember 2026: **“kenapa cara kamu memilih kosakata dan menyusun kalimat sangat aneh, sangat janggal bagi saya yang berbahasa indonesia… seperti ada language barier walaupun bahasa yang kamu gunakan bahasa indonesia.”**
+
+Sebabnya bukan kosakata, melainkan **bangun kalimat**. Kata-katanya Indonesia, kerangkanya bahasa Inggris. Setiap kali menulis, saya menyusun gagasan dalam pola Inggris lalu mengisinya dengan kata Indonesia, dan hasilnya janggal bagi pembaca Indonesia walaupun tidak ada satu kata pun yang salah.
+
+### Pembanding yang saya baca
+
+Prosa Kho Ping Hoo, penulis cerita silat Indonesia yang paling banyak dibaca — lebih dari 400 judul. Tiga contoh:
+
+> “Matahari muda memuntahkan cahayanya yang kuning keemasan ke permukaan bumi, menghidupkan kembali rumput-rumput yang hampir lumpuh oleh embun,” — *Bu Kek Siansu*
+
+> “Nampak sinar hitam berkelebat, dan tahu-tahu dia telah memegang sebuah pedang yang aneh sekali,” — *Suling Naga*
+
+> “Pedangnya menusuk ke arah perut lawan melalui atas kaki kirinya yang dilonjorkan. Inilah gerak tipu Burung Hong Mengulur Leher,” — *Rajawali Emas*
+
+### Yang dilakukan prosa itu, dan harus saya tiru
+
+1. **Menyebut benda yang terlihat, bukan medium yang abstrak.** Bukan “udara menjadi gelap”, melainkan “nampak sinar hitam berkelebat”.
+2. **Setiap peristiwa besar punya warna, suara, atau gerak.** “Sinar biru yang menyilaukan mata”, “suara mengaum seperti seekor singa”, “bunga api berterbangan”.
+3. **Kata kerja gerak yang hidup:** berkelebat, menyambar, menyapu, meluncur, menerjang, terpental, bergulung-gulung, menghentak.
+4. **Kata ulang untuk gerak:** meliuk-liuk, bergulung-gulung, berkunang-kunang, gerak-gerik.
+5. **Perbandingan dengan “bagaikan”, “seakan-akan”, “seperti”.**
+6. **Nama teknik muncul sesudah gerakannya,** bukan sebelum: “Inilah gerak tipu Burung Hong Mengulur Leher.”
+7. **Penilaian pengarang boleh masuk:** “bukan main hebatnya”, “hebat sekali”, “tahu-tahu”, “kiranya”.
+8. **Kata sambung khas Indonesia:** maka, lantas, kiranya, mendadak, tiba-tiba, sungguh pun.
+9. **Kalimat berantai dengan koma.** Prosa ini memakai kalimat panjang yang mengalir, bukan kalimat pendek-pendek berhenti yang khas bahasa Inggris.
+
+### Penyakit kalimat saya, dan penggantinya
+
+| Penyakit | Kalimat saya | Yang benar |
+| --- | --- | --- |
+| Medium abstrak dijadikan pelaku | “Udara di bawah tongkat itu memutih.” | “Kabut tipis menyapu lantai, putih pucat.” |
+| Pola “tidak ada X yang Y” | “Tidak ada tulang yang patah dan tidak ada darah yang keluar.” | “Tulangnya tidak patah. Tidak ada darah setetes pun.” |
+| “Menempel” untuk anggota badan | “Kaki Ma Yao masih menempel di tubuhnya.” | “Kakinya masih utuh dan masih di tempatnya.” |
+| Abstraksi “tidak ada lagi yang menjawab” | “…tidak ada lagi yang menjawab.” | “…kaki itu tidak menurut lagi.” |
+| Keterangan ditumpuk di belakang kata benda | “membentang mendatar, setinggi mata kaki, dari tongkat ke kedua sisi pintu” | “menyapu lantai dari ujung tongkat sampai kedua sisi pintu, hanya setinggi mata kaki” |
+| Kata kerja dipakai untuk benda yang tidak bisa melakukannya | “telapak tangannya menempel kasar di tikar” | “telapak tangannya bergesek kasar dengan tikar” |
+
+### Aturan
+
+1. Sebelum sebuah kalimat dianggap selesai, tanyakan: **benda apa yang bisa saya tunjuk di dalam kalimat ini?** Kalau jawabannya “tidak ada”, kalimat itu ditulis ulang.
+2. Jangan memakai “tidak ada … yang …”, “merupakan”, “memiliki”, atau “terdapat” bila kalimat biasa bisa berdiri sendiri.
+3. Setiap adegan aksi wajib punya paling sedikit satu bunyi dan satu warna atau gerak.
+4. Baca setiap paragraf dengan suara keras. Bila terasa seperti kalimat terjemahan, tulis ulang.
+5. **Bangun kalimat diperiksa terpisah dari pilihan kata.** Kata boleh sudah benar semua sementara kalimatnya tetap rusak. Yang dihitung: kata pembuka setiap kalimat, panjang kalimat, jumlah klausa yang dirangkai dalam satu kalimat, dan berapa kali kata yang sama membuka kalimat berurutan.
+6. **Satu kalimat hanya boleh memuat satu “, dan”.** Bila muncul dua, kalimat itu dipecah menjadi dua, atau salah satu klausanya diubah menjadi anak kalimat dengan “karena”, “walaupun”, “sementara”, atau “sebelum”.
+7. **Jangan membuka tiga kalimat berurutan dengan kata yang sama**, terutama “Ia”. Bila satu paragraf sudah dibuka “Ia”, kalimat berikutnya dibuka dengan tempat, waktu, benda, atau bunyi: “Dari belakang terdengar langkah kaki…”, “Dekat tangga aula, Lin Qiao terbaring…”, “Beberapa kali Lin Tian menoleh…”. Kalimat berderet yang semuanya berpola subjek–verba–objek adalah cacat, bukan gaya.
+8. **Jangan menumpuk negasi.** Lebih dari dua “tidak/bukan/tanpa” dalam satu kalimat hampir selalu berarti kalimat itu ditulis ulang. Pengecualian hanya pengulangan yang jelas disengaja, misalnya tiga “tidak tahu” berderet sebagai penutup bab.
+9. **Paragraf yang seluruhnya kalimat pendek hanya boleh dipakai di titik ketegangan** — penemuan mayat, kematian, tangis. Di adegan biasa, kalimat pendek digabung menjadi satu rantai: “…, sementara di belakangnya …, dan …”.
+10. Angka acuan yang wajar untuk satu bab: rata-rata 15–18 kata per kalimat narasi, kalimat ≤6 kata tidak lebih dari 10 persen, kalimat 13–20 kata paling sedikit 30 persen. Angka ini bukan target yang dikejar, melainkan tanda bahwa iramanya tidak rata.
+
+### Bangun kalimat mengikuti artikel koran — aturan wajib
+
+Perintah editor 24 Desember 2026: **“COBA KAMU LIHAT ARTIKEL ATAU KORAN BAHASA INDONESIA, SAYA MAU BANGUN KALIMATNYA DITULIS SEPERTI ITU.”** Saya membaca dan mengukur prosa koran Indonesia, bukan menirunya dari ingatan.
+
+**Yang diukur.** Lima berita *Kompas.com* (Megapolitan, 17 dan 19 Desember 2026, liputan banjir Jakarta) dan satu reportase *demokratis.co.id* (21 Desember 2026). Kalimatnya dipotong menurut titik, lalu dihitung panjang dan kata pembukanya.
+
+| Ukuran | Koran Indonesia | Bab 1 sebelum | Bab 1 sesudah |
+|---|---:|---:|---:|
+| Rata-rata kata per kalimat | **15,5** | 10,4 | **17,1** |
+| Median | **14** | 9 | **16** |
+| Kalimat ≤6 kata | **0%** | 37% | **14%** |
+| Kalimat 13–20 kata | **52%** | 24% | **30%** |
+| Kalimat di atas 20 kata | **17%** | 8% | **32%** |
+| Dibuka keterangan, tempat, atau waktu (bukan subjek) | **62%** | 48% | **58%** |
+| Dibuka kata ganti “Ia” | **3%** | 10% | **9%** |
+| Kalimat dengan dua “, dan” | **0** | 2 | **0** |
+
+**Enam ciri bangun kalimat koran yang harus saya pakai**
+
+1. **Tidak ada kalimat pendek berdiri sendiri.** Kalimat terpendek dalam 69 kalimat yang saya ukur adalah tujuh kata, dan itu sudah termasuk kalimat petikan. Kalimat tiga sampai lima kata seperti “Ia tidak tahu.” tidak ada di koran, karena tiap kalimat membawa satu keterangan yang menjelaskan siapa, kapan, di mana, atau mengapa.
+2. **Keterangan diletakkan di depan.** Dua pertiga kalimat dibuka dengan tempat, waktu, sebab, atau nama benda: “Di Jakarta Selatan, banjir merendam 48 RT…”, “Hingga pukul 19.00 WIB, ketinggian air…”, “Berdasarkan data Pusdalops…”, “Akibatnya, aliran Kali Ciliwung…”. Subjek orang hampir selalu datang sesudah keterangan itu.
+3. **Satu kalimat memuat satu pokok, sisanya anak kalimat.** Panjangnya dicapai dengan “yang”, “sehingga”, “karena”, “sementara”, “setelah”, bukan dengan menumpuk klausa memakai koma dan “dan”.
+4. **Kata ganti hampir tidak pernah membuka kalimat.** “Ia” hanya muncul tiga persen, dan hampir selalu sesudah nama tokoh disebut di kalimat sebelumnya. Koran mengulang nama atau menyebut jabatannya, bukan mengulang “ia”.
+5. **Tidak ada dua “, dan” dalam satu kalimat.** Bila dua hal harus disebut, salah satunya menjadi anak kalimat atau pindah ke kalimat berikutnya.
+6. **Setiap kalimat selesai.** Subjek, predikat, dan keterangannya lengkap; tidak ada pecahan gaya lisan seperti “Tok.” atau “Ranting itu sampai juga.” yang berdiri sebagai kalimat sendiri.
+
+**Batasnya.** Koran menulis peristiwa yang sudah terjadi, sedangkan novel menulis peristiwa yang sedang terjadi.
+### Kosakata: kata mana yang lebih bagus — aturan wajib
+
+Perintah editor 24 Desember 2026: **“KOSAKATANYA JUGA SAYA MAU LIHAT LEBIH BAGUS MANA.”** Pertanyaannya bukan “apakah kata ini baku”, melainkan kata mana yang lebih hidup untuk cerita silat. Karena itu saya bandingkan tiga corpus, bukan dua.
+
+**Yang diukur.** (1) Prosa cerita silat Indonesia: tiga cuplikan Sonny Ogawa/Kho Ping Hoo, 745 kata. (2) Prosa koran: lima berita *Kompas.com* dan satu reportase, 1.041 kata. (3) `Draft/001.md`, 7.761 kata narasi.
+
+| Ukuran | Cersil | Koran | Bab 1 |
+|---|---:|---:|---:|
+| Kata unik pada 745 kata pertama | **0,50** | 0,39 | 0,46 |
+| Rata-rata kata per kalimat | 17,3 | 15,5 | 17,1 |
+| “dia” : “ia” dalam narasi | 11 : 8 | 0 : 2 | 0 : 143 |
+
+**Kesimpulan pertama: keragaman kata Bab 1 tidak miskin.** Pada panjang yang sama, 0,46 lawan 0,50 cersil dan 0,39 koran. Yang hilang bukan keragaman, melainkan **satu keluarga kata tertentu**.
+
+**Kesimpulan kedua: kosakata cersil yang lebih bagus, dan hampir seluruhnya tidak ada di Bab 1.** Dua belas kata yang muncul berulang di cuplikan cersil, dan jumlahnya di Bab 1 sebelum diperbaiki:
+
+| Kata cersil | Cersil | Bab 1 sebelum | Dipakai sekarang untuk |
+|---|---:|---:|---|
+| berkelebat | 2 | **0** | tiga penyerang yang berpencar di lorong |
+| mengelak | 1 | **0** | A-Lan menghindari tebasan |
+| terpental | 0 | **0** | tubuh pendekar yang terlempar ke pilar |
+| mengintai | 1 | **0** | penyerang yang mencari di lereng |
+| tahu-tahu | 1 | **0** | laki-laki kurus yang sudah berdiri dekat gerbang |
+| bagaikan | 1 | **0** | tongkat Lin Qiao yang berputar |
+| lihai | 2 | **0** | penilaian pengarang atas pemegang Pedang Dua Bayangan |
+| dahsyat | 2 | **0** | gebrak pedang Wen Shou |
+| bukan main | 1 | **0** | halusnya gerak laki-laki kurus |
+| lantas | 0 | **0** | sambungan tarikan pedang Lin Zhen |
+| menghantam | 1 | **13** | dikurangi jadi 9; sisanya jadi menyambar, menghentakkan, menendang |
+| melihat | 4 | **21** | tidak ditambah; “melihat” memang kata yang paling sering dipakai cersil juga |
+
+**Aturan**
+
+1. **Kosakata aksi memakai kata cersil, bukan kata koran.** Yang dipakai: berkelebat, menyambar, menerjang, menangkis, mengelak, terpental, terbanting, roboh, terhuyung, melayang, menusuk, menebas, menghantam, menghentakkan, mengerahkan tenaga. Yang dilarang masuk ke naskah: melakukan, dilakukan, terjadi, sejumlah, berbagai, kawasan, kondisi, personel, kegiatan, peristiwa.
+2. **Satu kata kerja pukulan tidak boleh dipakai lebih dari delapan kali dalam satu bab.** Bila “menghantam” sudah muncul delapan kali, sisanya diganti “menyambar”, “menebas”, “menerjang”, “menghentakkan”, atau “membenturkan” sesuai geraknya.
+3. **Penilaian pengarang boleh masuk, tetapi sedikit saja.** Cersil memakai “bukan main”, “lihai”, “dahsyat”, “hebat sekali”; satu bab cukup empat sampai enam tempat, dan hanya pada gerakan yang memang pantas dinilai.
+4. **Kata sambung cersil boleh dipakai tipis:** lantas, maka, tahu-tahu, kiranya, seakan-akan. Paling banyak satu kali per adegan, karena kalau ditumpuk naskahnya berubah menjadi parodi.
+5. **“ia” tetap dipakai, “dia” tidak dicampur.** Koran memakai “ia”, cersil memakai keduanya. Satu naskah harus memilih satu; Bab 1 memakai “ia” sejak awal dan tidak diubah.
+6. **Kata yang tidak ada di ketiga corpus adalah tersangka.** Sebelum memakai kata yang tidak pernah muncul di prosa cersil maupun di koran, tanyakan apakah ada kata Indonesia biasa yang bisa menggantikannya.
+ Karena itu bangun kalimatnya yang saya ambil — panjang, berketerangan di depan, lengkap, tanpa pecahan — sedangkan kosakata dan pilihan citranya tetap kosakata cerita silat: menerjang, berkelebat, terpental, hawa panas, nadi. Kalimat aksi tetap boleh panjang; yang dilarang adalah kalimat yang berhenti sebelum sampai.
+
+
+## Fantasy wajib kelihatan — aturan wajib
+
+Ditetapkan editor 24 Desember 2026: **“pertarungan tehnik yang digunakan terlalu sederhana dan realistis, tidak ada fantasy martial arts nya sama sekali… ini seperti ketika kita melihat kungfu shaolin di dunia nyata, kungfu itu terlihat biasa saja… tapi saat kita membaca tehnik shaolin di novel novel sangat hebat dan megah. realisme dalam novel ini membunuh fantasy.”**
+
+Aturannya:
+
+1. **Setiap pertarungan wajib memuat paling sedikit satu hal yang tidak bisa dilakukan manusia biasa.** Kalau seluruh pertarungan bisa dilakukan orang sungguhan, pertarungan itu belum ditulis.
+2. **Tulis yang terlihat, bukan mekanikanya.** Jangan menjelaskan jangkauan, berat tubuh, dan pijakan seperti buku pedoman. Tulis apa yang tampak dan apa yang terdengar: garis tipis di udara, udara yang memutih, bunyi seperti tali putus, debu yang terangkat.
+3. **Nama teknik muncul sesudah gerakannya terlihat,** bukan sebagai pengganti gerakan.
+4. **Setiap teknik bernama memakai tenaga dalam dan meninggalkan jejak.** Teknik tanpa jejak bukan teknik bernama, melainkan gerakan biasa yang diberi nama.
+5. **Batas teknik ditunjukkan lewat kegagalan yang kelihatan,** bukan lewat penjelasan.
+6. **Fantasy menambah kehebatan, bukan menghapus bahaya.** Bilah baja tetap memotong dan panah tetap membunuh. Aturan ini **tidak boleh** dipakai membatasi kehebatan: bahaya dinaikkan lewat lawan yang lebih kuat, bukan dengan melarang tokoh menjadi hebat.
+
+Rincian sistemnya ada di [Kekuatan.md](Kekuatan.md), termasuk bagian **“Batas yang menyalakan fantasy, bukan yang memadamkannya”** yang menggantikan daftar larangan lama.
+
+**Tangga kekuatan, bukan langit-langit.** Novel ini berkembang dari wuxia menuju xianxia (lihat “Keputusan jangka panjang”), jadi tidak ada satu tingkat pun yang boleh diperlakukan sebagai puncak dunia. Bab 1–4 berdiri di anak tangga 2–3 dari tujuh; di atasnya masih ada inti tenaga, terbang di atas bilah, petir yang dipanggil, dan ujian langit. Rinciannya di [Kekuatan.md](Kekuatan.md).
+
+**Yang dilarang justru sebaliknya.** Jangan menulis pembenaran fisik untuk setiap kehebatan. Larangan “tidak ada orang terbang, tidak ada petir dari langit, tenaga hanya mengubah apa yang bisa dilakukan tangan dan bilah” sempat ditulis lalu **dicabut editor pada 24 Desember 2026** (*“saya tidak setuju aturan ini”*), karena aturan semacam itu membuat fantasy mati di halaman sementara namanya tetap ada di daftar.
+
+**Kegagalan yang harus diingat.** Aturan “bab terasa sebagai novel martial arts/xianxia” sudah ada di `PraKirim.md` §9 sejak awal. Saya memenuhinya secara hurufiah — memberi nama teknik dan menyebut hierarki kekuatan — sambil menulis empat bab tanpa satu pun unsur fantasy. Ini kegagalan yang sama seperti daftar kata terlarang: aturan dipenuhi di atas kertas, bukan di dalam naskah.
+
+## Istilah tenaga: tenaga, hawa, dantian, nadi — dan mengapa bukan *qi*
+
+Ditetapkan 24 Desember 2026 setelah editor menanyakan pilihan kata pada kalimat *“hanya orang yang tenaganya sudah sampai ke kulit”*.
+
+Empat kata itu tidak boleh dipertukarkan, karena masing-masing menunjuk hal yang berbeda:
+
+| Kata | Yang ditunjuk | Contoh pemakaian yang benar |
+| --- | --- | --- |
+| **tenaga** | kekuatan yang disimpan di dalam tubuh dan dipakai | *tenaga dari dantiannya mengalir sampai ke ujung pedang*; *kedua lengannya kehilangan tenaga* |
+| **hawa** | tenaga yang sudah keluar dari tubuh dan terasa di luar kulit | *kulitnya berlapis hawa*; *hawa panas*; *hawa pelindung* |
+| **dantian** | tempat tenaga itu berkumpul | *dantiannya terasa panas seperti dibakar dari dalam* |
+| **nadi** | saluran tenaga di dalam tubuh | *garis itu memutus nadi di dalam lengan lawan* |
+
+**Kesalahan pertama:** menulis *“tenaganya sudah sampai ke kulit”*. Di telinga orang Indonesia, *tenaga* berarti kekuatan otot — sesuatu yang dipakai, bukan sesuatu yang melapisi.
+
+**Kesalahan kedua, yang ditemukan editor sesudahnya:** menggantinya dengan *“kulit laki-laki itu sudah berlapis hawa yang tidak terlihat”*. Ini masih terasa janggal, dan sebabnya dua:
+
+1. **“Hawa” tidak boleh dipakai telanjang.** Tanpa penjelas, *hawa* dalam bahasa Indonesia berarti udara atau cuaca — *hawa dingin*, *hawa pegunungan*, *hawa nafsu*. Jadi *“berlapis hawa”* terbaca seperti orang yang dilapisi udara. *Hawa* hanya boleh muncul dengan penjelas: **hawa panas**, **hawa dingin**, **hawa pelindung**.
+2. **“Berlapis” menuntut benda yang bisa dilihat.** Kita menulis *berlapis emas*, *berlapis cat*, *berlapis baja*. *Berlapis* + kata abstrak selalu terasa dikarang.
+
+**Bentuk yang dipakai sekarang, dan yang menjadi contoh:** *“Hawa panas terasa sampai ke wajah Lin Zhen walaupun jarak mereka masih sepuluh langkah, dan ia tahu apa artinya itu: tenaga laki-laki ini sudah keluar dari tubuhnya dan menyelimuti kulitnya.”* — hawa diberi penjelas (*panas*), dan yang menutupi kulit disebut apa adanya: **tenaga** yang sudah keluar dari tubuh.
+
+**Aturan umumnya:** untuk hal yang tidak bisa ditunjuk, jangan mengarang kata benda baru dan jangan memakai kata sifat sebagai zat. Tulis **akibat yang bisa dilihat atau dirasakan** (air berbelok, panas sampai ke wajah), lalu sebut sebabnya dengan kata yang paling sederhana dan paling sering dipakai (*tenaga*).
+
+**Mengapa bukan *qi*.** Kata *qi*, *zhenqi*, dan *jindan* tidak dipakai di dalam naskah, karena tiga sebab:
+
+1. **Itu kosakata terjemahan, bukan kosakata cersil Indonesia.** Penulis pembanding yang dibaca untuk menetapkan register — Kho Ping Hoo dan cersil Indonesia lain — memakai *tenaga dalam*, *hawa sakti*, *lweekang*, *sin-kang*. *Qi* masuk ke bahasa Indonesia lewat terjemahan novel xianxia, dan memakainya akan memunculkan kembali rasa terjemahan yang justru dikeluhkan editor.
+2. **Kata itu tidak berbahasa Indonesia, sehingga merusak kalimat.** *Qi* harus ditulis *“qi-nya”* atau *“qi di dalam tubuhnya”*, dan bentuk itu asing di dalam kalimat Indonesia.
+3. **Kata itu membocorkan sistem ranah.** `Rancangan.md` menempatkan era kultivasi jauh di depan, dan Pedoman “Peta suara tokoh dan skala kekuatan” melarang menampakkan sistem ranah pada bab pembuka. *dantian* dan *nadi* sudah lama menjadi bagian cersil Indonesia sehingga aman dipakai sejak Bab 1; *qi* tidak.
+
+**Kalau era kultivasi nanti memerlukan istilah baru,** pilih yang berbahasa Indonesia lebih dulu: *hawa murni*, *tenaga murni*, *inti tenaga*. Pinyin hanya boleh muncul sebagai ucapan tokoh asing, dan harus dijelaskan di dalam adegan, bukan di dalam narasi.
 
 ## Hierarki kekuatan — berlaku untuk semua pihak
 
