@@ -1,6 +1,6 @@
 # Progres — Takhta di Atas Tulang Belulang
 
-**3 dari 3.000 bab disetujui · ACC penuh Bab 1–3 diberikan editor pada 24 Desember 2026. Bab 1 di-ACC ulang atas naskah yang ditulis kembali dalam register cerita silat dan disusun mengikuti bangun kalimat artikel koran; naskah resminya kini 9.244 kata isi cerita.**
+**3 dari 3.000 bab disetujui · ACC penuh Bab 1–3 diberikan editor pada 24 Desember 2026. Bab 1 dan Bab 2 di-ACC ulang atas naskah yang ditulis kembali dalam register cerita silat, disusun mengikuti bangun kalimat artikel koran, dan memakai kosakata cersil; naskah resminya kini 9.244 kata (Bab 1) dan 6.312 kata (Bab 2).**
 
 ## Status saat ini
 
@@ -1379,4 +1379,26 @@ Perintah editor: **“KERJAKAN BAB 2.”** Bab 2 ditulis ulang penuh di [Draft/0
 **Yang belum beres dan saya sebut sendiri.** Kalimat di atas 20 kata masih **35 persen**, sedangkan patokan koran 17 persen — lebih tinggi daripada Bab 1 yang 32 persen. Saya sudah memecah sepuluh kalimat terpanjang, tetapi masih ada 37 kalimat di atas 30 kata. Perbaikan berikutnya: memecah kalimat panjang itu tanpa memutus tarikan adegan.
 
 `Novel/002.md` **tidak diubah** dan tetap 6.007 kata; canon Bab 2 baru berganti kalau editor memberi ACC. `Draft/002.md` adalah salinan sumber yang menunggu ACC.
+
+## ACC Bab 2 atas naskah baru — 24 Desember 2026
+
+Perintah editor: **“ACC BAB 2.”**
+
+**Yang dipindahkan.** [Draft/002.md](../Draft/002.md) disalin ke [Novel/002.md](002.md) tanpa satu kata pun diubah; sesudah penyalinan kedua berkas dibandingkan dan hasilnya identik. Naskah lama (6.007 kata) tetap tersimpan di riwayat Git.
+
+**Isi naskah yang kini canon.** **6.312 kata isi cerita**; 447 baris; 1 judul; 5 pemisah `***`; petik melengkung **68 berimbang**; petik lurus 0; konjungsi terlarang di awal kalimat 0; kalimat dengan dua “, dan” 0; rata-rata kalimat narasi **17,2** kata (median 16); kalimat ≤6 kata 12 persen; kalimat di atas 20 kata 35 persen.
+
+**Berkas yang diperbarui pada giliran ini**
+
+- `Novel/002.md` — naskah canon baru.
+- `README.md` — baris tabel Bab 2 kini **6.312** dengan status ACC atas naskah yang ditulis ulang; bagian “Status naskah” menyebut jumlah kata, baris, dan keseimbangan petik.
+- `Kesinambungan.md` — butir “Bab 2 (draf revisi)” menjadi **“Bab 2 (canon, ACC 24 Desember 2026 atas naskah yang ditulis ulang)”**, dengan penegasan bahwa peristiwa, urutan adegan, dialog, luka, dan benda tidak berubah; yang berubah hanya kalimatnya.
+- `CharacterBible.md` — label **“draf revisi”** pada Sun Ke dan Gu Yan dicabut menjadi **canon** dengan rujukan berkas yang benar.
+- `Progres.md` — berkas ini.
+
+**Catatan tentang nomor baris lama.** Tabel-tabel di bagian atas `Progres.md` masih memuat rujukan `Novel/002.md:377` dan sejenisnya. Nomor itu menunjuk naskah canon **sebelum** ACC hari ini; naskah yang berlaku sekarang 447 baris, dan Teknik “Pedang Dua Bayangan” kini ada di `Novel/002.md:347`. Rujukan lama sengaja tidak diubah karena tabel itu mencatat keputusan pada tanggalnya sendiri.
+
+**Yang sengaja tidak dikerjakan.** Terjemahan Inggris Bab 2 **tidak** dibuat karena editor masih menundanya. `webnovel/` tidak disentuh. `Pedoman.md` tidak berubah pada giliran ini.
+
+**Yang masih terbuka.** Bab 3 belum ditulis ulang dan masih kembar dengan `Novel/003.md`. Bab 4 (`Draft/004.md`, 3.374 kata) belum ACC dan belum memakai kosakata cersil. Kalimat di atas 20 kata pada Bab 2 masih 35 persen, lebih tinggi daripada patokan koran 17 persen.
 
