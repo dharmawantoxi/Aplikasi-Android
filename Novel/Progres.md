@@ -18,11 +18,46 @@
 - Pemeriksaan wajib: sejak 24 Desember 2026 setiap bab baru dan setiap revisi wajib melewati seluruh daftar periksa di [PraKirim.md](PraKirim.md), termasuk “Daftar periksa wajib tiap bab (A–H)” di akhir dokumen; hasilnya dicatat dalam daftar temuan internal. Daftar itu dipakai pula untuk menilai Bab 1–3 di bawah ini.
 - Cara memeriksa draf revisi: naskah dibaca ulang paragraf demi paragraf, setiap dialog diuji penutur dan lawan bicaranya, luka dan benda setiap tokoh ditelusuri dari awal sampai akhir bab, keadaan keluar tiap bab dicocokkan dengan masuk bab berikutnya, lalu dijalankan pemeriksaan mekanis (jumlah kata, keseimbangan tanda kutip, spasi, baris kosong, kalimat terulang). Hasil akhirnya ada pada butir “Hasil pemeriksaan terakhir” dan pada “Pemeriksaan ulang menyeluruh putaran kedua” di akhir bagian ini.
 
+## Koreksi kalimat yang saya sebut terbaik di Bab 4 — 24 Desember 2026
+
+Editor menolak penilaian saya atas satu kalimat: **“saya bahkan tidak tahu apa maksud kalimat ini, karena penulisan yang ambigu dan bagaimana kosakata disusun jadi kalimat.”** Editor benar. Kalimat itu saya sebut **kalimat terbaik di seluruh bab**, dan ternyata rusak pada empat tempat sekaligus.
+
+**Kalimat yang dimaksud.** “Kini ia tahu bahwa di bangunan ini ada orang yang hampir mati karena duduk, ada orang yang tidak bisa berdiri karena berdiri, dan ada orang asing yang tahu namanya.”
+
+**Empat kerusakannya.**
+
+1. **Rantai sebabnya hilang pada bagian pertama.** Sun Ke hampir mati bukan karena duduk, melainkan karena duduk sampai dua jahitannya lepas. “Hampir mati karena duduk” terbaca sebagai keterangan bahwa duduk berbahaya.
+2. **Bagian kedua berbunyi sebagai teka-teki.** “Tidak bisa berdiri karena berdiri” adalah tautologi. Pembaca tidak diberi tahu bahwa ia berdiri menghadang pintu dengan paha yang terluka.
+3. **Bagian ketiga tidak sejenis dengan dua yang pertama.** Dua yang pertama adalah kerugian yang dibayar orang lain; yang ketiga adalah ancaman bagi Lin Tian sendiri, sehingga rangkaian tiga itu tidak pernah benar-benar sejajar.
+4. **Bagian ketiga juga salah secara fakta.** Luo Cheng tidak tahu nama Lin Tian — Lin Tian sendiri yang menyebutkannya sesudah ditanya. Yang diketahui Luo Cheng hanyalah bahwa ada anak laki-laki yang dibawa dari pondok kebun batu.
+
+**Akibatnya pada penilaian.** Saya menyebut kalimat itu “tiga kerugian bab ini, dipadatkan, tanpa satu kata berlebih”, lalu menaikkan nilai bab menjadi 8,5 atas dasar itu. Pujian itu keliru dan angka itu tidak sah. Kekuatan bab ini ada tiga, bukan empat.
+
+**Penggantinya.**
+
+> Pagi tadi ia hanya mendengarnya. Sekarang ia tahu apa yang sudah dibayar di bangunan ini. Sun Ke hampir mati karena duduk untuk mencegah anak-anak itu dipindahkan. Gu Yan tidak bisa berdiri lagi karena tadi berdiri menghadang pintu. Laki-laki yang belum pernah melihat wajahnya datang ke ruangan itu mencari anak yang dibawa dari pondok kebun batu.
+
+Lima kalimat pendek, satu pikiran setiap kalimat, rantai sebabnya utuh, dan ancamannya berdiri sendiri di ujung.
+
+**Tiga kalimat lain dengan penyakit yang sama, ditemukan sesudah itu.** Penyakitnya bukan hanya pada kalimat yang dipuji editor, jadi seluruh kalimat pendek bab ini diperiksa satu per satu.
+
+| Sebelum | Sesudah | Kerusakannya |
+| --- | --- | --- |
+| “Perintahnya seluruh regu.” | “Perintahnya untuk seluruh regu.” | Dipadatkan sampai tidak terbaca; tidak ada kata penghubung yang menyambung “perintah” dengan “seluruh regu”. |
+| “Tabib yang menggantungnya di sana sejak pagi.” | “Tabib sudah menggantungkan pedang itu di sana sejak pagi.” | Tidak berpredikat; terbaca sebagai keterangan yang menggantung, bukan kalimat. |
+| “Kau anak yang berhitung.” | “Kau anak yang suka berhitung.” | “Anak yang berhitung” bukan frasa yang dipakai sehari-hari; pembaca bisa membacanya sebagai soal ilmu hitung. |
+
+**Aturan baru yang dipasang.** `Pedoman.md` mendapat pola kegagalan bernama **“Kalimat padat yang memutus rantai sebabnya”** dengan tiga aturan: setiap “karena” harus diikuti perbuatan yang bisa dibayangkan, bukan kata kerja telanjang; tiga hal tidak boleh disusun sejajar bila yang ketiga bukan jenis yang sama; dan setiap kalimat harus punya predikat. `PraKirim.md` mendapat empat butir daftar periksa untuk ketiga aturan itu.
+
+**Pemeriksaan seluruh naskah.** Pola “karena + kata kerja telanjang” dan tautologi “X karena X” dicari di keempat bab. Di Bab 1–3 tidak ditemukan. Di Bab 4 hanya pada kalimat yang sudah diganti.
+
+**Keadaan sesudah koreksi.** **3.230 kata isi cerita**; tanda petik melengkung 97 berimbang, tanda petik lurus ASCII 0; spasi ganda 0, spasi akhir baris 0, baris kosong berturut-turut 0; konjungsi terlarang di awal kalimat 0; “ambang” 0; “diayunkan” 0. Porsi dialog 1.103 kata atau 34,1% dalam 97 giliran. **Bab 4 tetap draf dan belum ACC**; naskah resmi Bab 1–3 tidak disentuh.
+
 ## Penilaian dan perbaikan ketegangan Bab 4 — 24 Desember 2026
 
 Editor meminta **“nilai apakah bab ini menarik untuk dibaca”**. Bab dinilai dengan enam aspek, bukan dengan daftar periksa. Hasilnya **7,5 dari 10**: menarik, tetapi belum menegangkan. Kejelasan dan kesinambungan mendapat 9; ketegangan hanya 6. Pemeriksaan mekanis sebelumnya memang lulus semua, jadi penilaian ini murni soal bentuk cerita.
 
-**Yang dinilai sudah bekerja.** Konfliknya kecil dan bisa dilihat — satu pintu. Lin Tian menjual kesaksiannya dengan benar dan diam-diam berbicara mewakili Lin Bo juga. Tekniknya menang karena sebab yang kelihatan, lalu sebab itu diambil darinya. Kalimat terkuat tetap “ada orang yang hampir mati karena duduk, ada orang yang tidak bisa berdiri karena berdiri, dan ada orang asing yang tahu namanya.”
+**Yang dinilai sudah bekerja.** Konfliknya kecil dan bisa dilihat — satu pintu. Lin Tian menjual kesaksiannya dengan benar dan diam-diam berbicara mewakili Lin Bo juga. Tekniknya menang karena sebab yang kelihatan, lalu sebab itu diambil darinya. Kalimat yang saya sebut terkuat ketika itu ternyata rusak dan sudah diganti; koreksinya ada pada bagian di atasnya.
 
 **Tujuh kelemahan yang ditemukan.** (1) Luo Cheng menyerah pada balasan kedua, sehingga ketegangan meja negosiasi hilang dan bluff Lin Tian tidak pernah diuji. (2) Ide batas teknik disebut **tiga kali** — paragraf narasi, kesimpulan Lin Tian, lalu ucapan Gu Yan. (3) Bab berhenti mendorong sejak kata ke-1.813 dari 3.162 karena tiga ketenangan berturut-turut: latihan kaki, penjelasan teknik, peringatan Han Yu. (4) Antagonis yang sopan di tempat ia seharusnya berbahaya; ia pergi sambil memuji Lin Tian. (5) Ma Yao dinamai lalu dibuang sesudah satu kalimat. (6) Lima anak bernama tetapi hampir tidak bekerja. (7) Misteri keping ditunjuk dengan jari telunjuk narator.
 

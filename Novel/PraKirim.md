@@ -283,6 +283,10 @@ Baca ulang utuh tanpa mengandalkan catatan. Di mana pembaca kehilangan arah, per
 - [ ] Tidak ada kata benda yang berdiri sendiri padahal orang menyebutnya lengkap (misalnya “ambang” tanpa “pintu”).
 - [ ] Tidak ada penjelasan abstrak yang ditempelkan ke dalam adegan; prinsip gerakan terlihat sebagai gerakan, bukan sebagai keterangan atau penyangkalan.
 - [ ] Tidak ada kata ganti yang rujukannya bisa jatuh ke dua tokoh.
+- [ ] Tidak ada kalimat padat yang memutus rantai sebabnya: setiap “karena” diikuti perbuatan yang bisa dibayangkan, bukan kata kerja telanjang (“hampir mati karena duduk”).
+- [ ] Tidak ada tiga hal yang disusun sejajar bila yang ketiga bukan jenis yang sama dengan dua yang pertama.
+- [ ] Setiap kalimat punya predikat; tidak ada pecahan yang terbaca sebagai keterangan menggantung.
+- [ ] Tidak ada kata yang dipadatkan sampai tidak terbaca (“Perintahnya seluruh regu”).
 - [ ] Hasil uji ini dicatat terpisah dari pemeriksaan mekanis. **Lulus pemeriksaan mekanis tidak boleh dipakai sebagai alasan untuk melewatkan uji baca.**
 - [ ] Apakah sebutan hubungan dan gelar sudah benar-benar terbentuk dalam cerita?
 - [ ] Setelah perbaikan bahasa, apakah seluruh bab dibaca ulang untuk memastikan alur, POV, dan kesinambungan tidak rusak?
