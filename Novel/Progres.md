@@ -28,7 +28,7 @@ Karena perbaikannya menyangkut irama seluruh narasi, Bab 1 ditulis ulang penuh, 
 
 | Ukuran | Sebelum | Sesudah |
 |---|---:|---:|
-| Kata isi cerita | 7.918 | **8.326** |
+| Kata isi cerita | 7.918 | **8.303** |
 | Kalimat narasi | 859 | 693 |
 | Kalimat narasi ≤6 kata | 426 (50%) | **258 (37%)** |
 | “menempel” | 4 | **0** |
@@ -42,6 +42,16 @@ Angka 37% sekarang setara dengan draf Bab 4 yang sudah ditulis ulang (40%), jadi
 **Kalimat yang selama ini ditandai dan kini diselesaikan.** `Novel/001.md` memuat *kata pulang tidak lagi menunjuk ke sebuah tempat yang masih berdiri*, kalimat kiasan yang menggantikan fakta dan sudah lama tercatat belum diselesaikan. Atas perintah “perbaiki bab 1-3” kalimat itu diganti pernyataan langsung: *Ia hanya tahu bahwa sejak malam itu tidak ada lagi rumah yang bisa ia tuju.* Perubahan ini hanya ada di draf, belum di naskah canon.
 
 **Hasil pemeriksaan.** 1 judul, 9 pemisah `***`; tanda petik melengkung 222 berimbang, tanda petik lurus 0; konjungsi terlarang di awal kalimat 0; kata “jurus” 0; “ambang” 0 (yang terhitung hanya “lambang”); “diayunkan” 0; bentuk tidak baku 0; pleonasme 0; “pada” 0; sepuluh “daripada” semuanya perbandingan; titik koma 11, semuanya menyambung klausa mandiri sehingga sesuai EYD.
+
+**Realisme: diperiksa dan dibersihkan, 24 Desember 2026.** Editor bertanya apakah soal realisme sudah diperbaiki juga. Dua hal berbeda diperiksa terpisah.
+
+*Pertama, batas realisme.* Bab 1 tetap tanpa satu pun unsur fantasy: “tenaga dalam” 0, “dantian” 0, “aura” 0, “sinar” 0, “melayang” 0. Satu-satunya “nadi” ada di dalam nama Teknik “Halilintar Pemutus Nadi”, dan “kabut” hanya perbandingan pada asap. Bab 1–3 tetap realistis; yang fantasy hanya Bab 4.
+
+*Kedua, sisa gaya forensik.* Inilah yang belum dibereskan pada penulisan ulang kemarin. Narasi Bab 1 masih memuat pemeriksaan jaringan tubuh seperti laporan tabib, dan itu penyakit yang sama dengan kebiasaan lama menjadikan fisika sebagai pembenaran. Tujuh kalimat diperbaiki: “sampai tulang di pelipisnya pecah”, “tulang dan uratnya terpotong”, “sampai tengkoraknya retak”, “memotong sampai ke tulang”, “memutus urat penggerak jari”, “lutut itu terlepas dari tempatnya”, serta “sehingga tenaganya berasal dari berat pedang itu sendiri”. Semuanya diganti akibat yang bisa dilihat: *lengan itu terkulai*, *genggaman terlepas sehingga tombak jatuh*, *lutut bengkok ke samping*, *pedang jatuh tegak lurus dari atas*.
+
+Yang **tidak** diubah: sebutan “di bawah tulang rusuk”. Itu bukan istilah kedokteran, melainkan penunjuk tempat yang dipakai konsisten di Bab 2 dan Bab 3 untuk melacak luka Sun Ke, jadi mengubahnya justru merusak kesinambungan. Panjang Bab 1 sekarang **8.303 kata isi cerita**.
+
+Sisa gaya forensik yang sama masih ada di Bab 2 (6 kalimat) dan Bab 3 (8 kalimat), misalnya “tidak ada tanda tulang patah”; keduanya dibereskan saat kedua bab itu ditulis ulang.
 
 **Batas yang dijaga.** [Novel/001.md](001.md) **tidak diubah** dan tetap 7.918 kata. Revisi ini hidup di [Draft/001.md](../Draft/001.md) sampai editor memberi ACC ulang. Bab 2 dan Bab 3 belum disentuh; keduanya dikerjakan dengan cara yang sama pada giliran berikutnya, satu bab per giliran, sesuai aturan satu bab penuh per giliran di `README.md`.
 
