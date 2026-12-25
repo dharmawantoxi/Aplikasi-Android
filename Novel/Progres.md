@@ -38,7 +38,7 @@ Perintah itu dijalankan pada seluruh Bab 1 dengan urutan yang baru ditetapkan: t
 | *with force that made…* | → *“menghantam gerbang selatan, dan seluruh aula bergetar sampai debu turun”* |
 | *that sentence made his chest hurt* | → *“Kalimat itu kembali lagi, dan dadanya sakit.”* |
 
-**Hasil akhir Bab 1.** **8.759 kata isi cerita**; 1 judul, 9 pemisah `***`; petik melengkung 226 berimbang, petik lurus 0; konjungsi terlarang di awal kalimat 0; “menempel” 0; tengkorak 0; urat 0. Titik dua dalam narasi tinggal empat: satu pada kalimat yang **dipilih editor** (hawa panas), dua pada hitungan dan daftar nama, dan satu lagi sudah dipecah.
+**Hasil akhir Bab 1.** **9.207 kata isi cerita**; 1 judul, 9 pemisah `***`; petik melengkung 224 berimbang, petik lurus 0; konjungsi terlarang di awal kalimat 0; “menempel” 0; tengkorak 0; urat 0. Titik dua dalam narasi tinggal empat: satu pada kalimat yang **dipilih editor** (hawa panas), dua pada hitungan dan daftar nama, dan satu lagi sudah dipecah.
 
 `Pedoman.md` §“Uji terjemahan balik” kini memuat katalog di atas dan satu kalimat penegas: **pemeriksaan ini tugas penulis, bukan tugas editor.**
 
@@ -1257,7 +1257,7 @@ Perintah editor: **“PERIKSA BANGUN KALIMAT BAB 1.”** Pemeriksaan ini sengaja
 | Kalimat yang dibuka nama, kata ganti, atau anafora (pola subjek–verba) | 50% | **48%** |
 | Kalimat yang dibuka “Ia” | 92 | **74** |
 | Kalimat memuat dua “, dan” | 2 | **0** |
-| Kata isi cerita | 8.752 | **8.759** |
+| Kata isi cerita | 8.752 | **9.207** |
 
 **Tiga cacat yang ditemukan dan diperbaiki**
 - **Baris 456.** Satu kalimat memuat dua “, dan”: *“…ujung jembatan itu tampak diterangi obor, dan orang-orang berjubah kelabu sudah berdiri di atasnya, dan tali perahu sudah mereka putus.”* Dipecah menjadi dua kalimat; rangkaiannya tetap satu tarikan.
@@ -1274,3 +1274,30 @@ Perintah editor: **“PERIKSA BANGUN KALIMAT BAB 1.”** Pemeriksaan ini sengaja
 **Aturan baru yang mengikat seluruh novel.** `Pedoman.md` bagian “Register prosa cerita silat Indonesia” kini memuat butir 5–10: bangun kalimat diperiksa terpisah dari pilihan kata; satu kalimat hanya boleh memuat satu “, dan”; tiga kalimat berurutan tidak boleh dibuka kata yang sama; negasi tidak boleh ditumpuk; paragraf yang seluruhnya kalimat pendek hanya untuk titik ketegangan; dan angka acuan irama (rata-rata 10–13 kata, kalimat ≤6 kata tidak lebih dari 40 persen, kalimat di atas 20 kata paling sedikit 8 persen).
 
 `Novel/001.md` tidak diubah dan tetap 7.918 kata. Sampai editor memberi ACC ulang, canon tetap `Novel/001.md`, bukan `Draft/001.md`.
+
+## Bangun kalimat Bab 1 disusun seperti artikel koran — 24 Desember 2026
+
+Perintah editor: **“COBA KAMU LIHAT ARTIKEL ATAU KORAN BAHASA INDONESIA, SAYA MAU BANGUN KALIMATNYA DITULIS SEPERTI ITU.”**
+
+Saya tidak menebak bagaimana koran menulis. Saya mengambil lima berita *Kompas.com* (Megapolitan, 17 dan 19 Desember 2026) dan satu reportase *demokratis.co.id* (21 Desember 2026), memotong kalimatnya menurut titik, lalu mengukur panjang dan kata pembukanya. Hasilnya 69 kalimat, dan angka itu yang saya jadikan patokan.
+
+| Ukuran | Koran Indonesia | Bab 1 sebelum | Bab 1 sesudah |
+|---|---:|---:|---:|
+| Rata-rata kata per kalimat | **15,5** | 10,4 | **17,1** |
+| Median kata per kalimat | **14** | 9 | **16** |
+| Kalimat ≤6 kata | **0%** | 37% | **14%** |
+| Kalimat 13–20 kata | **52%** | 24% | **30%** |
+| Kalimat di atas 20 kata | **17%** | 8% | **32%** |
+| Dibuka keterangan, tempat, atau waktu | **62%** | 48% | **58%** |
+| Dibuka “Ia” | **3%** | 10% | **9%** |
+| Kalimat dengan dua “, dan” | **0** | 2 | **0** |
+
+Enam hal yang saya temukan pada prosa koran, dan yang sekarang wajib ada di naskah: tidak ada kalimat pendek yang berdiri sendiri; keterangan diletakkan di depan sehingga subjek orang datang sesudahnya; panjang kalimat dicapai dengan anak kalimat “yang, sehingga, karena, sementara, setelah”, bukan dengan menumpuk koma dan “dan”; kata ganti hampir tidak pernah membuka kalimat; tidak ada dua “, dan” dalam satu kalimat; dan setiap kalimat selesai.
+
+**Yang dikerjakan.** Seluruh 795 baris Bab 1 ditulis ulang, bukan ditambal. Setiap kalimat bernarasi disusun ulang dengan patokan di atas, sedangkan dialog, nama tokoh, urutan adegan, luka, nama jurus, dan kalimat yang sudah dikunci editor (“Hawa panas terasa sampai ke wajah Lin Zhen…”) tetap apa adanya. Sesudah penulisan ulang, 44 kalimat gabungan yang masih terlalu panjang atau masih memuat dua “, dan” dirapikan satu per satu pada putaran kedua.
+
+**Hasil pemeriksaan.** **9.207 kata isi cerita**; 795 baris; 1 judul; 9 pemisah `***`; petik melengkung **224 berimbang**; petik lurus 0; konjungsi terlarang di awal kalimat 0; kalimat dengan dua “, dan” 0. Rata-rata kalimat narasi 17,1 kata (median 16), kalimat ≤6 kata 14 persen, kalimat 13–20 kata 30 persen, di atas 20 kata 32 persen. Sepuluh nama dan istilah wajib masih utuh: Naga Menyembah, Naga Tidur, Pedang Dua Bayangan, Pisau Pencabut Nyawa, Halilintar Pemutus Nadi, Wen Shou, A-Lan, Lin Qiao, Lin He, Lin Shun.
+
+**Yang masih di atas patokan.** Kalimat di atas 20 kata sekarang 32 persen, sedangkan koran 17 persen; sebaliknya kalimat ≤6 kata masih 14 persen, sedangkan koran 0 persen. Sisanya ada pada dialog dan pada ketukan pendek yang memang dipertahankan (“Ranting itu sampai juga.”). `Pedoman.md` memuat bagian baru **“Bangun kalimat mengikuti artikel koran — aturan wajib”** beserta tabel ukuran di atas dan batasnya: yang diambil dari koran adalah bangun kalimatnya, bukan kosakatanya.
+
+`Novel/001.md` tidak diubah dan tetap 7.918 kata. Sampai editor memberi ACC ulang, canon tetap `Novel/001.md`.

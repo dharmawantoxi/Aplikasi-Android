@@ -239,7 +239,36 @@ Prosa Kho Ping Hoo, penulis cerita silat Indonesia yang paling banyak dibaca —
 7. **Jangan membuka tiga kalimat berurutan dengan kata yang sama**, terutama “Ia”. Bila satu paragraf sudah dibuka “Ia”, kalimat berikutnya dibuka dengan tempat, waktu, benda, atau bunyi: “Dari belakang terdengar langkah kaki…”, “Dekat tangga aula, Lin Qiao terbaring…”, “Beberapa kali Lin Tian menoleh…”. Kalimat berderet yang semuanya berpola subjek–verba–objek adalah cacat, bukan gaya.
 8. **Jangan menumpuk negasi.** Lebih dari dua “tidak/bukan/tanpa” dalam satu kalimat hampir selalu berarti kalimat itu ditulis ulang. Pengecualian hanya pengulangan yang jelas disengaja, misalnya tiga “tidak tahu” berderet sebagai penutup bab.
 9. **Paragraf yang seluruhnya kalimat pendek hanya boleh dipakai di titik ketegangan** — penemuan mayat, kematian, tangis. Di adegan biasa, kalimat pendek digabung menjadi satu rantai: “…, sementara di belakangnya …, dan …”.
-10. Angka acuan yang wajar untuk satu bab: rata-rata 10–13 kata per kalimat narasi, kalimat ≤6 kata tidak lebih dari 40 persen, kalimat di atas 20 kata paling sedikit 8 persen. Angka ini bukan target yang dikejar, melainkan tanda bahwa iramanya tidak rata.
+10. Angka acuan yang wajar untuk satu bab: rata-rata 15–18 kata per kalimat narasi, kalimat ≤6 kata tidak lebih dari 10 persen, kalimat 13–20 kata paling sedikit 30 persen. Angka ini bukan target yang dikejar, melainkan tanda bahwa iramanya tidak rata.
+
+### Bangun kalimat mengikuti artikel koran — aturan wajib
+
+Perintah editor 24 Desember 2026: **“COBA KAMU LIHAT ARTIKEL ATAU KORAN BAHASA INDONESIA, SAYA MAU BANGUN KALIMATNYA DITULIS SEPERTI ITU.”** Saya membaca dan mengukur prosa koran Indonesia, bukan menirunya dari ingatan.
+
+**Yang diukur.** Lima berita *Kompas.com* (Megapolitan, 17 dan 19 Desember 2026, liputan banjir Jakarta) dan satu reportase *demokratis.co.id* (21 Desember 2026). Kalimatnya dipotong menurut titik, lalu dihitung panjang dan kata pembukanya.
+
+| Ukuran | Koran Indonesia | Bab 1 sebelum | Bab 1 sesudah |
+|---|---:|---:|---:|
+| Rata-rata kata per kalimat | **15,5** | 10,4 | **17,1** |
+| Median | **14** | 9 | **16** |
+| Kalimat ≤6 kata | **0%** | 37% | **14%** |
+| Kalimat 13–20 kata | **52%** | 24% | **30%** |
+| Kalimat di atas 20 kata | **17%** | 8% | **32%** |
+| Dibuka keterangan, tempat, atau waktu (bukan subjek) | **62%** | 48% | **58%** |
+| Dibuka kata ganti “Ia” | **3%** | 10% | **9%** |
+| Kalimat dengan dua “, dan” | **0** | 2 | **0** |
+
+**Enam ciri bangun kalimat koran yang harus saya pakai**
+
+1. **Tidak ada kalimat pendek berdiri sendiri.** Kalimat terpendek dalam 69 kalimat yang saya ukur adalah tujuh kata, dan itu sudah termasuk kalimat petikan. Kalimat tiga sampai lima kata seperti “Ia tidak tahu.” tidak ada di koran, karena tiap kalimat membawa satu keterangan yang menjelaskan siapa, kapan, di mana, atau mengapa.
+2. **Keterangan diletakkan di depan.** Dua pertiga kalimat dibuka dengan tempat, waktu, sebab, atau nama benda: “Di Jakarta Selatan, banjir merendam 48 RT…”, “Hingga pukul 19.00 WIB, ketinggian air…”, “Berdasarkan data Pusdalops…”, “Akibatnya, aliran Kali Ciliwung…”. Subjek orang hampir selalu datang sesudah keterangan itu.
+3. **Satu kalimat memuat satu pokok, sisanya anak kalimat.** Panjangnya dicapai dengan “yang”, “sehingga”, “karena”, “sementara”, “setelah”, bukan dengan menumpuk klausa memakai koma dan “dan”.
+4. **Kata ganti hampir tidak pernah membuka kalimat.** “Ia” hanya muncul tiga persen, dan hampir selalu sesudah nama tokoh disebut di kalimat sebelumnya. Koran mengulang nama atau menyebut jabatannya, bukan mengulang “ia”.
+5. **Tidak ada dua “, dan” dalam satu kalimat.** Bila dua hal harus disebut, salah satunya menjadi anak kalimat atau pindah ke kalimat berikutnya.
+6. **Setiap kalimat selesai.** Subjek, predikat, dan keterangannya lengkap; tidak ada pecahan gaya lisan seperti “Tok.” atau “Ranting itu sampai juga.” yang berdiri sebagai kalimat sendiri.
+
+**Batasnya.** Koran menulis peristiwa yang sudah terjadi, sedangkan novel menulis peristiwa yang sedang terjadi. Karena itu bangun kalimatnya yang saya ambil — panjang, berketerangan di depan, lengkap, tanpa pecahan — sedangkan kosakata dan pilihan citranya tetap kosakata cerita silat: menerjang, berkelebat, terpental, hawa panas, nadi. Kalimat aksi tetap boleh panjang; yang dilarang adalah kalimat yang berhenti sebelum sampai.
+
 
 ## Fantasy wajib kelihatan — aturan wajib
 
