@@ -6,6 +6,57 @@
 >
 > Setelah Pedoman dibaca utuh, baca `PraKirim.md` dan semua dokumen serta naskah lain yang diwajibkan atau relevan. README ini hanya petunjuk navigasi dan prosedur; tidak menggantikan, membatasi, atau mengesampingkan Pedoman.
 
+## Peraturan kerja — menulis, mengoreksi, meninjau
+
+**Aturan nol: repositori adalah satu-satunya sumber kebenaran.** Ingatan agen, ringkasan percakapan, dan kebiasaan dari giliran sebelumnya **bukan** acuan. Setiap kali mulai bekerja — menulis bab baru, mengoreksi naskah, menjawab pertanyaan editor, atau mengubah berkas apa pun — buka branch kerja, lalu baca berkasnya dari repo. Bila ingatan berbeda dengan isi berkas, **berkas yang menang**. Bila berkas tidak mengatur sesuatu, jangan mengarang aturan di tengah pekerjaan; catat pertanyaannya dan tanyakan kepada editor.
+
+**Berkas mana yang wajib dibaca untuk pekerjaan apa**
+
+| Pekerjaan | Wajib dibaca lebih dulu | Bagian `Pedoman.md` yang mengikat |
+|---|---|---|
+| Menulis bab baru | `Pedoman.md` utuh, `PraKirim.md` (Gerbang A–F dan daftar periksa A–H), `Rancangan.md`, `Kekuatan.md`, `Kesinambungan.md`, `CharacterBible.md`, `Teknik.md`, `Progres.md`, bab canon terakhir | “Register prosa cerita silat Indonesia”, “Bangun kalimat mengikuti artikel koran”, “Kosakata: kata mana yang lebih bagus”, “Fantasy wajib kelihatan”, “Istilah tenaga”, “Peta suara tokoh” |
+| Mengoreksi naskah | `Pedoman.md` utuh, `PraKirim.md`, `Progres.md` (bagian pekerjaan terakhir), naskah yang dikoreksi | “Uji terjemahan balik”, “Uji enak dibaca”, “Pemeriksaan wajib setiap bab dan revisi”, “Audit kontradiksi dan kesinambungan” |
+| Menjawab pertanyaan editor | `Pedoman.md` bagian yang bersangkutan, naskah yang ditanyakan, `Kekuatan.md` bila menyangkut tenaga | Bagian yang sedang ditanyakan, apa adanya |
+| Menerjemahkan | `webnovel/README.md`, `webnovel/Glossary.md`, `Pedoman.md` | “Pembagian bab terjemahan untuk platform WebNovel” |
+| Mengubah aturan | `Pedoman.md`, `PraKirim.md`, `Progres.md` | seluruh bagian yang bersangkutan |
+
+**Prosedur menulis bab baru**
+
+1. `git fetch` branch kerja, lalu baca `Pedoman.md` dari awal sampai akhir. Ringkasan dan ingatan tidak dipakai.
+2. Baca `PraKirim.md` Gerbang A–F dan daftar periksa A–H.
+3. Baca `Rancangan.md`, `Kekuatan.md`, `Kesinambungan.md`, `CharacterBible.md`, `Teknik.md` untuk fakta yang mengikat.
+4. Baca bab canon terakhir dari `Novel/` supaya keadaan tokoh, luka, dan benda bersambung.
+5. Tetapkan fungsi adegan lebih dulu, dialog belakangan (Gerbang B).
+6. Tulis satu bab penuh, simpan di `Draft/NNN.md`, minimal 2.500 kata isi cerita.
+7. Jalankan seluruh pemeriksaan `PraKirim.md` dan ukur hasilnya dengan skrip, bukan dengan perasaan: jumlah kata, petik, konjungsi awal kalimat, panjang kalimat, kalimat dengan dua “, dan”, kata kerja pukulan.
+8. Tulis hasilnya di `Progres.md` pada giliran yang sama. Pekerjaan yang tidak tercatat dianggap belum dikerjakan.
+
+**Prosedur mengoreksi naskah**
+
+1. Baca `Pedoman.md` dan `PraKirim.md` lebih dulu; jangan mengandalkan daftar kesalahan yang diingat dari giliran sebelumnya.
+2. Cari cacatnya sendiri. Editor tidak bertugas menemukan cacat; tugasnya menilai hasil. Jangan menunggu perintah untuk memeriksa.
+3. Periksa berlapis: pilihan kata, bangun kalimat, register cersil, terjemahan balik, kesinambungan luka dan benda, lalu kaidah EYD.
+4. Perbaiki hanya yang terbukti cacat, dan sebutkan alasannya. Jangan mengubah kalimat yang sudah diputuskan editor.
+5. Periksa ulang sesudah memperbaiki; perbaikan bisa menimbulkan cacat baru.
+6. Hitung ulang seluruh angka dan tulis di `Progres.md`.
+7. Jangan menyentuh `Novel/001.md`–`Novel/003.md` atau `webnovel/` tanpa ACC atau perintah editor.
+
+**Prosedur melapor kepada editor**
+
+1. Beri tautan yang bisa diklik: berkas di GitHub pada branch kerja, dan bila perlu berkas pembanding.
+2. Sebut jumlah kata isi cerita, jumlah baris, jumlah pemisah `***`, keseimbangan petik, dan status ACC atau belum.
+3. Sebutkan cacat yang ditemukan **beserta yang belum diperbaiki**, tanpa membesarkan jumlah temuan.
+4. Jangan membela kalimat yang editor rasa janggal. Perbaiki.
+
+**Larangan yang berlaku setiap giliran**
+
+- Mengandalkan ingatan agen, ringkasan percakapan, atau berkas di luar repo sebagai acuan aturan.
+- Menulis dari daftar kata terlarang saja lalu menyatakan lulus; kelulusan harus datang dari pemeriksaan berlapis.
+- Memindahkan draf ke `Novel/` sebelum ACC.
+- Mengubah naskah yang sudah ACC tanpa perintah editor.
+- Menyebut atau membocorkan isi yang belum terbit kepada pembaca.
+- Menutup pekerjaan dengan pertanyaan “mana yang salah”; pemeriksaan adalah tugas penulis.
+
 ## Status proyek
 
 Penulisan ulang telah dimulai. **3 dari 3.000 bab telah mendapat ACC penuh pada 24 Desember 2026** dan menjadi canon. ACC Bab 1–3 diberikan tiga kali pada hari yang sama, terakhir sesudah perbaikan kalimat.
@@ -58,7 +109,7 @@ Jumlah kata dihitung berdasarkan pemisahan spasi, tanpa judul, pemisah adegan, a
 
 ## Instruksi melanjutkan proyek
 
-Untuk setiap pekerjaan, baca seluruh Pedoman terlebih dahulu, lalu PraKirim dan dokumen acuan terkait. Lanjutkan dari naskah canon dan draf aktif yang belum dibatalkan. Jangan menentukan versi aktif dari nomor berkas tertinggi. Jangan membaca atau menggunakan draf lama yang telah dibatalkan. Tulis satu bab penuh per giliran (minimal 2.500 kata isi cerita), simpan draf di `Draft/`, lakukan audit menyeluruh, lalu serahkan tautan, jumlah kata, dan status. Jangan memindahkan draf ke `Novel/` sebelum ACC. Setelah ACC, pindahkan naskah yang disetujui tanpa mengubah prosa dan perbarui catatan serta terjemahan sesuai Pedoman.
+Prosedur lengkapnya ada di bagian **“Peraturan kerja — menulis, mengoreksi, meninjau”** di atas; ringkasannya di sini. Untuk setiap pekerjaan, baca seluruh Pedoman terlebih dahulu, lalu PraKirim dan dokumen acuan terkait. Lanjutkan dari naskah canon dan draf aktif yang belum dibatalkan. Jangan menentukan versi aktif dari nomor berkas tertinggi. Jangan membaca atau menggunakan draf lama yang telah dibatalkan. Tulis satu bab penuh per giliran (minimal 2.500 kata isi cerita), simpan draf di `Draft/`, lakukan audit menyeluruh, lalu serahkan tautan, jumlah kata, dan status. Jangan memindahkan draf ke `Novel/` sebelum ACC. Setelah ACC, pindahkan naskah yang disetujui tanpa mengubah prosa dan perbarui catatan serta terjemahan sesuai Pedoman.
 
 ## Setelah bab mendapat ACC
 

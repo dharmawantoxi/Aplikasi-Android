@@ -20,6 +20,8 @@ Sebelum menulis, melanjutkan, merevisi, menerjemahkan, atau mengubah naskah, buk
 
 Baca README utama, README Novel, Pedoman.md, PraKirim.md, Kesinambungan.md, Rancangan.md, Progres.md, CharacterBible.md, glosarium dan aturan terkait, serta naskah sumber dan bab yang bersambung. Periksa dokumen tambahan yang dirujuk oleh aturan atau diperlukan untuk pekerjaan tersebut. Pastikan status ACC/draf, sumber canon, nomor bab, usia tokoh, waktu, lokasi, luka, hubungan, pengetahuan tokoh, dan konsekuensi terbuka sebelum menyusun kalimat pertama.
 
+Prosedur kerjanya, termasuk daftar berkas yang wajib dibaca untuk tiap jenis pekerjaan, ditulis di `README.md` bagian **“Peraturan kerja — menulis, mengoreksi, meninjau”**. Pedoman ini menetapkan isi aturannya; README menetapkan urutan pekerjaannya.
+
 Untuk revisi yang tampak kecil sekalipun, ambil versi terbaru berkas yang akan diubah dan periksa konteks sebelum serta sesudah bagian sasaran. Jika repositori atau berkas penting tidak dapat diakses, jangan berpura-pura sudah memeriksanya dan jangan menulis berdasarkan tebakan; jelaskan kendalanya. Setelah mengubah berkas, ambil ulang versi remote untuk memastikan isi dan tautannya benar sebelum menyatakan pekerjaan selesai.
 
 ## Pedoman editorial kerja

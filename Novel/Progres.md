@@ -1321,3 +1321,19 @@ Perintah editor: **“KOSAKATANYA JUGA SAYA MAU LIHAT LEBIH BAGUS MANA.”** Unt
 **Hasil pemeriksaan.** **9.244 kata isi cerita**; 795 baris; 1 judul; 9 pemisah `***`; petik melengkung 224 berimbang; petik lurus 0; konjungsi terlarang di awal kalimat 0; kalimat dengan dua “, dan” 0; rata-rata kalimat narasi 17,1 kata; kalimat ≤6 kata 14 persen.
 
 `Pedoman.md` memuat bagian baru **“Kosakata: kata mana yang lebih bagus — aturan wajib”** dengan tabelnya dan enam aturan, termasuk larangan memakai satu kata kerja pukulan lebih dari delapan kali per bab. `Novel/001.md` tidak diubah dan tetap 7.918 kata.
+
+## Peraturan kerja ditulis di README — 24 Desember 2026
+
+Perintah editor: **“SAYA INGIN DIREADME KAMU TULIS PERATURAN SAAT MENULIS, KOREKSI, DLL JANGAN MENGANDALKAN INGATAN DARI AGENT, TAPI BACA PEDOMAN.MD DIREPO.”**
+
+`README.md` kini memuat bagian **“Peraturan kerja — menulis, mengoreksi, meninjau”** yang berdiri sebelum bagian status, dengan isi:
+
+- **Aturan nol:** repositori adalah satu-satunya sumber kebenaran; ingatan agen, ringkasan percakapan, dan kebiasaan giliran sebelumnya bukan acuan; bila ingatan berbeda dengan berkas, berkas yang menang; bila berkas tidak mengatur, jangan mengarang aturan.
+- **Tabel berkas wajib baca** untuk lima jenis pekerjaan (menulis bab baru, mengoreksi, menjawab pertanyaan editor, menerjemahkan, mengubah aturan), lengkap dengan bagian `Pedoman.md` yang mengikat tiap pekerjaan.
+- **Prosedur menulis bab baru, delapan langkah**, mulai dari `git fetch` dan membaca Pedoman utuh sampai mencatat hasil di `Progres.md` pada giliran yang sama.
+- **Prosedur mengoreksi, tujuh langkah**, termasuk kewajiban mencari cacat sendiri dan larangan menyentuh naskah ACC.
+- **Prosedur melapor:** tautan yang bisa diklik, jumlah kata, status ACC, dan kewajiban menyebut cacat yang belum diperbaiki tanpa membesarkan jumlah temuan.
+- **Daftar larangan** setiap giliran, termasuk mengandalkan ingatan sebagai acuan aturan dan menutup pekerjaan dengan pertanyaan “mana yang salah”.
+
+`Pedoman.md` bagian “Kewajiban membaca repositori sebelum setiap pekerjaan” kini merujuk balik ke bagian README itu: Pedoman menetapkan isi aturannya, README menetapkan urutan pekerjaannya. Tidak ada naskah yang berubah pada giliran ini; `Draft/001.md` tetap 9.244 kata dan `Novel/001.md` tetap 7.918 kata.
+
