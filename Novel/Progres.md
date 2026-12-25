@@ -12,11 +12,27 @@
 - Bab 3 — **Gerbang di Ujung Aliran** — naskah revisi mendapat **ACC penuh pada 24 Desember 2026** dan menjadi canon melalui [Novel/003.md](003.md). Sumber yang disetujui: [Draft/003.md](../Draft/003.md). Jumlah kini **5.907 kata isi cerita** (sebelumnya 5.143, lalu 5.906). ACC dikonfirmasi kembali sesudah 29 kalimatnya diperbaiki. Dihitung berdasarkan pemisahan spasi tanpa judul, pemisah adegan, atau penanda kutipan.
 - **Terjemahan Inggris Bab 1, Bab 2, dan Bab 3 ditunda atas perintah editor** (“untuk terjemahan tunggu perintah saya”, 24 Desember 2026). Naskah canon ketiganya sudah siap diterjemahkan, tetapi jangan menerjemahkan dan jangan menyentuh `webnovel/` sebelum editor memberi perintahnya. Bila perintah itu datang, penomoran WebNovel harus tetap berurutan dari sumber canon Bab 1.
 - Panjang bab: sejak 24 Desember 2026 minimal **2.500 kata isi cerita** per bab, target biasa 2.500–4.000. Batas sebelumnya 5.000 kata; Bab 1–3 tetap berlaku tanpa perubahan.
-- **Bab 4 — Keping yang Tidak Bertuan** — draf aktif di [Draft/004.md](../Draft/004.md), ditulis 24 Desember 2026 atas perintah editor “tulis bab 4”. Panjang **3.325 kata isi cerita**. Sudah diperiksa menyeluruh atas perintah editor “periksa bab 4”. **Belum ACC dan belum canon**; belum ada `Novel/004.md`. Rincian dan hasil pemeriksaannya ada di bagian “Draf Bab 4 ditulis — 24 Desember 2026” di bawah.
+- **Bab 4 — Keping yang Tidak Bertuan** — draf aktif di [Draft/004.md](../Draft/004.md), ditulis 24 Desember 2026 atas perintah editor “tulis bab 4”. Panjang **3.374 kata isi cerita**. Sudah diperiksa menyeluruh atas perintah editor “periksa bab 4”. **Belum ACC dan belum canon**; belum ada `Novel/004.md`. Rincian dan hasil pemeriksaannya ada di bagian “Draf Bab 4 ditulis — 24 Desember 2026” di bawah.
 - **Bab 1–3 — ACC penuh dikonfirmasi kembali pada 24 Desember 2026 sesudah pemberian nama tokoh.** Atas pertanyaan editor, enam tokoh yang sebelumnya tidak bernama diberi nama dan nama itu dituliskan surut ke `Novel/001.md`–`003.md`; editor kemudian memberi perintah “acc bab 1-3”. Ketiga naskah kini canon penuh dan mengikat. Rinciannya di bagian “Pemberian nama tokoh yang sebelumnya tanpa nama — 24 Desember 2026” dan “ACC Bab 1–3 sesudah pemberian nama tokoh — 24 Desember 2026” di bawah.
 - Revisi draf Bab 1–3 (permintaan penulis, 24 Desember 2026): temuan audit diperbaiki di [Draft/001.md](../Draft/001.md) (7.931 kata isi cerita ketika itu), [Draft/002.md](../Draft/002.md) (5.990), dan [Draft/003.md](../Draft/003.md) (5.906). Revisi itu kini sudah mendapat ACC. Pemeriksaan wajib dijalankan **dua putaran** pada hari yang sama; putaran kedua membaca ulang seluruh naskah dari awal sampai akhir dan hasilnya ada di bagian “Pemeriksaan ulang menyeluruh putaran kedua”. **Belum ACC.** Naskah resmi `Novel/001.md`–`003.md`, status ACC, dan terjemahan Inggris tidak berubah sampai editor memberi ACC atas revisi. Rincian perubahan ada di bagian “Revisi draf Bab 1–3” pada “Catatan editorial”.
 - Pemeriksaan wajib: sejak 24 Desember 2026 setiap bab baru dan setiap revisi wajib melewati seluruh daftar periksa di [PraKirim.md](PraKirim.md), termasuk “Daftar periksa wajib tiap bab (A–H)” di akhir dokumen; hasilnya dicatat dalam daftar temuan internal. Daftar itu dipakai pula untuk menilai Bab 1–3 di bawah ini.
 - Cara memeriksa draf revisi: naskah dibaca ulang paragraf demi paragraf, setiap dialog diuji penutur dan lawan bicaranya, luka dan benda setiap tokoh ditelusuri dari awal sampai akhir bab, keadaan keluar tiap bab dicocokkan dengan masuk bab berikutnya, lalu dijalankan pemeriksaan mekanis (jumlah kata, keseimbangan tanda kutip, spasi, baris kosong, kalimat terulang). Hasil akhirnya ada pada butir “Hasil pemeriksaan terakhir” dan pada “Pemeriksaan ulang menyeluruh putaran kedua” di akhir bagian ini.
+
+## Seluruh Bab 4 ditulis ulang dalam register prosa cerita silat — 24 Desember 2026
+
+Editor 24 Desember 2026: **“perbaiki bab 4”**.
+
+Perintah itu dijalankan sebagai penulisan ulang, bukan penambalan. Seluruh [Draft/004.md](../Draft/004.md) disusun ulang paragraf demi paragraf, dari judul sampai kalimat terakhir, dengan register yang ditetapkan sehari sebelumnya. Adegan, urutan, nama tokoh, isi dialog, nama teknik, dan akhir bab tidak berubah. Yang berubah adalah cara kalimatnya dibangun.
+
+**Yang dibuang.** Kalimat yang menjadikan benda mati atau gagasan sebagai pelaku (*udara memutih*, *lorong menjadi sunyi*, *hari menjadi gelap*); bangun *tidak ada X yang Y* sebagai pengganti pernyataan biasa; keterangan yang ditumpuk di belakang kata benda sehingga pembaca harus menebak lebih dulu; kalimat pendek berkeping yang meniru irama bahasa Inggris; dan kalimat yang baru bisa dipahami setelah dibaca dua kali.
+
+**Yang dipasang.** Setiap adegan berjalan punya satu bunyi dan satu benda yang bisa ditunjuk: lonceng latihan, roti kukus yang belum disentuh, pintu yang berderit, kuas yang berdecit di atas papan kayu, kabut setinggi mata kaki yang mendesir, darah yang menembus balutan. Gerak ditulis dengan kata kerja yang hidup dan berulang (*bergerak rendah*, *menyapu lantai*, *merosot*, *membentur lantai kayu*, *mencoba bangkit*). Nama teknik diucapkan sesudah gerakannya terlihat, bukan sebelumnya.
+
+**Tambahan cerita.** Satu petunjuk awal dipasang di adegan pertama: dari lapangan latihan terdengar besi beradu, dan sesekali bunyi lain “seperti kain terkoyak” yang belum dikenali Lin Tian. Bunyi itu menjadi bayangan bagi tenaga dalam yang ia lihat sendiri di depan pintu. Istilah **tenaga dalam** kini diucapkan Gu Yan sebagai jawaban atas ketidaktahuan Lin Tian, sehingga pembaca mempelajari aturan dunia itu bersama tokohnya.
+
+**Kesalahan yang saya buat dan saya betulkan sendiri dalam penulisan ulang ini.** Saya menulis “ketujuh anak itu” padahal anak-anak itu enam orang; kata itu diperbaiki menjadi “keenam anak itu”. Saya juga menulis tongkat “sudah berpindah ke tangan kanannya” padahal tongkat itu sejak awal di tangan kanan Gu Yan; kalimatnya dikembalikan. Dua kesalahan itu ditemukan dengan membaca ulang naskah, bukan oleh pemeriksa otomatis.
+
+**Hasil pemeriksaan akhir.** **3.374 kata isi cerita**; 1 judul, 4 pemisah `***`; tanda petik melengkung 102 berimbang, tanda petik lurus 0; konjungsi terlarang di awal kalimat 0; titik koma 0; spasi ganda 0; baris kosong berturut-turut 0; kata “jurus” 0; kata “ambang” 0; “diayunkan” 0; bentuk tidak baku 0; pleonasme 0; kalimat kembar 0; dialog 1.162 kata (34,5%) dalam 100 giliran. **Bab 4 tetap draf dan belum ACC.**
 
 ## Register prosa Indonesia dan pembuangan bangun kalimat Inggris — 24 Desember 2026
 
@@ -65,7 +81,7 @@ Adegan teknik:
 
 **Yang belum dikerjakan.** Register ini baru diterapkan pada dua tempat di Bab 4. Seluruh bab, dan Bab 1–3, masih memakai bangun kalimat lama. Perlu penulisan ulang bertahap per bab.
 
-**Keadaan Bab 4.** **3.327 kata isi cerita**; tanda petik melengkung 100 berimbang, tanda petik lurus 0; konjungsi terlarang di awal kalimat 0. **Bab 4 tetap draf dan belum ACC.**
+**Keadaan Bab 4.** **3.374 kata isi cerita**; tanda petik melengkung 102 berimbang, tanda petik lurus 0; konjungsi terlarang di awal kalimat 0; judul 1, pemisah `***` 4; dialog 1.162 kata (34,5%) dalam 100 giliran. **Bab 4 tetap draf dan belum ACC.**
 
 ## Sistem tenaga dalam dan fantasy pertarungan — 24 Desember 2026
 
@@ -128,7 +144,7 @@ Editor menilai nama tekniknya sudah bagus, tetapi eksekusinya gagal: **“bukan 
 
 **Dua kesalahan yang saya buat sendiri dalam perbaikan ini, dan sudah dibetulkan.** Saat menulis pertukaran baru, saya menulis dua kalimat yang dimulai dengan “Dan” — “Dan kalau waktunya salah?” dan “Dan untuk menggesernya aku harus mengangkat kaki kananku.” Keduanya melanggar aturan konjungsi yang sudah lama ditetapkan. Pemeriksaan sesudah penambalan menangkapnya, dan keduanya sudah diganti menjadi “Kalau waktunya salah?” dan “Untuk menggesernya, aku harus mengangkat kaki kananku.” **Catatan tetap: setelah setiap penambalan, periksa ulang konjungsi di awal kalimat.**
 
-**Keadaan Bab 4 sekarang.** **3.325 kata isi cerita**; tanda petik melengkung 99 berimbang, tanda petik lurus ASCII 0; spasi ganda 0, spasi akhir baris 0, baris kosong berturut-turut 0; konjungsi terlarang di awal kalimat 0; “tulang kering” 0; “ambang” 0; “diayunkan” 0. Porsi dialog 1.184 kata atau 35,6% dalam 99 giliran. **Bab 4 tetap draf dan belum ACC**; naskah resmi Bab 1–3 tidak disentuh.
+**Keadaan Bab 4 sesudah penyisipan teknik fantasy, 24 Desember 2026 (angka ketika itu).** **3.325 kata isi cerita**; tanda petik melengkung 99 berimbang, tanda petik lurus ASCII 0; spasi ganda 0, spasi akhir baris 0, baris kosong berturut-turut 0; konjungsi terlarang di awal kalimat 0; “tulang kering” 0; “ambang” 0; “diayunkan” 0. Porsi dialog 1.184 kata atau 35,6% dalam 99 giliran. **Bab 4 tetap draf dan belum ACC**; naskah resmi Bab 1–3 tidak disentuh.
 
 ## Larangan kalimat yang butuh tafsir — 24 Desember 2026
 
