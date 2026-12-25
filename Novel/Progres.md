@@ -12,11 +12,40 @@
 - Bab 3 — **Gerbang di Ujung Aliran** — naskah revisi mendapat **ACC penuh pada 24 Desember 2026** dan menjadi canon melalui [Novel/003.md](003.md). Sumber yang disetujui: [Draft/003.md](../Draft/003.md). Jumlah kini **5.907 kata isi cerita** (sebelumnya 5.143, lalu 5.906). ACC dikonfirmasi kembali sesudah 29 kalimatnya diperbaiki. Dihitung berdasarkan pemisahan spasi tanpa judul, pemisah adegan, atau penanda kutipan.
 - **Terjemahan Inggris Bab 1, Bab 2, dan Bab 3 ditunda atas perintah editor** (“untuk terjemahan tunggu perintah saya”, 24 Desember 2026). Naskah canon ketiganya sudah siap diterjemahkan, tetapi jangan menerjemahkan dan jangan menyentuh `webnovel/` sebelum editor memberi perintahnya. Bila perintah itu datang, penomoran WebNovel harus tetap berurutan dari sumber canon Bab 1.
 - Panjang bab: sejak 24 Desember 2026 minimal **2.500 kata isi cerita** per bab, target biasa 2.500–4.000. Batas sebelumnya 5.000 kata; Bab 1–3 tetap berlaku tanpa perubahan.
-- **Bab 4 — Keping yang Tidak Bertuan** — draf aktif di [Draft/004.md](../Draft/004.md), ditulis 24 Desember 2026 atas perintah editor “tulis bab 4”. Panjang **3.205 kata isi cerita**. Sudah diperiksa menyeluruh atas perintah editor “periksa bab 4”. **Belum ACC dan belum canon**; belum ada `Novel/004.md`. Rincian dan hasil pemeriksaannya ada di bagian “Draf Bab 4 ditulis — 24 Desember 2026” di bawah.
+- **Bab 4 — Keping yang Tidak Bertuan** — draf aktif di [Draft/004.md](../Draft/004.md), ditulis 24 Desember 2026 atas perintah editor “tulis bab 4”. Panjang **3.325 kata isi cerita**. Sudah diperiksa menyeluruh atas perintah editor “periksa bab 4”. **Belum ACC dan belum canon**; belum ada `Novel/004.md`. Rincian dan hasil pemeriksaannya ada di bagian “Draf Bab 4 ditulis — 24 Desember 2026” di bawah.
 - **Bab 1–3 — ACC penuh dikonfirmasi kembali pada 24 Desember 2026 sesudah pemberian nama tokoh.** Atas pertanyaan editor, enam tokoh yang sebelumnya tidak bernama diberi nama dan nama itu dituliskan surut ke `Novel/001.md`–`003.md`; editor kemudian memberi perintah “acc bab 1-3”. Ketiga naskah kini canon penuh dan mengikat. Rinciannya di bagian “Pemberian nama tokoh yang sebelumnya tanpa nama — 24 Desember 2026” dan “ACC Bab 1–3 sesudah pemberian nama tokoh — 24 Desember 2026” di bawah.
 - Revisi draf Bab 1–3 (permintaan penulis, 24 Desember 2026): temuan audit diperbaiki di [Draft/001.md](../Draft/001.md) (7.931 kata isi cerita ketika itu), [Draft/002.md](../Draft/002.md) (5.990), dan [Draft/003.md](../Draft/003.md) (5.906). Revisi itu kini sudah mendapat ACC. Pemeriksaan wajib dijalankan **dua putaran** pada hari yang sama; putaran kedua membaca ulang seluruh naskah dari awal sampai akhir dan hasilnya ada di bagian “Pemeriksaan ulang menyeluruh putaran kedua”. **Belum ACC.** Naskah resmi `Novel/001.md`–`003.md`, status ACC, dan terjemahan Inggris tidak berubah sampai editor memberi ACC atas revisi. Rincian perubahan ada di bagian “Revisi draf Bab 1–3” pada “Catatan editorial”.
 - Pemeriksaan wajib: sejak 24 Desember 2026 setiap bab baru dan setiap revisi wajib melewati seluruh daftar periksa di [PraKirim.md](PraKirim.md), termasuk “Daftar periksa wajib tiap bab (A–H)” di akhir dokumen; hasilnya dicatat dalam daftar temuan internal. Daftar itu dipakai pula untuk menilai Bab 1–3 di bawah ini.
 - Cara memeriksa draf revisi: naskah dibaca ulang paragraf demi paragraf, setiap dialog diuji penutur dan lawan bicaranya, luka dan benda setiap tokoh ditelusuri dari awal sampai akhir bab, keadaan keluar tiap bab dicocokkan dengan masuk bab berikutnya, lalu dijalankan pemeriksaan mekanis (jumlah kata, keseimbangan tanda kutip, spasi, baris kosong, kalimat terulang). Hasil akhirnya ada pada butir “Hasil pemeriksaan terakhir” dan pada “Pemeriksaan ulang menyeluruh putaran kedua” di akhir bagian ini.
+
+## Prinsip Teknik Awan Rendah Memutus Langkah diperbaiki — 24 Desember 2026
+
+Editor menilai nama tekniknya sudah bagus, tetapi eksekusinya gagal: **“bukan kah ini hanya tehnik menyandung kaki orang yang sedang berjalan, konyol sekali.”** Editor benar. Yang ditulis sebelumnya adalah tongkat yang **memukul tulang kering** orang yang sedang melangkah. Itu bukan teknik, melainkan menyandung orang, lalu diberi nama megah. Jarak antara namanya dan isinya terlalu lebar.
+
+**Sebab kegagalannya.** Teknik itu bekerja dengan **memukul** kaki lawan. Pukulan rendah ke tulang kering memang menjatuhkan orang, tetapi tidak memerlukan keterampilan yang pantas diberi nama, dan tidak punya prinsip apa pun yang bisa dijelaskan. Yang tersisa hanya gerak kasar dengan nama bagus.
+
+**Prinsip baru: bukan memukul kaki, melainkan mengambil lantai.** Gu Yan tidak menyentuh kaki lawan sama sekali. Ia merendahkan tongkatnya sampai **rebah di lantai, tepat di tempat kaki lawan akan menapak**, pada saat kaki itu masih di udara dan berat tubuh lawan sudah berpindah ke depan. Lawan menapak di atas tongkat yang bulat, telapak kakinya tergelincir ke samping, dan kakinya tidak menemukan lantai. Yang menjatuhkan dia adalah berat tubuhnya sendiri, bukan pukulan.
+
+**Keterampilannya dijelaskan di dalam adegan.** Bukan menggeser tongkat yang sulit, melainkan mengetahui kapan. Bila tongkat sudah rebah sebelum kaki terangkat, lawan melihatnya dan melangkah lebih panjang. Bila tongkat baru rebah sesudah kaki menapak, tidak ada gunanya. Jendela waktunya hanya selama kaki itu di udara, dan itulah yang membuatnya teknik.
+
+**Batasnya juga menjadi masuk akal.** Teknik ini menuntut agar tempat kaki lawan menapak dapat dipastikan. Di tempat terbuka, lawan bebas memilih panjang dan arah langkah, sehingga tongkat akan menunggu di tempat yang salah. Di pintu, semua orang yang masuk harus menapak di tempat yang sama. Ditambah luka Gu Yan — untuk menggeser tongkat ia harus mengangkat kaki kanannya — batas teknik ini kini punya dua sebab yang kelihatan, bukan satu.
+
+**Yang diperbaiki di `Draft/004.md`.**
+
+| Sebelum | Sesudah |
+| --- | --- |
+| Gu Yan **menggeser tongkatnya rendah, setinggi tulang kering**, menyamping dari kiri ke kanan, tepat ketika kaki Ma Yao baru menumpu lantai. | Gu Yan menunggu sampai kaki depan Ma Yao terangkat dari lantai, lalu **merendahkan tongkatnya sampai rebah di lantai, tepat di tempat kaki itu akan menapak**. Kaki Ma Yao menapak di atas tongkat yang bulat, dan telapak kakinya tergelincir ke samping. |
+| **Tulang kering Ma Yao terhantam.** Langkahnya terhenti, tetapi tubuhnya tetap bergerak ke depan. | **Berat tubuh Ma Yao sudah berpindah ke depan, tetapi kakinya tidak lagi punya pijakan.** |
+| “Teknik itu dipakai untuk menghentikan orang yang sedang melangkah masuk…” | “**Aku tidak memukul kakinya.** Aku menaruh tongkatku di tempat kakinya harus menapak… **Langkahnya putus karena kakinya tidak menemukan lantai, bukan karena kakinya dipukul.**” |
+| “Karena di tempat terbuka orang masih bisa mundur, dan aku harus mengangkat kaki kananku.” | “Karena di tempat terbuka aku tidak tahu di mana kakinya akan menapak… **Di pintu, semua orang yang masuk harus menapak di tempat yang sama.**” Ditambah pertukaran baru: “Kalau waktunya salah?” — “Kalau tongkat itu sudah rebah sebelum kakinya terangkat, ia melihatnya dan melangkah lebih panjang…” |
+
+**Kesinambungan yang dijaga.** Gu Yan tetap memegang tongkatnya sesudah menurunkannya, sehingga kalimat “Tongkat itu tetap tergenggam di tangan kanannya” sesudah ia jatuh masih benar, dan tongkat itu masih ada di tangan kanannya pada adegan sore. Luka Ma Yao tetap di atas alisnya, bukan di tulang kering, dan tidak ada lagi satu pun kata “tulang kering” di seluruh bab.
+
+**Entri `Novel/Teknik.md` ikut diganti** supaya prinsipnya sama dengan naskah, termasuk keterangan tegas “Bukan pukulan ke kaki” dan syarat bahwa tempat menapak harus dapat dipastikan.
+
+**Dua kesalahan yang saya buat sendiri dalam perbaikan ini, dan sudah dibetulkan.** Saat menulis pertukaran baru, saya menulis dua kalimat yang dimulai dengan “Dan” — “Dan kalau waktunya salah?” dan “Dan untuk menggesernya aku harus mengangkat kaki kananku.” Keduanya melanggar aturan konjungsi yang sudah lama ditetapkan. Pemeriksaan sesudah penambalan menangkapnya, dan keduanya sudah diganti menjadi “Kalau waktunya salah?” dan “Untuk menggesernya, aku harus mengangkat kaki kananku.” **Catatan tetap: setelah setiap penambalan, periksa ulang konjungsi di awal kalimat.**
+
+**Keadaan Bab 4 sekarang.** **3.325 kata isi cerita**; tanda petik melengkung 99 berimbang, tanda petik lurus ASCII 0; spasi ganda 0, spasi akhir baris 0, baris kosong berturut-turut 0; konjungsi terlarang di awal kalimat 0; “tulang kering” 0; “ambang” 0; “diayunkan” 0. Porsi dialog 1.184 kata atau 35,6% dalam 99 giliran. **Bab 4 tetap draf dan belum ACC**; naskah resmi Bab 1–3 tidak disentuh.
 
 ## Larangan kalimat yang butuh tafsir — 24 Desember 2026
 
@@ -36,7 +65,7 @@ Editor benar. “Apa yang sudah dibayar” adalah kiasan: pembaca harus menafsir
 
 **Aturan baru yang dipasang.** `Pedoman.md` mendapat pola kegagalan bernama **“Kalimat yang butuh tafsir”**, dengan dua bentuk terlarang: kata kiasan yang menggantikan fakta, dan kata kerja yang objeknya harus ditebak. Aturannya: bila sebuah kata perlu ditafsirkan agar kalimatnya masuk akal, ganti dengan kata yang menyebut benda atau kejadiannya. `PraKirim.md` mendapat tiga butir periksa baru, sehingga daftar periksa kini **265 butir**.
 
-**Keadaan Bab 4.** **3.230 kata isi cerita**; pemeriksaan bentuk tetap bersih — tanda petik 97 berimbang, tanda petik lurus 0, konjungsi terlarang di awal kalimat 0, “ambang” 0, “diayunkan” 0. **Bab 4 tetap draf, belum ACC.**
+**Keadaan Bab 4 ketika itu.** **3.230 kata isi cerita**; pemeriksaan bentuk tetap bersih — tanda petik 97 berimbang, tanda petik lurus 0, konjungsi terlarang di awal kalimat 0, “ambang” 0, “diayunkan” 0. **Bab 4 tetap draf, belum ACC.**
 
 **Catatan untuk editor.** Dua kalimat di naskah resmi Bab 1 dan Bab 3 juga membutuhkan tafsir dan belum diubah, karena keduanya sudah ACC dan mengubahnya akan membatalkan ACC Bab 1–3. Keduanya dilaporkan kepada editor dan menunggu keputusan.
 
@@ -73,7 +102,7 @@ Lima kalimat pendek, satu pikiran setiap kalimat, rantai sebabnya utuh, dan anca
 
 **Pemeriksaan seluruh naskah.** Pola “karena + kata kerja telanjang” dan tautologi “X karena X” dicari di keempat bab. Di Bab 1–3 tidak ditemukan. Di Bab 4 hanya pada kalimat yang sudah diganti.
 
-**Keadaan sesudah koreksi.** **3.230 kata isi cerita**; tanda petik melengkung 97 berimbang, tanda petik lurus ASCII 0; spasi ganda 0, spasi akhir baris 0, baris kosong berturut-turut 0; konjungsi terlarang di awal kalimat 0; “ambang” 0; “diayunkan” 0. Porsi dialog 1.103 kata atau 34,1% dalam 97 giliran. **Bab 4 tetap draf dan belum ACC**; naskah resmi Bab 1–3 tidak disentuh.
+**Keadaan sesudah koreksi ketika itu.** **3.230 kata isi cerita**; tanda petik melengkung 97 berimbang, tanda petik lurus ASCII 0; spasi ganda 0, spasi akhir baris 0, baris kosong berturut-turut 0; konjungsi terlarang di awal kalimat 0; “ambang” 0; “diayunkan” 0. Porsi dialog 1.103 kata atau 34,1% dalam 97 giliran. **Bab 4 tetap draf dan belum ACC**; naskah resmi Bab 1–3 tidak disentuh.
 
 ## Penilaian dan perbaikan ketegangan Bab 4 — 24 Desember 2026
 
@@ -96,7 +125,7 @@ Editor meminta **“nilai apakah bab ini menarik untuk dibaca”**. Bab dinilai 
 
 **Temuan dokumentasi.** `Novel/Teknik.md` masih memuat dua frasa yang sudah ditolak editor dan sudah tidak ada di naskah mana pun — “Tidak diayunkan” dan “berat tubuh lawan sedang berpindah ke kaki yang melangkah masuk”. Keduanya diganti sehingga entri teknik di dokumen itu kini sama bunyinya dengan `Draft/004.md`.
 
-**Keadaan sesudah perbaikan.** **3.205 kata isi cerita**; judul tunggal dan 4 pemisah adegan; tanda petik melengkung 97 berimbang, tanda petik lurus ASCII 0; spasi ganda 0, spasi akhir baris 0, baris kosong berturut-turut 0; konjungsi terlarang di awal kalimat 0; titik koma 0; kata “jurus” 0; kata tidak baku dan kata gaul 0; pleonasme 0; “ambang” 0; “diayunkan” 0; kalimat kembar 0. Porsi dialog 1.101 kata atau 34,4% dalam 97 giliran.
+**Keadaan sesudah perbaikan ketika itu.** **3.205 kata isi cerita**; judul tunggal dan 4 pemisah adegan; tanda petik melengkung 97 berimbang, tanda petik lurus ASCII 0; spasi ganda 0, spasi akhir baris 0, baris kosong berturut-turut 0; konjungsi terlarang di awal kalimat 0; titik koma 0; kata “jurus” 0; kata tidak baku dan kata gaul 0; pleonasme 0; “ambang” 0; “diayunkan” 0; kalimat kembar 0. Porsi dialog 1.101 kata atau 34,4% dalam 97 giliran.
 
 **Dua utang cerita yang sengaja dibuka dan harus dibayar.** Pertama, gerak Luo Cheng yang memeriksa satu kolom angka di papannya, lalu tidak menulis satu baris pun tentang keping logam — ini harus dijelaskan pada bab berikutnya. Kedua, nama Han Yu yang kini terikat di lembar catatan Balai Luar sebagai penjamin kesaksian Lin Tian.
 
@@ -342,7 +371,7 @@ Editor menunjukkan tiga kalimat dan menyatakan: “kalimat aneh seperti ini yang
 | Sebelum | Sesudah |
 | --- | --- |
 | berdiri di sisi ambang | berdiri di situ, menghadap lorong |
-| Tongkat di tangan kanannya bergerak rendah, setinggi tulang kering, menyapu mendatar dari kiri ke kanan. Teknik “Awan Rendah Memutus Langkah” tidak diayunkan. Batang tongkat itu digeser tepat ketika berat tubuh lawan sedang berpindah ke kaki yang melangkah. | Gu Yan menggeser tongkatnya rendah, setinggi tulang kering, menyamping dari kiri ke kanan, tepat ketika kaki Ma Yao yang masuk itu baru menumpu lantai. Itulah Teknik “Awan Rendah Memutus Langkah”. |
+| Tongkat di tangan kanannya bergerak rendah, setinggi tulang kering, menyapu mendatar dari kiri ke kanan. Teknik “Awan Rendah Memutus Langkah” tidak diayunkan. Batang tongkat itu digeser tepat ketika berat tubuh lawan sedang berpindah ke kaki yang melangkah. | Gu Yan menggeser tongkatnya rendah, setinggi tulang kering, menyamping dari kiri ke kanan, tepat ketika kaki Ma Yao yang masuk itu baru menumpu lantai. Itulah Teknik “Awan Rendah Memutus Langkah”. **(Prinsip gerakan ini diganti kemudian; lihat bagian “Prinsip Teknik Awan Rendah Memutus Langkah diperbaiki”.)** |
 | Aku tidak meminta izinmu soal orang yang kau rawat, Tabib. | Aku tidak meminta izinmu soal Sun Ke, Tabib. |
 
 Kata “ambang” yang dipersoalkan editor kini **berjumlah nol** di seluruh bab. Empat kemunculan kata yang tersisa berbunyi “lambang” dan “berlambang”, yaitu lencana, bukan ambang pintu.
