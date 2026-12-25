@@ -12,10 +12,45 @@
 - Bab 3 — **Gerbang di Ujung Aliran** — naskah revisi mendapat **ACC penuh pada 24 Desember 2026** dan menjadi canon melalui [Novel/003.md](003.md). Sumber yang disetujui: [Draft/003.md](../Draft/003.md). Jumlah kini **5.906 kata isi cerita** (sebelumnya 5.143), dihitung berdasarkan pemisahan spasi tanpa judul, pemisah adegan, atau penanda kutipan.
 - **Terjemahan Inggris Bab 1, Bab 2, dan Bab 3 ditunda atas perintah editor** (“untuk terjemahan tunggu perintah saya”, 24 Desember 2026). Naskah canon ketiganya sudah siap diterjemahkan, tetapi jangan menerjemahkan dan jangan menyentuh `webnovel/` sebelum editor memberi perintahnya. Bila perintah itu datang, penomoran WebNovel harus tetap berurutan dari sumber canon Bab 1.
 - Panjang bab: sejak 24 Desember 2026 minimal **2.500 kata isi cerita** per bab, target biasa 2.500–4.000. Batas sebelumnya 5.000 kata; Bab 1–3 tetap berlaku tanpa perubahan.
-- **Bab 4 — Keping yang Tidak Bertuan** — draf aktif di [Draft/004.md](../Draft/004.md), ditulis 24 Desember 2026 atas perintah editor “tulis bab 4”. Panjang **3.175 kata isi cerita**. **Belum ACC dan belum canon**; belum ada `Novel/004.md`. Rincian dan hasil pemeriksaannya ada di bagian “Draf Bab 4 ditulis — 24 Desember 2026” di bawah.
+- **Bab 4 — Keping yang Tidak Bertuan** — draf aktif di [Draft/004.md](../Draft/004.md), ditulis 24 Desember 2026 atas perintah editor “tulis bab 4”. Panjang **3.170 kata isi cerita**. **Belum ACC dan belum canon**; belum ada `Novel/004.md`. Rincian dan hasil pemeriksaannya ada di bagian “Draf Bab 4 ditulis — 24 Desember 2026” di bawah.
+- **Bab 1–3 — naskah diubah sesudah ACC, perlu konfirmasi ulang.** Atas perintah editor pada 24 Desember 2026, enam tokoh yang sebelumnya tidak bernama diberi nama dan nama itu dituliskan surut ke `Novel/001.md`–`003.md`. Rinciannya di bagian “Pemberian nama tokoh yang sebelumnya tanpa nama — 24 Desember 2026” di bawah. Status ACC Bab 1–3 belum kembali utuh sampai editor mengonfirmasi.
 - Revisi draf Bab 1–3 (permintaan penulis, 24 Desember 2026): temuan audit diperbaiki di [Draft/001.md](../Draft/001.md) (7.931 kata isi cerita), [Draft/002.md](../Draft/002.md) (5.990), dan [Draft/003.md](../Draft/003.md) (5.906). Revisi itu kini sudah mendapat ACC. Pemeriksaan wajib dijalankan **dua putaran** pada hari yang sama; putaran kedua membaca ulang seluruh naskah dari awal sampai akhir dan hasilnya ada di bagian “Pemeriksaan ulang menyeluruh putaran kedua”. **Belum ACC.** Naskah resmi `Novel/001.md`–`003.md`, status ACC, dan terjemahan Inggris tidak berubah sampai editor memberi ACC atas revisi. Rincian perubahan ada di bagian “Revisi draf Bab 1–3” pada “Catatan editorial”.
 - Pemeriksaan wajib: sejak 24 Desember 2026 setiap bab baru dan setiap revisi wajib melewati seluruh daftar periksa di [PraKirim.md](PraKirim.md), termasuk “Daftar periksa wajib tiap bab (A–H)” di akhir dokumen; hasilnya dicatat dalam daftar temuan internal. Daftar itu dipakai pula untuk menilai Bab 1–3 di bawah ini.
 - Cara memeriksa draf revisi: naskah dibaca ulang paragraf demi paragraf, setiap dialog diuji penutur dan lawan bicaranya, luka dan benda setiap tokoh ditelusuri dari awal sampai akhir bab, keadaan keluar tiap bab dicocokkan dengan masuk bab berikutnya, lalu dijalankan pemeriksaan mekanis (jumlah kata, keseimbangan tanda kutip, spasi, baris kosong, kalimat terulang). Hasil akhirnya ada pada butir “Hasil pemeriksaan terakhir” dan pada “Pemeriksaan ulang menyeluruh putaran kedua” di akhir bagian ini.
+
+## Pemberian nama tokoh yang sebelumnya tanpa nama — 24 Desember 2026
+
+Editor bertanya: “perempuan itu, anak perempuan kecil itu, laki laki balai luar itu, kenapa tidak diberi nama saja?” Hasil pemeriksaan menunjukkan **dua dari tiga keberatan itu benar**, dan satu di antaranya bahkan sudah merupakan kesalahan di naskah canon sejak awal.
+
+**Keadaan sebelum diubah.** Anak perempuan kecil disebut tanpa nama **31 kali** (5 di Bab 1, 18 di Bab 2, 10 di Bab 3) dan tiga anak lain yang selamat disebut “tiga anak lain” atau “tiga anak lainnya” **21 kali**. Anggota patroli perempuan disebut tanpa nama **20 kali**. Padahal `Pedoman.md` sendiri menyatakan: “Sebutan umum hanya untuk tokoh yang belum bernama atau belum dikenali… membiarkannya membuat pembaca menebak siapa yang dimaksud”, dan “Tokoh sampingan juga harus terasa sebagai manusia yang punya kepentingan sendiri.”
+
+**Temuan yang memberatkan.** Di `Novel/001.md` Lin Tian sendiri berkata kepada Wen Shou, “Lin Bo, anak perempuan kecil itu, dan tiga lainnya. **Semuanya keluargaku**”, dan di `Novel/003.md` kepada Zhou Kai, “**Kami semua dari keluarga Lin**”. Keenam anak itu satu keluarga Lin yang tinggal serumah, sehingga **Lin Tian pasti sudah mengetahui nama mereka sejak Bab 1**. Menyebut saudara sepupunya sendiri “anak perempuan kecil” karena itu bukan pilihan gaya, melainkan kesalahan sudut pandang dan kesalahan penokohan.
+
+**Yang benar sejak awal dan tidak diubah.** Sebutan “laki-laki dari Balai Luar” untuk Luo Cheng, “laki-laki itu” untuk Wen Shou sebelum ia memperkenalkan diri, dan “pemuda itu” untuk Han Yu sebelum ia menyebut namanya. Ketiganya memang wajib begitu, karena Pedoman menetapkan nama diperkenalkan oleh orang yang mengetahuinya, bukan oleh narator.
+
+**Nama yang diberikan (ditentukan sendiri atas izin editor).**
+
+| Tokoh | Nama | Muncul di |
+| --- | --- | --- |
+| anak perempuan kecil | **Lin Mei** | Bab 1, 2, 3, 4 |
+| tiga anak lain yang selamat | **Lin Song**, **Lin Rui**, **Lin Jing** | Bab 1, 2, 3, 4 |
+| anggota patroli perempuan | **Wei Ning** | Bab 3, 4 |
+| pemuda berwajah bulat bertombak pendek | **Xu Feng** | Bab 3, 4 |
+| anak buah Luo Cheng yang dipukul Gu Yan | **Ma Yao** | Bab 4 saja (draf) |
+
+Kelima anak bermarga Lin karena naskah sendiri menetapkan mereka satu keluarga Lin. Nama Wei Ning dan Xu Feng diperkenalkan lewat mulut Zhou Kai di `Novel/003.md`, “Wei Ning, Xu Feng, bawa anak-anak ke pos”, karena Lin Tian tidak mungkin tahu nama mereka tanpa ada yang menyebutkannya. Nama Ma Yao disebut Luo Cheng saat memberi perintah. Anak buah Luo Cheng yang seorang lagi **sengaja tidak diberi nama**: Lin Tian tidak pernah mengetahui namanya, dan Pedoman melarang menambah nama yang tidak perlu.
+
+**Uji tabrakan nama.** Ketujuh nama dan unsur katanya tidak satu pun sudah dipakai di seluruh naskah, dan tidak ada yang bunyinya tertukar dengan Lin Tian, Lin Bo, Lin Zhen, Lin Yue, Lin Qiao, Lin He, Lin Shun, A-Lan, Wen Shou, Sun Ke, Gu Yan, Zhou Kai, Han Yu, Luo Cheng, atau Shen Qing.
+
+**Perubahan pada naskah.** 43 penggantian di `Novel/001.md`–`003.md` dan 16 di `Draft/004.md`, ditambah 7 perbaikan lanjutan karena sebutan “anak itu”, “laki-laki itu”, dan “orang itu” ternyata masih menunjuk tokoh yang kini bernama, termasuk tiga tempat di Bab 1 yang memakai “laki-laki itu” untuk Wen Shou. Tiga naskah disalin ke `Draft/` agar tetap identik.
+
+**Jumlah kata isi cerita berubah karena sebutan panjang diganti nama pendek.** Bab 1 dari 7.931 menjadi **7.941**; Bab 2 dari 5.990 menjadi **5.991**; Bab 3 tetap **5.906**; draf Bab 4 dari 3.175 menjadi **3.170**. Jumlah kata dihitung ulang dengan cara Pedoman.
+
+**Akibat pada ACC.** `Novel/001.md`, `Novel/002.md`, dan `Novel/003.md` adalah naskah yang sudah ACC. Perubahan ini diperintahkan editor dan karena itu dikerjakan, tetapi **status ACC Bab 1–3 perlu dikonfirmasi ulang**. `CharacterBible.md`, `Kesinambungan.md`, dan `README.md` sudah disesuaikan dan menandai hal yang sama. Terjemahan tetap ditahan dan `webnovel/` tidak disentuh.
+
+**Celah aturan yang ditemukan dan ditutup.** `PraKirim.md` sudah memiliki butir “Sebutan umum ‘anak itu’, ‘bocah itu’, ‘perempuan itu’, ‘lelaki itu’ dipakai hanya untuk tokoh yang belum bernama”, dan butir itu sudah dijalankan saat Bab 4 ditulis. Butir itu tidak dapat menangkap kesalahan di atas, karena ia hanya melarang sebutan umum bagi tokoh yang **sudah** bernama, bukan menanyakan apakah seorang tokoh **seharusnya** bernama. Satu butir wajib baru ditambahkan tepat sesudahnya, sehingga jumlah butir daftar periksa menjadi **252**: setiap tokoh yang muncul lebih dari sekali atau yang berbicara diperiksa satu per apakah ia seharusnya sudah bernama, dan namanya diberikan di dalam adegan oleh orang yang mengetahuinya.
+
+**Yang sengaja tidak dikerjakan.** Pemuda dari rumah keluarga Lin yang menggiring anak-anak dan gugur di halaman pada Bab 1 tetap tanpa nama, karena ia mati dalam beberapa kalimat dan Pedoman melarang menambah nama yang tidak perlu. Dua anggota patroli lain yang hanya memeriksa jalur di Bab 3 juga tetap tanpa nama. Sebutan “anak itu” dalam mulut para pengejar terhadap Lin Tian dipertahankan, karena justru ketidaktahuan mereka akan namanya yang menjadi isi kalimat itu.
 
 ## Draf Bab 4 ditulis — 24 Desember 2026
 
