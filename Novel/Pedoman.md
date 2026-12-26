@@ -1,6 +1,8 @@
 # Takhta di Atas Tulang Belulang — pedoman penulis
 
-Kerjakan satu bab per permintaan. Target 3.000 bab, masing-masing minimal 2.500 kata isi cerita, bahasa Indonesia modern dan sinematik. Wuxia berkembang menjadi Xianxia, sekitar sepuluh ranah utama. Dunia manusia luas, berbatasan dengan wilayah terlarang yang belum dijelajahi. Kelak ada perjalanan antardimensi, dewa dan iblis.
+Tabel pengukuran (bukan aturan) ada di [Pedoman-Lampiran.md](Pedoman-Lampiran.md).
+
+Kerjakan satu bab per permintaan. Target 3.000 bab; jumlah kata tiap bab dan cara menghitungnya ada di bagian “Panjang bab dan cara menghitung”. Bahasa Indonesia modern dan sinematik. Wuxia berkembang menjadi Xianxia, sekitar sepuluh ranah utama. Dunia manusia luas, berbatasan dengan wilayah terlarang yang belum dijelajahi. Kelak ada perjalanan antardimensi, dewa dan iblis.
 
 Lin Tian, tujuh tahun saat tragedi pembuka, yatim piatu, anak terakhir klan kuno yang dimusnahkan. Dingin, kejam, penuh perhitungan, tetapi berprinsip. Bangun kehidupan perguruan dan konspirasi selama 50 bab pertama sebelum pengkhianatan. Motif berlapis: kitab terlarang, darah kuno, kecemburuan, politik keluarga dan rencana pengorbanan sejak kecil. Tubuh spiritual legendaris.
 
@@ -12,13 +14,15 @@ Ia mempelajari berbagai aliran sebelum menciptakan aliran sendiri. Profesi berke
 - Lin Tian (林天) berusia **7 tahun pada malam kehancuran keluarga**. Usia 13 tahun dicapai setelah enam tahun berlalu, bukan langsung pada bab berikutnya. Kedua orang tua kandung benar-benar meninggal. Ia anak terakhir klan yang dimusnahkan; jangan menganggapnya sudah mengetahui asal-usulnya. Sangat kejam dengan prinsip pribadi, bukan penjahat tanpa batas sejak kecil.
 - Bab 1–50: perdalam kehidupan sehari-hari, hubungan dan intrik. Pengkhianatan besar sesudah fase ini; tanggal pastinya belum dipilih. Motif mencakup perebutan kitab dan darah, iri pada bakat, politik keluarga di sekte serta rencana membesarkannya untuk dikorbankan. Tiga keistimewaan berbeda (kitab, darah, tubuh), bukan sistem hadiah atau dunia kecil pribadi.
 - Belajar banyak disiplin lalu menciptakan jalan sendiri. Kelima profesi dipelajari bertahap. Sistem sederhana sekitar **10 ranah total**, bukan daftar lama 13 ranah fana atau puluhan ranah. Jumlah benua belum ditentukan. Tragedi cinta saling berkaitan; bentuk spesifik belum dipilih. Ending gelap, bukan sekadar sedih karena kehilangan cinta.
-- Satu bab per permintaan, minimal **2.500 kata isi cerita**; bukan menulis semua volume sekaligus. Revisi bab yang diminta tanpa otomatis maju. Target keseluruhan 3.000 bab × 2.500 kata, yaitu 7,5 juta kata atau lebih. (Sampai 24 Desember 2026 batasnya 5.000 kata dan target keseluruhan lebih dari 15 juta kata.)
+- Satu bab per permintaan; bukan menulis semua volume sekaligus. Revisi bab yang diminta tanpa otomatis maju. Jumlah kata, cara menghitungnya, dan target keseluruhan ada di bagian “Panjang bab dan cara menghitung”.
+
+**Catatan sejarah, bukan aturan yang berlaku:** sampai 24 Desember 2026 batas minimal satu bab adalah 5.000 kata dan target keseluruhan lebih dari 15 juta kata. Angka itu tidak dipakai lagi.
 
 ## Kewajiban membaca repositori sebelum setiap pekerjaan — aturan wajib
 
 Sebelum menulis, melanjutkan, merevisi, menerjemahkan, atau mengubah naskah, buka repositori GitHub dan ambil versi terbaru dari branch kerja. Jangan mengandalkan ingatan, ringkasan percakapan, salinan lokal lama, atau konteks sesi sebelumnya.
 
-Baca README utama, README Novel, Pedoman.md, PraKirim.md, Kesinambungan.md, Rancangan.md, Progres.md, CharacterBible.md, glosarium dan aturan terkait, serta naskah sumber dan bab yang bersambung. Periksa dokumen tambahan yang dirujuk oleh aturan atau diperlukan untuk pekerjaan tersebut. Pastikan status ACC/draf, sumber canon, nomor bab, usia tokoh, waktu, lokasi, luka, hubungan, pengetahuan tokoh, dan konsekuensi terbuka sebelum menyusun kalimat pertama.
+Baca README utama, README Novel, Pedoman.md (dan tabel pengukurannya di Pedoman-Lampiran.md), PraKirim.md, Kesinambungan.md, Rancangan.md, Progres.md, CharacterBible.md, Kekuatan.md, Teknik.md, Glosarium.md, Pertarungan.md, dan aturan terkait, serta naskah sumber dan bab yang bersambung. Glosarium istilah Indonesia ada di [Glosarium.md](Glosarium.md); glosarium istilah Inggris ada di `webnovel/Glossary.md`. Periksa dokumen tambahan yang dirujuk oleh aturan atau diperlukan untuk pekerjaan tersebut. Pastikan status ACC/draf, sumber canon, nomor bab, usia tokoh, waktu, lokasi, luka, hubungan, pengetahuan tokoh, dan konsekuensi terbuka sebelum menyusun kalimat pertama.
 
 Prosedur kerjanya, termasuk daftar berkas yang wajib dibaca untuk tiap jenis pekerjaan, ditulis di `README.md` bagian **“Peraturan kerja — menulis, mengoreksi, meninjau”**. Pedoman ini menetapkan isi aturannya; README menetapkan urutan pekerjaannya.
 
@@ -64,7 +68,9 @@ Tanam sejak awal kebiasaan guru memeriksa sendiri keselamatan setiap murid dan a
 
 ## Pilihan kata untuk semua bab
 
-**Pilih kosakata yang biasa dipakai dalam kehidupan sehari-hari.** Itu satu-satunya aturan pilihan kata. Setiap kata dalam narasi, dialog, dan monolog batin harus kata yang memang diucapkan dan ditulis orang Indonesia sekarang, sehingga kalimatnya langsung dipahami pada pembacaan pertama.
+**Pilih kosakata yang biasa dipakai dalam kehidupan sehari-hari.** Itu aturan pokok pilihan kata. Setiap kata dalam narasi, dialog, dan monolog batin harus kata yang memang diucapkan dan ditulis orang Indonesia sekarang, sehingga kalimatnya langsung dipahami pada pembacaan pertama.
+
+**Satu kekecualian yang ditetapkan editor:** kata kerja dalam adegan pertarungan memakai kosakata cerita silat — berkelebat, menyambar, menerjang, mengelak, terpental, menghantam. Kata-kata itu tetap dipahami pembaca Indonesia dan tercatat sebagai kosakata cersil di bagian “Kosakata: kata mana yang lebih bagus”. Di luar adegan pertarungan, aturan pokok di atas berlaku tanpa kekecualian.
 
 Cara memilih katanya:
 
@@ -75,6 +81,35 @@ Cara memilih katanya:
 5. Hindari ungkapan terjemahan yang kaku dan perumpamaan yang membuat pembaca harus menebak maksudnya.
 
 Tidak ada daftar kata terlarang. Penilaian dilakukan dengan membaca: bila sebuah kata terasa asing di telinga pembaca sehari-hari, kata itu diganti.
+
+### Register prosa cerita silat Indonesia — wajib
+
+Editor 24 Desember 2026: **“kenapa cara kamu memilih kosakata dan menyusun kalimat sangat aneh, sangat janggal bagi saya yang berbahasa indonesia… seperti ada language barier walaupun bahasa yang kamu gunakan bahasa indonesia.”**
+
+Sebabnya bukan kosakata, melainkan **bangun kalimat**. Kata-katanya Indonesia, kerangkanya bahasa Inggris. Setiap kali menulis, saya menyusun gagasan dalam pola Inggris lalu mengisinya dengan kata Indonesia, dan hasilnya janggal bagi pembaca Indonesia walaupun tidak ada satu kata pun yang salah.
+
+### Kosakata: kata mana yang lebih bagus — aturan wajib
+
+Perintah editor 24 Desember 2026: **“KOSAKATANYA JUGA SAYA MAU LIHAT LEBIH BAGUS MANA.”** Pertanyaannya bukan “apakah kata ini baku”, melainkan kata mana yang lebih hidup untuk cerita silat. Karena itu saya bandingkan tiga corpus, bukan dua.
+
+**Yang diukur.** (1) Prosa cerita silat Indonesia: tiga cuplikan Sonny Ogawa/Kho Ping Hoo, 745 kata. (2) Prosa koran: lima berita *Kompas.com* dan satu reportase, 1.041 kata. (3) `Draft/001.md`, 7.761 kata narasi.
+
+*(Tabel pengukurannya dipindahkan ke [Pedoman-Lampiran.md](Pedoman-Lampiran.md) bagian “Tabel perbandingan korpus kosakata”. Tabel itu pembanding, bukan aturan.)*
+
+**Kesimpulan pertama: keragaman kata Bab 1 tidak miskin.** Pada panjang yang sama, 0,46 lawan 0,50 cersil dan 0,39 koran. Yang hilang bukan keragaman, melainkan **satu keluarga kata tertentu**.
+
+**Kesimpulan kedua: kosakata cersil yang lebih bagus, dan hampir seluruhnya tidak ada di Bab 1.** Dua belas kata yang muncul berulang di cuplikan cersil, dan jumlahnya di Bab 1 sebelum diperbaiki, ada di [Pedoman-Lampiran.md](Pedoman-Lampiran.md) bagian “Daftar kata cersil yang dipakai”. Tabel itu pembanding, bukan aturan.
+
+**Aturan**
+
+1. **Kosakata aksi memakai kata cersil, bukan kata koran.** Yang dipakai: berkelebat, menyambar, menerjang, menangkis, mengelak, terpental, terbanting, roboh, terhuyung, melayang, menusuk, menebas, menghantam, menghentakkan, mengerahkan tenaga. Yang dilarang masuk ke naskah: melakukan, dilakukan, terjadi, sejumlah, berbagai, kawasan, kondisi, personel, kegiatan, peristiwa.
+2. **Satu kata kerja pukulan tidak boleh dipakai lebih dari delapan kali dalam satu bab.** Bila “menghantam” sudah muncul delapan kali, sisanya diganti “menyambar”, “menebas”, “menerjang”, “menghentakkan”, atau “membenturkan” sesuai geraknya.
+3. **Penilaian pengarang boleh masuk, tetapi sedikit saja.** Cersil memakai “lihai”, “dahsyat”, “hebat sekali”; satu bab cukup empat sampai enam tempat, dan hanya pada gerakan yang memang pantas dinilai. **Ungkapan “bukan main” tidak dipakai lagi.** Editor menolaknya pada 24 Desember 2026 (“SAYA TIDAK SUKA PENGGUNAAN KATA BUKAN MAIN INI”); gantinya kalimat biasa yang menyebut akibat yang bisa dilihat, bukan penilaian pembanding.
+4. **Kata sambung cersil boleh dipakai tipis:** lantas, maka, tahu-tahu, kiranya, seakan-akan. Paling banyak satu kali per adegan, karena kalau ditumpuk naskahnya berubah menjadi parodi.
+5. **“ia” tetap dipakai, “dia” tidak dicampur.** Koran memakai “ia”, cersil memakai keduanya. Satu naskah harus memilih satu; Bab 1 memakai “ia” sejak awal dan tidak diubah.
+6. **Kata yang tidak ada di ketiga corpus adalah tersangka.** Sebelum memakai kata yang tidak pernah muncul di prosa cersil maupun di koran, tanyakan apakah ada kata Indonesia biasa yang bisa menggantikannya.
+ Karena itu bangun kalimatnya yang saya ambil — panjang, berketerangan di depan, lengkap, tanpa pecahan — sedangkan kosakata dan pilihan citranya tetap kosakata cerita silat: menerjang, berkelebat, terpental, hawa panas, nadi. Kalimat aksi tetap boleh panjang; yang dilarang adalah kalimat yang berhenti sebelum sampai.
+
 
 ### Uji terjemahan balik — wajib bila sebuah kalimat terasa janggal
 
@@ -90,20 +125,7 @@ Ditetapkan 24 Desember 2026, sesudah editor meminta melihat versi Inggris dari k
 
 **Katalog bangun Inggris yang sudah tertangkap di Bab 1** (24 Desember 2026), semuanya diganti:
 
-| Bangun Inggris | Contoh yang tertangkap | Pengganti |
-| --- | --- | --- |
-| Titik dua yang membagikan definisi | *“Ia melangkah maju seperti yang diajarkan: kakinya bergerak lebih dulu…”* | Dua kalimat: *“Ia melangkah maju. Kakinya bergerak lebih dulu…”* |
-| Titik dua yang membagikan daftar sebab | *“penjagaan diperketat: dua pendekar dipanggil pulang…”* | Kalimat baru: *“…diperketat. Dua pendekar dari rumah cabang dipanggil pulang…”* |
-| *there was something that…* | *“Ada sesuatu yang ingin ia katakan”*; *“Di dalam dadanya ada sesuatu yang sudah patah”* | *“Ia ingin mengatakan sesuatu”*; *“Dadanya terasa seperti ada yang patah”* |
-| *he knew one thing:* | *“Namun ia tahu satu hal: kalau ia tertangkap…”*; *“Yang ia tahu hanya satu: keluarganya belum ditemukan”* | Dua kalimat, tanpa titik dua |
-| *he had a movement* | *“memiliki gerak yang jauh lebih halus”* | *“gerak laki-laki kurus di hadapannya jauh lebih halus”* |
-| *he did not have a sword* | *“Ia tidak memiliki pedang, makanan, atau jalan yang pasti”* | *“Ia tidak membawa pedang, tidak punya makanan, dan tidak tahu jalan mana yang pasti”* |
-| *it was not the wound that made him…* | *“bukan luka itu yang membuatnya menundukkan kepala”* | *“Ia menundukkan kepala bukan karena luka itu.”* |
-| *waiting felt like the only thing* | *“menunggu terasa seperti satu-satunya hal yang bisa ia lakukan”* | *“tidak ada yang bisa ia lakukan selain menunggu”* |
-| *with force that made…* | *“menghantam gerbang dengan tenaga yang membuat seluruh aula bergetar”* | *“menghantam gerbang selatan, dan seluruh aula bergetar sampai debu turun”* |
-| *he did not like being treated as if…* + *used that voice* | *“diperlakukan seolah tidak mengerti… memakai suara seperti itu”* | *“…jarang bersuara seperti itu tanpa alasan”* |
-| *that sentence made his chest hurt* | *“Kalimat itu membuat dadanya terasa sakit.”* | *“Kalimat itu kembali lagi, dan dadanya sakit.”* |
-| *something was happening, only he did not know what* | *“tahu ada sesuatu yang sedang terjadi, hanya saja ia belum tahu apa”* | *“tahu penjagaan seketat itu bukan tanpa sebab, hanya saja belum ada yang mau mengatakan sebabnya”* |
+*(Tabel pengukurannya dipindahkan ke [Pedoman-Lampiran.md](Pedoman-Lampiran.md) bagian “Katalog bangun Inggris yang sudah tertangkap”. Tabel itu pembanding, bukan aturan.)*
 
 **Contoh yang sudah terjadi.** Editor menolak *“Kulit laki-laki itu sudah berlapis hawa yang tidak terlihat”* dan *“tenaganya sudah sampai ke kulit”*. Versi Inggris keduanya terlihat mulus, dan justru itu tandanya: yang salah bukan katanya, melainkan kerangkanya.
 
@@ -150,7 +172,7 @@ Jangan menganggap pembaca sudah tahu aturan dunia persilatan. Saat latihan, bend
 
 ## Proses editorial yang disepakati
 
-Penulis adalah editor utama. Simpan satu bab lengkap yang sudah diperiksa di Draft/ dalam repo. Untuk bab yang sudah ACC, revisi draf disimpan sebagai `Draft/NNN.md` dan tidak mengubah `Novel/NNN.md`, progres ACC, atau `webnovel/` sampai editor memberi ACC baru. Kirim hanya tautan dan status singkat di chat. Setelah ACC penuh, pindahkan ke Novel/ narasi yang disetujui tanpa mengubah kalimat, hilangkan label bagian dan catatan editorial, pertahankan pemisah adegan. Perbarui progres dan hitung kata. Tidak ada batas atas kaku. Naskah ACC menjadi acuan fakta dan kesinambungan, bukan gaya. Bila ketetapan lama bertentangan dengan naskah ACC, tandai untuk editor, jangan mengubah naskah diam-diam.
+Prosedurnya — menyimpan draf di `Draft/`, batas ACC, pemindahan ke `Novel/`, dan larangan mengubah naskah resmi karena revisi draf — ditetapkan di [README.md](README.md) bagian “Prosedur editorial (dipindahkan dari Pedoman)”. Bagian itu yang mengikat; Pedoman tidak mengulanginya.
 
 ## Pengetahuan tokoh dan dialog — keputusan editorial
 
@@ -158,24 +180,9 @@ Bedakan informasi pembaca, narator, dan masing-masing tokoh. Sebelum memakai fak
 
 Tokoh tidak harus bercerita atau menjelaskan diri. Pertimbangkan kepentingan, kepercayaan dan risiko sebelum membuatnya bicara. Biarkan tindakan, reaksi atau peristiwa berikutnya mengungkap hubungan dan rencana bila lebih alami. Jangan mengganti penjelasan berlebihan dengan dialog yang sengaja samar. Jangan menulis pertanyaan yang jawabannya sudah jelas dari situasi, yang tidak mungkin dijawab secara wajar oleh lawan, atau yang hanya menjadi alasan bagi narasi untuk menulis bahwa tokoh tidak menjawab. Jangan pula menambahkan balasan pendek yang tidak mengubah tindakan, informasi, hubungan, emosi, atau risiko. Dalam adegan berbahaya, biarkan posisi, sasaran, gerak dan keputusan memperlihatkan maksud para tokoh; gunakan dialog hanya bila benar-benar mengubah keadaan.
 
-## Atribusi dialog — wajib untuk seluruh bab
-
-Setiap giliran dialog harus dapat dipetakan kepada penutur yang benar tanpa pembaca menebak. Ketentuan ini berlaku untuk seluruh bab, revisi, adegan, dan terjemahan.
-
-- Saat dua tokoh atau lebih hadir, tandai pergantian penutur dengan nama, tindakan, atau atribusi singkat yang tepat. Jangan mengandalkan pola tanya-jawab saja jika percakapan panjang, ada tokoh ketiga, atau beberapa orang dapat menjawab.
-- Perjelas sumber suara dari luar adegan, teriakan saat pertarungan, ucapan dari balik pintu, serta dialog yang terjadi ketika tokoh bergerak atau berpencar. Jika identitas penutur memang belum diketahui oleh POV, nyatakan bahwa suaranya belum dikenali; jangan membuat pembaca bingung karena atribusi terlewat.
-- Pastikan atribusi melekat pada orang yang benar-benar mengucapkan kalimat itu. Jangan menempelkan tindakan satu tokoh pada dialog tokoh lain.
-- Perjelas sasaran perintah dan panggilan. Jika ucapan ditujukan kepada satu orang di tengah kelompok, tunjukkan nama atau arah pandangan/tindakan yang mengarah kepadanya.
-- Tidak perlu menambahkan tag mekanis pada setiap baris jika penuturnya tetap jelas dari tindakan yang sedang berlangsung. Namun, ketika ada kemungkinan lebih dari satu penutur, ulangi nama atau beri penanda yang cukup.
-- Uji dengan membaca percakapan beserta konteks adegannya: pembaca harus selalu tahu siapa berbicara, kepada siapa, dan kapan penutur berganti.
-
-
-
 ## Pemeriksaan wajib setiap bab dan revisi
 
-Ikuti [PraKirim.md](PraKirim.md) secara otomatis dari perencanaan sampai verifikasi. Kerjakan satu bab penuh per giliran. **Pemeriksaan dalam PraKirim.md wajib untuk setiap bab baru dan setiap revisi, tanpa menunggu diminta.** Sejak 24 Desember 2026 daftar periksa yang harus dikerjakan seluruhnya sebelum menyerahkan ada di PraKirim.md bagian “Daftar periksa wajib tiap bab (A–H)” (sambungan antarbab; waktu, medan, dan sebab-akibat; tokoh, tubuh, dan inventaris; sudut pandang dan pengetahuan; dialog; genre dan persilatan; pemeriksaan mekanis; lintas bab dan berkas acuan). Hasil setiap butir dicatat dalam daftar temuan internal. Daftar itu berlaku juga untuk menilai bab yang sudah ACC bila editor meminta audit; audit saja tidak mengubah naskah resmi. Sebelum ada bab yang disetujui, jangan menyebut draf sebagai canon. Untuk awal penulisan, mulai dari Bab 1 berdasarkan Pedoman dan keputusan penulis yang masih berlaku. Untuk kelanjutan berurutan, gunakan hanya naskah canon dan draf aktif yang secara eksplisit masih berlaku; jangan mengambil fakta dari naskah yang telah dibatalkan. Setelah perubahan, periksa seluruh bagian yang terdampak dan verifikasi berkas remote.
-
-
+Urutan pemeriksaan sebelum menyerahkan bab — daftar A–H di [PraKirim.md](PraKirim.md) dan langkah kerjanya — ditetapkan di [README.md](README.md) bagian “Prosedur editorial (dipindahkan dari Pedoman)”.
 
 ## Penyebutan nama organisasi dan wilayah — wajib
 
@@ -190,12 +197,6 @@ Hindari sebutan umum seperti “perempuan itu”, “lelaki itu”, “anak itu�
 Tulis satu bab utuh per giliran. Bangun adegan berdasarkan visi cerita dan sebab-akibat yang kuat; jangan menganggap susunan atau peristiwa dari naskah yang dibatalkan sebagai acuan. Naskah yang sudah ACC menjadi sumber fakta sampai penggantinya disetujui. Setiap revisi harus memiliki pengolahan adegan tersendiri, bahasa Indonesia alami, ritme luwes, serta narasi matang.
 
 Narator bukan anggota keluarga tokoh. Di luar ucapan langsung, gunakan nama atau hubungan yang memang telah ditetapkan dalam cerita yang berlaku. Pertahankan orang ketiga terbatas dengan pergantian fokus antaradegan yang jelas. Perlihatkan kejadian langsung tanpa terus mengantarkannya dengan “tokoh melihat/mendengar”. Bangun ruang lewat pergerakan, bukan inventaris. Tuntun perhatian pembaca dari pemicu ke reaksi dan akibat dengan gerakan utuh, tempo bervariasi, serta jeda emosional. Simpan perhitungan teknis di catatan kerja. Pangkas adegan dan kalimat pengisi sebelum memangkas detail penting bagi ruang, aksi, luka, dan sebab-akibat. Uji sebutan narator, kejernihan ruang, urutan tindakan, pengulangan, dan kelancaran setiap sambungan pada versi final.
-
-## Register prosa cerita silat Indonesia — wajib
-
-Editor 24 Desember 2026: **“kenapa cara kamu memilih kosakata dan menyusun kalimat sangat aneh, sangat janggal bagi saya yang berbahasa indonesia… seperti ada language barier walaupun bahasa yang kamu gunakan bahasa indonesia.”**
-
-Sebabnya bukan kosakata, melainkan **bangun kalimat**. Kata-katanya Indonesia, kerangkanya bahasa Inggris. Setiap kali menulis, saya menyusun gagasan dalam pola Inggris lalu mengisinya dengan kata Indonesia, dan hasilnya janggal bagi pembaca Indonesia walaupun tidak ada satu kata pun yang salah.
 
 ### Pembanding yang saya baca
 
@@ -215,20 +216,9 @@ Prosa Kho Ping Hoo, penulis cerita silat Indonesia yang paling banyak dibaca —
 4. **Kata ulang untuk gerak:** meliuk-liuk, bergulung-gulung, berkunang-kunang, gerak-gerik.
 5. **Perbandingan dengan “bagaikan”, “seakan-akan”, “seperti”.**
 6. **Nama teknik muncul sesudah gerakannya,** bukan sebelum: “Inilah gerak tipu Burung Hong Mengulur Leher.”
-7. **Penilaian pengarang boleh masuk:** “bukan main hebatnya”, “hebat sekali”, “tahu-tahu”, “kiranya”.
+7. **Penilaian pengarang boleh masuk:** “hebat sekali”, “tahu-tahu”, “kiranya”. Ungkapan **“bukan main” tidak dipakai**; editor menolaknya pada 24 Desember 2026.
 8. **Kata sambung khas Indonesia:** maka, lantas, kiranya, mendadak, tiba-tiba, sungguh pun.
 9. **Kalimat berantai dengan koma.** Prosa ini memakai kalimat panjang yang mengalir, bukan kalimat pendek-pendek berhenti yang khas bahasa Inggris.
-
-### Penyakit kalimat saya, dan penggantinya
-
-| Penyakit | Kalimat saya | Yang benar |
-| --- | --- | --- |
-| Medium abstrak dijadikan pelaku | “Udara di bawah tongkat itu memutih.” | “Kabut tipis menyapu lantai, putih pucat.” |
-| Pola “tidak ada X yang Y” | “Tidak ada tulang yang patah dan tidak ada darah yang keluar.” | “Tulangnya tidak patah. Tidak ada darah setetes pun.” |
-| “Menempel” untuk anggota badan | “Kaki Ma Yao masih menempel di tubuhnya.” | “Kakinya masih utuh dan masih di tempatnya.” |
-| Abstraksi “tidak ada lagi yang menjawab” | “…tidak ada lagi yang menjawab.” | “…kaki itu tidak menurut lagi.” |
-| Keterangan ditumpuk di belakang kata benda | “membentang mendatar, setinggi mata kaki, dari tongkat ke kedua sisi pintu” | “menyapu lantai dari ujung tongkat sampai kedua sisi pintu, hanya setinggi mata kaki” |
-| Kata kerja dipakai untuk benda yang tidak bisa melakukannya | “telapak tangannya menempel kasar di tikar” | “telapak tangannya bergesek kasar dengan tikar” |
 
 ### Aturan
 
@@ -237,7 +227,7 @@ Prosa Kho Ping Hoo, penulis cerita silat Indonesia yang paling banyak dibaca —
 3. Setiap adegan aksi wajib punya paling sedikit satu bunyi dan satu warna atau gerak.
 4. Baca setiap paragraf dengan suara keras. Bila terasa seperti kalimat terjemahan, tulis ulang.
 5. **Bangun kalimat diperiksa terpisah dari pilihan kata.** Kata boleh sudah benar semua sementara kalimatnya tetap rusak. Yang dihitung: kata pembuka setiap kalimat, panjang kalimat, jumlah klausa yang dirangkai dalam satu kalimat, dan berapa kali kata yang sama membuka kalimat berurutan.
-6. **Satu kalimat hanya boleh memuat satu “, dan”.** Bila muncul dua, kalimat itu dipecah menjadi dua, atau salah satu klausanya diubah menjadi anak kalimat dengan “karena”, “walaupun”, “sementara”, atau “sebelum”.
+6. **Satu kalimat hanya boleh memuat satu “, dan”.** Bila muncul dua, kalimat itu dipecah menjadi dua, atau salah satu klausanya diubah menjadi anak kalimat dengan “karena”, “walaupun”, “sementara”, atau “sebelum”. Larangan ini berlaku untuk kata “dan”. Kalimat berantai panjang yang diminta pada bagian prosa cersil tetap boleh memakai banyak koma, asalkan penyambungnya “lalu”, “lantas”, “sementara”, “sebelum”, atau “sesudah”, bukan “dan” berulang.
 7. **Jangan membuka tiga kalimat berurutan dengan kata yang sama**, terutama “Ia”. Bila satu paragraf sudah dibuka “Ia”, kalimat berikutnya dibuka dengan tempat, waktu, benda, atau bunyi: “Dari belakang terdengar langkah kaki…”, “Dekat tangga aula, Lin Qiao terbaring…”, “Beberapa kali Lin Tian menoleh…”. Kalimat berderet yang semuanya berpola subjek–verba–objek adalah cacat, bukan gaya.
 8. **Jangan menumpuk negasi.** Lebih dari dua “tidak/bukan/tanpa” dalam satu kalimat hampir selalu berarti kalimat itu ditulis ulang. Pengecualian hanya pengulangan yang jelas disengaja, misalnya tiga “tidak tahu” berderet sebagai penutup bab.
 9. **Paragraf yang seluruhnya kalimat pendek hanya boleh dipakai di titik ketegangan** — penemuan mayat, kematian, tangis. Di adegan biasa, kalimat pendek digabung menjadi satu rantai: “…, sementara di belakangnya …, dan …”.
@@ -245,24 +235,17 @@ Prosa Kho Ping Hoo, penulis cerita silat Indonesia yang paling banyak dibaca —
 
 ### Bangun kalimat mengikuti artikel koran — aturan wajib
 
+**Angka pada bagian ini adalah pembanding, bukan sasaran.** Yang mengikat hanya angka acuan di `### Aturan` butir 10. Tabel di bawah dipakai untuk menunjukkan arah, bukan untuk dikejar.
+
 Perintah editor 24 Desember 2026: **“COBA KAMU LIHAT ARTIKEL ATAU KORAN BAHASA INDONESIA, SAYA MAU BANGUN KALIMATNYA DITULIS SEPERTI ITU.”** Saya membaca dan mengukur prosa koran Indonesia, bukan menirunya dari ingatan.
 
 **Yang diukur.** Lima berita *Kompas.com* (Megapolitan, 17 dan 19 Desember 2026, liputan banjir Jakarta) dan satu reportase *demokratis.co.id* (21 Desember 2026). Kalimatnya dipotong menurut titik, lalu dihitung panjang dan kata pembukanya.
 
-| Ukuran | Koran Indonesia | Bab 1 sebelum | Bab 1 sesudah |
-|---|---:|---:|---:|
-| Rata-rata kata per kalimat | **15,5** | 10,4 | **17,1** |
-| Median | **14** | 9 | **16** |
-| Kalimat ≤6 kata | **0%** | 37% | **14%** |
-| Kalimat 13–20 kata | **52%** | 24% | **30%** |
-| Kalimat di atas 20 kata | **17%** | 8% | **32%** |
-| Dibuka keterangan, tempat, atau waktu (bukan subjek) | **62%** | 48% | **58%** |
-| Dibuka kata ganti “Ia” | **3%** | 10% | **9%** |
-| Kalimat dengan dua “, dan” | **0** | 2 | **0** |
+*(Tabel pengukurannya dipindahkan ke [Pedoman-Lampiran.md](Pedoman-Lampiran.md) bagian “Tabel pengukuran prosa koran”. Tabel itu pembanding, bukan aturan.)*
 
 **Enam ciri bangun kalimat koran yang harus saya pakai**
 
-1. **Tidak ada kalimat pendek berdiri sendiri.** Kalimat terpendek dalam 69 kalimat yang saya ukur adalah tujuh kata, dan itu sudah termasuk kalimat petikan. Kalimat tiga sampai lima kata seperti “Ia tidak tahu.” tidak ada di koran, karena tiap kalimat membawa satu keterangan yang menjelaskan siapa, kapan, di mana, atau mengapa.
+1. *(Tidak berlaku untuk fiksi — lihat butir 10 di bagian “Aturan” dan catatan editor di bawah.)* **Tidak ada kalimat pendek berdiri sendiri.** Kalimat terpendek dalam 69 kalimat yang saya ukur adalah tujuh kata, dan itu sudah termasuk kalimat petikan. Kalimat tiga sampai lima kata seperti “Ia tidak tahu.” tidak ada di koran, karena tiap kalimat membawa satu keterangan yang menjelaskan siapa, kapan, di mana, atau mengapa.
 2. **Keterangan diletakkan di depan.** Dua pertiga kalimat dibuka dengan tempat, waktu, sebab, atau nama benda: “Di Jakarta Selatan, banjir merendam 48 RT…”, “Hingga pukul 19.00 WIB, ketinggian air…”, “Berdasarkan data Pusdalops…”, “Akibatnya, aliran Kali Ciliwung…”. Subjek orang hampir selalu datang sesudah keterangan itu.
 3. **Satu kalimat memuat satu pokok, sisanya anak kalimat.** Panjangnya dicapai dengan “yang”, “sehingga”, “karena”, “sementara”, “setelah”, bukan dengan menumpuk klausa memakai koma dan “dan”.
 4. **Kata ganti hampir tidak pernah membuka kalimat.** “Ia” hanya muncul tiga persen, dan hampir selalu sesudah nama tokoh disebut di kalimat sebelumnya. Koran mengulang nama atau menyebut jabatannya, bukan mengulang “ia”.
@@ -270,48 +253,8 @@ Perintah editor 24 Desember 2026: **“COBA KAMU LIHAT ARTIKEL ATAU KORAN BAHASA
 6. **Setiap kalimat selesai.** Subjek, predikat, dan keterangannya lengkap; tidak ada pecahan gaya lisan seperti “Tok.” atau “Ranting itu sampai juga.” yang berdiri sebagai kalimat sendiri.
 
 **Batasnya.** Koran menulis peristiwa yang sudah terjadi, sedangkan novel menulis peristiwa yang sedang terjadi.
-### Kosakata: kata mana yang lebih bagus — aturan wajib
 
-Perintah editor 24 Desember 2026: **“KOSAKATANYA JUGA SAYA MAU LIHAT LEBIH BAGUS MANA.”** Pertanyaannya bukan “apakah kata ini baku”, melainkan kata mana yang lebih hidup untuk cerita silat. Karena itu saya bandingkan tiga corpus, bukan dua.
-
-**Yang diukur.** (1) Prosa cerita silat Indonesia: tiga cuplikan Sonny Ogawa/Kho Ping Hoo, 745 kata. (2) Prosa koran: lima berita *Kompas.com* dan satu reportase, 1.041 kata. (3) `Draft/001.md`, 7.761 kata narasi.
-
-| Ukuran | Cersil | Koran | Bab 1 |
-|---|---:|---:|---:|
-| Kata unik pada 745 kata pertama | **0,50** | 0,39 | 0,46 |
-| Rata-rata kata per kalimat | 17,3 | 15,5 | 17,1 |
-| “dia” : “ia” dalam narasi | 11 : 8 | 0 : 2 | 0 : 143 |
-
-**Kesimpulan pertama: keragaman kata Bab 1 tidak miskin.** Pada panjang yang sama, 0,46 lawan 0,50 cersil dan 0,39 koran. Yang hilang bukan keragaman, melainkan **satu keluarga kata tertentu**.
-
-**Kesimpulan kedua: kosakata cersil yang lebih bagus, dan hampir seluruhnya tidak ada di Bab 1.** Dua belas kata yang muncul berulang di cuplikan cersil, dan jumlahnya di Bab 1 sebelum diperbaiki:
-
-| Kata cersil | Cersil | Bab 1 sebelum | Dipakai sekarang untuk |
-|---|---:|---:|---|
-| berkelebat | 2 | **0** | tiga penyerang yang berpencar di lorong |
-| mengelak | 1 | **0** | A-Lan menghindari tebasan |
-| terpental | 0 | **0** | tubuh pendekar yang terlempar ke pilar |
-| mengintai | 1 | **0** | penyerang yang mencari di lereng |
-| tahu-tahu | 1 | **0** | laki-laki kurus yang sudah berdiri dekat gerbang |
-| bagaikan | 1 | **0** | tongkat Lin Qiao yang berputar |
-| lihai | 2 | **0** | penilaian pengarang atas pemegang Pedang Dua Bayangan |
-| dahsyat | 2 | **0** | gebrak pedang Wen Shou |
-| bukan main | 1 | **0** | halusnya gerak laki-laki kurus |
-| lantas | 0 | **0** | sambungan tarikan pedang Lin Zhen |
-| menghantam | 1 | **13** | dikurangi jadi 9; sisanya jadi menyambar, menghentakkan, menendang |
-| melihat | 4 | **21** | tidak ditambah; “melihat” memang kata yang paling sering dipakai cersil juga |
-
-**Aturan**
-
-1. **Kosakata aksi memakai kata cersil, bukan kata koran.** Yang dipakai: berkelebat, menyambar, menerjang, menangkis, mengelak, terpental, terbanting, roboh, terhuyung, melayang, menusuk, menebas, menghantam, menghentakkan, mengerahkan tenaga. Yang dilarang masuk ke naskah: melakukan, dilakukan, terjadi, sejumlah, berbagai, kawasan, kondisi, personel, kegiatan, peristiwa.
-2. **Satu kata kerja pukulan tidak boleh dipakai lebih dari delapan kali dalam satu bab.** Bila “menghantam” sudah muncul delapan kali, sisanya diganti “menyambar”, “menebas”, “menerjang”, “menghentakkan”, atau “membenturkan” sesuai geraknya.
-3. **Penilaian pengarang boleh masuk, tetapi sedikit saja.** Cersil memakai “bukan main”, “lihai”, “dahsyat”, “hebat sekali”; satu bab cukup empat sampai enam tempat, dan hanya pada gerakan yang memang pantas dinilai.
-4. **Kata sambung cersil boleh dipakai tipis:** lantas, maka, tahu-tahu, kiranya, seakan-akan. Paling banyak satu kali per adegan, karena kalau ditumpuk naskahnya berubah menjadi parodi.
-5. **“ia” tetap dipakai, “dia” tidak dicampur.** Koran memakai “ia”, cersil memakai keduanya. Satu naskah harus memilih satu; Bab 1 memakai “ia” sejak awal dan tidak diubah.
-6. **Kata yang tidak ada di ketiga corpus adalah tersangka.** Sebelum memakai kata yang tidak pernah muncul di prosa cersil maupun di koran, tanyakan apakah ada kata Indonesia biasa yang bisa menggantikannya.
- Karena itu bangun kalimatnya yang saya ambil — panjang, berketerangan di depan, lengkap, tanpa pecahan — sedangkan kosakata dan pilihan citranya tetap kosakata cerita silat: menerjang, berkelebat, terpental, hawa panas, nadi. Kalimat aksi tetap boleh panjang; yang dilarang adalah kalimat yang berhenti sebelum sampai.
-
-
+**Catatan editor, 24 Desember 2026 — jangan diterapkan menyeluruh.** Butir 2 di atas pernah saya terapkan pada seluruh Bab 4: pembuka keterangan dinaikkan dari 16 % menjadi 33 % (52 % bila hanya kalimat narasi), dengan 48 kalimat dibalik. Editor membaca hasilnya dan memilih naskah sebelumnya: **“SAYA LEBIH SUKA YANG SEBELUMNYA.”** Jadi yang diminta editor adalah **panjang dan alur kalimat**, bukan membalik semua pembuka. Aturannya sekarang: pembuka keterangan dipakai bila memang ada keterangan yang perlu didahulukan (waktu, sebab, tempat yang berpindah); urutan subjek–predikat dipertahankan untuk urutan gerak yang penting, potret tokoh, dan kalimat pukulan pendek. Jangan menggeser pembuka secara massal lagi tanpa perintah.
 ## Fantasy wajib kelihatan — aturan wajib
 
 Ditetapkan editor 24 Desember 2026: **“pertarungan tehnik yang digunakan terlalu sederhana dan realistis, tidak ada fantasy martial arts nya sama sekali… ini seperti ketika kita melihat kungfu shaolin di dunia nyata, kungfu itu terlihat biasa saja… tapi saat kita membaca tehnik shaolin di novel novel sangat hebat dan megah. realisme dalam novel ini membunuh fantasy.”**
@@ -327,7 +270,7 @@ Aturannya:
 
 Rincian sistemnya ada di [Kekuatan.md](Kekuatan.md), termasuk bagian **“Batas yang menyalakan fantasy, bukan yang memadamkannya”** yang menggantikan daftar larangan lama.
 
-**Tangga kekuatan, bukan langit-langit.** Novel ini berkembang dari wuxia menuju xianxia (lihat “Keputusan jangka panjang”), jadi tidak ada satu tingkat pun yang boleh diperlakukan sebagai puncak dunia. Bab 1–4 berdiri di anak tangga 2–3 dari tujuh; di atasnya masih ada inti tenaga, terbang di atas bilah, petir yang dipanggil, dan ujian langit. Rinciannya di [Kekuatan.md](Kekuatan.md).
+**Tangga kekuatan, bukan langit-langit.** Novel ini berkembang dari wuxia menuju xianxia (lihat bagian “Titik awal dan keputusan cerita yang tetap berlaku”), jadi tidak ada satu tingkat pun yang boleh diperlakukan sebagai puncak dunia. Bab 1–4 berdiri di anak tangga 2–3 dari tujuh; di atasnya masih ada inti tenaga, terbang di atas bilah, petir yang dipanggil, dan ujian langit. Rinciannya di [Kekuatan.md](Kekuatan.md).
 
 **Yang dilarang justru sebaliknya.** Jangan menulis pembenaran fisik untuk setiap kehebatan. Larangan “tidak ada orang terbang, tidak ada petir dari langit, tenaga hanya mengubah apa yang bisa dilakukan tangan dan bilah” sempat ditulis lalu **dicabut editor pada 24 Desember 2026** (*“saya tidak setuju aturan ini”*), karena aturan semacam itu membuat fantasy mati di halaman sementara namanya tetap ada di daftar.
 
@@ -424,18 +367,55 @@ Jangan menjadikan dialog sebagai sarana menyampaikan informasi yang kedua tokoh 
 
 Gunakan dialog seperlunya. Narasi harus membawa suasana, konteks, perubahan emosi, dan akibat. Jangan memperpanjang dialog hanya agar adegan terasa hidup; percakapan singkat boleh dipakai jika memang kuat, tetapi jangan seluruh bab dipenuhi kalimat pendek yang berpola sama. Setelah menulis adegan, baca dialog beserta narasi sebelum dan sesudahnya dengan suara keras. Jika terdengar seperti latihan peran, tanya-jawab formal, atau semua tokoh punya suara serupa, tulis ulang adegan tersebut.
 
-## Audit akhir wajib sebelum draf diserahkan
+### Atribusi dialog — wajib untuk seluruh bab
 
-Lakukan pemeriksaan khusus terhadap seluruh bab, bukan hanya sampel adegan: (1) pengenalan dan konsistensi karakter; (2) suara khas setiap penutur; (3) pola tanya-jawab berulang; (4) dialog yang hanya mengulang informasi; (5) emosi yang tidak tercermin dalam tindakan atau pilihan kata; (6) atribusi dan posisi fisik yang membingungkan; (7) kontinuitas pengetahuan dan ingatan; (8) apakah tiap percakapan mengubah sesuatu. Revisi semua bagian yang gagal. Jangan menyerahkan bab dengan alasan “contoh dialog saja yang buruk” jika pola serupa muncul di tempat lain.
+Setiap giliran dialog harus dapat dipetakan kepada penutur yang benar tanpa pembaca menebak. Ketentuan ini berlaku untuk seluruh bab, revisi, adegan, dan terjemahan.
+
+- Saat dua tokoh atau lebih hadir, tandai pergantian penutur dengan nama, tindakan, atau atribusi singkat yang tepat. Jangan mengandalkan pola tanya-jawab saja jika percakapan panjang, ada tokoh ketiga, atau beberapa orang dapat menjawab.
+- Perjelas sumber suara dari luar adegan, teriakan saat pertarungan, ucapan dari balik pintu, serta dialog yang terjadi ketika tokoh bergerak atau berpencar. Jika identitas penutur memang belum diketahui oleh POV, nyatakan bahwa suaranya belum dikenali; jangan membuat pembaca bingung karena atribusi terlewat.
+- Pastikan atribusi melekat pada orang yang benar-benar mengucapkan kalimat itu. Jangan menempelkan tindakan satu tokoh pada dialog tokoh lain.
+- Perjelas sasaran perintah dan panggilan. Jika ucapan ditujukan kepada satu orang di tengah kelompok, tunjukkan nama atau arah pandangan/tindakan yang mengarah kepadanya.
+- Tidak perlu menambahkan tag mekanis pada setiap baris jika penuturnya tetap jelas dari tindakan yang sedang berlangsung. Namun, ketika ada kemungkinan lebih dari satu penutur, ulangi nama atau beri penanda yang cukup.
+- Uji dengan membaca percakapan beserta konteks adegannya: pembaca harus selalu tahu siapa berbicara, kepada siapa, dan kapan penutur berganti.
 
 
-## Suara tokoh, identitas dialog, dan watak — aturan wajib
+### Suara tokoh, identitas dialog, dan watak — aturan wajib
 
 Setiap tokoh penting harus memiliki suara yang dapat dikenali bahkan ketika nama penuturnya dihilangkan. Sebelum menulis adegan, tetapkan untuk tiap tokoh: latar pendidikan dan perguruan, usia, kedudukan, pengalaman, temperamen, tujuan saat itu, hal yang ia sembunyikan, kebiasaan memilih kata, panjang kalimat, tingkat keterusterangan, serta cara bereaksi ketika marah, takut, terluka, atau berhadapan dengan orang yang lebih kuat. Perbedaan suara bukan sekadar kosakata atau aksen; ia harus lahir dari cara tokoh memandang dunia.
 
 Jangan membuat semua tokoh berbicara dengan pola kalimat, kebijaksanaan, kesopanan, dan irama yang sama. Pendekar senior dapat berbicara singkat karena terbiasa memberi perintah; tetua dapat menguji bukti sebelum menyimpulkan; tabib dapat memperhatikan kondisi tubuh dan risiko; murid muda dapat lebih spontan, ingin diakui, atau meniru gurunya; anak kecil menggunakan pemahaman dan kosakata sesuai usia. Tokoh licik dapat menghindari jawaban, mengalihkan pokok, menawar, atau memakai kesopanan sebagai senjata. Tokoh yang marah tidak harus berteriak; tokoh kuat tidak harus terus mengancam. Hindari menjadikan semua orang pemberi nasihat atau penyampai informasi.
 
 Susun lembar suara internal untuk tokoh utama dan tokoh pendukung yang sering muncul. Uji dengan menutup nama penutur pada beberapa dialog: pembaca seharusnya dapat menebak siapa yang berbicara dari pilihan kata, sikap, dan tujuan. Jika semua dialog masih bisa dipertukarkan antar tokoh, tulis ulang. Perubahan suara harus mengikuti perkembangan karakter dan pengalaman, bukan berubah tanpa sebab.
+
+### Kejelasan dialog dan atribusi ujaran — keputusan editorial
+
+Dialog harus terdengar seperti ujaran yang benar-benar mungkin diucapkan dalam situasi tersebut. Jangan memakai konstruksi janggal seperti “kata tokoh kepada dirinya sendiri” untuk menjelaskan gumaman atau pikiran. Jika tokoh berbicara pelan tanpa lawan bicara, gunakan atribusi yang wajar seperti “gumamnya” atau “bisiknya” hanya bila ujaran itu memang terdengar oleh tokoh fokus. Jika kalimat merupakan pikiran, jangan tampilkan sebagai dialog lisan. Pastikan kalimat perintah lengkap secara tata bahasa dan tidak mengulang informasi dengan susunan yang rusak. Dalam POV terbatas, ujaran tokoh lain hanya boleh masuk narasi jika tokoh fokus secara masuk akal dapat mendengar atau mengetahuinya.
+
+
+### Dialog tidak boleh mengulang hal yang sudah ditunjukkan — aturan wajib
+
+Jangan membuat tokoh mengucapkan informasi, niat, ancaman, atau keadaan yang sudah jelas terlihat dari tindakan dan konteks adegan, kecuali ucapan itu memiliki fungsi tambahan yang nyata—misalnya mengubah keputusan, memberi informasi baru yang memang belum diketahui, memengaruhi lawan, memperlihatkan watak, atau meningkatkan konflik. Jika tindakan sudah menyampaikan maksud dengan lebih kuat dan jelas, biarkan tindakan itu berdiri sendiri. Hapus dialog yang hanya menerjemahkan gerakan menjadi kata-kata, mengulang perintah atau fakta yang baru saja disampaikan, atau memastikan sesuatu yang tidak perlu dipastikan. Jangan mengganti dialog berlebihan dengan narasi penjelas yang mengulang makna sama; cukup pertahankan tindakan dan akibatnya. Terapkan prinsip ini pada semua tokoh dan semua bab.
+
+
+## Audit sebelum menyerahkan bab — aturan wajib
+
+Lakukan pemeriksaan khusus terhadap seluruh bab, bukan hanya sampel adegan: (1) pengenalan dan konsistensi karakter; (2) suara khas setiap penutur; (3) pola tanya-jawab berulang; (4) dialog yang hanya mengulang informasi; (5) emosi yang tidak tercermin dalam tindakan atau pilihan kata; (6) atribusi dan posisi fisik yang membingungkan; (7) kontinuitas pengetahuan dan ingatan; (8) apakah tiap percakapan mengubah sesuatu. Revisi semua bagian yang gagal. Jangan menyerahkan bab dengan alasan “contoh dialog saja yang buruk” jika pola serupa muncul di tempat lain.
+
+
+### Fungsi setiap kalimat dan larangan narasi pengisi
+
+Aturan ini berlaku sampai tingkat kalimat, bukan hanya tingkat adegan. Adegan yang penting tetap dapat berisi kalimat yang tidak berguna. Karena itu, jangan menganggap sebuah kalimat layak dipertahankan hanya karena berada di dalam adegan yang diperlukan.
+
+- Setiap kalimat narasi harus menjalankan fungsi yang dapat dikenali: menyampaikan informasi baru yang diperlukan, memperjelas ruang atau gerak, menunjukkan pengalaman POV aktif, membangun suasana yang relevan, memperlihatkan karakter, menaikkan atau melepaskan ketegangan, menghubungkan sebab-akibat, atau menunjukkan konsekuensi.
+- **Hapus kalimat yang hanya melaporkan kegiatan mental atau fisik tanpa tujuan cerita.** Contohnya: tokoh mengingat letak tikungan, pintu, dan jarak antarbangunan; melihat sekeliling; memperhatikan benda; duduk atau berdiri; mengikuti jalan; atau mengamati ruangan, apabila tidak ada keputusan, ancaman, penemuan, perubahan, atau akibat yang bergantung pada tindakan itu.
+- Jangan menulis bahwa tokoh mengingat, memperhatikan, mengamati, menyadari, atau memikirkan sesuatu hanya untuk memberi kesan bahwa ia sedang aktif. Tunjukkan isi ingatan atau pengamatan hanya jika isinya mengubah keputusan, membantu tindakan berikutnya, mengungkap informasi, atau memengaruhi emosi dan risiko. Jika tidak, hapus.
+- Jangan mengganti kalimat pengisi dengan kalimat pengisi lain yang maknanya sama. Jika informasi tidak diperlukan, hilangkan seluruhnya; jangan memaksakan pengganti.
+- Bedakan detail konkret yang membantu pembaca membayangkan adegan dari inventaris benda atau tata letak yang tidak dipakai. Detail lokasi hanya dipertahankan jika berpengaruh pada arah gerak, jalan keluar, penyergapan, strategi, ingatan yang relevan, atau kesinambungan tempat.
+- Hindari narasi laporan yang menyusun kegiatan kecil satu demi satu tanpa konflik atau perubahan. Gabungkan atau lewati rutinitas yang tidak mengubah keadaan; pertahankan gerakan penghubung yang diperlukan agar aksi tetap mudah dibayangkan.
+- Jangan mengulang informasi yang baru saja disampaikan melalui dialog atau tindakan dengan kalimat narasi penjelas. Biarkan tindakan berbicara jika maknanya sudah jelas.
+- Saat menyunting, uji setiap kalimat secara terpisah: “Informasi atau pengalaman apa yang diberikan kalimat ini? Mengapa pembaca perlu mengetahuinya sekarang? Apa yang hilang jika kalimat ini dihapus?” Jika tidak ada jawaban konkret, hapus atau tulis ulang.
+- Setelah audit per kalimat, baca kembali paragraf dan adegan secara utuh. Pastikan penghapusan tidak membuat urutan gerak, ruang, sebab-akibat, POV, atau emosi menjadi terputus. Tujuannya bukan membuat prosa sesingkat mungkin, melainkan mempertahankan hanya detail yang bekerja untuk cerita.
+- Jangan mengejar jumlah kata dengan menambahkan pengamatan, ingatan, rutinitas, atau gerakan tanpa fungsi. Target panjang bab dipenuhi melalui konflik, tindakan, konsekuensi, perkembangan karakter, dan informasi yang benar-benar dibutuhkan.
 
 ## Martial arts sebagai fondasi cerita — aturan wajib
 
@@ -447,24 +427,57 @@ Buat hierarki kemampuan yang konsisten. Pembaca harus bisa merasakan perbedaan a
 
 Setiap bab tidak wajib memiliki duel besar, tetapi harus menjaga denyut genre. Hadirkan secara alami latihan, pengamatan teknik, pemilihan senjata, perbedaan aliran, disiplin perguruan, penilaian kekuatan, bekas pertarungan, ancaman reputasi, atau keputusan yang dipengaruhi tingkat kemampuan. Adegan tenang harus tetap membawa identitas dunia persilatan dan menggerakkan tujuan, latihan, hubungan guru-murid, persaingan, atau konflik kekuatan. Jangan mengganti aksi dengan uraian abstrak tentang betapa hebatnya seorang pendekar.
 
+### Mesin utama cerita — pertarungan, porsi, dan pemeriksaan
+
+Genre utama novel ini adalah **martial arts/wuxia yang berkembang menuju xianxia**. Unsur penyelidikan, politik, misteri, keluarga, dan intrik boleh memperkaya cerita, tetapi tidak boleh menggantikan denyut persilatan atau membuat novel terasa seperti cerita detektif yang kebetulan memakai pendekar.
+
+- Konflik utama harus lahir dan bergerak melalui dunia persilatan: bentrokan perguruan, perebutan sumber daya/warisan, dendam, tantangan, pemburuan, pengkhianatan, perebutan kedudukan, latihan berisiko, duel, penyergapan, perang, atau pertarungan kepentingan antarpendekar.
+- **Martial arts harus tampak di halaman, bukan hanya menjadi latar.** Tampilkan penggunaan senjata dan tangan kosong, kuda-kuda, langkah, jarak, timing, serangan, tangkisan, pengalihan tenaga, kendali tubuh, tenaga dalam/qi jika sistemnya sudah ditetapkan, teknik, taktik, kelemahan, serta akibat fisik dan mental.
+- Adegan pertarungan harus memiliki tujuan dan perubahan keadaan. Setiap bentrokan penting harus jelas: siapa melawan siapa, apa yang dipertaruhkan, posisi dan medan, kemampuan yang diperlihatkan, keputusan taktis, sebab kemenangan/kekalahan, luka/biaya, serta konsekuensi sesudahnya. Hindari rangkaian gerakan indah tanpa taruhan atau hasil.
+- Latihan harus dramatis dan punya sasaran: memperbaiki kelemahan, menguji batas, memperebutkan sesuatu, menghadapi lawan, menanggung risiko, atau menghasilkan perubahan yang terlihat. Hindari latihan teori panjang dan rutinitas tanpa konflik.
+- **Perbedaan kekuatan harus terasa melalui hasil tindakan dan batas kemampuan.** Jangan memberi teknik, ranah, nama teknik, atau kemampuan baru tanpa dasar dan tanpa memperbarui dokumen sistem kekuatan. Penguasaan teknik tidak otomatis sama dengan ranah kultivasi.
+- **Bab tanpa pertarungan tetap harus punya denyut persilatan.** Isi dengan ancaman, latihan, persaingan, demonstrasi teknik, penilaian kemampuan, konsekuensi kultivasi, atau keputusan yang berakar pada dunia bela diri — bukan dengan menyisipkan duel yang tidak diminta keadaan.
+- Tokoh utama berkembang melalui pengalaman persilatan yang nyata: pengamatan gerak, latihan, kegagalan, rasa sakit, keputusan, adaptasi, kemenangan yang diperoleh, dan kekalahan yang meninggalkan akibat. Jangan membuat Lin Tian yang masih anak tujuh tahun tiba-tiba mampu bertarung setara pendekar dewasa.
+- Intrik dan penyelidikan harus menjadi pemicu, tekanan, atau akibat konflik persilatan. Petunjuk sebaiknya ditemukan atau diperebutkan melalui peristiwa aktif, bukan deretan pemeriksaan surat, laporan, dan tanya-jawab yang mendominasi bab.
+- Sebagai sasaran editorial, pertahankan sekitar 70% isi cerita pada aksi dan konflik persilatan (pertarungan, pengejaran, penyergapan, duel, latihan berisiko, taktik, bentrokan antarperguruan); sisanya untuk intrik, penyelidikan, karakter, hubungan, dan transisi yang tetap mendorong konflik. Persentase bukan alasan menambahkan pertarungan acak.
+- **Batas bawah porsi aksi dan konflik persilatan: 60 persen, dan tidak boleh dilanggar.** Ditetapkan editor pada 24 Desember 2026: *“isi cerita untuk aksi dan konflik persilatan tidak boleh dibawah 60% dan ini harus tercapai bagaimanapun caranya.”* Aturan ini mengikat, bukan sasaran. Bab dengan porsi di bawah 60 persen **tidak boleh diserahkan**, walaupun seluruh pemeriksaan lain lulus. Kekurangan itu ditutup dengan menambah adegan persilatan yang tumbuh dari keadaan, bukan dengan memangkas sampai cerita kehilangan bagiannya, dan bukan dengan menambahkan pertarungan acak yang tidak mengubah apa pun.
+- **Hubungan dua angka itu:** 70 persen adalah sasaran, 60 persen adalah batas bawah yang wajib. Bab dengan porsi 60–70 persen boleh diserahkan, asalkan angkanya dihitung dan dicatat; bab di bawah 60 persen tidak boleh diserahkan.
+- **Cara mengukurnya, supaya angkanya tidak dikira-kira.** Tandai awal dan akhir setiap bagian yang memuat pertarungan, pengejaran, penyergapan, duel, latihan berisiko, penilaian kemampuan, taktik, atau bentrokan antarperguruan — termasuk pengamatannya oleh tokoh, akibat lukanya, dan keputusan yang diambil karena itu. Jumlahkan kata pada bagian-bagian itu, lalu bagi dengan jumlah kata isi cerita bab (tanpa judul, pemisah adegan, dan baris kutipan). Hasilnya ditulis di berkas temuan dan di Progres, bersama angka 60 persen sebagai batas bawah.
+- **Bagian yang tidak dihitung** sebagai porsi persilatan: perjalanan tanpa ancaman, percakapan yang hanya menyampaikan kabar, urusan rumah tangga, dan penjelasan yang tidak dipakai untuk keputusan bertarung. Bagian itu tetap boleh ada, tetapi tidak boleh mendorong porsi persilatan di bawah batas.
+- Setiap bab wajib menjalani pemeriksaan genre: apakah pembaca benar-benar menyaksikan kehidupan dunia persilatan dan kemampuan bela diri bekerja? Jika bab lebih banyak berisi investigasi pasif, administrasi, atau percakapan daripada aksi/tekanan persilatan, rombak struktur sebelum diserahkan.
+
+## Pertarungan tidak boleh kembar — aturan wajib
+
+Editor 24 Desember 2026, sesudah membaca Bab 1–6: **“pertarungan yang kamu tulis semua terlihat sama hanya beda latar, karakter dan lain lain, salah satu contohnya gu yan dan qiu ping, sangat2 tidak kreatif, jika saya adalah pembaca, saya akan menutup novel ini dan tidak akan membacanya lagi selamanya.”**
+
+Perhatikan bahwa yang dikeluhkan bukan mutu kalimatnya, melainkan **bentuk pertarungannya**. Kalimat boleh bagus dan pertarungannya tetap gagal, karena pembaca tidak sedang menilai kalimat; ia sedang menonton pertarungan ketujuh yang isinya pertarungan pertama.
+
+**Diagnosis yang bisa ditunjuk.** Tujuh bentrokan di Bab 1–6 memakai bahan yang sama:
+
+- **Medan.** Empat di antaranya terjadi di satu lubang masuk: pintu pos penjagaan (Bab 2), pintu bangunan perawatan (Bab 4), jendela ruang dalam (Bab 5), gerbang teras kedua (Bab 6).
+- **Mekanik.** Bab 4 dan Bab 6 memakai mekanik yang **sama**: tenaga dalam yang memutus perintah pada nadi kaki, dengan batas pengguna harus berdiri di tempat, lalu diselesaikan dengan membaca kaki lawan. Gu Yan dan Qiu Ping pada dasarnya bertarung dengan teknik yang sama di pintu yang berbeda.
+- **Sumber kemenangan.** Hampir semuanya diputuskan dengan “membaca satu kebiasaan kecil lawan” — jarak pisau terlalu lebar, kaki kiri tidak pernah turun, tangkisan memakai sisi bilah.
+- **Akibat.** Pola yang berulang: lawan terluka, lalu dibalut dan dibawa pergi; atau kabur tanpa diketahui nasibnya.
+
+**Aturannya.**
+
+1. **Kartu pertarungan wajib diisi sebelum menulis.** Sembilan baris, dicatat di [Pertarungan.md](Pertarungan.md): pemicu; siapa memaksa dan siapa bertahan; medan dan bentuknya; senjata dan jarak; mekanik teknik; sumber kemenangan; biaya yang dibayar pihak yang menang; cara berakhir dan keadaan yang kalah; siapa yang menyimpulkan dan dari mana. Bab yang memuat pertarungan tidak boleh ditulis sebelum kartunya ada.
+2. **Uji tukar.** Ganti nama tokoh dan tempat. Bila adegannya masih berjalan tanpa satu kalimat pun yang perlu diubah, itu pertarungan kembar. Tulis ulang, bukan diperbaiki sedikit.
+3. **Mekanik tidak boleh berulang.** Satu mekanik (melumpuhkan nadi kaki, memutus aliran tenaga, membalikkan serangan, mengunci senjata) hanya sekali per delapan bab. Bila kembali, sasaran, penerapan, atau akibatnya harus berbeda, dan bedanya harus terlihat di halaman, bukan hanya di catatan.
+4. **Sumber kemenangan harus berbeda dari pertarungan termirip sebelumnya.** Pilihannya: membaca kebiasaan, memancing, memakai medan, memakai alat, memakai informasi, memakai waktu, bantuan orang, pengorbanan, menolak bertarung, atau kalah dengan sengaja. Dua pertarungan berurutan dengan sumber yang sama dianggap kembar.
+5. **Medan lubang masuk dibatasi.** Pintu, gerbang, jendela, dan lorong sempit paling banyak **sekali per lima bab**. Pertarungan berikutnya wajib terjadi di tempat yang bentuknya berbeda: air, tanjakan, atap, pasar, hutan, tanah longsor, ruang terbuka, atau tempat yang justru merugikan pihak yang lebih kuat.
+6. **Kekalahan tidak boleh seragam.** Tokoh yang kalah pada satu bab tidak boleh kalah dengan cara yang sama seperti tokoh yang kalah pada bab sebelumnya.
+7. **Akibat tidak boleh seragam.** Jangan memakai pola “terluka → dibalut → dibawa pergi” dua kali berturut-turut. Pilihan lain: mati, ditawan, dilucuti lalu dilepas, hilang tanpa diketahui, menang tetapi cacat permanen, atau kalah dan harus membayar dengan sesuatu selain darah.
+8. **Sudut pandang tidak boleh selalu dari pinggir.** Jangan menjadikan Lin Tian pengamat di setiap pertarungan. Dalam tiga pertarungan berturut-turut, sekurangnya satu harus ia alami sendiri sampai ikut memutuskan atau ikut terluka, atau tidak ia lihat sama sekali sehingga sampai kepada pembaca lewat akibatnya.
+9. **Satu ide, satu kalimat.** Setiap pertarungan wajib punya satu kalimat yang hanya berlaku untuk pertarungan itu dan tidak bisa dipindahkan ke pertarungan lain. Kalimat itu ditulis di kartu. Bila kalimat itu masih masuk akal untuk pertarungan sebelumnya, berarti idenya belum ada dan adegannya belum boleh ditulis.
+
+**Urutan kerjanya.** Sebelum menulis bab: buka `Pertarungan.md`, baca kolom sembilan baris untuk semua pertarungan sebelumnya, isi kartu baru, lalu uji tukar. Sesudah menulis: perbarui kartu dengan apa yang benar-benar terjadi di naskah — bukan dengan rencana yang tidak jadi dipakai.
+
+
 ## Pemeriksaan adegan bela diri
 
 Sebelum menyelesaikan adegan aksi, pastikan pembaca dapat memahami siapa berada di mana, apa yang hendak dicapai, teknik atau cara apa yang digunakan, mengapa serangan berhasil/gagal, bagaimana tingkat kemampuan memengaruhi hasil, cedera atau tenaga apa yang terkuras, dan apa akibatnya setelah pertarungan. Hindari gerakan kabur seperti “beradu teknik beberapa kali” bila momen itu menentukan hasil. Jangan menjelaskan setiap gerakan kecil secara mekanis; pilih gerakan yang mengubah taktik atau taruhan.
 
-
-## Audit kontradiksi dan kesinambungan — aturan mutlak
-
-Setiap bab dan revisi wajib diperiksa terhadap seluruh fakta canon yang sudah ditetapkan, bukan hanya paragraf terdekat. Buat atau perbarui ledger kesinambungan sebelum menulis: kronologi dan durasi perjalanan; waktu, cuaca, lokasi, arah, jarak, dan akses antar tempat; posisi serta perpindahan setiap tokoh; usia, rupa, pakaian, luka, senjata, barang yang dibawa dan siapa yang memilikinya; kondisi fisik, kemampuan, tingkat latihan, teknik yang telah dipelajari; hubungan, gelar, jabatan, nama, dan cara panggilan; siapa mengetahui informasi apa dan dari siapa; status hidup/mati/hilang; janji, keputusan, serta sebab-akibat; petunjuk, lambang, dan tingkat kepastian setiap dugaan.
-
-Bedakan secara tegas fakta yang disaksikan langsung, kabar dari orang lain, ingatan yang mungkin keliru, dugaan tokoh, dan kebenaran yang diketahui penulis. Jangan menaikkan dugaan menjadi fakta hanya demi memudahkan adegan. Jangan membuat tokoh mengetahui informasi yang belum pernah disampaikan atau disaksikannya. Jangan membuat tokoh lupa pada fakta penting yang sudah ia ketahui tanpa alasan naratif. Bila informasi sengaja dirahasiakan, pastikan narasi, dialog, dan tindakan tidak membocorkannya secara tidak sengaja.
-
-Periksa kronologi adegan demi adegan. Jam keberangkatan dan kedatangan, lama perjalanan, urutan luka, perpindahan barang, pergantian pakaian, penggunaan senjata, pintu yang dibuka/ditutup, serta keadaan tempat harus mungkin terjadi. Benda yang telah ditinggalkan tidak boleh tiba-tiba masih dibawa; luka yang sudah dibalut tidak boleh kembali terbuka tanpa sebab; tokoh yang sedang berada di tempat lain tidak boleh muncul tanpa perpindahan; orang yang telah dipastikan meninggal tidak boleh bertindak lagi. Jika status sengaja belum pasti, pertahankan ketidakpastian itu secara konsisten.
-
-Jaga konsistensi skala kekuatan. Teknik, kecepatan, daya tahan, jangkauan, dan efek tenaga seorang tokoh tidak boleh berubah sesuai kebutuhan plot. Kemenangan atas lawan yang lebih kuat harus memiliki sebab yang terlihat—strategi, medan, bantuan, kelemahan, kejutan, atau pengorbanan—dan tidak boleh meniadakan kesenjangan kemampuan yang sudah dibangun. Cedera dan kelelahan harus memengaruhi adegan berikutnya.
-
-Audit kontradiksi eksplisit dan implisit: fakta yang saling meniadakan, pengulangan peristiwa seolah terjadi dua kali, tokoh diperkenalkan ulang secara tidak perlu, dialog/aksi berulang, nama atau gelar berubah, urutan sebab-akibat terbalik, serta deskripsi yang bertentangan dengan tindakan. Jangan sekadar menambal kalimat; perbaiki sumber kontradiksi agar keseluruhan adegan tetap logis. Bila canon memang belum menentukan jawaban, jangan mengarang kepastian; tulis sebagai belum diketahui dan catat sebagai pertanyaan terbuka.
-
-Sebelum menyerahkan bab, lakukan pembacaan khusus hanya untuk kontradiksi: susun garis waktu, daftar lokasi dan posisi, inventaris benda/luka, matriks pengetahuan tokoh, dan urutan sebab-akibat. Periksa juga bab sebelumnya serta catatan kesinambungan. Revisi sampai tidak ada kontradiksi yang belum disengaja dan tidak ada pengulangan yang membuat pembaca mengira satu kejadian berlangsung dua kali.
 
 ## Peta suara tokoh dan skala kekuatan
 
@@ -533,6 +546,20 @@ Bangun skala bela diri secara bertahap dan konsisten. Jangan memasukkan daftar r
 - Target akhirnya: pembaca merasa mengikuti perjalanan yang sedang berlangsung, memahami bagaimana satu kejadian membawa ke kejadian berikutnya, dan terus ingin membaca tanpa merasa sedang membaca laporan peristiwa atau menunggu adegan pengisi.
 
 
+## Eksklusivitas teknik — tidak semua orang bisa memakai satu teknik
+
+Perintah editor 24 Desember 2026: **“saya mau eksklusifitas dari tehnik, tidak semua tehnik bisa digunakan orang.”**
+
+Teknik bukan pengetahuan umum seperti kuda-kuda atau tangkisan. Teknik adalah **milik**: milik satu orang, satu keluarga, satu aliran, atau satu perguruan. Karena itu berlaku ketentuan berikut untuk seluruh novel.
+
+- **Setiap teknik punya sumber yang bisa ditunjuk:** guru, warisan keluarga, kitab, temuan di tempat terlarang, atau pertukaran yang dibayar mahal. Teknik tanpa sumber tidak boleh dipakai tokoh mana pun, termasuk tokoh utama.
+- **Setiap teknik punya syarat, dan syarat itu membatasi:** jumlah tenaga yang cukup, bentuk tubuh atau urat yang cocok, umur latihan, senjata tertentu, atau sumpah dan larangan. Tokoh yang belum memenuhi syaratnya boleh mengetahui nama teknik itu, tetapi tidak boleh memakainya.
+- **Teknik tidak bisa ditiru dengan melihat.** Lawan boleh mengenali polanya dan menyebut namanya, tetapi meniru dari satu pertarungan tidak mungkin. Untuk memakainya, tokoh harus mencuri ilmunya — dan mencuri ilmu adalah kejahatan yang menimbulkan permusuhan, bukan kecurangan kecil.
+- **Nama ikut eksklusif.** Nama teknik milik pemiliknya. Orang luar yang memakai nama itu untuk gerakannya sendiri dianggap mengaku-aku, dan di dunia persilatan itu alasan yang cukup untuk berkelahi.
+- **Pemegangnya sedikit.** Satu aliran cukup punya satu sampai tiga orang yang benar-benar menguasainya; selebihnya murid yang baru belajar dasarnya. Teknik yang dipakai semua orang bukan teknik khas, melainkan latihan biasa, dan latihan biasa tidak diberi nama.
+- **Harga belajar tetap ada:** waktu, rasa sakit, biaya, atau kerugian lain. Teknik tidak diwariskan lewat satu kalimat penjelasan di tengah adegan.
+- **Uji sebelum menyerahkan bab:** untuk setiap teknik yang dipakai, jawab di `Temuan-NNN.md`: dari siapa tokoh memperolehnya, syarat apa yang ia penuhi, dan mengapa orang lain tidak bisa memakainya. Bila satu saja tidak bisa dijawab, teknik itu belum boleh dipakai.
+
 ## Porsi aksi, kekerasan, dan identitas teknik — aturan wajib
 
 - Porsi aksi/konflik persilatan dihitung pada setiap bab sebagai alat pantau sasaran 70% untuk seluruh cerita dan dicatat hasilnya; angka tidak menjadi alasan menambah pertarungan (lihat juga “Aturan wajib — martial arts sebagai mesin utama cerita”).
@@ -546,18 +573,53 @@ Bangun skala bela diri secara bertahap dan konsisten. Jangan memasukkan daftar r
 - **Yang harus dihindari adalah nama teknik yang terdengar konyol.** Cerita silat memang mengenal teknik lelucon seperti “Pukulan Kunyuk Melempar Buah” dan “Jurus Orang Gila Mengebut Lalat”, dan nama semacam itu hanya enak dibaca sebagai kelakar. Nama yang cuma menirukan gerakan atau kelakuan binatang terdengar seperti nama yang dibuat anak-anak ketika sedang bermain. Nama yang sudah ditolak editor dan tidak boleh dipakai lagi: “Jurus Selipan Tangan”, “Jurus Bambu Rebahan”, “Jurus Garis Biru Memutus Arus”, “Jurus Sembilan Salam”, “Jurus Cakar Bayangan”, “Jurus Awan Terbelah”, “Jurus Dua Lintasan”, “Ilmu Pedang Penjaga Pusaka”, “Ilmu Pedang Wasiat”, “Jurus Salam Terakhir”, “Jurus Tanpa Suara”, “Jurus Garis Ajal”, dan “Jurus Niat Kedua”. Uji setiap nama baru dengan membacanya sebagai kalimat tokoh: harus terdengar seperti teknik andalan dalam cerita silat, bukan seperti lelucon.
 - **Kata yang dipakai adalah “teknik”, bukan “jurus”.** Ditetapkan editor pada 24 Desember 2026 dan berlaku untuk seluruh novel: naskah, dialog, dan dokumen acuan. Tulis Teknik “Halilintar Pemutus Nadi”, teknik itu, teknik andalan keluarga Lin — bukan “Jurus”. Kata “jurus” hanya boleh muncul di dalam nama yang dikutip dari cerita silat lain atau dari riwayat keputusan lama, misalnya “Jurus Garis Biru Memutus Arus” dan “Jurus Orang Gila Mengebut Lalat”; di luar kutipan seperti itu kata “jurus” tidak dipakai. Ejaannya **teknik**, bukan “tehnik”, sesuai KBBI.
 - **Nama teknik ditulis di dalam tanda petik, dan kata “Teknik” tetap ditulis.** Bentuknya: Teknik “Halilintar Pemutus Nadi” menyapu batang tombak ke samping. Nama ilmu memakai bentuk yang sama: Ilmu Pedang “Naga Tidur”. Yang diapit tanda petik hanya namanya, bukan kata “Teknik” atau “Ilmu Pedang”. Bila kata “teknik” dipakai sebagai sebutan biasa dan bukan sebagai nama — “teknik itu”, “teknik yang dulu dipakai keluarga Lin”, “teknik ini tidak sempat dibuka” — kata itu ditulis dengan huruf kecil dan tanpa tanda petik. Di dalam kalimat langsung, nama teknik sudah berada di dalam tanda petik ujaran, jadi tidak perlu tanda petik tambahan: “Naga Menyembah,” katanya datar.
-- **Tidak semua gerakan dan teknik perlu bernama.** Beri nama hanya pada teknik yang memang pantas menyandang nama: teknik warisan keluarga, teknik andalan tokoh penting, teknik khas aliran atau perguruan, dan teknik pamungkas. Ayunan, tangkisan, langkah, kuda-kuda, dan gerak biasa cukup dijelaskan apa adanya tanpa nama. Menamai setiap gerakan membuat cerita terasa seperti daftar teknik dan membuat nama yang penting kehilangan wibawanya. Patokan longgar: dua sampai empat teknik bernama dalam satu bab, dan sebuah aliran atau keluarga cukup punya satu nama ilmunya.
+- **Nama adalah pengakuan, bukan hiasan.** Angka “dua sampai empat nama per bab” yang dulu ada di sini dibuang oleh editor 24 Desember 2026: **“bukan kuotanya yang bermasalah, tapi memberi nama pada tehnik receh, misalnya memberi nama pada tehnik yang gunanya hanya untuk menyandung kaki lawan.”** Yang menentukan bukan jumlah, melainkan **kelayakan**. Gerakan hanya boleh diberi nama bila memenuhi ketiga syarat ini: **(1) melakukan sesuatu yang menentukan** — mematikan, memutus pertahanan, menguasai ruang, atau mengubah hasil pertarungan; **(2) khas pemiliknya**, tidak bisa dilakukan sembarang orang; **(3) punya prinsip, jejak, batas, dan biaya** yang bisa dikenali dan dimanfaatkan lawan. Yang tidak memenuhi ketiganya ditulis sebagai perbuatan, walaupun berhasil dan walaupun dipakai berulang.
+- **Contoh yang ditolak:** gerakan yang gunanya hanya menyandung kaki lawan, menyapu debu ke mata, memancing satu langkah, menutup satu celah kecil, atau memaksa lawan mundur sejengkal. Semua itu urusan taktik, bukan teknik. Memberinya nama membuat dunia ini terasa seperti daftar gerakan dan membuat nama yang benar-benar penting kehilangan wibawa.
+- Tidak ada angka nama per bab. Satu bab boleh berisi **nol** nama baru, dan sebuah aliran atau keluarga cukup punya satu nama ilmu.
+- **Teknik receh tidak diberi nama.** Perintah editor 24 Desember 2026: **“jangan beri nama pada tehnik tehnik receh karena akan terlihat konyol.”** Nama adalah pengakuan bahwa sebuah gerakan penting, khas, dan layak diingat. Memberinya kepada gerakan kecil justru menurunkan nilai semua nama lain: pembaca berhenti percaya pada nama, karena nama ternyata bisa ditempelkan pada apa saja. Yang **tidak** diberi nama: satu siku, satu dorongan, satu tangkisan, satu langkah menyamping, satu tendangan ke tulang kering, satu lemparan gagang pedang, satu tarikan pendek, dan gerakan apa pun yang bisa dijelaskan dalam satu kalimat serta hanya dipakai sekali. **Menentukan hasil duel tidak membuat sebuah gerakan pantas diberi nama.** Kalau gerakan kecil memenangkan pertarungan, tulis perbuatannya — siapa menggerakkan apa, ke arah mana, dan apa akibatnya. Justru karena gerakan itu tidak bernama, kemenangannya terasa sebagai kepandaian tokoh, bukan sebagai mantera.
+- **Ujinya satu kalimat.** Sebelum memberi nama, jawab: apa yang membuat gerakan ini tidak bisa digantikan gerakan lain? Bila jawabannya hanya “karena berhasil”, jangan beri nama. Nama hanya untuk gerakan yang punya prinsip sendiri, jejak yang terlihat, dan batas yang bisa dimanfaatkan lawan — seperti halnya teknik yang sudah tercatat di `Teknik.md`.
 - Kata dewa, iblis, setan, malaikat, siluman, dan arwah belum dipakai dalam nama teknik pada bab awal, karena kosmologi cerita belum dibuka. Naga, langit, bumi, rembulan, dan halilintar boleh, karena semuanya kosakata biasa cerita silat.
 - Satu keluarga atau satu aliran memakai suasana nama yang sama. Keluarga Lin memakai gambaran naga dan warisan leluhur; Sekte Pedang Awan Biru memakai gambaran awan dan langit.
 - Nama teknik tidak boleh sekadar tempelan. Saat teknik penting pertama kali digunakan, gambarkan secara alami apa yang membuatnya khas: prinsip atau pola gerak, sasaran, jangkauan, efek, cara bertahan atau menghindarinya, dan risiko bila gagal. Jangan menghentikan aksi untuk memberi kuliah panjang; biarkan fungsi teknik terbaca melalui penggunaan dan akibatnya.
 - Bangun repertoar teknik tiap karakter dan perguruan secara bertahap. Catat nama, asal/aliran, kategori (serangan, pertahanan, gerak, pengendalian, formasi, atau teknik khusus), fungsi, syarat, batas, kelemahan, biaya, tingkat penguasaan, serta perkembangan atau variasinya di CharacterBible atau catatan sistem teknik yang relevan.
 - Bedakan teknik antaraliran dan antarindividu. Dua pendekar boleh memakai pedang, tetapi prinsip, pijakan, tempo, jarak, sasaran, cara mengalirkan tenaga, dan strategi mereka tidak boleh terasa sama. Teknik khas harus mencerminkan karakter dan sejarah latihannya, bukan hanya tingkat kekuatan.
-- Beri nama pada teknik yang memang layak menjadi teknik: teknik warisan, teknik khas, teknik pamungkas, teknik rahasia, formasi, atau kemampuan yang memiliki prinsip dan identitas jelas. Gerakan dasar tetap boleh disebut secara sederhana saat tidak penting bagi hasil pertarungan; jangan menamai setiap ayunan kecil hingga narasi terasa seperti daftar teknik.
 - Nama teknik harus konsisten. Jangan mengganti nama atau efek teknik tanpa alasan perkembangan yang ditunjukkan. Jangan membuat karakter memakai teknik yang belum dipelajari, diwariskan, ditemukan, atau diperolehnya secara masuk akal. Teknik baru perlu proses, sumber, latihan atau pemahaman, dan konsekuensi yang sesuai.
 - Pertarungan harus memperlihatkan hubungan antara teknik dan taktik: mengapa teknik dipilih, bagaimana lawan membaca atau mengatasinya, apa yang berubah setelah teknik berbenturan, serta bagaimana biaya dan kelemahannya memengaruhi keputusan. Lawan cerdas dapat mengenali, mengantisipasi, memancing, mematahkan, atau memaksa pengguna mengubah teknik.
 - Teknik yang kuat tidak otomatis menang. Tetapkan batas jangkauan, waktu persiapan, konsumsi tenaga, syarat posisi, risiko cedera, kelemahan terhadap aliran tertentu, atau konsekuensi lain. Kemenangan harus berasal dari kombinasi kemampuan, keputusan, keadaan, dan harga yang dibayar—bukan nama teknik yang terdengar hebat.
 - Audit sebelum menyerahkan bab: apakah porsi aksi terasa mendekati sasaran sepanjang rangkaian bab; apakah adegan aksi cukup jelas dan beragam; apakah teknik penting memiliki nama serta fungsi yang khas; apakah nama dan efeknya konsisten dengan CharacterBible/catatan teknik; apakah kematian dan luka dinyatakan tanpa pengaburan; dan apakah kekerasan membawa konsekuensi nyata.
 
+
+### Ketegasan penggambaran kekerasan — keputusan penulis
+
+Adegan kekerasan harus digambarkan secara langsung, konkret, dan sesuai akibat fisiknya. Jangan memperhalus, menyamarkan, atau mengecilkan kekerasan melalui eufemisme dan ungkapan lunak. Jika tebasan memutus leher, tuliskan leher terputus; jika senjata menembus tubuh, sebutkan bagian yang tertembus dan akibatnya; jika kepala terpenggal, tuliskan kepala terpenggal; jika tokoh tewas, nyatakan kematiannya dengan jelas. Jangan mengganti akibat yang nyata dengan frasa kabur seperti “berhenti melawan”, “tubuhnya terkulai”, atau “serangan itu mengakhiri segalanya” ketika pembaca perlu mengetahui luka atau kematian yang sebenarnya terjadi.
+
+Ketegasan bukan berarti menumpuk detail gore tanpa fungsi. Pilih detail yang membuat pembaca memahami sasaran, luka, rasa sakit, hilangnya kemampuan bertarung, dan kematian sebagai akibat tindakan. Koreografi harus tetap terbaca: siapa menyerang, bagian tubuh yang terkena, bagaimana serangan menembus atau mematahkan pertahanan, dan apa akibat langsungnya. Jangan mengaburkan tingkat kekerasan demi membuat adegan terasa lebih ringan. Terapkan standar ini kepada semua tokoh dan semua adegan, baik protagonis maupun lawan.
+
+## Luka, obat, dan penyembuhan — dunia ini menyembuhkan dengan aturannya sendiri
+
+Editor 24 Desember 2026: **“saya juga menemukan satu yang menganggu yaitu penekan realism terhadap luka yang diderita, ini membunuh fantasy dunia persilatan atau kultivasi.”**
+
+Yang salah bukan lukanya. Luka wajib nyata dan membatasi gerak. Yang salah adalah **cara menyembuhkannya dihitung dengan ukuran rumah sakit**. Bab 6 sempat menutup adegan gerbang dengan “Dan lengan itu tidak akan sembuh dalam lima hari.” Kalimat itu benar secara tata bahasa dan benar secara biologi, tetapi ia memindahkan adegan ke ruang periksa. Pembaca mulai menghitung hari, bukan merasakan bahaya. Padahal dunia ini punya tabib puncak, tapal, ramuan, jarum, tulang yang disetel, dan tenaga dalam.
+
+**Yang wajib tetap ada**
+
+- Luka punya akibat yang terlihat pada adegan berikutnya: pegangan melemah, napas pendek, darah membasahi balutan, gerak berubah. Bagian ini tidak boleh dilunakkan.
+- Setiap luka punya sebab yang diperlihatkan, dan bagian tubuhnya sama di setiap penyebutan.
+
+**Yang dilarang**
+
+1. **Ramalan kesembuhan berjangka.** “Tidak akan sembuh dalam lima hari”, “baru sembuh seminggu lagi”, “butuh dua minggu”. Berjangka hanya boleh untuk **keputusan orang**, bukan untuk ramalan tubuh: tabib mengizinkan Sun Ke dipindah sesudah lima hari, tetua menahan rombongan di gudang sampai ia memanggil. Bedanya begini — “tabib bilang lima hari” adalah janji seorang tabib; “lukanya sembuh dalam lima hari” adalah hasil pemeriksaan laboratorium yang tidak ada di dunia ini.
+2. **Istilah klinis sebagai narasi.** Jangan menulis “otot”, “sendi”, “saraf”, “pembuluh”, atau “infeksi” sebagai laporan pengamat. Kalau tabib memang sedang memeriksa dan hasilnya mengubah keputusan, pemeriksaan itu ditulis sebagai tindakan tabib, bukan sebagai diagnosis yang dibacakan narator.
+3. **Penyembuhan tanpa bahan dan tanpa biaya.** Luka tidak menutup sendiri karena bab berikutnya membutuhkan tokoh itu bertarung lagi.
+
+**Yang wajib dipakai**
+
+- **Obat dan tabib adalah bagian dunia persilatan, bukan dekorasi.** Sebut bahan dan cara kerjanya seperti orang di dunia itu menyebutnya: tapal, ramuan pahit, jarum, tulang yang disetel, hawa panas dari telapak tabib. Boleh lebih cepat daripada dunia nyata, dan justru harus lebih cepat bila tabibnya tinggi, asalkan pembaca melihat sumber dan harganya.
+- **Harganya tetap dibayar:** rasa sakit ketika obat bekerja, tenaga yang terkuras, waktu istirahat, utang kepada tabib, atau luka yang kaku sesudah ditutup.
+- **Kecepatan menyembuhkan termasuk ukuran kekuatan.** Tabib puncak menutup luka dalam satu malam; tabib kampung menyuruh berendam dan berdoa. Tunjukkan bedanya lewat hasil, bukan lewat pujian.
+- **Kemampuan bertarung tidak kembali seketika.** Kulit boleh menutup cepat, tetapi tenaga dan pegangan pulih lebih lambat. Tokoh yang baru diobati masih kalah dalam hal tertentu sampai cerita memberinya waktu.
+
+**Uji sebelum menyerahkan bab:** cari setiap kalimat yang menyebut hari, minggu, atau bagian tubuh secara klinis. Bila kalimat itu meramalkan kapan luka sembuh, ganti dengan akibat yang bisa dilihat sekarang, atau dengan keputusan tabib yang menyebut syarat, bukan perkiraan.
 
 ## Kejelasan bahasa dan larangan makna ganda — aturan wajib terbaru
 
@@ -575,8 +637,7 @@ Bangun skala bela diri secara bertahap dan konsisten. Jangan memasukkan daftar r
 - **Bedakan misteri cerita dari kalimat yang membingungkan.** Identitas pelaku, motif, rahasia, dan jawaban boleh dirahasiakan untuk kebutuhan alur. Namun, tindakan yang sedang berlangsung, lokasi tokoh, benda yang digunakan, akibat serangan, dan informasi yang diketahui tokoh harus tetap jelas.
 - Lakukan penyuntingan khusus makna ganda setelah draf selesai. Baca setiap kalimat tanpa mengandalkan maksud yang ada di kepala penulis. Tanyakan: apakah pembaca bisa memahami kalimat ini dengan satu arti yang wajar? Apakah ada kata yang salah konteks? Apakah kata ganti punya lebih dari satu rujukan? Apakah gerakan dan posisi bisa dibayangkan? Jika ada kemungkinan salah tafsir, tulis ulang dengan kata yang lebih umum dan penjelasan yang lebih konkret.
 - Jika satu kalimat masih dapat dipahami dengan dua cara yang berbeda, jangan mempertahankannya hanya karena terdengar indah, ringkas, atau puitis. Pilih versi yang paling tepat dan paling mudah dipahami.
-- **Pilih kosakata yang biasa dipakai sehari-hari, di narasi maupun di dialog.** Uji tiap kata: “Apakah kata ini biasa diucapkan orang sehari-hari?” Bila tidak, ganti dengan kata yang biasa diucapkan. Tulis “teras”, “laki-laki”, “sudah”, “tetapi”, “lewat”.
-- **Bangun suasana kuno lewat benda, kebiasaan, dan tata tempat,** bukan lewat kata kuno.
+- **Pilihan kata dan suasana tidak diulang di sini.** Aturan pokoknya ada di bagian “Pilihan kata untuk semua bab”. Yang diuji di bagian ini hanya kejelasan: apakah kalimat ini dapat dipahami dengan satu arti pada pembacaan pertama.
 - **Kalimat harus lengkap secara kaidah bahasa Indonesia, bukan hanya pendek dan enak dibaca.** Bahasa Indonesia tidak menandai waktu pada bentuk kata kerja; penanda waktunya adalah kata tugas seperti “akan”, “sudah”, “sedang”, “pernah”, “masih”, “harus”, “bisa”, “mungkin”, dan “pasti”, serta keterangan waktu seperti “nanti” dan “besok”. Membuang kata-kata itu demi kalimat yang cepat dan sinematik membuat pembaca kehilangan kapan sesuatu terjadi dan memaksanya menebak. Jangan memendekkan kalimat dengan membuang kata tugas.
 - **Dalam kalimat bersyarat, akibat yang belum terjadi ditandai dengan “akan”.** “Kalau mereka masih hidup, mereka mencari kami” terbaca sebagai kebiasaan atau pernyataan umum, sehingga pembaca tidak tahu apakah itu ramalan atau keadaan sehari-hari. Yang benar: “Kalau mereka masih hidup, mereka akan mencari kami.” Pakai “akan” bila akibat itu belum terjadi dan belum ada keterangan waktu lain yang menjelaskannya. “Akan” tidak dipakai bila akibatnya berupa perintah (“Kalau mereka masuk, jangan berdiri di depan pintu”) atau pernyataan umum yang memang selalu benar (“Mereka membunuh siapa pun yang menghalangi”).
 - **Sebutkan subjek kalimat bersyarat bila pembaca bisa salah menebak.** “Kalau mendengar sesuatu di luar, beri tahu kami” tidak menyebut siapa yang mendengar; tulis “Kalau kalian mendengar sesuatu di luar, beri tahu kami”. Kalimat perintah memang boleh berdiri tanpa subjek, jadi “Bawa pedangmu” dan “Jangan keluar” sudah benar.
@@ -598,13 +659,24 @@ Gunakan **orang ketiga terbatas** dan pertahankan satu tokoh fokus dalam satu ad
 Aturan ini berlaku untuk seluruh narasi, termasuk adegan aksi, dialog, kilas balik, dan terjemahan bahasa Inggris. Konsistensi POV lebih penting daripada variasi penyebutan nama atau penghindaran repetisi.
 
 
-## Penetapan fokus sebelum pergantian sudut pandang — aturan wajib
+### Penetapan fokus sebelum pergantian sudut pandang — aturan wajib
 
 Setiap adegan harus memiliki satu tokoh fokus yang dapat dikenali sejak awal. Jika perhatian narasi berpindah dari tokoh yang sedang diikuti ke tokoh lain yang kemudian menjadi pusat pengalaman adegan, buat pergantian adegan yang jelas dan tetapkan kembali fokus tersebut. Jangan menganggap perpindahan perhatian kamera atau pergantian nama tokoh otomatis sebagai pergantian POV.
 
 Gunakan nama tokoh atau kata ganti yang jelas sesuai tokoh fokus. Sebutan kekerabatan hanya digunakan jika hubungan itu memang menjadi bagian dari persepsi atau pikiran tokoh fokus. Bila fokus adegan belum tegas atau penyebutan kekerabatan berisiko menimbulkan kesan POV bergeser, utamakan nama tokoh.
 
 Saat mengubah POV di tengah rangkaian peristiwa, letakkan pemisah adegan pada titik yang alami. Setelah pergantian, jangan membawa pikiran, sensasi, atau pengetahuan dari POV sebelumnya. Jika tokoh fokus meninggal, jangan melanjutkan narasi dari kesadaran tokoh tersebut setelah kematian; pindahkan fokus melalui pergantian adegan yang jelas bila akibatnya masih perlu ditampilkan.
+
+### Audit POV berbasis sumber kesadaran — aturan wajib
+
+Pemeriksaan POV tidak boleh berhenti pada kata ganti atau sebutan kekerabatan. Setiap kalimat harus diuji berdasarkan sumber informasi dan kesadaran: apakah kalimat itu menyampaikan pikiran, niat, pemahaman, pengetahuan, ingatan, perasaan, sensasi, keputusan, atau penilaian batin tokoh yang bukan fokus adegan? Jika ya, kalimat tersebut tidak boleh berada dalam narasi orang ketiga terbatas, kecuali informasi itu memang dapat diamati secara langsung dan ditulis sebagai tindakan atau tanda lahiriah.
+
+- Dalam adegan yang berfokus pada seorang tokoh, jangan menulis pikiran, pengetahuan, keinginan, ingatan, atau perasaan tokoh lain sebagai fakta batin. Tampilkan gerak, ekspresi, ucapan, dan akibat yang benar-benar dapat ditangkap tokoh fokus. Prinsip yang sama berlaku untuk semua tokoh dan adegan.
+- Jangan menyamarkan akses ke pikiran tokoh lain dengan kata kerja seperti “tahu”, “memahami”, “menyadari”, “merasa”, “berharap”, “berniat”, “mendengar”, atau “mengingat”. Kata-kata itu harus diperiksa konteksnya: apakah pengalaman tersebut milik tokoh fokus atau hanya disimpulkan penulis tentang tokoh lain?
+- Bila tindakan tokoh lain sudah cukup menyampaikan maksud, tulis tindakannya saja. Jangan menambahkan penjelasan tentang apa yang dipahami atau diniatkan tokoh itu.
+- Catat satu POV aktif untuk setiap adegan sebelum penyuntingan. Audit semua kalimat dari awal sampai akhir adegan, termasuk kalimat transisi, deskripsi aksi, atribusi dialog, dan penutup. Perubahan fokus hanya sah setelah pemisah adegan yang jelas.
+- Pemeriksaan kata kunci hanyalah alat bantu, bukan bukti bahwa POV sudah benar. Lakukan pembacaan kalimat demi kalimat dengan pertanyaan: “Siapa yang bisa mengetahui hal ini di dalam adegan, dan melalui apa?” Jika jawabannya hanya penulis atau tokoh lain, tulis ulang dari hal yang dapat diamati tokoh fokus atau pindahkan ke adegan baru.
+
 
 ## Prinsip permanen: setiap koreksi menjadi aturan
 
@@ -616,18 +688,9 @@ Setiap koreksi, keberatan, atau perbaikan yang disampaikan dan disepakati penuli
 4. Catat perubahan penting di Progres.md agar keputusan dapat dilacak lintas sesi.
 5. Terapkan aturan baru secara konsisten pada seluruh bab, revisi, dan terjemahan berikutnya; periksa juga bagian lain yang berpotensi memiliki kesalahan sejenis.
 6. Jika koreksi hanya berlaku untuk konteks tertentu atau penulis menyatakan pengecualian, catat batas penerapannya dengan jelas.
+7. **Gabungkan, jangan menumpuk.** Aturan baru wajib dimasukkan ke bagian yang sudah mengatur hal itu, dan aturan lama yang digantikannya **dihapus pada saat yang sama**. Dua aturan yang mengatur hal yang sama dengan isi berbeda adalah cacat berkas, bukan kelengkapan. Pedoman tidak bertambah panjang karena koreksi; ia hanya bertambah tepat. Audit `Novel/Audit-Pedoman.md` (24 Desember 2026) menemukan tiga versi aturan kosakata, empat bagian POV, dan tujuh bagian dialog — semuanya lahir karena butir ini belum ada.
 
 Jangan menunggu penulis meminta aturan itu ditambahkan. Jangan hanya mengakui koreksi di percakapan, menyimpannya dalam ingatan, atau memperbaiki contoh yang ditunjuk. Bila ada koreksi baru, lakukan pembaruan dokumen repo yang relevan dan verifikasi hasilnya sebelum menyatakan pekerjaan selesai.
-
-
-## Kejelasan dialog dan atribusi ujaran — keputusan editorial
-
-Dialog harus terdengar seperti ujaran yang benar-benar mungkin diucapkan dalam situasi tersebut. Jangan memakai konstruksi janggal seperti “kata tokoh kepada dirinya sendiri” untuk menjelaskan gumaman atau pikiran. Jika tokoh berbicara pelan tanpa lawan bicara, gunakan atribusi yang wajar seperti “gumamnya” atau “bisiknya” hanya bila ujaran itu memang terdengar oleh tokoh fokus. Jika kalimat merupakan pikiran, jangan tampilkan sebagai dialog lisan. Pastikan kalimat perintah lengkap secara tata bahasa dan tidak mengulang informasi dengan susunan yang rusak. Dalam POV terbatas, ujaran tokoh lain hanya boleh masuk narasi jika tokoh fokus secara masuk akal dapat mendengar atau mengetahuinya.
-
-
-## Dialog tidak boleh mengulang hal yang sudah ditunjukkan — aturan wajib
-
-Jangan membuat tokoh mengucapkan informasi, niat, ancaman, atau keadaan yang sudah jelas terlihat dari tindakan dan konteks adegan, kecuali ucapan itu memiliki fungsi tambahan yang nyata—misalnya mengubah keputusan, memberi informasi baru yang memang belum diketahui, memengaruhi lawan, memperlihatkan watak, atau meningkatkan konflik. Jika tindakan sudah menyampaikan maksud dengan lebih kuat dan jelas, biarkan tindakan itu berdiri sendiri. Hapus dialog yang hanya menerjemahkan gerakan menjadi kata-kata, mengulang perintah atau fakta yang baru saja disampaikan, atau memastikan sesuatu yang tidak perlu dipastikan. Jangan mengganti dialog berlebihan dengan narasi penjelas yang mengulang makna sama; cukup pertahankan tindakan dan akibatnya. Terapkan prinsip ini pada semua tokoh dan semua bab.
 
 
 ## Sebab-akibat dan kesinambungan gerak dalam adegan — aturan wajib
@@ -640,33 +703,6 @@ Setiap perubahan keadaan fisik harus memiliki sebab yang terlihat atau sudah jel
 - **Isyarat, tanda, dan sandi memiliki satu pola tetap.** Jumlah ketukan, tiupan, atau tanda yang dilakukan tokoh harus sama dengan yang dijelaskan kepadanya, dan jawaban atas isyarat itu disebut dengan polanya sendiri, bukan dengan kalimat yang mencampur bunyi dan jawaban.
 - **Keterangan waktu di dalam kalimat (“baru saja”, “sejak tadi”, “tadi”) harus cocok dengan urutan waktu adegan dan jam di dalam bab.**
 
-
-## Audit POV berbasis sumber kesadaran — aturan wajib
-
-Pemeriksaan POV tidak boleh berhenti pada kata ganti atau sebutan kekerabatan. Setiap kalimat harus diuji berdasarkan sumber informasi dan kesadaran: apakah kalimat itu menyampaikan pikiran, niat, pemahaman, pengetahuan, ingatan, perasaan, sensasi, keputusan, atau penilaian batin tokoh yang bukan fokus adegan? Jika ya, kalimat tersebut tidak boleh berada dalam narasi orang ketiga terbatas, kecuali informasi itu memang dapat diamati secara langsung dan ditulis sebagai tindakan atau tanda lahiriah.
-
-- Dalam adegan yang berfokus pada seorang tokoh, jangan menulis pikiran, pengetahuan, keinginan, ingatan, atau perasaan tokoh lain sebagai fakta batin. Tampilkan gerak, ekspresi, ucapan, dan akibat yang benar-benar dapat ditangkap tokoh fokus. Prinsip yang sama berlaku untuk semua tokoh dan adegan.
-- Jangan menyamarkan akses ke pikiran tokoh lain dengan kata kerja seperti “tahu”, “memahami”, “menyadari”, “merasa”, “berharap”, “berniat”, “mendengar”, atau “mengingat”. Kata-kata itu harus diperiksa konteksnya: apakah pengalaman tersebut milik tokoh fokus atau hanya disimpulkan penulis tentang tokoh lain?
-- Bila tindakan tokoh lain sudah cukup menyampaikan maksud, tulis tindakannya saja. Jangan menambahkan penjelasan tentang apa yang dipahami atau diniatkan tokoh itu.
-- Catat satu POV aktif untuk setiap adegan sebelum penyuntingan. Audit semua kalimat dari awal sampai akhir adegan, termasuk kalimat transisi, deskripsi aksi, atribusi dialog, dan penutup. Perubahan fokus hanya sah setelah pemisah adegan yang jelas.
-- Pemeriksaan kata kunci hanyalah alat bantu, bukan bukti bahwa POV sudah benar. Lakukan pembacaan kalimat demi kalimat dengan pertanyaan: “Siapa yang bisa mengetahui hal ini di dalam adegan, dan melalui apa?” Jika jawabannya hanya penulis atau tokoh lain, tulis ulang dari hal yang dapat diamati tokoh fokus atau pindahkan ke adegan baru.
-
-
-
-## Audit fungsi setiap kalimat dan larangan narasi pengisi — aturan wajib
-
-Aturan ini berlaku sampai tingkat kalimat, bukan hanya tingkat adegan. Adegan yang penting tetap dapat berisi kalimat yang tidak berguna. Karena itu, jangan menganggap sebuah kalimat layak dipertahankan hanya karena berada di dalam adegan yang diperlukan.
-
-- Setiap kalimat narasi harus menjalankan fungsi yang dapat dikenali: menyampaikan informasi baru yang diperlukan, memperjelas ruang atau gerak, menunjukkan pengalaman POV aktif, membangun suasana yang relevan, memperlihatkan karakter, menaikkan atau melepaskan ketegangan, menghubungkan sebab-akibat, atau menunjukkan konsekuensi.
-- **Hapus kalimat yang hanya melaporkan kegiatan mental atau fisik tanpa tujuan cerita.** Contohnya: tokoh mengingat letak tikungan, pintu, dan jarak antarbangunan; melihat sekeliling; memperhatikan benda; duduk atau berdiri; mengikuti jalan; atau mengamati ruangan, apabila tidak ada keputusan, ancaman, penemuan, perubahan, atau akibat yang bergantung pada tindakan itu.
-- Jangan menulis bahwa tokoh mengingat, memperhatikan, mengamati, menyadari, atau memikirkan sesuatu hanya untuk memberi kesan bahwa ia sedang aktif. Tunjukkan isi ingatan atau pengamatan hanya jika isinya mengubah keputusan, membantu tindakan berikutnya, mengungkap informasi, atau memengaruhi emosi dan risiko. Jika tidak, hapus.
-- Jangan mengganti kalimat pengisi dengan kalimat pengisi lain yang maknanya sama. Jika informasi tidak diperlukan, hilangkan seluruhnya; jangan memaksakan pengganti.
-- Bedakan detail konkret yang membantu pembaca membayangkan adegan dari inventaris benda atau tata letak yang tidak dipakai. Detail lokasi hanya dipertahankan jika berpengaruh pada arah gerak, jalan keluar, penyergapan, strategi, ingatan yang relevan, atau kesinambungan tempat.
-- Hindari narasi laporan yang menyusun kegiatan kecil satu demi satu tanpa konflik atau perubahan. Gabungkan atau lewati rutinitas yang tidak mengubah keadaan; pertahankan gerakan penghubung yang diperlukan agar aksi tetap mudah dibayangkan.
-- Jangan mengulang informasi yang baru saja disampaikan melalui dialog atau tindakan dengan kalimat narasi penjelas. Biarkan tindakan berbicara jika maknanya sudah jelas.
-- Saat menyunting, uji setiap kalimat secara terpisah: “Informasi atau pengalaman apa yang diberikan kalimat ini? Mengapa pembaca perlu mengetahuinya sekarang? Apa yang hilang jika kalimat ini dihapus?” Jika tidak ada jawaban konkret, hapus atau tulis ulang.
-- Setelah audit per kalimat, baca kembali paragraf dan adegan secara utuh. Pastikan penghapusan tidak membuat urutan gerak, ruang, sebab-akibat, POV, atau emosi menjadi terputus. Tujuannya bukan membuat prosa sesingkat mungkin, melainkan mempertahankan hanya detail yang bekerja untuk cerita.
-- Jangan mengejar jumlah kata dengan menambahkan pengamatan, ingatan, rutinitas, atau gerakan tanpa fungsi. Target panjang bab dipenuhi melalui konflik, tindakan, konsekuensi, perkembangan karakter, dan informasi yang benar-benar dibutuhkan.
 
 ## Pilihan kata dan kealamian bahasa — aturan wajib
 
@@ -682,19 +718,7 @@ Aturan ini berlaku sampai tingkat kalimat, bukan hanya tingkat adegan. Adegan ya
 10. **Jangan memotong kata kerja sehingga kalimat terdengar terputus.** Tulis bentuk yang lengkap dan lazim diucapkan: “Jangan memaksakan diri”, bukan “Jangan paksa”; “Jangan melihat”, bukan “Jangan lihat”; “Lingkarkan ke pinggangmu”, bukan “Lingkarkan”. Bentuk pendek hanya dipakai bila memang bentuk baku dan wajar diucapkan tokoh dalam situasi itu.
 11. **Setiap kalimat harus utuh maknanya pada pembacaan pertama.** Jangan hilangkan objek atau keterangan sampai pembaca bertanya “…apa?”, “…ke mana?”, atau “lalu kenapa?”. Contoh: “Kalau kau jatuh, kita semua berhenti” memaksa pembaca menebak; tulis “Kalau kau jatuh, kita semua terpaksa berhenti di tengah jalan”.
 12. **Uji setiap kalimat dengan dua pertanyaan.** (a) Adakah kata yang terpotong, tidak baku, atau janggal diucapkan? (b) Dapatkah kalimat ini dipahami dengan satu arti tanpa dibaca ulang? Bila salah satu jawabannya tidak, tulis ulang kalimat itu. Uji ini berlaku untuk narasi, dialog, monolog batin, dan terjemahan.
-13. **Pilih kosakata yang biasa dipakai sehari-hari.** Uji tiap kata dengan satu pertanyaan: “Apakah kata ini biasa diucapkan orang sehari-hari?” Bila tidak, ganti dengan kata sehari-hari yang artinya sama. Tidak diperlukan daftar kata terlarang; cukup baca dan ganti kata yang terasa asing di telinga pembaca.
-14. **Bangun suasana lewat benda dan kebiasaan, bukan lewat kata kuno.** Tikar, tungku, lampu minyak, jubah, dan pos penjagaan sudah cukup membawa pembaca ke latar persilatan.
-
-
-## Kesinambungan pengetahuan, keakraban, dan pengenalan tempat
-
-- Sebelum menulis dialog atau tindakan yang menunjukkan pengenalan, ketidaktahuan, atau keterkejutan, periksa hubungan tokoh dengan tempat, organisasi, orang, jabatan, aturan, dan peristiwa yang dibahas.
-- Jangan membuat anggota organisasi bertanya apakah mereka sudah tiba di tempat atau wilayah organisasinya sendiri, atau meminta penjelasan tentang hal yang sewajarnya telah mereka ketahui. Hal yang sama berlaku untuk anggota keluarga, kelompok, pasukan, perguruan, dan lingkungan yang sudah lama mereka kenal.
-- Jangan menganggap semua anggota organisasi otomatis saling mengenal secara pribadi. Bedakan pengetahuan umum tentang lokasi/struktur dengan pengenalan pribadi terhadap penjaga, pejabat, atau murid tertentu. Jika identitas seseorang belum diketahui, gunakan sapaan atau pertanyaan yang wajar tanpa menyangkal pengetahuan umum yang sudah dimiliki.
-- Untuk pendatang dari bagian lain organisasi, pastikan alasan kedatangan, kewenangan, dan tingkat keakraban mereka masuk akal. Mereka boleh meminta bertemu penanggung jawab atau memastikan identitas petugas, tetapi jangan menanyakan hal yang sudah jelas dari gerbang, lambang, papan nama, atau konteks perjalanan.
-- Jangan menjadikan dialog sebagai alat memperkenalkan informasi kepada pembaca jika tokoh yang berbicara tidak punya alasan alami untuk mengatakannya. Sampaikan informasi yang memang sudah diketahui melalui narasi singkat, tindakan, atau konteks.
-- Sebelum adegan ditulis, buat pemeriksaan singkat: apa yang diketahui tokoh A, bagaimana ia mengetahuinya, apa yang belum ia ketahui, dan apakah pertanyaan/reaksinya konsisten dengan pengalaman tersebut. Terapkan kepada semua tokoh, bukan hanya Lin Tian atau Wen Shou.
-- Jika draf lama memuat pertanyaan atau penjelasan yang bertentangan dengan pengetahuan tokoh, perbaiki pada tingkat adegan dan periksa dialog lain di bab yang sama. Jangan hanya mengganti satu kalimat bila sebab masalahnya ada pada konstruksi adegan.
+13. **Pilihan kata dan suasana tidak diulang di sini.** Aturan pokoknya ada di bagian “Pilihan kata untuk semua bab”; bagian ini hanya menambahkan uji bentuk: kata yang terpotong, tidak baku, atau janggal diucapkan.
 
 
 ## Sapaan dan penyebutan atasan oleh bawahan
@@ -733,6 +757,31 @@ Audit kesinambungan wajib mencakup sekurang-kurangnya:
 11. **Sudut pandang dan penyajian:** batas informasi dalam POV, perpindahan POV, siapa yang hadir dan dapat mendengar, atribusi dialog, rujukan kata ganti, serta konsistensi istilah dan penyebutan.
 12. **Naskah lintas bahasa:** terjemahan harus setia pada fakta, urutan, relasi, tingkat kepastian, istilah, dan suara karakter dari naskah Indonesia yang telah disetujui. Terjemahan tidak boleh menciptakan atau menghapus fakta.
 
+### Audit kontradiksi dan kesinambungan — aturan mutlak
+
+Setiap bab dan revisi wajib diperiksa terhadap seluruh fakta canon yang sudah ditetapkan, bukan hanya paragraf terdekat. Buat atau perbarui ledger kesinambungan sebelum menulis: kronologi dan durasi perjalanan; waktu, cuaca, lokasi, arah, jarak, dan akses antar tempat; posisi serta perpindahan setiap tokoh; usia, rupa, pakaian, luka, senjata, barang yang dibawa dan siapa yang memilikinya; kondisi fisik, kemampuan, tingkat latihan, teknik yang telah dipelajari; hubungan, gelar, jabatan, nama, dan cara panggilan; siapa mengetahui informasi apa dan dari siapa; status hidup/mati/hilang; janji, keputusan, serta sebab-akibat; petunjuk, lambang, dan tingkat kepastian setiap dugaan.
+
+Bedakan secara tegas fakta yang disaksikan langsung, kabar dari orang lain, ingatan yang mungkin keliru, dugaan tokoh, dan kebenaran yang diketahui penulis. Jangan menaikkan dugaan menjadi fakta hanya demi memudahkan adegan. Jangan membuat tokoh mengetahui informasi yang belum pernah disampaikan atau disaksikannya. Jangan membuat tokoh lupa pada fakta penting yang sudah ia ketahui tanpa alasan naratif. Bila informasi sengaja dirahasiakan, pastikan narasi, dialog, dan tindakan tidak membocorkannya secara tidak sengaja.
+
+Periksa kronologi adegan demi adegan. Jam keberangkatan dan kedatangan, lama perjalanan, urutan luka, perpindahan barang, pergantian pakaian, penggunaan senjata, pintu yang dibuka/ditutup, serta keadaan tempat harus mungkin terjadi. Benda yang telah ditinggalkan tidak boleh tiba-tiba masih dibawa; luka yang sudah dibalut tidak boleh kembali terbuka tanpa sebab; tokoh yang sedang berada di tempat lain tidak boleh muncul tanpa perpindahan; orang yang telah dipastikan meninggal tidak boleh bertindak lagi. Jika status sengaja belum pasti, pertahankan ketidakpastian itu secara konsisten.
+
+Jaga konsistensi skala kekuatan. Teknik, kecepatan, daya tahan, jangkauan, dan efek tenaga seorang tokoh tidak boleh berubah sesuai kebutuhan plot. Kemenangan atas lawan yang lebih kuat harus memiliki sebab yang terlihat—strategi, medan, bantuan, kelemahan, kejutan, atau pengorbanan—dan tidak boleh meniadakan kesenjangan kemampuan yang sudah dibangun. Cedera dan kelelahan harus memengaruhi adegan berikutnya.
+
+Audit kontradiksi eksplisit dan implisit: fakta yang saling meniadakan, pengulangan peristiwa seolah terjadi dua kali, tokoh diperkenalkan ulang secara tidak perlu, dialog/aksi berulang, nama atau gelar berubah, urutan sebab-akibat terbalik, serta deskripsi yang bertentangan dengan tindakan. Jangan sekadar menambal kalimat; perbaiki sumber kontradiksi agar keseluruhan adegan tetap logis. Bila canon memang belum menentukan jawaban, jangan mengarang kepastian; tulis sebagai belum diketahui dan catat sebagai pertanyaan terbuka.
+
+Sebelum menyerahkan bab, lakukan pembacaan khusus hanya untuk kontradiksi: susun garis waktu, daftar lokasi dan posisi, inventaris benda/luka, matriks pengetahuan tokoh, dan urutan sebab-akibat. Periksa juga bab sebelumnya serta catatan kesinambungan. Revisi sampai tidak ada kontradiksi yang belum disengaja dan tidak ada pengulangan yang membuat pembaca mengira satu kejadian berlangsung dua kali.
+
+### Kesinambungan pengetahuan, keakraban, dan pengenalan tempat
+
+- Sebelum menulis dialog atau tindakan yang menunjukkan pengenalan, ketidaktahuan, atau keterkejutan, periksa hubungan tokoh dengan tempat, organisasi, orang, jabatan, aturan, dan peristiwa yang dibahas.
+- Jangan membuat anggota organisasi bertanya apakah mereka sudah tiba di tempat atau wilayah organisasinya sendiri, atau meminta penjelasan tentang hal yang sewajarnya telah mereka ketahui. Hal yang sama berlaku untuk anggota keluarga, kelompok, pasukan, perguruan, dan lingkungan yang sudah lama mereka kenal.
+- Jangan menganggap semua anggota organisasi otomatis saling mengenal secara pribadi. Bedakan pengetahuan umum tentang lokasi/struktur dengan pengenalan pribadi terhadap penjaga, pejabat, atau murid tertentu. Jika identitas seseorang belum diketahui, gunakan sapaan atau pertanyaan yang wajar tanpa menyangkal pengetahuan umum yang sudah dimiliki.
+- Untuk pendatang dari bagian lain organisasi, pastikan alasan kedatangan, kewenangan, dan tingkat keakraban mereka masuk akal. Mereka boleh meminta bertemu penanggung jawab atau memastikan identitas petugas, tetapi jangan menanyakan hal yang sudah jelas dari gerbang, lambang, papan nama, atau konteks perjalanan.
+- Jangan menjadikan dialog sebagai alat memperkenalkan informasi kepada pembaca jika tokoh yang berbicara tidak punya alasan alami untuk mengatakannya. Sampaikan informasi yang memang sudah diketahui melalui narasi singkat, tindakan, atau konteks.
+- Sebelum adegan ditulis, buat pemeriksaan singkat: apa yang diketahui tokoh A, bagaimana ia mengetahuinya, apa yang belum ia ketahui, dan apakah pertanyaan/reaksinya konsisten dengan pengalaman tersebut. Terapkan kepada semua tokoh, bukan hanya Lin Tian atau Wen Shou.
+- Jika draf lama memuat pertanyaan atau penjelasan yang bertentangan dengan pengetahuan tokoh, perbaiki pada tingkat adegan dan periksa dialog lain di bab yang sama. Jangan hanya mengganti satu kalimat bila sebab masalahnya ada pada konstruksi adegan.
+
+
 ### Prosedur audit kontradiksi
 
 - Bangun atau perbarui catatan fakta sebelum menulis: fakta tetap, fakta sementara, hal yang belum diketahui, dan hal yang sengaja dirahasiakan. Tandai status canon/draf dengan jelas.
@@ -745,7 +794,7 @@ Audit kesinambungan wajib mencakup sekurang-kurangnya:
 - Jangan menyatakan naskah “bebas kontradiksi” hanya berdasarkan pemeriksaan sepintas. Serahkan hanya setelah seluruh kategori yang relevan diperiksa dan setiap masalah yang ditemukan diselesaikan atau secara terbuka ditandai untuk keputusan editor.
 
 
-## Audit rantai informasi, bukti, dan pengamanan lokasi
+### Audit rantai informasi, bukti, dan pengamanan lokasi
 
 - Setiap informasi yang diketahui tokoh harus memiliki sumber yang tampak atau tercatat: melihat langsung, mendengar ucapan, membaca dokumen, menerima laporan, atau menyimpulkan dari bukti. Jangan menulis tokoh mengetahui isi barang bukti yang belum dibuka atau informasi yang belum disampaikan kepadanya.
 - Jika dua pihak mengetahui ciri benda/petunjuk yang sama, narasi harus membedakan fakta pengetahuan tersebut dari dugaan bahwa kedua pihak bekerja sama. Kesamaan informasi bukan bukti koordinasi.
@@ -755,7 +804,7 @@ Audit kesinambungan wajib mencakup sekurang-kurangnya:
 - Saat tokoh ditanya tentang kondisi fisiknya, jawaban harus mencakup cedera lama yang masih relevan dan membedakannya dari luka baru; jangan menghapus luka yang sudah dibangun.
 - Audit pengulangan: tindakan, dialog, pemeriksaan, dan informasi yang sama tidak boleh disampaikan dua kali berdekatan tanpa perkembangan atau sudut pandang baru.
 
-## Aturan wajib — audit semua Draft sebagai satu rangkaian cerita
+### Aturan wajib — audit semua Draft sebagai satu rangkaian cerita
 
 Setiap Draft bab harus direncanakan, ditulis, dan diaudit sebagai bagian dari satu rangkaian cerita yang saling terhubung. Dilarang memeriksa bab baru hanya berdasarkan konsistensi internal bab itu sendiri atau hanya membandingkannya dengan bab tepat sebelumnya.
 
@@ -776,27 +825,23 @@ Setiap Draft bab harus direncanakan, ditulis, dan diaudit sebagai bagian dari sa
 Aturan ini berlaku untuk setiap bab berikutnya, revisi, penyuntingan, dan terjemahan. Audit per bab tetap dilakukan, tetapi tidak pernah menggantikan audit lintas seluruh rangkaian Draft.
 
 
-## Aturan wajib — martial arts sebagai mesin utama cerita
-
-Genre utama novel ini adalah **martial arts/wuxia yang berkembang menuju xianxia**. Unsur penyelidikan, politik, misteri, keluarga, dan intrik boleh memperkaya cerita, tetapi tidak boleh menggantikan denyut persilatan atau membuat novel terasa seperti cerita detektif yang kebetulan memakai pendekar.
-
-- Konflik utama harus lahir dan bergerak melalui dunia persilatan: bentrokan perguruan, perebutan sumber daya/warisan, dendam, tantangan, pemburuan, pengkhianatan, perebutan kedudukan, latihan berisiko, duel, penyergapan, perang, atau pertarungan kepentingan antarpendekar.
-- **Martial arts harus tampak di halaman, bukan hanya menjadi latar.** Tampilkan penggunaan senjata dan tangan kosong, kuda-kuda, langkah, jarak, timing, serangan, tangkisan, pengalihan tenaga, kendali tubuh, tenaga dalam/qi jika sistemnya sudah ditetapkan, teknik, taktik, kelemahan, serta akibat fisik dan mental.
-- Adegan pertarungan harus memiliki tujuan dan perubahan keadaan. Setiap bentrokan penting harus jelas: siapa melawan siapa, apa yang dipertaruhkan, posisi dan medan, kemampuan yang diperlihatkan, keputusan taktis, sebab kemenangan/kekalahan, luka/biaya, serta konsekuensi sesudahnya. Hindari rangkaian gerakan indah tanpa taruhan atau hasil.
-- Perbedaan kekuatan harus terasa melalui hasil tindakan dan batas kemampuan. Jangan memberi teknik, ranah, nama teknik, atau kemampuan baru tanpa dasar dan tanpa memperbarui dokumen sistem kekuatan. Penguasaan teknik tidak otomatis sama dengan ranah kultivasi.
-- Latihan harus dramatis dan punya sasaran: memperbaiki kelemahan, menguji batas, memperebutkan sesuatu, menghadapi lawan, menanggung risiko, atau menghasilkan perubahan yang terlihat. Hindari latihan teori panjang dan rutinitas tanpa konflik.
-- Tokoh utama berkembang melalui pengalaman persilatan yang nyata: pengamatan gerak, latihan, kegagalan, rasa sakit, keputusan, adaptasi, kemenangan yang diperoleh, dan kekalahan yang meninggalkan akibat. Jangan membuat Lin Tian yang masih anak tujuh tahun tiba-tiba mampu bertarung setara pendekar dewasa.
-- Intrik dan penyelidikan harus menjadi pemicu, tekanan, atau akibat konflik persilatan. Petunjuk sebaiknya ditemukan atau diperebutkan melalui peristiwa aktif, bukan deretan pemeriksaan surat, laporan, dan tanya-jawab yang mendominasi bab.
-- Sebagai sasaran editorial, pertahankan sekitar 70% isi cerita pada aksi dan konflik persilatan (pertarungan, pengejaran, penyergapan, duel, latihan berisiko, taktik, bentrokan antarperguruan); sisanya untuk intrik, penyelidikan, karakter, hubungan, dan transisi yang tetap mendorong konflik. Persentase bukan alasan menambahkan pertarungan acak.
-- Setiap bab wajib menjalani pemeriksaan genre: apakah pembaca benar-benar menyaksikan kehidupan dunia persilatan dan kemampuan bela diri bekerja? Jika bab lebih banyak berisi investigasi pasif, administrasi, atau percakapan daripada aksi/tekanan persilatan, rombak struktur sebelum diserahkan.
-- Jangan memaksakan duel besar di setiap bab. Namun, bab tanpa pertarungan tetap harus memiliki denyut persilatan yang kuat melalui ancaman, latihan, persaingan, demonstrasi teknik, penilaian kemampuan, konsekuensi kultivasi, atau keputusan yang berakar pada dunia bela diri.
-
 ## Panjang bab dan cara menghitung — keputusan penulis (24 Desember 2026)
 
 - Setiap bab Indonesia baru, termasuk penulisan ulang dan revisi penuh, harus berisi **minimal 2.500 kata isi cerita**; target biasa 2.500–4.000 kata. Sebelum tanggal ini batasnya 5.000 kata; ketentuan 5.000 kata dan lebih di seluruh dokumen hanya berlaku untuk bab yang ditulis sebelum tanggal itu.
 - Satu bab tetap utuh: dibuka dengan tekanan yang sudah berjalan, memuncak pada pilihan atau bentrokan yang berisiko, lalu ditutup dengan konsekuensi atau ancaman berikutnya. Batas minimal dicapai melalui konflik, tindakan, konsekuensi, dan informasi yang benar-benar dibutuhkan, bukan pengisi. Tidak ada batas atas kaku.
 - Hitung berdasarkan pemisahan spasi pada naskah tanpa baris judul, tanpa pemisah adegan, dan tanpa baris yang diawali penanda kutipan `>`. Nama tokoh, dialog, dan kalimat narasi ikut dihitung. Sebutkan hasilnya saat menyerahkan bab.
 - Batas minimal bukan target pemangkasan: jangan memendekkan naskah yang sudah ACC hanya karena melebihi target. Batas atas 5.000–7.000 kata pada naskah yang sudah ada (Bab 1–3) tidak dibatalkan oleh keputusan ini.
+
+## Bentuk berkas bab — wajib
+
+Satu bab satu berkas: `Draft/NNN.md` selama masih draf, `Novel/NNN.md` sesudah ACC. Bentuknya tetap dan tidak boleh berbeda antar bab.
+
+- **Baris pertama** adalah judul: `# Bab N — Judul Bab`, memakai tanda pisah panjang (—), satu baris saja, tanpa titik di ujung.
+- **Label bagian tidak dipakai.** Jangan menulis “Bagian 1”, “Adegan 2”, atau “(lanjutan)”.
+- **Pemisah adegan** ditulis `***` pada barisnya sendiri, dengan satu baris kosong sebelum dan sesudahnya. Jumlahnya mengikuti jumlah pergantian tempat, waktu, atau tokoh fokus, bukan angka tetap. Pemisah hanya dipakai bila adegan benar-benar berganti; memakai pemisah di tengah satu adegan yang berjalan terus adalah kesalahan.
+- **Dialog** memakai tanda petik melengkung “…” dan ‘…’; tanda petik lurus tidak dipakai.
+- **Paragraf** dipisahkan satu baris kosong; tidak ada dua baris kosong berturut-turut, tidak ada spasi di ujung baris.
+- **Tidak ada catatan penulis di dalam berkas bab**: tidak ada penanda TODO, tidak ada komentar, tidak ada “( diperiksa nanti )”. Semua catatan kerja tinggal di `Temuan-NNN.md` dan `Progres.md`.
 
 ## Kaidah bahasa Indonesia untuk seluruh novel — aturan wajib
 
@@ -831,9 +876,3 @@ Seluruh novel, dari Bab 1 sampai bab terakhir, ditulis menurut kaidah bahasa Ind
 - Kalimat perintah dalam dialog memang boleh berdiri tanpa subjek, dan jawaban pendek atas pertanyaan memang boleh berupa satu kalimat alasan seperti “Karena malam ini aku harus berada di aula leluhur.” Keduanya benar dan tidak perlu diubah.
 - Periksa setiap kalimat dengan pertanyaan: apakah subjek dan predikatnya jelas, apakah ada kata yang mubazir, apakah bentuknya sejajar, dan apakah kalimatnya bisa ditafsirkan dengan dua cara. Bila ada satu saja yang gagal, kalimat itu ditulis ulang.
 
-
-## Ketegasan penggambaran kekerasan — keputusan penulis
-
-Adegan kekerasan harus digambarkan secara langsung, konkret, dan sesuai akibat fisiknya. Jangan memperhalus, menyamarkan, atau mengecilkan kekerasan melalui eufemisme dan ungkapan lunak. Jika tebasan memutus leher, tuliskan leher terputus; jika senjata menembus tubuh, sebutkan bagian yang tertembus dan akibatnya; jika kepala terpenggal, tuliskan kepala terpenggal; jika tokoh tewas, nyatakan kematiannya dengan jelas. Jangan mengganti akibat yang nyata dengan frasa kabur seperti “berhenti melawan”, “tubuhnya terkulai”, atau “serangan itu mengakhiri segalanya” ketika pembaca perlu mengetahui luka atau kematian yang sebenarnya terjadi.
-
-Ketegasan bukan berarti menumpuk detail gore tanpa fungsi. Pilih detail yang membuat pembaca memahami sasaran, luka, rasa sakit, hilangnya kemampuan bertarung, dan kematian sebagai akibat tindakan. Koreografi harus tetap terbaca: siapa menyerang, bagian tubuh yang terkena, bagaimana serangan menembus atau mematahkan pertahanan, dan apa akibat langsungnya. Jangan mengaburkan tingkat kekerasan demi membuat adegan terasa lebih ringan. Terapkan standar ini kepada semua tokoh dan semua adegan, baik protagonis maupun lawan.
