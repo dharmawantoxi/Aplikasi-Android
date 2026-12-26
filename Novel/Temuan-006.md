@@ -1,6 +1,6 @@
 # Daftar temuan internal — Bab 006
 
-**Status:** terisi seluruhnya 24 Desember 2026, **sebelum** bab diserahkan. Naskah: [Draft/006.md](../Draft/006.md), **draf, belum ACC**. Angka: 2.933 kata isi cerita, 84 paragraf, 194 kalimat, petik 86 berimbang, 2 pemisah `***`, porsi aksi 31 persen.
+**Status:** terisi seluruhnya 24 Desember 2026, **sebelum** bab diserahkan. Naskah: [Draft/006.md](../Draft/006.md), **draf, belum ACC**. Angka: 3.354 kata isi cerita, 228 kalimat, petik 104 berimbang, 2 pemisah `***`, porsi aksi dan konflik persilatan 63 persen (batas bawah wajib 60 persen).
 
 Cara mengisi: setiap kotak kosong di bawah diganti menjadi kotak tercentang, dan setiap baris hasil yang masih berisi titik-titik diganti hasil yang sebenarnya: `lulus`, `temuan: <lokasi> lalu <perbaikan>`, atau `terbuka: <alasan>`. Jangan menghapus butir. Kalau satu butir tidak dapat dikerjakan, tulis alasannya.
 
@@ -211,3 +211,9 @@ Satu baris untuk satu aturan yang benar-benar dipakai pada naskah ini: nomor bar
 - :827 “Konjungsi “tetapi”, “dan”, “serta”, “sedangkan”, dan “melainkan” tidak boleh diletakkan di awal”
 - :831 “Unsur yang sederajat ditulis sejajar bentuknya. Bila unsur pertama berupa kata kerja berimbuhan”
 - :837 “Ketegasan penggambaran kekerasan — keputusan penulis”
+
+## Porsi persilatan — batas bawah wajib 60 persen
+- [x] Porsi aksi dan konflik persilatan dihitung menurut cara di Pedoman dan mencapai batas bawah 60 persen.
+  - Hasil: 2.114 dari 3.364 kata = 63 persen. Adegan yang menopang angka ini: latihan sapuan di teras pertama, ujian bilah di tepi kabut, duel tiga kali dengan serangan balik Qiu Ping, dan penilaian Tetua Bao di gerbang.
+- [x] Adegan pertarungan yang ditambahkan tumbuh dari keadaan yang sudah ada, bukan pertarungan acak.
+  - Hasil: latihan di teras menanam teknik yang dipakai Qiu Ping; serangan balik Qiu Ping memakai lingkaran kabutnya sendiri dan melukai lengan kanan Han Yu.

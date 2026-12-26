@@ -436,6 +436,7 @@ Baca ulang utuh tanpa mengandalkan catatan. Di mana pembaca kehilangan arah, per
 - [ ] Perkembangan Lin Tian sesuai usia, kondisi tubuh, pengalaman, dan keterbatasannya. Ia tidak mendadak setara pendekar dewasa.
 - [ ] Intrik/penyelidikan berfungsi sebagai pemicu atau akibat konflik persilatan; tidak mengambil alih cerita dengan tanya-jawab, surat, dan pemeriksaan pasif.
 - [ ] Komposisi keseluruhan mendekati 70% aksi/konflik persilatan dan 30% unsur pendukung yang tetap menggerakkan cerita; tidak ada aksi acak demi mengejar persentase.
+- [ ] Porsi aksi/konflik persilatan **tidak di bawah 60%** isi cerita (batas bawah wajib, ditetapkan 24 Desember 2026); angkanya dihitung menurut cara di Pedoman bagian “martial arts sebagai mesin utama cerita” dan ditulis di daftar temuan.
 - [ ] Jika bab tanpa duel, denyut genre tetap hadir melalui ancaman, latihan, persaingan, demonstrasi teknik, reputasi, atau konsekuensi dunia bela diri.
 - [ ] Baca bab sebagai novel martial arts: jika dapat dibaca seperti novel detektif tanpa kehilangan sebagian besar isinya, struktur bab harus dirombak.
 

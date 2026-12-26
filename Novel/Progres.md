@@ -1799,3 +1799,19 @@ Perintah editor: **“perbaiki”**, yaitu melanjutkan pekerjaan yang saya akui 
 **Sasaran porsi persilatan belum tercapai, dan saya tidak menambalnya sendiri.** `:792` menetapkan sasaran sekitar **70 persen** isi cerita untuk aksi dan konflik persilatan. Bab 6: adegan gerbang — aturan cap, taruhan pedang, duel tiga kali, penilaian Tetua Bao — **1.629 kata dari 3.017 kata berkas, yaitu 54 persen**. Sisa 46 persen adalah perjalanan naik dan adegan gudang. Untuk mencapai 70 persen, pilihannya menambah satu bentrokan persilatan lagi di tengah bab, atau memangkas adegan gudang — dua-duanya mengubah isi cerita, bukan kalimat, jadi menunggu keputusan editor.
 
 Angka sesudah perbaikan: **3.017 kata isi cerita, 206 kalimat, rata-rata 14,6; ≤6 kata 10 persen; 13–20 kata 39 persen; di atas 20 kata 19 persen; petik 90 berimbang; `***` 2**.
+
+## Aturan baru: porsi persilatan minimal 60 persen — 24 Desember 2026
+
+Perintah editor: **“tambah adegan pertarungan, isi cerita untuk aksi dan konflik persilatan tidak boleh dibawah 60% dan ini harus tercapai bagaimanapun caranya, tambahkan aturan ini dipedoman.”**
+
+**Aturan ditulis di Pedoman** (bagian “martial arts sebagai mesin utama cerita”, sesudah sasaran 70%): batas bawah **60 persen** bersifat wajib, bab di bawah angka itu tidak boleh diserahkan, kekurangannya ditutup dengan menambah adegan persilatan yang tumbuh dari keadaan, dan cara mengukurnya ditetapkan — tandai bagian pertarungan/pengejaran/penyergapan/duel/latihan berisiko/penilaian kemampuan/taktik, jumlahkan katanya, bagi dengan kata isi cerita. Butir wajibnya juga ditambahkan ke `PraKirim.md`.
+
+**Adegan pertarungan yang ditambahkan ke Bab 6** (bukan tempelan, semuanya tumbuh dari keadaan yang sudah ada):
+
+1. **Latihan di teras pertama** (sebelum gerbang): dua murid berlatih, yang lebih tua menjatuhkan lawannya dengan sapuan bawah sesudah tebasan pengalih perhatian. Han Yu menunjuk kaki depan sebagai hal yang harus dilihat Lin Tian, Gu Yan menyebut penjaga gerbang akan menahan kaki, bukan memukul badan. Adegan ini **menanam** apa yang dipakai Qiu Ping di gerbang.
+2. **Ujian bilah sebelum masuk lingkaran:** Han Yu menurunkan ujung pedang pendeknya ke tepi kabut dan garis putih menjalar sampai bilahnya, jadi pembaca melihat batas teknik itu sebelum Han Yu masuk.
+3. **Serangan balik Qiu Ping:** lingkaran kabut dilebarkan sejengkal untuk menutup batu pijakan, ujung pedangnya menyambar lengan kanan Han Yu sampai sobek dan berdarah tipis; Han Yu memaksa masuk lagi dan Qiu Ping memutar pedangnya ke lengan kiri yang masih terluka, sehingga balutan itu bertambah merah.
+
+**Luka baru yang harus tercatat:** Han Yu — sayatan tipis panjang di lengan kanan (bab ini), di samping luka lama di lengan kiri yang kembali berdarah. Belum masuk `Kesinambungan.md` karena Bab 6 belum ACC.
+
+**Angka sesudah penambahan:** isi cerita **3.354 kata**, 228 kalimat, rata-rata 14,7; ≤6 kata 10 persen; 13–20 kata 39 persen; di atas 20 kata 19 persen; petik 104 berimbang; `***` 2; **porsi aksi dan konflik persilatan 2.114 dari 3.364 kata = 63 persen**, di atas batas bawah 60 persen.
