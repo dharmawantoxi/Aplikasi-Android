@@ -1879,3 +1879,15 @@ Tiga hal dikerjakan.
 3. **`Teknik.md:49` diselaraskan**: biaya “Kabut Dingin Mengunci Kaki” sekarang “napas yang memburu dan pelipis yang berkilap”, bukan “dua kali lebih cepat”.
 
 Angka: **3.496 kata**, **porsi persilatan 2.307 kata = 66,0 %** (`:443`). Sepuluh temuan tertulis pada audit sebelumnya belum diperbaiki dan masih menunggu keputusan editor.
+
+## Permintaan editor: jangan menamai teknik receh — 24 Desember 2026
+
+Editor: “jangan beri nama pada tehnik tehnik receh karena akan terlihat konyol.”
+
+Saya sebelumnya mengusulkan agar siku penentu Han Yu di Bab 6 diberi nama. Usulan itu salah dan dicabut.
+
+- **`Pedoman.md:535`** butir baru “Teknik receh tidak diberi nama”: siku, dorongan, tangkisan, langkah, tendangan ke tulang kering, lemparan gagang pedang, tarikan pendek, dan gerakan sekali pakai tidak diberi nama. Menentukan hasil duel tidak membuat gerakan pantas bernama.
+- **`Pedoman.md:536`** butir “Ujinya satu kalimat”: bila satu-satunya jawaban adalah “karena berhasil”, nama tidak diberikan.
+- **`Pedoman.md:534`** angka 2–4 nama per bab dinyatakan **batas atas, bukan kuota**; nol nama baru dalam satu bab sah.
+- **`Teknik.md`** dan **`Glosarium.md`** diselaraskan; pengulangan kalimat biaya pada `Teknik.md:49` yang saya buat sendiri juga diperbaiki.
+- **Naskah Bab 6 tidak berubah**: bab itu tidak menamai gerakan receh. Satu-satunya nama, “Kabut Dingin Mengunci Kaki”, punya prinsip, jejak, batas, dan biaya.
