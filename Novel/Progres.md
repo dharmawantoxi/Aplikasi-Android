@@ -1508,7 +1508,7 @@ Perintah editor: **“tulis bab 5”**. Naskah ada di [Draft/005.md](../Draft/00
 
 | Ukuran | Bab 4 (canon) | Bab 5 (draf) |
 |---|---:|---:|
-| Kata isi cerita | 3.544 | **2.982** |
+| Kata isi cerita | 3.544 | **3.036** |
 | Baris | 285 | **179** |
 | Kalimat | 236 | **197** |
 | Rata-rata kata per kalimat | 15,0 | **15,0** |
@@ -1571,3 +1571,22 @@ Kalimat penggantinya utuh, sebabnya disebut, dan tidak berubah menjadi buku pedo
 | Tongkat pinjaman tabib **terpelintir** | Tongkat pinjaman tabib **berputar di udara** |
 
 Sesudah perbaikan: **2.982 kata isi cerita**, 197 kalimat, rata-rata 15,1, median 14, ≤6 kata 9 persen, 13–20 kata 39 persen, di atas 20 kata 23 persen, petik 53 berimbang, 2 pemisah `***`, “anak itu” hanya untuk enam anak sebagai kelompok. **Bab 5 tetap draf, belum ACC.**
+
+**Audit A–H Bab 5 — 24 Desember 2026, dikerjakan terlambat.** Editor menegur karena kiriman Bab 5 dibuat tanpa membuka `Pedoman.md` dan tanpa daftar periksa wajib. Audit itu sekarang dikerjakan seluruhnya pada naskah yang sama, dan hasilnya dicatat terpisah di [Temuan-005.md](Temuan-005.md) sesuai `Pedoman.md:176` dan butir terakhir `PraKirim.md` bagian A–H.
+
+Temuan yang diperbaiki pada giliran ini, di luar kalimat yang ditunjuk editor:
+
+| Kelompok | Temuan | Perbaikan |
+|---|---|---|
+| A | Lin Song, Lin Rui, Lin Jing lenyap dari dua adegan pertama | mereka disebut tidur di seberang tikar pada pembukaan |
+| B | tongkat pinjaman tabib dilempar ke jendela lalu muncul lagi di samping Gu Yan | tongkat memantul dan jatuh ke luar; Gu Yan duduk tanpa tongkat |
+| B | pisau kedua lawan hanya disebut Gu Yan, tidak pernah diperlihatkan | “Pisau kedua masih terselip di pinggangnya, dan tidak pernah dipakainya.” |
+| C | kematian lawan hanya tersirat | “Laki-laki itu sudah mati sebelum pedang ditarik keluar.” |
+| C | sisi bahu Lin Tian yang kena tendangan tidak disebut | “bahu kiri Lin Tian” |
+| E | dua tusukan disebut, tetapi tanggapan Han Yu menyebut tusukan ketiga | jumlah tusukan disamakan menjadi dua |
+| F | porsi aksi belum pernah dihitung | 899 kata dari 3.027, yaitu 30 persen bab ini |
+| G | “sela papan”, “ditutup papan”, “kerah Sun Ke” masih berdiri sendiri | “sela papan lantai”, “papan kayu”, “kerah baju Sun Ke” |
+| G | dua kalimat kembar (“Gu Yan duduk di lantai dengan kaki kanan diluruskan”, “tergeletak di samping lututnya”) | bentuk kedua diubah |
+| G | “kayu yang mengeram”, “menyala rendah”, “nada pendek”, “di bawah tanggunganmu” | “derit kayu”, “menyala kecil”, “tanpa mengangkat suaranya”, “menjadi tanggunganmu” |
+
+Sesudah seluruh perbaikan: **3.036 kata isi cerita**, 87 paragraf, 199 kalimat, rata-rata 15,3, median 14, ≤6 kata 9 persen, 13–20 kata 38 persen, di atas 20 kata 23 persen, petik 53 berimbang, 2 pemisah `***`. **Bab 5 tetap draf, belum ACC.** Empat berkas acuan (`Kesinambungan.md`, `CharacterBible.md`, `Teknik.md`, `Kekuatan.md`) masih menunggu ACC.
