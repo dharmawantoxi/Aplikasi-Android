@@ -124,6 +124,38 @@ Tabel ini hanya berlaku sebagai catatan kerja internal. **Tidak satu pun nama ra
 | `Pedoman.md` | `:5` dan `:16` diberi nama ranahnya; aturan “nama ranah hanya boleh diucapkan sejak bab yang ditetapkan” |
 | `PraKirim.md` | satu butir baru: ranah tokoh disebut hanya bila tokoh yang mendengar memang mengetahuinya |
 
+### Tambahan yang diminta riset genre
+
+Ringkasan risetnya ada di `Riset-Ranah.md`. Empat hal yang lazim ada di novel kultivasi dan belum ada di usulan di atas, diusulkan begini:
+
+**1. Umur per ranah** (dicatat sekali di `Kekuatan.md`, tidak boleh dikarang per bab):
+
+| Ranah | Umur wajar |
+| ---: | --- |
+| 1–2 | umur orang biasa |
+| 3 | sekitar 90 tahun |
+| 4 | sekitar 100 tahun |
+| 5 | sekitar 150 tahun |
+| 6 | sekitar 250 tahun |
+| 7 | sekitar 400 tahun |
+| 8 | sekitar 700 tahun |
+| 9 | sekitar 1.000 tahun |
+| 10 | tidak diketahui; belum ada catatan kematian yang bisa dipercaya |
+
+**2. Kelangkaan** — dipakai untuk membuat kehadiran orang kuat terasa, bukan untuk statistik: di Sekte Pedang Awan Biru (sekitar 3.000 orang) ada ratusan orang ranah 2, belasan ranah 3, tiga orang ranah 4, dan **tidak seorang pun di atas ranah 4**. Ranah 5 hanya ada satu di seluruh wilayah; ranah 6–10 belum ada yang hidup di wilayah ini, hanya catatan dan rumor.
+
+**3. Aturan jarak** — ditetapkan sekarang, dipakai selamanya:
+
+- Selisih **satu ranah penuh** tidak bisa ditutup dalam pertarungan jujur.
+- Selisih **di dalam satu ranah** (baru masuk vs sudah penuh) bisa ditutup dengan siasat, medan, atau harga: luka yang diterima lebih dulu, tenaga yang habis, alat, atau pengkhianatan.
+- Orang berranah rendah hanya bisa membunuh orang berranah tinggi lewat tiga pintu: lawan sudah terluka, ada alat yang tidak ia lihat, atau ada orang lain yang menahannya.
+
+**4. Kartu terobosan** — wajib diisi sebelum adegan kenaikan ditulis, lima baris: apa yang dibutuhkan, dari mana datangnya, apa yang dibayar, apa yang bisa gagal, apa yang berubah sesudahnya. Contoh untuk kenaikan pertama Lin Tian (ranah 4 → 5, sesudah Jurang Pemakaman Iblis): yang dibutuhkan — hawa yang cukup untuk memadatkan inti; dari mana — sisa tenaga di dantiannya sendiri, bukan pemberian; yang dibayar — dantian yang baru rusak, dan rasa sakit yang membuatnya pingsan tiga hari; yang bisa gagal — inti pecah dan ia berhenti di ranah 4 selamanya; yang berubah — dingin tidak lagi menyentuhnya, dan debu mulai naik di sekelilingnya setiap kali ia berhenti.
+
+**5. Perubahan cara memandang** — setiap ranah baru wajib mengubah satu hal dalam cara tokoh melihat dunia, bukan hanya menambah kekuatan. Ranah 8 (Jiwa Terjaga) misalnya membuatnya mendengar percakapan di ruang sebelah; kalau adegan sesudah kenaikan bisa ditukar dengan adegan sebelum kenaikan tanpa mengubah apa pun, kenaikan itu belum ditulis.
+
+**6. Subtahap** — diusulkan **tidak** memakai subtahap bernomor (awal–tengah–akhir–puncak) untuk semua ranah, karena riset menyebutnya pengisi kata. Cukup “baru masuk” dan “sudah penuh” bila adegan memang memerlukannya.
+
 ### Empat pertanyaan yang harus dijawab editor sebelum apa pun berubah
 
 1. **Dikunci sekarang atau nanti?** Usulan di atas siap dikunci apa adanya, atau Anda ingin memberi nama sendiri.
