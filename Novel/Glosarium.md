@@ -57,9 +57,8 @@
 | Teknik “Naga Menyembah” | canon | — | disebut di Bab 1–2 |
 | Teknik “Pisau Pencabut Nyawa” | canon | — | disebut di Bab 1–2 |
 | Teknik “Halilintar Pemutus Nadi” | canon | — | disebut di Bab 1–2 |
-| Teknik “Kabut Dingin Mengunci Kaki” | **usulan draf** | Qiu Ping | Kabut dari ujung pedang mengunci nadi kaki di dalam lingkaran dua langkah; penggunanya harus berdiri di tempat |
 
-**Gerakan yang sengaja tidak diberi nama.** Siku, dorongan, tangkisan, langkah, dan gerakan yang hanya dipakai sekali tidak masuk daftar ini walaupun menentukan hasil duel. Nama hanya untuk gerakan yang punya prinsip, jejak yang terlihat, dan batas yang bisa dimanfaatkan lawan (`Pedoman.md:534`–`:535`).
+**Gerakan yang sengaja tidak diberi nama.** Termasuk gerakan Qiu Ping di gerbang teras kedua (kabut dari ujung pedang yang mengunci kaki di dalam lingkaran) — gunanya hanya mengunci kaki, jadi tidak diberi nama. Siku, dorongan, tangkisan, langkah, dan gerakan yang hanya dipakai sekali tidak masuk daftar ini walaupun menentukan hasil duel. Nama hanya untuk gerakan yang punya prinsip, jejak yang terlihat, dan batas yang bisa dimanfaatkan lawan (`Pedoman.md:534`–`:535`).
 
 ---
 

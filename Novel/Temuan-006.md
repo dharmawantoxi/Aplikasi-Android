@@ -204,13 +204,13 @@ Satu baris untuk satu aturan yang benar-benar dipakai pada naskah ini: nomor bar
 - :150 “**Kalimat yang butuh tafsir.** Larangan editor 24 Desember 2026”
 - :151 “**Kalimat padat yang memutus rantai sebabnya.** Memadatkan kalimat sampai sebab dan akibatnya terlepas menghas”
 - :227 “Setiap adegan aksi wajib punya paling sedikit satu bunyi dan satu warna atau gerak.”
-- :582 “**Setiap kalimat harus memiliki makna yang jelas pada pembacaan pertama.** Pembaca tidak boleh dipaksa menebak”
-- :589 “harus punya satu rujukan”
-- :590 “**Sebutan umum hanya untuk tokoh yang belum bernama atau belum dikenali.**”
-- :675 “**Setiap kalimat harus utuh maknanya pada pembacaan pertama.** Jangan hilangkan objek atau keterangan sampai p”
-- :826 “Konjungsi “tetapi”, “dan”, “serta”, “sedangkan”, dan “melainkan” tidak boleh diletakkan di awal”
-- :830 “Unsur yang sederajat ditulis sejajar bentuknya. Bila unsur pertama berupa kata kerja berimbuhan”
-- :548 “Ketegasan penggambaran kekerasan — keputusan penulis”
+- :598 “**Setiap kalimat harus memiliki makna yang jelas pada pembacaan pertama.** Pembaca tidak boleh dipaksa menebak”
+- :605 “harus punya satu rujukan”
+- :606 “**Sebutan umum hanya untuk tokoh yang belum bernama atau belum dikenali.**”
+- :691 “**Setiap kalimat harus utuh maknanya pada pembacaan pertama.** Jangan hilangkan objek atau keterangan sampai p”
+- :842 “Konjungsi “tetapi”, “dan”, “serta”, “sedangkan”, dan “melainkan” tidak boleh diletakkan di awal”
+- :846 “Unsur yang sederajat ditulis sejajar bentuknya. Bila unsur pertama berupa kata kerja berimbuhan”
+- :564 “Ketegasan penggambaran kekerasan — keputusan penulis”
 
 ## Porsi persilatan — batas bawah wajib 60 persen
 - [x] Porsi aksi dan konflik persilatan dihitung menurut cara di Pedoman dan mencapai batas bawah 60 persen.
@@ -228,11 +228,11 @@ Pedoman dibaca utuh sebelum pemeriksaan. Nomor baris di bawah mengacu pada **ver
 
 | Ukuran | Hasil | Aturan |
 | --- | --- | --- |
-| Kata isi cerita | **3.370** (batas minimal 2.500) | `Pedoman.md:784` |
+| Kata isi cerita | **3.370** (batas minimal 2.500) | `Pedoman.md:800` |
 | Paragraf | 100 | — |
 | Porsi aksi dan konflik persilatan | **2.181 kata = 64,7 %** (batas bawah 60 %) | `Pedoman.md:443` |
 | Kalimat narasi | 210, rata 12,2 kata | `Pedoman.md:236` |
-| Paragraf dialog | 62; tanda petik 104 buka / 104 tutup | `Pedoman.md:791` |
+| Paragraf dialog | 62; tanda petik 104 buka / 104 tutup | `Pedoman.md:807` |
 
 Rincian porsi: pendakian dan jalan ke teras pertama 535 kata (15,9 %), latihan di teras pertama 354 (10,5 %), gerbang dan duel 1.827 (54,2 %), gudang dan malam 654 (19,4 %).
 
@@ -241,15 +241,15 @@ Rincian porsi: pendakian dan jalan ke teras pertama 535 kata (15,9 %), latihan d
 | # | Lokasi `Draft/006.md` | Temuan | Aturan |
 | --- | --- | --- | --- |
 | 1 | :9 | **Dua “, dan” dalam satu kalimat:** “Wei Ning tidak ikut naik, dan ia tinggal di bangunan perawatan bersama regunya untuk menjaga Sun Ke, dan ia berdiri di pintu belakang ketika rombongan itu berangkat.” | `Pedoman.md:252` butir 5 |
-| 2 | :67, :169 | **Konjungsi di awal kalimat langsung:** “Tetapi peraturan teras kedua tidak menyebut orang yang percaya.” dan “Dan lengan itu tidak akan sembuh dalam lima hari.” | `Pedoman.md:826` |
+| 2 | :67, :169 | **Konjungsi di awal kalimat langsung:** “Tetapi peraturan teras kedua tidak menyebut orang yang percaya.” dan “Dan lengan itu tidak akan sembuh dalam lima hari.” | `Pedoman.md:842` |
 | 3 | :201 | **Kata terlarang di narasi:** “Besok pagi para tetua akan bertanya tentang semua yang **terjadi** di bangunan perawatan.” Kata “terjadi” ada dalam daftar kata yang dilarang masuk naskah. | `Pedoman.md:105` |
 | 4 | :57 | **Ciri pembeda tokoh dipakai dua kali:** Qiu Ping diberi “bekas luka bakar kecil” di punggung tangan, padahal itu ciri Han Yu sejak `Novel/003.md:435` dan `Novel/004.md:59` dan tercatat di `Kesinambungan.md:142`. Lin Tian mengenali Han Yu lewat ciri itu; memberikannya kepada orang lain mengaburkan pengenalan. | `Pedoman.md:344`, `:193` |
-| 5 | :111 → :121 | **Kontradiksi gerak:** di :111 “Han Yu melangkah masuk lingkaran itu, dan kakinya langsung berhenti”, di :113 kakinya hanya bergeser sejengkal. Tiga baris kemudian :121 “Han Yu menyambar **dari luar lingkaran**” tanpa satu kalimat pun yang menunjukkan ia keluar. `Teknik.md:49` menyatakan siapa pun yang kakinya di dalam lingkaran kehilangan perintah pada nadinya. | `Pedoman.md:697`, `:716` |
-| 6 | :143 | **Hitungan “tiga kali” tidak cocok:** Qiu Ping menetapkan “Sesudah tiga kali, yang masih berdiri yang menang” (:99). Pertemuan yang ditulis: pertama :107, kedua :121, ketiga :129, lalu :143 disebut “Pukulan ketiga” — jadi pertemuan keempat yang dilabeli ketiga. | `Pedoman.md:697` |
+| 5 | :111 → :121 | **Kontradiksi gerak:** di :111 “Han Yu melangkah masuk lingkaran itu, dan kakinya langsung berhenti”, di :113 kakinya hanya bergeser sejengkal. Tiga baris kemudian :121 “Han Yu menyambar **dari luar lingkaran**” tanpa satu kalimat pun yang menunjukkan ia keluar. `Teknik.md:49` menyatakan siapa pun yang kakinya di dalam lingkaran kehilangan perintah pada nadinya. | `Pedoman.md:713`, `:732` |
+| 6 | :143 | **Hitungan “tiga kali” tidak cocok:** Qiu Ping menetapkan “Sesudah tiga kali, yang masih berdiri yang menang” (:99). Pertemuan yang ditulis: pertama :107, kedua :121, ketiga :129, lalu :143 disebut “Pukulan ketiga” — jadi pertemuan keempat yang dilabeli ketiga. | `Pedoman.md:713` |
 | 7 | :165 | **Hitungan orang tidak konsisten:** Tetua Bao berkata “Enam anak… Ditambah dua penjaga”, padahal naskah menampilkan empat penjaga pengangkut tandu (:5 dua penjaga, :7 dua penjaga gerbang) ditambah Han Yu dan Gu Yan. | `PraKirim.md` C |
 | 8 | :9 | **Tokoh naik lalu lenyap:** “Xu Feng sudah naik lebih dulu bersama Cao Zhen”, tetapi Xu Feng tidak muncul dan tidak disebut lagi sepanjang bab. | `PraKirim.md` A |
 | 9 | :7 | **Benda berpindah tanpa penjelasan:** “tongkatnya yang tinggal separuh sudah **kembali** ke tangan kanannya”, padahal `Novel/005.md:131` meninggalkan tongkat itu tersandar di dinding belakang ruang dalam. Tidak ada kalimat yang menyebut siapa yang mengambilnya. | `PraKirim.md` B |
-| 10 | :99 | **Bentuk tidak baku:** “dua kepal tangan di atas batu” — bentuk KBBI adalah **kepalan tangan**. | `Pedoman.md:820` |
+| 10 | :99 | **Bentuk tidak baku:** “dua kepal tangan di atas batu” — bentuk KBBI adalah **kepalan tangan**. | `Pedoman.md:836` |
 
 ### Temuan uji “enak dibaca” (bukan salah tata bahasa, tetapi gagal dibaca sekali)
 
@@ -266,10 +266,10 @@ Rincian porsi: pendakian dan jalan ke teras pertama 535 kata (15,9 %), latihan d
 
 ### Yang sudah lulus
 
-- **Panjang bab** 3.370 kata, di atas 2.500 (`:784`).
+- **Panjang bab** 3.370 kata, di atas 2.500 (`:800`).
 - **Porsi persilatan** 64,7 %, di atas batas bawah 60 % (`:443`).
-- **Bentuk berkas** (`:791`): baris judul `# Bab 6 — Kabut di Teras Kedua` dengan tanda pisah panjang; dua pemisah `***` pada barisnya sendiri, masing-masing berbaris kosong sebelum dan sesudahnya; 104 tanda petik buka dan 104 tutup, semuanya melengkung; tanpa label bagian; tanpa catatan penulis; tanpa dua baris kosong berturut-turut dan tanpa spasi di ujung baris.
-- **Sudut pandang** (`:604`): seluruh adegan dihadiri Lin Tian, termasuk percakapan dengan Ding Hao yang ia dengar dari ambang pintu — sumber kesadaran dinyatakan lewat posisi, bukan lewat pikiran tokoh lain.
+- **Bentuk berkas** (`:807`): baris judul `# Bab 6 — Kabut di Teras Kedua` dengan tanda pisah panjang; dua pemisah `***` pada barisnya sendiri, masing-masing berbaris kosong sebelum dan sesudahnya; 104 tanda petik buka dan 104 tutup, semuanya melengkung; tanpa label bagian; tanpa catatan penulis; tanpa dua baris kosong berturut-turut dan tanpa spasi di ujung baris.
+- **Sudut pandang** (`:620`): seluruh adegan dihadiri Lin Tian, termasuk percakapan dengan Ding Hao yang ia dengar dari ambang pintu — sumber kesadaran dinyatakan lewat posisi, bukan lewat pikiran tokoh lain.
 - **Pengetahuan tokoh** (`:177`): aturan cap teras kedua dan jahitan silang masuk lewat Gu Yan dan Ding Hao, bukan lewat narator; Lin Tian tidak mengetahui hal yang belum ia dengar.
 - **Teknik bernama** tercatat di `Teknik.md:49` dengan prinsip, batas, dan biaya yang sama seperti di naskah: lingkaran dua langkah, pengguna harus berdiri di tempat, napas dua kali lebih cepat sesudah dua kali pemakaian.
 - **Kekerasan** dinyatakan langsung: lengan Han Yu disayat “dari siku ke pergelangan, dangkal tetapi panjang”, darah menetes ke batu; tidak ada eufemisme.
@@ -277,7 +277,7 @@ Rincian porsi: pendakian dan jalan ke teras pertama 535 kata (15,9 %), latihan d
 
 ### Catatan yang belum menjadi temuan
 
-- **Teknik bernama hanya satu** dalam bab ini, sedangkan patokan longgar 2–4 (`:534`), dan pukulan penentu Han Yu (siku ke tulang rusuk, :143) tidak bernama. Aturan `:529` melarang pertarungan penting digambarkan hanya dengan istilah generik. Perlu keputusan editor: beri nama teknik Han Yu, atau nyatakan bahwa tekniknya memang belum bernama pada tahap ini.
+- **Teknik bernama hanya satu** dalam bab ini, sedangkan patokan longgar 2–4 (`:550`), dan pukulan penentu Han Yu (siku ke tulang rusuk, :143) tidak bernama. Aturan `:545` melarang pertarungan penting digambarkan hanya dengan istilah generik. Perlu keputusan editor: beri nama teknik Han Yu, atau nyatakan bahwa tekniknya memang belum bernama pada tahap ini.
 - **Tokoh baru bernama** (Qiu Ping, Tetua Bao, Ding Hao) belum masuk `CharacterBible.md`; itu memang baru dilakukan sesudah ACC.
 - **Luka lengan kanan Han Yu** belum masuk `Kesinambungan.md`; wajib dicatat sebelum bab disetujui.
 - “Makanan malam” yang diperintahkan Tetua Bao tidak diperlihatkan datang; Lin Tian justru membagi roti kering yang ia simpan sejak pagi.
@@ -296,7 +296,7 @@ Temuan ini benar, dan sebabnya bisa ditunjuk dengan tepat: bab ini menulis luka 
 
 ### Aturan baru — ditambahkan ke Pedoman
 
-Bagian **“Luka, obat, dan penyembuhan — dunia ini menyembuhkan dengan aturannya sendiri”** (`Pedoman.md:554`–`:578`) ditambahkan sesudah “Ketegasan penggambaran kekerasan”. Isinya: luka tetap wajib nyata dan membatasi; yang dilarang adalah ramalan kesembuhan berjangka, istilah klinis sebagai narasi, dan penyembuhan tanpa bahan serta tanpa biaya. Yang diwajibkan: obat dan tabib dipakai sebagai bagian dunia, harganya dibayar, kecepatan menyembuhkan menjadi ukuran kekuatan, dan kemampuan bertarung tidak kembali seketika.
+Bagian **“Luka, obat, dan penyembuhan — dunia ini menyembuhkan dengan aturannya sendiri”** (`Pedoman.md:570`–`:594`) ditambahkan sesudah “Ketegasan penggambaran kekerasan”. Isinya: luka tetap wajib nyata dan membatasi; yang dilarang adalah ramalan kesembuhan berjangka, istilah klinis sebagai narasi, dan penyembuhan tanpa bahan serta tanpa biaya. Yang diwajibkan: obat dan tabib dipakai sebagai bagian dunia, harganya dibayar, kecepatan menyembuhkan menjadi ukuran kekuatan, dan kemampuan bertarung tidak kembali seketika.
 
 ### Perbaikan pada naskah
 
@@ -326,15 +326,15 @@ Editor 24 Desember 2026: **“dan juga jangan beri nama pada tehnik tehnik receh
 
 **Kesalahan saya sebelumnya.** Pada audit di atas saya menulis bahwa “pukulan penentu Han Yu (siku ke tulang rusuk) tidak bernama” sebagai kekurangan, dan mengusulkan agar gerakan itu diberi nama. Usulan itu **salah** dan saya cabut. Menamai satu siku akan membuat nama Teknik “Kabut Dingin Mengunci Kaki” dan lima nama canon lainnya kehilangan wibawa.
 
-**Yang sudah ada di Pedoman sebelumnya** hanya melarang nama yang terdengar konyol (`:531`) dan menyebut patokan “dua sampai empat teknik bernama dalam satu bab” (`:534`) — angka itu, walaupun disebut “patokan longgar”, terbaca sebagai kuota yang mendorong penamaan. Itu sumber kesalahan saya.
+**Yang sudah ada di Pedoman sebelumnya** hanya melarang nama yang terdengar konyol (`:545`) dan menyebut patokan “dua sampai empat teknik bernama dalam satu bab” (`:550`) — angka itu, walaupun disebut “patokan longgar”, terbaca sebagai kuota yang mendorong penamaan. Itu sumber kesalahan saya.
 
 **Yang diubah di Pedoman.**
 
 | Lokasi | Perubahan |
 | --- | --- |
-| `:534` | “Patokan longgar: dua sampai empat teknik bernama dalam satu bab” diganti “**batas atas, bukan kuota**: satu bab boleh berisi **nol** nama baru bila tidak ada teknik yang pantas menyandangnya” |
-| `:535` | Butir baru **“Teknik receh tidak diberi nama”** dengan kutipan perintah editor. Menyebut apa yang tidak diberi nama: satu siku, satu dorongan, satu tangkisan, satu langkah menyamping, satu tendangan ke tulang kering, satu lemparan gagang pedang, satu tarikan pendek, dan gerakan yang bisa dijelaskan dalam satu kalimat serta dipakai sekali. Ditegaskan: **menentukan hasil duel tidak membuat gerakan pantas diberi nama.** |
-| `:536` | Butir baru **“Ujinya satu kalimat”**: apa yang membuat gerakan ini tidak bisa digantikan gerakan lain? Bila jawabannya hanya “karena berhasil”, jangan beri nama. |
+| `:548` | “Patokan longgar: dua sampai empat teknik bernama dalam satu bab” diganti “**batas atas, bukan kuota**: satu bab boleh berisi **nol** nama baru bila tidak ada teknik yang pantas menyandangnya” |
+| `:551` | Butir baru **“Teknik receh tidak diberi nama”** dengan kutipan perintah editor. Menyebut apa yang tidak diberi nama: satu siku, satu dorongan, satu tangkisan, satu langkah menyamping, satu tendangan ke tulang kering, satu lemparan gagang pedang, satu tarikan pendek, dan gerakan yang bisa dijelaskan dalam satu kalimat serta dipakai sekali. Ditegaskan: **menentukan hasil duel tidak membuat gerakan pantas diberi nama.** |
+| `:552` | Butir baru **“Ujinya satu kalimat”**: apa yang membuat gerakan ini tidak bisa digantikan gerakan lain? Bila jawabannya hanya “karena berhasil”, jangan beri nama. |
 
 **Yang diselaraskan di berkas lain.**
 
@@ -343,3 +343,40 @@ Editor 24 Desember 2026: **“dan juga jangan beri nama pada tehnik tehnik receh
 - `Teknik.md:49` juga diperbaiki dari pengulangan yang saya buat sendiri pada putaran sebelumnya (“pelipis yang berkilap dan napas yang memburu dan pelipis yang berkilap”).
 
 **Naskah Bab 6 tidak diubah** untuk temuan ini: bab itu memang tidak menamai gerakan receh apa pun. Satu-satunya nama di dalamnya, “Kabut Dingin Mengunci Kaki”, adalah teknik khas penjaga gerbang yang punya prinsip, jejak, batas, dan biaya — bukan gerakan sekali pakai.
+
+**Diperbarui pada Temuan 21 (hari yang sama).** Angka 2–4 nama per bab dibuang seluruhnya dari Pedoman, bukan hanya dijadikan batas atas; nama “Kabut Dingin Mengunci Kaki” dicabut dari naskah Bab 6. Dua paragraf di atas menggambarkan keadaan sebelum perubahan itu.
+
+## Temuan 21 — aturan 534 dibuang, kelayakan yang menentukan, dan teknik harus eksklusif
+
+Editor 24 Desember 2026: **“saya tidak suka aturan 534, bukan kuotanya yang bermasalah, tapi memberi nama pada tehnik receh, misalnya memberi nama pada tehnik yang gunanya hanya untuk menyandung kaki lawan, apa kamu paham maksud saya, juga saya mau eksklusifitas dari tehnik, tidak semua tehnik bisa digunakan orang.”**
+
+Saya paham, dan dua hal itu saya pisahkan dengan sengaja.
+
+**Pertama: nama hanya untuk gerakan yang menentukan.** Angka “dua sampai empat nama per bab” **dibuang seluruhnya** dari Pedoman, bukan dijadikan batas atas seperti pada Temuan 20. Penggantinya tiga syarat yang harus dipenuhi sekaligus sebelum sebuah gerakan boleh bernama:
+
+1. **Melakukan sesuatu yang menentukan** — mematikan, memutus pertahanan, menguasai ruang, atau mengubah hasil pertarungan.
+2. **Khas pemiliknya** — tidak bisa dilakukan sembarang orang.
+3. **Punya prinsip, jejak, batas, dan biaya** yang bisa dikenali dan dimanfaatkan lawan.
+
+Butir `:549` menyebut contoh yang ditolak dengan kata-kata editor sendiri: gerakan yang gunanya hanya menyandung kaki lawan, menyapu debu ke mata, memancing satu langkah, menutup satu celah kecil, atau memaksa lawan mundur sejengkal — **itu taktik, bukan teknik.** Butir `:550` menegaskan tidak ada angka nama per bab; nol nama baru dalam satu bab sah.
+
+**Kedua: bagian baru `## Eksklusivitas teknik — tidak semua orang bisa memakai satu teknik` (`:521`–`:534`).** Isinya: teknik adalah milik (orang, keluarga, aliran, perguruan); setiap teknik punya **sumber** yang bisa ditunjuk dan **syarat** yang membatasi (tenaga, bentuk tubuh, umur latihan, senjata, sumpah); teknik **tidak bisa ditiru dengan melihat** — meniru berarti mencuri ilmu, dan itu kejahatan yang menimbulkan permusuhan; nama ikut eksklusif; pemegangnya sedikit (satu aliran satu sampai tiga orang); harga belajar tetap ada; dan uji wajib di `Temuan-NNN.md`: dari siapa diperoleh, syarat apa yang dipenuhi, mengapa orang lain tidak bisa memakainya.
+
+### Akibatnya pada Bab 6 — nama teknik Qiu Ping dicabut
+
+Gerakan Qiu Ping gunanya **hanya mengunci kaki di dalam lingkaran** — persis kelas yang editor sebut. Jadi namanya dicabut dari naskah; gerakannya tetap ada dan tetap menentukan, tetapi ditulis sebagai perbuatan.
+
+| Lokasi | Sebelum | Sesudah |
+| --- | --- | --- |
+| `Draft/006.md:115` | “**Kabut Dingin Mengunci Kaki**,” kata Qiu Ping. | “Bukan kabut,” kata Qiu Ping. … penjelasan cara kerja dan batasnya langsung dari mulutnya. |
+| `Draft/006.md:115` | — | Ditambah satu kalimat yang menunjukkan eksklusivitas: “Aku menerimanya dari penjaga sebelumku, dan ia hanya mengajarkannya kepada satu orang.” |
+
+### Satu hal yang saya tidak putuskan sendiri
+
+Teknik **“Awan Rendah Memutus Langkah”** (Gu Yan, `Novel/004.md:265`) termasuk kelas yang sama — gunanya menghentikan langkah lawan setinggi mata kaki. Nama itu **sudah canon** karena Bab 4 sudah mendapat ACC, dan `README.md:163` mewajibkan hal yang bertentangan dengan naskah ACC ditandai untuk editor, bukan diubah diam-diam. Saya mencatat pilihan itu di `Teknik.md` bagian “Catatan untuk editor”: (a) nama dipertahankan karena khas Gu Yan dan punya jejak, batas, serta biaya; atau (b) nama dicabut seperti gerakan Qiu Ping. **Naskah Bab 4 tidak saya sentuh.**
+
+### Angka sesudah perubahan
+
+- Kata isi cerita: **3.511**.
+- Porsi aksi dan konflik persilatan: **2.322 kata = 66,1 %** (`Pedoman.md:443`).
+- Teknik bernama di Bab 6: **nol**.

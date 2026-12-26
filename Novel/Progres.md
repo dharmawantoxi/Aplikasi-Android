@@ -1891,3 +1891,15 @@ Saya sebelumnya mengusulkan agar siku penentu Han Yu di Bab 6 diberi nama. Usula
 - **`Pedoman.md:534`** angka 2–4 nama per bab dinyatakan **batas atas, bukan kuota**; nol nama baru dalam satu bab sah.
 - **`Teknik.md`** dan **`Glosarium.md`** diselaraskan; pengulangan kalimat biaya pada `Teknik.md:49` yang saya buat sendiri juga diperbaiki.
 - **Naskah Bab 6 tidak berubah**: bab itu tidak menamai gerakan receh. Satu-satunya nama, “Kabut Dingin Mengunci Kaki”, punya prinsip, jejak, batas, dan biaya.
+
+## Editor menolak aturan 534 dan meminta eksklusivitas teknik — 24 Desember 2026
+
+Editor: “saya tidak suka aturan 534, bukan kuotanya yang bermasalah, tapi memberi nama pada tehnik receh, misalnya memberi nama pada tehnik yang gunanya hanya untuk menyandung kaki lawan… juga saya mau eksklusifitas dari tehnik, tidak semua tehnik bisa digunakan orang.”
+
+- **Angka 2–4 nama per bab dibuang seluruhnya** dari Pedoman. Penggantinya tiga syarat kelayakan di `:548`: menentukan, khas pemiliknya, punya prinsip–jejak–batas–biaya. `:549` menyebut contoh yang ditolak (menyandung kaki, menyapu debu ke mata, memancing satu langkah). `:550` menegaskan nol nama baru dalam satu bab sah.
+- **Bagian baru `## Eksklusivitas teknik`** (`:521`–`:533`): teknik itu milik, punya sumber dan syarat, tidak bisa ditiru dengan melihat, namanya eksklusif, pemegangnya sedikit, harganya dibayar.
+- **Bab 6: nama “Kabut Dingin Mengunci Kaki” dicabut** karena gunanya hanya mengunci kaki. Gerakannya tetap, dijelaskan Qiu Ping dari mulutnya sendiri, dan ditambah satu kalimat eksklusivitas: ia menerimanya dari penjaga sebelumnya yang hanya mengajarkannya kepada satu orang. Teknik bernama di Bab 6: **nol**.
+- **`Teknik.md`**: usulan nama itu diganti bagian “gerakan gerbang yang sengaja tidak diberi nama”, dan ditambah “Catatan untuk editor” tentang Teknik “Awan Rendah Memutus Langkah” (Gu Yan, canon) yang sekelas. **Bab 4 tidak disentuh**; keputusan ada pada editor.
+- **`Glosarium.md`**: baris teknik itu dihapus; gerakannya masuk catatan “gerakan yang sengaja tidak diberi nama”.
+
+Angka Bab 6: **3.511 kata**, **porsi persilatan 2.322 kata = 66,1 %**.
