@@ -12,7 +12,7 @@ Berkas ini **bukan** daftar teknik. Teknik dan gerakan ada di `Teknik.md`. Di si
 
 | Bab | Medan | Mekanik | Sumber kemenangan | Akibat | Kembar dengan | Revisi |
 | --- | --- | --- | --- | --- | --- | --- |
-| 1 — pembantaian keluarga Lin | halaman rumah, hujan | banyak penyerang, pedang; Pedang Dua Bayangan | jumlah dan teknik lawan | keluarga Lin mati; Lin Tian lolos | 2 (pihak bertahan dikepung di satu tempat) | — |
+| 1 — pembantaian keluarga Lin | halaman rumah dan gerbang (hujan), lorong rumah, jalur batu, lereng sungai | lima bentrokan berbeda bentuk: A-Lan menusuk dari balik pilar lalu melarikan anak lewat lorong sempit; Lin Zhen duel satu lawan satu melawan laki-laki yang tidak tersentuh hujan (Naga Menyembah vs Pedang Dua Bayangan); Lin Qiao menahan dua penyerang dengan tongkat; Lin Yue bertahan di jalur batu yang menyempit sambil menutupi celah tempat anak-anak bersembunyi; Wen Shou memutus dua penyerang di tikungan jalur sungai dengan satu garis lurus | jumlah penyerang dan teknik lawan; tidak ada pihak bertahan yang menang | keluarga Lin hancur; Lin Zhen dan Lin Yue mati; A-Lan mati; enam anak lolos | 2 (pihak bertahan dikepung di satu tempat) — ciri itu kini hanya muncul sekali | ✔ 24 Des 2026 |
 | 2 — pos penjagaan | **lubang masuk**: pintu depan, pintu belakang, ruang bawah tanah | perisai, pisau, panah | Sun Ke menutup pintu dan memilih sasaran | satu penyerang tewas, satu pingsan, dua kabur; Sun Ke terluka | 5 (penyusup malam), 6 (mempertahankan lubang masuk) | — |
 | 2 — lereng utara | lereng, rumpun bambu | pedang pendek | memotong lengan dan lutut lebih dulu | penyerang diikat; pemanah lolos | 6 (melumpuhkan kaki) | — |
 | 2–3 — pondok penyimpanan | pondok kayu, celah batu | tiga penyamar | tidak diputuskan; rombongan lari | pondok terbakar; status lawan tak pasti | 2 | — |
@@ -23,6 +23,18 @@ Berkas ini **bukan** daftar teknik. Teknik dan gerakan ada di `Teknik.md`. Di si
 **Yang membuat 4 dan 6 kembar, dengan tepat:** penjaga menahan satu lubang masuk; mekaniknya tenaga dalam yang memutus perintah pada kaki; pengguna terikat pada satu titik berdiri; penyelesaiannya dengan membaca kaki lawan; yang kalah bertahan sampai kakinya dipaksa turun; sesudahnya ia dibalut dan dibawa pergi. Beda latar (pintu kayu vs gerbang papan) tidak mengubah apa pun bagi pembaca.
 
 **Yang membuat 2 dan 5 kembar:** penyusup masuk malam-malam lewat lubang masuk yang sempit, pihak yang bertahan membangunkan penghuni, satu lawan tewas dan satu lolos.
+
+**Bab 1 sesudah revisi 24 Desember 2026 — mengapa kelima bentrokannya tidak bisa ditukar.**
+
+| Bentrokan | Yang menentukan hasil | Biaya yang dibayar |
+| --- | --- | --- |
+| A-Lan di lorong | mendekat sampai jarak tidak cukup untuk mengayun, lalu menusuk dari balik pilar | luka tusuk di bahu sendiri; anak-anak harus lari tanpa pedang |
+| Lin Zhen di gerbang | teknik keluarga (Naga Menyembah) yang sudah dibaca lawan, lalu jarak diambil lawan | anak panah menembus bahu; pedangnya direbut; ia ditawan |
+| Lin Qiao | tongkat panjang yang memecahkan batu halaman lebih dulu, dan pertukaran dua lawan sekaligus | luka menganga di belakang kepala; ia tidak bangun lagi di bab ini |
+| Lin Yue di jalur batu | pisau pendek yang diselipkan ke ketiak dan leher, bukan diayunkan | anak panah di bahu kiri; rusuk tertembus; ia mati |
+| Wen Shou di jalur sungai | satu garis lurus yang butuh jarak, sekali pakai; ketika jarak habis ia memakai pangkal pedang | tidak ada; ia tidak terluka, dan itu yang membuat Lin Tian meminta diajari |
+
+Ciri yang membuat Bab 1 berbeda dari empat bab lain: **tidak satu pun bentrokan di sini berlangsung di lubang masuk yang dipertahankan penjaga**, dan pemenangnya bukan pihak yang membaca kebiasaan kecil lawan. Bab 1 juga satu-satunya bab yang menyaksikan kekalahan total: yang bertahan kalah semua, dan yang lolos adalah anak-anak yang tidak bertarung.
 
 ---
 

@@ -1,11 +1,11 @@
 # Progres — Takhta di Atas Tulang Belulang
 
-**4 dari 3.000 bab disetujui · ACC penuh Bab 1–3 diberikan editor pada 24 Desember 2026, dan ACC penuh Bab 4 pada hari yang sama. Keempat naskah resmi ditulis dalam register cerita silat, disusun mengikuti bangun kalimat artikel koran, dan memakai kosakata cersil; jumlahnya 9.244 kata (Bab 1), 6.312 (Bab 2), 5.830 (Bab 3), dan 3.544 (Bab 4).**
+**4 dari 3.000 bab disetujui · ACC penuh Bab 1–3 diberikan editor pada 24 Desember 2026, dan ACC penuh Bab 4 pada hari yang sama. Keempat naskah resmi ditulis dalam register cerita silat, disusun mengikuti bangun kalimat artikel koran, dan memakai kosakata cersil; jumlahnya 6.974 kata (Bab 1), 6.312 (Bab 2), 5.830 (Bab 3), dan 3.544 (Bab 4).**
 
 ## Status saat ini
 
 - Bab 1 mendapat **ACC penuh pada 24 Desember 2026**, dikonfirmasi tiga kali dan terakhir sesudah perbaikan kalimat, dan menjadi canon melalui [Novel/001.md](001.md).
-- Bab 1 — **Malam Ketika Pedang Padam** — mendapat ACC penuh pada 24 Desember 2026, lalu **di-ACC ulang pada hari yang sama atas naskah yang ditulis kembali** dalam register cerita silat Indonesia dan disusun mengikuti bangun kalimat artikel koran. Jumlah kata isi cerita **9.244** (riwayat: 6.560 → 7.931 → 7.941 → 7.918 → 8.752 → 8.759 → 9.207 → **9.244**). Naskah canon [Novel/001.md](001.md) kini identik dengan [Draft/001.md](../Draft/001.md): 795 baris, 1 judul, 9 pemisah `***`, petik melengkung 224 berimbang. Naskah ACC yang lama tetap ada di riwayat Git.
+- Bab 1 — **Malam Ketika Pedang Padam** — mendapat ACC penuh pada 24 Desember 2026, lalu **di-ACC ulang pada hari yang sama atas naskah yang ditulis kembali** dalam register cerita silat Indonesia dan disusun mengikuti bangun kalimat artikel koran. Jumlah kata isi cerita **6.974** sesudah audit dan perbaikan menyeluruh 24 Desember 2026 (riwayat: 6.560 → 7.931 → 7.941 → 7.918 → 8.752 → 8.759 → 9.207 → 9.244 → **6.974**). Naskah canon [Novel/001.md](001.md) kini identik dengan [Draft/001.md](../Draft/001.md): 560 baris, 275 paragraf, 1 judul, 9 pemisah `***`, petik melengkung 177 berimbang. Naskah 9.244 kata tetap ada di riwayat Git.
 - Lin Tian berusia tujuh tahun pada malam kehancuran keluarga Lin.
 - Bab 2 — **Jejak yang Belum Padam** — mendapat **ACC penuh pada 24 Desember 2026** dan menjadi canon melalui [Novel/002.md](002.md). Sumber draf yang disetujui: [Draft/002.md](../Draft/002.md). ACC dikonfirmasi kembali sesudah 33 kalimatnya diperbaiki.
 - Jumlah Bab 2 kini **6.007 kata isi cerita** (sebelumnya 5.214, 5.990, lalu 5.991). Jumlah dihitung berdasarkan pemisahan spasi, tanpa judul, pemisah adegan, atau penanda kutipan.
@@ -1917,3 +1917,35 @@ Editor: “pertarungan yang kamu tulis semua terlihat sama hanya beda latar, kar
 - `Pedoman.md:25` dan `README.md` mencantumkan `Pertarungan.md` sebagai bacaan wajib.
 
 Bab 6 tercatat sebagai pertarungan kembar dengan Bab 4; perbaikannya menunggu revisi bab oleh editor, bukan ditambal.
+
+## Audit Bab 1 dan perbaikan menyeluruh — 24 Desember 2026
+
+Editor: **“baca pedoman.md dan periksa bab 1”**, lalu sesudah laporan [Temuan-001.md](Temuan-001.md) diserahkan: **“perbaiki semua.”**
+
+**Yang diperiksa.** `Pedoman.md` 878 baris dibaca utuh, ditambah `PraKirim.md`, `Kesinambungan.md`, `Teknik.md`, `Pertarungan.md`, `Glosarium.md`, dan `CharacterBible.md` sebagai pembanding fakta. Hasilnya 11 pelanggaran aturan tertulis dan 8 temuan uji “enak dibaca”, semuanya dicatat dengan nomor baris `Pedoman.md`.
+
+**Yang dikerjakan.** Kesembilan belas butir diperbaiki langsung di [Novel/001.md](001.md), lalu [Draft/001.md](../Draft/001.md) disalin ulang dari naskah canon supaya keduanya tetap identik. Lima blok adegan ditulis ulang seluruhnya (aula leluhur, rumah obat dan lorong, persembunyian di celah batu, rumah pembakar arang, pos penjagaan); lima blok lain dipertahankan dengan pemangkasan kalimat dan penggantian kata.
+
+| Ukuran | Sebelum | Sesudah |
+| --- | ---: | ---: |
+| Kata isi cerita | 9.244 | **6.974** |
+| Baris / paragraf | 795 / 388 | 558 / 274 |
+| Porsi persilatan (`Pedoman.md:445`) | 41,6 % | **66,3 %** |
+| Porsi persilatan (hanya adegan bertarung) | 41,6 % | 43,9 % |
+| “menghantam” | 9 | **8** |
+| “bukan main” / “dilakukan” / “terjadi” / “melakukan” / “pengumuman” | 1 / 1 / 1 / 1 / 1 | **0 / 0 / 0 / 0 / 0** |
+| “dia” (narasi dan dialog) | 2 | **0** |
+| “tidak tahu” | 16 | **7** |
+| Kalimat dibuka “Ia” | 31 | **20** |
+| Petik melengkung | 224 / 224 | 177 / 177, petik lurus 0 |
+
+**Perbaikan isi yang menyertainya.**
+
+- **Kronologi disatukan.** “Menjelang subuh” dihapus; urutannya sekarang satu arah: langit mulai terang (persembunyian) → matahari mulai naik (rumah pembakar arang) → matahari sudah tinggi (pos penjagaan).
+- **Nama tidak lagi ditahan.** Lin Tian bernama di paragraf pertama, “ayahnya, Lin Zhen” muncul 192 kata dari awal, dan lima anak yang tadinya disebut “anak perempuan kecil” serta “tiga anak lain” memakai namanya sejak pertama muncul.
+- **Pengulangan dipangkas.** Asap kompleks keluarga Lin disebut empat kali, kini dua kali; janji Wen Shou tetap tiga kali tetapi masing-masing mengerjakan hal berbeda (tawaran, syarat dan tanda, pamit).
+- **Teknik “Halilintar Pemutus Nadi”** kini punya jendela, batas jarak, dan harga: satu garis lurus, butuh jarak, dan ketika jarak habis Wen Shou harus memakai pangkal pedang.
+- **Tanda bagi keluarga Lin** ditambahkan di rumah pembakar arang: kain putih di cabang pohon dan keping kayu bergambar pedang biru di bawah batu. Keduanya dicatat di [Kesinambungan.md](Kesinambungan.md).
+- **Kartu pertarungan Bab 1** di [Pertarungan.md](Pertarungan.md) diperbarui dan diberi tanda ✔; lima bentrokan di bab itu kini berbeda bentuk, bukan satu pembantaian yang diulang.
+
+**Yang masih terbuka dan diserahkan ke editor.** Porsi 66,3 % sudah melewati batas bawah 60 % tetapi belum mencapai sasaran 70 %; untuk mencapainya perlu adegan persilatan baru, bukan pemangkasan. Tujuh belas kalimat narasi masih lebih dari 35 kata (terpanjang 60 kata, di duel gerbang). Satu tokoh berstatus terbuka: perempuan tua yang memanjat kembali tangga lorong di rumah obat. Terjemahan Bab 1–5 tetap ditunda sampai ACC.
