@@ -1508,7 +1508,7 @@ Perintah editor: **“tulis bab 5”**. Naskah ada di [Draft/005.md](../Draft/00
 
 | Ukuran | Bab 4 (canon) | Bab 5 (draf) |
 |---|---:|---:|
-| Kata isi cerita | 3.544 | **2.948** |
+| Kata isi cerita | 3.544 | **2.959** |
 | Baris | 285 | **179** |
 | Kalimat | 236 | **197** |
 | Rata-rata kata per kalimat | 15,0 | **15,0** |
@@ -1527,3 +1527,19 @@ Perintah editor: **“tulis bab 5”**. Naskah ada di [Draft/005.md](../Draft/00
 **Yang sengaja tidak dilakukan.** Tidak ada teknik bernama baru: semua gerak di bab ini fisik, dan itu memang konsekuensinya karena tenaga dalam Gu Yan sudah habis di Bab 4. Tidak ada tokoh canon yang terlupakan: Wei Ning, Xu Feng, Zhou Kai, Shen Qing, Han Yu, Gu Yan, Sun Ke, dan enam anak semuanya diperhitungkan; Wen Shou tetap belum kembali dan disebut dua kali. `Novel/005.md` tidak dibuat, terjemahan Inggris tidak dikerjakan, dan `webnovel/` tidak disentuh.
 
 **Yang masih terbuka dan saya sebut sendiri.** (1) Kata kerja tempur masih sedikit: menghantam 0, menangkis 2, menusuk 1, mengelak 0 — bab ini berisi satu perkelahian pendek, bukan duel panjang. (2) Porsi aksi sekitar 40 persen dari bab; sisanya perawatan luka, perpindahan, dan perintah. (3) Penyerang yang lolos tetap tanpa identitas, dan siapa yang memberi tahu letak jendela serta jadwal pengawal belum dijawab di bab ini. (4) Bab ini belum melewati pemeriksaan editor; statusnya draf.
+
+**Perbaikan 24 Desember 2026 — kata benda yang berdiri sendiri.** Editor menunjuk satu kalimat: “melewati ambang, ambang?”. `Pedoman.md:124` sudah mengaturnya sejak lama — *“Kata benda yang berdiri sendiri padahal orang menyebutnya lengkap. ‘Ambang’ seorang diri terdengar asing; tulis ‘ambang pintu’ atau ‘di depan pintu’”* — dan `PraKirim.md:291` memasukkannya ke daftar periksa. Kata itu tetap lolos ke draf ini, jadi saya periksa ulang seluruh naskah untuk kelas kesalahan yang sama, bukan hanya kalimat yang ditunjuk:
+
+| Sebelum | Sesudah | Jumlah |
+|---|---|---:|
+| melewati **ambang** | melewati **ambang pintu** | 1 |
+| Di **ambang pintu** ruang dalam (pembuka paragraf) | Di **depan** pintu ruang dalam | 1 |
+| Di **ambang pintu**, Gu Yan mengangkat kepalanya | Dari tempatnya di samping pintu, Gu Yan mengangkat kepalanya | 1 |
+| diletakkan tanpa bunyi di **bingkainya** | di **bingkai jendela** | 1 |
+| Tongkat itu membentur **bingkai** | membentur **bingkai jendela** | 1 |
+| **Terali** itu bergerak | **Terali jendela** itu bergerak | 1 |
+| jendela yang **terali** bilahnya hilang | jendela yang **bilah teralinya** hilang | 1 |
+| terlepas dari **papan** / jatuh kembali ke **papan** | dari **papan tempat tidur** / ke **papan tempat tidur** | 2 |
+| melepaskan **kerah** Sun Ke | melepaskan **kerah baju** Sun Ke | 1 |
+
+Sesudah perbaikan: **2.959 kata isi cerita**, 197 kalimat, rata-rata 15,0, median 14, ≤6 kata 10 persen, 13–20 kata 39 persen, di atas 20 kata 22 persen, petik 53 berimbang, 2 pemisah `***`. Satu pemakaian “ambang” yang tersisa sudah lengkap (“ambang pintu”). Pemeriksaan yang sama dijalankan pada Bab 1–4: `Novel/001.md`–`004.md` bersih dari pemakaian “ambang”; kata “palang” di Bab 1–2 berdiri sendiri tetapi memang nama benda itu (palang pintu) dan sudah canon, sehingga tidak diubah.
