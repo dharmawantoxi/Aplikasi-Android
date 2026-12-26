@@ -13,6 +13,8 @@
 > 3. **Tulis di `Novel/Temuan-NNN.md` kalimat-kalimat yang gagal di uji itu beserta penggantinya.** Daftar kosong hampir selalu berarti ujinya belum dijalankan.
 > 4. **Buktikan Pedoman dibaca.** Berkas daftar temuan wajib memuat bagian **Rujukan Pedoman** dengan paling sedikit delapan baris berbentuk `- :NNN “kutipan”`: nomor baris di `Novel/Pedoman.md` dan kutipan harfiah dari baris itu.
 
+Tabel pengukuran Pedoman (bukan aturan) ada di [Pedoman-Lampiran.md](Pedoman-Lampiran.md).
+
 ## Peraturan kerja — menulis, mengoreksi, meninjau
 
 **Aturan nol: repositori adalah satu-satunya sumber kebenaran.** Ingatan agen, ringkasan percakapan, dan kebiasaan dari giliran sebelumnya **bukan** acuan. Setiap kali mulai bekerja — menulis bab baru, mengoreksi naskah, menjawab pertanyaan editor, atau mengubah berkas apa pun — buka branch kerja, lalu baca berkasnya dari repo. Bila ingatan berbeda dengan isi berkas, **berkas yang menang**. Bila berkas tidak mengatur sesuatu, jangan mengarang aturan di tengah pekerjaan; catat pertanyaannya dan tanyakan kepada editor.
