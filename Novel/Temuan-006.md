@@ -217,3 +217,65 @@ Satu baris untuk satu aturan yang benar-benar dipakai pada naskah ini: nomor bar
   - Hasil: 2.114 dari 3.364 kata = 63 persen. Adegan yang menopang angka ini: latihan sapuan di teras pertama, ujian bilah di tepi kabut, duel tiga kali dengan serangan balik Qiu Ping, dan penilaian Tetua Bao di gerbang.
 - [x] Adegan pertarungan yang ditambahkan tumbuh dari keadaan yang sudah ada, bukan pertarungan acak.
   - Hasil: latihan di teras menanam teknik yang dipakai Qiu Ping; serangan balik Qiu Ping memakai lingkaran kabutnya sendiri dan melukai lengan kanan Han Yu.
+
+## Audit baca Pedoman → Bab 6 — 24 Desember 2026 (permintaan editor: “baca pedoman.md dan periksa bab 6”)
+
+Pedoman versi 806 baris (44 bagian `##`) dibaca utuh sebelum pemeriksaan. Nomor baris di bawah mengacu pada versi itu. **Naskah `Draft/006.md` tidak diubah dalam pemeriksaan ini**; semua temuan dicatat dulu supaya editor memutuskan mana yang diperbaiki.
+
+### Angka
+
+| Ukuran | Hasil | Aturan |
+| --- | --- | --- |
+| Kata isi cerita | **3.370** (batas minimal 2.500) | `Pedoman.md:756` |
+| Paragraf | 100 | — |
+| Porsi aksi dan konflik persilatan | **2.181 kata = 64,7 %** (batas bawah 60 %) | `Pedoman.md:443` |
+| Kalimat narasi | 210, rata 12,2 kata | `Pedoman.md:236` |
+| Paragraf dialog | 62; tanda petik 104 buka / 104 tutup | `Pedoman.md:763` |
+
+Rincian porsi: pendakian dan jalan ke teras pertama 535 kata (15,9 %), latihan di teras pertama 354 (10,5 %), gerbang dan duel 1.827 (54,2 %), gudang dan malam 654 (19,4 %).
+
+### Temuan yang melanggar aturan tertulis
+
+| # | Lokasi `Draft/006.md` | Temuan | Aturan |
+| --- | --- | --- | --- |
+| 1 | :9 | **Dua “, dan” dalam satu kalimat:** “Wei Ning tidak ikut naik, dan ia tinggal di bangunan perawatan bersama regunya untuk menjaga Sun Ke, dan ia berdiri di pintu belakang ketika rombongan itu berangkat.” | `Pedoman.md:252` butir 5 |
+| 2 | :67, :169 | **Konjungsi di awal kalimat langsung:** “Tetapi peraturan teras kedua tidak menyebut orang yang percaya.” dan “Dan lengan itu tidak akan sembuh dalam lima hari.” | `Pedoman.md:798` |
+| 3 | :201 | **Kata terlarang di narasi:** “Besok pagi para tetua akan bertanya tentang semua yang **terjadi** di bangunan perawatan.” Kata “terjadi” ada dalam daftar kata yang dilarang masuk naskah. | `Pedoman.md:105` |
+| 4 | :57 | **Ciri pembeda tokoh dipakai dua kali:** Qiu Ping diberi “bekas luka bakar kecil” di punggung tangan, padahal itu ciri Han Yu sejak `Novel/003.md:435` dan `Novel/004.md:59` dan tercatat di `Kesinambungan.md:142`. Lin Tian mengenali Han Yu lewat ciri itu; memberikannya kepada orang lain mengaburkan pengenalan. | `Pedoman.md:344`, `:193` |
+| 5 | :111 → :121 | **Kontradiksi gerak:** di :111 “Han Yu melangkah masuk lingkaran itu, dan kakinya langsung berhenti”, di :113 kakinya hanya bergeser sejengkal. Tiga baris kemudian :121 “Han Yu menyambar **dari luar lingkaran**” tanpa satu kalimat pun yang menunjukkan ia keluar. `Teknik.md:49` menyatakan siapa pun yang kakinya di dalam lingkaran kehilangan perintah pada nadinya. | `Pedoman.md:669`, `:690` |
+| 6 | :143 | **Hitungan “tiga kali” tidak cocok:** Qiu Ping menetapkan “Sesudah tiga kali, yang masih berdiri yang menang” (:99). Pertemuan yang ditulis: pertama :107, kedua :121, ketiga :129, lalu :143 disebut “Pukulan ketiga” — jadi pertemuan keempat yang dilabeli ketiga. | `Pedoman.md:669` |
+| 7 | :165 | **Hitungan orang tidak konsisten:** Tetua Bao berkata “Enam anak… Ditambah dua penjaga”, padahal naskah menampilkan empat penjaga pengangkut tandu (:5 dua penjaga, :7 dua penjaga gerbang) ditambah Han Yu dan Gu Yan. | `PraKirim.md` C |
+| 8 | :9 | **Tokoh naik lalu lenyap:** “Xu Feng sudah naik lebih dulu bersama Cao Zhen”, tetapi Xu Feng tidak muncul dan tidak disebut lagi sepanjang bab. | `PraKirim.md` A |
+| 9 | :7 | **Benda berpindah tanpa penjelasan:** “tongkatnya yang tinggal separuh sudah **kembali** ke tangan kanannya”, padahal `Novel/005.md:131` meninggalkan tongkat itu tersandar di dinding belakang ruang dalam. Tidak ada kalimat yang menyebut siapa yang mengambilnya. | `PraKirim.md` B |
+| 10 | :99 | **Bentuk tidak baku:** “dua kepal tangan di atas batu” — bentuk KBBI adalah **kepalan tangan**. | `Pedoman.md:792` |
+
+### Temuan uji “enak dibaca” (bukan salah tata bahasa, tetapi gagal dibaca sekali)
+
+| # | Lokasi | Kalimat | Sebab |
+| --- | --- | --- | --- |
+| 11 | :113 | “kakinya berhenti **menurut**” | “Menurut” terbaca sebagai kata depan (“according to”). Yang dimaksud “berhenti mengikuti perintah”. |
+| 12 | :97 | “Qiu Ping mencabut pedangnya dengan gerakan yang sama seperti ketika ia melipat catatan tadi” | Pembaca harus menafsirkan gerakan mana yang dimaksud; “terlalu rapi” disebut tiga baris sebelumnya, jadi jangkar kalimat ini tidak kelihatan. |
+| 13 | :101 | “bilah itu berhenti setengah jengkal di atas batu, seperti menekan sesuatu yang tidak kelihatan. Garis putih di batu menjalar sampai menyentuh bilahnya” | Benda yang ditekan tidak ada; pembaca menebak apakah garis putih itu kabut Qiu Ping atau bukan, sebelum tekniknya dijelaskan. |
+| 14 | :133 | “Kalau kaki itu harus turun… batu di belakangnya akan lepas dari lingkaran” | “Belakangnya” punya dua kemungkinan rujukan: belakang Qiu Ping atau belakang Han Yu. |
+| 15 | :201 | “Salah satu orang yang akan bertanya itu mungkin yang menjahit jubah penyusup” | Tiga lapis keterangan (“orang yang akan bertanya itu mungkin yang menjahit”) sehingga perlu dibaca dua kali. |
+| 16 | :205 | “Lima hari untuk Sun Ke. Satu malam lagi sebelum para tetua bertanya.” | Dua pecahan tanpa predikat. Sebagai penutup bab ini disengaja, tetapi aturan menuntut setiap kalimat punya predikat; perlu keputusan editor. |
+| 17 | :31 | “dua orang memukul tiang kayu dengan pedang latihan. Di sisi kiri halaman, dua murid masih berlatih pedang kayu” | Dua murid digambarkan dua kali dengan kegiatan berbeda; pembaca tidak tahu apakah orang yang sama. Termasuk inventaris halaman. |
+| 18 | seluruh bab | Pola “, dan ia …” 15 kali; kata “kata”/“katanya” 40 kali dari 62 paragraf dialog (“kata Han Yu” 10, “kata Gu Yan” 7, “katanya” 12) | Irama atribusi monoton; bukan pelanggaran angka, tetapi terasa pada bacaan bersuara. |
+
+### Yang sudah lulus
+
+- **Panjang bab** 3.370 kata, di atas 2.500 (`:756`).
+- **Porsi persilatan** 64,7 %, di atas batas bawah 60 % (`:443`).
+- **Bentuk berkas** (`:763`): baris judul `# Bab 6 — Kabut di Teras Kedua` dengan tanda pisah panjang; dua pemisah `***` pada barisnya sendiri, masing-masing berbaris kosong sebelum dan sesudahnya; 104 tanda petik buka dan 104 tutup, semuanya melengkung; tanpa label bagian; tanpa catatan penulis; tanpa dua baris kosong berturut-turut dan tanpa spasi di ujung baris.
+- **Sudut pandang** (`:576`): seluruh adegan dihadiri Lin Tian, termasuk percakapan dengan Ding Hao yang ia dengar dari ambang pintu — sumber kesadaran dinyatakan lewat posisi, bukan lewat pikiran tokoh lain.
+- **Pengetahuan tokoh** (`:177`): aturan cap teras kedua dan jahitan silang masuk lewat Gu Yan dan Ding Hao, bukan lewat narator; Lin Tian tidak mengetahui hal yang belum ia dengar.
+- **Teknik bernama** tercatat di `Teknik.md:49` dengan prinsip, batas, dan biaya yang sama seperti di naskah: lingkaran dua langkah, pengguna harus berdiri di tempat, napas dua kali lebih cepat sesudah dua kali pemakaian.
+- **Kekerasan** dinyatakan langsung: lengan Han Yu disayat “dari siku ke pergelangan, dangkal tetapi panjang”, darah menetes ke batu; tidak ada eufemisme.
+- **Perintah dilaksanakan**: perintah Tetua Bao di :171 (“Bawa mereka ke gudang bawah aula… Tikar, air, dan makanan malam”) terlaksana di :177.
+
+### Catatan yang belum menjadi temuan
+
+- **Teknik bernama hanya satu** dalam bab ini, sedangkan patokan longgar 2–4 (`:534`), dan pukulan penentu Han Yu (siku ke tulang rusuk, :143) tidak bernama. Aturan `:529` melarang pertarungan penting digambarkan hanya dengan istilah generik. Perlu keputusan editor: beri nama teknik Han Yu, atau nyatakan bahwa tekniknya memang belum bernama pada tahap ini.
+- **Tokoh baru bernama** (Qiu Ping, Tetua Bao, Ding Hao) belum masuk `CharacterBible.md`; itu memang baru dilakukan sesudah ACC.
+- **Luka lengan kanan Han Yu** belum masuk `Kesinambungan.md`; wajib dicatat sebelum bab disetujui.
+- “Makanan malam” yang diperintahkan Tetua Bao tidak diperlihatkan datang; Lin Tian justru membagi roti kering yang ia simpan sejak pagi.
