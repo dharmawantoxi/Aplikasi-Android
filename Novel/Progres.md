@@ -1,6 +1,6 @@
 # Progres — Takhta di Atas Tulang Belulang
 
-**3 dari 3.000 bab disetujui · ACC penuh Bab 1–3 diberikan editor pada 24 Desember 2026. Bab 1 dan Bab 2 di-ACC ulang atas naskah yang ditulis kembali dalam register cerita silat, disusun mengikuti bangun kalimat artikel koran, dan memakai kosakata cersil; naskah resminya kini 9.244 kata (Bab 1) dan 6.312 kata (Bab 2).**
+**4 dari 3.000 bab disetujui · ACC penuh Bab 1–3 diberikan editor pada 24 Desember 2026, dan ACC penuh Bab 4 pada hari yang sama. Keempat naskah resmi ditulis dalam register cerita silat, disusun mengikuti bangun kalimat artikel koran, dan memakai kosakata cersil; jumlahnya 9.244 kata (Bab 1), 6.312 (Bab 2), 5.830 (Bab 3), dan 3.544 (Bab 4).**
 
 ## Status saat ini
 
@@ -12,7 +12,7 @@
 - Bab 3 — **Gerbang di Ujung Aliran** — naskah revisi mendapat **ACC penuh pada 24 Desember 2026** dan menjadi canon melalui [Novel/003.md](003.md). Sumber yang disetujui: [Draft/003.md](../Draft/003.md). Jumlah kini **5.830 kata isi cerita** sesudah bab itu ditulis ulang dalam register cerita silat; angka-angka sebelumnya dicatat pada bagian “Bab 3 ditulis ulang” di bawah. Dihitung berdasarkan pemisahan spasi tanpa judul, pemisah adegan, atau penanda kutipan.
 - **Terjemahan Inggris Bab 1, Bab 2, dan Bab 3 ditunda atas perintah editor** (“untuk terjemahan tunggu perintah saya”, 24 Desember 2026). Naskah canon ketiganya sudah siap diterjemahkan, tetapi jangan menerjemahkan dan jangan menyentuh `webnovel/` sebelum editor memberi perintahnya. Bila perintah itu datang, penomoran WebNovel harus tetap berurutan dari sumber canon Bab 1.
 - Panjang bab: sejak 24 Desember 2026 minimal **2.500 kata isi cerita** per bab, target biasa 2.500–4.000. Batas sebelumnya 5.000 kata; Bab 1–3 tetap berlaku tanpa perubahan.
-- **Bab 4 — Keping yang Tidak Bertuan** — draf aktif di [Draft/004.md](../Draft/004.md), ditulis 24 Desember 2026 atas perintah editor “tulis bab 4”. Panjang **3.374 kata isi cerita**. Sudah diperiksa menyeluruh atas perintah editor “periksa bab 4”. **Belum ACC dan belum canon**; belum ada `Novel/004.md`. Rincian dan hasil pemeriksaannya ada di bagian “Draf Bab 4 ditulis — 24 Desember 2026” di bawah.
+- **Bab 4 — Keping yang Tidak Bertuan** — **ACC penuh pada 24 Desember 2026** dan menjadi canon melalui [Novel/004.md](004.md). Sumber yang disetujui: [Draft/004.md](../Draft/004.md). Jumlah **3.544 kata isi cerita** (riwayat: 3.374 → 3.548 → 3.554 → 3.544). Ditulis atas perintah editor “tulis bab 4”, diperiksa atas perintah “periksa bab 4”, lalu diperbaiki atas perintah “PERBAIKI BAB 4” dan “SAYA TIDAK SUKA PENGGUNAAN KATA BUKAN MAIN INI”. Satu percobaan menggeser seluruh pembuka kalimat ke keterangan dikembalikan atas perintah editor “SAYA LEBIH SUKA YANG SEBELUMNYA”. Rinciannya di bagian “ACC Bab 4” di akhir berkas ini.
 - **Bab 1–3 — ACC penuh dikonfirmasi kembali pada 24 Desember 2026 sesudah pemberian nama tokoh.** Atas pertanyaan editor, enam tokoh yang sebelumnya tidak bernama diberi nama dan nama itu dituliskan surut ke `Novel/001.md`–`003.md`; editor kemudian memberi perintah “acc bab 1-3”. Ketiga naskah kini canon penuh dan mengikat. Rinciannya di bagian “Pemberian nama tokoh yang sebelumnya tanpa nama — 24 Desember 2026” dan “ACC Bab 1–3 sesudah pemberian nama tokoh — 24 Desember 2026” di bawah.
 - Revisi draf Bab 1–3 (permintaan penulis, 24 Desember 2026): temuan audit diperbaiki di [Draft/001.md](../Draft/001.md) (7.931 kata isi cerita ketika itu), [Draft/002.md](../Draft/002.md) (5.990), dan [Draft/003.md](../Draft/003.md) (5.906). Revisi itu kini sudah mendapat ACC. Pemeriksaan wajib dijalankan **dua putaran** pada hari yang sama; putaran kedua membaca ulang seluruh naskah dari awal sampai akhir dan hasilnya ada di bagian “Pemeriksaan ulang menyeluruh putaran kedua”. **Belum ACC.** Naskah resmi `Novel/001.md`–`003.md`, status ACC, dan terjemahan Inggris tidak berubah sampai editor memberi ACC atas revisi. Rincian perubahan ada di bagian “Revisi draf Bab 1–3” pada “Catatan editorial”.
 - Pemeriksaan wajib: sejak 24 Desember 2026 setiap bab baru dan setiap revisi wajib melewati seluruh daftar periksa di [PraKirim.md](PraKirim.md), termasuk “Daftar periksa wajib tiap bab (A–H)” di akhir dokumen; hasilnya dicatat dalam daftar temuan internal. Daftar itu dipakai pula untuk menilai Bab 1–3 di bawah ini.
@@ -1451,3 +1451,45 @@ Perintah editor: **“ACC BAB 3.”**
 **Yang sengaja tidak dikerjakan.** Terjemahan Inggris Bab 3 **tidak** dibuat karena editor masih menundanya. `webnovel/` tidak disentuh. `Pedoman.md` tidak berubah pada giliran ini karena aturan yang dipakai saat menulis naskah ini sudah tertulis di sana (register cersil, bangun kalimat koran, kosakata cersil).
 
 **Yang masih terbuka.** Bab 4 (`Draft/004.md`, 3.374 kata) belum ACC, belum menjadi canon, dan belum memakai kosakata cersil. Kalimat di atas 20 kata pada Bab 2 (35 persen) dan Bab 3 (27 persen) masih lebih tinggi daripada patokan koran 17 persen. Bab 5 dan seterusnya belum ditulis.
+
+## ACC Bab 4 atas naskah baru — 24 Desember 2026
+
+Perintah editor: **“acc bab 4”**.
+
+**Yang dipindahkan.** [Draft/004.md](../Draft/004.md) disalin ke [Novel/004.md](004.md) tanpa satu kata pun diubah. Sesudah penyalinan kedua berkas dibandingkan dan hasilnya **identik byte demi byte**, 285 baris. Naskah draf pertama (3.374 kata) tetap tersimpan di riwayat Git.
+
+**Isi naskah yang kini canon.** **3.544 kata isi cerita**; 285 baris; 1 judul; 4 pemisah `***`; petik melengkung **100 berimbang**; petik lurus 0; konjungsi terlarang di awal kalimat 0; kalimat dengan dua “, dan” 0; rata-rata **15,0** kata per kalimat (median 14); kalimat ≤6 kata 10 persen; kalimat 13–20 kata 41 persen; kalimat di atas 20 kata 19 persen; narasi terpanjang 27 kata; ungkapan “bukan main” **0**; kata “jurus” **0**; perbandingan “ia” : “dia” = 40 : 0. Porsi kalimat berisi dialog 33 persen.
+
+**Riwayat lima putaran sebelum ACC.** Bab ini tidak sekali jadi; angka di bawah menunjukkan apa yang berubah pada tiap perintah editor.
+
+| Putaran | Perintah editor | Yang dikerjakan | Kata |
+|---|---|---|---:|
+| 1 | “tulis bab 4” | draf pertama, enam adegan, peristiwa dan penutup sesuai rencana | 3.374 |
+| 2 | “periksa bab 4”, lalu **“PERBAIKI BAB 4”** | ditulis ulang penuh dalam register cerita silat: kalimat pendek berhenti-henti disambung, kosakata cersil masuk, kata waktu “kemarin” menjadi “pagi tadi”, nama teknik tidak lagi dijelaskan narator, keping logam tetap di tangan Zhou Kai sesuai `Novel/003.md` | 3.548 |
+| 3 | — | 17 kalimat narasi di atas 20 kata dipecah pada sambungan alaminya; rata-rata 16,0 → 15,1 | 3.554 |
+| 4 | **“SAYA TIDAK SUKA PENGGUNAAN KATA BUKAN MAIN INI”** | tiga pemakaian ungkapan itu dibuang dan diganti kalimat yang menyebut akibatnya; `Pedoman.md` ikut diperbaiki agar ungkapan itu tidak dipakai lagi | 3.544 |
+| 5 | **“LEBIH KORAN”**, lalu **“SAYA LEBIH SUKA YANG SEBELUMNYA”** | 48 kalimat dibalik supaya dibuka keterangan (16 → 33 persen), lalu **seluruhnya dikembalikan** atas pilihan editor. Naskah yang di-ACC adalah naskah sesudah putaran 4 | 3.544 |
+
+**Dua keputusan editorial yang dicatat di `Pedoman.md` pada hari ini.**
+
+1. Ungkapan **“bukan main” tidak dipakai lagi**. Butir 7 bagian register dan butir 3 bagian kosakata yang semula menganjurkannya sudah dicabut, dan penolakan editor dicatat bertanggal. Akibatnya satu pemakaian yang masih tersisa di naskah canon Bab 1 (`Novel/001.md:315`, “Gerak laki-laki kurus di hadapannya bukan main halusnya”) **belum diperbaiki** dan menunggu perintah editor, karena mengubahnya menggugurkan ACC Bab 1.
+2. **Penggeseran pembuka kalimat tidak diterapkan menyeluruh.** Catatan bertanggal ditambahkan di bawah bagian “Enam ciri bangun kalimat koran”: yang diminta editor adalah panjang dan alur kalimat, bukan membalik semua pembuka. Bab 4 karena itu tetap 16 persen pembuka keterangan; angka koran 62 persen tidak dikejar lagi tanpa perintah.
+
+**Variasi struktur konflik antar bab — terpenuhi dan dicatat.** Bab 1 pembantaian dari dekat, Bab 2 penyergapan dan pelarian, Bab 3 bencana alam dan perjalanan, **Bab 4 perundingan dan prosedur tanpa satu pun perkelahian**: tekanan datang dari ancaman pemindahan anak-anak, ultimatum tabib, dan tawar-menawar lima butir. Satu-satunya gerak adalah satu teknik Gu Yan di ambang pintu. Pola ini disengaja supaya empat bab pertama tidak berbentuk sama.
+
+**Berkas yang diperbarui pada giliran ini**
+
+- `Novel/004.md` — naskah canon baru, identik dengan `Draft/004.md`.
+- `README.md` — baris tabel Bab 4 menjadi **ACC penuh** dengan 3.544 kata; kalimat “3 dari 3.000 bab” menjadi 4; daftar naskah canon dan bagian “Status naskah” menyebut Bab 4; keterangan bahwa `Draft/004.md` kini salinan sumber yang identik.
+- `Kesinambungan.md` — bagian **Bab 4** baru: kronologi, kondisi akhir setiap tokoh, benda, dan misteri terbuka.
+- `CharacterBible.md` — **Ma Yao** naik dari usulan sementara menjadi canon; **Shen Qing** dan **Luo Cheng** mendapat lembar baru; kondisi akhir Bab 4 untuk Lin Tian, Sun Ke, Gu Yan, dan Han Yu dicatat.
+- `Teknik.md` — Teknik “Awan Rendah Memutus Langkah” menjadi **Canon (ACC 24 Desember 2026)** dengan rujukan `Novel/004.md:265`; jumlah teknik bernama di Bab 1–4 menjadi lima.
+- `Kekuatan.md` — baris penerapan Bab 4 ditandai canon, lengkap dengan wujud fantasy dan biayanya.
+- `Pedoman.md` — dua catatan bertanggal di atas; tanggal catatan “bukan main” diseragamkan menjadi 24 Desember 2026.
+- `Progres.md` — berkas ini.
+
+**Catatan tentang nomor baris.** Naskah canon Bab 4 yang berlaku **285 baris**. Letak kalimat penting: pertanyaan pembuka Luo Cheng di `Novel/004.md:53`; keberatan Gu Yan di `:87`, tempat kalimat mengikat “Jangan pisahkan mereka” disebut ulang; ultimatum tabib “ia akan mati sebelum senja” di `:141`; pengakuan “aku harus ditemukan hidup-hidup” di `:199`; sapaan “Paman Luo Cheng” di `:157`; catatan bahwa tidak ada satu baris pun tentang keping logam di `:211`; nama Teknik “Awan Rendah Memutus Langkah” di `:265`.
+
+**Yang sengaja tidak dikerjakan.** Terjemahan Inggris Bab 4 **tidak** dibuat karena editor masih menundanya; `webnovel/` tidak disentuh. `Novel/001.md`–`003.md` tidak disentuh. Bab 5 belum ditulis.
+
+**Yang masih terbuka.** (1) Bab 5 belum ditulis. (2) Kalimat di atas 20 kata pada Bab 4 masih 19 persen, sedikit di atas patokan koran 17 persen, dan sisa di atas 30 kata (11 kalimat) seluruhnya artefak cara memotong kalimat pada tanda petik, bukan kalimat narasi panjang. (3) Kata kerja tempur cersil tetap tipis — menghantam 0, menangkis 0, menusuk 0, mengelak 0 — karena bab ini memang tidak memuat perkelahian; menambahkannya berarti menambah adegan yang tidak ada di rencana. (4) Satu pemakaian “bukan main” di naskah canon Bab 1 menunggu keputusan editor.

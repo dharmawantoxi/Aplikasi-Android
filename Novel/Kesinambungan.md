@@ -1,8 +1,8 @@
 # Catatan Kesinambungan — Takhta di Atas Tulang Belulang
 
-**Status: Bab 1, Bab 2, dan Bab 3 canon penuh. Pada 24 Desember 2026, atas pertanyaan editor, enam tokoh yang sebelumnya tidak bernama diberi nama dan nama itu dituliskan surut ke ketiga naskah; editor kemudian memberi perintah “acc bab 1-3”, sehingga ketiga naskah beserta perubahan nama itu kembali berstatus ACC penuh dan mengikat.**
+**Status: Bab 1, Bab 2, Bab 3, dan Bab 4 canon penuh. Bab 1–3 mendapat ACC pada 24 Desember 2026; Bab 4 mendapat ACC penuh pada 24 Desember 2026 atas naskah yang ditulis ulang dalam register cerita silat.**
 
-Bagian awal dokumen ini mencatat keadaan setelah Bab 1. Keadaan terkini dan kondisi akhir yang berlaku untuk bab berikutnya ada di bagian Bab 3 pada akhir dokumen. Catatan “koreksi dan status draf revisi Bab 1–3” berada paling akhir. Sejak ACC 24 Desember 2026, seluruh butir di dalamnya sudah menjadi canon dan mengikat bab berikutnya.
+Bagian awal dokumen ini mencatat keadaan setelah Bab 1. Keadaan terkini dan kondisi akhir yang berlaku untuk bab berikutnya ada di bagian Bab 4 pada akhir dokumen. Catatan “koreksi dan status draf revisi Bab 1–3” berada paling akhir. Sejak ACC 24 Desember 2026, seluruh butir di dalamnya sudah menjadi canon dan mengikat bab berikutnya.
 
 ## Bab 1 — Malam Ketika Pedang Padam (canon setelah ACC 24 Desember 2026)
 
@@ -158,6 +158,47 @@ Bab 2 telah ACC dan menjadi canon melalui Novel/002.md. Fakta dalam bagian ini m
 
 ### Status
 Bab 3 telah mendapat ACC penuh dan menjadi canon melalui Novel/003.md. Fakta dan kondisi di atas mengikat bab berikutnya. **Pada 24 Desember 2026 bab ini ditulis ulang penuh dalam register cerita silat dan mendapat ACC kedua**, sehingga naskah resmi kini naskah yang ditulis ulang itu: 5.830 kata isi cerita, 473 baris, dan identik byte demi byte dengan Draft/003.md. Peristiwa, urutan adegan, dialog, luka, benda, dan penutup bab tidak berubah; yang berubah hanya kalimatnya. Naskah ACC yang lama (5.907 kata) tetap utuh di riwayat Git.
+## Bab 4 — Keping yang Tidak Bertuan (canon setelah ACC 24 Desember 2026)
+
+### Kronologi dan tempat
+- Bab 4 **tidak berpindah tempat**. Seluruhnya berlangsung di ruang istirahat enam anak, lorong di depan pintu, dan ruang dalam tempat Sun Ke dirawat — semuanya di dalam bangunan perawatan di balik gerbang utama Sekte Pedang Awan Biru.
+- Waktu bergerak dari saat anak-anak beristirahat sesudah kedatangan, melewati pemeriksaan luka Sun Ke, sampai sore ketika Luo Cheng menutup papan catatannya dan pergi.
+- Urutan peristiwa: penjagaan malam → Wei Ning dipanggil menyisir aliran → kedatangan Luo Cheng dengan dua anak buah → tuntutan pemindahan → Gu Yan menghadang pintu dan menjatuhkan Ma Yao → dua jahitan Sun Ke lepas dan dijahit ulang → ultimatum tabib → tawar-menawar lima butir Lin Tian → keterangan ditulis dua kali → Luo Cheng pergi dengan peringatan → latihan kuda-kuda di atas tikar.
+- Penutup bab: Lin Tian memindahkan berat tubuhnya ke tumit dan kembali ke ujung kaki, tanpa bersuara (`Novel/004.md:285`).
+
+### Tokoh dan kondisi akhir
+- **Lin Tian:** tetap berusia tujuh tahun. Pergelangan tangan kanan masih terkilir; luka lengan kiri masih dibalut; telapak tangan kiri masih tergores akar. Ia menolak dipindahkan, menawar lima butir, dan memberi keterangan yang ditulis dua kali. Ia **mengetahui nama Teknik “Awan Rendah Memutus Langkah” dari mulut Gu Yan**, bukan dari narator. Percobaan kelima kuda-kuda membuatnya tanpa sadar menumpu dengan tangan kanan; rasa sakit menjalar dari pergelangan sampai siku, dan ia berhenti.
+- **Lin Bo:** pergelangan kaki kanan masih dibalut dan ditopang gulungan selimut; tidak bisa bangkit. Ia menyampaikan sendiri keterangan tentang kendi kosong yang dilempar ke wajah laki-laki di pondok dan pecah di pipi kanannya.
+- **Lin Mei:** kain di bibirnya diganti kain bersih; bibir masih bengkak sehingga suaranya kecil dan sedikit tidak jelas. Ia bertanya apakah orang-orang itu akan datang lagi; Lin Tian menjawab tidak tahu.
+- **Lin Song, Lin Rui, Lin Jing:** tetap di ruang istirahat sepanjang bab. Lin Song dan Lin Rui menarik Lin Mei merapat ke dinding ketika Ma Yao masuk; Lin Jing tetap di sudut tikar bersama Lin Bo.
+- **Sun Ke:** luka di bawah tulang rusuk membasahi seluruh balutan. **Dua jahitan lepas** karena ia memaksakan diri duduk untuk mencegah anak-anak dipindahkan; dijahit ulang oleh Shen Qing. Berdasarkan keterangan tabib, ia **akan mati sebelum senja bila duduk sekali lagi atau dipindahkan pada hari itu**. Ia tetap hidup dan berbaring di ruang dalam pada akhir bab.
+- **Gu Yan:** memakai satu-satunya pemakaian tenaga dalam yang tersisa untuk menjatuhkan Ma Yao. Paha kanannya berdarah lagi sampai menembus balutan, ia tidak bisa berdiri lagi, lalu duduk bersandar di tiang pintu dengan tongkat pinjaman tabib. Ia mengajari Lin Tian kuda-kuda dan menyebut batas tekniknya sendiri.
+- **Han Yu:** kembali dari halaman dalam, menyebut dirinya murid Puncak Seribu Jalan, menandatangani catatan sebagai penanggung jawab, dan menunggu di lorong. Ia memberitahu Lin Tian bahwa catatan akan sampai ke puncak utama dan bahwa Lin Tian akan dipanggil mengulang keterangannya di depan orang asing.
+- **Wei Ning:** dipanggil Xu Feng untuk turun menyisir aliran bersama regu sebelum gelap. Sebelum pergi ia menitipkan anak-anak kepada Lin Tian: “Aku titip mereka kepadamu sampai aku kembali,” disertai larangan membiarkan orang yang tidak dikenal membawa mereka keluar. **Ia belum kembali pada akhir bab.**
+- **Xu Feng:** datang ke pintu membawa perintah regu; Zhou Kai menunggu di gerbang.
+- **Luo Cheng:** anak buah Balai Luar; menyimpan catatan tanda tugas para penjaga. Tubuh pendek dan tegap, usia sekitar empat puluh tahun, jubah biru tua yang lebih tebal dan lebih bersih daripada jubah murid, membawa papan kayu tipis dan sebatang kuas. Ia menjadi pihak yang kalah dalam tawar-menawar dan menutup urusan dengan peringatan, bukan ancaman.
+- **Ma Yao:** anak buah Luo Cheng; masuk ke ruangan, dijatuhkan Gu Yan, dahinya berdarah di atas alis, lalu dibawa pembantu tabib untuk dirawat. Anak buah Luo Cheng yang seorang lagi **tetap tanpa nama**.
+- **Shen Qing:** tabib Balai Pengobatan yang merawat Sun Ke sejak pagi. Rambut putih, tangan masih basah ketika keluar dari ruang dalam. Ia yang mengusir Luo Cheng dari ruangan dan yang mengucapkan ultimatum.
+- **Wen Shou:** **belum kembali** dan belum ada kabar tentangnya sejak ia berangkat pada Bab 1.
+
+### Benda dan keterangan
+- **Keping logam** disebut Luo Cheng sebagai laporan dari pos patroli: bertanda pedang dan awan, **tanpa ukiran nama penerima di bagian belakang**, padahal semua tanda seperti itu dikeluarkan Balai Luar dan tidak satu pun hilang dari catatannya. Keping itu **tidak ditulis** dalam lembar keterangan; tidak ada satu baris pun tentangnya (`Novel/004.md:211`). Kepingnya sendiri tetap di tangan Zhou Kai sejak Bab 3.
+- **Dua lembar catatan** dari papan kayu Luo Cheng: satu dibawa ke puncak utama, satu diserahkan kepada Han Yu dan diselipkan ke balik jubahnya. Nama Han Yu tertulis di bawah nama Lin Tian sebagai penanggung jawab.
+- **Keterangan yang dicatat:** laki-laki yang masuk lewat pintu belakang pondok membawa pisau, tubuhnya sedikit lebih tinggi daripada Sun Ke, dan lengannya digigit di bawah siku; kendi kosong dilempar ke wajahnya dan pecah di pipi kanan; tiga kalimat pengejar dikutip apa adanya; dan kesimpulan Lin Tian bahwa mereka tidak mau membunuhnya karena ia “harus ditemukan hidup-hidup”.
+- **Roti kukus** yang disisihkan Lin Tian sejak malam dimakannya pagi itu juga, karena ia tidak boleh kelaparan di tempat itu.
+- **Tongkat pinjaman tabib** tetap di tangan kanan Gu Yan; tongkatnya sendiri yang tinggal separuh masih tersandar di dinding.
+
+### Pengetahuan dan misteri terbuka
+- Lin Tian kini tahu bahwa **dirinya dicari hidup-hidup**, bahwa pengejar mampu membuat lambang sekte sendiri, dan bahwa namanya akan dipanggil ke puncak utama. Ia belum tahu siapa yang mengatur pengejaran itu.
+- Luo Cheng tahu anak ini diburu, dan ia menutup bab dengan peringatan: begitu pengejar tahu anak itu ada di balik gerbang utama, urusannya berubah.
+- Asal keping palsu, jumlah dan penyebarannya, serta siapa yang memesan tanda tugas tanpa nama penerima **belum diketahui**.
+- Kapan Wen Shou kembali, dan apa yang terjadi di puncak utama, **belum diketahui**.
+- Apakah pemanggilan ke puncak utama benar terjadi “besok atau lusa” **belum dipastikan**.
+- Keberadaan penjaga-penjaga lain di bangunan perawatan, dan siapa yang berjaga atas enam anak setelah Wei Ning pergi, **tidak disebut**; yang tercatat hanya bahwa pintu ruangan dibiarkan terbuka sejak Luo Cheng datang.
+
+### Status
+Bab 4 telah mendapat ACC penuh dan menjadi canon melalui [Novel/004.md](004.md). Fakta dan kondisi di atas mengikat bab berikutnya. Naskah resmi **3.544 kata isi cerita**, 285 baris, 4 pemisah `***`, petik melengkung 100 berimbang, dan identik byte demi byte dengan [Draft/004.md](../Draft/004.md). Peristiwa, urutan adegan, nama tokoh, dialog, luka, benda, dan penutup bab tidak berubah dari draf pertama; yang berubah hanya kalimatnya. Naskah draf pertama (3.374 kata) tetap utuh di riwayat Git.
+
 ## Catatan koreksi Bab 1–3 — berlaku sejak ACC 24 Desember 2026
 
 **Cara membaca.** Naskah resmi `Novel/001.md`–`003.md` sejak ACC 24 Desember 2026 sama persis dengan `Draft/001.md`–`003.md`. Seluruh butir di bawah ini kini **canon** dan mengikat bab berikutnya. Tanda **(draf revisi)** dipertahankan hanya untuk menunjukkan asal perbaikannya, bukan untuk menunjukkan statusnya.

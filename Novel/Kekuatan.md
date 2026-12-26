@@ -107,5 +107,5 @@ Editor benar. Aturan itu ditulis untuk menjaga realisme, dan justru itulah penya
 | Bab | Keadaan |
 | --- | --- |
 | Bab 1 | **Sudah disesuaikan 24 Desember 2026** di `Draft/001.md`. Hujan terbelah di atas bilah “Naga Menyembah”; garis putih “Pisau Pencabut Nyawa” memutus nadi lengan lawan tanpa melukai kulitnya; “Halilintar Pemutus Nadi” menjatuhkan tombak tanpa menyentuh kulit; tongkat Lin Qiao memecahkan batu halaman; pemimpin penyerang berjalan di bawah hujan tanpa basah lalu melayang di atas puing. |
-| Bab 2–3 | **Belum disesuaikan.** Masih realistis sepenuhnya. Dikerjakan saat kedua bab itu ditulis ulang. |
-| Bab 4 | **Sudah disesuaikan** pada 24 Desember 2026: Teknik “Awan Rendah Memutus Langkah” kini memutus nadi, bukan menyandung kaki. |
+| Bab 2–3 | **Belum disesuaikan, dan itu tetap berlaku sesudah kedua bab ditulis ulang pada 24 Desember 2026.** Pemeriksaan kata menunjukkan `Novel/002.md` dan `Novel/003.md` tidak memuat satu pun kata “tenaga dalam”, “hawa”, “nadi”, atau “dantian”; kedua bab itu canon tanpa unsur tenaga dalam. Penyesuaiannya menunggu perintah editor, bukan dikerjakan sendiri. |
+| Bab 4 | **Sudah disesuaikan dan canon** sejak ACC 24 Desember 2026: Teknik “Awan Rendah Memutus Langkah” memutus nadi di bawah lutut, bukan menyandung kaki. Wujudnya garis kabut tipis mendatar setinggi mata kaki (`Novel/004.md:265`), dan biayanya kelihatan: balutan paha kanan Gu Yan ditembus darah sesudah satu pemakaian. |

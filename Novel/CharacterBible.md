@@ -1,6 +1,6 @@
 # Character Bible — Takhta di Atas Tulang Belulang
 
-**Status: profil canon diperbarui berdasarkan Bab 1–3 yang mendapat ACC penuh pada 24 Desember 2026, termasuk konfirmasi ulang sesudah pemberian nama tokoh. Seluruh entri di bawah berstatus canon, kecuali yang ditandai usulan sementara untuk draf Bab 4.**
+**Status: profil canon diperbarui berdasarkan Bab 1–4. Bab 1–3 mendapat ACC penuh pada 24 Desember 2026; Bab 4 mendapat ACC penuh pada 24 Desember 2026. Seluruh entri di bawah berstatus canon dan tidak ada lagi yang berstatus usulan sementara.**
 
 **Catatan 24 Desember 2026 — pemberian nama atas perintah editor.** Editor memerintahkan agar tokoh yang selama ini disebut “anak perempuan kecil”, “tiga anak lain”, “perempuan itu”, dan sebutan sejenisnya diberi nama, dan agar nama itu dipakai surut sampai Bab 1. Nama baru sudah ditulis ke `Novel/001.md`–`003.md` dan `Draft/004.md`. **Ketiga naskah ACC itu berubah, sehingga ACC Bab 1–3 perlu dikonfirmasi ulang oleh editor.** Editor kemudian memberi perintah “acc bab 1-3”, sehingga seluruh entri di bawah **sudah canon penuh** dan tidak ada lagi yang berstatus menunggu. Profil ini diperbarui pada ACC Bab 1–3, 24 Desember 2026. Catatan dari revisi Bab 1–3 dikumpulkan di bagian akhir dan sejak ACC itu sudah menjadi canon; rincian teknik ada di [Teknik.md](Teknik.md).
 
@@ -127,10 +127,34 @@ Bedakan fakta canon, dugaan tokoh, rahasia penulis, dan hal yang belum ditentuka
 - **Watak dan kemampuan:** Belum cukup bukti.
 
 ## Ma Yao
-- **Status:** **(usulan sementara, bukan canon)**; hanya muncul di `Draft/004.md`. Bab 4 belum ACC, jadi entri ini belum menjadi canon dan tidak termasuk dalam ACC Bab 1–3.
+- **Status:** **Canon sejak ACC Bab 4, 24 Desember 2026** (`Novel/004.md`). Muncul pertama kali di Bab 4.
 - **Kedudukan:** Anak buah Luo Cheng dari Balai Luar.
-- **Tindakan:** Masuk ke ruangan anak-anak atas perintah Luo Cheng dan dijatuhkan Gu Yan dengan Teknik “Awan Rendah Memutus Langkah”; lukanya di atas alis dan ia dibawa pergi murid pembantu tabib.
+- **Tindakan:** Masuk ke ruangan anak-anak atas perintah Luo Cheng, memakai pedang yang masih tersarung, dan dijatuhkan Gu Yan dengan Teknik “Awan Rendah Memutus Langkah”. Lututnya tidak terluka dan tidak berdarah, tetapi tidak lagi menopang; ia jatuh tertelungkup dan **dahinya berdarah di atas alis**. Ia tidak pingsan dan mencoba bangkit dengan kedua tangannya, tetapi lengannya tidak sanggup. Dibawa pergi murid pembantu tabib untuk dirawat.
+- **Kondisi akhir Bab 4:** luka di dahi, kaki kanan tidak bisa ditumpu, dirawat di luar ruangan anak-anak. Keadaannya sesudah itu tidak disebut.
 - **Catatan:** Dinamai karena dialah yang menanggung akibat terbesar dalam pertentangan di Bab 4. Anak buah Luo Cheng yang seorang lagi sengaja **tidak** diberi nama, karena Lin Tian tidak pernah mengetahui namanya dan Pedoman melarang menambah nama yang tidak perlu.
+
+## Shen Qing
+- **Status:** **Canon sejak ACC Bab 4, 24 Desember 2026** (`Novel/004.md`). Ia **bukan** tabib tua tanpa nama di Pos Patroli Timur pada Bab 3; keduanya orang yang berbeda.
+- **Kedudukan:** Tabib Balai Pengobatan Sekte Pedang Awan Biru, di dalam gerbang utama.
+- **Penampilan:** Tabib tua, rambut putih, tangan sering masih basah. Dua murid pembantu bekerja di bawahnya.
+- **Watak/tindakan:** Menolak membiarkan Sun Ke diajak berbicara karena lukanya baru dijahit; mengusir Luo Cheng dan anak buahnya dari ruangan begitu darah masuk ke ruangan orang yang sedang dijahit; menjahit ulang dua jahitan yang lepas dan mengucapkan ultimatum bahwa Sun Ke akan mati sebelum senja bila duduk lagi atau dipindahkan pada hari itu. Ia menyebut dirinya “aku” kepada Luo Cheng dan tidak menurunkan nada bicaranya.
+- **Batas kewenangannya:** ia yang menentukan kapan Sun Ke boleh diajak bicara, dan Lin Tian memakai hal itu sebagai satu butir tawar-menawar.
+
+## Luo Cheng
+- **Status:** **Canon sejak ACC Bab 4, 24 Desember 2026** (`Novel/004.md`).
+- **Kedudukan:** Anak buah Balai Luar; **penyimpan catatan tanda tugas para penjaga**. Balai Luar berwenang atas tanda tugas dan atas pemindahan orang yang tidak terdaftar; ia sendiri menyatakan hal itu bukan wewenang puncak.
+- **Penampilan:** Tubuh pendek dan tegap, usia sekitar empat puluh tahun. Jubah biru tua seperti jubah murid, tetapi kainnya lebih tebal dan lebih bersih. Wajah persegi dengan dagu dicukur bersih, dua garis tipis di antara alis bekas kebiasaan menyipitkan mata ketika membaca. Membawa papan kayu tipis dan sebatang kuas; dua anak buahnya bersenjata pedang.
+- **Watak/tindakan:** Memeriksa ruangan dengan mata sebelum bertanya, tanpa melangkah masuk. Tidak menaikkan suara sekali pun, termasuk ketika anak buahnya terbaring berdarah di depan pintu. Bersikeras memindahkan enam anak ke sisi luar gerbang, lalu menerima tawar-menawar Lin Tian dan menulis keterangan dua kali. Ia menutup urusan dengan peringatan, bukan ancaman: pengejar akan datang begitu tahu anak itu ada di balik gerbang.
+- **Pengetahuan:** Tahu semua tanda tugas yang dikeluarkannya dan tidak satu pun hilang dari catatannya; karena itu ia tahu keping yang ditemukan di jalur batas adalah tanda palsu. Tahu Pemimpin Puncak Seribu Jalan sudah pergi sejak kemarin subuh dan belum ada kabar.
+- **Catatan:** Ia **bukan** dalang pengejaran dan tidak pernah dituduh begitu di naskah. Ia pihak yang berwenang, bukan pihak yang bersalah.
+
+## Kondisi akhir setelah Bab 4
+- **Lin Tian:** pergelangan tangan kanan masih terkilir, luka lengan kiri masih dibalut, telapak tangan kiri masih tergores. Belum bisa memakai tangan kanan untuk menumpu. Sudah tahu nama Teknik “Awan Rendah Memutus Langkah” dan batasnya, dan berlatih kuda-kuda tanpa pedang di atas tikar.
+- **Sun Ke:** luka di bawah tulang rusuk dijahit ulang; terancam mati sebelum senja bila duduk lagi atau dipindahkan pada hari itu; tetap berbaring di ruang dalam.
+- **Gu Yan:** paha kanan berdarah lagi, tidak bisa berdiri, duduk bersandar di tiang pintu. Tenaga dalamnya tinggal satu pemakaian dan sudah dipakai.
+- **Han Yu:** menunggu di lorong dengan pedang pendek di pangkuan; membawa satu lembar catatan keterangan.
+- **Wei Ning:** pergi menyisir aliran bersama regu; belum kembali.
+- **Wen Shou:** belum kembali.
 
 ## Catatan revisi Bab 1–3 — canon sejak ACC 24 Desember 2026
 
