@@ -1590,3 +1590,10 @@ Temuan yang diperbaiki pada giliran ini, di luar kalimat yang ditunjuk editor:
 | G | “kayu yang mengeram”, “menyala rendah”, “nada pendek”, “di bawah tanggunganmu” | “derit kayu”, “menyala kecil”, “tanpa mengangkat suaranya”, “menjadi tanggunganmu” |
 
 Sesudah seluruh perbaikan: **3.036 kata isi cerita**, 87 paragraf, 199 kalimat, rata-rata 15,3, median 14, ≤6 kata 9 persen, 13–20 kata 38 persen, di atas 20 kata 23 persen, petik 53 berimbang, 2 pemisah `***`. **Bab 5 tetap draf, belum ACC.** Empat berkas acuan (`Kesinambungan.md`, `CharacterBible.md`, `Teknik.md`, `Kekuatan.md`) masih menunggu ACC.
+
+**Gerbang mekanis — 24 Desember 2026.** Editor mencatat bahwa kepatuhan yang bergantung pada ingatan akan hilang lagi pada sesi berikutnya. Karena perintah “baca Pedoman lebih dulu” sudah tertulis besar di `Novel/README.md` dan tetap bisa dilewati tanpa jejak, sekarang ada dua hal yang meninggalkan jejak:
+
+- `tools/periksa.py buat NNN` membuat `Novel/Temuan-NNN.md` berisi seluruh butir A–H (dibaca langsung dari `PraKirim.md`, 82 butir saat ini) dengan kotak kosong. Berkas itu terlihat oleh editor, dan kotak yang masih kosong menunjukkan pekerjaan yang belum selesai.
+- `tools/periksa.py NNN` menjalankan gerbang: formulir harus terisi penuh, dan naskah diperiksa untuk hal-hal yang bisa diperiksa mesin — petik, spasi, konjungsi di awal kalimat, kata terlarang, kata benda berdiri sendiri, kalimat kembar, jumlah kata — lalu mencetak `HASIL: LOLOS` atau `HASIL: GAGAL`. Pesan penyerahan wajib memuat keluaran itu.
+
+Catatan jujur: **Bab 5 tidak lulus gerbang ini**, karena catatan temuannya masih berbentuk prosa (`Novel/Temuan-005.md`), bukan formulir 82 butir. Bab 5 dibuat sebelum gerbang ini ada. Kalau editor ingin Bab 5 ikut diformulkan, cukup dikatakan. Gerbang ini berlaku penuh mulai Bab 6.

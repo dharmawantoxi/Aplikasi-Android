@@ -6,6 +6,14 @@
 >
 > Setelah Pedoman dibaca utuh, baca `PraKirim.md` dan semua dokumen serta naskah lain yang diwajibkan atau relevan. README ini hanya petunjuk navigasi dan prosedur; tidak menggantikan, membatasi, atau mengesampingkan Pedoman.
 
+> **GERBANG SEBELUM MENYERAHKAN BAB — tidak boleh dilewati.** Perintah dalam bentuk kalimat di atas sudah ada, dan tetap bisa dilewati tanpa jejak. Karena itu penyerahan bab punya gerbang mekanis:
+>
+> 1. **Sebelum menulis**, buat formulirnya: `python3 tools/periksa.py buat NNN` (contoh `buat 006`). Berkas `Novel/Temuan-NNN.md` langsung kelihatan oleh editor; selama masih ada kotak kosong, berkas itu menunjukkan pekerjaannya belum selesai.
+> 2. **Sesudah menulis**, jalankan `python3 tools/periksa.py NNN`. Hasilnya harus `HASIL: LOLOS`. Kalau `GAGAL`, bab belum boleh diserahkan.
+> 3. **Salin keluaran gerbang itu ke pesan penyerahan.** Pesan tanpa keluaran gerbang dianggap belum lulus.
+>
+> Butir formulir dibaca langsung dari `PraKirim.md` setiap kali formulir dibuat, jadi butir baru dari editor ikut masuk tanpa perlu diingat. Gerbang ini tidak menggantikan Pedoman atau PraKirim; ia hanya membuat dua hal mustahil disembunyikan: daftar temuan yang belum diisi, dan pemeriksaan yang tidak dijalankan.
+
 ## Peraturan kerja — menulis, mengoreksi, meninjau
 
 **Aturan nol: repositori adalah satu-satunya sumber kebenaran.** Ingatan agen, ringkasan percakapan, dan kebiasaan dari giliran sebelumnya **bukan** acuan. Setiap kali mulai bekerja — menulis bab baru, mengoreksi naskah, menjawab pertanyaan editor, atau mengubah berkas apa pun — buka branch kerja, lalu baca berkasnya dari repo. Bila ingatan berbeda dengan isi berkas, **berkas yang menang**. Bila berkas tidak mengatur sesuatu, jangan mengarang aturan di tengah pekerjaan; catat pertanyaannya dan tanyakan kepada editor.
