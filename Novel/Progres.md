@@ -1508,7 +1508,7 @@ Perintah editor: **“tulis bab 5”**. Naskah ada di [Draft/005.md](../Draft/00
 
 | Ukuran | Bab 4 (canon) | Bab 5 (draf) |
 |---|---:|---:|
-| Kata isi cerita | 3.544 | **2.959** |
+| Kata isi cerita | 3.544 | **2.982** |
 | Baris | 285 | **179** |
 | Kalimat | 236 | **197** |
 | Rata-rata kata per kalimat | 15,0 | **15,0** |
@@ -1543,3 +1543,31 @@ Perintah editor: **“tulis bab 5”**. Naskah ada di [Draft/005.md](../Draft/00
 | melepaskan **kerah** Sun Ke | melepaskan **kerah baju** Sun Ke | 1 |
 
 Sesudah perbaikan: **2.959 kata isi cerita**, 197 kalimat, rata-rata 15,0, median 14, ≤6 kata 10 persen, 13–20 kata 39 persen, di atas 20 kata 22 persen, petik 53 berimbang, 2 pemisah `***`. Satu pemakaian “ambang” yang tersisa sudah lengkap (“ambang pintu”). Pemeriksaan yang sama dijalankan pada Bab 1–4: `Novel/001.md`–`004.md` bersih dari pemakaian “ambang”; kata “palang” di Bab 1–2 berdiri sendiri tetapi memang nama benda itu (palang pintu) dan sudah canon, sehingga tidak diubah.
+
+**Perbaikan 24 Desember 2026 — kalimat yang harus ditafsirkan.** Editor menunjuk satu giliran dialog Gu Yan: *“Tulang kering itu tidak butuh tenaga dalam, hanya jarak yang benar.”* Kalimat itu melanggar empat aturan yang sudah tertulis, dan saya menulisnya karena bekerja dari ingatan, bukan membuka `Pedoman.md` lebih dulu:
+
+- **`Pedoman.md:128`** — “berhenti menulis kalimat yang butuh tafsir untuk dimengerti.” Pembaca harus mengimpor sendiri kata “dibutuhkan” dari klausa pertama ke klausa kedua.
+- **`Pedoman.md:129`** — “Kalimat padat yang memutus rantai sebabnya … setiap kalimat harus punya predikat.” Sesudah koma, “hanya jarak yang benar” tidak punya predikat.
+- **`Pedoman.md:831`** — “Unsur yang sederajat ditulis sejajar bentuknya.” “Tenaga dalam” (yang dipakai) tidak sederajat dengan “jarak yang benar” (yang dijaga).
+- **`Pedoman.md:685` butir 11** — “Jangan hilangkan objek atau keterangan sampai pembaca bertanya ‘…apa?’.”
+
+Kalimat penggantinya utuh, sebabnya disebut, dan tidak berubah menjadi buku pedoman: *“Aku tidak memakai tenaga. Tenagaku sudah habis waktu menghadang pintu tadi. Yang kupukul tulang keringnya, bukan kakinya. Tulang kering tidak dilindungi otot, jadi tongkat biasa sudah cukup kalau jaraknya tepat.”*
+
+**Kelas kesalahan yang sama di seluruh bab, diperbaiki bersamaan.** Sesudah satu kalimat ditunjuk, seluruh naskah diperiksa untuk cacat yang sejenis: objek yang hilang, `-nya` yang bisa merujuk dua orang, sebutan umum untuk tokoh bernama, dan nominal tanpa predikat.
+
+| Sebelum | Sesudah |
+|---|---|
+| sudah pernah kehabisan **yang pertama** | kehabisan **pisau yang pertama** |
+| Han Yu menangkis **yang pertama** … **yang kedua** … **yang ketiga** | menangkis **tusukan pertama** … **tusukan kedua** … **tusukan ketiga** |
+| menusuk lagi, **tiga kali**, ke arah perut dan **dua kali** ke arah dada | menusuk lagi, **sekali** ke arah perut dan **sekali** ke arah dada |
+| mendengar **napasnya** berhenti | mendengar **napas Sun Ke** berhenti |
+| memegang lengan atau **bahunya** | memegang lengan atau **bahu Sun Ke** |
+| bahu yang masih sakit setiap kali **ia mengangkatnya** | bahu yang masih sakit **kalau ia mengangkat tangannya** |
+| **tangan kiri anak itu** (dua tempat, padahal Lin Tian sudah bernama) | **tangan kiri Lin Tian** |
+| **Nada tabib itu pendek** | **Tabib itu menjawab tanpa mengangkat suaranya** |
+| Orang seperti itu tidak dikirim untuk mencuri. | Orang seperti itu tidak dikirim untuk mencuri, **melainkan untuk membunuh**. |
+| “Peluit ini suara.” | “Peluit ini **bukan barang, melainkan suara**.” |
+| Orang yang tahu jendela ini tidak perlu lentera, dan … | Kau tidak membawa lentera, padahal kau masuk ke ruangan yang gelap. Berarti kau sudah tahu di mana jendela ini, dan kau juga tahu tidak ada pengawal di sisi belakang. |
+| Tongkat pinjaman tabib **terpelintir** | Tongkat pinjaman tabib **berputar di udara** |
+
+Sesudah perbaikan: **2.982 kata isi cerita**, 197 kalimat, rata-rata 15,1, median 14, ≤6 kata 9 persen, 13–20 kata 39 persen, di atas 20 kata 23 persen, petik 53 berimbang, 2 pemisah `***`, “anak itu” hanya untuk enam anak sebagai kelompok. **Bab 5 tetap draf, belum ACC.**

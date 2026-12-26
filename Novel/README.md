@@ -139,6 +139,6 @@ Prosedur lengkapnya ada di bagian **“Peraturan kerja — menulis, mengoreksi, 
 - Naskah resmi Bab 1–3 sejak ACC 24 Desember 2026 identik dengan salinan sumbernya di [Draft/001.md](../Draft/001.md), [Draft/002.md](../Draft/002.md), dan [Draft/003.md](../Draft/003.md).
 - Pemeriksaan wajib: setiap bab baru dan setiap revisi wajib melewati seluruh daftar periksa di [PraKirim.md](PraKirim.md), termasuk “Daftar periksa wajib tiap bab (A–H)” di akhir dokumen.
 - Bab 4: ACC penuh / canon di [Novel/004.md](004.md) — **3.544 kata isi cerita**, 285 baris, 1 judul, 4 pemisah `***`, petik melengkung 100 berimbang. Naskah resmi identik dengan [Draft/004.md](../Draft/004.md).
-- Bab 5: draf aktif di [Draft/005.md](../Draft/005.md) — **2.959 kata isi cerita**, 179 baris, 1 judul, 2 pemisah `***`, petik melengkung 53 berimbang — **belum ACC**; belum ada naskah canon untuk Bab 5.
+- Bab 5: draf aktif di [Draft/005.md](../Draft/005.md) — **2.982 kata isi cerita**, 179 baris, 1 judul, 2 pemisah `***`, petik melengkung 53 berimbang — **belum ACC**; belum ada naskah canon untuk Bab 5.
 - Bab 6 dan seterusnya: belum ditulis.
 - Terjemahan Inggris: **Bab 1–4 ditunda seluruhnya** atas perintah editor (“untuk terjemahan tunggu perintah saya”); `webnovel/` tidak disentuh sampai ada perintah baru.
