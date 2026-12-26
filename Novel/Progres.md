@@ -1767,3 +1767,18 @@ Perintah editor: **“hapus saja periksa.py itu.”** Berkasnya dihapus dari rep
 **Alasan penghapusan yang saya catat apa adanya:** alat itu membuat saya bisa menyebut bab “lulus” tanpa membacanya — dan bahkan memaksa sebutan janggal (“papan tempat tidur” enam kali) hanya supaya lolos daftar katanya. Bab 6 sudah membuktikannya: `LOLOS` 16 pemeriksaan, lalu uji baca menemukan 18 kalimat salah.
 
 Entri-entri lama di berkas ini yang menyebut `tools/periksa.py` dibiarkan sebagai catatan sejarah; yang berlaku sesudah 24 Desember 2026 adalah gerbang bacaan di `README.md`.
+
+## Bab 6 disisir dengan Pedoman sebagai dasar — 24 Desember 2026
+
+Pedoman dibaca ulang (:1–480 penuh, :481–570 sebagian), bersama dua berkas yang diwajibkan `:21`, yaitu `AGENTS.md` dan `Rancangan.md`. Dari bacaan itu, empat aturan ternyata dilanggar di Bab 6, dan semuanya sudah dibetulkan:
+
+| Aturan | Yang dilanggar | Diganti |
+| --- | --- | --- |
+| `:242` jangan menumpuk negasi (lebih dari dua “tidak/bukan/tanpa” dalam satu kalimat) | “Lutut Han Yu **tidak** tertekuk dan tubuhnya **tidak** jatuh, tetapi kakinya **tidak** mau bergerak lagi.” | “Lutut Han Yu tetap lurus, tubuhnya tidak jatuh, dan kakinya berhenti menurut.” |
+| `:236` jangan memakai “tidak ada … yang …” | “walaupun **tidak ada orang lain** di halaman” | “walaupun halaman itu kosong” |
+| `:214` dan `:308` kosakata aksi memakai kata cersil | tiga gerakan duel memakai kata kerja netral | “**menyambar**”, “**terpental**”, “**mengelak**” |
+| `:237` adegan aksi wajib punya bunyi dan warna/gerak | diperiksa: bunyi besi dan kabut putih sudah ada | tidak diubah |
+
+Diperiksa dan ternyata sudah patuh: `:240` (satu “, dan” per kalimat — nol pelanggaran), `:241` (tiga kalimat berurutan dibuka “Ia” — nol), `:243` (paragraf pendek hanya di titik ketegangan), `:244` (rata-rata 14,7; ≤6 kata 10 %; 13–20 kata 39 %).
+
+Angka sesudah sisiran ini: **2.906 kata isi cerita, 198 kalimat, rata 14,7**.
