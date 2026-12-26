@@ -1903,3 +1903,17 @@ Editor: “saya tidak suka aturan 534, bukan kuotanya yang bermasalah, tapi memb
 - **`Glosarium.md`**: baris teknik itu dihapus; gerakannya masuk catatan “gerakan yang sengaja tidak diberi nama”.
 
 Angka Bab 6: **3.511 kata**, **porsi persilatan 2.322 kata = 66,1 %**.
+
+## Editor: pertarungan Bab 1–6 kembar — 24 Desember 2026
+
+Editor: “pertarungan yang kamu tulis semua terlihat sama hanya beda latar, karakter dan lain lain, salah satu contohnya gu yan dan qiu ping, sangat2 tidak kreatif.” Revisi bab ditahan atas permintaan editor; yang dikerjakan sekarang hanya Pedoman.
+
+**Diagnosis.** Tujuh bentrokan Bab 1–6 memakai bahan yang sama: empat terjadi di lubang masuk (pintu pos, pintu bangunan perawatan, jendela ruang dalam, gerbang teras kedua); Bab 4 dan Bab 6 memakai mekanik identik (tenaga dalam memutus perintah pada nadi kaki, pengguna terikat pada satu titik berdiri, diselesaikan dengan membaca kaki lawan); sumber kemenangan “membaca kebiasaan kecil lawan” dipakai di Bab 2, 4, 5, 6; akibat “terluka lalu dibalut lalu dibawa pergi” dipakai dua kali berturut-turut (Bab 5 dan 6).
+
+**Yang ditetapkan.**
+
+- `Pedoman.md:449` bagian baru **“Pertarungan tidak boleh kembar — aturan wajib”** dengan sembilan aturan: (1) kartu pertarungan wajib diisi sebelum menulis; (2) uji tukar nama tokoh dan tempat; (3) satu mekanik hanya sekali per delapan bab; (4) sumber kemenangan harus berbeda dari pertarungan termirip; (5) medan lubang masuk paling banyak sekali per lima bab; (6) kekalahan tidak boleh seragam; (7) akibat tidak boleh seragam; (8) sudut pandang Lin Tian tidak selalu dari pinggir; (9) satu ide satu kalimat.
+- `Novel/Pertarungan.md` dibuat: tabel tujuh pertarungan Bab 1–6 dengan tanda kembar (Bab 4 ≈ Bab 6, Bab 2 ≈ Bab 5), kartu sembilan baris, daftar sembilan sumber kemenangan, daftar medan, dan daftar mekanik yang sudah terpakai.
+- `Pedoman.md:25` dan `README.md` mencantumkan `Pertarungan.md` sebagai bacaan wajib.
+
+Bab 6 tercatat sebagai pertarungan kembar dengan Bab 4; perbaikannya menunggu revisi bab oleh editor, bukan ditambal.

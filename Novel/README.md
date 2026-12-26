@@ -23,7 +23,7 @@ Tabel pengukuran Pedoman (bukan aturan) ada di [Pedoman-Lampiran.md](Pedoman-Lam
 
 | Pekerjaan | Wajib dibaca lebih dulu | Bagian `Pedoman.md` yang mengikat |
 |---|---|---|
-| Menulis bab baru | `Pedoman.md` utuh, `PraKirim.md` (Gerbang A–F dan daftar periksa A–H), `Rancangan.md`, `Kekuatan.md`, `Kesinambungan.md`, `CharacterBible.md`, `Teknik.md`, `Progres.md`, bab canon terakhir | “Register prosa cerita silat Indonesia”, “Bangun kalimat mengikuti artikel koran”, “Kosakata: kata mana yang lebih bagus”, “Fantasy wajib kelihatan”, “Istilah tenaga”, “Peta suara tokoh” |
+| Menulis bab baru | `Pedoman.md` utuh, `PraKirim.md` (Gerbang A–F dan daftar periksa A–H), `Rancangan.md`, `Kekuatan.md`, `Kesinambungan.md`, `CharacterBible.md`, `Teknik.md`, `Pertarungan.md`, `Progres.md`, bab canon terakhir | “Register prosa cerita silat Indonesia”, “Bangun kalimat mengikuti artikel koran”, “Kosakata: kata mana yang lebih bagus”, “Fantasy wajib kelihatan”, “Istilah tenaga”, “Peta suara tokoh” |
 | Mengoreksi naskah | `Pedoman.md` utuh, `PraKirim.md`, `Progres.md` (bagian pekerjaan terakhir), naskah yang dikoreksi | “Uji terjemahan balik”, “Uji enak dibaca”, “Pemeriksaan wajib setiap bab dan revisi”, “Audit kontradiksi dan kesinambungan” |
 | Menjawab pertanyaan editor | `Pedoman.md` bagian yang bersangkutan, naskah yang ditanyakan, `Kekuatan.md` bila menyangkut tenaga | Bagian yang sedang ditanyakan, apa adanya |
 | Menerjemahkan | `webnovel/README.md`, `webnovel/Glossary.md`, `Pedoman.md` | “Pembagian bab terjemahan untuk platform WebNovel” |
@@ -33,7 +33,7 @@ Tabel pengukuran Pedoman (bukan aturan) ada di [Pedoman-Lampiran.md](Pedoman-Lam
 
 1. `git fetch` branch kerja, lalu baca `Pedoman.md` dari awal sampai akhir. Ringkasan dan ingatan tidak dipakai.
 2. Baca `PraKirim.md` Gerbang A–F dan daftar periksa A–H.
-3. Baca `Rancangan.md`, `Kekuatan.md`, `Kesinambungan.md`, `CharacterBible.md`, `Teknik.md` untuk fakta yang mengikat.
+3. Baca `Rancangan.md`, `Kekuatan.md`, `Kesinambungan.md`, `CharacterBible.md`, `Teknik.md`, `Pertarungan.md` untuk fakta yang mengikat.
 4. Baca bab canon terakhir dari `Novel/` supaya keadaan tokoh, luka, dan benda bersambung.
 5. Tetapkan fungsi adegan lebih dulu, dialog belakangan (Gerbang B).
 6. Tulis satu bab penuh, simpan di `Draft/NNN.md`, minimal 2.500 kata isi cerita.
@@ -104,6 +104,7 @@ Jumlah kata dihitung berdasarkan pemisahan spasi, tanpa judul, pemisah adegan, a
 | [CharacterBible.md](CharacterBible.md) | Profil karakter berdasarkan naskah yang berlaku. |
 | [Rancangan.md](Rancangan.md) | Bank gagasan dan spoiler jangka panjang, bukan canon otomatis. |
 | [Teknik.md](Teknik.md) | Daftar teknik dan aliran beserta pemilik, cara kerja, dan status canonnya. |
+| [Pertarungan.md](Pertarungan.md) | Kartu sembilan baris untuk setiap pertarungan dan tanda pembeda antarpertarungan; wajib diisi sebelum bab bertarung ditulis. |
 | [Kekuatan.md](Kekuatan.md) | Sistem tenaga dalam: tingkat, nadi, biaya, wujud fantasy tiap teknik, dan aturan penulisan pertarungan. |
 
 ### Naskah canon
@@ -126,7 +127,7 @@ Prosedur lengkapnya ada di bagian **“Peraturan kerja — menulis, mengoreksi, 
 ## Setelah bab mendapat ACC
 
 1. Salin naskah yang disetujui ke `Novel/NNN.md` tanpa mengubah prosa; pertahankan pemisah adegan, tanpa label bagian atau catatan editorial. Salinan sumbernya tetap di `Draft/NNN.md`. Pengecualian yang dahulu berlaku untuk Bab 1–3 sudah selesai: pada ACC 24 Desember 2026 naskah resmi `Novel/001.md`–`003.md` diganti dengan naskah revisi, sehingga kini identik dengan `Draft/001.md`–`003.md`. Naskah ACC yang lama masih utuh di riwayat Git (commit `41e3e2d`).
-2. Perbarui `Progres.md`, `Kesinambungan.md`, `CharacterBible.md`, dan `Teknik.md` sesuai fakta baru. Perbarui tabel status di README ini.
+2. Perbarui `Progres.md`, `Kesinambungan.md`, `CharacterBible.md`, `Teknik.md`, dan `Pertarungan.md` sesuai fakta baru. Perbarui tabel status di README ini.
 3. Jika nama, gelar, atau aturan berubah, perbarui `Pedoman.md` dan `webnovel/Glossary.md`.
 4. Dalam giliran yang sama, terjemahkan bab ACC ke `webnovel/` sesuai [panduan terjemahan](../webnovel/README.md) — **kecuali bila editor menunda atau memerintahkan lain; untuk Bab 1–3 editor menundanya pada 24 Desember 2026**: pecah pada akhir adegan alami bila bab jauh lebih panjang daripada target, target 2.300–2.700 kata isi cerita per bab Inggris, dan terjemahkan seluruh sumber tepat satu kali. Perbarui `webnovel/Progress.md` dan `webnovel/Glossary.md`.
 5. Naskah resmi, progres ACC, dan edisi Inggris tidak diubah karena revisi draf; ketiganya hanya berubah setelah editor memberi ACC. Jangan membocorkan isi kepada pembaca.

@@ -22,7 +22,7 @@ Ia mempelajari berbagai aliran sebelum menciptakan aliran sendiri. Profesi berke
 
 Sebelum menulis, melanjutkan, merevisi, menerjemahkan, atau mengubah naskah, buka repositori GitHub dan ambil versi terbaru dari branch kerja. Jangan mengandalkan ingatan, ringkasan percakapan, salinan lokal lama, atau konteks sesi sebelumnya.
 
-Baca README utama, README Novel, Pedoman.md (dan tabel pengukurannya di Pedoman-Lampiran.md), PraKirim.md, Kesinambungan.md, Rancangan.md, Progres.md, CharacterBible.md, Kekuatan.md, Teknik.md, Glosarium.md, dan aturan terkait, serta naskah sumber dan bab yang bersambung. Glosarium istilah Indonesia ada di [Glosarium.md](Glosarium.md); glosarium istilah Inggris ada di `webnovel/Glossary.md`. Periksa dokumen tambahan yang dirujuk oleh aturan atau diperlukan untuk pekerjaan tersebut. Pastikan status ACC/draf, sumber canon, nomor bab, usia tokoh, waktu, lokasi, luka, hubungan, pengetahuan tokoh, dan konsekuensi terbuka sebelum menyusun kalimat pertama.
+Baca README utama, README Novel, Pedoman.md (dan tabel pengukurannya di Pedoman-Lampiran.md), PraKirim.md, Kesinambungan.md, Rancangan.md, Progres.md, CharacterBible.md, Kekuatan.md, Teknik.md, Glosarium.md, Pertarungan.md, dan aturan terkait, serta naskah sumber dan bab yang bersambung. Glosarium istilah Indonesia ada di [Glosarium.md](Glosarium.md); glosarium istilah Inggris ada di `webnovel/Glossary.md`. Periksa dokumen tambahan yang dirujuk oleh aturan atau diperlukan untuk pekerjaan tersebut. Pastikan status ACC/draf, sumber canon, nomor bab, usia tokoh, waktu, lokasi, luka, hubungan, pengetahuan tokoh, dan konsekuensi terbuka sebelum menyusun kalimat pertama.
 
 Prosedur kerjanya, termasuk daftar berkas yang wajib dibaca untuk tiap jenis pekerjaan, ditulis di `README.md` bagian **“Peraturan kerja — menulis, mengoreksi, meninjau”**. Pedoman ini menetapkan isi aturannya; README menetapkan urutan pekerjaannya.
 
@@ -445,6 +445,34 @@ Genre utama novel ini adalah **martial arts/wuxia yang berkembang menuju xianxia
 - **Cara mengukurnya, supaya angkanya tidak dikira-kira.** Tandai awal dan akhir setiap bagian yang memuat pertarungan, pengejaran, penyergapan, duel, latihan berisiko, penilaian kemampuan, taktik, atau bentrokan antarperguruan — termasuk pengamatannya oleh tokoh, akibat lukanya, dan keputusan yang diambil karena itu. Jumlahkan kata pada bagian-bagian itu, lalu bagi dengan jumlah kata isi cerita bab (tanpa judul, pemisah adegan, dan baris kutipan). Hasilnya ditulis di berkas temuan dan di Progres, bersama angka 60 persen sebagai batas bawah.
 - **Bagian yang tidak dihitung** sebagai porsi persilatan: perjalanan tanpa ancaman, percakapan yang hanya menyampaikan kabar, urusan rumah tangga, dan penjelasan yang tidak dipakai untuk keputusan bertarung. Bagian itu tetap boleh ada, tetapi tidak boleh mendorong porsi persilatan di bawah batas.
 - Setiap bab wajib menjalani pemeriksaan genre: apakah pembaca benar-benar menyaksikan kehidupan dunia persilatan dan kemampuan bela diri bekerja? Jika bab lebih banyak berisi investigasi pasif, administrasi, atau percakapan daripada aksi/tekanan persilatan, rombak struktur sebelum diserahkan.
+
+## Pertarungan tidak boleh kembar — aturan wajib
+
+Editor 24 Desember 2026, sesudah membaca Bab 1–6: **“pertarungan yang kamu tulis semua terlihat sama hanya beda latar, karakter dan lain lain, salah satu contohnya gu yan dan qiu ping, sangat2 tidak kreatif, jika saya adalah pembaca, saya akan menutup novel ini dan tidak akan membacanya lagi selamanya.”**
+
+Perhatikan bahwa yang dikeluhkan bukan mutu kalimatnya, melainkan **bentuk pertarungannya**. Kalimat boleh bagus dan pertarungannya tetap gagal, karena pembaca tidak sedang menilai kalimat; ia sedang menonton pertarungan ketujuh yang isinya pertarungan pertama.
+
+**Diagnosis yang bisa ditunjuk.** Tujuh bentrokan di Bab 1–6 memakai bahan yang sama:
+
+- **Medan.** Empat di antaranya terjadi di satu lubang masuk: pintu pos penjagaan (Bab 2), pintu bangunan perawatan (Bab 4), jendela ruang dalam (Bab 5), gerbang teras kedua (Bab 6).
+- **Mekanik.** Bab 4 dan Bab 6 memakai mekanik yang **sama**: tenaga dalam yang memutus perintah pada nadi kaki, dengan batas pengguna harus berdiri di tempat, lalu diselesaikan dengan membaca kaki lawan. Gu Yan dan Qiu Ping pada dasarnya bertarung dengan teknik yang sama di pintu yang berbeda.
+- **Sumber kemenangan.** Hampir semuanya diputuskan dengan “membaca satu kebiasaan kecil lawan” — jarak pisau terlalu lebar, kaki kiri tidak pernah turun, tangkisan memakai sisi bilah.
+- **Akibat.** Pola yang berulang: lawan terluka, lalu dibalut dan dibawa pergi; atau kabur tanpa diketahui nasibnya.
+
+**Aturannya.**
+
+1. **Kartu pertarungan wajib diisi sebelum menulis.** Sembilan baris, dicatat di [Pertarungan.md](Pertarungan.md): pemicu; siapa memaksa dan siapa bertahan; medan dan bentuknya; senjata dan jarak; mekanik teknik; sumber kemenangan; biaya yang dibayar pihak yang menang; cara berakhir dan keadaan yang kalah; siapa yang menyimpulkan dan dari mana. Bab yang memuat pertarungan tidak boleh ditulis sebelum kartunya ada.
+2. **Uji tukar.** Ganti nama tokoh dan tempat. Bila adegannya masih berjalan tanpa satu kalimat pun yang perlu diubah, itu pertarungan kembar. Tulis ulang, bukan diperbaiki sedikit.
+3. **Mekanik tidak boleh berulang.** Satu mekanik (melumpuhkan nadi kaki, memutus aliran tenaga, membalikkan serangan, mengunci senjata) hanya sekali per delapan bab. Bila kembali, sasaran, penerapan, atau akibatnya harus berbeda, dan bedanya harus terlihat di halaman, bukan hanya di catatan.
+4. **Sumber kemenangan harus berbeda dari pertarungan termirip sebelumnya.** Pilihannya: membaca kebiasaan, memancing, memakai medan, memakai alat, memakai informasi, memakai waktu, bantuan orang, pengorbanan, menolak bertarung, atau kalah dengan sengaja. Dua pertarungan berurutan dengan sumber yang sama dianggap kembar.
+5. **Medan lubang masuk dibatasi.** Pintu, gerbang, jendela, dan lorong sempit paling banyak **sekali per lima bab**. Pertarungan berikutnya wajib terjadi di tempat yang bentuknya berbeda: air, tanjakan, atap, pasar, hutan, tanah longsor, ruang terbuka, atau tempat yang justru merugikan pihak yang lebih kuat.
+6. **Kekalahan tidak boleh seragam.** Tokoh yang kalah pada satu bab tidak boleh kalah dengan cara yang sama seperti tokoh yang kalah pada bab sebelumnya.
+7. **Akibat tidak boleh seragam.** Jangan memakai pola “terluka → dibalut → dibawa pergi” dua kali berturut-turut. Pilihan lain: mati, ditawan, dilucuti lalu dilepas, hilang tanpa diketahui, menang tetapi cacat permanen, atau kalah dan harus membayar dengan sesuatu selain darah.
+8. **Sudut pandang tidak boleh selalu dari pinggir.** Jangan menjadikan Lin Tian pengamat di setiap pertarungan. Dalam tiga pertarungan berturut-turut, sekurangnya satu harus ia alami sendiri sampai ikut memutuskan atau ikut terluka, atau tidak ia lihat sama sekali sehingga sampai kepada pembaca lewat akibatnya.
+9. **Satu ide, satu kalimat.** Setiap pertarungan wajib punya satu kalimat yang hanya berlaku untuk pertarungan itu dan tidak bisa dipindahkan ke pertarungan lain. Kalimat itu ditulis di kartu. Bila kalimat itu masih masuk akal untuk pertarungan sebelumnya, berarti idenya belum ada dan adegannya belum boleh ditulis.
+
+**Urutan kerjanya.** Sebelum menulis bab: buka `Pertarungan.md`, baca kolom sembilan baris untuk semua pertarungan sebelumnya, isi kartu baru, lalu uji tukar. Sesudah menulis: perbarui kartu dengan apa yang benar-benar terjadi di naskah — bukan dengan rencana yang tidak jadi dipakai.
+
 
 ## Pemeriksaan adegan bela diri
 
