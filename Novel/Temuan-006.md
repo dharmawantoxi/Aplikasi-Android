@@ -138,7 +138,7 @@ Butir di bawah dibaca langsung dari `PraKirim.md` saat berkas ini dibuat; kalau 
 - [x] Kalimat narasi pendek diuji dengan cara yang sama seperti dialog: tidak ada kalimat yang berakhir pada kata kerja tanpa objek atau keterangan sehingga maknanya menggantung.
   - Hasil: lulus — kalimat narasi pendek diuji: yang berakhir pada kata kerja tanpa objek sudah ditulis ulang.
 - [x] Kosakata seluruh bab memakai kata yang biasa dipakai dalam kehidupan sehari-hari, di narasi maupun di dialog. Baca kata demi kata; bila ada kata yang terasa asing di telinga pembaca sehari-hari, ganti.
-  - Hasil: lulus — kosakata sehari-hari; kata asing yang muncul di draf pertama (“berderak”, “menguar”) diperiksa dan dipertahankan hanya bila biasa dipakai.
+  - Hasil: diperbaiki 24 Desember 2026 — kosakata “menguar”, “berkilap”, “kusen”, “denting” (untuk air), “jarak rapat”, “terpeleset dari tangannya” diganti kata yang biasa dipakai; 44 kalimat ditulis ulang, daftarnya di `Progres.md` bagian “Revisi kosakata dan bangun kalimat Bab 6”.
 - [x] Preposisi “pada” sudah diperiksa dan diganti “di” atau “ke” di tempat yang lebih wajar diucapkan.
   - Hasil: lulus — pemakaian “pada” diperiksa; semuanya wajar diucapkan dan tidak ada yang lebih wajar dengan “di” atau “ke”.
 

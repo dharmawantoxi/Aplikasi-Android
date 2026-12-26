@@ -1663,7 +1663,7 @@ Perintah editor: **“tulis bab 6”**. Naskah ada di [Draft/006.md](../Draft/00
 
 **Tokoh baru dan alasannya.** **Qiu Ping** — penjaga teras kedua, tiga tahun di gerbang itu, orang yang menolak melanggar aturan tanpa cap dan mencatat sendiri kekalahannya; ia membawa konflik aturan dan rumor sekaligus. **Tetua Bao** — tetua puncak yang memutuskan syarat masuk dan menanggung akibatnya; ia tidak ramah dan tidak bermusuhan. **Ding Hao** — murid teras keempat yang membawa pesan Balai Luar; ia perlu bernama karena ia berbicara, memenuhi `PraKirim.md` butir G seperti A-Fu di Bab 5.
 
-**Angka naskah.** **2.933 kata isi cerita**; 84 paragraf; 194 kalimat; rata-rata **15,1** kata (median 14); kalimat ≤6 kata 9 persen; kalimat 13–20 kata 41 persen; di atas 20 kata 22 persen; petik melengkung **86 berimbang**; 2 pemisah `***`; porsi aksi 903 kata dari 2.977 kata berkas, yaitu **31 persen**.
+**Angka naskah.** **2.902 kata isi cerita**; 84 paragraf; 197 kalimat; rata-rata **14,7** kata (median 14); kalimat ≤6 kata 9 persen; kalimat 13–20 kata 41 persen; di atas 20 kata 19 persen; petik melengkung **86 berimbang**; 2 pemisah `***`; porsi aksi sekitar 900 kata, yaitu **31 persen**.
 
 | Ukuran | Bab 5 (canon) | Bab 6 (draf) |
 |---|---:|---:|
@@ -1680,3 +1680,30 @@ Perintah editor: **“tulis bab 6”**. Naskah ada di [Draft/006.md](../Draft/00
 **Yang terbuka sesudah bab ini.** (1) Jahitan silang Balai Dalam: siapa yang memesan jubah penyusup, dan apakah orang itu ada di puncak. (2) Murid berjubah yang naik ke teras kedua dua malam lalu membawa kabar tentang enam anak. (3) Murid yang mengawasi mereka dari balik tiang lentera di teras pertama, yang tidak pernah disebut lagi. (4) Pertanyaan para tetua besok pagi. (5) Batas lima hari Sun Ke. (6) Wen Shou masih belum kembali.
 
 **Yang sengaja tidak dikerjakan.** Terjemahan Inggris Bab 6 tidak dibuat (masih ditunda); `webnovel/` tidak disentuh; `Novel/001.md`–`005.md` tidak disentuh; **Kesinambungan.md, CharacterBible.md, Teknik.md (pencatatan canon), dan Kekuatan.md belum diperbarui** karena bab ini belum ACC — nama Qiu Ping, Tetua Bao, dan Ding Hao, serta Teknik “Kabut Dingin Mengunci Kaki”, masih berstatus usulan.
+
+## Revisi kosakata dan bangun kalimat Bab 6 — 24 Desember 2026
+
+Perintah editor: **“bangun kalimat pemakaian kosakata yang aneh, yang sulit mencerna naskah ini.”** Dikerjakan dengan tiga aturan: uji terjemahan balik (`Pedoman.md:79`), uji “enak dibaca” (`:110`), dan larangan kalimat yang butuh tafsir (`:128`). **44 kalimat ditulis ulang**, tidak ada yang ditambahkan sebagai adegan baru.
+
+| Bangun yang dicerna sulit | Diganti |
+| --- | --- |
+| “Udara pagi itu masih menyimpan dingin dari malam yang panjang.” | “Udara pagi itu masih dingin sisa malam yang panjang.” |
+| “tongkatnya … sudah dikembalikan orang ke tangan kanannya” | “tongkatnya … sudah kembali ke tangan kanannya” |
+| “seperti orang yang belum yakin tandu itu akan sampai” | “dan tangannya tidak melepaskannya walaupun tandu itu dipikul dengan hati-hati” |
+| “Teras kedua lebih sempit dan dijaga gerbang kayu …, Teras ketiga sampai ketujuh naik …” (koma menyambung dua kalimat) | dua kalimat penuh |
+| “bekas pahat yang sudah licin oleh puluhan tahun kaki” | “batu anak tangga itu licin karena dipijak bertahun-tahun” |
+| “seperti kain yang belum diangkat dari jemuran” | “Kabut masih menempel di puncak bambu dan belum turun ke jalan.” |
+| “Dentingnya terdengar seperti air …” (denting untuk air) | “Tetesnya terdengar seperti air …” |
+| “Peraturannya berbunyi: tanpa cap, orang luar tidak naik.” (titik dua membagikan definisi) | “Peraturannya berbunyi seperti ini. Tanpa cap, orang luar tidak naik.” |
+| “Lin Tian melihatnya …: lutut Han Yu tidak tertekuk” | dua kalimat |
+| “melempar pedang … menangkapnya dengan tangan kiri yang tidak bisa menggenggam” (bertentangan dengan luka) | “memukul pangkal bilah itu dengan telapak tangan kirinya” |
+| “Han Yu berdiri di tengah lingkaran yang sudah tidak ada.” | “Han Yu berdiri di tengah batu yang sudah kembali abu-abu.” |
+| “Ia menyebut seluruh kejadian … : catatan, bukan cap; jalan lama; tiga kali; kalah.” | satu kalimat: “mulai dari catatan yang bukan cap sampai kekalahannya sendiri” |
+| “pelipisnya sudah berkilap” | “pelipisnya sudah basah oleh keringat” |
+| “bau padi kering yang menguar dari sudut” | “bau padi kering dari sudut gudang” |
+| “kusen pintu” | “tiang pintu” |
+| “jahitannya jahitan silang … benangnya benang yang sama” | “jahitannya silang … benangnya sama” |
+| “Salah satu dari orang yang akan bertanya itu mungkin orang yang menjahit …” | “Salah satu orang yang akan bertanya itu mungkin yang menjahit …” |
+| “Sebuah jahitan silang yang hanya bisa datang …” (pecahan tanpa predikat) | “Jahitan silang itu hanya bisa datang dari dalam puncak ini, dan …” |
+
+Yang **tidak** diubah karena sudah wajar: “buntalan”, “tempayan retak”, “tandu anyaman”, “sejengkal”, “berputar di atas batu”. Angka sesudah revisi: **2.902 kata, 197 kalimat, rata 14,7, ≤6 kata 9 %, 13–20 kata 41 %, >20 kata 19 %, petik 86/86, `***` 2** — `periksa.py 006` tetap **LOLOS**.
