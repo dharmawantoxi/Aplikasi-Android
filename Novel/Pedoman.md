@@ -12,7 +12,9 @@ Ia mempelajari berbagai aliran sebelum menciptakan aliran sendiri. Profesi berke
 - Lin Tian (林天) berusia **7 tahun pada malam kehancuran keluarga**. Usia 13 tahun dicapai setelah enam tahun berlalu, bukan langsung pada bab berikutnya. Kedua orang tua kandung benar-benar meninggal. Ia anak terakhir klan yang dimusnahkan; jangan menganggapnya sudah mengetahui asal-usulnya. Sangat kejam dengan prinsip pribadi, bukan penjahat tanpa batas sejak kecil.
 - Bab 1–50: perdalam kehidupan sehari-hari, hubungan dan intrik. Pengkhianatan besar sesudah fase ini; tanggal pastinya belum dipilih. Motif mencakup perebutan kitab dan darah, iri pada bakat, politik keluarga di sekte serta rencana membesarkannya untuk dikorbankan. Tiga keistimewaan berbeda (kitab, darah, tubuh), bukan sistem hadiah atau dunia kecil pribadi.
 - Belajar banyak disiplin lalu menciptakan jalan sendiri. Kelima profesi dipelajari bertahap. Sistem sederhana sekitar **10 ranah total**, bukan daftar lama 13 ranah fana atau puluhan ranah. Jumlah benua belum ditentukan. Tragedi cinta saling berkaitan; bentuk spesifik belum dipilih. Ending gelap, bukan sekadar sedih karena kehilangan cinta.
-- Satu bab per permintaan, minimal **2.500 kata isi cerita**; bukan menulis semua volume sekaligus. Revisi bab yang diminta tanpa otomatis maju. Target keseluruhan 3.000 bab × 2.500 kata, yaitu 7,5 juta kata atau lebih. (Sampai 24 Desember 2026 batasnya 5.000 kata dan target keseluruhan lebih dari 15 juta kata.)
+- Satu bab per permintaan, minimal **2.500 kata isi cerita**; bukan menulis semua volume sekaligus. Revisi bab yang diminta tanpa otomatis maju. Target keseluruhan 3.000 bab × 2.500 kata, yaitu 7,5 juta kata atau lebih.
+
+**Catatan sejarah, bukan aturan yang berlaku:** sampai 24 Desember 2026 batas minimal satu bab adalah 5.000 kata dan target keseluruhan lebih dari 15 juta kata. Angka itu tidak dipakai lagi.
 
 ## Kewajiban membaca repositori sebelum setiap pekerjaan — aturan wajib
 
@@ -64,7 +66,9 @@ Tanam sejak awal kebiasaan guru memeriksa sendiri keselamatan setiap murid dan a
 
 ## Pilihan kata untuk semua bab
 
-**Pilih kosakata yang biasa dipakai dalam kehidupan sehari-hari.** Itu satu-satunya aturan pilihan kata. Setiap kata dalam narasi, dialog, dan monolog batin harus kata yang memang diucapkan dan ditulis orang Indonesia sekarang, sehingga kalimatnya langsung dipahami pada pembacaan pertama.
+**Pilih kosakata yang biasa dipakai dalam kehidupan sehari-hari.** Itu aturan pokok pilihan kata. Setiap kata dalam narasi, dialog, dan monolog batin harus kata yang memang diucapkan dan ditulis orang Indonesia sekarang, sehingga kalimatnya langsung dipahami pada pembacaan pertama.
+
+**Satu kekecualian yang ditetapkan editor:** kata kerja dalam adegan pertarungan memakai kosakata cerita silat — berkelebat, menyambar, menerjang, mengelak, terpental, menghantam. Kata-kata itu tetap dipahami pembaca Indonesia dan tercatat sebagai kosakata cersil di bagian “Kosakata: kata mana yang lebih bagus”. Di luar adegan pertarungan, aturan pokok di atas berlaku tanpa kekecualian.
 
 Cara memilih katanya:
 
@@ -237,13 +241,15 @@ Prosa Kho Ping Hoo, penulis cerita silat Indonesia yang paling banyak dibaca —
 3. Setiap adegan aksi wajib punya paling sedikit satu bunyi dan satu warna atau gerak.
 4. Baca setiap paragraf dengan suara keras. Bila terasa seperti kalimat terjemahan, tulis ulang.
 5. **Bangun kalimat diperiksa terpisah dari pilihan kata.** Kata boleh sudah benar semua sementara kalimatnya tetap rusak. Yang dihitung: kata pembuka setiap kalimat, panjang kalimat, jumlah klausa yang dirangkai dalam satu kalimat, dan berapa kali kata yang sama membuka kalimat berurutan.
-6. **Satu kalimat hanya boleh memuat satu “, dan”.** Bila muncul dua, kalimat itu dipecah menjadi dua, atau salah satu klausanya diubah menjadi anak kalimat dengan “karena”, “walaupun”, “sementara”, atau “sebelum”.
+6. **Satu kalimat hanya boleh memuat satu “, dan”.** Bila muncul dua, kalimat itu dipecah menjadi dua, atau salah satu klausanya diubah menjadi anak kalimat dengan “karena”, “walaupun”, “sementara”, atau “sebelum”. Larangan ini berlaku untuk kata “dan”. Kalimat berantai panjang yang diminta pada bagian prosa cersil tetap boleh memakai banyak koma, asalkan penyambungnya “lalu”, “lantas”, “sementara”, “sebelum”, atau “sesudah”, bukan “dan” berulang.
 7. **Jangan membuka tiga kalimat berurutan dengan kata yang sama**, terutama “Ia”. Bila satu paragraf sudah dibuka “Ia”, kalimat berikutnya dibuka dengan tempat, waktu, benda, atau bunyi: “Dari belakang terdengar langkah kaki…”, “Dekat tangga aula, Lin Qiao terbaring…”, “Beberapa kali Lin Tian menoleh…”. Kalimat berderet yang semuanya berpola subjek–verba–objek adalah cacat, bukan gaya.
 8. **Jangan menumpuk negasi.** Lebih dari dua “tidak/bukan/tanpa” dalam satu kalimat hampir selalu berarti kalimat itu ditulis ulang. Pengecualian hanya pengulangan yang jelas disengaja, misalnya tiga “tidak tahu” berderet sebagai penutup bab.
 9. **Paragraf yang seluruhnya kalimat pendek hanya boleh dipakai di titik ketegangan** — penemuan mayat, kematian, tangis. Di adegan biasa, kalimat pendek digabung menjadi satu rantai: “…, sementara di belakangnya …, dan …”.
 10. Angka acuan yang wajar untuk satu bab: rata-rata 15–18 kata per kalimat narasi, kalimat ≤6 kata tidak lebih dari 10 persen, kalimat 13–20 kata paling sedikit 30 persen. Angka ini bukan target yang dikejar, melainkan tanda bahwa iramanya tidak rata.
 
 ### Bangun kalimat mengikuti artikel koran — aturan wajib
+
+**Angka pada bagian ini adalah pembanding, bukan sasaran.** Yang mengikat hanya angka acuan di `### Aturan` butir 10. Tabel di bawah dipakai untuk menunjukkan arah, bukan untuk dikejar.
 
 Perintah editor 24 Desember 2026: **“COBA KAMU LIHAT ARTIKEL ATAU KORAN BAHASA INDONESIA, SAYA MAU BANGUN KALIMATNYA DITULIS SEPERTI ITU.”** Saya membaca dan mengukur prosa koran Indonesia, bukan menirunya dari ingatan.
 
@@ -262,7 +268,7 @@ Perintah editor 24 Desember 2026: **“COBA KAMU LIHAT ARTIKEL ATAU KORAN BAHASA
 
 **Enam ciri bangun kalimat koran yang harus saya pakai**
 
-1. **Tidak ada kalimat pendek berdiri sendiri.** Kalimat terpendek dalam 69 kalimat yang saya ukur adalah tujuh kata, dan itu sudah termasuk kalimat petikan. Kalimat tiga sampai lima kata seperti “Ia tidak tahu.” tidak ada di koran, karena tiap kalimat membawa satu keterangan yang menjelaskan siapa, kapan, di mana, atau mengapa.
+1. *(Tidak berlaku untuk fiksi — lihat butir 10 di bagian “Aturan” dan catatan editor di bawah.)* **Tidak ada kalimat pendek berdiri sendiri.** Kalimat terpendek dalam 69 kalimat yang saya ukur adalah tujuh kata, dan itu sudah termasuk kalimat petikan. Kalimat tiga sampai lima kata seperti “Ia tidak tahu.” tidak ada di koran, karena tiap kalimat membawa satu keterangan yang menjelaskan siapa, kapan, di mana, atau mengapa.
 2. **Keterangan diletakkan di depan.** Dua pertiga kalimat dibuka dengan tempat, waktu, sebab, atau nama benda: “Di Jakarta Selatan, banjir merendam 48 RT…”, “Hingga pukul 19.00 WIB, ketinggian air…”, “Berdasarkan data Pusdalops…”, “Akibatnya, aliran Kali Ciliwung…”. Subjek orang hampir selalu datang sesudah keterangan itu.
 3. **Satu kalimat memuat satu pokok, sisanya anak kalimat.** Panjangnya dicapai dengan “yang”, “sehingga”, “karena”, “sementara”, “setelah”, bukan dengan menumpuk klausa memakai koma dan “dan”.
 4. **Kata ganti hampir tidak pernah membuka kalimat.** “Ia” hanya muncul tiga persen, dan hampir selalu sesudah nama tokoh disebut di kalimat sebelumnya. Koran mengulang nama atau menyebut jabatannya, bukan mengulang “ia”.
@@ -618,6 +624,7 @@ Setiap koreksi, keberatan, atau perbaikan yang disampaikan dan disepakati penuli
 4. Catat perubahan penting di Progres.md agar keputusan dapat dilacak lintas sesi.
 5. Terapkan aturan baru secara konsisten pada seluruh bab, revisi, dan terjemahan berikutnya; periksa juga bagian lain yang berpotensi memiliki kesalahan sejenis.
 6. Jika koreksi hanya berlaku untuk konteks tertentu atau penulis menyatakan pengecualian, catat batas penerapannya dengan jelas.
+7. **Gabungkan, jangan menumpuk.** Aturan baru wajib dimasukkan ke bagian yang sudah mengatur hal itu, dan aturan lama yang digantikannya **dihapus pada saat yang sama**. Dua aturan yang mengatur hal yang sama dengan isi berbeda adalah cacat berkas, bukan kelengkapan. Pedoman tidak bertambah panjang karena koreksi; ia hanya bertambah tepat. Audit `Novel/Audit-Pedoman.md` (24 Desember 2026) menemukan tiga versi aturan kosakata, empat bagian POV, dan tujuh bagian dialog — semuanya lahir karena butir ini belum ada.
 
 Jangan menunggu penulis meminta aturan itu ditambahkan. Jangan hanya mengakui koreksi di percakapan, menyimpannya dalam ingatan, atau memperbaiki contoh yang ditunjuk. Bila ada koreksi baru, lakukan pembaruan dokumen repo yang relevan dan verifikasi hasilnya sebelum menyatakan pekerjaan selesai.
 
@@ -791,6 +798,7 @@ Genre utama novel ini adalah **martial arts/wuxia yang berkembang menuju xianxia
 - Intrik dan penyelidikan harus menjadi pemicu, tekanan, atau akibat konflik persilatan. Petunjuk sebaiknya ditemukan atau diperebutkan melalui peristiwa aktif, bukan deretan pemeriksaan surat, laporan, dan tanya-jawab yang mendominasi bab.
 - Sebagai sasaran editorial, pertahankan sekitar 70% isi cerita pada aksi dan konflik persilatan (pertarungan, pengejaran, penyergapan, duel, latihan berisiko, taktik, bentrokan antarperguruan); sisanya untuk intrik, penyelidikan, karakter, hubungan, dan transisi yang tetap mendorong konflik. Persentase bukan alasan menambahkan pertarungan acak.
 - **Batas bawah porsi aksi dan konflik persilatan: 60 persen, dan tidak boleh dilanggar.** Ditetapkan editor pada 24 Desember 2026: *“isi cerita untuk aksi dan konflik persilatan tidak boleh dibawah 60% dan ini harus tercapai bagaimanapun caranya.”* Aturan ini mengikat, bukan sasaran. Bab dengan porsi di bawah 60 persen **tidak boleh diserahkan**, walaupun seluruh pemeriksaan lain lulus. Kekurangan itu ditutup dengan menambah adegan persilatan yang tumbuh dari keadaan, bukan dengan memangkas sampai cerita kehilangan bagiannya, dan bukan dengan menambahkan pertarungan acak yang tidak mengubah apa pun.
+- **Hubungan dua angka itu:** 70 persen adalah sasaran, 60 persen adalah batas bawah yang wajib. Bab dengan porsi 60–70 persen boleh diserahkan, asalkan angkanya dihitung dan dicatat; bab di bawah 60 persen tidak boleh diserahkan.
 - **Cara mengukurnya, supaya angkanya tidak dikira-kira.** Tandai awal dan akhir setiap bagian yang memuat pertarungan, pengejaran, penyergapan, duel, latihan berisiko, penilaian kemampuan, taktik, atau bentrokan antarperguruan — termasuk pengamatannya oleh tokoh, akibat lukanya, dan keputusan yang diambil karena itu. Jumlahkan kata pada bagian-bagian itu, lalu bagi dengan jumlah kata isi cerita bab (tanpa judul, pemisah adegan, dan baris kutipan). Hasilnya ditulis di berkas temuan dan di Progres, bersama angka 60 persen sebagai batas bawah.
 - **Bagian yang tidak dihitung** sebagai porsi persilatan: perjalanan tanpa ancaman, percakapan yang hanya menyampaikan kabar, urusan rumah tangga, dan penjelasan yang tidak dipakai untuk keputusan bertarung. Bagian itu tetap boleh ada, tetapi tidak boleh mendorong porsi persilatan di bawah batas.
 - Setiap bab wajib menjalani pemeriksaan genre: apakah pembaca benar-benar menyaksikan kehidupan dunia persilatan dan kemampuan bela diri bekerja? Jika bab lebih banyak berisi investigasi pasif, administrasi, atau percakapan daripada aksi/tekanan persilatan, rombak struktur sebelum diserahkan.

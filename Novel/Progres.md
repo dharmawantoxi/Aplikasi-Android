@@ -1815,3 +1815,20 @@ Perintah editor: **“tambah adegan pertarungan, isi cerita untuk aksi dan konfl
 **Luka baru yang harus tercatat:** Han Yu — sayatan tipis panjang di lengan kanan (bab ini), di samping luka lama di lengan kiri yang kembali berdarah. Belum masuk `Kesinambungan.md` karena Bab 6 belum ACC.
 
 **Angka sesudah penambahan:** isi cerita **3.354 kata**, 228 kalimat, rata-rata 14,7; ≤6 kata 10 persen; 13–20 kata 39 persen; di atas 20 kata 19 persen; petik 104 berimbang; `***` 2; **porsi aksi dan konflik persilatan 2.114 dari 3.364 kata = 63 persen**, di atas batas bawah 60 persen.
+
+## Audit Pedoman dijalankan, tujuh kontradiksi diperbaiki — 24 Desember 2026
+
+Perintah editor: **“saya mau kamu periksa pedoman.md apakah ada kontradiksi aturan atau aturan yang tidak perlu”**, lalu **“perbaiki”**. Audit lengkap ada di [Audit-Pedoman.md](Audit-Pedoman.md). Delapan butir dikerjakan pada giliran ini:
+
+1. **Kalimat pendek.** Butir 1 tabel koran (“tidak ada kalimat pendek berdiri sendiri”) ditandai tidak berlaku untuk fiksi; satu-satunya angka yang mengikat adalah butir 10 bagian “Aturan”.
+2. **“, dan”.** Ditambahkan penjelas: larangan berlaku untuk kata “dan”, sedangkan rantai panjang memakai “lalu”, “lantas”, “sementara”, “sebelum”, “sesudah”.
+3. **Tabel koran** diberi label “pembanding, bukan sasaran”, karena angkanya (0 % dan 52 %) bertabrakan dengan angka acuan (10 % dan 30 %).
+4. **Porsi persilatan:** ditambahkan butir penghubung — 70 % sasaran, 60 % batas bawah wajib, 60–70 % boleh diserahkan asalkan angkanya dicatat.
+5. **“Satu-satunya aturan pilihan kata”** diganti “aturan pokok”, dan ditambahkan kekecualian resmi untuk kata kerja pertarungan (berkelebat, menyambar, menerjang, mengelak, terpental, menghantam).
+6. **Riwayat 5.000 kata** dipindah menjadi catatan sejarah yang ditandai tidak berlaku.
+7. **`AGENTS.md` butir 3** diberi pengecualian: terjemahan tidak dijalankan selama penundaan tercatat di `Novel/README.md`.
+8. **“Prinsip permanen” butir 7:** aturan baru wajib digabungkan ke bagian yang mengaturnya, dan aturan lama yang digantikannya dihapus saat itu juga. Butir ini ditambahkan karena audit menemukan tiga versi aturan kosakata, empat bagian POV, dan tujuh bagian dialog.
+
+**Sisa yang belum dikerjakan:** penggabungan B1–B6 (20-an bagian berulang) dan pemindahan empat tabel pengukuran ke lampiran (butir C). Keduanya mengubah bentuk Pedoman, bukan isi aturannya, jadi menunggu keputusan editor.
+
+Jumlah baris `Pedoman.md`: 841 → 852.

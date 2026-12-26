@@ -1,7 +1,7 @@
 # Audit `Pedoman.md` — kontradiksi dan aturan yang berlebihan
 
 **Tanggal:** 24 Desember 2026 · **Berkas yang diperiksa:** `Novel/Pedoman.md`, 841 baris, 66 bagian (62 `##` dan 4 `###`).
-**Sifat berkas ini:** temuan, bukan perubahan. `Pedoman.md` belum diubah oleh audit ini.
+**Sifat berkas ini:** temuan dan catatan pelaksanaan. Butir **A1–A7** dan **D** sudah dikerjakan pada 24 Desember 2026 (lihat bagian F). Butir **B** dan **C** belum, karena mengubah bentuk Pedoman secara besar.
 
 **Ringkasan:** 7 kontradiksi (3 keras, 4 lunak) dan 6 gugus aturan yang isinya berulang di beberapa bagian, serta 4 bagian yang berisi catatan pengukuran, bukan aturan. Akar masalahnya ada di satu aturan di dalam Pedoman sendiri (`:611`): setiap koreksi wajib menjadi aturan baru, tetapi tidak ada kewajiban menggabungkannya dengan aturan lama yang digantikannya.
 
@@ -137,3 +137,20 @@ Empat bagian memuat **catatan pengukuran**, bukan perintah. Semuanya berguna seb
 10. **D** — butir penggabungan di `:611`.
 
 Nomor 1–7 dan 10 bisa dikerjakan dalam satu giliran kalau disetujui. Nomor 8 dan 9 mengubah bentuk Pedoman secara besar, jadi sebaiknya disetujui terpisah.
+
+---
+
+## F. Yang sudah dikerjakan — 24 Desember 2026
+
+| Butir | Tindakan | Letak sesudah perbaikan |
+| --- | --- | --- |
+| A1 | Butir 1 tabel koran diberi tanda “tidak berlaku untuk fiksi”, dan angka yang mengikat ditetapkan hanya butir 10 bagian “Aturan” | `Pedoman.md` bagian koran |
+| A2 | Ditambahkan penjelas: larangan berlaku untuk kata “dan”; rantai panjang memakai “lalu”, “lantas”, “sementara”, “sebelum”, “sesudah” | bagian “Aturan” butir 6 |
+| A3 | Tabel koran diberi label “**pembanding, bukan sasaran**” | awal bagian koran |
+| A4 | Ditambahkan butir “**Hubungan dua angka itu**”: 70 % sasaran, 60 % batas bawah wajib, 60–70 % boleh diserahkan asalkan dicatat | sesudah butir 60 % |
+| A5 | “satu-satunya aturan pilihan kata” diganti “aturan pokok”, dan ditambahkan kekecualian resmi untuk kata kerja pertarungan | bagian “Pilihan kata untuk semua bab” |
+| A6 | Riwayat 5.000 kata dipindah menjadi “**Catatan sejarah, bukan aturan yang berlaku**” | bagian “Keputusan penulis” |
+| A7 | `AGENTS.md` butir 3 diberi pengecualian: terjemahan tidak dijalankan selama penundaan tercatat di `Novel/README.md` | `AGENTS.md` |
+| D | Ditambahkan butir 7 pada “Prinsip permanen”: aturan baru **wajib digabungkan** ke bagian yang mengaturnya, dan aturan lama yang digantikannya **dihapus saat itu juga** | `Pedoman.md` bagian “Prinsip permanen” |
+
+**Belum dikerjakan, menunggu keputusan editor:** B1–B6 (penggabungan 20-an bagian yang berulang) dan C (pemindahan empat tabel pengukuran ke lampiran).
