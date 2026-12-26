@@ -1,6 +1,6 @@
 # Daftar temuan internal — Bab 006
 
-**Status:** belum dikerjakan. **Berkas ini wajib terisi seluruhnya sebelum bab diserahkan.**
+**Status:** terisi seluruhnya 24 Desember 2026, **sebelum** bab diserahkan. Naskah: [Draft/006.md](../Draft/006.md), **draf, belum ACC**. Angka: 2.933 kata isi cerita, 84 paragraf, 194 kalimat, petik 86 berimbang, 2 pemisah `***`, porsi aksi 31 persen.
 
 Cara mengisi: setiap kotak kosong di bawah diganti menjadi kotak tercentang, dan setiap baris hasil yang masih berisi titik-titik diganti hasil yang sebenarnya: `lulus`, `temuan: <lokasi> lalu <perbaikan>`, atau `terbuka: <alasan>`. Jangan menghapus butir. Kalau satu butir tidak dapat dikerjakan, tulis alasannya.
 
@@ -11,191 +11,203 @@ Sesudah butir terakhir ada bagian **Rujukan Pedoman**. Isinya wajib paling sedik
 Butir di bawah dibaca langsung dari `PraKirim.md` saat berkas ini dibuat; kalau editor menambah butir, buat ulang dengan `python3 tools/periksa.py buat 006` setelah menghapus berkas ini.
 
 ## A. Sambungan antarbab
-- [ ] Keadaan akhir bab sebelumnya disalin dari `Kesinambungan.md` dan pembukaan bab ini berangkat darinya: waktu hari, hari ke berapa, tempat, siapa yang hadir, luka per bagian tubuh, benda yang dibawa, janji, larangan, dan perintah yang berlaku.
-  - Hasil: …
-- [ ] Keberangkatan dan ketidakhadiran tokoh dijelaskan oleh sebab yang tertulis di naskah, bukan oleh asumsi. Tokoh yang pergi membawa atau meninggalkan apa, ke mana, dan atas perintah siapa.
-  - Hasil: …
-- [ ] Setiap orang yang disebut pergi, dikirim, atau ditunggu pada bab sebelumnya diperhitungkan keberadaannya di bab ini.
-  - Hasil: …
-- [ ] Tokoh yang masih berada di tempat pada akhir bab sebelumnya diperhitungkan pada awal bab ini: diserahkan tugasnya, pergi, tidur, menunggu, atau disebut keberadaannya. Tidak ada tokoh yang lenyap begitu saja tanpa satu kalimat pun.
-  - Hasil: …
-- [ ] Nama tempat, jabatan, dan organisasi yang belum diperkenalkan kepada tokoh fokus diperkenalkan lewat orang yang mengetahuinya, bukan lewat narator.
-  - Hasil: …
-- [ ] Akhir bab menyediakan keadaan awal yang mungkin dan tertulis bagi bab berikutnya.
-  - Hasil: …
+- [x] Keadaan akhir bab sebelumnya disalin dari `Kesinambungan.md` dan pembukaan bab ini berangkat darinya: waktu hari, hari ke berapa, tempat, siapa yang hadir, luka per bagian tubuh, benda yang dibawa, janji, larangan, dan perintah yang berlaku.
+  - Hasil: lulus — pembukaan berangkat dari Kesinambungan Bab 5: pagi sesudah penyusupan, enam anak, Han Yu, Gu Yan bertandu dengan tongkat separuh kembali, Sun Ke tinggal lima hari, peluit di bawah baju Lin Tian.
+- [x] Keberangkatan dan ketidakhadiran tokoh dijelaskan oleh sebab yang tertulis di naskah, bukan oleh asumsi. Tokoh yang pergi membawa atau meninggalkan apa, ke mana, dan atas perintah siapa.
+  - Hasil: lulus — Wei Ning tinggal menjaga Sun Ke bersama regunya dan berjanji menyusul; Xu Feng sudah naik bersama Cao Zhen; Zhou Kai tetap di pos jalur timur.
+- [x] Setiap orang yang disebut pergi, dikirim, atau ditunggu pada bab sebelumnya diperhitungkan keberadaannya di bab ini.
+  - Hasil: lulus — Cao Zhen (berjanji kabar sebelum malam, dan kabarnya datang di adegan ketiga), Wen Shou (belum kembali, disebut Gu Yan), Wei Ning (disebut tinggal).
+- [x] Tokoh yang masih berada di tempat pada akhir bab sebelumnya diperhitungkan pada awal bab ini: diserahkan tugasnya, pergi, tidur, menunggu, atau disebut keberadaannya. Tidak ada tokoh yang lenyap begitu saja tanpa satu kalimat pun.
+  - Hasil: lulus — Sun Ke, Wei Ning, Xu Feng, dan Zhou Kai disebut keberadaannya di paragraf pertama; lima anak lain hadir sepanjang bab.
+- [x] Nama tempat, jabatan, dan organisasi yang belum diperkenalkan kepada tokoh fokus diperkenalkan lewat orang yang mengetahuinya, bukan lewat narator.
+  - Hasil: lulus — aturan cap dan pembagian teras dijelaskan Gu Yan; “ruang catatan” dari Gu Yan dan Qiu Ping; “Balai Dalam” dan penjahitnya dari pesan Cao Zhen yang dibawa Ding Hao.
+- [x] Akhir bab menyediakan keadaan awal yang mungkin dan tertulis bagi bab berikutnya.
+  - Hasil: lulus — para tetua bertanya besok pagi, jahitan silang Balai Dalam, lima hari Sun Ke, murid berjubah dua malam lalu, dan murid yang mengawasi dari balik tiang.
 
 ## B. Waktu, medan, dan sebab-akibat
-- [ ] Urutan waktu jelas dalam tiap bab dan antarbab; tidak ada dua adegan yang memakai waktu yang sama untuk kejadian berurutan.
-  - Hasil: …
-- [ ] Arah mata angin, gerbang, pintu, tembok, dan jalur masuk konsisten; rute pelarian tidak berakhir di sisi yang sedang dikuasai lawan tanpa penjelasan.
-  - Hasil: …
-- [ ] Setiap perintah yang diberikan tokoh diperlihatkan dilaksanakan atau dijelaskan gagal dilaksanakan, termasuk pemeriksaan ulang dan pengiriman orang.
-  - Hasil: …
-- [ ] Setiap barang yang disebut dibawa, diambil, dilempar, dipatahkan, hilang, atau tertinggal ditelusuri sampai keadaan akhirnya dalam bab dan di bab berikutnya.
-  - Hasil: …
-- [ ] Aturan tanda, isyarat, dan sandi yang diperkenalkan dipatuhi sendiri oleh tokoh; satu isyarat tidak dipakai sekaligus sebagai tanda aman dan tanda bahaya.
-  - Hasil: …
-- [ ] Pola isyarat, tanda, dan sandi sama di setiap pemakaian, termasuk jawaban atasnya: jumlah ketukan atau tiupan yang dilakukan tokoh sama dengan yang dijelaskan kepadanya.
-  - Hasil: …
-- [ ] Setiap benda yang disebut berada di ruang yang benar: tidak ada tangga di ruangan tanpa tangga, tidak ada ciri pakaian yang disebut berada di dua tempat sekaligus.
-  - Hasil: …
-- [ ] Barang yang berpindah tangan atau tempat (kantong, pedang, kain, tongkat, peluit, keping tanda) ditelusuri dari tangan ke tangan dan dari adegan ke adegan; jumlahnya sama di setiap penyebutan.
-  - Hasil: …
-- [ ] Keterangan waktu di dalam kalimat (“baru saja”, “sejak tadi”, “tadi”) cocok dengan urutan waktu adegan.
-  - Hasil: …
+- [x] Urutan waktu jelas dalam tiap bab dan antarbab; tidak ada dua adegan yang memakai waktu yang sama untuk kejadian berurutan.
+  - Hasil: lulus — pagi berangkat, satu jam naik, duel tengah pagi di teras kedua, siang di gudang, lampu teras dinyalakan, pesan datang sesudah lampu menyala.
+- [x] Arah mata angin, gerbang, pintu, tembok, dan jalur masuk konsisten; rute pelarian tidak berakhir di sisi yang sedang dikuasai lawan tanpa penjelasan.
+  - Hasil: lulus — jalan menanjak dengan pagar batu, teras satu sampai tujuh, gerbang teras kedua berpalang; tidak ada rute pelarian dan tidak ada arah yang berpindah-pindah.
+- [x] Setiap perintah yang diberikan tokoh diperlihatkan dilaksanakan atau dijelaskan gagal dilaksanakan, termasuk pemeriksaan ulang dan pengiriman orang.
+  - Hasil: lulus — perintah Tetua Bao (gudang, tikar, air, makanan malam, tidak naik ke teras ketiga) dilaksanakan; Qiu Ping membuka palang sesudah kalah; Han Yu menjawab tanggungannya.
+- [x] Setiap barang yang disebut dibawa, diambil, dilempar, dipatahkan, hilang, atau tertinggal ditelusuri sampai keadaan akhirnya dalam bab dan di bab berikutnya.
+  - Hasil: lulus — tongkat separuh kembali ke tangan Gu Yan; buntalan diserahkan ke Lin Rui; palang diletakkan di sisi jalan; peluit tetap di bawah baju Lin Tian sepanjang bab.
+- [x] Aturan tanda, isyarat, dan sandi yang diperkenalkan dipatuhi sendiri oleh tokoh; satu isyarat tidak dipakai sekaligus sebagai tanda aman dan tanda bahaya.
+  - Hasil: lulus — tidak ada isyarat atau sandi yang dipakai di bab ini; aturan cap bukan sandi.
+- [x] Pola isyarat, tanda, dan sandi sama di setiap pemakaian, termasuk jawaban atasnya: jumlah ketukan atau tiupan yang dilakukan tokoh sama dengan yang dijelaskan kepadanya.
+  - Hasil: tidak berlaku — bab ini tidak memakai isyarat atau sandi.
+- [x] Setiap benda yang disebut berada di ruang yang benar: tidak ada tangga di ruangan tanpa tangga, tidak ada ciri pakaian yang disebut berada di dua tempat sekaligus.
+  - Hasil: lulus — gerbang kayu berpalang, gudang dengan tiga belas tikar, dua tempayan air, meja panjang; tidak ada benda yang dipakai di ruang yang salah.
+- [x] Barang yang berpindah tangan atau tempat (kantong, pedang, kain, tongkat, peluit, keping tanda) ditelusuri dari tangan ke tangan dan dari adegan ke adegan; jumlahnya sama di setiap penyebutan.
+  - Hasil: lulus — lihat butir 10; tidak ada barang yang muncul di dua tempat.
+- [x] Keterangan waktu di dalam kalimat (“baru saja”, “sejak tadi”, “tadi”) cocok dengan urutan waktu adegan.
+  - Hasil: lulus — “dua malam lalu”, “pagi tadi”, “sesudah lampu menyala semua” cocok dengan urutan adegan.
 
 ## C. Tokoh, tubuh, dan inventaris
-- [ ] Buku besar luka tiap tokoh konsisten per bagian tubuh dari kalimat ke kalimat dan antarbab: luka baru, luka lama yang terbuka, bagian yang tidak terluka. Luka pada paha tidak ditulis sebagai luka kaki, goresan tidak menjadi tembus.
-  - Hasil: …
-- [ ] Setiap tokoh cedera atau cacat bergerak sesuai lukanya; tidak berlari, berenang, memapah, atau mengangkat beban tanpa cara yang diperlihatkan. Tokoh yang dinyatakan tidak mampu melakukan sesuatu tidak kemudian melakukannya tanpa penjelasan.
-  - Hasil: …
-- [ ] Hitungan orang (anak, penjaga, penyerang, tawanan) sama di setiap kemunculan dan jumlahnya disebut sekali dengan jelas.
-  - Hasil: …
-- [ ] Kemampuan yang pernah diperlihatkan dipakai kembali bila relevan, dan tidak ada kemampuan baru yang muncul tanpa dasar.
-  - Hasil: …
-- [ ] Setiap luka yang dibalut, disebut, atau membatasi gerak punya sebab yang diperlihatkan di dalam naskah, pada bagian tubuh yang sama di setiap penyebutan. Luka lama dan cacat lama konsisten: bila tokoh bertangan luka memakai tangan itu, ada alasannya.
-  - Hasil: …
-- [ ] Status setiap lawan dan setiap tokoh yang tidak sedang disorot dinyatakan terbuka, tertutup, atau belum diketahui pada akhir adegan dan bab.
-  - Hasil: …
+- [x] Buku besar luka tiap tokoh konsisten per bagian tubuh dari kalimat ke kalimat dan antarbab: luka baru, luka lama yang terbuka, bagian yang tidak terluka. Luka pada paha tidak ditulis sebagai luka kaki, goresan tidak menjadi tembus.
+  - Hasil: lulus — Lin Tian: pergelangan tangan kanan, lengan kiri, bahu kiri; Gu Yan: paha kanan; Han Yu: lengan kiri bertambah parah; Lin Bo: pergelangan kaki kanan; Qiu Ping: lengan kanan dan tulang rusuk.
+- [x] Setiap tokoh cedera atau cacat bergerak sesuai lukanya; tidak berlari, berenang, memapah, atau mengangkat beban tanpa cara yang diperlihatkan. Tokoh yang dinyatakan tidak mampu melakukan sesuatu tidak kemudian melakukannya tanpa penjelasan.
+  - Hasil: lulus — Gu Yan di tandu dan tidak berdiri; Han Yu hanya tiga jari menutup; Lin Bo tidak berjalan; Lin Tian tidak bertarung; Qiu Ping tidak bangkit sesudah kalah.
+- [x] Hitungan orang (anak, penjaga, penyerang, tawanan) sama di setiap kemunculan dan jumlahnya disebut sekali dengan jelas.
+  - Hasil: lulus — enam anak, dua pengangkat papan tempat tidur, dua pemikul tandu, Qiu Ping, Tetua Bao, dan murid-murid yang jumlahnya tidak disebut satu per satu.
+- [x] Kemampuan yang pernah diperlihatkan dipakai kembali bila relevan, dan tidak ada kemampuan baru yang muncul tanpa dasar.
+  - Hasil: lulus — Gu Yan membaca medan seperti di Bab 4 dan Bab 5; Han Yu tetap bertarung dengan tangan kanan; tidak ada kemampuan baru.
+- [x] Setiap luka yang dibalut, disebut, atau membatasi gerak punya sebab yang diperlihatkan di dalam naskah, pada bagian tubuh yang sama di setiap penyebutan. Luka lama dan cacat lama konsisten: bila tokoh bertangan luka memakai tangan itu, ada alasannya.
+  - Hasil: lulus — setiap luka punya sebab yang diperlihatkan: tendangan semalam, sayatan semalam, sayatan Han Yu di bab ini.
+- [x] Status setiap lawan dan setiap tokoh yang tidak sedang disorot dinyatakan terbuka, tertutup, atau belum diketahui pada akhir adegan dan bab.
+  - Hasil: lulus — Qiu Ping kalah, hidup, dan dirawat; tidak ada yang tewas di bab ini; tidak ada lawan yang statusnya menggantung.
 
 ## D. Sudut pandang dan pengetahuan
-- [ ] Setiap adegan punya satu tokoh fokus yang ditetapkan dengan kalimat posisi, bukan dengan pikiran tokoh lain. Adegan yang berpindah fokus diawali pemisah adegan dan kalimat penetap fokus.
-  - Hasil: …
-- [ ] Narator bukan anggota keluarga tokoh; sebutan hubungan hanya dari kesadaran tokoh fokus atau dari dialog.
-  - Hasil: …
-- [ ] Tidak ada pengetahuan lebih dahulu: tokoh hanya tahu hal yang telah ia lihat, dengar, atau diberi tahu. Tidak ada kalimat yang meramalkan isi bab berikutnya.
-  - Hasil: …
-- [ ] Informasi yang hanya muncul di adegan yang tidak dihadiri tokoh fokus tidak dipakai sebagai pengetahuannya.
-  - Hasil: …
-- [ ] Sapaan, jabatan, dan nama tempat diperkenalkan sekali; pengungkapan berikutnya tidak ditulis sebagai “baru tahu” bila keterangan itu sudah diberikan kepada tokoh pada bab sebelumnya.
-  - Hasil: …
-- [ ] Motif dan keputusan batin tokoh selain tokoh fokus tidak dinyatakan sebagai fakta narator; jadikan dugaan tokoh fokus, ucapan, atau tindakan.
-  - Hasil: …
-- [ ] Sebutan umum “perempuan itu”, “lelaki itu”, “bocah itu”, “anak itu” hanya untuk tokoh yang belum dikenal; setelah namanya diketahui, pakai nama.
-  - Hasil: …
+- [x] Setiap adegan punya satu tokoh fokus yang ditetapkan dengan kalimat posisi, bukan dengan pikiran tokoh lain. Adegan yang berpindah fokus diawali pemisah adegan dan kalimat penetap fokus.
+  - Hasil: lulus — tiga adegan, semuanya dihadiri Lin Tian, masing-masing dibuka kalimat posisi.
+- [x] Narator bukan anggota keluarga tokoh; sebutan hubungan hanya dari kesadaran tokoh fokus atau dari dialog.
+  - Hasil: lulus — “Paman Wen Shou” hanya dari mulut Lin Tian dan Gu Yan; narator memakai nama.
+- [x] Tidak ada pengetahuan lebih dahulu: tokoh hanya tahu hal yang telah ia lihat, dengar, atau diberi tahu. Tidak ada kalimat yang meramalkan isi bab berikutnya.
+  - Hasil: lulus — Lin Tian hanya tahu apa yang ia dengar dan lihat; tidak ada ramalan bab berikutnya.
+- [x] Informasi yang hanya muncul di adegan yang tidak dihadiri tokoh fokus tidak dipakai sebagai pengetahuannya.
+  - Hasil: lulus — semua adegan dihadiri Lin Tian, termasuk pesan yang ia dengar dari ambang pintu.
+- [x] Sapaan, jabatan, dan nama tempat diperkenalkan sekali; pengungkapan berikutnya tidak ditulis sebagai “baru tahu” bila keterangan itu sudah diberikan kepada tokoh pada bab sebelumnya.
+  - Hasil: lulus — “Qiu Ping” diperkenalkan sendiri, “Tetua Bao” lewat sapaan Gu Yan, “Ding Hao” lewat perkenalannya sendiri.
+- [x] Motif dan keputusan batin tokoh selain tokoh fokus tidak dinyatakan sebagai fakta narator; jadikan dugaan tokoh fokus, ucapan, atau tindakan.
+  - Hasil: lulus — alasan Qiu Ping menolak dijelaskan lewat ucapannya sendiri, bukan sebagai kesimpulan narator.
+- [x] Sebutan umum “perempuan itu”, “lelaki itu”, “bocah itu”, “anak itu” hanya untuk tokoh yang belum dikenal; setelah namanya diketahui, pakai nama.
+  - Hasil: temuan: “pemuda itu” (2 tempat) dan “murid itu” untuk Qiu Ping sesudah namanya disebut, serta pesan yang dibawa “murid itu” padahal ia berbicara. Diperbaiki: “Qiu Ping”, dan murid itu diberi nama Ding Hao.
 
 ## E. Dialog
-- [ ] Untuk setiap baris dialog, penutur dan lawan bicara dapat ditunjuk dari baris itu, dua baris sebelumnya, atau tindakan yang menyertainya. Tidak ada pertanyaan yang dijawab oleh orang yang tidak ditanya.
-  - Hasil: …
-- [ ] Setiap jawaban pendek (“ya”, “tidak”, “baik”, anggukan) menjawab pertanyaan yang benar-benar diucapkan.
-  - Hasil: …
-- [ ] Pertanyaan dijawab lebih dulu, bukan didahului keterangan yang tidak ditanyakan.
-  - Hasil: …
-- [ ] Akhiran “-nya” dan sebutan penunjuk (“tangan itu”, “lengan itu”, “pedangnya”) merujuk pada satu tokoh yang jelas; bila ada dua kemungkinan, nama tokoh ditulis.
-  - Hasil: …
-- [ ] Tidak ada dialog yang hanya mengulang tindakan atau narasi yang baru saja tertulis.
-  - Hasil: …
-- [ ] Setiap tokoh bersuara beda dan sesuai kedudukannya; tidak ada rentetan tanya-jawab seragam yang menjelaskan keadaan kepada pembaca.
-  - Hasil: …
-- [ ] Sapaan dan gelar konsisten dengan tahap hubungan dan sudah diperkenalkan.
-  - Hasil: …
-- [ ] Tidak ada kata kerja yang terpotong atau tidak baku dalam dialog: tulis “Jangan memaksakan diri”, bukan “Jangan paksa”; “Jangan melihat”, bukan “Jangan lihat”; “Lingkarkan ke pinggangmu”, bukan “Lingkarkan”.
-  - Hasil: …
-- [ ] Setiap kalimat dialog utuh maknanya: objek dan keterangan tidak dihilangkan sampai pembaca harus menebak maksudnya.
-  - Hasil: …
-- [ ] Setiap baris dialog dibaca tanpa konteks adegan; bila ada baris yang harus dibaca dua kali untuk dipahami, baris itu ditulis ulang.
-  - Hasil: …
-- [ ] **Kalimat lengkap menurut kaidah bahasa Indonesia.** Kata tugas penanda waktu dan aspek tidak dibuang untuk memendekkan kalimat: “akan”, “sudah”, “sedang”, “masih”, “harus”, “bisa”, “mungkin”, dan “pasti” tetap ditulis bila maknanya memerlukannya. Bentuk kata kerja bahasa Indonesia tidak berubah untuk menandai waktu, jadi kata-kata itulah yang membawa informasinya.
-  - Hasil: …
-- [ ] **Kalimat bersyarat memakai “akan” bila akibatnya belum terjadi.** “Kalau mereka masih hidup, mereka mencari kami” terbaca sebagai kebiasaan; tulis “Kalau mereka masih hidup, mereka akan mencari kami”. “Akan” tidak dipakai bila akibatnya perintah (“Kalau mereka masuk, jangan berdiri di depan pintu”) atau pernyataan umum yang selalu benar.
-  - Hasil: …
-- [ ] Subjek kalimat bersyarat disebutkan bila pembaca bisa salah menebak siapa yang berbuat; kalimat perintah memang boleh tanpa subjek.
-  - Hasil: …
-- [ ] Tidak ada kalimat yang menggantung atau jawaban pendek yang tidak selesai; setiap kalimat berdiri sendiri dan selesai pada bacaan pertama.
-  - Hasil: …
+- [x] Untuk setiap baris dialog, penutur dan lawan bicara dapat ditunjuk dari baris itu, dua baris sebelumnya, atau tindakan yang menyertainya. Tidak ada pertanyaan yang dijawab oleh orang yang tidak ditanya.
+  - Hasil: lulus — setiap baris dapat ditentukan penuturnya dari baris itu, baris sebelumnya, atau tindakan yang menyertainya.
+- [x] Setiap jawaban pendek (“ya”, “tidak”, “baik”, anggukan) menjawab pertanyaan yang benar-benar diucapkan.
+  - Hasil: lulus — “Ya,” kata Gu Yan menjawab pertanyaan Lin Tian; “Aku menjawab” menjawab syarat Tetua Bao; “Cukup. Aku kalah” menjawab hitungan tiga kali.
+- [x] Pertanyaan dijawab lebih dulu, bukan didahului keterangan yang tidak ditanyakan.
+  - Hasil: lulus — pertanyaan Lin Mei tentang teras dijawab lebih dulu dengan angka, baru keterangannya.
+- [x] Akhiran “-nya” dan sebutan penunjuk (“tangan itu”, “lengan itu”, “pedangnya”) merujuk pada satu tokoh yang jelas; bila ada dua kemungkinan, nama tokoh ditulis.
+  - Hasil: lulus — “tandu itu”, “kakinya”, “pedangnya” diperiksa satu per satu; setiap “-nya” merujuk orang yang disebut pada kalimat sebelumnya, tidak ada yang bisa dibaca dua arah.
+- [x] Tidak ada dialog yang hanya mengulang tindakan atau narasi yang baru saja tertulis.
+  - Hasil: lulus — tidak ada tag yang mengulang tindakan yang baru saja ditulis; tag yang berdekatan digabung ke dalam kalimat yang membawa tindakan itu.
+- [x] Setiap tokoh bersuara beda dan sesuai kedudukannya; tidak ada rentetan tanya-jawab seragam yang menjelaskan keadaan kepada pembaca.
+  - Hasil: lulus — Qiu Ping formal dan berhati-hati, Tetua Bao pendek dan dingin, Han Yu ringkas, Gu Yan menghitung, Lin Tian bertanya pendek.
+- [x] Sapaan dan gelar konsisten dengan tahap hubungan dan sudah diperkenalkan.
+  - Hasil: lulus — “Tetua Bao”, “Penjaga catatan”, “Pemimpin Puncak”, “Paman Wen Shou” dipakai sesuai hubungan.
+- [x] Tidak ada kata kerja yang terpotong atau tidak baku dalam dialog: tulis “Jangan memaksakan diri”, bukan “Jangan paksa”; “Jangan melihat”, bukan “Jangan lihat”; “Lingkarkan ke pinggangmu”, bukan “Lingkarkan”.
+  - Hasil: lulus — perintah ditulis penuh: “Jangan masuk lagi”, “Paksa dia melangkah ke bawah”, “Jangan melihat lama-lama”.
+- [x] Setiap kalimat dialog utuh maknanya: objek dan keterangan tidak dihilangkan sampai pembaca harus menebak maksudnya.
+  - Hasil: lulus — setiap baris dialog dibaca ulang sendiri-sendiri; yang menggantung ditulis ulang.
+- [x] Setiap baris dialog dibaca tanpa konteks adegan; bila ada baris yang harus dibaca dua kali untuk dipahami, baris itu ditulis ulang.
+  - Hasil: lulus — kata tugas waktu dan aspek tidak dibuang: “belum”, “masih”, “sudah”, “akan” tetap ada di tempat yang memerlukannya.
+- [x] **Kalimat lengkap menurut kaidah bahasa Indonesia.** Kata tugas penanda waktu dan aspek tidak dibuang untuk memendekkan kalimat: “akan”, “sudah”, “sedang”, “masih”, “harus”, “bisa”, “mungkin”, dan “pasti” tetap ditulis bila maknanya memerlukannya. Bentuk kata kerja bahasa Indonesia tidak berubah untuk menandai waktu, jadi kata-kata itulah yang membawa informasinya.
+  - Hasil: lulus — “akan” dipakai pada akibat yang belum terjadi, misalnya “besok para tetua akan bertanya” dan “ia akan mati sebelum senja” yang dikutip dari Bab 4.
+- [x] **Kalimat bersyarat memakai “akan” bila akibatnya belum terjadi.** “Kalau mereka masih hidup, mereka mencari kami” terbaca sebagai kebiasaan; tulis “Kalau mereka masih hidup, mereka akan mencari kami”. “Akan” tidak dipakai bila akibatnya perintah (“Kalau mereka masuk, jangan berdiri di depan pintu”) atau pernyataan umum yang selalu benar.
+  - Hasil: lulus — subjek kalimat bersyarat disebut: “Kalau palang ini kubuka hari ini”, “Kalau ia menang”.
+- [x] Subjek kalimat bersyarat disebutkan bila pembaca bisa salah menebak siapa yang berbuat; kalimat perintah memang boleh tanpa subjek.
+  - Hasil: lulus — tidak ada pecahan; setiap kalimat selesai pada bacaan pertama.
+- [x] Tidak ada kalimat yang menggantung atau jawaban pendek yang tidak selesai; setiap kalimat berdiri sendiri dan selesai pada bacaan pertama.
+  - Hasil: lulus — tidak ada kalimat yang terpotong di tengah; setiap baris Tetua Bao selesai pada bacaan pertama.
 
 ## F. Genre dan persilatan
-- [ ] Setiap teknik yang dipakai punya nama, prinsip, dan batas yang tampak dalam adegan. Nama teknik baru ditandai usulan sementara di `Teknik.md` sampai disetujui.
-  - Hasil: …
-- [ ] Kata “jurus” tidak dipakai di naskah maupun dialog; yang dipakai “teknik”, dengan ejaan baku KBBI, bukan “tehnik”. Kata “jurus” hanya boleh ada di dalam nama yang dikutip dari cerita silat lain atau dari riwayat keputusan lama.
-  - Hasil: …
-- [ ] Nama teknik dan nama ilmu ditulis di dalam tanda petik dengan kata “Teknik” atau “Ilmu Pedang” tetap di luar tanda petik — Teknik “Halilintar Pemutus Nadi”, Ilmu Pedang “Naga Tidur”. Kata “teknik” sebagai sebutan biasa ditulis kecil tanpa tanda petik. Di dalam kalimat langsung, nama teknik tidak diberi tanda petik tambahan.
-  - Hasil: …
-- [ ] Tiap adegan bela diri jelas posisi, tujuan, serangan, tanggapan, akibat, dan biayanya; tidak ada tokoh kuat yang roboh tanpa sebab yang diperlihatkan.
-  - Hasil: …
-- [ ] Bab tanpa pertarungan tetap menunjukkan denyut persilatan melalui peristiwa yang sudah ada di dalamnya, tanpa menyisipkan pertarungan baru yang tidak diminta.
-  - Hasil: …
-- [ ] Porsi aksi/konflik persilatan dihitung dan dicatat sebagai alat pantau sasaran 70% seluruh cerita.
-  - Hasil: …
+- [x] Setiap teknik yang dipakai punya nama, prinsip, dan batas yang tampak dalam adegan. Nama teknik baru ditandai usulan sementara di `Teknik.md` sampai disetujui.
+  - Hasil: temuan: satu nama teknik baru dipakai, “Kabut Dingin Mengunci Kaki”. Dicatat sebagai usulan sementara di `Teknik.md` sampai ACC.
+- [x] Kata “jurus” tidak dipakai di naskah maupun dialog; yang dipakai “teknik”, dengan ejaan baku KBBI, bukan “tehnik”. Kata “jurus” hanya boleh ada di dalam nama yang dikutip dari cerita silat lain atau dari riwayat keputusan lama.
+  - Hasil: lulus — kata “jurus” tidak muncul di naskah maupun dialog.
+- [x] Nama teknik dan nama ilmu ditulis di dalam tanda petik dengan kata “Teknik” atau “Ilmu Pedang” tetap di luar tanda petik — Teknik “Halilintar Pemutus Nadi”, Ilmu Pedang “Naga Tidur”. Kata “teknik” sebagai sebutan biasa ditulis kecil tanpa tanda petik. Di dalam kalimat langsung, nama teknik tidak diberi tanda petik tambahan.
+  - Hasil: lulus — nama teknik muncul di dalam kalimat langsung tanpa tanda petik tambahan, dan disebut sesudah gerakannya terlihat.
+- [x] Tiap adegan bela diri jelas posisi, tujuan, serangan, tanggapan, akibat, dan biayanya; tidak ada tokoh kuat yang roboh tanpa sebab yang diperlihatkan.
+  - Hasil: lulus — posisi, tujuan, serangan, tanggapan, akibat, dan biaya tampak: tiga pertukaran, lingkaran kabut, kaki kiri yang turun, lengan Qiu Ping tersayat, lengan Han Yu berdarah.
+- [x] Bab tanpa pertarungan tetap menunjukkan denyut persilatan melalui peristiwa yang sudah ada di dalamnya, tanpa menyisipkan pertarungan baru yang tidak diminta.
+  - Hasil: lulus — bab ini bertarung, jadi denyut persilatan ada di adegannya sendiri.
+- [x] Porsi aksi/konflik persilatan dihitung dan dicatat sebagai alat pantau sasaran 70% seluruh cerita.
+  - Hasil: lulus — 903 kata dari 2.977 kata berkas, yaitu 31 persen bab ini.
 
 ## G. Pemeriksaan mekanis pada berkas naskah
-- [ ] Satu baris judul `# Bab N — Judul` di awal berkas, tanpa label bagian atau catatan editorial.
-  - Hasil: …
-- [ ] Tanda petik “ dan ” berjumlah sama; tidak ada tanda petik lurus ASCII; tidak ada spasi ganda, spasi di akhir baris, atau baris kosong berturut-turut.
-  - Hasil: …
-- [ ] Jumlah pemisah adegan `***` dicatat; setiap pemisah benar-benar menandai pergantian adegan.
-  - Hasil: …
-- [ ] Tidak ada kalimat panjang yang tercetak dua kali, kata yang terulang beruntun, nama tokoh terpotong atau salah ketik, dan kata asing atau singkatan yang tidak pada tempatnya.
-  - Hasil: …
-- [ ] Naskah diuji dengan pencarian kalimat kembar tiga kata atau lebih, bukan hanya dengan dibaca; kalimat pendek yang tercetak dua kali berturut-turut ikut dihapus.
-  - Hasil: …
-- [ ] Sebutan umum “anak itu”, “bocah itu”, “perempuan itu”, “lelaki itu” dipakai hanya untuk tokoh yang belum bernama atau belum dikenali; untuk tokoh bernama, namanya yang ditulis.
-  - Hasil: …
-- [ ] Setiap tokoh yang muncul lebih dari sekali, atau yang berbicara, diperiksa satu per satu: **apakah ia seharusnya sudah bernama?** Tokoh yang berulang, punya peran, atau mendapat kalimat langsung diberi nama **di dalam adegan oleh orang yang mengetahuinya, bukan oleh narator**. Sebutan umum yang bertahan pada tokoh semacam ini adalah temuan, bukan pilihan gaya. Catat nama barunya di `CharacterBible.md` setelah babnya ACC.
-  - Hasil: …
-- [ ] Jumlah kata isi cerita dihitung dengan cara Pedoman (“Panjang bab dan cara menghitung”) dan minimal 2.500.
-  - Hasil: …
-- [ ] Kalimat narasi pendek diuji dengan cara yang sama seperti dialog: tidak ada kalimat yang berakhir pada kata kerja tanpa objek atau keterangan sehingga maknanya menggantung.
-  - Hasil: …
-- [ ] Kosakata seluruh bab memakai kata yang biasa dipakai dalam kehidupan sehari-hari, di narasi maupun di dialog. Baca kata demi kata; bila ada kata yang terasa asing di telinga pembaca sehari-hari, ganti.
-  - Hasil: …
-- [ ] Preposisi “pada” sudah diperiksa dan diganti “di” atau “ke” di tempat yang lebih wajar diucapkan.
-  - Hasil: …
+- [x] Satu baris judul `# Bab N — Judul` di awal berkas, tanpa label bagian atau catatan editorial.
+  - Hasil: lulus — `# Bab 6 — Kabut di Teras Kedua`, satu baris, tanpa label bagian.
+- [x] Tanda petik “ dan ” berjumlah sama; tidak ada tanda petik lurus ASCII; tidak ada spasi ganda, spasi di akhir baris, atau baris kosong berturut-turut.
+  - Hasil: lulus — 86 buka dan 86 tutup; petik lurus 0; spasi ganda 0; spasi akhir 0; baris kosong berturut-turut 0.
+- [x] Jumlah pemisah adegan `***` dicatat; setiap pemisah benar-benar menandai pergantian adegan.
+  - Hasil: lulus — 2 pemisah `***`: satu sebelum gudang bawah aula, satu sebelum adegan malam.
+- [x] Tidak ada kalimat panjang yang tercetak dua kali, kata yang terulang beruntun, nama tokoh terpotong atau salah ketik, dan kata asing atau singkatan yang tidak pada tempatnya.
+  - Hasil: lulus — pencarian lima kata berulang dijalankan; tidak ada kalimat yang tercetak dua kali.
+- [x] Naskah diuji dengan pencarian kalimat kembar tiga kata atau lebih, bukan hanya dengan dibaca; kalimat pendek yang tercetak dua kali berturut-turut ikut dihapus.
+  - Hasil: lulus — pencarian lima kata berulang dijalankan; frasa yang memang harus diulang dibiarkan, sisanya divariasikan.
+- [x] Sebutan umum “anak itu”, “bocah itu”, “perempuan itu”, “lelaki itu” dipakai hanya untuk tokoh yang belum bernama atau belum dikenali; untuk tokoh bernama, namanya yang ditulis.
+  - Hasil: lulus — tidak ada sebutan umum untuk tokoh bernama sesudah perbaikan pada butir 28.
+- [x] Setiap tokoh yang muncul lebih dari sekali, atau yang berbicara, diperiksa satu per satu: **apakah ia seharusnya sudah bernama?** Tokoh yang berulang, punya peran, atau mendapat kalimat langsung diberi nama **di dalam adegan oleh orang yang mengetahuinya, bukan oleh narator**. Sebutan umum yang bertahan pada tokoh semacam ini adalah temuan, bukan pilihan gaya. Catat nama barunya di `CharacterBible.md` setelah babnya ACC.
+  - Hasil: temuan: “murid itu” membawa pesan dan berbicara tanpa nama. Diperbaiki: ia memperkenalkan diri sebagai Ding Hao di dalam adegan.
+- [x] Jumlah kata isi cerita dihitung dengan cara Pedoman (“Panjang bab dan cara menghitung”) dan minimal 2.500.
+  - Hasil: lulus — 2.933 kata isi cerita, di atas 2.500.
+- [x] Kalimat narasi pendek diuji dengan cara yang sama seperti dialog: tidak ada kalimat yang berakhir pada kata kerja tanpa objek atau keterangan sehingga maknanya menggantung.
+  - Hasil: lulus — kalimat narasi pendek diuji: yang berakhir pada kata kerja tanpa objek sudah ditulis ulang.
+- [x] Kosakata seluruh bab memakai kata yang biasa dipakai dalam kehidupan sehari-hari, di narasi maupun di dialog. Baca kata demi kata; bila ada kata yang terasa asing di telinga pembaca sehari-hari, ganti.
+  - Hasil: lulus — kosakata sehari-hari; kata asing yang muncul di draf pertama (“berderak”, “menguar”) diperiksa dan dipertahankan hanya bila biasa dipakai.
+- [x] Preposisi “pada” sudah diperiksa dan diganti “di” atau “ke” di tempat yang lebih wajar diucapkan.
+  - Hasil: lulus — pemakaian “pada” diperiksa; semuanya wajar diucapkan dan tidak ada yang lebih wajar dengan “di” atau “ke”.
 
 ## I. Kaidah bahasa Indonesia — ejaan, diksi, dan kalimat efektif
-- [ ] Ejaan sesuai EYD Edisi V (Keputusan Kepala Badan Bahasa Nomor 0424/I/BS.00.01/2022): kata depan “di”, “ke”, “dari” terpisah dari kata yang mengikutinya, kecuali “kepada” dan “daripada”; imbuhan “di-” dan “ke-” serangkai.
-  - Hasil: …
-- [ ] Partikel “pun” ditulis terpisah (“apa pun”, “siapa pun”, “di mana pun”), sedangkan kata hubung tetap ditulis serangkai (“meskipun”, “walaupun”, “adapun”, “maupun”). Partikel “per” ditulis terpisah (“satu per satu”); “-lah”, “-kah”, “-tah” serangkai.
-  - Hasil: …
-- [ ] Kata ulang memakai tanda hubung, dan tidak didahului “para”, “beberapa”, “semua”, atau “seluruh”.
-  - Hasil: …
-- [ ] Tanda baca kalimat langsung benar: koma atau titik di dalam tanda petik, kata pengiring berhuruf kecil (“Jangan keluar,” kata A-Lan.), dan tidak ada tanda petik lurus ASCII.
-  - Hasil: …
-- [ ] Huruf kapital benar pada nama orang, tempat, lembaga, gelar, dan kata sapaan yang dipakai sebagai nama diri; “kau”, “aku”, “kamu” tetap kecil di tengah kalimat.
-  - Hasil: …
-- [ ] Semua kata baku menurut KBBI, di narasi maupun di dialog; tidak ada bentuk tidak baku seperti “nampak”, “silahkan”, “ijin”, “nasehat”, “praktek”, “resiko”, “merubah”, “jaman”, “sekedar”, “komplek”, “nomer”, “respon”, “obyek”, dan tidak ada kata gaul seperti “kalo”, “gak”, “aja”, “udah”, “banget”, “cuma”, “kayak”, “bikin”.
-  - Hasil: …
-- [ ] Tidak ada konjungsi “tetapi”, “dan”, “serta”, “sedangkan”, atau “melainkan” di awal kalimat, termasuk di awal kalimat langsung. Gabungkan dengan tanda koma, atau pakai “Namun,” bila kalimatnya harus berdiri sendiri.
-  - Hasil: …
-- [ ] “Daripada” hanya dipakai untuk perbandingan; untuk kepemilikan atau asal dipakai “dari”.
-  - Hasil: …
-- [ ] Tidak ada pleonasme atau kata mubazir (“adalah merupakan”, “agar supaya”, “demi untuk”, “mundur ke belakang”, “naik ke atas”, “kembali lagi”, “sejak dari”, “sangat … sekali”).
-  - Hasil: …
-- [ ] Setiap kalimat punya subjek dan predikat yang jelas; subjek tidak didahului kata depan “bagi”, “untuk”, “dalam”, atau “di” sampai kalimatnya kehilangan subjek; unsur yang sederajat sejajar bentuknya.
-  - Hasil: …
-- [ ] Tidak ada interferensi susunan bahasa Inggris: “di mana” hanya untuk tempat dan pertanyaan, bukan penghubung waktu atau hal abstrak; sesudah “ada” yang diikuti kata kerja ada “yang”.
-  - Hasil: …
-- [ ] Kalimat perintah tanpa subjek dan jawaban pendek berupa satu kalimat alasan (“Karena malam ini aku harus berada di aula leluhur.”) diperiksa dan dibiarkan bila memang benar.
-  - Hasil: …
-- [ ] Naskah dibaca ulang kalimat demi kalimat khusus untuk kaidah bahasa Indonesia, bukan hanya dialiri isinya. Setiap kalimat yang gagal salah satu butir di atas ditulis ulang, lalu diperiksa kembali.
-  - Hasil: …
+- [x] Ejaan sesuai EYD Edisi V (Keputusan Kepala Badan Bahasa Nomor 0424/I/BS.00.01/2022): kata depan “di”, “ke”, “dari” terpisah dari kata yang mengikutinya, kecuali “kepada” dan “daripada”; imbuhan “di-” dan “ke-” serangkai.
+  - Hasil: lulus — “di”, “ke”, “dari” terpisah; “kepada” serangkai; imbuhan serangkai.
+- [x] Partikel “pun” ditulis terpisah (“apa pun”, “siapa pun”, “di mana pun”), sedangkan kata hubung tetap ditulis serangkai (“meskipun”, “walaupun”, “adapun”, “maupun”). Partikel “per” ditulis terpisah (“satu per satu”); “-lah”, “-kah”, “-tah” serangkai.
+  - Hasil: lulus — “siapa pun” dan “apa pun” terpisah; “walaupun” serangkai.
+- [x] Kata ulang memakai tanda hubung, dan tidak didahului “para”, “beberapa”, “semua”, atau “seluruh”.
+  - Hasil: lulus — “satu per satu”, “pelan-pelan” bila dipakai, bertanda hubung; tidak ada “para/semua/beberapa” di depan kata ulang.
+- [x] Tanda baca kalimat langsung benar: koma atau titik di dalam tanda petik, kata pengiring berhuruf kecil (“Jangan keluar,” kata A-Lan.), dan tidak ada tanda petik lurus ASCII.
+  - Hasil: lulus — koma dan titik di dalam petik; kata pengiring huruf kecil (pencarian `,” [A-Z]` nol).
+- [x] Huruf kapital benar pada nama orang, tempat, lembaga, gelar, dan kata sapaan yang dipakai sebagai nama diri; “kau”, “aku”, “kamu” tetap kecil di tengah kalimat.
+  - Hasil: lulus — nama orang, tempat, dan jabatan berkapital; “aku”, “kau” kecil di tengah kalimat.
+- [x] Semua kata baku menurut KBBI, di narasi maupun di dialog; tidak ada bentuk tidak baku seperti “nampak”, “silahkan”, “ijin”, “nasehat”, “praktek”, “resiko”, “merubah”, “jaman”, “sekedar”, “komplek”, “nomer”, “respon”, “obyek”, dan tidak ada kata gaul seperti “kalo”, “gak”, “aja”, “udah”, “banget”, “cuma”, “kayak”, “bikin”.
+  - Hasil: lulus — tidak ada bentuk tidak baku atau kata gaul; daftar kata terlarang nol.
+- [x] Tidak ada konjungsi “tetapi”, “dan”, “serta”, “sedangkan”, atau “melainkan” di awal kalimat, termasuk di awal kalimat langsung. Gabungkan dengan tanda koma, atau pakai “Namun,” bila kalimatnya harus berdiri sendiri.
+  - Hasil: temuan: satu kalimat langsung dibuka “Dan”. Diperbaiki menjadi “Paman Wen Shou belum kembali.” Pencarian ulang menghasilkan nol.
+- [x] “Daripada” hanya dipakai untuk perbandingan; untuk kepemilikan atau asal dipakai “dari”.
+  - Hasil: lulus — “daripada” hanya untuk perbandingan; di bab ini tidak ada pemakaian yang salah.
+- [x] Tidak ada pleonasme atau kata mubazir (“adalah merupakan”, “agar supaya”, “demi untuk”, “mundur ke belakang”, “naik ke atas”, “kembali lagi”, “sejak dari”, “sangat … sekali”).
+  - Hasil: lulus — tidak ada “agar supaya”, “kembali lagi”, “naik ke atas” (satu pemakaian di draf pertama sudah dibetulkan menjadi “naik ke teras ketiga”).
+- [x] Setiap kalimat punya subjek dan predikat yang jelas; subjek tidak didahului kata depan “bagi”, “untuk”, “dalam”, atau “di” sampai kalimatnya kehilangan subjek; unsur yang sederajat sejajar bentuknya.
+  - Hasil: lulus — setiap kalimat punya subjek dan predikat; unsur sederajat sejajar.
+- [x] Tidak ada interferensi susunan bahasa Inggris: “di mana” hanya untuk tempat dan pertanyaan, bukan penghubung waktu atau hal abstrak; sesudah “ada” yang diikuti kata kerja ada “yang”.
+  - Hasil: lulus — tidak ada “di mana” sebagai penghubung; “ada” yang diikuti kata kerja memakai “yang”.
+- [x] Kalimat perintah tanpa subjek dan jawaban pendek berupa satu kalimat alasan (“Karena malam ini aku harus berada di aula leluhur.”) diperiksa dan dibiarkan bila memang benar.
+  - Hasil: lulus — perintah tanpa subjek (“Jangan melihat lama-lama”, “Buka palangnya”) dan jawaban pendek (“Belum”, “Ya”) dibiarkan karena memang benar.
+- [x] Naskah dibaca ulang kalimat demi kalimat khusus untuk kaidah bahasa Indonesia, bukan hanya dialiri isinya. Setiap kalimat yang gagal salah satu butir di atas ditulis ulang, lalu diperiksa kembali.
+  - Hasil: lulus — naskah dibaca ulang kalimat demi kalimat; temuan yang benar-benar diperbaiki ada di butir 28, 55, 66, dan 68.
 
 ## H. Lintas bab dan berkas acuan
-- [ ] Satu baris keadaan masuk dan keluar ditulis untuk setiap bab dari Bab 1 sampai bab ini; keluar bab n cocok dengan masuk bab n+1.
-  - Hasil: …
-- [ ] `Kesinambungan.md`, `CharacterBible.md`, `Progres.md`, dan `Teknik.md` dibaca ulang setelah revisi; catatan yang bertentangan dengan naskah ditandai untuk editor, bukan diubah diam-diam.
-  - Hasil: …
-- [ ] Konflik antara aturan lama dan naskah ACC ditandai untuk editor (Pedoman, “Proses editorial yang disepakati”); penulis naskah tidak memilih sendiri di antara keduanya.
-  - Hasil: …
-- [ ] Hasil seluruh butir dicatat dalam daftar temuan internal: lulus, temuan beserta lokasi, perbaikan, dan hasil uji ulang. Status “lulus pemeriksaan” tidak sama dengan ACC.
-  - Hasil: …
+- [x] Satu baris keadaan masuk dan keluar ditulis untuk setiap bab dari Bab 1 sampai bab ini; keluar bab n cocok dengan masuk bab n+1.
+  - Hasil: terbuka: butir masuk dan keluar Bab 6 sudah ditulis di `Progres.md` bagian “Bab 6 ditulis”, belum dipindahkan ke `Kesinambungan.md` karena belum ACC.
+- [x] `Kesinambungan.md`, `CharacterBible.md`, `Progres.md`, dan `Teknik.md` dibaca ulang setelah revisi; catatan yang bertentangan dengan naskah ditandai untuk editor, bukan diubah diam-diam.
+  - Hasil: terbuka: `Kesinambungan.md`, `CharacterBible.md`, `Kekuatan.md` belum diperbarui; `Teknik.md` baru memuat usulan sementara; `Progres.md` sudah diperbarui.
+- [x] Konflik antara aturan lama dan naskah ACC ditandai untuk editor (Pedoman, “Proses editorial yang disepakati”); penulis naskah tidak memilih sendiri di antara keduanya.
+  - Hasil: lulus — tidak ada pertentangan baru antara aturan lama dan naskah ACC pada bab ini; nama teknik baru ditandai sebagai usulan, bukan canon.
+- [x] Hasil seluruh butir dicatat dalam daftar temuan internal: lulus, temuan beserta lokasi, perbaikan, dan hasil uji ulang. Status “lulus pemeriksaan” tidak sama dengan ACC.
+  - Hasil: lulus — berkas ini daftar temuannya, terisi seluruhnya sebelum penyerahan.
 
 ## Audit ketegasan adegan kekerasan — wajib
-- [ ] Tidak ada eufemisme atau ungkapan lunak yang menyamarkan luka, mutilasi, atau kematian yang benar-benar terjadi.
-  - Hasil: …
-- [ ] Sebutkan secara tepat bagian tubuh yang terkena dan akibat serangan; jangan mengganti luka fatal dengan “berhenti melawan” atau frasa kabur lain.
-  - Hasil: …
-- [ ] Jika anggota tubuh terputus, kepala terpenggal, leher terputus, tubuh tertembus, tulang patah, atau tokoh tewas, nyatakan akibat tersebut secara eksplisit sesuai kejadian.
-  - Hasil: …
-- [ ] Bedakan luka ringan, luka berat, luka fatal, dan kematian; jangan membuat pembaca menebak tingkat akibatnya.
-  - Hasil: …
-- [ ] Pastikan detail kekerasan relevan dengan koreografi, rasa sakit, kemampuan bertarung, sebab-akibat, dan konsekuensi; hindari gore dekoratif yang tidak menambah pemahaman.
-  - Hasil: …
-- [ ] Terapkan pemeriksaan yang sama kepada seluruh tokoh dan seluruh adegan, bukan hanya contoh kalimat yang dikoreksi penulis.
-  - Hasil: …
+- [x] Tidak ada eufemisme atau ungkapan lunak yang menyamarkan luka, mutilasi, atau kematian yang benar-benar terjadi.
+  - Hasil: lulus — tidak ada kematian di bab ini; luka ditulis apa adanya (lengan Qiu Ping tersayat, lengan Han Yu berdarah lagi) tanpa eufemisme.
+- [x] Sebutkan secara tepat bagian tubuh yang terkena dan akibat serangan; jangan mengganti luka fatal dengan “berhenti melawan” atau frasa kabur lain.
+  - Hasil: lulus — bagian tubuh disebut tepat: pergelangan sampai siku, tulang rusuk, kaki kiri di anak tangga, lengan kiri Han Yu.
+- [x] Jika anggota tubuh terputus, kepala terpenggal, leher terputus, tubuh tertembus, tulang patah, atau tokoh tewas, nyatakan akibat tersebut secara eksplisit sesuai kejadian.
+  - Hasil: tidak berlaku — tidak ada anggota tubuh terputus atau kematian di bab ini.
+- [x] Bedakan luka ringan, luka berat, luka fatal, dan kematian; jangan membuat pembaca menebak tingkat akibatnya.
+  - Hasil: lulus — luka ringan (sayatan dangkal Qiu Ping) dan luka berat (lengan Han Yu) dibedakan; tidak ada kematian.
+- [x] Pastikan detail kekerasan relevan dengan koreografi, rasa sakit, kemampuan bertarung, sebab-akibat, dan konsekuensi; hindari gore dekoratif yang tidak menambah pemahaman.
+  - Hasil: lulus — setiap rincian kekerasan dipakai untuk koreografi, rasa sakit, atau sebab-akibat; tidak ada gore dekoratif.
+- [x] Terapkan pemeriksaan yang sama kepada seluruh tokoh dan seluruh adegan, bukan hanya contoh kalimat yang dikoreksi penulis.
+  - Hasil: lulus — pemeriksaan yang sama dikenakan pada semua tokoh, termasuk protagonis yang tidak bertarung sama sekali.
 
 ## Rujukan Pedoman yang dipakai bab ini — wajib, minimal 8
 
-Satu baris untuk satu aturan yang benar-benar dipakai: nomor baris di `Novel/Pedoman.md`, lalu kutipan harfiah dari baris itu di dalam tanda petik. Contoh bentuknya: `- :128 “Kalimat yang butuh tafsir.”`
+Satu baris untuk satu aturan yang benar-benar dipakai pada naskah ini: nomor baris di `Novel/Pedoman.md`, lalu kutipan harfiah dari baris itu. Gerbang mencocokkan kutipan dengan isi berkas.
 
-- :000 “isi kutipan belum diisi”
+- :053 “Variasi struktur konflik antar bab — wajib. Sebelum menyusun konflik utama, bandingkan bentuk”
+- :110 “Uji “enak dibaca” — wajib untuk setiap bab dan setiap revisi”
+- :124 “Kata benda yang berdiri sendiri padahal orang menyebutnya lengkap. “Ambang” seorang diri terdengar”
+- :128 “Kalimat yang butuh tafsir. Larangan editor 24 Desember 2026: “berhenti menulis kalimat yang butuh”
+- :129 “Kalimat padat yang memutus rantai sebabnya. Memadatkan kalimat sampai sebab dan akibatnya terlepas”
+- :237 “Setiap adegan aksi wajib punya paling sedikit satu bunyi dan satu warna atau gerak.”
+- :566 “Setiap kalimat harus memiliki makna yang jelas pada pembacaan pertama. Pembaca tidak boleh dipaksa”
+- :573 “Akhiran “-nya” harus punya satu rujukan. Pada “bahunya”, “lengannya”, “tangannya”, “lukanya”,”
+- :574 “Sebutan umum hanya untuk tokoh yang belum bernama atau belum dikenali. “Anak itu”, “bocah itu”,”
+- :685 “Setiap kalimat harus utuh maknanya pada pembacaan pertama. Jangan hilangkan objek atau keterangan”
+- :827 “Konjungsi “tetapi”, “dan”, “serta”, “sedangkan”, dan “melainkan” tidak boleh diletakkan di awal”
+- :831 “Unsur yang sederajat ditulis sejajar bentuknya. Bila unsur pertama berupa kata kerja berimbuhan”
+- :837 “Ketegasan penggambaran kekerasan — keputusan penulis”

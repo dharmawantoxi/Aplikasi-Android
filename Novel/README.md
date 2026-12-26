@@ -153,3 +153,4 @@ Prosedur lengkapnya ada di bagian **“Peraturan kerja — menulis, mengoreksi, 
 - Bab 5: ACC penuh / canon di [Novel/005.md](005.md) — **3.042 kata isi cerita**, 88 paragraf, 1 judul, 2 pemisah `***`, petik melengkung 55 berimbang. Naskah resmi identik byte demi byte dengan [Draft/005.md](../Draft/005.md). Daftar temuan A–H bab ini ada di [Temuan-005.md](Temuan-005.md), gerbangnya LOLOS.
 - Bab 6 dan seterusnya: belum ditulis.
 - Terjemahan Inggris: **Bab 1–5 ditunda seluruhnya** atas perintah editor (“untuk terjemahan tunggu perintah saya”); `webnovel/` tidak disentuh sampai ada perintah baru.
+- Bab 6: draf aktif di [Draft/006.md](../Draft/006.md) — **2.933 kata isi cerita**, 84 paragraf, 1 judul, 2 pemisah `***`, petik melengkung 86 berimbang — **belum ACC**; belum ada naskah canon untuk Bab 6.

@@ -1650,3 +1650,33 @@ Perintah editor: **“acc bab 5”**.
 
 **Yang masih terbuka.** (1) Siapa yang memberi keterangan kepada penyusup dari dalam bangunan; Gu Yan mencurigainya, belum ada bukti. (2) Hasil pemeriksaan mayat di Balai Luar, yang dijanjikan “sebelum malam”. (3) Keberadaan dan keadaan Wen Shou. (4) Batas lima hari bagi Sun Ke. (5) Satu pemakaian “bukan main” di naskah canon Bab 1 (`Novel/001.md:315`) masih menunggu perintah editor.
 
+
+## Bab 6 ditulis — 24 Desember 2026
+
+Perintah editor: **“tulis bab 6”**. Naskah ada di [Draft/006.md](../Draft/006.md), **belum ACC**.
+
+**Keadaan masuk.** Diambil dari [Kesinambungan.md](Kesinambungan.md) bagian Bab 5: pagi sesudah malam penyusupan; enam anak naik ke Puncak Seribu Jalan sebelum tengah hari dengan Han Yu sebagai penanggung jawab; Gu Yan dibawa dengan tandu dan tongkatnya yang tinggal separuh sudah kembali ke tangannya; Sun Ke tinggal di ruang Shen Qing dengan batas **lima hari**; peluit logam ada di bawah baju Lin Tian; Cao Zhen berjanji mengirim kabar pemeriksaan mayat “sebelum malam”; Gu Yan mencurigai keterangan dari dalam.
+
+**Mesin konflik — dipilih supaya tidak mengulang lima bab sebelumnya.** Bab 1 pembantaian dari dekat, Bab 2 penyergapan dan pelarian, Bab 3 bencana alam dan perjalanan, Bab 4 perundingan tanpa perkelahian, Bab 5 penyusupan malam ke satu ruangan. Bab 6 memakai bentuk yang belum dipakai: **ujian di gerbang dengan penonton**. Anak-anak tidak diserang dan tidak berunding; mereka ditahan oleh sebuah **aturan** yang tidak bisa dilanggar penjaga mana pun tanpa cap pemimpin puncak, dan satu-satunya jalan tembus adalah jalan lama: seorang penjaga menjamin orang luar dengan pedangnya. Konfliknya karena itu berlapis tiga — aturan, rumor yang sudah naik ke puncak dua malam sebelumnya, dan pertarungan yang harus dibayar dengan darah.
+
+**Urutan adegan.** (1) Perjalanan naik dari pintu belakang bangunan perawatan sampai gerbang teras kedua: jalan batu, tujuh teras, penjelasan Gu Yan tentang aturan cap, dan murid yang mengawasi mereka dari balik tiang lentera. (2) Gerbang teras kedua: Qiu Ping menolak catatan karena bukan cap, menyebut rumor yang menyebut nama Lin Tian, lalu menawarkan jalan lama. Han Yu bertarung tiga kali, kalah di awal oleh Teknik “Kabut Dingin Mengunci Kaki”, menang sesudah Lin Tian memperhatikan kaki kiri Qiu Ping yang tidak pernah turun. Tetua Bao turun, mengizinkan mereka masuk dengan syarat. (3) Gudang bawah aula pada sore dan malam harinya: pesan Cao Zhen bahwa jahitan jubah mayat adalah jahitan silang Balai Dalam, dan Lin Tian menyusun apa artinya bagi besok pagi.
+
+**Tokoh baru dan alasannya.** **Qiu Ping** — penjaga teras kedua, tiga tahun di gerbang itu, orang yang menolak melanggar aturan tanpa cap dan mencatat sendiri kekalahannya; ia membawa konflik aturan dan rumor sekaligus. **Tetua Bao** — tetua puncak yang memutuskan syarat masuk dan menanggung akibatnya; ia tidak ramah dan tidak bermusuhan. **Ding Hao** — murid teras keempat yang membawa pesan Balai Luar; ia perlu bernama karena ia berbicara, memenuhi `PraKirim.md` butir G seperti A-Fu di Bab 5.
+
+**Angka naskah.** **2.933 kata isi cerita**; 84 paragraf; 194 kalimat; rata-rata **15,1** kata (median 14); kalimat ≤6 kata 9 persen; kalimat 13–20 kata 41 persen; di atas 20 kata 22 persen; petik melengkung **86 berimbang**; 2 pemisah `***`; porsi aksi 903 kata dari 2.977 kata berkas, yaitu **31 persen**.
+
+| Ukuran | Bab 5 (canon) | Bab 6 (draf) |
+|---|---:|---:|
+| Kata isi cerita | 3.042 | 2.933 |
+| Kalimat | 200 | 194 |
+| Rata-rata kata | 15,2 | 15,1 |
+| Median | 14 | 14 |
+| ≤6 kata | 10 % | 9 % |
+| 13–20 kata | 38 % | 41 % |
+| >20 kata | 23 % | 22 % |
+| Pemisah `***` | 2 | 2 |
+| Porsi aksi | 29 % | 31 % |
+
+**Yang terbuka sesudah bab ini.** (1) Jahitan silang Balai Dalam: siapa yang memesan jubah penyusup, dan apakah orang itu ada di puncak. (2) Murid berjubah yang naik ke teras kedua dua malam lalu membawa kabar tentang enam anak. (3) Murid yang mengawasi mereka dari balik tiang lentera di teras pertama, yang tidak pernah disebut lagi. (4) Pertanyaan para tetua besok pagi. (5) Batas lima hari Sun Ke. (6) Wen Shou masih belum kembali.
+
+**Yang sengaja tidak dikerjakan.** Terjemahan Inggris Bab 6 tidak dibuat (masih ditunda); `webnovel/` tidak disentuh; `Novel/001.md`–`005.md` tidak disentuh; **Kesinambungan.md, CharacterBible.md, Teknik.md (pencatatan canon), dan Kekuatan.md belum diperbarui** karena bab ini belum ACC — nama Qiu Ping, Tetua Bao, dan Ding Hao, serta Teknik “Kabut Dingin Mengunci Kaki”, masih berstatus usulan.
