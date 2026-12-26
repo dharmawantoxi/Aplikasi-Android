@@ -215,7 +215,7 @@ Prosa Kho Ping Hoo, penulis cerita silat Indonesia yang paling banyak dibaca —
 4. **Kata ulang untuk gerak:** meliuk-liuk, bergulung-gulung, berkunang-kunang, gerak-gerik.
 5. **Perbandingan dengan “bagaikan”, “seakan-akan”, “seperti”.**
 6. **Nama teknik muncul sesudah gerakannya,** bukan sebelum: “Inilah gerak tipu Burung Hong Mengulur Leher.”
-7. **Penilaian pengarang boleh masuk:** “bukan main hebatnya”, “hebat sekali”, “tahu-tahu”, “kiranya”.
+7. **Penilaian pengarang boleh masuk:** “hebat sekali”, “tahu-tahu”, “kiranya”. Ungkapan **“bukan main” tidak dipakai**; editor menolaknya pada 24 Desember 2026.
 8. **Kata sambung khas Indonesia:** maka, lantas, kiranya, mendadak, tiba-tiba, sungguh pun.
 9. **Kalimat berantai dengan koma.** Prosa ini memakai kalimat panjang yang mengalir, bukan kalimat pendek-pendek berhenti yang khas bahasa Inggris.
 
@@ -305,7 +305,7 @@ Perintah editor 24 Desember 2026: **“KOSAKATANYA JUGA SAYA MAU LIHAT LEBIH BAG
 
 1. **Kosakata aksi memakai kata cersil, bukan kata koran.** Yang dipakai: berkelebat, menyambar, menerjang, menangkis, mengelak, terpental, terbanting, roboh, terhuyung, melayang, menusuk, menebas, menghantam, menghentakkan, mengerahkan tenaga. Yang dilarang masuk ke naskah: melakukan, dilakukan, terjadi, sejumlah, berbagai, kawasan, kondisi, personel, kegiatan, peristiwa.
 2. **Satu kata kerja pukulan tidak boleh dipakai lebih dari delapan kali dalam satu bab.** Bila “menghantam” sudah muncul delapan kali, sisanya diganti “menyambar”, “menebas”, “menerjang”, “menghentakkan”, atau “membenturkan” sesuai geraknya.
-3. **Penilaian pengarang boleh masuk, tetapi sedikit saja.** Cersil memakai “bukan main”, “lihai”, “dahsyat”, “hebat sekali”; satu bab cukup empat sampai enam tempat, dan hanya pada gerakan yang memang pantas dinilai.
+3. **Penilaian pengarang boleh masuk, tetapi sedikit saja.** Cersil memakai “lihai”, “dahsyat”, “hebat sekali”; satu bab cukup empat sampai enam tempat, dan hanya pada gerakan yang memang pantas dinilai. **Ungkapan “bukan main” tidak dipakai lagi.** Editor menolaknya pada 24 Desember 2026 (“SAYA TIDAK SUKA PENGGUNAAN KATA BUKAN MAIN INI”); gantinya kalimat biasa yang menyebut akibat yang bisa dilihat, bukan penilaian pembanding.
 4. **Kata sambung cersil boleh dipakai tipis:** lantas, maka, tahu-tahu, kiranya, seakan-akan. Paling banyak satu kali per adegan, karena kalau ditumpuk naskahnya berubah menjadi parodi.
 5. **“ia” tetap dipakai, “dia” tidak dicampur.** Koran memakai “ia”, cersil memakai keduanya. Satu naskah harus memilih satu; Bab 1 memakai “ia” sejak awal dan tidak diubah.
 6. **Kata yang tidak ada di ketiga corpus adalah tersangka.** Sebelum memakai kata yang tidak pernah muncul di prosa cersil maupun di koran, tanyakan apakah ada kata Indonesia biasa yang bisa menggantikannya.
