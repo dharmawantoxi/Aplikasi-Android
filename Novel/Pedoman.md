@@ -22,7 +22,7 @@ Ia mempelajari berbagai aliran sebelum menciptakan aliran sendiri. Profesi berke
 
 Sebelum menulis, melanjutkan, merevisi, menerjemahkan, atau mengubah naskah, buka repositori GitHub dan ambil versi terbaru dari branch kerja. Jangan mengandalkan ingatan, ringkasan percakapan, salinan lokal lama, atau konteks sesi sebelumnya.
 
-Baca README utama, README Novel, Pedoman.md, PraKirim.md, Kesinambungan.md, Rancangan.md, Progres.md, CharacterBible.md, glosarium dan aturan terkait, serta naskah sumber dan bab yang bersambung. Periksa dokumen tambahan yang dirujuk oleh aturan atau diperlukan untuk pekerjaan tersebut. Pastikan status ACC/draf, sumber canon, nomor bab, usia tokoh, waktu, lokasi, luka, hubungan, pengetahuan tokoh, dan konsekuensi terbuka sebelum menyusun kalimat pertama.
+Baca README utama, README Novel, Pedoman.md (dan tabel pengukurannya di Pedoman-Lampiran.md), PraKirim.md, Kesinambungan.md, Rancangan.md, Progres.md, CharacterBible.md, Kekuatan.md, Teknik.md, glosarium, dan aturan terkait, serta naskah sumber dan bab yang bersambung. Glosarium istilah Inggris ada di `webnovel/Glossary.md`; **glosarium istilah Indonesia belum ada**, jadi istilah seperti “Balai Luar”, “Balai Dalam”, dan “pemimpin puncak” masih tersebar di naskah dan belum punya daftar resmi. Periksa dokumen tambahan yang dirujuk oleh aturan atau diperlukan untuk pekerjaan tersebut. Pastikan status ACC/draf, sumber canon, nomor bab, usia tokoh, waktu, lokasi, luka, hubungan, pengetahuan tokoh, dan konsekuensi terbuka sebelum menyusun kalimat pertama.
 
 Prosedur kerjanya, termasuk daftar berkas yang wajib dibaca untuk tiap jenis pekerjaan, ditulis di `README.md` bagian **“Peraturan kerja — menulis, mengoreksi, meninjau”**. Pedoman ini menetapkan isi aturannya; README menetapkan urutan pekerjaannya.
 
@@ -98,9 +98,7 @@ Perintah editor 24 Desember 2026: **“KOSAKATANYA JUGA SAYA MAU LIHAT LEBIH BAG
 
 **Kesimpulan pertama: keragaman kata Bab 1 tidak miskin.** Pada panjang yang sama, 0,46 lawan 0,50 cersil dan 0,39 koran. Yang hilang bukan keragaman, melainkan **satu keluarga kata tertentu**.
 
-**Kesimpulan kedua: kosakata cersil yang lebih bagus, dan hampir seluruhnya tidak ada di Bab 1.** Dua belas kata yang muncul berulang di cuplikan cersil, dan jumlahnya di Bab 1 sebelum diperbaiki:
-
-*(Tabel pengukurannya dipindahkan ke [Pedoman-Lampiran.md](Pedoman-Lampiran.md) bagian “Tabel perbandingan korpus kosakata”. Tabel itu pembanding, bukan aturan.)*
+**Kesimpulan kedua: kosakata cersil yang lebih bagus, dan hampir seluruhnya tidak ada di Bab 1.** Dua belas kata yang muncul berulang di cuplikan cersil, dan jumlahnya di Bab 1 sebelum diperbaiki, ada di [Pedoman-Lampiran.md](Pedoman-Lampiran.md) bagian “Daftar kata cersil yang dipakai”. Tabel itu pembanding, bukan aturan.
 
 **Aturan**
 
@@ -273,7 +271,7 @@ Aturannya:
 
 Rincian sistemnya ada di [Kekuatan.md](Kekuatan.md), termasuk bagian **“Batas yang menyalakan fantasy, bukan yang memadamkannya”** yang menggantikan daftar larangan lama.
 
-**Tangga kekuatan, bukan langit-langit.** Novel ini berkembang dari wuxia menuju xianxia (lihat “Keputusan jangka panjang”), jadi tidak ada satu tingkat pun yang boleh diperlakukan sebagai puncak dunia. Bab 1–4 berdiri di anak tangga 2–3 dari tujuh; di atasnya masih ada inti tenaga, terbang di atas bilah, petir yang dipanggil, dan ujian langit. Rinciannya di [Kekuatan.md](Kekuatan.md).
+**Tangga kekuatan, bukan langit-langit.** Novel ini berkembang dari wuxia menuju xianxia (lihat bagian “Titik awal dan keputusan cerita yang tetap berlaku”), jadi tidak ada satu tingkat pun yang boleh diperlakukan sebagai puncak dunia. Bab 1–4 berdiri di anak tangga 2–3 dari tujuh; di atasnya masih ada inti tenaga, terbang di atas bilah, petir yang dipanggil, dan ujian langit. Rinciannya di [Kekuatan.md](Kekuatan.md).
 
 **Yang dilarang justru sebaliknya.** Jangan menulis pembenaran fisik untuk setiap kehebatan. Larangan “tidak ada orang terbang, tidak ada petir dari langit, tenaga hanya mengubah apa yang bisa dilakukan tangan dan bilah” sempat ditulis lalu **dicabut editor pada 24 Desember 2026** (*“saya tidak setuju aturan ini”*), karena aturan semacam itu membuat fantasy mati di halaman sementara namanya tetap ada di daftar.
 

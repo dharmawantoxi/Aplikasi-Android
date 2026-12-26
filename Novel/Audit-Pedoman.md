@@ -168,3 +168,27 @@ Nomor 1–7 dan 10 bisa dikerjakan dalam satu giliran kalau disetujui. Nomor 8 d
 **Hasil pada bentuk berkas:** `##` turun dari **62 menjadi 45**; empat tabel pengukuran pindah ke lampiran; `Pedoman.md` **841 → 799 baris** ditambah lampiran 75 baris.
 
 **Pemeriksaan kehilangan isi:** seluruh kalimat lama dibandingkan otomatis dengan versi sesudah penggabungan. Yang tidak lagi ada di Pedoman hanya tiga butir kembar yang isinya sudah ada di bagian induk (dua butir “pilih kosakata sehari-hari”, satu butir “bangun suasana lewat benda”, satu butir penamaan teknik), dan empat tabel yang pindah ke lampiran.
+
+---
+
+## G. Putaran kedua — yang masih perlu diperbaiki (24 Desember 2026)
+
+Sesudah A–D dan B1–B6 dikerjakan, Pedoman diperiksa ulang. Tiga hal kecil sudah dibetulkan pada giliran ini; empat hal besar belum.
+
+### Sudah dibetulkan
+
+| Hal | Keadaan sebelumnya | Sekarang |
+| --- | --- | --- |
+| Rujukan usang | “(lihat ‘Keputusan jangka panjang’)” — tidak ada bagian bernama itu | “(lihat bagian ‘Titik awal dan keputusan cerita yang tetap berlaku’)” |
+| Dua penunjuk tabel kembar | dua baris penunjuk yang sama menunjuk satu judul lampiran | tabel kata cersil dipisah menjadi bagian “Daftar kata cersil yang dipakai” di lampiran; penunjuknya menyesuaikan |
+| Daftar bacaan tidak lengkap | `:25` tidak menyebut `Kekuatan.md`, `Teknik.md`, lampiran, dan menyebut “glosarium” tanpa menunjuk berkas mana | daftar dilengkapi; dinyatakan glosarium Inggris ada di `webnovel/Glossary.md` dan **glosarium istilah Indonesia belum ada** |
+| `PraKirim.md:438` | “Komposisi keseluruhan mendekati 70%” saja, tanpa batas bawah | “di atas batas bawah wajib **60%** dan mendekati sasaran 70%” |
+
+### Belum diperbaiki — butuh keputusan editor
+
+1. **Dua bagian besar tentang martial arts.** “Martial arts sebagai fondasi cerita” dan “Aturan wajib — martial arts sebagai mesin utama cerita” mengatur hal yang sama: genre sebagai mesin cerita, denyut persilatan tiap bab, hierarki kekuatan, larangan duel paksa. Sekitar 60 persen isinya berulang. Usul: satu bagian induk dengan subbagian “Genre dan denyut”, “Pertarungan dan taruhan”, “Porsi persilatan”.
+2. **Jumlah kata ditulis tiga kali** — di kepala berkas, di “Keputusan penulis”, dan di “Panjang bab dan cara menghitung”. Usul: satu tempat mengikat, dua lainnya jadi rujukan.
+3. **Dua bagian proses yang seharusnya tinggal di README** — “Proses editorial yang disepakati” dan “Pemeriksaan wajib setiap bab dan revisi”. Pedoman sendiri (`:27`) menyatakan README yang menetapkan urutan kerja. Usul: pindahkan isinya ke README, sisakan satu paragraf rujukan.
+4. **Tiga bagian audit yang bertumpang** — “Audit akhir wajib sebelum draf diserahkan”, “Audit fungsi setiap kalimat”, dan daftar A–H di PraKirim. Usul: dua yang pertama digabung menjadi satu bagian, PraKirim tetap menjadi daftar periksa.
+5. **Belum ada aturan bentuk berkas bab** — Pedoman menyebut “pemisah adegan” dan “baris judul” tetapi tidak pernah menetapkan bentuknya (`# Bab N — Judul`, `***`, urutan paragraf). Format itu sekarang hanya hidup di PraKirim dan di kebiasaan.
+6. **Belum ada glosarium istilah Indonesia** — padahal aturan penyebutan nama organisasi dan wilayah mewajibkan nama lengkap yang konsisten. Istilah seperti “Balai Luar”, “Balai Dalam”, “pemimpin puncak”, “penjaga catatan” belum punya daftar resmi.

@@ -12,6 +12,10 @@ Dari bagian “Kosakata: kata mana yang lebih bagus — aturan wajib” di `Pedo
 | Rata-rata kata per kalimat | 17,3 | 15,5 | 17,1 |
 | “dia” : “ia” dalam narasi | 11 : 8 | 0 : 2 | 0 : 143 |
 
+## Daftar kata cersil yang dipakai
+
+Dari bagian “Kosakata: kata mana yang lebih bagus — aturan wajib” di `Pedoman.md`.
+
 | Kata cersil | Cersil | Bab 1 sebelum | Dipakai sekarang untuk |
 |---|---:|---:|---|
 | berkelebat | 2 | **0** | tiga penyerang yang berpencar di lorong |
