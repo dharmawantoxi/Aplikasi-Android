@@ -154,3 +154,13 @@ Prosedur lengkapnya ada di bagian **“Peraturan kerja — menulis, mengoreksi, 
 - Bab 6 dan seterusnya: belum ditulis.
 - Terjemahan Inggris: **Bab 1–5 ditunda seluruhnya** atas perintah editor (“untuk terjemahan tunggu perintah saya”); `webnovel/` tidak disentuh sampai ada perintah baru.
 - Bab 6: draf aktif di [Draft/006.md](../Draft/006.md) — **2.902 kata isi cerita**, 84 paragraf, 1 judul, 2 pemisah `***`, petik melengkung 86 berimbang — **belum ACC**; belum ada naskah canon untuk Bab 6.
+
+## Prosedur editorial (dipindahkan dari Pedoman)
+
+Dipindahkan dari `Pedoman.md` pada 24 Desember 2026, karena Pedoman menetapkan isi aturan sedangkan README menetapkan urutan kerja.
+
+### Proses editorial yang disepakati
+Penulis adalah editor utama. Simpan satu bab lengkap yang sudah diperiksa di Draft/ dalam repo. Untuk bab yang sudah ACC, revisi draf disimpan sebagai `Draft/NNN.md` dan tidak mengubah `Novel/NNN.md`, progres ACC, atau `webnovel/` sampai editor memberi ACC baru. Kirim hanya tautan dan status singkat di chat. Setelah ACC penuh, pindahkan ke Novel/ narasi yang disetujui tanpa mengubah kalimat, hilangkan label bagian dan catatan editorial, pertahankan pemisah adegan. Perbarui progres dan hitung kata. Tidak ada batas atas kaku. Naskah ACC menjadi acuan fakta dan kesinambungan, bukan gaya. Bila ketetapan lama bertentangan dengan naskah ACC, tandai untuk editor, jangan mengubah naskah diam-diam.
+
+### Pemeriksaan wajib setiap bab dan revisi
+Ikuti [PraKirim.md](PraKirim.md) secara otomatis dari perencanaan sampai verifikasi. Kerjakan satu bab penuh per giliran. **Pemeriksaan dalam PraKirim.md wajib untuk setiap bab baru dan setiap revisi, tanpa menunggu diminta.** Sejak 24 Desember 2026 daftar periksa yang harus dikerjakan seluruhnya sebelum menyerahkan ada di PraKirim.md bagian “Daftar periksa wajib tiap bab (A–H)” (sambungan antarbab; waktu, medan, dan sebab-akibat; tokoh, tubuh, dan inventaris; sudut pandang dan pengetahuan; dialog; genre dan persilatan; pemeriksaan mekanis; lintas bab dan berkas acuan). Hasil setiap butir dicatat dalam daftar temuan internal. Daftar itu berlaku juga untuk menilai bab yang sudah ACC bila editor meminta audit; audit saja tidak mengubah naskah resmi. Sebelum ada bab yang disetujui, jangan menyebut draf sebagai canon. Untuk awal penulisan, mulai dari Bab 1 berdasarkan Pedoman dan keputusan penulis yang masih berlaku. Untuk kelanjutan berurutan, gunakan hanya naskah canon dan draf aktif yang secara eksplisit masih berlaku; jangan mengambil fakta dari naskah yang telah dibatalkan. Setelah perubahan, periksa seluruh bagian yang terdampak dan verifikasi berkas remote.

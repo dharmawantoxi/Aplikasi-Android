@@ -2,7 +2,7 @@
 
 Tabel pengukuran (bukan aturan) ada di [Pedoman-Lampiran.md](Pedoman-Lampiran.md).
 
-Kerjakan satu bab per permintaan. Target 3.000 bab, masing-masing minimal 2.500 kata isi cerita, bahasa Indonesia modern dan sinematik. Wuxia berkembang menjadi Xianxia, sekitar sepuluh ranah utama. Dunia manusia luas, berbatasan dengan wilayah terlarang yang belum dijelajahi. Kelak ada perjalanan antardimensi, dewa dan iblis.
+Kerjakan satu bab per permintaan. Target 3.000 bab; jumlah kata tiap bab dan cara menghitungnya ada di bagian “Panjang bab dan cara menghitung”. Bahasa Indonesia modern dan sinematik. Wuxia berkembang menjadi Xianxia, sekitar sepuluh ranah utama. Dunia manusia luas, berbatasan dengan wilayah terlarang yang belum dijelajahi. Kelak ada perjalanan antardimensi, dewa dan iblis.
 
 Lin Tian, tujuh tahun saat tragedi pembuka, yatim piatu, anak terakhir klan kuno yang dimusnahkan. Dingin, kejam, penuh perhitungan, tetapi berprinsip. Bangun kehidupan perguruan dan konspirasi selama 50 bab pertama sebelum pengkhianatan. Motif berlapis: kitab terlarang, darah kuno, kecemburuan, politik keluarga dan rencana pengorbanan sejak kecil. Tubuh spiritual legendaris.
 
@@ -14,7 +14,7 @@ Ia mempelajari berbagai aliran sebelum menciptakan aliran sendiri. Profesi berke
 - Lin Tian (林天) berusia **7 tahun pada malam kehancuran keluarga**. Usia 13 tahun dicapai setelah enam tahun berlalu, bukan langsung pada bab berikutnya. Kedua orang tua kandung benar-benar meninggal. Ia anak terakhir klan yang dimusnahkan; jangan menganggapnya sudah mengetahui asal-usulnya. Sangat kejam dengan prinsip pribadi, bukan penjahat tanpa batas sejak kecil.
 - Bab 1–50: perdalam kehidupan sehari-hari, hubungan dan intrik. Pengkhianatan besar sesudah fase ini; tanggal pastinya belum dipilih. Motif mencakup perebutan kitab dan darah, iri pada bakat, politik keluarga di sekte serta rencana membesarkannya untuk dikorbankan. Tiga keistimewaan berbeda (kitab, darah, tubuh), bukan sistem hadiah atau dunia kecil pribadi.
 - Belajar banyak disiplin lalu menciptakan jalan sendiri. Kelima profesi dipelajari bertahap. Sistem sederhana sekitar **10 ranah total**, bukan daftar lama 13 ranah fana atau puluhan ranah. Jumlah benua belum ditentukan. Tragedi cinta saling berkaitan; bentuk spesifik belum dipilih. Ending gelap, bukan sekadar sedih karena kehilangan cinta.
-- Satu bab per permintaan, minimal **2.500 kata isi cerita**; bukan menulis semua volume sekaligus. Revisi bab yang diminta tanpa otomatis maju. Target keseluruhan 3.000 bab × 2.500 kata, yaitu 7,5 juta kata atau lebih.
+- Satu bab per permintaan; bukan menulis semua volume sekaligus. Revisi bab yang diminta tanpa otomatis maju. Jumlah kata, cara menghitungnya, dan target keseluruhan ada di bagian “Panjang bab dan cara menghitung”.
 
 **Catatan sejarah, bukan aturan yang berlaku:** sampai 24 Desember 2026 batas minimal satu bab adalah 5.000 kata dan target keseluruhan lebih dari 15 juta kata. Angka itu tidak dipakai lagi.
 
@@ -22,7 +22,7 @@ Ia mempelajari berbagai aliran sebelum menciptakan aliran sendiri. Profesi berke
 
 Sebelum menulis, melanjutkan, merevisi, menerjemahkan, atau mengubah naskah, buka repositori GitHub dan ambil versi terbaru dari branch kerja. Jangan mengandalkan ingatan, ringkasan percakapan, salinan lokal lama, atau konteks sesi sebelumnya.
 
-Baca README utama, README Novel, Pedoman.md (dan tabel pengukurannya di Pedoman-Lampiran.md), PraKirim.md, Kesinambungan.md, Rancangan.md, Progres.md, CharacterBible.md, Kekuatan.md, Teknik.md, glosarium, dan aturan terkait, serta naskah sumber dan bab yang bersambung. Glosarium istilah Inggris ada di `webnovel/Glossary.md`; **glosarium istilah Indonesia belum ada**, jadi istilah seperti “Balai Luar”, “Balai Dalam”, dan “pemimpin puncak” masih tersebar di naskah dan belum punya daftar resmi. Periksa dokumen tambahan yang dirujuk oleh aturan atau diperlukan untuk pekerjaan tersebut. Pastikan status ACC/draf, sumber canon, nomor bab, usia tokoh, waktu, lokasi, luka, hubungan, pengetahuan tokoh, dan konsekuensi terbuka sebelum menyusun kalimat pertama.
+Baca README utama, README Novel, Pedoman.md (dan tabel pengukurannya di Pedoman-Lampiran.md), PraKirim.md, Kesinambungan.md, Rancangan.md, Progres.md, CharacterBible.md, Kekuatan.md, Teknik.md, Glosarium.md, dan aturan terkait, serta naskah sumber dan bab yang bersambung. Glosarium istilah Indonesia ada di [Glosarium.md](Glosarium.md); glosarium istilah Inggris ada di `webnovel/Glossary.md`. Periksa dokumen tambahan yang dirujuk oleh aturan atau diperlukan untuk pekerjaan tersebut. Pastikan status ACC/draf, sumber canon, nomor bab, usia tokoh, waktu, lokasi, luka, hubungan, pengetahuan tokoh, dan konsekuensi terbuka sebelum menyusun kalimat pertama.
 
 Prosedur kerjanya, termasuk daftar berkas yang wajib dibaca untuk tiap jenis pekerjaan, ditulis di `README.md` bagian **“Peraturan kerja — menulis, mengoreksi, meninjau”**. Pedoman ini menetapkan isi aturannya; README menetapkan urutan pekerjaannya.
 
@@ -172,7 +172,7 @@ Jangan menganggap pembaca sudah tahu aturan dunia persilatan. Saat latihan, bend
 
 ## Proses editorial yang disepakati
 
-Penulis adalah editor utama. Simpan satu bab lengkap yang sudah diperiksa di Draft/ dalam repo. Untuk bab yang sudah ACC, revisi draf disimpan sebagai `Draft/NNN.md` dan tidak mengubah `Novel/NNN.md`, progres ACC, atau `webnovel/` sampai editor memberi ACC baru. Kirim hanya tautan dan status singkat di chat. Setelah ACC penuh, pindahkan ke Novel/ narasi yang disetujui tanpa mengubah kalimat, hilangkan label bagian dan catatan editorial, pertahankan pemisah adegan. Perbarui progres dan hitung kata. Tidak ada batas atas kaku. Naskah ACC menjadi acuan fakta dan kesinambungan, bukan gaya. Bila ketetapan lama bertentangan dengan naskah ACC, tandai untuk editor, jangan mengubah naskah diam-diam.
+Prosedurnya — menyimpan draf di `Draft/`, batas ACC, pemindahan ke `Novel/`, dan larangan mengubah naskah resmi karena revisi draf — ditetapkan di [README.md](README.md) bagian “Prosedur editorial (dipindahkan dari Pedoman)”. Bagian itu yang mengikat; Pedoman tidak mengulanginya.
 
 ## Pengetahuan tokoh dan dialog — keputusan editorial
 
@@ -182,8 +182,7 @@ Tokoh tidak harus bercerita atau menjelaskan diri. Pertimbangkan kepentingan, ke
 
 ## Pemeriksaan wajib setiap bab dan revisi
 
-Ikuti [PraKirim.md](PraKirim.md) secara otomatis dari perencanaan sampai verifikasi. Kerjakan satu bab penuh per giliran. **Pemeriksaan dalam PraKirim.md wajib untuk setiap bab baru dan setiap revisi, tanpa menunggu diminta.** Sejak 24 Desember 2026 daftar periksa yang harus dikerjakan seluruhnya sebelum menyerahkan ada di PraKirim.md bagian “Daftar periksa wajib tiap bab (A–H)” (sambungan antarbab; waktu, medan, dan sebab-akibat; tokoh, tubuh, dan inventaris; sudut pandang dan pengetahuan; dialog; genre dan persilatan; pemeriksaan mekanis; lintas bab dan berkas acuan). Hasil setiap butir dicatat dalam daftar temuan internal. Daftar itu berlaku juga untuk menilai bab yang sudah ACC bila editor meminta audit; audit saja tidak mengubah naskah resmi. Sebelum ada bab yang disetujui, jangan menyebut draf sebagai canon. Untuk awal penulisan, mulai dari Bab 1 berdasarkan Pedoman dan keputusan penulis yang masih berlaku. Untuk kelanjutan berurutan, gunakan hanya naskah canon dan draf aktif yang secara eksplisit masih berlaku; jangan mengambil fakta dari naskah yang telah dibatalkan. Setelah perubahan, periksa seluruh bagian yang terdampak dan verifikasi berkas remote.
-
+Urutan pemeriksaan sebelum menyerahkan bab — daftar A–H di [PraKirim.md](PraKirim.md) dan langkah kerjanya — ditetapkan di [README.md](README.md) bagian “Prosedur editorial (dipindahkan dari Pedoman)”.
 
 ## Penyebutan nama organisasi dan wilayah — wajib
 
@@ -398,10 +397,25 @@ Dialog harus terdengar seperti ujaran yang benar-benar mungkin diucapkan dalam s
 Jangan membuat tokoh mengucapkan informasi, niat, ancaman, atau keadaan yang sudah jelas terlihat dari tindakan dan konteks adegan, kecuali ucapan itu memiliki fungsi tambahan yang nyata—misalnya mengubah keputusan, memberi informasi baru yang memang belum diketahui, memengaruhi lawan, memperlihatkan watak, atau meningkatkan konflik. Jika tindakan sudah menyampaikan maksud dengan lebih kuat dan jelas, biarkan tindakan itu berdiri sendiri. Hapus dialog yang hanya menerjemahkan gerakan menjadi kata-kata, mengulang perintah atau fakta yang baru saja disampaikan, atau memastikan sesuatu yang tidak perlu dipastikan. Jangan mengganti dialog berlebihan dengan narasi penjelas yang mengulang makna sama; cukup pertahankan tindakan dan akibatnya. Terapkan prinsip ini pada semua tokoh dan semua bab.
 
 
-## Audit akhir wajib sebelum draf diserahkan
+## Audit sebelum menyerahkan bab — aturan wajib
 
 Lakukan pemeriksaan khusus terhadap seluruh bab, bukan hanya sampel adegan: (1) pengenalan dan konsistensi karakter; (2) suara khas setiap penutur; (3) pola tanya-jawab berulang; (4) dialog yang hanya mengulang informasi; (5) emosi yang tidak tercermin dalam tindakan atau pilihan kata; (6) atribusi dan posisi fisik yang membingungkan; (7) kontinuitas pengetahuan dan ingatan; (8) apakah tiap percakapan mengubah sesuatu. Revisi semua bagian yang gagal. Jangan menyerahkan bab dengan alasan “contoh dialog saja yang buruk” jika pola serupa muncul di tempat lain.
 
+
+### Fungsi setiap kalimat dan larangan narasi pengisi
+
+Aturan ini berlaku sampai tingkat kalimat, bukan hanya tingkat adegan. Adegan yang penting tetap dapat berisi kalimat yang tidak berguna. Karena itu, jangan menganggap sebuah kalimat layak dipertahankan hanya karena berada di dalam adegan yang diperlukan.
+
+- Setiap kalimat narasi harus menjalankan fungsi yang dapat dikenali: menyampaikan informasi baru yang diperlukan, memperjelas ruang atau gerak, menunjukkan pengalaman POV aktif, membangun suasana yang relevan, memperlihatkan karakter, menaikkan atau melepaskan ketegangan, menghubungkan sebab-akibat, atau menunjukkan konsekuensi.
+- **Hapus kalimat yang hanya melaporkan kegiatan mental atau fisik tanpa tujuan cerita.** Contohnya: tokoh mengingat letak tikungan, pintu, dan jarak antarbangunan; melihat sekeliling; memperhatikan benda; duduk atau berdiri; mengikuti jalan; atau mengamati ruangan, apabila tidak ada keputusan, ancaman, penemuan, perubahan, atau akibat yang bergantung pada tindakan itu.
+- Jangan menulis bahwa tokoh mengingat, memperhatikan, mengamati, menyadari, atau memikirkan sesuatu hanya untuk memberi kesan bahwa ia sedang aktif. Tunjukkan isi ingatan atau pengamatan hanya jika isinya mengubah keputusan, membantu tindakan berikutnya, mengungkap informasi, atau memengaruhi emosi dan risiko. Jika tidak, hapus.
+- Jangan mengganti kalimat pengisi dengan kalimat pengisi lain yang maknanya sama. Jika informasi tidak diperlukan, hilangkan seluruhnya; jangan memaksakan pengganti.
+- Bedakan detail konkret yang membantu pembaca membayangkan adegan dari inventaris benda atau tata letak yang tidak dipakai. Detail lokasi hanya dipertahankan jika berpengaruh pada arah gerak, jalan keluar, penyergapan, strategi, ingatan yang relevan, atau kesinambungan tempat.
+- Hindari narasi laporan yang menyusun kegiatan kecil satu demi satu tanpa konflik atau perubahan. Gabungkan atau lewati rutinitas yang tidak mengubah keadaan; pertahankan gerakan penghubung yang diperlukan agar aksi tetap mudah dibayangkan.
+- Jangan mengulang informasi yang baru saja disampaikan melalui dialog atau tindakan dengan kalimat narasi penjelas. Biarkan tindakan berbicara jika maknanya sudah jelas.
+- Saat menyunting, uji setiap kalimat secara terpisah: “Informasi atau pengalaman apa yang diberikan kalimat ini? Mengapa pembaca perlu mengetahuinya sekarang? Apa yang hilang jika kalimat ini dihapus?” Jika tidak ada jawaban konkret, hapus atau tulis ulang.
+- Setelah audit per kalimat, baca kembali paragraf dan adegan secara utuh. Pastikan penghapusan tidak membuat urutan gerak, ruang, sebab-akibat, POV, atau emosi menjadi terputus. Tujuannya bukan membuat prosa sesingkat mungkin, melainkan mempertahankan hanya detail yang bekerja untuk cerita.
+- Jangan mengejar jumlah kata dengan menambahkan pengamatan, ingatan, rutinitas, atau gerakan tanpa fungsi. Target panjang bab dipenuhi melalui konflik, tindakan, konsekuensi, perkembangan karakter, dan informasi yang benar-benar dibutuhkan.
 
 ## Martial arts sebagai fondasi cerita — aturan wajib
 
@@ -412,6 +426,25 @@ Kekuatan karakter wajib tampak melalui bukti adegan, bukan hanya gelar, reputasi
 Buat hierarki kemampuan yang konsisten. Pembaca harus bisa merasakan perbedaan antara orang biasa, murid pemula, murid terlatih, ahli, dan pendekar tingkat tinggi melalui apa yang mampu mereka lakukan dan apa yang belum mampu dilakukan. Jangan membuat semua pertarungan seimbang. Kesenjangan tingkat harus menghasilkan konsekuensi nyata: serangan yang tak terbaca, senjata yang terpental, tekanan yang melumpuhkan, atau kebutuhan untuk melarikan diri dan memakai medan. Jangan memberi kemenangan gratis; teknik kuat memiliki batas, biaya, risiko, kebutuhan persiapan, atau kelemahan yang dapat dimanfaatkan.
 
 Setiap bab tidak wajib memiliki duel besar, tetapi harus menjaga denyut genre. Hadirkan secara alami latihan, pengamatan teknik, pemilihan senjata, perbedaan aliran, disiplin perguruan, penilaian kekuatan, bekas pertarungan, ancaman reputasi, atau keputusan yang dipengaruhi tingkat kemampuan. Adegan tenang harus tetap membawa identitas dunia persilatan dan menggerakkan tujuan, latihan, hubungan guru-murid, persaingan, atau konflik kekuatan. Jangan mengganti aksi dengan uraian abstrak tentang betapa hebatnya seorang pendekar.
+
+### Mesin utama cerita — pertarungan, porsi, dan pemeriksaan
+
+Genre utama novel ini adalah **martial arts/wuxia yang berkembang menuju xianxia**. Unsur penyelidikan, politik, misteri, keluarga, dan intrik boleh memperkaya cerita, tetapi tidak boleh menggantikan denyut persilatan atau membuat novel terasa seperti cerita detektif yang kebetulan memakai pendekar.
+
+- Konflik utama harus lahir dan bergerak melalui dunia persilatan: bentrokan perguruan, perebutan sumber daya/warisan, dendam, tantangan, pemburuan, pengkhianatan, perebutan kedudukan, latihan berisiko, duel, penyergapan, perang, atau pertarungan kepentingan antarpendekar.
+- **Martial arts harus tampak di halaman, bukan hanya menjadi latar.** Tampilkan penggunaan senjata dan tangan kosong, kuda-kuda, langkah, jarak, timing, serangan, tangkisan, pengalihan tenaga, kendali tubuh, tenaga dalam/qi jika sistemnya sudah ditetapkan, teknik, taktik, kelemahan, serta akibat fisik dan mental.
+- Adegan pertarungan harus memiliki tujuan dan perubahan keadaan. Setiap bentrokan penting harus jelas: siapa melawan siapa, apa yang dipertaruhkan, posisi dan medan, kemampuan yang diperlihatkan, keputusan taktis, sebab kemenangan/kekalahan, luka/biaya, serta konsekuensi sesudahnya. Hindari rangkaian gerakan indah tanpa taruhan atau hasil.
+- Latihan harus dramatis dan punya sasaran: memperbaiki kelemahan, menguji batas, memperebutkan sesuatu, menghadapi lawan, menanggung risiko, atau menghasilkan perubahan yang terlihat. Hindari latihan teori panjang dan rutinitas tanpa konflik.
+- **Perbedaan kekuatan harus terasa melalui hasil tindakan dan batas kemampuan.** Jangan memberi teknik, ranah, nama teknik, atau kemampuan baru tanpa dasar dan tanpa memperbarui dokumen sistem kekuatan. Penguasaan teknik tidak otomatis sama dengan ranah kultivasi.
+- **Bab tanpa pertarungan tetap harus punya denyut persilatan.** Isi dengan ancaman, latihan, persaingan, demonstrasi teknik, penilaian kemampuan, konsekuensi kultivasi, atau keputusan yang berakar pada dunia bela diri — bukan dengan menyisipkan duel yang tidak diminta keadaan.
+- Tokoh utama berkembang melalui pengalaman persilatan yang nyata: pengamatan gerak, latihan, kegagalan, rasa sakit, keputusan, adaptasi, kemenangan yang diperoleh, dan kekalahan yang meninggalkan akibat. Jangan membuat Lin Tian yang masih anak tujuh tahun tiba-tiba mampu bertarung setara pendekar dewasa.
+- Intrik dan penyelidikan harus menjadi pemicu, tekanan, atau akibat konflik persilatan. Petunjuk sebaiknya ditemukan atau diperebutkan melalui peristiwa aktif, bukan deretan pemeriksaan surat, laporan, dan tanya-jawab yang mendominasi bab.
+- Sebagai sasaran editorial, pertahankan sekitar 70% isi cerita pada aksi dan konflik persilatan (pertarungan, pengejaran, penyergapan, duel, latihan berisiko, taktik, bentrokan antarperguruan); sisanya untuk intrik, penyelidikan, karakter, hubungan, dan transisi yang tetap mendorong konflik. Persentase bukan alasan menambahkan pertarungan acak.
+- **Batas bawah porsi aksi dan konflik persilatan: 60 persen, dan tidak boleh dilanggar.** Ditetapkan editor pada 24 Desember 2026: *“isi cerita untuk aksi dan konflik persilatan tidak boleh dibawah 60% dan ini harus tercapai bagaimanapun caranya.”* Aturan ini mengikat, bukan sasaran. Bab dengan porsi di bawah 60 persen **tidak boleh diserahkan**, walaupun seluruh pemeriksaan lain lulus. Kekurangan itu ditutup dengan menambah adegan persilatan yang tumbuh dari keadaan, bukan dengan memangkas sampai cerita kehilangan bagiannya, dan bukan dengan menambahkan pertarungan acak yang tidak mengubah apa pun.
+- **Hubungan dua angka itu:** 70 persen adalah sasaran, 60 persen adalah batas bawah yang wajib. Bab dengan porsi 60–70 persen boleh diserahkan, asalkan angkanya dihitung dan dicatat; bab di bawah 60 persen tidak boleh diserahkan.
+- **Cara mengukurnya, supaya angkanya tidak dikira-kira.** Tandai awal dan akhir setiap bagian yang memuat pertarungan, pengejaran, penyergapan, duel, latihan berisiko, penilaian kemampuan, taktik, atau bentrokan antarperguruan — termasuk pengamatannya oleh tokoh, akibat lukanya, dan keputusan yang diambil karena itu. Jumlahkan kata pada bagian-bagian itu, lalu bagi dengan jumlah kata isi cerita bab (tanpa judul, pemisah adegan, dan baris kutipan). Hasilnya ditulis di berkas temuan dan di Progres, bersama angka 60 persen sebagai batas bawah.
+- **Bagian yang tidak dihitung** sebagai porsi persilatan: perjalanan tanpa ancaman, percakapan yang hanya menyampaikan kabar, urusan rumah tangga, dan penjelasan yang tidak dipakai untuk keputusan bertarung. Bagian itu tetap boleh ada, tetapi tidak boleh mendorong porsi persilatan di bawah batas.
+- Setiap bab wajib menjalani pemeriksaan genre: apakah pembaca benar-benar menyaksikan kehidupan dunia persilatan dan kemampuan bela diri bekerja? Jika bab lebih banyak berisi investigasi pasif, administrasi, atau percakapan daripada aksi/tekanan persilatan, rombak struktur sebelum diserahkan.
 
 ## Pemeriksaan adegan bela diri
 
@@ -599,21 +632,6 @@ Setiap perubahan keadaan fisik harus memiliki sebab yang terlihat atau sudah jel
 - **Keterangan waktu di dalam kalimat (“baru saja”, “sejak tadi”, “tadi”) harus cocok dengan urutan waktu adegan dan jam di dalam bab.**
 
 
-## Audit fungsi setiap kalimat dan larangan narasi pengisi — aturan wajib
-
-Aturan ini berlaku sampai tingkat kalimat, bukan hanya tingkat adegan. Adegan yang penting tetap dapat berisi kalimat yang tidak berguna. Karena itu, jangan menganggap sebuah kalimat layak dipertahankan hanya karena berada di dalam adegan yang diperlukan.
-
-- Setiap kalimat narasi harus menjalankan fungsi yang dapat dikenali: menyampaikan informasi baru yang diperlukan, memperjelas ruang atau gerak, menunjukkan pengalaman POV aktif, membangun suasana yang relevan, memperlihatkan karakter, menaikkan atau melepaskan ketegangan, menghubungkan sebab-akibat, atau menunjukkan konsekuensi.
-- **Hapus kalimat yang hanya melaporkan kegiatan mental atau fisik tanpa tujuan cerita.** Contohnya: tokoh mengingat letak tikungan, pintu, dan jarak antarbangunan; melihat sekeliling; memperhatikan benda; duduk atau berdiri; mengikuti jalan; atau mengamati ruangan, apabila tidak ada keputusan, ancaman, penemuan, perubahan, atau akibat yang bergantung pada tindakan itu.
-- Jangan menulis bahwa tokoh mengingat, memperhatikan, mengamati, menyadari, atau memikirkan sesuatu hanya untuk memberi kesan bahwa ia sedang aktif. Tunjukkan isi ingatan atau pengamatan hanya jika isinya mengubah keputusan, membantu tindakan berikutnya, mengungkap informasi, atau memengaruhi emosi dan risiko. Jika tidak, hapus.
-- Jangan mengganti kalimat pengisi dengan kalimat pengisi lain yang maknanya sama. Jika informasi tidak diperlukan, hilangkan seluruhnya; jangan memaksakan pengganti.
-- Bedakan detail konkret yang membantu pembaca membayangkan adegan dari inventaris benda atau tata letak yang tidak dipakai. Detail lokasi hanya dipertahankan jika berpengaruh pada arah gerak, jalan keluar, penyergapan, strategi, ingatan yang relevan, atau kesinambungan tempat.
-- Hindari narasi laporan yang menyusun kegiatan kecil satu demi satu tanpa konflik atau perubahan. Gabungkan atau lewati rutinitas yang tidak mengubah keadaan; pertahankan gerakan penghubung yang diperlukan agar aksi tetap mudah dibayangkan.
-- Jangan mengulang informasi yang baru saja disampaikan melalui dialog atau tindakan dengan kalimat narasi penjelas. Biarkan tindakan berbicara jika maknanya sudah jelas.
-- Saat menyunting, uji setiap kalimat secara terpisah: “Informasi atau pengalaman apa yang diberikan kalimat ini? Mengapa pembaca perlu mengetahuinya sekarang? Apa yang hilang jika kalimat ini dihapus?” Jika tidak ada jawaban konkret, hapus atau tulis ulang.
-- Setelah audit per kalimat, baca kembali paragraf dan adegan secara utuh. Pastikan penghapusan tidak membuat urutan gerak, ruang, sebab-akibat, POV, atau emosi menjadi terputus. Tujuannya bukan membuat prosa sesingkat mungkin, melainkan mempertahankan hanya detail yang bekerja untuk cerita.
-- Jangan mengejar jumlah kata dengan menambahkan pengamatan, ingatan, rutinitas, atau gerakan tanpa fungsi. Target panjang bab dipenuhi melalui konflik, tindakan, konsekuensi, perkembangan karakter, dan informasi yang benar-benar dibutuhkan.
-
 ## Pilihan kata dan kealamian bahasa — aturan wajib
 
 1. Gunakan bahasa Indonesia yang alami, jelas, dan lazim dipakai. Utamakan kata yang langsung dipahami pembaca pada pembacaan pertama.
@@ -735,31 +753,23 @@ Setiap Draft bab harus direncanakan, ditulis, dan diaudit sebagai bagian dari sa
 Aturan ini berlaku untuk setiap bab berikutnya, revisi, penyuntingan, dan terjemahan. Audit per bab tetap dilakukan, tetapi tidak pernah menggantikan audit lintas seluruh rangkaian Draft.
 
 
-## Aturan wajib — martial arts sebagai mesin utama cerita
-
-Genre utama novel ini adalah **martial arts/wuxia yang berkembang menuju xianxia**. Unsur penyelidikan, politik, misteri, keluarga, dan intrik boleh memperkaya cerita, tetapi tidak boleh menggantikan denyut persilatan atau membuat novel terasa seperti cerita detektif yang kebetulan memakai pendekar.
-
-- Konflik utama harus lahir dan bergerak melalui dunia persilatan: bentrokan perguruan, perebutan sumber daya/warisan, dendam, tantangan, pemburuan, pengkhianatan, perebutan kedudukan, latihan berisiko, duel, penyergapan, perang, atau pertarungan kepentingan antarpendekar.
-- **Martial arts harus tampak di halaman, bukan hanya menjadi latar.** Tampilkan penggunaan senjata dan tangan kosong, kuda-kuda, langkah, jarak, timing, serangan, tangkisan, pengalihan tenaga, kendali tubuh, tenaga dalam/qi jika sistemnya sudah ditetapkan, teknik, taktik, kelemahan, serta akibat fisik dan mental.
-- Adegan pertarungan harus memiliki tujuan dan perubahan keadaan. Setiap bentrokan penting harus jelas: siapa melawan siapa, apa yang dipertaruhkan, posisi dan medan, kemampuan yang diperlihatkan, keputusan taktis, sebab kemenangan/kekalahan, luka/biaya, serta konsekuensi sesudahnya. Hindari rangkaian gerakan indah tanpa taruhan atau hasil.
-- Perbedaan kekuatan harus terasa melalui hasil tindakan dan batas kemampuan. Jangan memberi teknik, ranah, nama teknik, atau kemampuan baru tanpa dasar dan tanpa memperbarui dokumen sistem kekuatan. Penguasaan teknik tidak otomatis sama dengan ranah kultivasi.
-- Latihan harus dramatis dan punya sasaran: memperbaiki kelemahan, menguji batas, memperebutkan sesuatu, menghadapi lawan, menanggung risiko, atau menghasilkan perubahan yang terlihat. Hindari latihan teori panjang dan rutinitas tanpa konflik.
-- Tokoh utama berkembang melalui pengalaman persilatan yang nyata: pengamatan gerak, latihan, kegagalan, rasa sakit, keputusan, adaptasi, kemenangan yang diperoleh, dan kekalahan yang meninggalkan akibat. Jangan membuat Lin Tian yang masih anak tujuh tahun tiba-tiba mampu bertarung setara pendekar dewasa.
-- Intrik dan penyelidikan harus menjadi pemicu, tekanan, atau akibat konflik persilatan. Petunjuk sebaiknya ditemukan atau diperebutkan melalui peristiwa aktif, bukan deretan pemeriksaan surat, laporan, dan tanya-jawab yang mendominasi bab.
-- Sebagai sasaran editorial, pertahankan sekitar 70% isi cerita pada aksi dan konflik persilatan (pertarungan, pengejaran, penyergapan, duel, latihan berisiko, taktik, bentrokan antarperguruan); sisanya untuk intrik, penyelidikan, karakter, hubungan, dan transisi yang tetap mendorong konflik. Persentase bukan alasan menambahkan pertarungan acak.
-- **Batas bawah porsi aksi dan konflik persilatan: 60 persen, dan tidak boleh dilanggar.** Ditetapkan editor pada 24 Desember 2026: *“isi cerita untuk aksi dan konflik persilatan tidak boleh dibawah 60% dan ini harus tercapai bagaimanapun caranya.”* Aturan ini mengikat, bukan sasaran. Bab dengan porsi di bawah 60 persen **tidak boleh diserahkan**, walaupun seluruh pemeriksaan lain lulus. Kekurangan itu ditutup dengan menambah adegan persilatan yang tumbuh dari keadaan, bukan dengan memangkas sampai cerita kehilangan bagiannya, dan bukan dengan menambahkan pertarungan acak yang tidak mengubah apa pun.
-- **Hubungan dua angka itu:** 70 persen adalah sasaran, 60 persen adalah batas bawah yang wajib. Bab dengan porsi 60–70 persen boleh diserahkan, asalkan angkanya dihitung dan dicatat; bab di bawah 60 persen tidak boleh diserahkan.
-- **Cara mengukurnya, supaya angkanya tidak dikira-kira.** Tandai awal dan akhir setiap bagian yang memuat pertarungan, pengejaran, penyergapan, duel, latihan berisiko, penilaian kemampuan, taktik, atau bentrokan antarperguruan — termasuk pengamatannya oleh tokoh, akibat lukanya, dan keputusan yang diambil karena itu. Jumlahkan kata pada bagian-bagian itu, lalu bagi dengan jumlah kata isi cerita bab (tanpa judul, pemisah adegan, dan baris kutipan). Hasilnya ditulis di berkas temuan dan di Progres, bersama angka 60 persen sebagai batas bawah.
-- **Bagian yang tidak dihitung** sebagai porsi persilatan: perjalanan tanpa ancaman, percakapan yang hanya menyampaikan kabar, urusan rumah tangga, dan penjelasan yang tidak dipakai untuk keputusan bertarung. Bagian itu tetap boleh ada, tetapi tidak boleh mendorong porsi persilatan di bawah batas.
-- Setiap bab wajib menjalani pemeriksaan genre: apakah pembaca benar-benar menyaksikan kehidupan dunia persilatan dan kemampuan bela diri bekerja? Jika bab lebih banyak berisi investigasi pasif, administrasi, atau percakapan daripada aksi/tekanan persilatan, rombak struktur sebelum diserahkan.
-- Jangan memaksakan duel besar di setiap bab. Namun, bab tanpa pertarungan tetap harus memiliki denyut persilatan yang kuat melalui ancaman, latihan, persaingan, demonstrasi teknik, penilaian kemampuan, konsekuensi kultivasi, atau keputusan yang berakar pada dunia bela diri.
-
 ## Panjang bab dan cara menghitung — keputusan penulis (24 Desember 2026)
 
 - Setiap bab Indonesia baru, termasuk penulisan ulang dan revisi penuh, harus berisi **minimal 2.500 kata isi cerita**; target biasa 2.500–4.000 kata. Sebelum tanggal ini batasnya 5.000 kata; ketentuan 5.000 kata dan lebih di seluruh dokumen hanya berlaku untuk bab yang ditulis sebelum tanggal itu.
 - Satu bab tetap utuh: dibuka dengan tekanan yang sudah berjalan, memuncak pada pilihan atau bentrokan yang berisiko, lalu ditutup dengan konsekuensi atau ancaman berikutnya. Batas minimal dicapai melalui konflik, tindakan, konsekuensi, dan informasi yang benar-benar dibutuhkan, bukan pengisi. Tidak ada batas atas kaku.
 - Hitung berdasarkan pemisahan spasi pada naskah tanpa baris judul, tanpa pemisah adegan, dan tanpa baris yang diawali penanda kutipan `>`. Nama tokoh, dialog, dan kalimat narasi ikut dihitung. Sebutkan hasilnya saat menyerahkan bab.
 - Batas minimal bukan target pemangkasan: jangan memendekkan naskah yang sudah ACC hanya karena melebihi target. Batas atas 5.000–7.000 kata pada naskah yang sudah ada (Bab 1–3) tidak dibatalkan oleh keputusan ini.
+
+## Bentuk berkas bab — wajib
+
+Satu bab satu berkas: `Draft/NNN.md` selama masih draf, `Novel/NNN.md` sesudah ACC. Bentuknya tetap dan tidak boleh berbeda antar bab.
+
+- **Baris pertama** adalah judul: `# Bab N — Judul Bab`, memakai tanda pisah panjang (—), satu baris saja, tanpa titik di ujung.
+- **Label bagian tidak dipakai.** Jangan menulis “Bagian 1”, “Adegan 2”, atau “(lanjutan)”.
+- **Pemisah adegan** ditulis `***` pada barisnya sendiri, dengan satu baris kosong sebelum dan sesudahnya. Jumlahnya mengikuti jumlah pergantian tempat, waktu, atau tokoh fokus, bukan angka tetap. Pemisah hanya dipakai bila adegan benar-benar berganti; memakai pemisah di tengah satu adegan yang berjalan terus adalah kesalahan.
+- **Dialog** memakai tanda petik melengkung “…” dan ‘…’; tanda petik lurus tidak dipakai.
+- **Paragraf** dipisahkan satu baris kosong; tidak ada dua baris kosong berturut-turut, tidak ada spasi di ujung baris.
+- **Tidak ada catatan penulis di dalam berkas bab**: tidak ada penanda TODO, tidak ada komentar, tidak ada “( diperiksa nanti )”. Semua catatan kerja tinggal di `Temuan-NNN.md` dan `Progres.md`.
 
 ## Kaidah bahasa Indonesia untuk seluruh novel — aturan wajib
 

@@ -192,3 +192,22 @@ Sesudah A–D dan B1–B6 dikerjakan, Pedoman diperiksa ulang. Tiga hal kecil su
 4. **Tiga bagian audit yang bertumpang** — “Audit akhir wajib sebelum draf diserahkan”, “Audit fungsi setiap kalimat”, dan daftar A–H di PraKirim. Usul: dua yang pertama digabung menjadi satu bagian, PraKirim tetap menjadi daftar periksa.
 5. **Belum ada aturan bentuk berkas bab** — Pedoman menyebut “pemisah adegan” dan “baris judul” tetapi tidak pernah menetapkan bentuknya (`# Bab N — Judul`, `***`, urutan paragraf). Format itu sekarang hanya hidup di PraKirim dan di kebiasaan.
 6. **Belum ada glosarium istilah Indonesia** — padahal aturan penyebutan nama organisasi dan wilayah mewajibkan nama lengkap yang konsisten. Istilah seperti “Balai Luar”, “Balai Dalam”, “pemimpin puncak”, “penjaga catatan” belum punya daftar resmi.
+
+---
+
+## H. Putaran ketiga — “kerjakan semua” (24 Desember 2026)
+
+Keenam butir bagian G dikerjakan.
+
+| Butir | Tindakan |
+| --- | --- |
+| **1. Dua bagian martial arts** | “Aturan wajib — martial arts sebagai mesin utama cerita” dijadikan subbagian **“Mesin utama cerita — pertarungan, porsi, dan pemeriksaan”** di bawah induk “Martial arts sebagai fondasi cerita” |
+| **2. Jumlah kata tiga tempat** | Kepala berkas dan “Keputusan penulis” sekarang menunjuk bagian **“Panjang bab dan cara menghitung”** sebagai satu-satunya tempat angka itu ditetapkan |
+| **3. Dua bagian proses** | Isi “Proses editorial yang disepakati” dan “Pemeriksaan wajib setiap bab dan revisi” **dipindah ke `README.md`** bagian “Prosedur editorial (dipindahkan dari Pedoman)”; Pedoman menyisakan satu paragraf rujukan untuk masing-masing |
+| **4. Tiga bagian audit** | “Audit fungsi setiap kalimat” dijadikan subbagian di bawah induk baru **“Audit sebelum menyerahkan bab — aturan wajib”**; PraKirim tetap menjadi daftar periksa A–H |
+| **5. Bentuk berkas bab** | Bagian baru **“Bentuk berkas bab — wajib”**: baris judul `# Bab N — Judul Bab`, larangan label bagian, pemisah `***` pada baris sendiri beserta aturan jumlahnya, petik melengkung, satu paragraf satu gagasan, larangan catatan penulis di dalam berkas bab |
+| **6. Glosarium Indonesia** | Berkas baru [Glosarium.md](Glosarium.md): organisasi dan wilayah, jabatan, benda dan tanda, istilah tenaga, teknik bernama — masing-masing bertanda **canon**, **draf**, atau **aturan**; ditutup dengan daftar istilah yang belum ditetapkan. `:25` sekarang mewajibkan membacanya |
+
+**Catatan kejujuran.** Pada percobaan pertama penggabungan butir 1, saya menghapus dua butir yang saya kira kembar. Pemeriksaan otomatis menunjukkan keduanya membawa aturan yang tidak ada di tempat lain (“penguasaan teknik tidak otomatis sama dengan ranah kultivasi” dan “bab tanpa pertarungan tetap harus punya denyut persilatan”). **Keduanya dikembalikan.** Karena itu penggabungan itu menyisakan sedikit pengulangan, dan itu disengaja: lebih baik berulang daripada ada aturan yang hilang.
+
+**Bentuk akhir:** `Pedoman.md` **43 bagian `##`**, 22 subbagian `###` — dari 62 bagian pada awal audit.

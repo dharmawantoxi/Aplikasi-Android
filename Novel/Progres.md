@@ -1852,3 +1852,16 @@ Perintah editor: **“perbaiki semua.”** Yang dikerjakan adalah sisa audit yan
 **Pemeriksaan kehilangan isi.** Seluruh kalimat versi lama dibandingkan otomatis dengan versi baru. Yang tidak lagi ada: tiga butir kembar yang isinya sudah ada di bagian induk (dua butir “pilih kosakata sehari-hari”, satu butir “bangun suasana lewat benda”, satu butir penamaan teknik) dan empat tabel yang sekarang ada di lampiran. Tidak ada aturan yang hilang tanpa pengganti.
 
 **Lampiran baru:** `Novel/Pedoman-Lampiran.md` (75 baris) berisi empat tabel — korpus kosakata, katalog bangun Inggris, penyakit kalimat, pengukuran prosa koran — dan dinyatakan tegas sebagai **pembanding, bukan aturan**. Rujukannya ditulis di kepala `Pedoman.md`.
+
+## “Kerjakan semua”: Pedoman putaran ketiga, glosarium dibuat — 24 Desember 2026
+
+Enam butir sisa audit dikerjakan.
+
+1. **Dua bagian martial arts disatukan.** Yang kedua menjadi subbagian “Mesin utama cerita — pertarungan, porsi, dan pemeriksaan” di bawah induk “Martial arts sebagai fondasi cerita”. Dua butir yang tampak kembar ternyata membawa aturan tunggal (“penguasaan teknik tidak otomatis sama dengan ranah kultivasi”, “bab tanpa pertarungan tetap harus punya denyut persilatan”); keduanya **dikembalikan** setelah pemeriksaan otomatis menunjukkan aturan itu hilang.
+2. **Jumlah kata satu tempat.** Kepala berkas dan “Keputusan penulis” sekarang menunjuk “Panjang bab dan cara menghitung”.
+3. **Dua bagian proses pindah ke `README.md`** (“Prosedur editorial (dipindahkan dari Pedoman)”); Pedoman hanya menyimpan paragraf rujukan, sesuai `:27` yang menyatakan README menetapkan urutan kerja.
+4. **Bagian audit digabung** menjadi “Audit sebelum menyerahkan bab” dengan subbagian fungsi kalimat; PraKirim tetap menjadi daftar A–H.
+5. **Aturan baru “Bentuk berkas bab — wajib”**: `# Bab N — Judul Bab`, tanpa label bagian, `***` pada baris sendiri dengan aturan jumlahnya mengikuti pergantian adegan, petik melengkung, satu paragraf satu gagasan, tanpa catatan penulis di dalam berkas bab. Ini menutup celah yang membuat jumlah pemisah adegan harus ditegur editor.
+6. **[Glosarium.md](Glosarium.md) dibuat**: organisasi dan wilayah, jabatan, benda dan tanda, istilah tenaga, teknik bernama. Setiap istilah diberi status **canon / draf / aturan** beserta sumbernya, dan bagian akhir mencatat istilah yang **belum** ditetapkan (nama balai lain, nama lima puncak lain, sapaan resmi kepada tetua). `Balai Dalam` dan `ruang catatan` ditandai **draf** karena baru muncul di Bab 6.
+
+Bentuk akhir `Pedoman.md`: **43 bagian `##`**, 22 subbagian `###`, 800 baris — dari 841 baris dan 62 bagian pada awal audit. Semua perubahan diperiksa dengan membandingkan kalimat versi lama dan baru; sisa perbedaan yang tidak terjelaskan: nol.
