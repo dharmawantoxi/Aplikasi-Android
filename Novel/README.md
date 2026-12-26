@@ -11,6 +11,7 @@
 > 1. **Sebelum menulis**, buat formulirnya: `python3 tools/periksa.py buat NNN` (contoh `buat 006`). Berkas `Novel/Temuan-NNN.md` langsung kelihatan oleh editor; selama masih ada kotak kosong, berkas itu menunjukkan pekerjaannya belum selesai.
 > 2. **Sesudah menulis**, jalankan `python3 tools/periksa.py NNN`. Hasilnya harus `HASIL: LOLOS`. Kalau `GAGAL`, bab belum boleh diserahkan.
 > 3. **Salin keluaran gerbang itu ke pesan penyerahan.** Pesan tanpa keluaran gerbang dianggap belum lulus.
+> 4. **Buktikan Pedoman dibaca.** Berkas daftar temuan wajib memuat bagian **Rujukan Pedoman** dengan paling sedikit delapan baris berbentuk `- :NNN “kutipan”`: nomor baris di `Novel/Pedoman.md` dan kutipan harfiah dari baris itu. Gerbang mencocokkan setiap kutipan huruf demi huruf dengan isi berkas, sehingga bagian itu tidak dapat diisi tanpa membuka Pedoman. Satu kata yang diubah membuat hasilnya `GAGAL`.
 >
 > Butir formulir dibaca langsung dari `PraKirim.md` setiap kali formulir dibuat, jadi butir baru dari editor ikut masuk tanpa perlu diingat. Gerbang ini tidak menggantikan Pedoman atau PraKirim; ia hanya membuat dua hal mustahil disembunyikan: daftar temuan yang belum diisi, dan pemeriksaan yang tidak dijalankan.
 

@@ -191,3 +191,23 @@ Butir di bawah dibaca langsung dari `PraKirim.md` saat berkas ini dibuat; kalau 
   - Hasil: lulus — setiap rincian kekerasan dipakai untuk koreografi, rasa sakit, atau sebab-akibat.
 - [x] Terapkan pemeriksaan yang sama kepada seluruh tokoh dan seluruh adegan, bukan hanya contoh kalimat yang dikoreksi penulis.
   - Hasil: lulus — pemeriksaan yang sama dikenakan pada semua tokoh dan semua adegan.
+
+## Rujukan Pedoman yang dipakai bab ini — wajib, minimal 8
+
+Satu baris untuk satu aturan yang benar-benar dipakai pada naskah ini: nomor baris di `Novel/Pedoman.md`, lalu kutipan harfiah dari baris itu. Gerbang mencocokkan kutipan dengan isi berkas, jadi bagian ini tidak dapat diisi tanpa membuka Pedoman.
+
+- :017 “Kewajiban membaca repositori sebelum setiap pekerjaan — aturan wajib”
+- :053 “Variasi struktur konflik antar bab — wajib. Sebelum menyusun konflik utama, bandingkan bentuk”
+- :110 “Uji “enak dibaca” — wajib untuk setiap bab dan setiap revisi”
+- :124 “Kata benda yang berdiri sendiri padahal orang menyebutnya lengkap. “Ambang” seorang diri terdengar”
+- :128 “Kalimat yang butuh tafsir. Larangan editor 24 Desember 2026: “berhenti menulis kalimat yang butuh”
+- :129 “Kalimat padat yang memutus rantai sebabnya. Memadatkan kalimat sampai sebab dan akibatnya terlepas”
+- :131 “Pemeriksaan mekanis tidak menggantikan uji ini. Menghitung tanda petik, spasi, konjungsi, dan”
+- :237 “Setiap adegan aksi wajib punya paling sedikit satu bunyi dan satu warna atau gerak.”
+- :566 “Setiap kalimat harus memiliki makna yang jelas pada pembacaan pertama. Pembaca tidak boleh dipaksa”
+- :573 “Akhiran “-nya” harus punya satu rujukan. Pada “bahunya”, “lengannya”, “tangannya”, “lukanya”,”
+- :574 “Sebutan umum hanya untuk tokoh yang belum bernama atau belum dikenali. “Anak itu”, “bocah itu”,”
+- :685 “Setiap kalimat harus utuh maknanya pada pembacaan pertama. Jangan hilangkan objek atau keterangan”
+- :827 “Konjungsi “tetapi”, “dan”, “serta”, “sedangkan”, dan “melainkan” tidak boleh diletakkan di awal”
+- :831 “Unsur yang sederajat ditulis sejajar bentuknya. Bila unsur pertama berupa kata kerja berimbuhan”
+- :837 “Ketegasan penggambaran kekerasan — keputusan penulis”

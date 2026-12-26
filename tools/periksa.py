@@ -80,11 +80,20 @@ def buat(nomor):
         'Kalau satu butir tidak dapat dikerjakan, tulis alasannya.\n\n'
         'Gerbang: `python3 tools/periksa.py %s` harus **LOLOS** sebelum bab diserahkan, dan '
         'keluaran gerbang itu disalin ke pesan penyerahan.\n\n'
+        'Sesudah butir terakhir ada bagian **Rujukan Pedoman**. Isinya wajib paling sedikit delapan '
+        'baris berbentuk `- :NNN “kutipan”`: nomor baris di `Novel/Pedoman.md` lalu kutipan harfiah '
+        'dari baris itu. Gerbang mencocokkan setiap kutipan dengan isi berkas, jadi bagian itu tidak '
+        'dapat diisi tanpa membuka Pedoman.\n\n'
         'Butir di bawah dibaca langsung dari `PraKirim.md` saat berkas ini dibuat; kalau editor '
         'menambah butir, buat ulang dengan `python3 tools/periksa.py buat %s` setelah menghapus '
         'berkas ini.\n' % (nomor, nomor, nomor)
     )
-    open(jalur, 'w', encoding='utf-8').write(kepala + ''.join(kumpulan))
+    rujukan = ('\n## Rujukan Pedoman yang dipakai bab ini — wajib, minimal 8\n\n'
+               'Satu baris untuk satu aturan yang benar-benar dipakai: nomor baris di '
+               '`Novel/Pedoman.md`, lalu kutipan harfiah dari baris itu di dalam tanda petik. '
+               'Contoh bentuknya: `- :128 “Kalimat yang butuh tafsir.”`\n\n'
+               '- :000 “isi kutipan belum diisi”\n')
+    open(jalur, 'w', encoding='utf-8').write(kepala + ''.join(kumpulan) + rujukan)
     print('Dibuat: %s (%d butir)' % (jalur, len(butir)))
     return 0
 
@@ -118,6 +127,26 @@ def gerbang(nomor):
         if kotak != len(butir):
             gagal.append('daftar temuan: %d kotak untuk %d butir — butir ada yang dihapus '
                          'atau ditambah; buat ulang berkasnya' % (kotak, len(butir)))
+
+        # rujukan Pedoman harus cocok dengan isi berkas
+        bagian = isi.split('## Rujukan Pedoman')
+        if len(bagian) < 2:
+            gagal.append('daftar temuan: bagian “Rujukan Pedoman” belum ada')
+        else:
+            teks = bagian[1]
+            ref = re.findall(r'^- :(\d{3}) [“"](.+)[”"]\s*$', teks, re.M)
+            def normal(x):
+                return ' '.join(x.replace('*', '').replace('`', '').split())
+            isi_pedoman = open(os.path.join(ROOT, 'Novel', 'Pedoman.md'), encoding='utf-8').read().split('\n')
+            if len(ref) < 8:
+                gagal.append('rujukan Pedoman: baru %d baris, minimal 8' % len(ref))
+            for nomor_baris, kutipan in ref:
+                n = int(nomor_baris)
+                if n < 1 or n > len(isi_pedoman):
+                    gagal.append('rujukan Pedoman :%s di luar berkas' % nomor_baris)
+                elif normal(kutipan) not in normal(isi_pedoman[n - 1]):
+                    gagal.append('rujukan Pedoman :%s tidak cocok dengan baris itu: “%s”'
+                                 % (nomor_baris, kutipan[:50]))
 
     # --- 2. naskah ---
     jalur = naskah(nomor)

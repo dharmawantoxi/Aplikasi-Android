@@ -6,6 +6,8 @@ Cara mengisi: setiap kotak kosong di bawah diganti menjadi kotak tercentang, dan
 
 Gerbang: `python3 tools/periksa.py 006` harus **LOLOS** sebelum bab diserahkan, dan keluaran gerbang itu disalin ke pesan penyerahan.
 
+Sesudah butir terakhir ada bagian **Rujukan Pedoman**. Isinya wajib paling sedikit delapan baris berbentuk `- :NNN “kutipan”`: nomor baris di `Novel/Pedoman.md` lalu kutipan harfiah dari baris itu. Gerbang mencocokkan setiap kutipan dengan isi berkas, jadi bagian itu tidak dapat diisi tanpa membuka Pedoman.
+
 Butir di bawah dibaca langsung dari `PraKirim.md` saat berkas ini dibuat; kalau editor menambah butir, buat ulang dengan `python3 tools/periksa.py buat 006` setelah menghapus berkas ini.
 
 ## A. Sambungan antarbab
@@ -191,3 +193,9 @@ Butir di bawah dibaca langsung dari `PraKirim.md` saat berkas ini dibuat; kalau 
   - Hasil: …
 - [ ] Terapkan pemeriksaan yang sama kepada seluruh tokoh dan seluruh adegan, bukan hanya contoh kalimat yang dikoreksi penulis.
   - Hasil: …
+
+## Rujukan Pedoman yang dipakai bab ini — wajib, minimal 8
+
+Satu baris untuk satu aturan yang benar-benar dipakai: nomor baris di `Novel/Pedoman.md`, lalu kutipan harfiah dari baris itu di dalam tanda petik. Contoh bentuknya: `- :128 “Kalimat yang butuh tafsir.”`
+
+- :000 “isi kutipan belum diisi”
