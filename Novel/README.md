@@ -6,14 +6,12 @@
 >
 > Setelah Pedoman dibaca utuh, baca `PraKirim.md` dan semua dokumen serta naskah lain yang diwajibkan atau relevan. README ini hanya petunjuk navigasi dan prosedur; tidak menggantikan, membatasi, atau mengesampingkan Pedoman.
 
-> **GERBANG SEBELUM MENYERAHKAN BAB — tidak boleh dilewati.** Perintah dalam bentuk kalimat di atas sudah ada, dan tetap bisa dilewati tanpa jejak. Karena itu penyerahan bab punya gerbang mekanis:
+> **GERBANG SEBELUM MENYERAHKAN BAB — tidak boleh dilewati.** Perintah dalam bentuk kalimat di atas sudah ada, dan tetap bisa dilewati tanpa jejak. Gerbang mekanis yang dulu dipakai (`tools/periksa.py`) **dihapus atas perintah editor pada 24 Desember 2026**, karena alat itu menggantikan bacaan dan bahkan memaksa kata yang janggal (“papan tempat tidur”) supaya lolos pemeriksaannya. Gerbangnya sekarang kembali ke yang diperintahkan `Pedoman.md`:
 >
-> 1. **Sebelum menulis**, buat formulirnya: `python3 tools/periksa.py buat NNN` (contoh `buat 006`). Berkas `Novel/Temuan-NNN.md` langsung kelihatan oleh editor; selama masih ada kotak kosong, berkas itu menunjukkan pekerjaannya belum selesai.
-> 2. **Sesudah menulis**, jalankan `python3 tools/periksa.py NNN`. Hasilnya harus `HASIL: LOLOS`. Kalau `GAGAL`, bab belum boleh diserahkan.
-> 3. **Salin keluaran gerbang itu ke pesan penyerahan.** Pesan tanpa keluaran gerbang dianggap belum lulus.
-> 4. **Buktikan Pedoman dibaca.** Berkas daftar temuan wajib memuat bagian **Rujukan Pedoman** dengan paling sedikit delapan baris berbentuk `- :NNN “kutipan”`: nomor baris di `Novel/Pedoman.md` dan kutipan harfiah dari baris itu. Gerbang mencocokkan setiap kutipan huruf demi huruf dengan isi berkas, sehingga bagian itu tidak dapat diisi tanpa membuka Pedoman. Satu kata yang diubah membuat hasilnya `GAGAL`.
->
-> Butir formulir dibaca langsung dari `PraKirim.md` setiap kali formulir dibuat, jadi butir baru dari editor ikut masuk tanpa perlu diingat. Gerbang ini tidak menggantikan Pedoman atau PraKirim; ia hanya membuat dua hal mustahil disembunyikan: daftar temuan yang belum diisi, dan pemeriksaan yang tidak dijalankan.
+> 1. **Sebelum menulis**, isi `Novel/Temuan-NNN.md` dari butir-butir `PraKirim.md`. Selama masih ada kotak kosong atau baris hasil yang masih titik-titik, berkas itu menunjukkan pekerjaannya belum selesai.
+> 2. **Sesudah menulis**, jalankan **uji “enak dibaca”** (`:110`) dan **uji terjemahan balik** (`:79`) dengan membaca seluruh bab kalimat demi kalimat, bukan dengan skrip. `:131` melarang pemeriksaan mekanis menggantikan uji ini.
+> 3. **Tulis di `Novel/Temuan-NNN.md` kalimat-kalimat yang gagal di uji itu beserta penggantinya.** Daftar kosong hampir selalu berarti ujinya belum dijalankan.
+> 4. **Buktikan Pedoman dibaca.** Berkas daftar temuan wajib memuat bagian **Rujukan Pedoman** dengan paling sedikit delapan baris berbentuk `- :NNN “kutipan”`: nomor baris di `Novel/Pedoman.md` dan kutipan harfiah dari baris itu.
 
 ## Peraturan kerja — menulis, mengoreksi, meninjau
 

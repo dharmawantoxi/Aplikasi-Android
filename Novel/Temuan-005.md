@@ -4,7 +4,7 @@
 
 Cara mengisi: setiap kotak kosong di bawah diganti menjadi kotak tercentang, dan setiap baris hasil yang masih berisi titik-titik diganti hasil yang sebenarnya: `lulus`, `temuan: <lokasi> lalu <perbaikan>`, atau `terbuka: <alasan>`. Jangan menghapus butir. Kalau satu butir tidak dapat dikerjakan, tulis alasannya.
 
-Gerbang: `python3 tools/periksa.py 005` harus **LOLOS** sebelum bab diserahkan, dan keluaran gerbang itu disalin ke pesan penyerahan.
+Gerbang: `python3 tools/periksa.py 005` dulu harus **LOLOS** sebelum bab diserahkan. Alat itu **dihapus 24 Desember 2026**; baris ini dibiarkan sebagai catatan bahwa pemeriksaan Bab 5 memang dijalankan dengan alat tersebut pada tanggal itu.
 
 Butir di bawah dibaca langsung dari `PraKirim.md` saat berkas ini dibuat; kalau editor menambah butir, buat ulang dengan `python3 tools/periksa.py buat 005` setelah menghapus berkas ini.
 

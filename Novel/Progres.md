@@ -1751,3 +1751,19 @@ Editor menunjuk bahwa aturan ini sudah ada di `Pedoman.md` tetapi tetap dilangga
 | “lampu-lampu teras **dinyalakan satu per satu**” | bertentangan dengan kalimat sebelumnya yang sudah menyalakan semua lampu | “lampu teras sudah menyala sampai ke teras ketujuh” |
 
 Jumlah pembetulan Bab 6 sampai hari ini: **44 (revisi kosakata) + 4 (arti harfiah) + 2 (kalimat Gu Yan) + 7 (pembuka) + 18 (uji baca penuh) = 75 kalimat**. Angka itu adalah ukuran uji `:110` yang tidak dijalankan sebelum bab diserahkan.
+
+## `tools/periksa.py` dihapus — 24 Desember 2026
+
+Perintah editor: **“hapus saja periksa.py itu.”** Berkasnya dihapus dari repo (satu-satunya isi `tools/`), dan semua petunjuk kerja yang menyuruh menjalankannya diganti.
+
+**Yang hilang bersama berkas itu:**
+- Pemeriksaan otomatis bahwa formulir 82 butir sudah terisi (dulu: kotak kosong dan baris titik-titik ditolak).
+- Pencocokan kutipan **Rujukan Pedoman** dengan isi `Pedoman.md`.
+- Hitungan mekanis: jumlah kata isi cerita, jumlah kalimat, rata-rata, median, sebaran panjang kalimat, petik berimbang, hitungan `***`.
+- Daftar periksa mekanis: konjungsi di awal kalimat, “daripada”, “kata benda berdiri sendiri”, lima kata berulang, sebutan umum.
+
+**Yang tetap berlaku:** seluruh `Pedoman.md` dan `PraKirim.md`, termasuk `:110` (uji enak dibaca), `:79` (uji terjemahan balik), `:131` (pemeriksaan mekanis tidak menggantikan uji baca), dan `:174` (pemeriksaan wajib tiap bab). Formulir `Temuan-NNN.md` tetap diisi, dan bab tetap tidak diserahkan sebelum dibaca penuh.
+
+**Alasan penghapusan yang saya catat apa adanya:** alat itu membuat saya bisa menyebut bab “lulus” tanpa membacanya — dan bahkan memaksa sebutan janggal (“papan tempat tidur” enam kali) hanya supaya lolos daftar katanya. Bab 6 sudah membuktikannya: `LOLOS` 16 pemeriksaan, lalu uji baca menemukan 18 kalimat salah.
+
+Entri-entri lama di berkas ini yang menyebut `tools/periksa.py` dibiarkan sebagai catatan sejarah; yang berlaku sesudah 24 Desember 2026 adalah gerbang bacaan di `README.md`.

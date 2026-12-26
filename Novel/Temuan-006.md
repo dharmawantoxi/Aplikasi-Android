@@ -4,11 +4,11 @@
 
 Cara mengisi: setiap kotak kosong di bawah diganti menjadi kotak tercentang, dan setiap baris hasil yang masih berisi titik-titik diganti hasil yang sebenarnya: `lulus`, `temuan: <lokasi> lalu <perbaikan>`, atau `terbuka: <alasan>`. Jangan menghapus butir. Kalau satu butir tidak dapat dikerjakan, tulis alasannya.
 
-Gerbang: `python3 tools/periksa.py 006` harus **LOLOS** sebelum bab diserahkan, dan keluaran gerbang itu disalin ke pesan penyerahan.
+Gerbang mekanis sudah dihapus atas perintah editor (24 Desember 2026). Yang berlaku sekarang: uji “enak dibaca” (`Pedoman.md:110`) dan uji terjemahan balik (`:79`) dijalankan dengan membaca, dan kalimat yang gagal dicatat di berkas ini.
 
 Sesudah butir terakhir ada bagian **Rujukan Pedoman**. Isinya wajib paling sedikit delapan baris berbentuk `- :NNN “kutipan”`: nomor baris di `Novel/Pedoman.md` lalu kutipan harfiah dari baris itu. Gerbang mencocokkan setiap kutipan dengan isi berkas, jadi bagian itu tidak dapat diisi tanpa membuka Pedoman.
 
-Butir di bawah dibaca langsung dari `PraKirim.md` saat berkas ini dibuat; kalau editor menambah butir, buat ulang dengan `python3 tools/periksa.py buat 006` setelah menghapus berkas ini.
+Butir di bawah disalin dari `PraKirim.md` saat berkas ini dibuat; kalau editor menambah butir, tambahkan butirnya di sini dengan tangan.
 
 ## A. Sambungan antarbab
 - [x] Keadaan akhir bab sebelumnya disalin dari `Kesinambungan.md` dan pembukaan bab ini berangkat darinya: waktu hari, hari ke berapa, tempat, siapa yang hadir, luka per bagian tubuh, benda yang dibawa, janji, larangan, dan perintah yang berlaku.
