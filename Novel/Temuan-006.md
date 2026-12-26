@@ -218,9 +218,11 @@ Satu baris untuk satu aturan yang benar-benar dipakai pada naskah ini: nomor bar
 - [x] Adegan pertarungan yang ditambahkan tumbuh dari keadaan yang sudah ada, bukan pertarungan acak.
   - Hasil: latihan di teras menanam teknik yang dipakai Qiu Ping; serangan balik Qiu Ping memakai lingkaran kabutnya sendiri dan melukai lengan kanan Han Yu.
 
+**Catatan versi.** Nomor baris di seluruh berkas ini berlaku untuk `Pedoman.md` **835 baris** pada commit sesudah bagian teknik receh ditambahkan. Bila Pedoman disunting lagi, nomor ini harus diuji ulang dengan mencari kutipannya, jangan digeser dengan perkiraan.
+
 ## Audit baca Pedoman → Bab 6 — 24 Desember 2026 (permintaan editor: “baca pedoman.md dan periksa bab 6”)
 
-Pedoman dibaca utuh sebelum pemeriksaan. Nomor baris di bawah mengacu pada **versi 832 baris (45 bagian `##`)**, versi terakhir setelah bagian “Luka, obat, dan penyembuhan” ditambahkan pada hari yang sama; seluruh nomor baris diuji ulang dengan pencarian teks, bukan diperkirakan. **Naskah `Draft/006.md` tidak diubah dalam pemeriksaan ini**; semua temuan dicatat dulu supaya editor memutuskan mana yang diperbaiki.
+Pedoman dibaca utuh sebelum pemeriksaan. Nomor baris di bawah mengacu pada **versi 835 baris (45 bagian `##`)**, versi terakhir setelah bagian “Luka, obat, dan penyembuhan” ditambahkan pada hari yang sama; seluruh nomor baris diuji ulang dengan pencarian teks, bukan diperkirakan. **Naskah `Draft/006.md` tidak diubah dalam pemeriksaan ini**; semua temuan dicatat dulu supaya editor memutuskan mana yang diperbaiki.
 
 ### Angka
 
