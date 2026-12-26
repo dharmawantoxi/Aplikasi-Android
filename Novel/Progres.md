@@ -1714,3 +1714,14 @@ Editor menunjuk satu baris: *“Rumah tabib di teras keempat. Gudang di bawah au
 
 1. **“tidak akan melihat satu pun dari semuanya”** — campuran dua bentuk: *satu pun* menuntut penyangkalan yang lugas, *semuanya* menuntut keseluruhan. Diganti dengan menyebut bendanya langsung (`Pedoman.md:128`): **“kau tidak akan melihat rumah tabib, aula, atau gudang itu.”** “dan aula itu sendiri” yang berbau Inggris juga dipangkas jadi “dan aula itu di teras kelima”.
 2. **Kesinambungan teras.** Kalimat itu menetapkan gudang ada di bawah aula, sedangkan aula di teras kelima. Tetapi perintah Tetua Bao berbunyi “tidak ada yang naik ke **teras ketiga**”, sehingga anak-anak seolah ditahan di atas batas yang baru saja ia tetapkan. Perintah itu dibetulkan menjadi **“tidak ada yang naik ke teras keenam”** — batasnya sekarang tepat di bawah rumah Wen Shou di teras keenam, dan gudang di bawah aula tetap di teras kelima.
+
+### Uji “enak dibaca” dijalankan pada kalimat pembuka (24 Desember 2026)
+
+Editor bertanya apakah aturan untuk kesalahan jenis ini sudah ada di `Pedoman.md`. Sudah, lengkap. Yang tidak ada adalah bukti bahwa uji itu **dijalankan**. Karena itu uji itu dijalankan pada bagian pembuka, dan hasilnya:
+
+| Kalimat | Pertanyaan yang gagal | Diganti |
+| --- | --- | --- |
+| “Matahari belum sampai ke atap bangunan perawatan ketika enam anak keluar…” | 3 — tidak pernah diucapkan orang | “Pagi itu matahari belum naik ketika enam anak keluar dari pintu belakang bangunan perawatan.” |
+| “papan tempat tidur” (enam kali) | 3 — sebutan karangan untuk benda yang orang menyebutnya lain | “papan pengusung” pada sebutan pertama, sesudah itu “papan” / “papan tempat Lin Bo duduk” |
+
+Sampai di sini “papan tempat tidur” tidak muncul lagi (0 kali). Uji yang sama belum dijalankan pada seluruh bab; yang sudah disisir penuh baru Bab 6, dan Bab 1–5 (sudah ACC) belum.
