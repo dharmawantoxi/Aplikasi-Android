@@ -1722,6 +1722,6 @@ Editor bertanya apakah aturan untuk kesalahan jenis ini sudah ada di `Pedoman.md
 | Kalimat | Pertanyaan yang gagal | Diganti |
 | --- | --- | --- |
 | “Matahari belum sampai ke atap bangunan perawatan ketika enam anak keluar…” | 3 — tidak pernah diucapkan orang | “Pagi itu matahari belum naik ketika enam anak keluar dari pintu belakang bangunan perawatan.” |
-| “papan tempat tidur” (enam kali) | 3 — sebutan karangan untuk benda yang orang menyebutnya lain | “papan pengusung” pada sebutan pertama, sesudah itu “papan” / “papan tempat Lin Bo duduk” |
+| “papan tempat tidur” (enam kali) | 3 — sebutan karangan untuk benda yang orang menyebutnya lain | “tandu kayu” (pembeda dari “tandu anyaman” milik Gu Yan) |
 
-Sampai di sini “papan tempat tidur” tidak muncul lagi (0 kali). Uji yang sama belum dijalankan pada seluruh bab; yang sudah disisir penuh baru Bab 6, dan Bab 1–5 (sudah ACC) belum.
+Sampai di sini “papan tempat tidur” tidak muncul lagi (0 kali). Percobaan pertama memakai “papan pengusung”, dan gerbang menolaknya enam kali: `periksa.py` menuntut kata “papan” selalu diikuti lantai/kayu/tulis/nama/dinding/tempat tidur. Jadi sebutan janggal “papan tempat tidur” itu **ada karena pemeriksa**, bukan karena bahasanya — kata yang janggal, bukan alatnya, yang harus diganti: “tandu kayu” lolos tanpa mengorbankan kelaziman. Uji yang sama belum dijalankan pada seluruh bab; yang sudah disisir penuh baru Bab 6, dan Bab 1–5 (sudah ACC) belum.
