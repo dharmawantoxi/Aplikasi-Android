@@ -1493,3 +1493,37 @@ Perintah editor: **“acc bab 4”**.
 **Yang sengaja tidak dikerjakan.** Terjemahan Inggris Bab 4 **tidak** dibuat karena editor masih menundanya; `webnovel/` tidak disentuh. `Novel/001.md`–`003.md` tidak disentuh. Bab 5 belum ditulis.
 
 **Yang masih terbuka.** (1) Bab 5 belum ditulis. (2) Kalimat di atas 20 kata pada Bab 4 masih 19 persen, sedikit di atas patokan koran 17 persen, dan sisa di atas 30 kata (11 kalimat) seluruhnya artefak cara memotong kalimat pada tanda petik, bukan kalimat narasi panjang. (3) Kata kerja tempur cersil tetap tipis — menghantam 0, menangkis 0, menusuk 0, mengelak 0 — karena bab ini memang tidak memuat perkelahian; menambahkannya berarti menambah adegan yang tidak ada di rencana. (4) Satu pemakaian “bukan main” di naskah canon Bab 1 menunggu keputusan editor.
+
+## Bab 5 ditulis — 24 Desember 2026
+
+Perintah editor: **“tulis bab 5”**. Naskah ada di [Draft/005.md](../Draft/005.md), **belum ACC**; belum ada `Novel/005.md`.
+
+**Keadaan masuk** (disalin dari `Kesinambungan.md`, bagian Bab 4): sore hari, keenam anak di ruang istirahat bangunan perawatan di dalam gerbang utama; Sun Ke di ruang dalam dengan dua jahitan yang baru dipasang dan ancaman “mati sebelum senja”; Gu Yan duduk di lantai, tidak bisa berdiri, tenaga dalamnya tinggal satu pemakaian dan sudah dipakai; Han Yu menunggu di lorong; Wei Ning pergi menyisir aliran bersama regu; Luo Cheng pergi membawa catatan ke puncak utama; Wen Shou belum kembali.
+
+**Struktur dan pilihan konflik.** Bab 1 pembantaian, Bab 2 penyergapan dan pelarian, Bab 3 bencana alam dan perjalanan, Bab 4 perundingan di ambang pintu. Bab 5 memakai pola yang belum dipakai: **serangan senyap di tengah malam di dalam ruangan tertutup**, dengan taruhan yang sudah ditetapkan di Bab 4 — Sun Ke tidak boleh diangkat atau didudukkan, sehingga penyerang tidak perlu membunuhnya dengan pisau; mengangkatnya saja cukup untuk membunuhnya. Karena itu tabib di bab ini mengucapkan sendiri kelanjutan ultimatumnya: “Aku bilang ia akan mati sebelum senja kalau ia duduk lagi. Sekarang senja sudah lewat dan ia belum mati, tetapi jangan kau anggap itu janji.”
+
+**Urutan adegan** (2 pemisah `***`, tiga adegan): penjagaan malam dan bunyi dari balik dinding → dua penyerang masuk lewat jendela ruang dalam, Ma Yao tidak terlibat; Gu Yan mematahkan tulang kering penyerang pertama dengan tongkat tanpa tenaga dalam, Han Yu membunuh penyerang kedua dengan pedang pendek dan luka sayat di lengan kirinya, penyerang pertama lolos ke luar tembok dengan lompatan tanpa bunyi → perawatan ulang Sun Ke, perpindahan papan tempat tidur ke ruang tabib, kedatangan Wei Ning dengan laporan jejak darah → perintah pagi dari Balai Luar: enam anak naik ke Puncak Seribu Jalan sebelum tengah hari, Sun Ke tinggal, Gu Yan dibawa dengan tandu; Sun Ke menyerahkan peluit logamnya kepada Lin Tian.
+
+**Ukuran naskah**
+
+| Ukuran | Bab 4 (canon) | Bab 5 (draf) |
+|---|---:|---:|
+| Kata isi cerita | 3.544 | **2.948** |
+| Baris | 285 | **179** |
+| Kalimat | 236 | **197** |
+| Rata-rata kata per kalimat | 15,0 | **15,0** |
+| Median | 14 | **14** |
+| Kalimat ≤6 kata | 10% | **10%** |
+| Kalimat 13–20 kata | 41% | **39%** |
+| Kalimat di atas 20 kata | 19% | **22%** |
+| Pemisah `***` | 4 | **2** |
+| Petik melengkung | 100/100 | **53/53** |
+| Konjungsi terlarang di awal kalimat | 0 | **0** |
+| Kalimat dengan dua “, dan” | 0 | **0** |
+| “jurus” / “bukan main” / “dia” | 0 / 0 / 0 | **0 / 0 / 0** |
+
+**Tokoh baru yang diberi nama di dalam adegan.** **Cao Zhen**, penjaga catatan Balai Luar, memperkenalkan namanya sendiri ketika membawa perintah dari puncak. Ia diberi nama karena ia berbicara dan memegang peran; nama itu dicatat di sini dan akan masuk `CharacterBible.md` bila bab ini di-ACC. Dua penyerang **tidak** diberi nama: keduanya tidak berbicara, dan yang hidup lolos tanpa meninggalkan identitas.
+
+**Yang sengaja tidak dilakukan.** Tidak ada teknik bernama baru: semua gerak di bab ini fisik, dan itu memang konsekuensinya karena tenaga dalam Gu Yan sudah habis di Bab 4. Tidak ada tokoh canon yang terlupakan: Wei Ning, Xu Feng, Zhou Kai, Shen Qing, Han Yu, Gu Yan, Sun Ke, dan enam anak semuanya diperhitungkan; Wen Shou tetap belum kembali dan disebut dua kali. `Novel/005.md` tidak dibuat, terjemahan Inggris tidak dikerjakan, dan `webnovel/` tidak disentuh.
+
+**Yang masih terbuka dan saya sebut sendiri.** (1) Kata kerja tempur masih sedikit: menghantam 0, menangkis 2, menusuk 1, mengelak 0 — bab ini berisi satu perkelahian pendek, bukan duel panjang. (2) Porsi aksi sekitar 40 persen dari bab; sisanya perawatan luka, perpindahan, dan perintah. (3) Penyerang yang lolos tetap tanpa identitas, dan siapa yang memberi tahu letak jendela serta jadwal pengawal belum dijawab di bab ini. (4) Bab ini belum melewati pemeriksaan editor; statusnya draf.
