@@ -1725,3 +1725,29 @@ Editor bertanya apakah aturan untuk kesalahan jenis ini sudah ada di `Pedoman.md
 | “papan tempat tidur” (enam kali) | 3 — sebutan karangan untuk benda yang orang menyebutnya lain | “tandu kayu” (pembeda dari “tandu anyaman” milik Gu Yan) |
 
 Sampai di sini “papan tempat tidur” tidak muncul lagi (0 kali). Percobaan pertama memakai “papan pengusung”, dan gerbang menolaknya enam kali: `periksa.py` menuntut kata “papan” selalu diikuti lantai/kayu/tulis/nama/dinding/tempat tidur. Jadi sebutan janggal “papan tempat tidur” itu **ada karena pemeriksa**, bukan karena bahasanya — kata yang janggal, bukan alatnya, yang harus diganti: “tandu kayu” lolos tanpa mengorbankan kelaziman. Uji yang sama belum dijalankan pada seluruh bab; yang sudah disisir penuh baru Bab 6, dan Bab 1–5 (sudah ACC) belum.
+
+### Uji “enak dibaca” seluruh Bab 6 — 18 temuan (24 Desember 2026)
+
+Editor menunjuk bahwa aturan ini sudah ada di `Pedoman.md` tetapi tetap dilanggar. Jawabannya: **saya mengabaikan langkahnya, bukan aturannya.** Buktinya, sesudah bab dinyatakan `LOLOS` dan sesudah 51 kalimat dibetulkan, uji `:110` dijalankan penuh pada seluruh 198 kalimat, dan ia menemukan **18 kalimat lagi**:
+
+| Kalimat | Yang salah | Diganti |
+| --- | --- | --- |
+| “Udara pagi itu masih dingin sisa malam yang panjang.” | dua kata benda ditumpuk tanpa penghubung | “Udara pagi itu masih dingin, dan belum ada yang bicara.” |
+| “anak tangga yang dipahat **ke** lereng” | kata depan salah | “dipahat **pada** lereng” |
+| “sampai jalan menikung. Jalan menikung dua kali, …” | kalimat diulang | satu kalimat bersambung |
+| “murid yang tidak ikut berhenti” | artinya berhenti berjalan, padahal berhenti bekerja | “tidak ikut berhenti bekerja” |
+| “tandu kayu **yang di belakangnya**” | “-nya” bisa Qiu Ping atau rombongan | “tandu kayu di antara anak-anak itu” |
+| “kabar itu datang **dari mulut** orang …” | kiasan untuk sumber kabar | “kabar itu asalnya dari orang …” |
+| “Han Yu **menurunkan berat tubuhnya**” | tidak pernah diucapkan orang | “menekan tubuhnya ke bawah” |
+| “**kedua orang itu** berhenti” | sebutan umum untuk tokoh bernama | “keduanya berhenti” |
+| “batu di belakangnya akan **bersih** lagi” | kata salah untuk warna batu | “akan lepas dari lingkaran” |
+| “namanya **ada di catatan itu**” | catatan Han Yu tidak memuat nama Lin Tian — salah rujukan | “namanya disebut dalam kabar itu” |
+| “balutan di **lengan itu**” | “-nya” hilang | “balutan di lengannya” |
+| “kata Qiu Ping **dari lantai**” (2 tempat) | ia duduk di batu teras, bukan lantai | “dari batu” / “dari tempatnya duduk” |
+| “bau padi kering dari sudut **gudang**” | “gudang” dua kali dalam satu kalimat | “dari sudut ruangan” |
+| “sampai Lin Bo mengatakan **ia** tidak perlu” | “ia” bisa Lin Bo | “mengatakan tidak perlu” |
+| dua petikan berdampingan tanpa pengiring | bentuk salah | dipisah dengan tindakan: “Ia berhenti sebentar dan menelan ludah.” |
+| “Ia juga berpesan**:** kabar ini …” | titik dua membagikan isi pesan | “berpesan supaya kabar ini jangan sampai ke anak-anak” |
+| “lampu-lampu teras **dinyalakan satu per satu**” | bertentangan dengan kalimat sebelumnya yang sudah menyalakan semua lampu | “lampu teras sudah menyala sampai ke teras ketujuh” |
+
+Jumlah pembetulan Bab 6 sampai hari ini: **44 (revisi kosakata) + 4 (arti harfiah) + 2 (kalimat Gu Yan) + 7 (pembuka) + 18 (uji baca penuh) = 75 kalimat**. Angka itu adalah ukuran uji `:110` yang tidak dijalankan sebelum bab diserahkan.

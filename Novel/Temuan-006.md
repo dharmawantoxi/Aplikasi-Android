@@ -168,7 +168,7 @@ Butir di bawah dibaca langsung dari `PraKirim.md` saat berkas ini dibuat; kalau 
 - [x] Kalimat perintah tanpa subjek dan jawaban pendek berupa satu kalimat alasan (“Karena malam ini aku harus berada di aula leluhur.”) diperiksa dan dibiarkan bila memang benar.
   - Hasil: lulus — perintah tanpa subjek (“Jangan melihat lama-lama”, “Buka palangnya”) dan jawaban pendek (“Belum”, “Ya”) dibiarkan karena memang benar.
 - [x] Naskah dibaca ulang kalimat demi kalimat khusus untuk kaidah bahasa Indonesia, bukan hanya dialiri isinya. Setiap kalimat yang gagal salah satu butir di atas ditulis ulang, lalu diperiksa kembali.
-  - Hasil: lulus — naskah dibaca ulang kalimat demi kalimat; temuan yang benar-benar diperbaiki ada di butir 28, 55, 66, dan 68.
+  - Hasil: diperbaiki 24 Desember 2026 — uji baca penuh baru dijalankan **setelah** bab dinyatakan LOLOS, dan ia menemukan 18 kalimat lagi; daftarnya di `Progres.md` bagian “Uji enak dibaca seluruh Bab 6”. Temuan sebelumnya: butir 28, 55, 66, 68.
 
 ## H. Lintas bab dan berkas acuan
 - [x] Satu baris keadaan masuk dan keluar ditulis untuk setiap bab dari Bab 1 sampai bab ini; keluar bab n cocok dengan masuk bab n+1.
