@@ -1508,7 +1508,7 @@ Perintah editor: **“tulis bab 5”**. Naskah ada di [Draft/005.md](../Draft/00
 
 | Ukuran | Bab 4 (canon) | Bab 5 (draf) |
 |---|---:|---:|
-| Kata isi cerita | 3.544 | **3.036** |
+| Kata isi cerita | 3.544 | **3.042** |
 | Baris | 285 | **179** |
 | Kalimat | 236 | **197** |
 | Rata-rata kata per kalimat | 15,0 | **15,0** |
@@ -1597,3 +1597,7 @@ Sesudah seluruh perbaikan: **3.036 kata isi cerita**, 87 paragraf, 199 kalimat, 
 - `tools/periksa.py NNN` menjalankan gerbang: formulir harus terisi penuh, dan naskah diperiksa untuk hal-hal yang bisa diperiksa mesin — petik, spasi, konjungsi di awal kalimat, kata terlarang, kata benda berdiri sendiri, kalimat kembar, jumlah kata — lalu mencetak `HASIL: LOLOS` atau `HASIL: GAGAL`. Pesan penyerahan wajib memuat keluaran itu.
 
 Catatan jujur: **Bab 5 tidak lulus gerbang ini**, karena catatan temuannya masih berbentuk prosa (`Novel/Temuan-005.md`), bukan formulir 82 butir. Bab 5 dibuat sebelum gerbang ini ada. Kalau editor ingin Bab 5 ikut diformulkan, cukup dikatakan. Gerbang ini berlaku penuh mulai Bab 6.
+
+**Pemeriksaan Bab 5 dengan formulir — 24 Desember 2026.** Atas perintah editor (“periksa bab 5”), pemeriksaan dijalankan dengan bentuk yang sekarang diwajibkan: `Novel/Temuan-005.md` berisi 82 butir dari `PraKirim.md`, terisi satu per satu, dan `python3 tools/periksa.py 005` berakhir **HASIL: LOLOS**. Catatan naratif yang lama dipindahkan ke `Novel/Temuan-005-catatan.md`.
+
+Temuan baru: pembantu tabib muncul lima kali dan punya peran tetapi tidak bernama; menurut `PraKirim.md` butir G itu temuan, bukan pilihan gaya. Shen Qing sekarang memanggilnya **A-Fu** di dalam adegan, dan nama itu perlu masuk `CharacterBible.md` pada ACC. Angka akhir: **3.042 kata isi cerita**, 88 paragraf, 200 kalimat, petik 55 berimbang, 2 pemisah `***`, porsi aksi 29 persen. **Bab 5 tetap draf, belum ACC.**
