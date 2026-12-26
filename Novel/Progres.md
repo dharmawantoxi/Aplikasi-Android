@@ -1865,3 +1865,17 @@ Enam butir sisa audit dikerjakan.
 6. **[Glosarium.md](Glosarium.md) dibuat**: organisasi dan wilayah, jabatan, benda dan tanda, istilah tenaga, teknik bernama. Setiap istilah diberi status **canon / draf / aturan** beserta sumbernya, dan bagian akhir mencatat istilah yang **belum** ditetapkan (nama balai lain, nama lima puncak lain, sapaan resmi kepada tetua). `Balai Dalam` dan `ruang catatan` ditandai **draf** karena baru muncul di Bab 6.
 
 Bentuk akhir `Pedoman.md`: **43 bagian `##`**, 22 subbagian `###`, 800 baris — dari 841 baris dan 62 bagian pada awal audit. Semua perubahan diperiksa dengan membandingkan kalimat versi lama dan baru; sisa perbedaan yang tidak terjelaskan: nol.
+
+## Temuan editor: realisme luka membunuh rasa persilatan — 24 Desember 2026
+
+Editor menandai satu masalah yang tidak tertangkap audit saya: **luka ditulis dengan ukuran rumah sakit, sehingga rasa dunia persilatan dan kultivasi hilang.** Yang ditunjuk: `Draft/006.md:169` “Dan lengan itu tidak akan sembuh dalam lima hari.”
+
+Tiga hal dikerjakan.
+
+1. **Aturan baru di Pedoman** — bagian “Luka, obat, dan penyembuhan — dunia ini menyembuhkan dengan aturannya sendiri” (`:552`–`:577`). Luka tetap wajib nyata dan membatasi gerak; yang dilarang adalah ramalan kesembuhan berjangka (“sembuh dalam lima hari”), istilah klinis sebagai narasi, dan penyembuhan tanpa bahan serta tanpa biaya. Yang diwajibkan: obat dan tabib dipakai sebagai bagian dunia, harganya dibayar, kecepatan menyembuhkan menjadi ukuran kekuatan, dan kemampuan bertarung tidak kembali seketika.
+
+2. **Naskah diperbaiki.** Jangka waktu diganti akibat yang bisa dilihat dan keputusan tabib; stopwatch pada biaya teknik dibuang; dan satu paragraf pengobatan ditambahkan di depan gerbang — murid dari teras keempat membawa tapal hitam berbau cuka dan akar, panasnya menembus tulang, tepi luka menutup sebelum pagi, tetapi jari-jari Han Yu hanya menutup lambat dan gemetar. Fantasi masuk lewat obat; konsekuensi tetap ada lewat tenaga yang belum pulih.
+
+3. **`Teknik.md:49` diselaraskan**: biaya “Kabut Dingin Mengunci Kaki” sekarang “napas yang memburu dan pelipis yang berkilap”, bukan “dua kali lebih cepat”.
+
+Angka: **3.496 kata**, **porsi persilatan 2.307 kata = 66,0 %** (`:443`). Sepuluh temuan tertulis pada audit sebelumnya belum diperbaiki dan masih menunggu keputusan editor.

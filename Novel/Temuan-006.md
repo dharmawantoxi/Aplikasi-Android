@@ -198,19 +198,19 @@ Butir di bawah disalin dari `PraKirim.md` saat berkas ini dibuat; kalau editor m
 
 Satu baris untuk satu aturan yang benar-benar dipakai pada naskah ini: nomor baris di `Novel/Pedoman.md`, lalu kutipan harfiah dari baris itu. Gerbang mencocokkan kutipan dengan isi berkas.
 
-- :053 “Variasi struktur konflik antar bab — wajib. Sebelum menyusun konflik utama, bandingkan bentuk”
-- :110 “Uji “enak dibaca” — wajib untuk setiap bab dan setiap revisi”
-- :124 “Kata benda yang berdiri sendiri padahal orang menyebutnya lengkap. “Ambang” seorang diri terdengar”
-- :128 “Kalimat yang butuh tafsir. Larangan editor 24 Desember 2026: “berhenti menulis kalimat yang butuh”
-- :129 “Kalimat padat yang memutus rantai sebabnya. Memadatkan kalimat sampai sebab dan akibatnya terlepas”
-- :237 “Setiap adegan aksi wajib punya paling sedikit satu bunyi dan satu warna atau gerak.”
-- :566 “Setiap kalimat harus memiliki makna yang jelas pada pembacaan pertama. Pembaca tidak boleh dipaksa”
-- :573 “Akhiran “-nya” harus punya satu rujukan. Pada “bahunya”, “lengannya”, “tangannya”, “lukanya”,”
-- :574 “Sebutan umum hanya untuk tokoh yang belum bernama atau belum dikenali. “Anak itu”, “bocah itu”,”
-- :685 “Setiap kalimat harus utuh maknanya pada pembacaan pertama. Jangan hilangkan objek atau keterangan”
-- :827 “Konjungsi “tetapi”, “dan”, “serta”, “sedangkan”, dan “melainkan” tidak boleh diletakkan di awal”
-- :831 “Unsur yang sederajat ditulis sejajar bentuknya. Bila unsur pertama berupa kata kerja berimbuhan”
-- :837 “Ketegasan penggambaran kekerasan — keputusan penulis”
+- :57 “Variasi struktur konflik antar bab — wajib. Sebelum menyusun konflik utama, bandingkan bentuk”
+- :132 “Uji “enak dibaca” — wajib untuk setiap bab dan setiap revisi”
+- :146 “**Kata benda yang berdiri sendiri padahal orang menyebutnya lengkap.**”
+- :150 “**Kalimat yang butuh tafsir.** Larangan editor 24 Desember 2026”
+- :151 “**Kalimat padat yang memutus rantai sebabnya.** Memadatkan kalimat sampai sebab dan akibatnya terlepas menghas”
+- :227 “Setiap adegan aksi wajib punya paling sedikit satu bunyi dan satu warna atau gerak.”
+- :580 “**Setiap kalimat harus memiliki makna yang jelas pada pembacaan pertama.** Pembaca tidak boleh dipaksa menebak”
+- :587 “harus punya satu rujukan”
+- :588 “**Sebutan umum hanya untuk tokoh yang belum bernama atau belum dikenali.**”
+- :673 “**Setiap kalimat harus utuh maknanya pada pembacaan pertama.** Jangan hilangkan objek atau keterangan sampai p”
+- :824 “Konjungsi “tetapi”, “dan”, “serta”, “sedangkan”, dan “melainkan” tidak boleh diletakkan di awal”
+- :828 “Unsur yang sederajat ditulis sejajar bentuknya. Bila unsur pertama berupa kata kerja berimbuhan”
+- :546 “Ketegasan penggambaran kekerasan — keputusan penulis”
 
 ## Porsi persilatan — batas bawah wajib 60 persen
 - [x] Porsi aksi dan konflik persilatan dihitung menurut cara di Pedoman dan mencapai batas bawah 60 persen.
@@ -220,17 +220,17 @@ Satu baris untuk satu aturan yang benar-benar dipakai pada naskah ini: nomor bar
 
 ## Audit baca Pedoman → Bab 6 — 24 Desember 2026 (permintaan editor: “baca pedoman.md dan periksa bab 6”)
 
-Pedoman versi 806 baris (44 bagian `##`) dibaca utuh sebelum pemeriksaan. Nomor baris di bawah mengacu pada versi itu. **Naskah `Draft/006.md` tidak diubah dalam pemeriksaan ini**; semua temuan dicatat dulu supaya editor memutuskan mana yang diperbaiki.
+Pedoman dibaca utuh sebelum pemeriksaan. Nomor baris di bawah mengacu pada **versi 832 baris (45 bagian `##`)**, versi terakhir setelah bagian “Luka, obat, dan penyembuhan” ditambahkan pada hari yang sama; seluruh nomor baris diuji ulang dengan pencarian teks, bukan diperkirakan. **Naskah `Draft/006.md` tidak diubah dalam pemeriksaan ini**; semua temuan dicatat dulu supaya editor memutuskan mana yang diperbaiki.
 
 ### Angka
 
 | Ukuran | Hasil | Aturan |
 | --- | --- | --- |
-| Kata isi cerita | **3.370** (batas minimal 2.500) | `Pedoman.md:756` |
+| Kata isi cerita | **3.370** (batas minimal 2.500) | `Pedoman.md:782` |
 | Paragraf | 100 | — |
 | Porsi aksi dan konflik persilatan | **2.181 kata = 64,7 %** (batas bawah 60 %) | `Pedoman.md:443` |
 | Kalimat narasi | 210, rata 12,2 kata | `Pedoman.md:236` |
-| Paragraf dialog | 62; tanda petik 104 buka / 104 tutup | `Pedoman.md:763` |
+| Paragraf dialog | 62; tanda petik 104 buka / 104 tutup | `Pedoman.md:789` |
 
 Rincian porsi: pendakian dan jalan ke teras pertama 535 kata (15,9 %), latihan di teras pertama 354 (10,5 %), gerbang dan duel 1.827 (54,2 %), gudang dan malam 654 (19,4 %).
 
@@ -239,15 +239,15 @@ Rincian porsi: pendakian dan jalan ke teras pertama 535 kata (15,9 %), latihan d
 | # | Lokasi `Draft/006.md` | Temuan | Aturan |
 | --- | --- | --- | --- |
 | 1 | :9 | **Dua “, dan” dalam satu kalimat:** “Wei Ning tidak ikut naik, dan ia tinggal di bangunan perawatan bersama regunya untuk menjaga Sun Ke, dan ia berdiri di pintu belakang ketika rombongan itu berangkat.” | `Pedoman.md:252` butir 5 |
-| 2 | :67, :169 | **Konjungsi di awal kalimat langsung:** “Tetapi peraturan teras kedua tidak menyebut orang yang percaya.” dan “Dan lengan itu tidak akan sembuh dalam lima hari.” | `Pedoman.md:798` |
+| 2 | :67, :169 | **Konjungsi di awal kalimat langsung:** “Tetapi peraturan teras kedua tidak menyebut orang yang percaya.” dan “Dan lengan itu tidak akan sembuh dalam lima hari.” | `Pedoman.md:824` |
 | 3 | :201 | **Kata terlarang di narasi:** “Besok pagi para tetua akan bertanya tentang semua yang **terjadi** di bangunan perawatan.” Kata “terjadi” ada dalam daftar kata yang dilarang masuk naskah. | `Pedoman.md:105` |
 | 4 | :57 | **Ciri pembeda tokoh dipakai dua kali:** Qiu Ping diberi “bekas luka bakar kecil” di punggung tangan, padahal itu ciri Han Yu sejak `Novel/003.md:435` dan `Novel/004.md:59` dan tercatat di `Kesinambungan.md:142`. Lin Tian mengenali Han Yu lewat ciri itu; memberikannya kepada orang lain mengaburkan pengenalan. | `Pedoman.md:344`, `:193` |
-| 5 | :111 → :121 | **Kontradiksi gerak:** di :111 “Han Yu melangkah masuk lingkaran itu, dan kakinya langsung berhenti”, di :113 kakinya hanya bergeser sejengkal. Tiga baris kemudian :121 “Han Yu menyambar **dari luar lingkaran**” tanpa satu kalimat pun yang menunjukkan ia keluar. `Teknik.md:49` menyatakan siapa pun yang kakinya di dalam lingkaran kehilangan perintah pada nadinya. | `Pedoman.md:669`, `:690` |
-| 6 | :143 | **Hitungan “tiga kali” tidak cocok:** Qiu Ping menetapkan “Sesudah tiga kali, yang masih berdiri yang menang” (:99). Pertemuan yang ditulis: pertama :107, kedua :121, ketiga :129, lalu :143 disebut “Pukulan ketiga” — jadi pertemuan keempat yang dilabeli ketiga. | `Pedoman.md:669` |
+| 5 | :111 → :121 | **Kontradiksi gerak:** di :111 “Han Yu melangkah masuk lingkaran itu, dan kakinya langsung berhenti”, di :113 kakinya hanya bergeser sejengkal. Tiga baris kemudian :121 “Han Yu menyambar **dari luar lingkaran**” tanpa satu kalimat pun yang menunjukkan ia keluar. `Teknik.md:49` menyatakan siapa pun yang kakinya di dalam lingkaran kehilangan perintah pada nadinya. | `Pedoman.md:695`, `:714` |
+| 6 | :143 | **Hitungan “tiga kali” tidak cocok:** Qiu Ping menetapkan “Sesudah tiga kali, yang masih berdiri yang menang” (:99). Pertemuan yang ditulis: pertama :107, kedua :121, ketiga :129, lalu :143 disebut “Pukulan ketiga” — jadi pertemuan keempat yang dilabeli ketiga. | `Pedoman.md:695` |
 | 7 | :165 | **Hitungan orang tidak konsisten:** Tetua Bao berkata “Enam anak… Ditambah dua penjaga”, padahal naskah menampilkan empat penjaga pengangkut tandu (:5 dua penjaga, :7 dua penjaga gerbang) ditambah Han Yu dan Gu Yan. | `PraKirim.md` C |
 | 8 | :9 | **Tokoh naik lalu lenyap:** “Xu Feng sudah naik lebih dulu bersama Cao Zhen”, tetapi Xu Feng tidak muncul dan tidak disebut lagi sepanjang bab. | `PraKirim.md` A |
 | 9 | :7 | **Benda berpindah tanpa penjelasan:** “tongkatnya yang tinggal separuh sudah **kembali** ke tangan kanannya”, padahal `Novel/005.md:131` meninggalkan tongkat itu tersandar di dinding belakang ruang dalam. Tidak ada kalimat yang menyebut siapa yang mengambilnya. | `PraKirim.md` B |
-| 10 | :99 | **Bentuk tidak baku:** “dua kepal tangan di atas batu” — bentuk KBBI adalah **kepalan tangan**. | `Pedoman.md:792` |
+| 10 | :99 | **Bentuk tidak baku:** “dua kepal tangan di atas batu” — bentuk KBBI adalah **kepalan tangan**. | `Pedoman.md:818` |
 
 ### Temuan uji “enak dibaca” (bukan salah tata bahasa, tetapi gagal dibaca sekali)
 
@@ -264,10 +264,10 @@ Rincian porsi: pendakian dan jalan ke teras pertama 535 kata (15,9 %), latihan d
 
 ### Yang sudah lulus
 
-- **Panjang bab** 3.370 kata, di atas 2.500 (`:756`).
+- **Panjang bab** 3.370 kata, di atas 2.500 (`:782`).
 - **Porsi persilatan** 64,7 %, di atas batas bawah 60 % (`:443`).
-- **Bentuk berkas** (`:763`): baris judul `# Bab 6 — Kabut di Teras Kedua` dengan tanda pisah panjang; dua pemisah `***` pada barisnya sendiri, masing-masing berbaris kosong sebelum dan sesudahnya; 104 tanda petik buka dan 104 tutup, semuanya melengkung; tanpa label bagian; tanpa catatan penulis; tanpa dua baris kosong berturut-turut dan tanpa spasi di ujung baris.
-- **Sudut pandang** (`:576`): seluruh adegan dihadiri Lin Tian, termasuk percakapan dengan Ding Hao yang ia dengar dari ambang pintu — sumber kesadaran dinyatakan lewat posisi, bukan lewat pikiran tokoh lain.
+- **Bentuk berkas** (`:789`): baris judul `# Bab 6 — Kabut di Teras Kedua` dengan tanda pisah panjang; dua pemisah `***` pada barisnya sendiri, masing-masing berbaris kosong sebelum dan sesudahnya; 104 tanda petik buka dan 104 tutup, semuanya melengkung; tanpa label bagian; tanpa catatan penulis; tanpa dua baris kosong berturut-turut dan tanpa spasi di ujung baris.
+- **Sudut pandang** (`:602`): seluruh adegan dihadiri Lin Tian, termasuk percakapan dengan Ding Hao yang ia dengar dari ambang pintu — sumber kesadaran dinyatakan lewat posisi, bukan lewat pikiran tokoh lain.
 - **Pengetahuan tokoh** (`:177`): aturan cap teras kedua dan jahitan silang masuk lewat Gu Yan dan Ding Hao, bukan lewat narator; Lin Tian tidak mengetahui hal yang belum ia dengar.
 - **Teknik bernama** tercatat di `Teknik.md:49` dengan prinsip, batas, dan biaya yang sama seperti di naskah: lingkaran dua langkah, pengguna harus berdiri di tempat, napas dua kali lebih cepat sesudah dua kali pemakaian.
 - **Kekerasan** dinyatakan langsung: lengan Han Yu disayat “dari siku ke pergelangan, dangkal tetapi panjang”, darah menetes ke batu; tidak ada eufemisme.
@@ -279,3 +279,41 @@ Rincian porsi: pendakian dan jalan ke teras pertama 535 kata (15,9 %), latihan d
 - **Tokoh baru bernama** (Qiu Ping, Tetua Bao, Ding Hao) belum masuk `CharacterBible.md`; itu memang baru dilakukan sesudah ACC.
 - **Luka lengan kanan Han Yu** belum masuk `Kesinambungan.md`; wajib dicatat sebelum bab disetujui.
 - “Makanan malam” yang diperintahkan Tetua Bao tidak diperlihatkan datang; Lin Tian justru membagi roti kering yang ia simpan sejak pagi.
+
+## Temuan 19 — realisme luka yang membunuh rasa persilatan (laporan editor)
+
+Editor 24 Desember 2026: **“saya juga menemukan satu yang menganggu yaitu penekan realism terhadap luka yang diderita, ini membunuh fantasy dunia persilatan atau kultivasi.”**
+
+Temuan ini benar, dan sebabnya bisa ditunjuk dengan tepat: bab ini menulis luka sebagai **catatan rumah sakit**, bukan sebagai luka di dunia yang punya tabib puncak dan tapal. Tiga kalimat yang membawa masalah itu:
+
+| Lokasi (versi sebelum diperbaiki) | Kalimat | Sebab |
+| --- | --- | --- |
+| `:169` | “Dan lengan itu tidak akan **sembuh dalam lima hari**.” | Mengubah tetua menjadi dokter yang meramalkan jaringan sembuh. Pembaca mulai menghitung hari. |
+| `:123` | “Napas Qiu Ping terdengar **dua kali lebih cepat** daripada sebelumnya” | Mengukur biaya teknik dengan stopwatch, bukan dengan yang terlihat. |
+| seluruh bab | tidak ada satu pun obat, tapal, atau tabib yang bekerja | Dunia persilatan hanya punya luka, tidak punya cara menyembuhkannya. Di sinilah rasa fantasi hilang: luka nyata, obatnya tidak ada. |
+
+### Aturan baru — ditambahkan ke Pedoman
+
+Bagian **“Luka, obat, dan penyembuhan — dunia ini menyembuhkan dengan aturannya sendiri”** (`Pedoman.md:552`–`:577`) ditambahkan sesudah “Ketegasan penggambaran kekerasan”. Isinya: luka tetap wajib nyata dan membatasi; yang dilarang adalah ramalan kesembuhan berjangka, istilah klinis sebagai narasi, dan penyembuhan tanpa bahan serta tanpa biaya. Yang diwajibkan: obat dan tabib dipakai sebagai bagian dunia, harganya dibayar, kecepatan menyembuhkan menjadi ukuran kekuatan, dan kemampuan bertarung tidak kembali seketika.
+
+### Perbaikan pada naskah
+
+| Lokasi baru | Perubahan |
+| --- | --- |
+| `:169` | “Dan lengan itu tidak akan memegang pedang sebelum tabib di teras keempat menutupnya,” katanya. “Kulitnya menutup sebelum pagi. Tenaganya kembali lebih lambat, dan itu urusan tabib, bukan urusanku.” — jangka waktu diganti dengan akibat yang bisa dilihat dan dengan keputusan tabib. |
+| `:123` | “Napas Qiu Ping sudah memburu, dan pelipisnya basah oleh keringat…” — stopwatch dibuang. |
+| `:173` (paragraf baru) | Murid dari teras keempat turun membawa mangkuk tapal hitam berbau cuka dan akar. Tapal itu terasa panas sampai ke tulang, dan Han Yu harus menahan sakitnya. Ketika tapal diangkat, tepi luka sudah rapat, tetapi jari-jarinya hanya menutup lambat dan gemetar. Tapal yang sama dipakai pada lengan Qiu Ping. |
+
+Akibat yang dijaga: kulit Han Yu menutup sebelum pagi, **tenaganya belum pulih** — jadi batas kemampuannya tetap ada untuk bab berikutnya, sesuai aturan bahwa fantasi tidak boleh menghapus konsekuensi.
+
+`Novel/Teknik.md:49` ikut diselaraskan: biaya teknik “Kabut Dingin Mengunci Kaki” sekarang “napas yang memburu dan pelipis yang berkilap sesudah dua kali pemakaian”, bukan “dua kali lebih cepat”.
+
+### Angka sesudah perbaikan
+
+- Kata isi cerita: **3.496** (sebelumnya 3.370).
+- Porsi aksi dan konflik persilatan: **2.307 kata = 66,0 %** (`Pedoman.md:443`): latihan di teras pertama 354 kata, gerbang, duel, dan pengobatan 1.953 kata.
+
+### Yang masih menunggu
+
+- Sepuluh temuan tertulis pada daftar di atas **belum diperbaiki**; naskah hanya diubah untuk temuan 19.
+- Luka lengan kanan Han Yu, luka lengan kiri yang sudah ditutup tapal, dan `Qiu Ping` yang kalah tetap harus masuk `Kesinambungan.md` sebelum bab disetujui. Belum dikerjakan karena bab belum ACC.

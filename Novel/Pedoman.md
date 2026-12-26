@@ -549,6 +549,32 @@ Adegan kekerasan harus digambarkan secara langsung, konkret, dan sesuai akibat f
 
 Ketegasan bukan berarti menumpuk detail gore tanpa fungsi. Pilih detail yang membuat pembaca memahami sasaran, luka, rasa sakit, hilangnya kemampuan bertarung, dan kematian sebagai akibat tindakan. Koreografi harus tetap terbaca: siapa menyerang, bagian tubuh yang terkena, bagaimana serangan menembus atau mematahkan pertahanan, dan apa akibat langsungnya. Jangan mengaburkan tingkat kekerasan demi membuat adegan terasa lebih ringan. Terapkan standar ini kepada semua tokoh dan semua adegan, baik protagonis maupun lawan.
 
+## Luka, obat, dan penyembuhan — dunia ini menyembuhkan dengan aturannya sendiri
+
+Editor 24 Desember 2026: **“saya juga menemukan satu yang menganggu yaitu penekan realism terhadap luka yang diderita, ini membunuh fantasy dunia persilatan atau kultivasi.”**
+
+Yang salah bukan lukanya. Luka wajib nyata dan membatasi gerak. Yang salah adalah **cara menyembuhkannya dihitung dengan ukuran rumah sakit**. Bab 6 sempat menutup adegan gerbang dengan “Dan lengan itu tidak akan sembuh dalam lima hari.” Kalimat itu benar secara tata bahasa dan benar secara biologi, tetapi ia memindahkan adegan ke ruang periksa. Pembaca mulai menghitung hari, bukan merasakan bahaya. Padahal dunia ini punya tabib puncak, tapal, ramuan, jarum, tulang yang disetel, dan tenaga dalam.
+
+**Yang wajib tetap ada**
+
+- Luka punya akibat yang terlihat pada adegan berikutnya: pegangan melemah, napas pendek, darah membasahi balutan, gerak berubah. Bagian ini tidak boleh dilunakkan.
+- Setiap luka punya sebab yang diperlihatkan, dan bagian tubuhnya sama di setiap penyebutan.
+
+**Yang dilarang**
+
+1. **Ramalan kesembuhan berjangka.** “Tidak akan sembuh dalam lima hari”, “baru sembuh seminggu lagi”, “butuh dua minggu”. Berjangka hanya boleh untuk **keputusan orang**, bukan untuk ramalan tubuh: tabib mengizinkan Sun Ke dipindah sesudah lima hari, tetua menahan rombongan di gudang sampai ia memanggil. Bedanya begini — “tabib bilang lima hari” adalah janji seorang tabib; “lukanya sembuh dalam lima hari” adalah hasil pemeriksaan laboratorium yang tidak ada di dunia ini.
+2. **Istilah klinis sebagai narasi.** Jangan menulis “otot”, “sendi”, “saraf”, “pembuluh”, atau “infeksi” sebagai laporan pengamat. Kalau tabib memang sedang memeriksa dan hasilnya mengubah keputusan, pemeriksaan itu ditulis sebagai tindakan tabib, bukan sebagai diagnosis yang dibacakan narator.
+3. **Penyembuhan tanpa bahan dan tanpa biaya.** Luka tidak menutup sendiri karena bab berikutnya membutuhkan tokoh itu bertarung lagi.
+
+**Yang wajib dipakai**
+
+- **Obat dan tabib adalah bagian dunia persilatan, bukan dekorasi.** Sebut bahan dan cara kerjanya seperti orang di dunia itu menyebutnya: tapal, ramuan pahit, jarum, tulang yang disetel, hawa panas dari telapak tabib. Boleh lebih cepat daripada dunia nyata, dan justru harus lebih cepat bila tabibnya tinggi, asalkan pembaca melihat sumber dan harganya.
+- **Harganya tetap dibayar:** rasa sakit ketika obat bekerja, tenaga yang terkuras, waktu istirahat, utang kepada tabib, atau luka yang kaku sesudah ditutup.
+- **Kecepatan menyembuhkan termasuk ukuran kekuatan.** Tabib puncak menutup luka dalam satu malam; tabib kampung menyuruh berendam dan berdoa. Tunjukkan bedanya lewat hasil, bukan lewat pujian.
+- **Kemampuan bertarung tidak kembali seketika.** Kulit boleh menutup cepat, tetapi tenaga dan pegangan pulih lebih lambat. Tokoh yang baru diobati masih kalah dalam hal tertentu sampai cerita memberinya waktu.
+
+**Uji sebelum menyerahkan bab:** cari setiap kalimat yang menyebut hari, minggu, atau bagian tubuh secara klinis. Bila kalimat itu meramalkan kapan luka sembuh, ganti dengan akibat yang bisa dilihat sekarang, atau dengan keputusan tabib yang menyebut syarat, bukan perkiraan.
+
 ## Kejelasan bahasa dan larangan makna ganda — aturan wajib terbaru
 
 - **Setiap kalimat harus memiliki makna yang jelas pada pembacaan pertama.** Pembaca tidak boleh dipaksa menebak maksud penulis, menafsirkan ulang kata, atau berhenti untuk mencari tahu siapa melakukan apa, benda apa yang dimaksud, dan di mana tindakan berlangsung.
