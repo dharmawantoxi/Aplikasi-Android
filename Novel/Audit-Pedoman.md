@@ -1,7 +1,7 @@
 # Audit `Pedoman.md` — kontradiksi dan aturan yang berlebihan
 
 **Tanggal:** 24 Desember 2026 · **Berkas yang diperiksa:** `Novel/Pedoman.md`, 841 baris, 66 bagian (62 `##` dan 4 `###`).
-**Sifat berkas ini:** temuan dan catatan pelaksanaan. Butir **A1–A7** dan **D** sudah dikerjakan pada 24 Desember 2026 (lihat bagian F). Butir **B** dan **C** belum, karena mengubah bentuk Pedoman secara besar.
+**Sifat berkas ini:** temuan dan catatan pelaksanaan. Seluruh butir **A1–A7**, **B1–B6**, **C**, dan **D** sudah dikerjakan pada 24 Desember 2026 (lihat bagian F).
 
 **Ringkasan:** 7 kontradiksi (3 keras, 4 lunak) dan 6 gugus aturan yang isinya berulang di beberapa bagian, serta 4 bagian yang berisi catatan pengukuran, bukan aturan. Akar masalahnya ada di satu aturan di dalam Pedoman sendiri (`:611`): setiap koreksi wajib menjadi aturan baru, tetapi tidak ada kewajiban menggabungkannya dengan aturan lama yang digantikannya.
 
@@ -153,4 +153,18 @@ Nomor 1–7 dan 10 bisa dikerjakan dalam satu giliran kalau disetujui. Nomor 8 d
 | A7 | `AGENTS.md` butir 3 diberi pengecualian: terjemahan tidak dijalankan selama penundaan tercatat di `Novel/README.md` | `AGENTS.md` |
 | D | Ditambahkan butir 7 pada “Prinsip permanen”: aturan baru **wajib digabungkan** ke bagian yang mengaturnya, dan aturan lama yang digantikannya **dihapus saat itu juga** | `Pedoman.md` bagian “Prinsip permanen” |
 
-**Belum dikerjakan, menunggu keputusan editor:** B1–B6 (penggabungan 20-an bagian yang berulang) dan C (pemindahan empat tabel pengukuran ke lampiran).
+### Penggabungan bagian (B1–B6) dan lampiran (C) — dikerjakan pada giliran “perbaiki semua”
+
+| Gugus | Sebelum | Sesudah |
+| --- | --- | --- |
+| B1 POV | 4 bagian `##` terpisah | 1 induk “Konsistensi sudut pandang” + 2 subbagian (`### Penetapan fokus`, `### Audit POV berbasis sumber kesadaran`) |
+| B2 Dialog | 7 bagian `##` | 1 induk “Dialog hidup dan percakapan” + 4 subbagian (atribusi, suara tokoh, kejelasan dialog, dialog tidak mengulang) |
+| B3 Pilihan kata | 5 bagian, aturan kosakata ditulis 3 kali | 1 induk “Pilihan kata untuk semua bab” + 2 subbagian (register cersil, kosakata cersil); dua pengulangan diganti satu baris rujukan |
+| B4 Kekerasan | 2 bagian | 1 induk “Porsi aksi, kekerasan, dan identitas teknik” + subbagian “Ketegasan penggambaran kekerasan” |
+| B5 Kesinambungan | 5 bagian | 1 induk “Standar mutlak kesinambungan dan larangan kontradiksi” + 5 subbagian |
+| B6 Teknik bernama | 2 butir kembar | 1 butir; “formasi” dan “gerakan dasar” dilipat ke butir yang tinggal |
+| C Lampiran | 4 tabel pengukuran di dalam Pedoman | dipindah ke [Pedoman-Lampiran.md](Pedoman-Lampiran.md); Pedoman hanya menyimpan satu baris rujukan per tabel |
+
+**Hasil pada bentuk berkas:** `##` turun dari **62 menjadi 45**; empat tabel pengukuran pindah ke lampiran; `Pedoman.md` **841 → 799 baris** ditambah lampiran 75 baris.
+
+**Pemeriksaan kehilangan isi:** seluruh kalimat lama dibandingkan otomatis dengan versi sesudah penggabungan. Yang tidak lagi ada di Pedoman hanya tiga butir kembar yang isinya sudah ada di bagian induk (dua butir “pilih kosakata sehari-hari”, satu butir “bangun suasana lewat benda”, satu butir penamaan teknik), dan empat tabel yang pindah ke lampiran.

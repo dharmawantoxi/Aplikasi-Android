@@ -1832,3 +1832,23 @@ Perintah editor: **“saya mau kamu periksa pedoman.md apakah ada kontradiksi at
 **Sisa yang belum dikerjakan:** penggabungan B1–B6 (20-an bagian berulang) dan pemindahan empat tabel pengukuran ke lampiran (butir C). Keduanya mengubah bentuk Pedoman, bukan isi aturannya, jadi menunggu keputusan editor.
 
 Jumlah baris `Pedoman.md`: 841 → 852.
+
+## “Perbaiki semua”: Pedoman dirapikan, lampiran dibuat — 24 Desember 2026
+
+Perintah editor: **“perbaiki semua.”** Yang dikerjakan adalah sisa audit yang belum disentuh: penggabungan bagian berulang (B1–B6) dan pemindahan tabel pengukuran (C).
+
+**Bentuk Pedoman sesudah perapian:**
+
+| Sebelum | Sesudah |
+| --- | --- |
+| 62 bagian `##`, 841 baris | **45 bagian `##`**, 20 subbagian `###`, **799 baris** |
+| Aturan POV di 4 bagian | 1 induk + 2 subbagian |
+| Aturan dialog di 7 bagian | 1 induk + 4 subbagian |
+| Aturan pilihan kata di 5 bagian, “kosakata sehari-hari” ditulis 3 kali | 1 induk + 2 subbagian; dua pengulangan diganti satu baris rujukan |
+| Aturan kekerasan di 2 bagian | 1 induk + 1 subbagian |
+| Aturan kesinambungan di 5 bagian | 1 induk + 5 subbagian |
+| 4 tabel pengukuran di dalam Pedoman | pindah ke [Pedoman-Lampiran.md](Pedoman-Lampiran.md); Pedoman menyimpan satu baris rujukan per tabel |
+
+**Pemeriksaan kehilangan isi.** Seluruh kalimat versi lama dibandingkan otomatis dengan versi baru. Yang tidak lagi ada: tiga butir kembar yang isinya sudah ada di bagian induk (dua butir “pilih kosakata sehari-hari”, satu butir “bangun suasana lewat benda”, satu butir penamaan teknik) dan empat tabel yang sekarang ada di lampiran. Tidak ada aturan yang hilang tanpa pengganti.
+
+**Lampiran baru:** `Novel/Pedoman-Lampiran.md` (75 baris) berisi empat tabel — korpus kosakata, katalog bangun Inggris, penyakit kalimat, pengukuran prosa koran — dan dinyatakan tegas sebagai **pembanding, bukan aturan**. Rujukannya ditulis di kepala `Pedoman.md`.
