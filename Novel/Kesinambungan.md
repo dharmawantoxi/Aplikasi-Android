@@ -199,6 +199,45 @@ Bab 3 telah mendapat ACC penuh dan menjadi canon melalui Novel/003.md. Fakta dan
 ### Status
 Bab 4 telah mendapat ACC penuh dan menjadi canon melalui [Novel/004.md](004.md). Fakta dan kondisi di atas mengikat bab berikutnya. Naskah resmi **3.544 kata isi cerita**, 285 baris, 4 pemisah `***`, petik melengkung 100 berimbang, dan identik byte demi byte dengan [Draft/004.md](../Draft/004.md). Peristiwa, urutan adegan, nama tokoh, dialog, luka, benda, dan penutup bab tidak berubah dari draf pertama; yang berubah hanya kalimatnya. Naskah draf pertama (3.374 kata) tetap utuh di riwayat Git.
 
+## Bab 5 — Peluit di Tengah Malam (canon setelah ACC 24 Desember 2026)
+
+### Kronologi dan tempat
+- Seluruh bab berlangsung di bangunan perawatan di balik gerbang utama, tanpa perpindahan tempat sampai kalimat penutup: **malam yang sama dengan akhir Bab 4** (Luo Cheng baru pergi, Lin Tian belum tidur), lalu pagi berikutnya.
+- Urutan peristiwa: bunyi tik berulang di dinding belakang → Gu Yan membangunkan Lin Tian dan menunjuk peluit di paku dinding → pembantu tabib membangunkan Shen Qing lewat pintu samping → dua penyusup masuk lewat jendela belakang → Gu Yan memukul tulang kering penyusup pertama → Lin Tian meniup peluit → penyusup kedua menarik kerah Sun Ke → Han Yu masuk dan membunuhnya → penyusup pertama lolos lewat jendela → Shen Qing menjahit ulang → Sun Ke dipindahkan ke ruang tabib → Wei Ning melapor jejak darah → Xu Feng berangkat ke puncak → Cao Zhen datang membawa perintah → enam anak berangkat.
+- Waktu: tengah malam, lalu “sebelum langit terang”, “matahari baru naik setinggi atap”, dan batas “sebelum tengah hari”.
+
+### Tokoh dan kondisi akhir
+- **Lin Tian:** pergelangan tangan kanan masih terkilir sehingga ia bertumpu pada siku kiri; luka lengan kiri masih dibalut dan menarik setiap kali ia berpindah; **bahu kiri kena tendangan** penyusup kedua sampai punggungnya membentur dinding. Ia tidak bertarung sekali pun. Ia memegang peluit, meniup pola dua pendek–jeda–dua pendek, lalu mengikatkan peluit itu ke lehernya di bawah baju.
+- **Sun Ke:** balutan di bawah tulang rusuk merah seluruhnya, dan **jahitan yang baru dipasang lepas lagi** karena tubuhnya terangkat. Tidak sadar sepanjang perpindahan; sadar sebentar untuk menolak menerima peluit dan menyuruh Lin Tian menyimpannya. Dipindahkan ke ruang Shen Qing dengan papan tempat tidurnya, tanpa ada yang memegang lengan atau bahunya.
+- **Gu Yan:** masih tidak bisa berdiri; memukul tulang kering penyusup pertama **tanpa tenaga dalam** karena tenaganya habis di pintu pada Bab 4. Tongkat pinjaman tabib yang dilemparnya ke jendela memantul dan **jatuh ke luar, hilang**; tongkatnya sendiri yang tinggal separuh tetap tersandar di dinding belakang ruang dalam. Ia menyimpulkan bahwa penyusup mendapat keterangan dari dalam.
+- **Han Yu:** lengan kiri disayat dari pergelangan sampai pertengahan hasta; jari tangan kiri hanya setengah menutup sehingga ia tidak bisa menggenggam; pedang dipegang tangan kanan. Ia membunuh penyusup kedua dan menulis sendiri catatan pendek ke puncak dengan tangan kanan.
+- **Shen Qing:** datang dengan rambut belum diikat; menjahit ulang luka Sun Ke; memutuskan memindahkannya ke ruangnya sendiri; menetapkan batas **lima hari** sebelum Sun Ke boleh dipindahkan lagi.
+- **A-Fu:** pembantu tabib, **dipanggil namanya oleh Shen Qing** di dalam adegan ini; ia yang membangunkan tabib, membawa air panas dan kain, dan ikut mengangkat papan tempat tidur.
+- **Wei Ning:** kembali dari aliran bersama regunya; melaporkan jejak darah di tembok belakang yang naik ke atas tembok lalu hilang di sisi luar, tanpa jejak kaki dan tanpa bunyi di gerbang; menyatakan kemungkinan orang di dalam mematikan lampu jalur itu.
+- **Zhou Kai:** tetap di pos jalur timur sepanjang malam.
+- **Xu Feng:** berangkat ke puncak sebelum terang membawa catatan Han Yu; kembali bersama Cao Zhen.
+- **Cao Zhen:** penjaga catatan Balai Luar; berjubah kelabu tua dengan papan kayu kecil berlambang pedang dan awan; membawa perintah penjaga puncak; memeriksa mayat tanpa bertanya kepada Lin Tian soal peluit.
+- **Dua penyusup:** berpakaian gelap tanpa lambang, membawa pisau. Orang pertama jatuh karena tulang keringnya dipukul, lalu lolos dengan satu kaki yang tidak bisa ditumpu. Orang kedua **tewas**: pedang menembus sisi kiri bawah tulang rusuk sampai pangkal, lalu lehernya dipotong; pisau keduanya masih terselip di pinggang dan tidak pernah dipakai.
+- **Wen Shou:** masih belum kembali; tidak ada kabar tentangnya.
+
+### Benda dan keterangan
+- **Peluit logam Sun Ke:** dari paku dinding ruang dalam → tangan kiri Lin Tian → ditolak Sun Ke → diikat ke leher Lin Tian di bawah baju. Sejak akhir bab, peluit itu **dibawa Lin Tian**, bukan tinggal di dinding.
+- **Tongkat pinjaman tabib:** hilang di luar jendela. **Tongkat Gu Yan yang tinggal separuh:** masih tersandar di dinding belakang ruang dalam.
+- **Pedang Sun Ke:** tetap tergantung di dinding ruang dalam, tempat tabib menggantungkannya sejak pagi Bab 4.
+- **Pisau penyusup:** satu bergeser ke bawah meja kecil, satu jatuh di lantai dekat mayat, satu lagi masih di pinggang mayat.
+- **Jendela belakang:** bilah teralinya hilang dan lubangnya cukup untuk tubuh orang dewasa; pagi berikutnya ditutup papan kayu. Darah di sela papan lantai ruang dalam tidak dibersihkan.
+- **Perintah Cao Zhen:** enam anak naik ke Puncak Seribu Jalan sebelum tengah hari dengan Han Yu sebagai penanggung jawab; Sun Ke tinggal sampai tabib mengizinkan; Gu Yan dibawa dengan tandu; mayat dibawa ke Balai Luar dan jubahnya diperiksa, dengan kabar “sebelum malam”.
+
+### Pengetahuan dan misteri terbuka
+- Penyusup tahu letak jendela belakang, tahu sisi belakang tidak dijaga, tahu Sun Ke ada di ruang dalam, dan datang tanpa lentera. Gu Yan menyimpulkan ada yang memberi keterangan dari dalam bangunan; **siapa, belum diketahui**.
+- Wei Ning menambahkan kemungkinan lain: lampu jalur timur dimatikan orang dalam. Keduanya masih dugaan, belum bukti.
+- Hasil pemeriksaan mayat di Balai Luar, dan apakah ada yang mengenali jahitan atau kainnya, **belum diketahui**; yang dijanjikan hanya kabar “sebelum malam”.
+- Lamanya Sun Ke harus bertahan (**lima hari**) menjadi batas waktu yang mengikat bab berikutnya.
+- Keberadaan dan keadaan Wen Shou **belum diketahui**.
+
+### Status
+Bab 5 telah mendapat ACC penuh dan menjadi canon melalui [Novel/005.md](005.md). Naskah resmi **3.042 kata isi cerita**, 181 baris, 2 pemisah `***`, petik melengkung 55 berimbang, dan identik byte demi byte dengan [Draft/005.md](../Draft/005.md). Peristiwa, urutan adegan, nama tokoh, dialog, luka, benda, dan penutup bab tidak berubah dari draf pertama; yang berubah hanya kalimatnya.
+
 ## Catatan koreksi Bab 1–3 — berlaku sejak ACC 24 Desember 2026
 
 **Cara membaca.** Naskah resmi `Novel/001.md`–`003.md` sejak ACC 24 Desember 2026 sama persis dengan `Draft/001.md`–`003.md`. Seluruh butir di bawah ini kini **canon** dan mengikat bab berikutnya. Tanda **(draf revisi)** dipertahankan hanya untuk menunjukkan asal perbaikannya, bukan untuk menunjukkan statusnya.

@@ -1607,3 +1607,46 @@ Temuan baru: pembantu tabib muncul lima kali dan punya peran tetapi tidak bernam
 Karena itu gerbangnya ditambah satu syarat. `Novel/Temuan-NNN.md` wajib memuat bagian **Rujukan Pedoman** dengan paling sedikit delapan baris `- :NNN “kutipan”`, dan `tools/periksa.py` mencocokkan setiap kutipan huruf demi huruf dengan baris yang disebut di `Novel/Pedoman.md`. Kutipan yang tidak cocok menghasilkan `GAGAL`; sudah diuji dengan mengubah satu kata pada kutipan `:128` dan gerbangnya menolak.
 
 Batas yang harus dikatakan terbuka: kecocokan kutipan membuktikan berkas Pedoman dibuka dan baris itu dibaca, bukan bahwa seluruh 841 baris dibaca. Yang menutup sisa celah itu hanya dua hal — sebaran rujukan yang lebar (Bab 5 memakai 15 baris dari 11 bagian berbeda) dan pernyataan penulis naskah di awal giliran.
+
+## ACC Bab 5 atas naskah baru — 24 Desember 2026
+
+Perintah editor: **“acc bab 5”**.
+
+**Yang dipindahkan.** [Draft/005.md](../Draft/005.md) disalin ke [Novel/005.md](005.md) tanpa satu kata pun diubah. Sesudah penyalinan kedua berkas dibandingkan dengan `cmp` dan hasilnya **identik byte demi byte**, 181 baris.
+
+**Isi naskah yang kini canon.** **3.042 kata isi cerita**; 88 paragraf; 200 kalimat; rata-rata **15,2** kata per kalimat (median 14); kalimat ≤6 kata 10 persen; kalimat 13–20 kata 38 persen; kalimat di atas 20 kata 23 persen; petik melengkung **55 berimbang**; petik lurus 0; 2 pemisah `***`; kata “jurus” 0; ungkapan “bukan main” 0; konjungsi terlarang di awal kalimat 0; porsi aksi 899 kata dari 3.052 kata berkas, yaitu **29 persen**.
+
+**Riwayat lima putaran sebelum ACC.**
+
+| Putaran | Perintah editor | Yang dikerjakan | Kata |
+|---|---|---|---:|
+| 1 | “tulis bab 5” | draf pertama, tiga adegan, dua penyusup, satu tewas satu lolos | 2.948 |
+| 2 | **“melewati ambang, ambang ? baca lagi pedoman.md”** | sembilan kata benda yang berdiri sendiri dilengkapi: ambang pintu, bingkai jendela, terali jendela, papan tempat tidur, kerah baju | 2.959 |
+| 3 | **“saya tidak paham bangun kalimat ini / apakah kamu membaca pedoman ?”** | kalimat Gu Yan soal tulang kering ditulis ulang menjadi empat kalimat berpredikat; 13 cacat sejenis disisir di seluruh bab (objek hilang, `-nya` bermakna ganda, sebutan umum untuk tokoh bernama, nominal tanpa predikat) | 2.982 |
+| 4 | “periksa bab 5” | audit A–H pertama yang benar-benar dikerjakan: 15 temuan, termasuk tongkat yang ada di dua tempat, jumlah tusukan yang tidak cocok, kematian yang hanya tersirat, dan tiga anak yang lenyap dari dua adegan | 3.036 |
+| 5 | “periksa bab 5” | formulir 82 butir diisi satu per satu; temuan baru: pembantu tabib bernama **A-Fu** dipanggil Shen Qing di dalam adegan; rujukan 15 baris `Pedoman.md` ditambahkan dan dicocokkan gerbang | 3.042 |
+
+**Variasi struktur konflik antar bab — terpenuhi dan dicatat.** Bab 1 pembantaian dari dekat, Bab 2 penyergapan dan pelarian, Bab 3 bencana alam dan perjalanan, Bab 4 perundingan tanpa perkelahian, **Bab 5 penyusupan malam ke satu ruangan**: ancamannya masuk dari jendela belakang, yang dipertaruhkan nyawa orang yang tidak bisa bergerak, dan hasilnya satu lawan mati, satu lolos. Tidak ada pengejaran, tidak ada perjalanan, tidak ada perundingan.
+
+**Dua keputusan editorial yang dicatat pada hari ini.**
+
+1. **A-Fu diberi nama menurut `PraKirim.md` butir G.** Pembantu tabib muncul lima kali, punya peran, dan ikut mengangkat papan tempat tidur; sebutan umum yang bertahan pada tokoh semacam itu adalah temuan, bukan pilihan gaya. Namanya disebut Shen Qing di dalam adegan, dan lembar wataknya ada di `CharacterBible.md`.
+2. **Rujukan Pedoman menjadi syarat gerbang.** Setiap daftar temuan wajib memuat paling sedikit delapan baris `- :NNN “kutipan”` yang dicocokkan huruf demi huruf dengan `Novel/Pedoman.md`. Bab 5 memakai 15 baris dari 11 bagian berbeda.
+
+**Berkas yang diperbarui pada giliran ini**
+
+- `Novel/005.md` — naskah canon baru, identik dengan `Draft/005.md`.
+- `README.md` — baris Bab 5 menjadi **ACC penuh** dengan 3.042 kata; hitungan bab menjadi 5 dari 3.000; ringkasan “Bab 5 sudah ACC” ditambahkan di bagian status proyek.
+- `Kesinambungan.md` — bagian **Bab 5** baru: kronologi, kondisi akhir setiap tokoh, benda, dan misteri terbuka.
+- `CharacterBible.md` — **Cao Zhen** dan **A-Fu** mendapat lembar baru; kondisi akhir Bab 5 untuk Lin Tian, Sun Ke, Gu Yan, Han Yu, dan Wen Shou dicatat.
+- `Teknik.md` — catatan bahwa Bab 5 tidak menambah teknik bernama, beserta alasannya.
+- `Kekuatan.md` — baris penerapan Bab 5: tenaga Gu Yan tidak pulih, fantasy lewat lawan, biaya pada lengan Han Yu.
+- `Temuan-005.md` — status formulir diubah menjadi ACC.
+- `Progres.md` — berkas ini.
+
+**Catatan tentang nomor baris.** Naskah canon Bab 5 yang berlaku **181 baris**. Letak kalimat penting: perintah peluit dua pendek–jeda–dua pendek di `Novel/005.md:39`; kalimat tenaga Gu Yan yang ditunjuk editor di `:49`; kematian penyusup kedua di `:79`; A-Fu dipanggil namanya di `:107`; Cao Zhen menyebut namanya di `:143`; batas lima hari di `:169`; penutup bab di `:181`.
+
+**Yang sengaja tidak dikerjakan.** Terjemahan Inggris Bab 5 **tidak** dibuat karena editor masih menundanya; `webnovel/` tidak disentuh. `Novel/001.md`–`004.md` tidak disentuh. Bab 6 belum ditulis.
+
+**Yang masih terbuka.** (1) Siapa yang memberi keterangan kepada penyusup dari dalam bangunan; Gu Yan mencurigainya, belum ada bukti. (2) Hasil pemeriksaan mayat di Balai Luar, yang dijanjikan “sebelum malam”. (3) Keberadaan dan keadaan Wen Shou. (4) Batas lima hari bagi Sun Ke. (5) Satu pemakaian “bukan main” di naskah canon Bab 1 (`Novel/001.md:315`) masih menunggu perintah editor.
+

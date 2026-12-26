@@ -1,6 +1,6 @@
 # Daftar temuan internal — Bab 005
 
-**Status:** terisi seluruhnya 24 Desember 2026, **sebelum** bab diserahkan, atas perintah editor (“periksa bab 5”). Naskah: `Draft/005.md`. Angka akhir: 3.042 kata isi cerita, 88 paragraf, 200 kalimat, petik 55/55, 2 pemisah `***`. Catatan naratif yang lebih panjang: [Temuan-005-catatan.md](Temuan-005-catatan.md).
+**Status:** terisi seluruhnya 24 Desember 2026, **sebelum** bab diserahkan, atas perintah editor (“periksa bab 5”). **Bab 5 sudah ACC pada 24 Desember 2026**, naskah canon ada di [Novel/005.md](005.md) dan identik byte demi byte dengan [Draft/005.md](../Draft/005.md). Angka akhir: 3.042 kata isi cerita, 88 paragraf, 200 kalimat, petik 55/55, 2 pemisah `***`. Catatan naratif yang lebih panjang: [Temuan-005-catatan.md](Temuan-005-catatan.md).
 
 Cara mengisi: setiap kotak kosong di bawah diganti menjadi kotak tercentang, dan setiap baris hasil yang masih berisi titik-titik diganti hasil yang sebenarnya: `lulus`, `temuan: <lokasi> lalu <perbaikan>`, atau `terbuka: <alasan>`. Jangan menghapus butir. Kalau satu butir tidak dapat dikerjakan, tulis alasannya.
 

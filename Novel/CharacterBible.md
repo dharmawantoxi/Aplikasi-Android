@@ -173,3 +173,28 @@ Butir di bawah seluruhnya termuat dalam naskah canon `Novel/001.md`–`003.md` d
 - **Lin Bo:** Pergelangan kaki **kanan** semakin bengkak setelah terseret arus; tabib tidak menemukan tanda patah dan melarangnya berjalan tanpa bantuan. Ia tidak bisa berenang.
 - **Lin Mei:** Luka bibir mulai mengering, tetapi bagian dalam masih bengkak; mendapat pembalut bersih.
 - **Lin Song, Lin Rui, dan Lin Jing:** Tetap bersama Lin Tian; usia dan watak masing-masing belum ditetapkan.
+
+## Cao Zhen
+- **Status:** **Canon sejak ACC Bab 5, 24 Desember 2026** (`Novel/005.md`). Tokoh bernama baru pertama yang datang dari Balai Luar ke bangunan perawatan.
+- **Kedudukan:** Penjaga catatan Balai Luar. Balai Luar yang menyimpan catatan tanda tugas dan yang berwenang menerima mayat untuk diperiksa.
+- **Penampilan:** Laki-laki berjubah kelabu tua; di pinggangnya tergantung papan kayu kecil bertanda lambang pedang dan awan — lambang Sekte Pedang Awan Biru.
+- **Watak/tindakan:** Berdiri di lorong tanpa masuk ke ruang tabib. Memandang mayat yang ditutupi kain lebih dulu, baru berbicara. Menyebut namanya sendiri sebelum menyampaikan perintah. Tidak bertanya tentang peluit yang tergenggam di tangan Lin Tian walaupun matanya berhenti di situ.
+- **Pengetahuan:** Tahu Pemimpin Puncak belum kembali; tahu enam anak harus naik ke Puncak Seribu Jalan sebelum tengah hari; tahu Sun Ke tinggal sampai tabib mengizinkan; tahu Gu Yan harus dibawa dengan tandu. Ia berjanji kabar hasil pemeriksaan mayat “sebelum malam”.
+- **Batas:** Ia **bukan** dalang pengejaran dan tidak dituduh begitu di naskah. Ia membawa perintah, bukan ancaman; kalimat terakhirnya hanya mengulang batas waktu.
+
+## A-Fu
+- **Status:** **Canon sejak ACC Bab 5, 24 Desember 2026** (`Novel/005.md`). Sebelumnya hanya disebut “pembantu tabib” di Bab 3 dan Bab 4 tanpa nama.
+- **Kedudukan:** Pembantu Shen Qing di Balai Pengobatan; bekerja di ruang dalam tempat Sun Ke dirawat.
+- **Penampilan:** Tidak dirinci di naskah. Bergerak tanpa alas kaki di ruang tabib.
+- **Watak/tindakan:** Tertidur di bangku dekat tempat tidur sesudah dua kali terbangun sebelum tengah malam. Dibangunkan Gu Yan tanpa suara, lalu berjalan cepat ke pintu samping untuk membangunkan Shen Qing. Membawa air panas dan kain, dan ikut mengangkat papan tempat tidur Sun Ke.
+- **Catatan:** Namanya disebut **oleh Shen Qing di dalam adegan**, bukan oleh narator.
+
+## Kondisi akhir setelah Bab 5
+- **Lin Tian:** pergelangan tangan kanan masih terkilir, luka lengan kiri masih dibalut, bahu kiri kena tendangan. **Membawa peluit logam Sun Ke** yang diikatkan ke lehernya di bawah baju. Berangkat ke Puncak Seribu Jalan paling depan di antara enam anak.
+- **Sun Ke:** jahitan baru lepas lagi karena tubuhnya terangkat; dirawat di ruang Shen Qing; tidak boleh dipindahkan selama **lima hari**.
+- **Gu Yan:** masih tidak bisa berdiri, tanpa tongkat karena tongkat pinjaman tabib hilang di luar jendela; dibawa ke puncak dengan tandu.
+- **Han Yu:** lengan kiri disayat dari pergelangan sampai pertengahan hasta, jari kiri hanya setengah menutup; menanggung enam anak sebagai penanggung jawab sampai puncak.
+- **Shen Qing:** merawat Sun Ke di ruangnya sendiri; batas lima hari ditetapkan olehnya.
+- **Wei Ning, Zhou Kai, Xu Feng:** Wei Ning kembali bersama regunya dan melapor; Zhou Kai tetap di pos jalur timur; Xu Feng pulang-pergi ke puncak.
+- **Cao Zhen:** pergi membawa mayat ke Balai Luar; berjanji memberi kabar sebelum malam.
+- **Wen Shou:** masih belum kembali; tidak ada kabar.

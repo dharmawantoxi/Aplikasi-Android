@@ -41,3 +41,6 @@ Pedoman menamai hanya teknik yang pantas menyandang nama, jadi gerakan berikut d
 - Nama teknik untuk gerak Sun Ke dalam perkelahian (menangkis dengan kaki kiri tetap di belakang) dan untuk tombak pendek Gu Yan; keduanya sudah bergerak jelas di naskah, tetapi belum bernama.
 - Nama dan asal laki-laki berjubah biru yang memakai Teknik Pedang Dua Bayangan.
 - Tingkat keparahan dan asal luka lengan kiri Wen Shou, serta akibatnya pada gerak kirinya (di draf revisi ditampakkan: tangan kiri tidak bisa mengangkat gagang sarung pedang dan tidak dipakai memeriksa luka).
+
+## Bab 5 — tidak ada nama baru (ACC 24 Desember 2026)
+Bab 5 **tidak menambah satu pun teknik bernama**, dan itu disengaja. Gu Yan memukul tulang kering penyusup pertama dengan tongkat pinjaman tabib, tanpa tenaga dalam, karena tenaganya sudah habis di pintu pada Bab 4. Gerakan itu tetap tanpa nama dan disebut apa adanya di naskah; memberi nama pada pukulan tanpa tenaga akan melanggar aturan bahwa teknik bernama harus memakai tenaga dalam dan meninggalkan jejak. Jumlah teknik bernama di Bab 1–5 tetap lima.
