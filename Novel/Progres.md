@@ -1782,3 +1782,20 @@ Pedoman dibaca ulang (:1–480 penuh, :481–570 sebagian), bersama dua berkas y
 Diperiksa dan ternyata sudah patuh: `:240` (satu “, dan” per kalimat — nol pelanggaran), `:241` (tiga kalimat berurutan dibuka “Ia” — nol), `:243` (paragraf pendek hanya di titik ketegangan), `:244` (rata-rata 14,7; ≤6 kata 10 %; 13–20 kata 39 %).
 
 Angka sesudah sisiran ini: **2.906 kata isi cerita, 198 kalimat, rata 14,7**.
+
+## Sisa Pedoman :571–841 dibaca, dan Bab 6 diperbaiki — 24 Desember 2026
+
+Perintah editor: **“perbaiki”**, yaitu melanjutkan pekerjaan yang saya akui belum selesai: sisa Pedoman yang belum dibaca ulang (`:571–841`) dan pelanggarannya di Bab 6. Sisa itu sudah dibaca penuh giliran ini.
+
+**Empat hal yang dibetulkan:**
+
+| Aturan | Pelanggaran | Sekarang |
+| --- | --- | --- |
+| *Kalimat bersyarat*: akibat yang belum terjadi ditandai “akan” | “Kalau ia menang, palang **dibuka** dan namanya **kucatat** … Kalau ia kalah, rombongan **menunggu** …” | “…palang **akan** dibuka dan namanya **akan** kucatat … rombongan **akan** menunggu…” |
+| *Huruf kapital gelar*: gelar tanpa nama ditulis huruf kecil, dan harus sama di seluruh bab | “**P**emimpin Puncak akan memeriksa mereka” bercampur dengan “pemimpin puncak” di bagian lain | “pemimpin puncak akan memeriksa mereka” |
+| *Status lawan sesudah pertarungan wajib ditutup* (`:753`) | Qiu Ping kalah lalu tidak pernah disebut lagi keadaannya | “Dua murid mengangkat Qiu Ping dan membawanya ke sisi gerbang untuk membalut lengannya, dan seorang dari mereka berjalan cepat ke arah bangunan tabir.” |
+| *Penilaian kemampuan oleh tokoh yang berwenang* (`:792`), sekaligus menguatkan batas lima hari | Tetua Bao hanya memberi perintah, tanpa menilai pertarungan yang baru terjadi di gerbangnya | Bao memeriksa lingkaran kabut, menilai tenaga Qiu Ping masih muda, menyebut Han Yu membaca kaki lawan, dan menyatakan lengan kiri Han Yu tidak akan sembuh dalam lima hari |
+
+**Sasaran porsi persilatan belum tercapai, dan saya tidak menambalnya sendiri.** `:792` menetapkan sasaran sekitar **70 persen** isi cerita untuk aksi dan konflik persilatan. Bab 6: adegan gerbang — aturan cap, taruhan pedang, duel tiga kali, penilaian Tetua Bao — **1.629 kata dari 3.017 kata berkas, yaitu 54 persen**. Sisa 46 persen adalah perjalanan naik dan adegan gudang. Untuk mencapai 70 persen, pilihannya menambah satu bentrokan persilatan lagi di tengah bab, atau memangkas adegan gudang — dua-duanya mengubah isi cerita, bukan kalimat, jadi menunggu keputusan editor.
+
+Angka sesudah perbaikan: **3.017 kata isi cerita, 206 kalimat, rata-rata 14,6; ≤6 kata 10 persen; 13–20 kata 39 persen; di atas 20 kata 19 persen; petik 90 berimbang; `***` 2**.
