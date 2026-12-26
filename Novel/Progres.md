@@ -9,7 +9,7 @@
 - Lin Tian berusia tujuh tahun pada malam kehancuran keluarga Lin.
 - Bab 2 — **Jejak yang Belum Padam** — mendapat **ACC penuh pada 24 Desember 2026** dan menjadi canon melalui [Novel/002.md](002.md). Sumber draf yang disetujui: [Draft/002.md](../Draft/002.md). ACC dikonfirmasi kembali sesudah 33 kalimatnya diperbaiki.
 - Jumlah Bab 2 kini **6.007 kata isi cerita** (sebelumnya 5.214, 5.990, lalu 5.991). Jumlah dihitung berdasarkan pemisahan spasi, tanpa judul, pemisah adegan, atau penanda kutipan.
-- Bab 3 — **Gerbang di Ujung Aliran** — naskah revisi mendapat **ACC penuh pada 24 Desember 2026** dan menjadi canon melalui [Novel/003.md](003.md). Sumber yang disetujui: [Draft/003.md](../Draft/003.md). Jumlah kini **5.907 kata isi cerita** (sebelumnya 5.143, lalu 5.906). ACC dikonfirmasi kembali sesudah 29 kalimatnya diperbaiki. Dihitung berdasarkan pemisahan spasi tanpa judul, pemisah adegan, atau penanda kutipan.
+- Bab 3 — **Gerbang di Ujung Aliran** — naskah revisi mendapat **ACC penuh pada 24 Desember 2026** dan menjadi canon melalui [Novel/003.md](003.md). Sumber yang disetujui: [Draft/003.md](../Draft/003.md). Jumlah kini **5.830 kata isi cerita** sesudah bab itu ditulis ulang dalam register cerita silat; angka-angka sebelumnya dicatat pada bagian “Bab 3 ditulis ulang” di bawah. Dihitung berdasarkan pemisahan spasi tanpa judul, pemisah adegan, atau penanda kutipan.
 - **Terjemahan Inggris Bab 1, Bab 2, dan Bab 3 ditunda atas perintah editor** (“untuk terjemahan tunggu perintah saya”, 24 Desember 2026). Naskah canon ketiganya sudah siap diterjemahkan, tetapi jangan menerjemahkan dan jangan menyentuh `webnovel/` sebelum editor memberi perintahnya. Bila perintah itu datang, penomoran WebNovel harus tetap berurutan dari sumber canon Bab 1.
 - Panjang bab: sejak 24 Desember 2026 minimal **2.500 kata isi cerita** per bab, target biasa 2.500–4.000. Batas sebelumnya 5.000 kata; Bab 1–3 tetap berlaku tanpa perubahan.
 - **Bab 4 — Keping yang Tidak Bertuan** — draf aktif di [Draft/004.md](../Draft/004.md), ditulis 24 Desember 2026 atas perintah editor “tulis bab 4”. Panjang **3.374 kata isi cerita**. Sudah diperiksa menyeluruh atas perintah editor “periksa bab 4”. **Belum ACC dan belum canon**; belum ada `Novel/004.md`. Rincian dan hasil pemeriksaannya ada di bagian “Draf Bab 4 ditulis — 24 Desember 2026” di bawah.
@@ -1402,3 +1402,52 @@ Perintah editor: **“ACC BAB 2.”**
 
 **Yang masih terbuka.** Bab 3 belum ditulis ulang dan masih kembar dengan `Novel/003.md`. Bab 4 (`Draft/004.md`, 3.374 kata) belum ACC dan belum memakai kosakata cersil. Kalimat di atas 20 kata pada Bab 2 masih 35 persen, lebih tinggi daripada patokan koran 17 persen.
 
+
+## Bab 3 ditulis ulang — 24 Desember 2026
+
+Perintah editor: **“KERJAKAN BAB 3.”** Bab 3 ditulis ulang penuh di [Draft/003.md](../Draft/003.md) dengan tiga patokan yang sama seperti Bab 1 dan Bab 2: register prosa cerita silat Indonesia, bangun kalimat artikel koran, dan kosakata cersil dari `Pedoman.md`.
+
+**Yang tidak berubah.** Peristiwa, urutan adegan, nama tokoh, dialog yang disetujui, luka, benda, dan penutup bab semuanya sama dengan naskah canon: pengukuran aliran dan luka Sun Ke yang dibalut ulang; luapan dari hulu, Lin Bo terseret, penyelamatan dengan sabuk dan akar, kantong obat serta kain pembalut hanyut; penanda batas dan isyarat peluit; kedatangan regu patroli pimpinan Zhou Kai dan Pos Patroli Timur; keping logam tanpa guratan di bagian belakang yang tetap disimpan Zhou Kai; perjalanan pagi dengan tandu; halaman latihan; gerbang utama kayu hitam; Balai Pengobatan; Han Yu; dan penutup “Ia sudah melewati gerbang Sekte Pedang Awan Biru.” Kalimat mengikat “Jangan pisahkan mereka.” dan “Jangan gunakan lengan kirimu lagi untuk apa pun.” tetap ada, dan Wen Shou tetap belum kembali.
+
+| Ukuran | Canon lama | Draf baru |
+|---|---:|---:|
+| Kata isi cerita | 5.907 | **5.830** |
+| Baris | 520 | **473** |
+| Kalimat narasi | 593 | **376** |
+| Rata-rata kata per kalimat | **10,0** | **15,5** |
+| Median kata per kalimat | — | **15** |
+| Kalimat ≤6 kata | **25%** | **9%** |
+| Kalimat di atas 20 kata | **3%** | **27%** |
+| Kalimat 13–20 kata | 22% | **31%** |
+| Pemisah `***` | 3 | **3** |
+| Petik melengkung | berimbang | **109 berimbang** |
+
+**Dua kesalahan canon yang diperbaiki, bukan diwarisi.** (1) `Novel/003.md` lama memuat kalimat “Lambang di dada Han Yu sama dengan lambang di dada Wen Shou” di bagian sebelum gerbang, padahal Han Yu baru muncul jauh sesudahnya; kalimat itu dibuang, sedangkan isinya — nama puncak baru diketahui Lin Tian dari Gu Yan — tetap ada. (2) Luka di bawah tulang rusuk Sun Ke pada naskah lama berhenti berdarah di tengah perjalanan tanpa dirawat; pada naskah baru balutan itu terus merembes sampai tabib membukanya.
+
+**Yang belum beres dan saya sebut sendiri.** Kalimat di atas 20 kata masih **27 persen**, lebih tinggi daripada patokan koran 17 persen, walaupun sudah lebih rendah daripada Bab 2 (35 persen). Kata kerja tempur cersil juga lebih tipis daripada Bab 2 — menghantam 5, menangkis 1, mengelak 1, terpental 1, menusuk 1, mengayun 1 — karena Bab 3 hanya memiliki dua adegan gerak, yaitu arus deras dan halaman latihan; sisanya perjalanan, perawatan luka, dan pengamatan. Menambah kata kerja di luar dua adegan itu berarti mengarang gerakan yang tidak ada di canon.
+
+**Perbaikan sesudah laporan pertama.** Atas perintah editor **“PERBAIKI”**, 30 kalimat panjang dipecah pada sambungan alaminya: rata-rata turun dari 16,7 menjadi **15,5**, kalimat di atas 30 kata dari 28 menjadi **0** (narasi terpanjang 27 kata), porsi 13–20 kata naik dari 24 menjadi **31 persen**, dan tiga kata kerja aksi diperbaiki di tempat yang sudah ada tanpa menambah gerakan baru: “terseret” menjadi **tersambar arus**, “terlepas dan jatuh” menjadi **terpental dari tangannya**, “meloncat” menjadi **mengelak**.
+
+`Novel/003.md` **tidak diubah** pada giliran itu dan tetap 5.907 kata; canon Bab 3 baru berganti setelah editor memberi ACC.
+
+## ACC Bab 3 atas naskah baru — 24 Desember 2026
+
+Perintah editor: **“ACC BAB 3.”**
+
+**Yang dipindahkan.** [Draft/003.md](../Draft/003.md) disalin ke [Novel/003.md](003.md) tanpa satu kata pun diubah; sesudah penyalinan kedua berkas dibandingkan dan hasilnya identik byte demi byte. Naskah lama (5.907 kata, 520 baris) tetap tersimpan di riwayat Git.
+
+**Isi naskah yang kini canon.** **5.830 kata isi cerita**; 473 baris; 1 judul; 3 pemisah `***`; petik melengkung **109 berimbang**; petik lurus 0; konjungsi terlarang di awal kalimat 0; kalimat dengan dua “, dan” 0; rata-rata kalimat narasi **15,5** kata (median 15); kalimat ≤6 kata 9 persen; kalimat 13–20 kata 31 persen; kalimat di atas 20 kata 27 persen.
+
+**Berkas yang diperbarui pada giliran ini**
+
+- `Novel/003.md` — naskah canon baru.
+- `README.md` — baris tabel Bab 3 kini **5.830** dengan status ACC atas naskah yang ditulis ulang; bagian “Status naskah” menyebut jumlah kata, baris, dan keseimbangan petik; angka canon yang usang (7.931 / 5.990 / 5.906) diganti angka yang berlaku (9.244 / 6.312 / 5.830).
+- `Kesinambungan.md` — butir “Bab 3 (draf revisi)” menjadi **“Bab 3 (canon, ACC 24 Desember 2026 atas naskah yang ditulis ulang)”**, dengan penegasan bahwa peristiwa, urutan adegan, dialog, luka, benda, dan penutup bab tidak berubah; bagian **Status** pada Bab 3 menyebut naskah resmi kini naskah yang ditulis ulang dan identik dengan salinan sumbernya.
+- `CharacterBible.md` — kalimat pembuka “Catatan revisi Bab 1–3” diperbarui: butir-butir itu termuat dalam naskah canon dan berlaku penuh, termasuk sesudah Bab 3 ditulis ulang.
+- `Progres.md` — berkas ini.
+
+**Catatan tentang nomor baris lama.** Naskah canon Bab 3 yang berlaku sekarang **473 baris**, bukan 520. Tidak ada rujukan `Novel/003.md:NN` di dalam `Novel/` yang perlu diperbaiki karena catatan lama menyebut berkas tanpa nomor baris. Untuk memudahkan penelusuran, letak kalimat dan keterangan penting pada naskah baru: **“Jangan gunakan lengan kirimu lagi untuk apa pun.”** di `Novel/003.md:137`; **“Jangan pisahkan mereka.”** di `:303`; nama **Puncak Seribu Jalan** pertama kali disebut Gu Yan di `:387`; gelar **Pemimpin Puncak Seribu Jalan** di `:391`; dan **Han Yu** memperkenalkan diri di `:441`.
+
+**Yang sengaja tidak dikerjakan.** Terjemahan Inggris Bab 3 **tidak** dibuat karena editor masih menundanya. `webnovel/` tidak disentuh. `Pedoman.md` tidak berubah pada giliran ini karena aturan yang dipakai saat menulis naskah ini sudah tertulis di sana (register cersil, bangun kalimat koran, kosakata cersil).
+
+**Yang masih terbuka.** Bab 4 (`Draft/004.md`, 3.374 kata) belum ACC, belum menjadi canon, dan belum memakai kosakata cersil. Kalimat di atas 20 kata pada Bab 2 (35 persen) dan Bab 3 (27 persen) masih lebih tinggi daripada patokan koran 17 persen. Bab 5 dan seterusnya belum ditulis.

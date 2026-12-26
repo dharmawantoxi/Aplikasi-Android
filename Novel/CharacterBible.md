@@ -134,7 +134,7 @@ Bedakan fakta canon, dugaan tokoh, rahasia penulis, dan hal yang belum ditentuka
 
 ## Catatan revisi Bab 1–3 — canon sejak ACC 24 Desember 2026
 
-Butir di bawah hanya ada di `Draft/001.md`–`003.md` dan berlaku setelah editor memberi ACC. Sumber rincian teknik: [Teknik.md](Teknik.md).
+Butir di bawah seluruhnya termuat dalam naskah canon `Novel/001.md`–`003.md` dan berlaku penuh, termasuk sesudah Bab 3 ditulis ulang dan mendapat ACC pada 24 Desember 2026 (fakta, luka, dan benda tidak berubah; hanya kalimatnya). Sumber rincian teknik: [Teknik.md](Teknik.md).
 
 - **Wen Shou — Kondisi:** luka lengan kiri membatasi gerak kirinya (tangan kiri tidak sanggup mengangkat gagang sarung pedang dan tidak dipakai memeriksa luka); asalnya tetap belum diketahui. **Tindakan:** menyerahkan anak-anak di pos penjagaan tua menjelang subuh dan berangkat mencari kabar keluarga Lin, dengan janji kembali membawa kabar; dua murid berangkat ke puncak utama atas perintahnya untuk membawa kabar dan meminta penjaga pengganti. **Teknik:** Garis Biru Memutus Arus (canon Bab 1; batasnya diperlihatkan di draf revisi).
 - **Lin Zhen (usulan babak akhir):** kepala keluarga Lin; memakai Teknik “Naga Menyembah”, pembukaan Ilmu Pedang “Naga Tidur”. **Lin Yue:** memakai Teknik “Pisau Pencabut Nyawa”; tebasan beratnya tidak bernama.
