@@ -1707,3 +1707,10 @@ Perintah editor: **“bangun kalimat pemakaian kosakata yang aneh, yang sulit me
 | “Sebuah jahitan silang yang hanya bisa datang …” (pecahan tanpa predikat) | “Jahitan silang itu hanya bisa datang dari dalam puncak ini, dan …” |
 
 Yang **tidak** diubah karena sudah wajar: “buntalan”, “tempayan retak”, “tandu anyaman”, “sejengkal”, “berputar di atas batu”. Angka sesudah revisi: **2.902 kata, 197 kalimat, rata 14,7, ≤6 kata 9 %, 13–20 kata 41 %, >20 kata 19 %, petik 86/86, `***` 2** — `periksa.py 006` tetap **LOLOS**.
+
+### Dua pembetulan susulan pada kalimat Gu Yan (24 Desember 2026)
+
+Editor menunjuk satu baris: *“Rumah tabib di teras keempat. Gudang di bawah aula, dan aula itu sendiri di teras kelima. Kalau kau tidak diizinkan naik, kau tidak akan melihat satu pun dari semuanya.”*
+
+1. **“tidak akan melihat satu pun dari semuanya”** — campuran dua bentuk: *satu pun* menuntut penyangkalan yang lugas, *semuanya* menuntut keseluruhan. Diganti dengan menyebut bendanya langsung (`Pedoman.md:128`): **“kau tidak akan melihat rumah tabib, aula, atau gudang itu.”** “dan aula itu sendiri” yang berbau Inggris juga dipangkas jadi “dan aula itu di teras kelima”.
+2. **Kesinambungan teras.** Kalimat itu menetapkan gudang ada di bawah aula, sedangkan aula di teras kelima. Tetapi perintah Tetua Bao berbunyi “tidak ada yang naik ke **teras ketiga**”, sehingga anak-anak seolah ditahan di atas batas yang baru saja ia tetapkan. Perintah itu dibetulkan menjadi **“tidak ada yang naik ke teras keenam”** — batasnya sekarang tepat di bawah rumah Wen Shou di teras keenam, dan gudang di bawah aula tetap di teras kelima.

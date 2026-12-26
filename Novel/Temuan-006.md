@@ -20,7 +20,7 @@ Butir di bawah dibaca langsung dari `PraKirim.md` saat berkas ini dibuat; kalau 
 - [x] Tokoh yang masih berada di tempat pada akhir bab sebelumnya diperhitungkan pada awal bab ini: diserahkan tugasnya, pergi, tidur, menunggu, atau disebut keberadaannya. Tidak ada tokoh yang lenyap begitu saja tanpa satu kalimat pun.
   - Hasil: lulus — Sun Ke, Wei Ning, Xu Feng, dan Zhou Kai disebut keberadaannya di paragraf pertama; lima anak lain hadir sepanjang bab.
 - [x] Nama tempat, jabatan, dan organisasi yang belum diperkenalkan kepada tokoh fokus diperkenalkan lewat orang yang mengetahuinya, bukan lewat narator.
-  - Hasil: lulus — aturan cap dan pembagian teras dijelaskan Gu Yan; “ruang catatan” dari Gu Yan dan Qiu Ping; “Balai Dalam” dan penjahitnya dari pesan Cao Zhen yang dibawa Ding Hao.
+  - Hasil: diperbaiki 24 Desember 2026 — pembagian teras dijelaskan Gu Yan, dan batas “teras ketiga” pada perintah Tetua Bao dibetulkan menjadi “teras keenam” supaya tidak bertentangan dengan gudang di bawah aula (teras kelima); aturan cap “ruang catatan” dari Gu Yan dan Qiu Ping; “Balai Dalam” dan penjahitnya dari pesan Cao Zhen yang dibawa Ding Hao.
 - [x] Akhir bab menyediakan keadaan awal yang mungkin dan tertulis bagi bab berikutnya.
   - Hasil: lulus — para tetua bertanya besok pagi, jahitan silang Balai Dalam, lima hari Sun Ke, murid berjubah dua malam lalu, dan murid yang mengawasi dari balik tiang.
 
